@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **Polymind** (Gyanmarg) — Learning app that turns 45+ ebooks into short lessons read as swipeable cards. Flow: Library, module, lesson, next lesson.
 
-**Live**: https://ai-polymind.web.app
+**Live**: https://d38xyhaonwcjz3.cloudfront.net
 
 ## Development Commands
 
@@ -21,24 +21,18 @@ npm run lint         # ESLint
 npm run preview      # Preview production build
 ```
 
-**Deployment**: Push to `master` (paths `app/**`, `firebase.json`, `firestore.rules`) triggers GitHub Actions. One build, two targets:
+**Deployment**: Push to `master` (paths `app/**`, `.github/workflows/deploy.yml`) runs `.github/workflows/deploy.yml`. S3 (`gyanmarg-prod`) behind CloudFront (`E1XLQPBNNEVOB8`, https://d38xyhaonwcjz3.cloudfront.net) serves everything: `index.html`, `public/` and the hashed assets. AWS access is keyless OIDC (`gha-gyanmarg-deploy`). Firebase Hosting (`ai-polymind.web.app`) is no longer deployed; Firebase is used for Google sign-in only.
 
-- **Firebase Hosting** (`ai-polymind`) serves `index.html` and `public/` — keyless WIF, no service-account key.
-- **S3 + CloudFront** (`gyanmarg-prod` / `E1XLQPBNNEVOB8`) serves all hashed assets — keyless AWS OIDC.
+- `npm run build` is `tsc -b`, `vite build`, then `scripts/gen-precache.mjs`, which writes `dist/precache.json` and stamps the build version into `dist/sw.js`. A build without that step ships a worker that never caches anything for offline.
+- The build sets `VITE_ASSET_BASE` to the CloudFront URL, and `vite.config.ts` writes built-asset URLs against it through `renderBuiltUrl`. CloudFront is the site's own origin now, so this is same-origin; `public/` files keep root-relative URLs because a service worker only controls the origin it is served from.
+- Hashed assets go up first with a one-year immutable cache, additive (no `--delete`), so a cached `index.html` never points at deleted files. Then `index.html`, `sw.js`, `precache.json` and the other `public/` files go up with `max-age=0,must-revalidate`, and CloudFront invalidates them. `dist/.vite/` (the build manifest) is never uploaded.
+- If assets are ever served from another origin again, CloudFront must return `Access-Control-Allow-Origin` *and* `Vary: Origin` (bucket CORS, the `Managed-CORS-S3Origin` origin request policy, and a cache policy with `Origin` in the key), or ES modules white-screen the app. Check with a real browser that `document.getElementById('root').children.length > 0`, never with `curl`.
 
-The project is on the Firebase **Spark** plan, which caps Hosting transfer per day. The ~105 MB payload (839 webp) would exhaust that in ~180 cold visits, so `vite.config.ts` rewrites built-asset URLs to CloudFront via `renderBuiltUrl` when `VITE_ASSET_BASE` is set. Firebase then serves ~2 KB per visit.
+### Loading and offline
 
-Two things this depends on — don't break them:
-
-- **`public/` must stay same-origin.** A service worker can only control the origin it's served from, so `sw.js` has to come from Firebase; a cross-origin `manifest.json` breaks PWA install. This is why the config uses `renderBuiltUrl` rather than `base`.
-- **CloudFront must return `Access-Control-Allow-Origin` *and* `Vary: Origin`.** ES modules are always fetched with CORS semantics cross-origin, so a missing header white-screens the whole app — React never mounts. This needs **all three** of the following. A response headers policy alone is **not** sufficient: it only emits the header when the request carries `Origin`, so CloudFront happily serves a cached no-CORS copy to a browser that did send one.
-  1. CORS on the bucket — `aws s3api put-bucket-cors --bucket gyanmarg-prod`
-  2. Origin request policy `Managed-CORS-S3Origin` (`88a5eaf4-…`) so `Origin` reaches S3
-  3. A cache policy with `Origin` in the cache key (`gyanmarg-assets-cache-origin-aware`, `1ea49a2f-…`) — this is what produces `Vary: Origin`
-
-  Verify with a **real browser**, never `curl`. `curl -I` with an `Origin` header returned `Access-Control-Allow-Origin: *` while production was white-screened, because curl happened to hit a cache variant that had it. The only trustworthy check is that `document.getElementById('root').children.length > 0`.
-
-Assets are deployed **before** the HTML that references them, and the asset sync is additive (no `--delete`) so a cached `index.html` can't be left pointing at deleted objects.
+- `index.html` holds the loader (`#app-loader`). `src/boot/loader.ts` rotates facts, numbers and quotes from `data/loader-facts.generated.json` and drives the bar. `src/boot/core.ts` loads the core set: the titles index, the route's screen, the first 8 Library covers, and the URL's or last-read module with its cover. The loader closes when the core set is in and React has mounted: at least 1.2 s on a first visit, no minimum once a service worker controls the page, and never later than 6 s.
+- After it closes, `src/boot/background.ts` registers `public/sw.js`, warms every Library cover, and asks the worker to download the rest of the build (`precache.json`, in order: scripts, covers, level images) into the `polymind-assets` cache. Quiz chunks are included only when quiz checks are on. It stops on Save-Data or 2G and resumes on the next visit. Lesson chunks are stored by the worker, never run on the page until opened.
+- A new build ships a new `VERSION` in `sw.js`. The new worker installs once the new boot files are stored, then deletes the old `polymind-shell-*` cache and every cached asset the new `precache.json` does not list.
 
 ## Tech Stack
 
@@ -55,7 +49,8 @@ React 19, TypeScript (strict), Vite 7.2, TailwindCSS 3.4, Zustand 4.5, Framer Mo
 - `src/app/` — `App.tsx` (routes and redirects), `Shell.tsx` (the one layout: header with quiet XP and streak, search, settings; the reader gets the full viewport), `SearchDialog.tsx`
 - `src/screens/` — `Library`, `Module`, `Reader`, `Settings`, `PrivacyPolicy`, `TermsOfService`, `NotFound`
 - `src/reader/` — `useCardStack.ts` (lesson to `Card[]`, only through `splitIntoCards` in `lib/lessonCards.ts`), `layouts.ts` (one layout per `ReaderMode`; every mode but reels is a lazy chunk), the eight layouts (`ReelStack`, `PageStack`, `Article`, `Feed`, `Stories`, `Focus`, `Listen`, `SpeedRead`), `EndCard.tsx` (shared end card and auto-next countdown), `slides.tsx`, `QuizCard.tsx`, `lessonSource.ts` (cards for a lesson other than the open one), `plainText.ts` (cards as sentences for Listen and Speed read), `Markdown.tsx`, `Viz.tsx`. Every layout takes the same props (`ReaderLayoutProps`) and ends in the end card's next stop
-- `src/lib/catalog.ts` — lookups over the lesson index: shelves, lesson places, next stop, resume point
+- `src/lib/catalog.ts` — lookups over the titles index (`data/pathway-titles.generated.ts`): shelves, lesson places, next stop, resume point
+- `src/boot/` — `loader.ts`, `core.ts`, `background.ts` (see Loading and offline)
 
 ### Routing (src/app/App.tsx)
 
@@ -143,14 +138,19 @@ Quiz checks are optional (Settings, off by default). They live apart from lesson
 2. **Create** `data/pathways/{module-id}.ts` — import lessons, export `PathwayLevel[]` default
 3. **Update** `data/modules.ts` — add module config with `isAvailable: true` (metadata only, no pathway import)
 4. **Update** `data/pathway-loader.ts` — add one `'module-id': () => import('./pathways/...')` line to the registry
-5. **Run** `node scripts/gen-pathway-index.mts` — regenerates `data/pathway-index.generated.ts` (counts, titles, XP, search); `--check` verifies it matches the content and fails on a repeated lesson id or a lesson that swallowed the next one
-6. **Update** `lib/moduleImages.ts` — import + register module image and all level images
-7. **Create** image files in `assets/ai-images/levels/` and `assets/ai-images/modules/`
+5. **Run** `node scripts/gen-pathway-index.mts` — regenerates `data/pathway-titles.generated.ts` (what the app reads: level and lesson titles, level descriptions, minutes) and `data/pathway-index.generated.ts` (every summary field, for the scripts); `--check` verifies both match the content and fails on a repeated lesson id or a lesson that swallowed the next one
+6. **Run** `node scripts/gen-loader-facts.mts` — regenerates the loader's facts; `--check` fails when they are stale
+7. **Update** `lib/moduleImages.ts` — import + register module image and all level images
+8. **Create** image files in `assets/ai-images/levels/` and `assets/ai-images/modules/`
 
 ## Utility Scripts (`app/scripts/`)
 
 | Script | Purpose |
 |--------|---------|
+| `gen-pathway-index.mts` | Writes the titles index and the full index; `--check` for staleness |
+| `gen-loader-facts.mts` | Writes `data/loader-facts.generated.json` (300 facts, numbers, quotes); `--check` for staleness. Needs Node 22.6+ (type stripping), so run it locally and commit the JSON: CI runs Node 20 and never runs it |
+| `gen-precache.mjs` | Run by `npm run build`: `dist/precache.json` and the stamped `dist/sw.js` |
+| `check-entry-chunk.mjs` | Fails if the entry chunk imports anything but vendor chunks |
 | `check-cards.mts` | Proves splitting lessons into cards loses no text |
 | `check-migration.mts` | Proves stored progress from older versions survives |
 | `smoke-routes.cjs` | Every screen, redirect, a full lesson read in each of the 8 reading modes and quiz checks on and off, at desktop and phone width, against `vite preview` (`--modes` runs only the modes) |
