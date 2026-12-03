@@ -33,19 +33,101 @@ const CROP = {
 const LEVEL_CROP = { zoom: 1.04, x: 0.5, y: 0.5 };
 const LIFT = { 'ai-ml': 0.55, stoicism: 0.3 };
 
-async function plate(source, { w, h }, crop, lift, out) {
-  const { width, height } = await sharp(source).metadata();
+/** The crop window for a target size: the given zoom and position, as a sharp extract region. */
+function windowAt(width, height, { w, h }, crop) {
   const ch = Math.round(Math.min(height, (width * h) / w) / crop.zoom);
   const cw = Math.round((ch * w) / h);
-  const left = Math.round((width - cw) * crop.x);
-  const top = Math.round((height - ch) * crop.y);
-  const grey = await sharp(source).extract({ left, top, width: cw, height: ch }).resize(w, h).grayscale().normalise().raw().toBuffer();
-  const dark = Buffer.alloc(w * h * 3);
-  for (let i = 0; i < w * h; i++) {
-    const lifted = (grey[i] / 255) ** (1 / (1 + lift));
-    const g = Math.min(1, Math.max(0, (lifted - 0.5) * 1.25 + 0.5) * 1.05);
-    for (let c = 0; c < 3; c++) dark[i * 3 + c] = Math.max(INK[c], Math.round(BRASS[c] * g));
+  return { left: Math.round((width - cw) * crop.x), top: Math.round((height - ch) * crop.y), width: cw, height: ch };
+}
+
+/** Brass-on-ink tones from a grey buffer. `lift` raises mid-tones; `spread` stretches distance from the background instead of brightness. */
+function tone(grey, lift, spread) {
+  const out = new Uint8Array(grey.length);
+  let bg = 0;
+  if (spread) {
+    const hist = new Uint32Array(256);
+    for (const v of grey) hist[v]++;
+    for (let i = 0, seen = 0; i < 256; i++) if ((seen += hist[i]) >= grey.length / 2) { bg = i; break; }
   }
+  for (let i = 0; i < grey.length; i++) {
+    const v = spread ? Math.min(1, (Math.abs(grey[i] - bg) / 255) * spread) : grey[i] / 255;
+    const lifted = v ** (1 / (1 + lift));
+    out[i] = Math.round(255 * Math.min(1, Math.max(0, (lifted - 0.5) * 1.25 + 0.5) * 1.05));
+  }
+  return out;
+}
+
+/** Share of the frame that prints as brass, and how far its centre of mass sits from the middle. Same rule as check-plates.mjs. */
+function placement(g, w, h) {
+  let n = 0, sx = 0, sy = 0, mass = 0;
+  for (let i = 0; i < g.length; i++) {
+    // Brightness of the printed pixel, weighted like sharp's greyscale, so this agrees with check-plates.mjs.
+    const rgb = BRASS.map((b, c) => Math.max(INK[c], b * (g[i] / 255)));
+    const v = 0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2];
+    if (v > 60) { n++; const m = v - 60; mass += m; sx += (i % w) * m; sy += Math.floor(i / w) * m; }
+  }
+  return { fill: n / g.length, dx: mass ? sx / mass / w - 0.5 : 0, dy: mass ? sy / mass / h - 0.5 : 0 };
+}
+const placed = (m) => m.fill >= 0.06 && m.fill <= 0.6 && Math.abs(m.dx) <= 0.16 && Math.abs(m.dy) <= 0.16;
+
+/** The crop position along the free axis that holds the most artwork (distance from the background tone). */
+async function densestCrop(source, size, zoom, byDensity = false) {
+  const meta = await sharp(source).metadata();
+  const { data, info } = await sharp(source).grayscale().resize(160).raw().toBuffer({ resolveWithObject: true });
+  const hist = new Uint32Array(256);
+  for (const v of data) hist[v]++;
+  let bg = 0;
+  for (let i = 0, seen = 0; i < 256; i++) if ((seen += hist[i]) >= data.length / 2) { bg = i; break; }
+  let best = { score: -1, crop: { zoom, x: 0.5, y: 0.5 } };
+  for (let step = 0; step <= 20; step++) {
+    const t = step / 20;
+    for (const crop of [{ zoom, x: t, y: 0.5 }, { zoom, x: 0.5, y: t }]) {
+      const r = windowAt(meta.width, meta.height, size, crop);
+      const sx = info.width / meta.width;
+      let score = 0;
+      for (let y = Math.floor(r.top * sx); y < Math.floor((r.top + r.height) * sx); y++)
+        for (let x = Math.floor(r.left * sx); x < Math.floor((r.left + r.width) * sx); x++) score += Math.abs(data[y * info.width + x] - bg);
+      if (byDensity) score /= r.width * r.height;
+      score *= 1 - 0.15 * Math.abs(t - 0.5);
+      if (score > best.score) best = { score, crop };
+    }
+  }
+  return best.crop;
+}
+
+async function greyOf(source, { w, h }, crop) {
+  const { width, height } = await sharp(source).metadata();
+  return sharp(source).extract(windowAt(width, height, { w, h }, crop)).resize(w, h).grayscale().normalise().raw().toBuffer();
+}
+
+/**
+ * Prints one plate. The fixed crop and tone come first; a plate whose artwork ends up nearly empty or pushed to a side
+ * retries with the crop moved to where the artwork is, then with dark-on-dark art read as distance from its background.
+ */
+async function plate(source, size, crop, lift, out) {
+  const { w, h } = size;
+  const tries = [async () => tone(await greyOf(source, size, crop), lift, 0)];
+  const moved = densestCrop(source, size, crop.zoom);
+  tries.push(async () => tone(await greyOf(source, size, await moved), lift, 0));
+  for (const extra of [0.6, 1.2]) tries.push(async () => tone(await greyOf(source, size, await moved), lift + extra, 0));
+  for (const spread of [2.5, 4]) tries.push(async () => tone(await greyOf(source, size, await moved), lift, spread));
+  // Artwork near an edge even in the best window: zoom in on where it is densest.
+  for (const zoom of [1.4, 1.7]) {
+    const tight = densestCrop(source, size, zoom, true);
+    tries.push(async () => tone(await greyOf(source, size, await tight), lift, 0));
+    tries.push(async () => tone(await greyOf(source, size, await tight), lift, 2.5));
+  }
+  // Keep the first attempt that is placed well; when none is, the one closest to it.
+  const badness = (m) => Math.max(0, 0.06 - m.fill) * 10 + Math.max(0, m.fill - 0.6) * 3 + Math.max(0, Math.abs(m.dx) - 0.16) + Math.max(0, Math.abs(m.dy) - 0.16);
+  let g, best = Infinity;
+  for (const t of tries) {
+    const attempt = await t();
+    const b = badness(placement(attempt, w, h));
+    if (b < best) { best = b; g = attempt; }
+    if (b === 0) break;
+  }
+  const dark = Buffer.alloc(w * h * 3);
+  for (let i = 0; i < w * h; i++) for (let c = 0; c < 3; c++) dark[i * 3 + c] = Math.max(INK[c], Math.round(BRASS[c] * (g[i] / 255)));
   const raw = { raw: { width: w, height: h, channels: 3 } };
   await sharp(dark, raw).webp({ quality: 62, effort: 6 }).toFile(`${out}-dark.webp`);
   await sharp(Buffer.from(dark.map((v) => 255 - v)), raw).webp({ quality: 62, effort: 6 }).toFile(`${out}-light.webp`);
