@@ -114,3 +114,38 @@ export function resumePlace(moduleId: string, completed: ReadonlySet<string>, af
 }
 
 export const completedIn = (moduleId: string, completed: ReadonlySet<string>): number => lessonIdsOf(moduleId).reduce((n, id) => n + (completed.has(id) ? 1 : 0), 0);
+
+export interface FeedStop {
+  moduleId: string;
+  lessonId: string;
+}
+
+/**
+ * The lessons an endless feed draws from, in order: two from the open module for every one from elsewhere.
+ * Elsewhere is the open module's shelf, then modules the reader has started, each from where they left off.
+ */
+export function* feedQueue(moduleId: string, lessonId: string, completed: ReadonlySet<string>): Generator<FeedStop> {
+  const own = lessonIdsOf(moduleId);
+  const home = own.slice(Math.max(0, own.indexOf(lessonId)));
+  const shelf = shelves.find((s) => s.modules.some((m) => m.id === moduleId))?.modules.map((m) => m.id) ?? [];
+  const started = readableInOrder.filter((id) => completedIn(id, completed) > 0);
+  const others = [...new Set([...shelf, ...started])]
+    .filter((id) => id !== moduleId && isReadable(id))
+    .map((id) => {
+      const ids = lessonIdsOf(id);
+      const from = resumePlace(id, completed)?.lesson.id;
+      return { id, lessons: ids.slice(Math.max(0, from ? ids.indexOf(from) : 0)) };
+    })
+    .filter((o) => o.lessons.length > 0);
+
+  let h = 0;
+  let turn = 0;
+  while (h < home.length || others.some((o) => o.lessons.length)) {
+    for (let k = 0; k < 2 && h < home.length; k++) yield { moduleId, lessonId: home[h++] };
+    const pool = others.filter((o) => o.lessons.length);
+    if (pool.length) {
+      const other = pool[turn++ % pool.length];
+      yield { moduleId: other.id, lessonId: other.lessons.shift()! };
+    }
+  }
+}

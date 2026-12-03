@@ -8,7 +8,7 @@ export const READER_LAYOUTS: Record<ReaderMode, ReaderLayout> = {
   reels: ReelStack,
   pages: lazy(() => import('./PageStack')),
   article: lazy(() => import('./Article')),
-  feed: ReelStack,
+  feed: lazy(() => import('./Feed')),
   stories: lazy(() => import('./Stories')),
   focus: lazy(() => import('./Focus')),
   listen: lazy(() => import('./Listen')),
