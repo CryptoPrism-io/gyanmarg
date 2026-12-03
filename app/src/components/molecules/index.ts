@@ -46,3 +46,4 @@ export { CategorySection } from './CategorySection';
 
 // Visualization Wrapper
 export { GlassVisualization } from './GlassVisualization';
+export { PathwayLoadError } from './PathwayLoadError';

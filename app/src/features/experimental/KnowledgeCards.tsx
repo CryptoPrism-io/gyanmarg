@@ -3,6 +3,8 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { motion, useMotionValue, useTransform, type PanInfo } from 'framer-motion';
 import { ArrowLeft, RotateCcw, Check, X } from 'lucide-react';
 import { modules } from '@/data/modules';
+import { usePathway } from '@/hooks/usePathway';
+import { PathwayPageStatus } from '@/components/molecules/PathwayLoadError';
 import { useProgressStore } from '@/store/progressStore';
 
 /**
@@ -44,8 +46,8 @@ export default function KnowledgeCards() {
 
   // Find module and lesson
   const module = modules.find(m => m.id === moduleId);
-  const pathway = module?.pathway;
-  const lesson = pathway?.flatMap(level => level.lessons).find(l => l.id === lessonId);
+  const pathway = usePathway(moduleId);
+  const lesson = pathway.levels?.flatMap(level => level.lessons).find(l => l.id === lessonId);
 
   // Initialize cards from lesson content
   useEffect(() => {
@@ -144,6 +146,10 @@ export default function KnowledgeCards() {
     setFlipped(false);
     setSelectedQuizAnswer(null);
   };
+
+  if (pathway.status !== 'ready') {
+    return <PathwayPageStatus onRetry={pathway.status === 'error' ? pathway.retry : undefined} />;
+  }
 
   if (!lesson || !module) {
     return (

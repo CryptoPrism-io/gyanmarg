@@ -7,6 +7,8 @@ import {
   Table2, ImageIcon,
 } from 'lucide-react';
 import { modules } from '@/data/modules';
+import { usePathway } from '@/hooks/usePathway';
+import { PathwayPageStatus } from '@/components/molecules/PathwayLoadError';
 import { useProgressStore } from '@/store/progressStore';
 import { moduleImages, levelImages } from '@/lib/moduleImages';
 import type { PathwayLesson, QuizQuestion } from '@/types';
@@ -336,16 +338,16 @@ export function ReelReader() {
   const isTransitioning = useRef(false);
 
   const mod = useMemo(() => modules.find((m) => m.id === moduleId), [moduleId]);
+  const pathway = usePathway(moduleId);
 
   // Find the lesson AND its level
   const { lesson, levelId } = useMemo(() => {
-    if (!mod?.pathway) return { lesson: null, levelId: null };
-    for (const level of mod.pathway) {
+    for (const level of pathway.levels ?? []) {
       const found = level.lessons.find((l) => l.id === lessonId);
       if (found) return { lesson: found, levelId: level.id };
     }
     return { lesson: null, levelId: null };
-  }, [mod, lessonId]);
+  }, [pathway.levels, lessonId]);
 
   // Get images
   const levelImg = levelId ? levelImages[levelId] : undefined;
@@ -435,6 +437,10 @@ export function ReelReader() {
     window.addEventListener('wheel', h, { passive: true });
     return () => window.removeEventListener('wheel', h);
   }, [goNext, goPrev]);
+
+  if (pathway.status !== 'ready') {
+    return <PathwayPageStatus onRetry={pathway.status === 'error' ? pathway.retry : undefined} />;
+  }
 
   if (!mod || !lesson || !card) {
     return (

@@ -1,6 +1,8 @@
 import { type ReactNode } from 'react';
 import { motion } from 'framer-motion';
-import { Navbar, MobileNav } from '@/components/organisms';
+// Not the organisms barrel: it reaches the lesson index and every visualization,
+// and this file is in the entry bundle.
+import { Navbar, MobileNav } from '@/components/organisms/Navbar';
 import { ProgressBar } from '@/components/atoms';
 
 interface PageLayoutProps {

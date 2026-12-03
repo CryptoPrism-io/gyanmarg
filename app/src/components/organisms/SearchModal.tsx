@@ -112,7 +112,7 @@ export function SearchModal() {
                 <BookOpen className="w-8 h-8 text-text-muted/30 mx-auto mb-2" />
                 <p className="text-sm text-text-muted">Type at least 2 characters to search</p>
                 <p className="text-[11px] text-text-muted/60 mt-1">
-                  Search lesson titles, topics, and overviews
+                  Search lesson titles and topics
                 </p>
               </div>
             ) : results.length === 0 ? (

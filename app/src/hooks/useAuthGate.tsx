@@ -1,7 +1,7 @@
 // Auth Gate Hook - Use this to require sign-in before specific actions
 import { useState, useCallback } from 'react';
 import { useAuth } from './useAuth';
-import { SignInGate } from '@/components/organisms';
+import { SignInGate } from '@/components/organisms/SignInGate';
 
 interface UseAuthGateReturn {
   /** Whether user is authenticated */

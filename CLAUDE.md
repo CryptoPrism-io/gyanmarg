@@ -84,7 +84,7 @@ All persisted to localStorage with `gyanmarg-*` prefix:
 
 ### Module Registry: 76 modules, 37 available
 
-Defined in `app/src/data/modules.ts`. Each module has an `isAvailable` flag — `true` means it has full pathway content, `false` shows as "Coming Soon".
+Defined in `app/src/data/modules.ts` (metadata only; lesson content loads per module via `data/pathway-loader.ts` and the `usePathway` hook). Each module has an `isAvailable` flag — `true` means it has full pathway content, `false` shows as "Coming Soon".
 
 **14 Categories**: Mind & Performance, Technology & Code, Wealth & Power, Finance & Markets, Spirit & Body, Synthesis & Mastery, Science & Universe, Creative Arts, Strategy & Systems, History & Culture, Practical Mastery, Relationships & Society, Ancient Wisdom, Bharat Wisdom.
 
@@ -138,9 +138,11 @@ interface PathwayLevel {
 1. **Create** `data/pathways/{module-id}-lessons.ts` — export `PathwayLesson[]` arrays per level
 2. **Create** `data/pathways/{module-id}.ts` — import lessons, export `PathwayLevel[]` default
 3. **Update** `data/pathways/index.ts` — add export
-4. **Update** `data/modules.ts` — import pathway, add module config with `isAvailable: true` and `pathway` prop
-5. **Update** `lib/moduleImages.ts` — import + register module image and all level images
-6. **Create** image files in `assets/ai-images/levels/` and `assets/ai-images/modules/`
+4. **Update** `data/modules.ts` — add module config with `isAvailable: true` (metadata only, no pathway import)
+5. **Update** `data/pathway-loader.ts` — add one `'module-id': () => import('./pathways/...')` line to the registry
+6. **Run** `node scripts/gen-pathway-index.mts` — regenerates `data/pathway-index.generated.ts` (counts, titles, XP, search); `--check` verifies it matches the content
+7. **Update** `lib/moduleImages.ts` — import + register module image and all level images
+8. **Create** image files in `assets/ai-images/levels/` and `assets/ai-images/modules/`
 
 ## Utility Scripts (`app/scripts/`)
 

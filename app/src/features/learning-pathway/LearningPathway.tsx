@@ -22,11 +22,13 @@ import { usePaywall } from '@/hooks/usePaywall';
 import { BetaAccessGate } from '@/components/organisms/BetaAccessGate';
 // ModuleLayout removed — using editorial layout directly
 import { getVizForLevel } from '@/data/vizLevelMap';
-import { NetflixLevelCard, GlassLessonRow, NetflixModuleCard, CategoryTabBar, CategorySection, ComingSoonModuleDetails } from '@/components/molecules';
+import { NetflixLevelCard, GlassLessonRow, NetflixModuleCard, CategoryTabBar, CategorySection, ComingSoonModuleDetails, PathwayLoadError } from '@/components/molecules';
 import { LessonViewer } from '@/components/organisms/LessonViewer';
 import { QuickReviseOverlay } from '@/components/organisms/QuickReviseOverlay';
-import type { PathwayLevel, PathwayLesson } from '@/types';
+import type { PathwayLesson, PathwayLevelSummary, PathwayLessonSummary } from '@/types';
 import { modules } from '@/data/modules';
+import { pathwayIndex } from '@/data/pathway-index.generated';
+import { usePathway } from '@/hooks/usePathway';
 import { moduleCategories, getCategoriesWithModules, getCategoryForModule } from '@/data/categories';
 import { getModuleImage, getLevelImage, getModuleImageByTheme } from '@/lib/moduleImages';
 import { getFlashcardCountForLesson, hasFlashcardsForLessons } from '@/data/lesson-flashcard-map';
@@ -46,6 +48,50 @@ function useFlashcards(): SpacedRepetitionCard[] {
   return cards;
 }
 
+const NO_LEVELS: PathwayLevelSummary[] = [];
+
+interface LessonPosition {
+  levelIndex: number;
+  lessonIndex: number;
+}
+
+// First lesson with this id, in level order. Some modules repeat a lesson id.
+function findLessonPosition(levels: PathwayLevelSummary[], lessonId: string): LessonPosition | null {
+  for (let levelIndex = 0; levelIndex < levels.length; levelIndex++) {
+    const lessonIndex = levels[levelIndex].lessons.findIndex((l) => l.id === lessonId);
+    if (lessonIndex !== -1) return { levelIndex, lessonIndex };
+  }
+  return null;
+}
+
+function LessonLoadState({ onRetry, onBack }: { onRetry?: () => void; onBack: () => void }) {
+  return (
+    <div className="max-w-3xl mx-auto px-6 pt-6 pb-28">
+      <button
+        onClick={onBack}
+        className="flex items-center gap-2 text-sm text-text-muted hover:text-golden transition-colors mb-6"
+      >
+        <ChevronLeft className="w-4 h-4" />
+        Back
+      </button>
+      {onRetry ? (
+        <PathwayLoadError onRetry={onRetry} />
+      ) : (
+        <div className="rounded-3xl border border-white/[0.08] bg-surface p-6 animate-pulse" aria-busy="true" aria-label="Loading lesson">
+          <div className="h-3 w-24 rounded-full bg-black/[0.06] dark:bg-white/[0.06] mb-4" />
+          <div className="h-7 w-3/4 rounded-lg bg-black/[0.06] dark:bg-white/[0.06] mb-6" />
+          <div className="space-y-3">
+            <div className="h-3 rounded-full bg-black/[0.06] dark:bg-white/[0.06]" />
+            <div className="h-3 rounded-full bg-black/[0.06] dark:bg-white/[0.06]" />
+            <div className="h-3 w-5/6 rounded-full bg-black/[0.06] dark:bg-white/[0.06]" />
+            <div className="h-3 w-2/3 rounded-full bg-black/[0.06] dark:bg-white/[0.06]" />
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 export function LearningPathway() {
   const allFlashcards = useFlashcards();
   const { completeLesson, isLessonCompleted, pathwayProgress } = useProgressStore();
@@ -63,10 +109,16 @@ export function LearningPathway() {
 
   const [selectedModuleId, _setSelectedModuleId] = useState<string | null>(urlModuleId || null);
   const [selectedComingSoonModuleId, setSelectedComingSoonModuleId] = useState<string | null>(null);
-  const [selectedLevelId, _setSelectedLevelId] = useState<string | null>(urlLevelId || null);
-  const [activeLesson, _setActiveLesson] = useState<PathwayLesson | null>(null);
-  const [activeLessonIndex, setActiveLessonIndex] = useState<number>(0);
-  const [activeLevelIndex, setActiveLevelIndex] = useState<number>(0);
+  // The open lesson is a position, so a deep link can point at it before its content has loaded.
+  const [activeLessonPosition, setActiveLessonPosition] = useState<LessonPosition | null>(() =>
+    urlModuleId && urlLessonId ? findLessonPosition(pathwayIndex[urlModuleId] ?? NO_LEVELS, urlLessonId) : null
+  );
+  const [selectedLevelId, _setSelectedLevelId] = useState<string | null>(() => {
+    const deepLinkedLevel = activeLessonPosition && urlModuleId
+      ? pathwayIndex[urlModuleId]?.[activeLessonPosition.levelIndex]
+      : undefined;
+    return deepLinkedLevel?.id ?? urlLevelId ?? null;
+  });
   const [activeCategory, setActiveCategory] = useState<string | null>(null);
   const [reviseOverlay, setReviseOverlay] = useState<{
     lessonIds: string[];
@@ -78,7 +130,7 @@ export function LearningPathway() {
   const setSelectedModuleId = useCallback((id: string | null) => {
     _setSelectedModuleId(id);
     _setSelectedLevelId(null);
-    _setActiveLesson(null);
+    setActiveLessonPosition(null);
     if (id) {
       navigate(`/pathway/${id}`, { replace: true });
     } else {
@@ -88,7 +140,7 @@ export function LearningPathway() {
 
   const setSelectedLevelId = useCallback((id: string | null) => {
     _setSelectedLevelId(id);
-    _setActiveLesson(null);
+    setActiveLessonPosition(null);
     if (id && selectedModuleId) {
       navigate(`/pathway/${selectedModuleId}/${id}`, { replace: true });
     } else if (selectedModuleId) {
@@ -96,11 +148,9 @@ export function LearningPathway() {
     }
   }, [navigate, selectedModuleId]);
 
-  const setActiveLesson = useCallback((lesson: PathwayLesson | null) => {
-    _setActiveLesson(lesson);
-    if (lesson && selectedModuleId && selectedLevelId) {
-      navigate(`/pathway/${selectedModuleId}/${selectedLevelId}/${lesson.id}`, { replace: true });
-    } else if (selectedModuleId && selectedLevelId) {
+  const closeLesson = useCallback(() => {
+    setActiveLessonPosition(null);
+    if (selectedModuleId && selectedLevelId) {
       navigate(`/pathway/${selectedModuleId}/${selectedLevelId}`, { replace: true });
     }
   }, [navigate, selectedModuleId, selectedLevelId]);
@@ -113,7 +163,6 @@ export function LearningPathway() {
     if (urlLevelId && !selectedLevelId) {
       _setSelectedLevelId(urlLevelId);
     }
-    // Lesson hydration happens after pathwayLevels are available (see below)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -135,8 +184,8 @@ export function LearningPathway() {
   const inProgressModules = useMemo(() => {
     const results: {
       module: typeof modules[number];
-      level: PathwayLevel;
-      lesson: PathwayLesson;
+      level: PathwayLevelSummary;
+      lesson: PathwayLessonSummary;
       levelIndex: number;
       lessonIndex: number;
       globalIndex: number;
@@ -144,21 +193,21 @@ export function LearningPathway() {
       completedLessons: number;
       totalLessons: number;
     }[] = [];
-    const availableModules = modules.filter((m) => m.isAvailable && m.pathway);
-    for (const mod of availableModules) {
-      if (!mod.pathway) continue;
-      const totalLessons = mod.pathway.reduce((acc, l) => acc + l.lessons.length, 0);
-      const completedCount = mod.pathway.flatMap((l) => l.lessons).filter((l) => isLessonCompleted(l.id)).length;
+    for (const mod of modules) {
+      const levels = pathwayIndex[mod.id];
+      if (!mod.isAvailable || !levels) continue;
+      const totalLessons = levels.reduce((acc, l) => acc + l.lessons.length, 0);
+      const completedCount = levels.flatMap((l) => l.lessons).filter((l) => isLessonCompleted(l.id)).length;
       if (completedCount === 0 || completedCount === totalLessons) continue;
 
       // Find first incomplete lesson
-      for (let lvlIdx = 0; lvlIdx < mod.pathway.length; lvlIdx++) {
-        const level = mod.pathway[lvlIdx];
+      for (let lvlIdx = 0; lvlIdx < levels.length; lvlIdx++) {
+        const level = levels[lvlIdx];
         for (let lessonIdx = 0; lessonIdx < level.lessons.length; lessonIdx++) {
           const lesson = level.lessons[lessonIdx];
           if (!isLessonCompleted(lesson.id)) {
             let globalIdx = 0;
-            for (let i = 0; i < lvlIdx; i++) globalIdx += mod.pathway[i].lessons.length;
+            for (let i = 0; i < lvlIdx; i++) globalIdx += levels[i].lessons.length;
             globalIdx += lessonIdx;
             results.push({
               module: mod,
@@ -187,11 +236,11 @@ export function LearningPathway() {
       module: typeof modules[number];
       totalLessons: number;
     }[] = [];
-    const availableModules = modules.filter((m) => m.isAvailable && m.pathway);
-    for (const mod of availableModules) {
-      if (!mod.pathway) continue;
-      const totalLessons = mod.pathway.reduce((acc, l) => acc + l.lessons.length, 0);
-      const allDone = mod.pathway.every((level) =>
+    for (const mod of modules) {
+      const levels = pathwayIndex[mod.id];
+      if (!mod.isAvailable || !levels) continue;
+      const totalLessons = levels.reduce((acc, l) => acc + l.lessons.length, 0);
+      const allDone = levels.every((level) =>
         level.lessons.every((lesson) => isLessonCompleted(lesson.id))
       );
       if (allDone && totalLessons > 0) {
@@ -249,29 +298,15 @@ export function LearningPathway() {
     () => selectedModuleId ? modules.find((m) => m.id === selectedModuleId) : null,
     [selectedModuleId]
   );
-  const pathwayLevels: PathwayLevel[] = selectedModule?.pathway || [];
-
-  // Hydrate lesson from URL on initial load
-  const urlLessonHydrated = useRef(false);
-  useEffect(() => {
-    if (urlLessonId && pathwayLevels.length > 0 && !urlLessonHydrated.current) {
-      urlLessonHydrated.current = true;
-      for (let lvlIdx = 0; lvlIdx < pathwayLevels.length; lvlIdx++) {
-        const level = pathwayLevels[lvlIdx];
-        const lessonIdx = level.lessons.findIndex(l => l.id === urlLessonId);
-        if (lessonIdx !== -1) {
-          _setSelectedLevelId(level.id);
-          _setActiveLesson(level.lessons[lessonIdx]);
-          setActiveLevelIndex(lvlIdx);
-          // Calculate global index
-          let gi = 0;
-          for (let i = 0; i < lvlIdx; i++) gi += pathwayLevels[i].lessons.length;
-          setActiveLessonIndex(gi + lessonIdx);
-          break;
-        }
-      }
-    }
-  }, [urlLessonId, pathwayLevels]);
+  // Browsing (levels, lesson rows, counts) reads the index. Only an open lesson needs content,
+  // which starts loading as soon as a module is selected.
+  const pathwayLevels: PathwayLevelSummary[] = (selectedModule && pathwayIndex[selectedModule.id]) || NO_LEVELS;
+  const pathwayContent = usePathway(selectedModule?.id);
+  const activeLevelIndex = activeLessonPosition?.levelIndex ?? 0;
+  const activeLesson: PathwayLesson | null =
+    activeLessonPosition && pathwayContent.status === 'ready'
+      ? pathwayContent.levels[activeLessonPosition.levelIndex]?.lessons[activeLessonPosition.lessonIndex] ?? null
+      : null;
 
   // Get selected level
   const selectedLevel = useMemo(
@@ -281,13 +316,13 @@ export function LearningPathway() {
 
   // Scroll to level detail when returning from lesson viewer
   useEffect(() => {
-    if (pendingScrollToLevel.current && !activeLesson && selectedLevel) {
+    if (pendingScrollToLevel.current && !activeLessonPosition && selectedLevel) {
       pendingScrollToLevel.current = false;
       setTimeout(() => {
         levelDetailRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }, 150);
     }
-  }, [activeLesson, selectedLevel]);
+  }, [activeLessonPosition, selectedLevel]);
 
   // Precompute flashcard counts for the selected level's completed lessons
   const lessonFlashcardCounts = useMemo(() => {
@@ -319,25 +354,24 @@ export function LearningPathway() {
 
   // Check if module has any completed lessons with flashcards (for module-level revise)
   const moduleHasFlashcards = useMemo(() => {
-    if (!selectedModule?.pathway) return false;
-    const completedLessonIds = selectedModule.pathway
+    const completedLessonIds = pathwayLevels
       .flatMap((l) => l.lessons)
       .filter((l) => isLessonCompleted(l.id))
       .map((l) => l.id);
     return hasFlashcardsForLessons(allFlashcards, completedLessonIds);
-  }, [selectedModule, isLessonCompleted]);
+  }, [pathwayLevels, isLessonCompleted]);
 
   // All levels are visible so users can browse before committing
-  const isLevelUnlocked = (_level: PathwayLevel, _levelIndex: number): boolean => {
+  const isLevelUnlocked = (_level: PathwayLevelSummary, _levelIndex: number): boolean => {
     return true;
   };
 
   // Sequential lesson unlock: first lesson of each level is free,
   // subsequent lessons require the previous lesson to be completed
   const isLessonUnlocked = (
-    _lesson: PathwayLesson,
+    _lesson: PathwayLessonSummary,
     lessonIndex: number,
-    level: PathwayLevel,
+    level: PathwayLevelSummary,
     _levelIndex: number
   ): boolean => {
     // First lesson of every level is always unlocked
@@ -347,38 +381,35 @@ export function LearningPathway() {
     return isLessonCompleted(previousLesson.id);
   };
 
-  const getLevelProgress = (level: PathwayLevel): number => {
+  const getLevelProgress = (level: PathwayLevelSummary): number => {
     const completed = level.lessons.filter((l) => isLessonCompleted(l.id)).length;
     return (completed / level.lessons.length) * 100;
   };
 
-  const isLevelCompleted = (level: PathwayLevel): boolean => {
+  const isLevelCompleted = (level: PathwayLevelSummary): boolean => {
     return level.lessons.every((l) => isLessonCompleted(l.id));
   };
 
   // Calculate module progress
   const getModuleProgress = (moduleId: string): number => {
-    const mod = modules.find(m => m.id === moduleId);
-    if (!mod?.pathway) return 0;
-    const totalLessons = mod.pathway.reduce((acc, l) => acc + l.lessons.length, 0);
-    const completedLessons = mod.pathway.flatMap(l => l.lessons)
+    const levels = pathwayIndex[moduleId] ?? NO_LEVELS;
+    const totalLessons = levels.reduce((acc, l) => acc + l.lessons.length, 0);
+    const completedLessons = levels.flatMap(l => l.lessons)
       .filter(lesson => isLessonCompleted(lesson.id)).length;
     return totalLessons > 0 ? (completedLessons / totalLessons) * 100 : 0;
   };
 
   const getModuleTotalXP = (moduleId: string): number => {
-    const mod = modules.find(m => m.id === moduleId);
-    if (!mod?.pathway) return 0;
-    return mod.pathway.flatMap(l => l.lessons).reduce((acc, lesson) => acc + lesson.xpReward, 0);
+    const levels = pathwayIndex[moduleId] ?? NO_LEVELS;
+    return levels.flatMap(l => l.lessons).reduce((acc, lesson) => acc + lesson.xpReward, 0);
   };
 
   const getModuleLessonsCount = (moduleId: string): number => {
-    const mod = modules.find(m => m.id === moduleId);
-    if (!mod?.pathway) return 0;
-    return mod.pathway.reduce((acc, l) => acc + l.lessons.length, 0);
+    const levels = pathwayIndex[moduleId] ?? NO_LEVELS;
+    return levels.reduce((acc, l) => acc + l.lessons.length, 0);
   };
 
-  const getLevelTotalXP = (level: PathwayLevel): number => {
+  const getLevelTotalXP = (level: PathwayLevelSummary): number => {
     return level.lessons.reduce((acc, lesson) => acc + lesson.xpReward, 0);
   };
 
@@ -397,30 +428,30 @@ export function LearningPathway() {
   };
 
   // Handle opening a lesson
-  const handleOpenLesson = (lesson: PathwayLesson, globalIndex: number, levelIdx: number) => {
+  const handleOpenLesson = (moduleId: string, levelIdx: number, lessonIdx: number) => {
     requireAuth(() => {
-      const level = pathwayLevels[levelIdx];
-      const lessonIndexWithinLevel = level ? level.lessons.findIndex(l => l.id === lesson.id) : 0;
-      if (selectedModuleId && !canAccessLesson(selectedModuleId, lessonIndexWithinLevel)) {
-        showPaywall(selectedModuleId);
+      const level = pathwayIndex[moduleId]?.[levelIdx];
+      const lesson = level?.lessons[lessonIdx];
+      if (!level || !lesson) return;
+      // The paywall counts from the first lesson with this id, as it did when lessons were looked up by id.
+      if (!canAccessLesson(moduleId, level.lessons.findIndex(l => l.id === lesson.id))) {
+        showPaywall(moduleId);
         return;
       }
-      _setSelectedLevelId(level?.id || null);
-      setActiveLessonIndex(globalIndex);
-      setActiveLevelIndex(levelIdx);
-      if (selectedModuleId && level) {
-        navigate(`/pathway/${selectedModuleId}/${level.id}/${lesson.id}`, { replace: true });
-      }
-      _setActiveLesson(lesson);
+      _setSelectedModuleId(moduleId);
+      _setSelectedLevelId(level.id);
+      setActiveLessonPosition({ levelIndex: levelIdx, lessonIndex: lessonIdx });
+      navigate(`/pathway/${moduleId}/${level.id}/${lesson.id}`, { replace: true });
     });
   };
 
   // Find the next lesson in the pathway
   const getNextLesson = useMemo(() => {
-    if (!activeLesson) return null;
+    if (!activeLesson || pathwayContent.status !== 'ready') return null;
+    const contentLevels = pathwayContent.levels;
     let foundCurrent = false;
-    for (let lvlIdx = 0; lvlIdx < pathwayLevels.length; lvlIdx++) {
-      const level = pathwayLevels[lvlIdx];
+    for (let lvlIdx = 0; lvlIdx < contentLevels.length; lvlIdx++) {
+      const level = contentLevels[lvlIdx];
       for (let lessonIdx = 0; lessonIdx < level.lessons.length; lessonIdx++) {
         if (foundCurrent) {
           return {
@@ -436,19 +467,16 @@ export function LearningPathway() {
       }
     }
     return null;
-  }, [activeLesson, pathwayLevels]);
+  }, [activeLesson, pathwayContent]);
 
   const handleNextLesson = (lesson: PathwayLesson) => {
     if (getNextLesson) {
       const nextLevel = pathwayLevels[getNextLesson.levelIndex];
-      const globalIdx = calculateGlobalIndex(getNextLesson.levelIndex, getNextLesson.lessonIndex);
       _setSelectedLevelId(nextLevel?.id || null);
-      setActiveLessonIndex(globalIdx);
-      setActiveLevelIndex(getNextLesson.levelIndex);
       if (selectedModuleId && nextLevel) {
         navigate(`/pathway/${selectedModuleId}/${nextLevel.id}/${lesson.id}`, { replace: true });
       }
-      _setActiveLesson(lesson);
+      setActiveLessonPosition({ levelIndex: getNextLesson.levelIndex, lessonIndex: getNextLesson.lessonIndex });
     }
   };
 
@@ -471,8 +499,17 @@ export function LearningPathway() {
     return false;
   }, [activeLesson, pathwayLevels]);
 
+  if (activeLessonPosition && selectedModule && pathwayContent.status !== 'ready') {
+    return (
+      <LessonLoadState
+        onBack={() => { pendingScrollToLevel.current = true; closeLesson(); }}
+        onRetry={pathwayContent.status === 'error' ? pathwayContent.retry : undefined}
+      />
+    );
+  }
+
   // LessonViewer - Immersive lesson experience
-  if (activeLesson && selectedModule) {
+  if (activeLesson && activeLessonPosition && selectedModule) {
     // Get the level image for background
     const activeLevelForImage = pathwayLevels[activeLevelIndex];
     const lessonBackgroundImage = activeLevelForImage
@@ -484,11 +521,11 @@ export function LearningPathway() {
         <LessonViewer
           lesson={activeLesson}
           onComplete={handleCompleteLesson}
-          onClose={() => { pendingScrollToLevel.current = true; setActiveLesson(null); }}
+          onClose={() => { pendingScrollToLevel.current = true; closeLesson(); }}
           isComplete={isLessonCompleted(activeLesson.id)}
           moduleColor={selectedModule.color}
           moduleId={selectedModule.id}
-          lessonNumber={activeLessonIndex + 1}
+          lessonNumber={calculateGlobalIndex(activeLessonPosition.levelIndex, activeLessonPosition.lessonIndex) + 1}
           totalLessons={totalModuleLessons}
           currentStreak={pathwayProgress.streakDays || 0}
           showSectionTabs={true}
@@ -546,10 +583,8 @@ export function LearningPathway() {
                 <button
                   key={item.module.id}
                   onClick={() => {
-                    setSelectedModuleId(item.module.id);
                     setSelectedComingSoonModuleId(null);
-                    setSelectedLevelId(null);
-                    handleOpenLesson(item.lesson, item.globalIndex, item.levelIndex);
+                    handleOpenLesson(item.module.id, item.levelIndex, item.lessonIndex);
                   }}
                   className="flex-shrink-0 w-52 snap-start text-left rounded-2xl border border-lavender/15 bg-lavender/[0.03] hover:bg-lavender/[0.07] transition-all overflow-hidden group"
                 >
@@ -766,6 +801,12 @@ export function LearningPathway() {
                           </div>
                         </div>
 
+                        {pathwayContent.status === 'error' && (
+                          <div className="mb-4">
+                            <PathwayLoadError onRetry={pathwayContent.retry} />
+                          </div>
+                        )}
+
                         {/* Levels Grid */}
                         <div className="mb-4">
                           <h3 className="text-sm font-semibold text-text-primary mb-3 flex items-center gap-2">
@@ -818,7 +859,7 @@ export function LearningPathway() {
                             animate={{ opacity: 1 }}
                             transition={{ delay: 0.2 }}
                             onClick={() => {
-                              const completedIds = selectedModule.pathway!
+                              const completedIds = pathwayLevels
                                 .flatMap((l) => l.lessons)
                                 .filter((l) => isLessonCompleted(l.id))
                                 .map((l) => l.id);
@@ -915,7 +956,6 @@ export function LearningPathway() {
                               const levelIndex = pathwayLevels.findIndex(l => l.id === selectedLevel.id);
                               const unlocked = isLessonUnlocked(lesson, lessonIndex, selectedLevel, levelIndex);
                               const completed = isLessonCompleted(lesson.id);
-                              const globalIndex = calculateGlobalIndex(levelIndex, lessonIndex);
                               // Paywall: lesson is sequentially unlocked but behind a paywall
                               const paywallLocked = selectedModuleId
                                 ? !canAccessLesson(selectedModuleId, lessonIndex)
@@ -933,7 +973,7 @@ export function LearningPathway() {
                                     lessonNumber={lessonIndex + 1}
                                     isLocked={!unlocked}
                                     isCompleted={completed}
-                                    onClick={() => unlocked && handleOpenLesson(lesson, globalIndex, levelIndex)}
+                                    onClick={() => unlocked && handleOpenLesson(selectedModule.id, levelIndex, lessonIndex)}
                                     hasFlashcards={completed && flashcardCount > 0}
                                     onRevise={completed && flashcardCount > 0 ? () => {
                                       setReviseOverlay({
@@ -999,9 +1039,7 @@ export function LearningPathway() {
                                   (l, i) => !isLessonCompleted(l.id) && isLessonUnlocked(l, i, selectedLevel, levelIndex)
                                 );
                                 if (incompleteIndex !== -1) {
-                                  const lesson = selectedLevel.lessons[incompleteIndex];
-                                  const globalIndex = calculateGlobalIndex(levelIndex, incompleteIndex);
-                                  handleOpenLesson(lesson, globalIndex, levelIndex);
+                                  handleOpenLesson(selectedModule.id, levelIndex, incompleteIndex);
                                 }
                               }}
                               className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-gradient-to-r from-golden to-golden-light text-background font-semibold hover:shadow-[0_0_20px_rgba(245,158,11,0.3)] transition-shadow"

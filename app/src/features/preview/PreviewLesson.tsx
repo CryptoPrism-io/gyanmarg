@@ -5,14 +5,13 @@ import { ArrowRight, Clock, Check, X } from 'lucide-react';
 import { PolymindLogo } from '@/components/brand';
 import { RichMarkdown } from '@/components/molecules';
 import { modules } from '@/data/modules';
+import { usePathway } from '@/hooks/usePathway';
+import { PathwayPageStatus } from '@/components/molecules/PathwayLoadError';
 import { getModuleImage } from '@/lib/moduleImages';
-import type { PathwayLesson } from '@/types';
+import type { PathwayLesson, PathwayLevel } from '@/types';
 
-// Find a lesson by moduleId + lessonId across all pathway levels
-function findLesson(moduleId: string, lessonId: string): { lesson: PathwayLesson; levelTitle: string } | null {
-  const mod = modules.find((m) => m.id === moduleId);
-  if (!mod?.pathway) return null;
-  for (const level of mod.pathway) {
+function findLesson(levels: PathwayLevel[], lessonId: string): { lesson: PathwayLesson; levelTitle: string } | null {
+  for (const level of levels) {
     const lesson = level.lessons.find((l) => l.id === lessonId);
     if (lesson) return { lesson, levelTitle: level.title };
   }
@@ -22,11 +21,16 @@ function findLesson(moduleId: string, lessonId: string): { lesson: PathwayLesson
 export function PreviewLesson() {
   const { moduleId, lessonId } = useParams<{ moduleId: string; lessonId: string }>();
   const navigate = useNavigate();
-  const found = moduleId && lessonId ? findLesson(moduleId, lessonId) : null;
+  const pathway = usePathway(moduleId);
+  const found = pathway.levels && lessonId ? findLesson(pathway.levels, lessonId) : null;
   const [selectedQuiz, setSelectedQuiz] = useState<number | null>(null);
 
   const mod = moduleId ? modules.find((m) => m.id === moduleId) : null;
   const moduleImage = moduleId ? getModuleImage(moduleId) : null;
+
+  if (pathway.status !== 'ready') {
+    return <PathwayPageStatus onRetry={pathway.status === 'error' ? pathway.retry : undefined} />;
+  }
 
   if (!found || !mod) {
     return (

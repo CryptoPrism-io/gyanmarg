@@ -1,108 +1,5 @@
-// All 16 Learning Modules Configuration
-import type { PathwayLevel } from '@/types';
-import { personalDevelopmentPathway } from './pathways/personal-development';
-import { aiMlPathway } from './pathways/ai-ml';
-import { wealthBuildingPathway } from './pathways/wealth-building';
-import { negotiationPathway } from './pathways/negotiation';
-import { bruceLeePathway } from './pathways/bruce-lee';
-import { blockchainPathway } from './pathways/blockchain';
-import { psychologyPathway } from './pathways/psychology';
-import { pythonDataPathway } from './pathways/python-data';
-import { lifeDesignPathway } from './pathways/life-design';
-import { masterSynthesisPathway } from './pathways/master-synthesis';
-
-// New modules
-import { emotionalIntelligencePathway } from './pathways/emotional-intelligence';
-import { brainPathway } from './pathways/brain';
-
-// Wealth & Power modules
-import { salesMasteryPathway } from './pathways/sales-mastery';
-import { personalBrandingPathway } from './pathways/personal-branding';
-import { entrepreneurshipPathway } from './pathways/entrepreneurship';
-import { bodyPathway } from './pathways/body';
-import { spiritualityPathway } from './pathways/spirituality';
-import { shivaPathway } from './pathways/shiva';
-import { templePathway } from './pathways/temple';
-import { polymathPathway } from './pathways/polymath';
-
-// Ancient Wisdom modules
-import { stoicismPathway } from './pathways/stoicism';
-import { easternPhilosophyPathway } from './pathways/eastern-philosophy';
-import { vedicWisdomPathway } from './pathways/vedic-wisdom';
-import { mythologyPathway } from './pathways/mythology';
-
-// New category modules
-import { technicalAnalysisPathway } from './pathways/technical-analysis';
-import { quantumMechanicsPathway } from './pathways/quantum-mechanics';
-import { gameTheoryPathway } from './pathways/game-theory';
-import { ancientEmpiresPathway } from './pathways/ancient-empires';
-import { communicationRhetoricPathway } from './pathways/communication-rhetoric';
-
-// Bharat modules
-import { bhagavadGitaPathway } from './pathways/bhagavad-gita';
-import { ramayanaPathway } from './pathways/ramayana-mahabharata';
-import { upanishadsPathway } from './pathways/upanishads';
-import { shivSutrasPathway } from './pathways/shiv-sutras';
-import { ayurvedaPathway } from './pathways/ayurveda';
-import { yogaPhilosophyPathway } from './pathways/yoga-philosophy';
-import { sanskritMantrasPathway } from './pathways/sanskrit-mantras';
-import { jyotishVastuPathway } from './pathways/jyotish-vastu';
-import { designThinkingPathway } from './pathways/design-thinking';
-import { mathematicsPatternsPathway } from './pathways/mathematics-patterns';
-import { physicsEngineeringPathway } from './pathways/physics-engineering';
-import { startupsInnovationPathway } from './pathways/startups-innovation';
-import { relationshipsSocialPathway } from './pathways/relationships-social';
-
-// Relationships & Society modules
-import { datingAttractionPathway } from './pathways/dating-attraction';
-import { networkingPathway } from './pathways/networking';
-import { parentingPathway } from './pathways/parenting';
-import { socialIntelligencePathway } from './pathways/social-intelligence';
-
-// Level 1 expansion — Finance & Markets
-import financeInvestingPathway from './pathways/finance-investing';
-import optionsTradingPathway from './pathways/options-trading';
-import macroEconomicsPathway from './pathways/macro-economics';
-import cryptoTradingPathway from './pathways/crypto-trading';
-
-// Level 1 expansion — Science & Universe
-import astronomyPathway from './pathways/astronomy';
-import biologyEvolutionPathway from './pathways/biology-evolution';
-import earthSciencesPathway from './pathways/earth-sciences';
-
-// Level 1 expansion — Technology & Code
-import webDevelopmentPathway from './pathways/web-development';
-import cloudDevopsPathway from './pathways/cloud-devops';
-import cybersecurityPathway from './pathways/cybersecurity';
-
-// Level 1 expansion — Creative Arts
-import writingStorytellingPathway from './pathways/writing-storytelling';
-import musicSoundPathway from './pathways/music-sound';
-import creativeWritingPathway from './pathways/creative-writing';
-import contentCreationPathway from './pathways/content-creation';
-import worldBuildingPathway from './pathways/world-building';
-
-// Level 1 expansion — Strategy & Systems
-import strategicThinkingPathway from './pathways/strategic-thinking';
-import systemsComplexityPathway from './pathways/systems-complexity';
-import mentalModelsPathway from './pathways/mental-models';
-import firstPrinciplesPathway from './pathways/first-principles';
-import decisionMakingPathway from './pathways/decision-making';
-import riskManagementPathway from './pathways/risk-management';
-
-// Level 1 expansion — History & Culture
-import historyCivilizationsPathway from './pathways/history-civilizations';
-import westernPhilosophyPathway from './pathways/western-philosophy';
-import geopoliticsPathway from './pathways/geopolitics';
-import modernHistoryPathway from './pathways/modern-history';
-import culturalAnthropologyPathway from './pathways/cultural-anthropology';
-
-// Level 1 expansion — Practical Mastery
-import metaLearningPathway from './pathways/meta-learning';
-import leadershipPathway from './pathways/leadership';
-import problemSolvingPathway from './pathways/problem-solving';
-import productivitySystemsPathway from './pathways/productivity-systems';
-
+// Module metadata only. Lesson content loads per module through pathway-loader.ts;
+// counts, titles and XP come from pathway-index.generated.ts.
 export interface ModuleConfig {
   id: string;
   number: number;
@@ -116,7 +13,6 @@ export interface ModuleConfig {
   features: string[];
   route: string;
   isAvailable: boolean;
-  pathway?: PathwayLevel[];
 }
 
 export const modules: ModuleConfig[] = [
@@ -133,7 +29,6 @@ export const modules: ModuleConfig[] = [
     features: ['Habit Tracker', 'Deep Work Timer', 'Future Self Letters', 'Values Card Sort', 'F*ck Budget', '40% Rule Challenge'],
     route: '/modules/personal-development',
     isAvailable: true,
-    pathway: personalDevelopmentPathway,
   },
   {
     id: 'ai-ml',
@@ -148,7 +43,6 @@ export const modules: ModuleConfig[] = [
     features: ['Neural Network Playground', 'Train the AI Games', 'Future Scenario Explorer', 'Evolution Timeline'],
     route: '/modules/ai-ml',
     isAvailable: true,
-    pathway: aiMlPathway,
   },
   {
     id: 'wealth-building',
@@ -163,7 +57,6 @@ export const modules: ModuleConfig[] = [
     features: ['Compound Calculator', 'Risk Quiz', 'Asset vs Liability Tracker', 'Tax Planning', 'Acquisition Checklist'],
     route: '/modules/wealth-building',
     isAvailable: true,
-    pathway: wealthBuildingPathway,
   },
   {
     id: 'negotiation',
@@ -178,7 +71,6 @@ export const modules: ModuleConfig[] = [
     features: ['Negotiation Simulator', 'Body Language Decoder', 'Speech Builder', 'Networking Tracker'],
     route: '/modules/negotiation',
     isAvailable: true,
-    pathway: negotiationPathway,
   },
   {
     id: 'bruce-lee',
@@ -193,7 +85,6 @@ export const modules: ModuleConfig[] = [
     features: ['Daily Quote', 'Be Water Challenges', 'Workout Builder', 'Philosophy Journal', 'Flow Timer'],
     route: '/modules/bruce-lee',
     isAvailable: true,
-    pathway: bruceLeePathway,
   },
   {
     id: 'blockchain',
@@ -208,7 +99,6 @@ export const modules: ModuleConfig[] = [
     features: ['Blockchain Visualizer', 'Mine a Block Sim', 'Smart Contract Builder', 'Crypto Tracker'],
     route: '/modules/blockchain',
     isAvailable: true,
-    pathway: blockchainPathway,
   },
   {
     id: 'psychology',
@@ -223,7 +113,6 @@ export const modules: ModuleConfig[] = [
     features: ['Bias Detector Game', 'Bet Calculator', 'Status Game Analyzer', 'Decision Journal'],
     route: '/modules/psychology',
     isAvailable: true,
-    pathway: psychologyPathway,
   },
   {
     id: 'python-data',
@@ -238,7 +127,6 @@ export const modules: ModuleConfig[] = [
     features: ['Code Playground', 'Data Viz Gallery', 'Algorithm Animations', 'Project Generator', 'Code Review'],
     route: '/modules/python-data',
     isAvailable: true,
-    pathway: pythonDataPathway,
   },
   {
     id: 'life-design',
@@ -253,7 +141,6 @@ export const modules: ModuleConfig[] = [
     features: ['Purpose Assessment', 'Brand Builder', 'StoryBrand Generator', 'Business Canvas', '365 Challenge'],
     route: '/modules/life-design',
     isAvailable: true,
-    pathway: lifeDesignPathway,
   },
   {
     id: 'master-synthesis',
@@ -268,7 +155,6 @@ export const modules: ModuleConfig[] = [
     features: ['Concept Map', 'Six Degrees Challenge', 'Personal Wiki', 'Teaching Simulator', 'Annual Review'],
     route: '/modules/master-synthesis',
     isAvailable: true,
-    pathway: masterSynthesisPathway,
   },
   {
     id: 'brain-neuroscience',
@@ -283,7 +169,6 @@ export const modules: ModuleConfig[] = [
     features: ['Brain Tracker', 'Energy Dashboard', 'Sleep Analyzer', 'Focus Protocol', 'Performance Journal'],
     route: '/modules/brain-neuroscience',
     isAvailable: true,
-    pathway: brainPathway,
   },
   {
     id: 'body-longevity',
@@ -298,7 +183,6 @@ export const modules: ModuleConfig[] = [
     features: ['Longevity Tracker', 'Workout Builder', 'Nutrition Log', 'Sleep Analyzer', 'Biomarker Dashboard'],
     route: '/modules/body-longevity',
     isAvailable: true,
-    pathway: bodyPathway,
   },
   {
     id: 'spirituality-sadhana',
@@ -313,7 +197,6 @@ export const modules: ModuleConfig[] = [
     features: ['Stoic Journal', 'Meditation Timer', 'Breath Guide', 'Cold Exposure Tracker', 'Morning Ritual'],
     route: '/modules/spirituality-sadhana',
     isAvailable: true,
-    pathway: spiritualityPathway,
   },
   {
     id: 'shiva-shakti',
@@ -328,7 +211,6 @@ export const modules: ModuleConfig[] = [
     features: ['Tattva Explorer', 'Philosophy Map', 'Practice Guide', 'Concept Cards', 'Integration Journal'],
     route: '/modules/shiva-shakti',
     isAvailable: true,
-    pathway: shivaPathway,
   },
   {
     id: 'temple-science',
@@ -343,7 +225,6 @@ export const modules: ModuleConfig[] = [
     features: ['Temple Explorer', 'Vastu Calculator', 'Geometry Visualizer', 'Virtual Tours', 'Architecture Quiz'],
     route: '/modules/temple-science',
     isAvailable: true,
-    pathway: templePathway,
   },
   {
     id: 'polymath-mastery',
@@ -358,7 +239,6 @@ export const modules: ModuleConfig[] = [
     features: ['EQ Assessment', 'Conversation Simulator', 'Leadership Journal', 'Mental Model Library', 'Skill Tree'],
     route: '/modules/polymath-mastery',
     isAvailable: true,
-    pathway: polymathPathway,
   },
   // ============================================
   // COMING SOON MODULES (17-33)
@@ -376,7 +256,6 @@ export const modules: ModuleConfig[] = [
     features: ['Portfolio Simulator', 'Chart Analysis', 'Options Calculator', 'Market Scanner'],
     route: '/modules/finance-investing',
     isAvailable: true,
-    pathway: financeInvestingPathway,
   },
   {
     id: 'astronomy',
@@ -391,7 +270,6 @@ export const modules: ModuleConfig[] = [
     features: ['Star Map', 'Cosmic Timeline', 'Planet Explorer', 'Telescope Guide'],
     route: '/modules/astronomy',
     isAvailable: true,
-    pathway: astronomyPathway,
   },
   {
     id: 'physics-engineering',
@@ -406,7 +284,6 @@ export const modules: ModuleConfig[] = [
     features: ['Physics Simulator', 'Problem Solver', 'Concept Visualizer', 'Lab Experiments'],
     route: '/modules/physics-engineering',
     isAvailable: false,
-    pathway: physicsEngineeringPathway,
   },
   {
     id: 'writing-storytelling',
@@ -421,7 +298,6 @@ export const modules: ModuleConfig[] = [
     features: ['Writing Prompts', 'Story Builder', 'Grammar Checker', 'Publishing Guide'],
     route: '/modules/writing-storytelling',
     isAvailable: true,
-    pathway: writingStorytellingPathway,
   },
   {
     id: 'music-sound',
@@ -436,7 +312,6 @@ export const modules: ModuleConfig[] = [
     features: ['Piano Trainer', 'Ear Training', 'Beat Maker', 'Mixing Console'],
     route: '/modules/music-sound',
     isAvailable: true,
-    pathway: musicSoundPathway,
   },
   {
     id: 'strategic-thinking',
@@ -451,7 +326,6 @@ export const modules: ModuleConfig[] = [
     features: ['Strategy Simulator', 'Game Theory Puzzles', 'Scenario Planner', 'Competition Map'],
     route: '/modules/strategic-thinking',
     isAvailable: true,
-    pathway: strategicThinkingPathway,
   },
   {
     id: 'systems-complexity',
@@ -466,7 +340,6 @@ export const modules: ModuleConfig[] = [
     features: ['System Mapper', 'Network Visualizer', 'Simulation Lab', 'Causal Diagrams'],
     route: '/modules/systems-complexity',
     isAvailable: true,
-    pathway: systemsComplexityPathway,
   },
   {
     id: 'history-civilizations',
@@ -481,7 +354,6 @@ export const modules: ModuleConfig[] = [
     features: ['Timeline Explorer', 'Civilization Builder', 'Historical Maps', 'Era Comparison'],
     route: '/modules/history-civilizations',
     isAvailable: true,
-    pathway: historyCivilizationsPathway,
   },
   {
     id: 'western-philosophy',
@@ -496,7 +368,6 @@ export const modules: ModuleConfig[] = [
     features: ['Philosopher Profiles', 'Argument Analyzer', 'Thought Experiments', 'Philosophy Quiz'],
     route: '/modules/western-philosophy',
     isAvailable: true,
-    pathway: westernPhilosophyPathway,
   },
   {
     id: 'design-thinking',
@@ -511,7 +382,6 @@ export const modules: ModuleConfig[] = [
     features: ['Design Sprint Kit', 'Persona Builder', 'Prototype Lab', 'Usability Tester'],
     route: '/modules/design-thinking',
     isAvailable: true,
-    pathway: designThinkingPathway,
   },
   {
     id: 'cybersecurity',
@@ -526,7 +396,6 @@ export const modules: ModuleConfig[] = [
     features: ['Security Audit', 'Threat Simulator', 'Password Manager', 'Privacy Checker'],
     route: '/modules/cybersecurity',
     isAvailable: true,
-    pathway: cybersecurityPathway,
   },
   {
     id: 'startups-innovation',
@@ -541,7 +410,6 @@ export const modules: ModuleConfig[] = [
     features: ['Startup Canvas', 'Pitch Builder', 'Metric Dashboard', 'Investor Prep'],
     route: '/modules/startups-innovation',
     isAvailable: false,
-    pathway: startupsInnovationPathway,
   },
   {
     id: 'relationships-social',
@@ -556,7 +424,6 @@ export const modules: ModuleConfig[] = [
     features: ['Attachment Quiz', 'Conversation Guide', 'Relationship Tracker', 'Social Skills Lab'],
     route: '/modules/relationships-social',
     isAvailable: false,
-    pathway: relationshipsSocialPathway,
   },
   {
     id: 'geopolitics',
@@ -571,7 +438,6 @@ export const modules: ModuleConfig[] = [
     features: ['World Map Analysis', 'Power Index', 'Trade Flow Visualizer', 'Conflict Tracker'],
     route: '/modules/geopolitics',
     isAvailable: true,
-    pathway: geopoliticsPathway,
   },
   {
     id: 'communication-rhetoric',
@@ -586,7 +452,6 @@ export const modules: ModuleConfig[] = [
     features: ['Speech Builder', 'Debate Simulator', 'Rhetoric Analyzer', 'Presentation Coach'],
     route: '/modules/communication-rhetoric',
     isAvailable: true,
-    pathway: communicationRhetoricPathway,
   },
   {
     id: 'ayurveda',
@@ -601,7 +466,6 @@ export const modules: ModuleConfig[] = [
     features: ['Dosha Quiz', 'Herb Database', 'Diet Planner', 'Routine Builder'],
     route: '/modules/ayurveda',
     isAvailable: true,
-    pathway: ayurvedaPathway,
   },
   {
     id: 'mathematics-patterns',
@@ -616,7 +480,6 @@ export const modules: ModuleConfig[] = [
     features: ['Pattern Explorer', 'Geometry Visualizer', 'Math Puzzles', 'Fractal Generator'],
     route: '/modules/mathematics-patterns',
     isAvailable: false,
-    pathway: mathematicsPatternsPathway,
   },
   // ============================================
   // NEW COMING SOON MODULES (34-70)
@@ -635,7 +498,6 @@ export const modules: ModuleConfig[] = [
     features: ['EQ Assessment', 'Emotion Journal', 'Empathy Exercises', 'Trigger Tracker'],
     route: '/modules/emotional-intelligence',
     isAvailable: true,
-    pathway: emotionalIntelligencePathway,
   },
   // Technology & Code
   {
@@ -651,7 +513,6 @@ export const modules: ModuleConfig[] = [
     features: ['Code Playground', 'Project Builder', 'Layout Challenges', 'Deploy Guide'],
     route: '/modules/web-development',
     isAvailable: true,
-    pathway: webDevelopmentPathway,
   },
   {
     id: 'cloud-devops',
@@ -666,7 +527,6 @@ export const modules: ModuleConfig[] = [
     features: ['Cloud Visualizer', 'Container Playground', 'Pipeline Builder', 'SQL Practice'],
     route: '/modules/cloud-devops',
     isAvailable: true,
-    pathway: cloudDevopsPathway,
   },
   // Wealth & Power
   {
@@ -682,7 +542,6 @@ export const modules: ModuleConfig[] = [
     features: ['Sales Simulator', 'Objection Library', 'Pipeline Tracker', 'Role Play Scenarios'],
     route: '/modules/sales-mastery',
     isAvailable: true,
-    pathway: salesMasteryPathway,
   },
   {
     id: 'personal-branding',
@@ -697,7 +556,6 @@ export const modules: ModuleConfig[] = [
     features: ['Brand Canvas', 'Content Calendar', 'Bio Builder', 'Audience Analyzer'],
     route: '/modules/personal-branding',
     isAvailable: true,
-    pathway: personalBrandingPathway,
   },
   {
     id: 'entrepreneurship-101',
@@ -712,7 +570,6 @@ export const modules: ModuleConfig[] = [
     features: ['Idea Validator', 'Business Canvas', 'Interview Guide', 'Launch Checklist'],
     route: '/modules/entrepreneurship-101',
     isAvailable: true,
-    pathway: entrepreneurshipPathway,
   },
   // Finance & Markets
   {
@@ -728,7 +585,6 @@ export const modules: ModuleConfig[] = [
     features: ['Chart Trainer', 'Pattern Recognition', 'Indicator Lab', 'Backtesting'],
     route: '/modules/technical-analysis',
     isAvailable: true,
-    pathway: technicalAnalysisPathway,
   },
   {
     id: 'options-trading',
@@ -743,7 +599,6 @@ export const modules: ModuleConfig[] = [
     features: ['Options Calculator', 'Strategy Builder', 'P&L Visualizer', 'Greeks Dashboard'],
     route: '/modules/options-trading',
     isAvailable: true,
-    pathway: optionsTradingPathway,
   },
   {
     id: 'macro-economics',
@@ -758,7 +613,6 @@ export const modules: ModuleConfig[] = [
     features: ['Economic Calendar', 'Indicator Dashboard', 'Cycle Analyzer', 'Policy Tracker'],
     route: '/modules/macro-economics',
     isAvailable: true,
-    pathway: macroEconomicsPathway,
   },
   {
     id: 'crypto-trading',
@@ -773,7 +627,6 @@ export const modules: ModuleConfig[] = [
     features: ['On-Chain Dashboard', 'DeFi Tracker', 'Portfolio Manager', 'Cycle Indicators'],
     route: '/modules/crypto-trading',
     isAvailable: true,
-    pathway: cryptoTradingPathway,
   },
   // Spirit & Body
   {
@@ -789,7 +642,6 @@ export const modules: ModuleConfig[] = [
     features: ['Sutra Study', 'Practice Guide', 'Philosophy Map', 'Daily Reflection'],
     route: '/modules/yoga-philosophy',
     isAvailable: true,
-    pathway: yogaPhilosophyPathway,
   },
   // Synthesis & Mastery
   {
@@ -805,7 +657,6 @@ export const modules: ModuleConfig[] = [
     features: ['Model Library', 'Decision Journal', 'Application Exercises', 'Model Combos'],
     route: '/modules/mental-models',
     isAvailable: true,
-    pathway: mentalModelsPathway,
   },
   {
     id: 'first-principles',
@@ -820,7 +671,6 @@ export const modules: ModuleConfig[] = [
     features: ['Assumption Mapper', 'Problem Decomposer', 'Truth Finder', 'Innovation Lab'],
     route: '/modules/first-principles',
     isAvailable: true,
-    pathway: firstPrinciplesPathway,
   },
   {
     id: 'meta-learning',
@@ -835,7 +685,6 @@ export const modules: ModuleConfig[] = [
     features: ['Learning Planner', 'Skill Tracker', 'Memory Palace Builder', 'Progress Dashboard'],
     route: '/modules/meta-learning',
     isAvailable: true,
-    pathway: metaLearningPathway,
   },
   // Science & Universe
   {
@@ -851,7 +700,6 @@ export const modules: ModuleConfig[] = [
     features: ['Evolution Simulator', 'Gene Explorer', 'Species Tree', 'Mutation Lab'],
     route: '/modules/biology-evolution',
     isAvailable: true,
-    pathway: biologyEvolutionPathway,
   },
   {
     id: 'quantum-mechanics',
@@ -866,7 +714,6 @@ export const modules: ModuleConfig[] = [
     features: ['Quantum Visualizer', 'Thought Experiments', 'Probability Simulator', 'Quantum Quiz'],
     route: '/modules/quantum-mechanics',
     isAvailable: true,
-    pathway: quantumMechanicsPathway,
   },
   {
     id: 'earth-sciences',
@@ -881,7 +728,6 @@ export const modules: ModuleConfig[] = [
     features: ['Earth Explorer', 'Climate Simulator', 'Geological Timeline', 'Ecosystem Map'],
     route: '/modules/earth-sciences',
     isAvailable: true,
-    pathway: earthSciencesPathway,
   },
   // Creative Arts
   {
@@ -897,7 +743,6 @@ export const modules: ModuleConfig[] = [
     features: ['Writing Prompts', 'Character Builder', 'Plot Mapper', 'Daily Word Count'],
     route: '/modules/creative-writing',
     isAvailable: true,
-    pathway: creativeWritingPathway,
   },
   {
     id: 'content-creation',
@@ -912,7 +757,6 @@ export const modules: ModuleConfig[] = [
     features: ['Content Calendar', 'Headline Analyzer', 'Engagement Tracker', 'Platform Guide'],
     route: '/modules/content-creation',
     isAvailable: true,
-    pathway: contentCreationPathway,
   },
   {
     id: 'world-building',
@@ -927,7 +771,6 @@ export const modules: ModuleConfig[] = [
     features: ['World Canvas', 'Culture Generator', 'Map Maker', 'Lore Database'],
     route: '/modules/world-building',
     isAvailable: true,
-    pathway: worldBuildingPathway,
   },
   // Strategy & Systems
   {
@@ -943,7 +786,6 @@ export const modules: ModuleConfig[] = [
     features: ['Game Simulator', 'Strategy Puzzles', 'Payoff Calculator', 'Scenario Builder'],
     route: '/modules/game-theory',
     isAvailable: true,
-    pathway: gameTheoryPathway,
   },
   {
     id: 'decision-making',
@@ -958,7 +800,6 @@ export const modules: ModuleConfig[] = [
     features: ['Decision Journal', 'Bias Checker', 'Probability Trainer', 'Outcome Tracker'],
     route: '/modules/decision-making',
     isAvailable: true,
-    pathway: decisionMakingPathway,
   },
   {
     id: 'risk-management',
@@ -973,7 +814,6 @@ export const modules: ModuleConfig[] = [
     features: ['Risk Calculator', 'Scenario Planner', 'Hedge Builder', 'Stress Tester'],
     route: '/modules/risk-management',
     isAvailable: true,
-    pathway: riskManagementPathway,
   },
   // History & Culture
   {
@@ -989,7 +829,6 @@ export const modules: ModuleConfig[] = [
     features: ['Empire Timeline', 'Leader Profiles', 'Battle Analyzer', 'Legacy Tracker'],
     route: '/modules/ancient-empires',
     isAvailable: true,
-    pathway: ancientEmpiresPathway,
   },
   {
     id: 'modern-history',
@@ -1004,7 +843,6 @@ export const modules: ModuleConfig[] = [
     features: ['Event Timeline', 'Cause & Effect Map', 'Document Library', 'Era Comparison'],
     route: '/modules/modern-history',
     isAvailable: true,
-    pathway: modernHistoryPathway,
   },
   {
     id: 'cultural-anthropology',
@@ -1019,7 +857,6 @@ export const modules: ModuleConfig[] = [
     features: ['Culture Explorer', 'Ritual Database', 'Social Map', 'Field Notes'],
     route: '/modules/cultural-anthropology',
     isAvailable: true,
-    pathway: culturalAnthropologyPathway,
   },
   // Practical Mastery
   {
@@ -1035,7 +872,6 @@ export const modules: ModuleConfig[] = [
     features: ['Leadership Assessment', 'Team Dashboard', 'Feedback Tracker', 'Vision Builder'],
     route: '/modules/leadership',
     isAvailable: true,
-    pathway: leadershipPathway,
   },
   {
     id: 'problem-solving',
@@ -1050,7 +886,6 @@ export const modules: ModuleConfig[] = [
     features: ['Problem Mapper', '5 Whys Tool', 'Solution Tree', 'Troubleshooting Guide'],
     route: '/modules/problem-solving',
     isAvailable: true,
-    pathway: problemSolvingPathway,
   },
   {
     id: 'productivity-systems',
@@ -1065,7 +900,6 @@ export const modules: ModuleConfig[] = [
     features: ['System Builder', 'Time Tracker', 'Energy Dashboard', 'Weekly Review'],
     route: '/modules/productivity-systems',
     isAvailable: true,
-    pathway: productivitySystemsPathway,
   },
   // Relationships & Society
   {
@@ -1081,7 +915,6 @@ export const modules: ModuleConfig[] = [
     features: ['Conversation Guide', 'Confidence Tracker', 'Date Planner', 'Reflection Journal'],
     route: '/modules/dating-attraction',
     isAvailable: true,
-    pathway: datingAttractionPathway,
   },
   {
     id: 'networking',
@@ -1096,7 +929,6 @@ export const modules: ModuleConfig[] = [
     features: ['Contact Manager', 'Relationship Tracker', 'Event Planner', 'Follow-Up Reminders'],
     route: '/modules/networking',
     isAvailable: true,
-    pathway: networkingPathway,
   },
   {
     id: 'parenting',
@@ -1111,7 +943,6 @@ export const modules: ModuleConfig[] = [
     features: ['Age Guide', 'Behavior Tracker', 'Milestone Checker', 'Family Calendar'],
     route: '/modules/parenting',
     isAvailable: true,
-    pathway: parentingPathway,
   },
   {
     id: 'social-intelligence',
@@ -1126,7 +957,6 @@ export const modules: ModuleConfig[] = [
     features: ['Cue Decoder', 'Charisma Exercises', 'Social Scenarios', 'Body Language Guide'],
     route: '/modules/social-intelligence',
     isAvailable: true,
-    pathway: socialIntelligencePathway,
   },
   // Ancient Wisdom
   {
@@ -1142,7 +972,6 @@ export const modules: ModuleConfig[] = [
     features: ['Daily Stoic', 'Meditation Journal', 'Virtue Tracker', 'Philosopher Profiles'],
     route: '/modules/stoicism',
     isAvailable: true,
-    pathway: stoicismPathway,
   },
   {
     id: 'eastern-philosophy',
@@ -1157,7 +986,6 @@ export const modules: ModuleConfig[] = [
     features: ['Philosophy Explorer', 'Meditation Guide', 'Koan Practice', 'Wisdom Library'],
     route: '/modules/eastern-philosophy',
     isAvailable: true,
-    pathway: easternPhilosophyPathway,
   },
   {
     id: 'vedic-wisdom',
@@ -1172,7 +1000,6 @@ export const modules: ModuleConfig[] = [
     features: ['Text Study', 'Concept Explorer', 'Practice Guide', 'Shloka Library'],
     route: '/modules/vedic-wisdom',
     isAvailable: true,
-    pathway: vedicWisdomPathway,
   },
   {
     id: 'mythology',
@@ -1187,7 +1014,6 @@ export const modules: ModuleConfig[] = [
     features: ['Myth Explorer', 'Archetype Quiz', 'Story Analyzer', 'Pantheon Guide'],
     route: '/modules/mythology',
     isAvailable: true,
-    pathway: mythologyPathway,
   },
   // ============================================
   // BHARAT CATEGORY - NEW MODULES (71-76)
@@ -1205,7 +1031,6 @@ export const modules: ModuleConfig[] = [
     features: ['Guna Assessment', 'Karma Yoga Tracker', 'Meditation Timer', 'Shloka Library'],
     route: '/modules/bhagavad-gita',
     isAvailable: true,
-    pathway: bhagavadGitaPathway,
   },
   {
     id: 'ramayana-mahabharata',
@@ -1220,7 +1045,6 @@ export const modules: ModuleConfig[] = [
     features: ['Character Profiles', 'Strategy Analyzer', 'Dharma Dilemmas', 'Leadership Journal'],
     route: '/modules/ramayana-mahabharata',
     isAvailable: true,
-    pathway: ramayanaPathway,
   },
   {
     id: 'upanishads',
@@ -1235,7 +1059,6 @@ export const modules: ModuleConfig[] = [
     features: ['Inquiry Practice', 'Consciousness Map', 'Meditation Guide', 'Kosha Explorer'],
     route: '/modules/upanishads',
     isAvailable: true,
-    pathway: upanishadsPathway,
   },
   {
     id: 'shiv-sutras',
@@ -1250,7 +1073,6 @@ export const modules: ModuleConfig[] = [
     features: ['112 Meditations', 'Chakra Explorer', 'Practice Timer', 'Sutra Study'],
     route: '/modules/shiv-sutras',
     isAvailable: true,
-    pathway: shivSutrasPathway,
   },
   {
     id: 'sanskrit-mantras',
@@ -1265,7 +1087,6 @@ export const modules: ModuleConfig[] = [
     features: ['Mantra Library', 'Chanting Guide', 'Script Trainer', 'Phonetics Lab'],
     route: '/modules/sanskrit-mantras',
     isAvailable: true,
-    pathway: sanskritMantrasPathway,
   },
   {
     id: 'jyotish-vastu',
@@ -1280,7 +1101,6 @@ export const modules: ModuleConfig[] = [
     features: ['Timing Calculator', 'Space Optimizer', 'Yantra Gallery', 'Cycle Tracker'],
     route: '/modules/jyotish-vastu',
     isAvailable: true,
-    pathway: jyotishVastuPathway,
   },
 ];
 

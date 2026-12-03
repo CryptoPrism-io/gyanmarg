@@ -3,6 +3,8 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowLeft, ZoomIn, ZoomOut, Maximize2 } from 'lucide-react';
 import { modules } from '@/data/modules';
+import { usePathway } from '@/hooks/usePathway';
+import { PathwayPageStatus } from '@/components/molecules/PathwayLoadError';
 import { useProgressStore } from '@/store/progressStore';
 
 /**
@@ -59,8 +61,8 @@ export default function MindMapExplorer() {
 
   // Find module and lesson
   const module = modules.find(m => m.id === moduleId);
-  const pathway = module?.pathway;
-  const lesson = pathway?.flatMap(level => level.lessons).find(l => l.id === lessonId);
+  const pathway = usePathway(moduleId);
+  const lesson = pathway.levels?.flatMap(level => level.lessons).find(l => l.id === lessonId);
 
   // Initialize mind map from lesson content
   useEffect(() => {
@@ -211,6 +213,10 @@ export default function MindMapExplorer() {
   const exploredCount = nodes.filter(n => n.explored).length;
   const totalNodes = nodes.length;
   const allExplored = exploredCount === totalNodes;
+
+  if (pathway.status !== 'ready') {
+    return <PathwayPageStatus onRetry={pathway.status === 'error' ? pathway.retry : undefined} />;
+  }
 
   if (!lesson || !module) {
     return (

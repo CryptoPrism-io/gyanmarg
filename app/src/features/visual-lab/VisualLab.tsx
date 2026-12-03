@@ -5,6 +5,7 @@ import { useSearchParams } from 'react-router-dom';
 import { useProgressStore } from '@/store/progressStore';
 import { vizLevelMap } from '@/data/vizLevelMap';
 import { getModuleById } from '@/data/modules';
+import { pathwayIndex } from '@/data/pathway-index.generated';
 import { staggerItem } from '@/lib/animations';
 import {
   HabitLoopDiagram,
@@ -1585,9 +1586,8 @@ export function VisualLab() {
     const mapping = vizLevelMap[vizId];
     if (!mapping) return null;
     const mod = getModuleById(mapping.moduleId);
-    if (!mod?.pathway) return null;
-    const level = mod.pathway.find(l => l.id === mapping.levelId);
-    if (!level) return null;
+    const level = mod && pathwayIndex[mod.id]?.find(l => l.id === mapping.levelId);
+    if (!mod || !level) return null;
     const completedCount = level.lessons.filter(l =>
       userProgress.lessonsCompleted.includes(l.id)
     ).length;

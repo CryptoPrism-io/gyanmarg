@@ -1,17 +1,11 @@
 /**
  * Module Completion → Flashcard Unlock Map
  *
- * ZERO-WEIGHT: Uses pre-generated lesson-manifest.ts (54 KB)
- * instead of importing modules.ts (which pulls in 26 MB of pathway data).
- * This allows Dashboard to load without any pathway files in memory.
+ * Built from the content-free pathway index, so Dashboard loads without any lesson text.
  */
 
 import type { SpacedRepetitionCard } from '@/types';
-import { lessonManifest, moduleToPathwayKey } from './lesson-manifest';
-
-// ============================================
-// BUILD MODULE DATA FROM MANIFEST (NOT modules.ts)
-// ============================================
+import { pathwayIndex } from './pathway-index.generated';
 
 interface ModuleLessonData {
   moduleId: string;
@@ -22,10 +16,9 @@ interface ModuleLessonData {
 const moduleData: ModuleLessonData[] = [];
 const lessonToModule: Record<string, string> = {};
 
-// Build from the lightweight manifest — no pathway imports needed
-for (const [moduleId, pathwayKey] of Object.entries(moduleToPathwayKey)) {
-  const lessonIds = lessonManifest[pathwayKey];
-  if (!lessonIds || lessonIds.length === 0) continue;
+for (const [moduleId, levels] of Object.entries(pathwayIndex)) {
+  const lessonIds = levels.flatMap(level => level.lessons.map(lesson => lesson.id));
+  if (lessonIds.length === 0) continue;
 
   for (const id of lessonIds) {
     lessonToModule[id] = moduleId;

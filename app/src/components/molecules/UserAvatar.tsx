@@ -2,7 +2,7 @@
 import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { LogOut, Cloud, CloudOff, RefreshCw, User, ChevronDown } from 'lucide-react';
-import { useAuth } from '@/hooks';
+import { useAuth } from '@/hooks/useAuth';
 
 interface UserAvatarProps {
   /** Size of the avatar */

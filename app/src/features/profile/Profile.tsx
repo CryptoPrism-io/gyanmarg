@@ -39,6 +39,7 @@ import { BADGES } from '@/data/badges';
 import { modulesMeta, type ModuleMeta } from '@/data/modules-meta';
 import { moduleCategories, getCategoryForModule } from '@/data/categories';
 import { modules } from '@/data/modules';
+import { pathwayIndex } from '@/data/pathway-index.generated';
 import { APP_VERSION } from '@/lib/version';
 
 // Storage keys for all stores
@@ -298,7 +299,7 @@ export function Profile() {
     const completedModuleIds = new Set<string>();
     userProgress.lessonsCompleted.forEach((lessonId) => {
       for (const mod of modules) {
-        if (mod.pathway?.some(level => level.lessons.some(l => l.id === lessonId))) {
+        if (pathwayIndex[mod.id]?.some(level => level.lessons.some(l => l.id === lessonId))) {
           completedModuleIds.add(mod.id);
         }
       }
@@ -318,12 +319,12 @@ export function Profile() {
       .map((cat) => {
         const catModules = cat.moduleIds
           .map((id) => modules.find((m) => m.id === id))
-          .filter((m): m is typeof modules[number] => !!m && m.isAvailable && !!m.pathway);
+          .filter((m): m is typeof modules[number] => !!m && m.isAvailable && !!pathwayIndex[m.id]);
 
         let totalLessons = 0;
         let completedLessons = 0;
         catModules.forEach((mod) => {
-          mod.pathway?.forEach((level) => {
+          pathwayIndex[mod.id]?.forEach((level) => {
             totalLessons += level.lessons.length;
             completedLessons += level.lessons.filter((l) => isLessonCompleted(l.id)).length;
           });
@@ -360,8 +361,9 @@ export function Profile() {
   // --- Computed: Find continue lesson ---
   const continueInfo = useMemo(() => {
     for (const mod of modules) {
-      if (!mod.isAvailable || !mod.pathway) continue;
-      for (const level of mod.pathway) {
+      const levels = pathwayIndex[mod.id];
+      if (!mod.isAvailable || !levels) continue;
+      for (const level of levels) {
         for (const lesson of level.lessons) {
           if (!isLessonCompleted(lesson.id)) {
             return { module: mod, level, lesson };

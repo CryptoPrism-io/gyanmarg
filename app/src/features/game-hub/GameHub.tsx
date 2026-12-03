@@ -4,6 +4,9 @@ import { Gamepad2, Trophy, Flame, Star, Lock, Lightbulb } from 'lucide-react';
 import { useProgressStore } from '@/store/progressStore';
 import { useGameStore } from '@/store/gameStore';
 import { modules } from '@/data/modules';
+import { pathwayIndex } from '@/data/pathway-index.generated';
+import { usePathway } from '@/hooks/usePathway';
+import { PathwayLoadError } from '@/components/molecules';
 import { useLevelGameData, useModuleGameData } from '@/hooks/useGameData';
 import { GAME_INFO } from '@/types/game';
 import type { PathwayLesson, PathwayLevel } from '@/types';
@@ -119,67 +122,102 @@ function ModuleApplyItRow({ moduleId, moduleTitle, allLessons, onPlayGame }: {
 // TODO: Set to false for production
 const DEV_UNLOCK_ALL = false;
 
+function ModuleGames({ moduleId, moduleTitle, completedLessons, onPlayGame }: {
+  moduleId: string;
+  moduleTitle: string;
+  completedLessons: string[];
+  onPlayGame: (levelId: string, levelTitle: string, gameType: GameType, content: GameContent) => void;
+}) {
+  const pathway = usePathway(moduleId);
+
+  const { levels, allCompletedLessons } = useMemo(() => {
+    const levels: { level: PathwayLevel; lessons: PathwayLesson[]; isComplete: boolean }[] = [];
+    const allCompletedLessons: PathwayLesson[] = [];
+
+    for (const level of pathway.levels ?? []) {
+      if (DEV_UNLOCK_ALL) {
+        levels.push({ level, lessons: level.lessons, isComplete: true });
+        allCompletedLessons.push(...level.lessons);
+        continue;
+      }
+      const completedInLevel = level.lessons.filter((l) => completedLessons.includes(l.id));
+      if (completedInLevel.length > 0) {
+        levels.push({
+          level,
+          lessons: level.lessons,
+          isComplete: completedInLevel.length === level.lessons.length,
+        });
+        allCompletedLessons.push(...completedInLevel);
+      }
+    }
+
+    return { levels, allCompletedLessons };
+  }, [pathway.levels, completedLessons]);
+
+  if (pathway.status === 'loading') {
+    return <div className="h-16 rounded-xl border border-white/[0.06] bg-elevated/60 animate-pulse" aria-busy="true" />;
+  }
+
+  if (pathway.status === 'error') {
+    return <PathwayLoadError onRetry={pathway.retry} />;
+  }
+
+  return (
+    <div className="space-y-2">
+      <ModuleApplyItRow
+        moduleId={moduleId}
+        moduleTitle={moduleTitle}
+        allLessons={allCompletedLessons}
+        onPlayGame={onPlayGame}
+      />
+      {levels.map(({ level, lessons, isComplete }) => (
+        <LevelGameRow
+          key={level.id}
+          level={level}
+          lessons={lessons}
+          isComplete={isComplete}
+          onPlayGame={onPlayGame}
+        />
+      ))}
+    </div>
+  );
+}
+
 export function GameHub() {
   const completedLessons = useProgressStore((s) => s.userProgress.lessonsCompleted);
   const { totalGamesPlayed, totalGameXP } = useGameStore();
   const [selectedGame, setSelectedGame] = useState<SelectedGame | null>(null);
 
+  // Which modules have a game to show, and how many lessons count, comes from the index.
+  // Each ModuleGames then loads its own lesson text.
   const moduleGroups = useMemo(() => {
-    const groups: {
-      moduleId: string;
-      moduleTitle: string;
-      moduleColor: string;
-      moduleIcon: string;
-      levels: { level: PathwayLevel; lessons: PathwayLesson[]; isComplete: boolean }[];
-      allCompletedLessons: PathwayLesson[];
-    }[] = [];
+    const groups: { moduleId: string; moduleTitle: string; moduleIcon: string; completedLessonCount: number }[] = [];
 
     for (const mod of modules) {
-      if (!mod.pathway || !mod.isAvailable) continue;
+      const levels = pathwayIndex[mod.id];
+      if (!levels || !mod.isAvailable) continue;
 
-      const levels: typeof groups[number]['levels'] = [];
-      const allCompletedLessons: PathwayLesson[] = [];
-
-      for (const level of mod.pathway) {
-        if (DEV_UNLOCK_ALL) {
-          // Dev mode: show all levels as complete, use all lessons
-          levels.push({
-            level,
-            lessons: level.lessons,
-            isComplete: true,
-          });
-          allCompletedLessons.push(...level.lessons);
-        } else {
-          const completedInLevel = level.lessons.filter((l) => completedLessons.includes(l.id));
-          const isLevelComplete = completedInLevel.length === level.lessons.length;
-
-          if (completedInLevel.length > 0) {
-            levels.push({
-              level,
-              lessons: level.lessons,
-              isComplete: isLevelComplete,
-            });
-            allCompletedLessons.push(...completedInLevel);
-          }
+      let startedLevels = 0;
+      let completedLessonCount = 0;
+      for (const level of levels) {
+        const completedInLevel = DEV_UNLOCK_ALL
+          ? level.lessons.length
+          : level.lessons.filter((l) => completedLessons.includes(l.id)).length;
+        if (completedInLevel > 0) {
+          startedLevels++;
+          completedLessonCount += completedInLevel;
         }
       }
 
-      if (levels.length > 0) {
-        groups.push({
-          moduleId: mod.id,
-          moduleTitle: mod.title,
-          moduleColor: mod.color,
-          moduleIcon: mod.icon,
-          levels,
-          allCompletedLessons,
-        });
+      if (startedLevels > 0) {
+        groups.push({ moduleId: mod.id, moduleTitle: mod.title, moduleIcon: mod.icon, completedLessonCount });
       }
     }
 
     return groups;
   }, [completedLessons]);
 
-  const totalCompletedLessons = moduleGroups.reduce((sum, g) => sum + g.allCompletedLessons.length, 0);
+  const totalCompletedLessons = moduleGroups.reduce((sum, g) => sum + g.completedLessonCount, 0);
 
   const handlePlayGame = useCallback((levelId: string, levelTitle: string, gameType: GameType, content: GameContent) => {
     setSelectedGame({ levelId, levelTitle, gameType, content });
@@ -255,26 +293,12 @@ export function GameHub() {
                   <h2 className="text-sm font-display font-bold text-text-primary">{group.moduleTitle}</h2>
                 </div>
 
-                <div className="space-y-2">
-                  {/* Module-level Apply It game */}
-                  <ModuleApplyItRow
-                    moduleId={group.moduleId}
-                    moduleTitle={group.moduleTitle}
-                    allLessons={group.allCompletedLessons}
-                    onPlayGame={handlePlayGame}
-                  />
-
-                  {/* Level games */}
-                  {group.levels.map(({ level, lessons, isComplete }) => (
-                    <LevelGameRow
-                      key={level.id}
-                      level={level}
-                      lessons={lessons}
-                      isComplete={isComplete}
-                      onPlayGame={handlePlayGame}
-                    />
-                  ))}
-                </div>
+                <ModuleGames
+                  moduleId={group.moduleId}
+                  moduleTitle={group.moduleTitle}
+                  completedLessons={completedLessons}
+                  onPlayGame={handlePlayGame}
+                />
               </motion.div>
             ))}
           </div>

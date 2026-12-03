@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { springNav } from '@/lib/animations';
 import { Icon, type IconName } from '@/components/atoms/Icon';
 import { useProgressStore } from '@/store/progressStore';
-import { useAuth } from '@/hooks';
+import { useAuth } from '@/hooks/useAuth';
 import { UserAvatar, GoogleSignInButton } from '@/components/molecules';
 import { SearchModal } from '@/components/organisms/SearchModal';
 import { PolymindLogo } from '@/components/brand/PolymindLogo';

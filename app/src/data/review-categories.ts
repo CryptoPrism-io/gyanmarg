@@ -1,12 +1,14 @@
 /**
- * Review Categories — Built from lightweight manifests
- *
- * ZERO-WEIGHT: Uses modules-meta.ts (11 KB) + lesson-manifest.ts (54 KB)
- * Total: 65 KB. Does NOT import modules.ts (26 MB pathway chain).
+ * Review categories, one per available module that has lessons.
+ * Built from modules-meta.ts and the content-free pathway index, so no lesson text loads.
  */
 
 import { modulesMeta } from './modules-meta';
-import { lessonManifest, moduleToPathwayKey } from './lesson-manifest';
+import { pathwayIndex } from './pathway-index.generated';
+
+function lessonIdsOf(moduleId: string): string[] {
+  return (pathwayIndex[moduleId] ?? []).flatMap(level => level.lessons.map(lesson => lesson.id));
+}
 
 export interface ReviewCategory {
   id: string;
@@ -43,16 +45,10 @@ const colorToReviewColor: Record<string, string> = {
   slate: 'lavender', zinc: 'lavender', fuchsia: 'coral', stone: 'golden',
 };
 
-// Build categories from lightweight metadata — NO pathway data needed
 export const reviewCategories: ReviewCategory[] = modulesMeta
-  .filter(mod => {
-    // Check if module has lessons in the manifest (equivalent to checking isAvailable + has pathway)
-    const pathwayKey = moduleToPathwayKey[mod.id];
-    return mod.isAvailable && pathwayKey && lessonManifest[pathwayKey]?.length > 0;
-  })
+  .filter(mod => mod.isAvailable && lessonIdsOf(mod.id).length > 0)
   .map(mod => {
-    const pathwayKey = moduleToPathwayKey[mod.id];
-    const lessonIds = lessonManifest[pathwayKey] || [];
+    const lessonIds = lessonIdsOf(mod.id);
 
     const matchSet = new Set<string>();
     matchSet.add(mod.id);

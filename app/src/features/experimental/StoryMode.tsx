@@ -3,6 +3,8 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { motion, useScroll, useTransform, AnimatePresence } from 'framer-motion';
 import { ArrowLeft, Volume2, VolumeX } from 'lucide-react';
 import { modules } from '@/data/modules';
+import { usePathway } from '@/hooks/usePathway';
+import { PathwayPageStatus } from '@/components/molecules/PathwayLoadError';
 import { useProgressStore } from '@/store/progressStore';
 
 /**
@@ -33,8 +35,8 @@ export default function StoryMode() {
 
   // Find module and lesson
   const module = modules.find(m => m.id === moduleId);
-  const pathway = module?.pathway;
-  const lesson = pathway?.flatMap(level => level.lessons).find(l => l.id === lessonId);
+  const pathway = usePathway(moduleId);
+  const lesson = pathway.levels?.flatMap(level => level.lessons).find(l => l.id === lessonId);
 
   // Scroll progress for gradient transitions
   const { scrollYProgress } = useScroll({ container: containerRef });
@@ -68,6 +70,10 @@ export default function StoryMode() {
     setSelectedAnswer(index);
     setShowExplanation(true);
   };
+
+  if (pathway.status !== 'ready') {
+    return <PathwayPageStatus onRetry={pathway.status === 'error' ? pathway.retry : undefined} />;
+  }
 
   if (!lesson || !module) {
     return (
