@@ -1985,48 +1985,9 @@ export const levelImages: Record<string, string> = {
   'prod-level10': levelProd10,
 };
 
-// Light mode module images — loaded via glob
-const lightModuleImports = import.meta.glob<{ default: string }>(
-  '../assets/ai-images/modules-light/*.webp',
-  { eager: true }
-);
-
-// filename-derived key → light image URL
-const lightByFilename: Record<string, string> = {};
-for (const [path, mod] of Object.entries(lightModuleImports)) {
-  const key = path.split('/').pop()!.replace(/^module-/, '').replace(/\.webp$/, '');
-  lightByFilename[key] = mod.default;
-}
-
-// Module IDs whose filenames don't match the module ID directly
-const lightAliases: Record<string, string> = {
-  'ai-ml':         'ai-machine-learning',
-  'negotiation':   'negotiation-influence',
-  'bruce-lee':     'bruce-lee-philosophy',
-  'blockchain':    'blockchain-web3',
-  'psychology':    'psychology-decisions',
-  'python-data':   'python-data-science',
-};
-
-const lightModuleImages: Record<string, string> = {};
-for (const [moduleId] of Object.entries(moduleImages)) {
-  const key = lightAliases[moduleId] ?? moduleId;
-  if (lightByFilename[key]) lightModuleImages[moduleId] = lightByFilename[key];
-}
-
 // Helper to get module image with fallback
 export function getModuleImage(moduleId: string): string {
   return moduleImages[moduleId] || modulePersonalDevelopment;
-}
-
-// Returns light-mode image if available, else falls back to dark image
-export function getLightModuleImage(moduleId: string): string {
-  return lightModuleImages[moduleId] || getModuleImage(moduleId);
-}
-
-// Returns correct image for current theme
-export function getModuleImageByTheme(moduleId: string, theme: string): string {
-  return theme === 'light' ? getLightModuleImage(moduleId) : getModuleImage(moduleId);
 }
 
 // Helper to get level image with module fallback
