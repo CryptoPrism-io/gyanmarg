@@ -154,6 +154,9 @@ try {
   const wild = m.toPrefsData({ reader: { wpm: 5000, reviewSeconds: 0.5 } }).reader;
   const junk = m.toPrefsData({ reader: { wpm: 'fast', reviewSeconds: 'later' } }).reader;
   assert(wild.wpm === 600 && wild.reviewSeconds === 2 && junk.wpm === 350 && junk.reviewSeconds === 'auto', `speed and review time are clamped, junk falls back (${wild.wpm}, ${wild.reviewSeconds}, ${junk.wpm}, ${junk.reviewSeconds})`);
+  assert(m.EMPTY_PREFS.libraryView === 'auto' && m.toPrefsData(legacyUser).libraryView === 'auto' && m.toPrefsData({ reader: {} }).libraryView === 'auto', 'prefs stored before the Library view existed read as auto');
+  assert(m.toPrefsData({ libraryView: 'stack' }).libraryView === 'stack' && m.toPrefsData({ libraryView: 'shelf' }).libraryView === 'auto' && m.toPrefsData({ libraryView: 3 }).libraryView === 'auto', 'a stored Library view is kept, an unknown one reads as auto');
+  assert(m.mergePrefs({ ...m.EMPTY_PREFS, libraryView: 'grid' }, { ...m.EMPTY_PREFS, libraryView: 'stack' }).libraryView === 'grid', "a sync keeps this device's Library view");
 
   const migrated = m.toProgressData(legacyProgress);
   const cloudDoc = { uid: 'u1', user: legacyUser, progress: legacyProgress, habits: { habits: [], completions: [] }, spacedRepetition: JSON.parse(spacedBlob).state };
