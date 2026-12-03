@@ -2,6 +2,7 @@ import { useEffect, useMemo } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ChevronLeft } from 'lucide-react';
 import { useTheme } from '@/app/theme';
+import { DrawnFrom } from '@/components/BookTitles';
 import { loadPathway } from '@/data/pathway-loader';
 import { modulesMeta } from '@/data/modules-meta';
 import { completedIn, isReadable, lessonIdsOf, lessonPath, levelName, levelsOf, moduleById, resumePlace } from '@/lib/catalog';
@@ -65,6 +66,8 @@ export function Module() {
           </Link>
         )}
       </header>
+
+      <DrawnFrom moduleId={moduleId} />
 
       <section aria-labelledby="contents" className="pt-7">
         <h2 id="contents" className="text-[15px] font-medium italic text-ink-2">Contents</h2>

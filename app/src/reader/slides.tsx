@@ -1,5 +1,6 @@
 import { Bookmark } from 'lucide-react';
 import { useTheme } from '@/app/theme';
+import { DrawsOn } from '@/components/BookTitles';
 import { levelPlate } from '@/lib/levelPlates';
 import { useProgress } from '@/state/progress';
 import { Markdown, parseInline } from './Markdown';
@@ -67,6 +68,7 @@ function Cover({ card, meta, look }: { card: Card; meta: string; look: CoverLook
         <LevelPlate card={card} className="w-full" />
         <div className="flex flex-1 flex-col justify-center pb-6">
           <h1 className="text-[1.75rem] font-medium leading-[1.18] tracking-[-0.01em] text-ink md:text-[2.25rem]">{card.title}</h1>
+          <DrawsOn moduleId={card.moduleId} lessonId={card.lessonId} className="mt-2 text-[15px]" />
           <p className={`mt-4 ${body}`}>{card.content}</p>
         </div>
       </div>
@@ -76,6 +78,7 @@ function Cover({ card, meta, look }: { card: Card; meta: string; look: CoverLook
     return (
       <div className="pt-2">
         <h1 className="mb-4 mt-2 text-center text-[1.4rem] font-medium leading-[1.2] text-ink md:text-[1.6rem]">{card.title}</h1>
+        <DrawsOn moduleId={card.moduleId} lessonId={card.lessonId} className="-mt-2 mb-4 text-center text-[15px]" />
         <p className={`drop-cap hyphens-auto text-justify ${body}`}>{card.content}</p>
       </div>
     );
@@ -85,6 +88,7 @@ function Cover({ card, meta, look }: { card: Card; meta: string; look: CoverLook
       <div className="flex flex-1 flex-col justify-end pb-4 lg:justify-center">
         <p className="mb-3 italic text-ink-2">{meta}</p>
         <h1 className="mb-4 text-[1.9rem] font-medium leading-[1.08] tracking-[-0.015em] text-ink md:text-[2.4rem]">{card.title}</h1>
+        <DrawsOn moduleId={card.moduleId} lessonId={card.lessonId} className="-mt-2 mb-4 text-[15px]" />
         <p className={`drop-cap ${body}`}>{card.content}</p>
       </div>
     );
@@ -94,6 +98,7 @@ function Cover({ card, meta, look }: { card: Card; meta: string; look: CoverLook
       <LevelPlate card={card} className="mb-6 w-full max-w-md" />
       <p className="mb-2 italic text-ink-2">{meta}</p>
       <h1 className="text-[2rem] font-medium leading-[1.1] tracking-[-0.015em] text-ink md:text-[2.6rem]">{card.title}</h1>
+      <DrawsOn moduleId={card.moduleId} lessonId={card.lessonId} className="mt-3 text-[15px]" />
       <p className={`drop-cap mt-5 ${body}`}>{card.content}</p>
     </div>
   );

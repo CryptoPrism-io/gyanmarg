@@ -150,6 +150,7 @@ Quiz checks are optional (Settings, off by default). They live apart from lesson
 | Script | Purpose |
 |--------|---------|
 | `gen-pathway-index.mts` | Writes the titles index and the full index; `--check` for staleness |
+| `gen-lesson-books.mts` | Writes `data/lesson-books.generated.ts`: which of its module's books each lesson names (titles, aliases and authors from `scripts/book-authors.json`; one-word or plain-phrase titles count only in *italics* or quotes) and prints coverage; `--check` for staleness. Read through `lib/lessonBooks.ts` |
 | `gen-loader-facts.mts` | Writes `data/loader-facts.generated.json` (300 facts, numbers, quotes); `--check` for staleness. Needs Node 22.6+ (type stripping), so run it locally and commit the JSON: CI runs Node 20 and never runs it |
 | `gen-precache.mjs` | Run by `npm run build`: `dist/precache.json` and the stamped `dist/sw.js` |
 | `check-entry-chunk.mjs` | Fails if the entry chunk imports anything but vendor chunks |
