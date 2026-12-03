@@ -4,7 +4,7 @@ import { Toggle } from '@/components/atoms/Toggle';
 import { THEME_LABEL } from '@/app/theme';
 import { READER_LIMITS, READER_MODES, THEME_CHOICES, clamp, type ReaderPrefs } from '@/state/migrate';
 import { usePrefs } from '@/state/prefs';
-import { READER_MODE_INFO } from './layouts';
+import { READER_MODE_INFO } from '@/state/modes';
 
 const NOTICE_MS = 1400;
 const REVIEW_FROM_AUTO = 5;

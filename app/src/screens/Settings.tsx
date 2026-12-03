@@ -2,7 +2,7 @@ import { useRef, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { Download, LogOut, RefreshCw, Upload } from 'lucide-react';
 import { Toggle } from '@/components/atoms/Toggle';
-import { READER_MODE_INFO } from '@/reader/layouts';
+import { READER_MODE_INFO } from '@/state/modes';
 import { KEYS } from '@/state/keys';
 import { THEME_LABEL } from '@/app/theme';
 import { READER_LIMITS, READER_MODES, THEME_CHOICES, toPrefsData, toProgressData, type ReaderPrefs } from '@/state/migrate';
