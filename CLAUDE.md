@@ -54,7 +54,7 @@ React 19, TypeScript (strict), Vite 7.2, TailwindCSS 3.4, Zustand 4.5, Framer Mo
 
 - `src/app/` — `App.tsx` (routes and redirects), `Shell.tsx` (the one layout: header with quiet XP and streak, search, settings; the reader gets the full viewport), `SearchDialog.tsx`
 - `src/screens/` — `Library`, `Module`, `Reader`, `Settings`, `PrivacyPolicy`, `TermsOfService`, `NotFound`
-- `src/reader/` — `useCardStack.ts` (lesson to `Card[]`, only through `splitIntoCards` in `lib/lessonCards.ts`), `ReelStack.tsx` (the reels layout and end card), `slides.tsx`, `Markdown.tsx`, `Viz.tsx`, `layouts.ts` (one layout per `ReaderMode`; modes not built yet render as reels)
+- `src/reader/` — `useCardStack.ts` (lesson to `Card[]`, only through `splitIntoCards` in `lib/lessonCards.ts`), `layouts.ts` (one layout per `ReaderMode`; every mode but reels is a lazy chunk), the eight layouts (`ReelStack`, `PageStack`, `Article`, `Feed`, `Stories`, `Focus`, `Listen`, `SpeedRead`), `EndCard.tsx` (shared end card and auto-next countdown), `slides.tsx`, `QuizCard.tsx`, `lessonSource.ts` (cards for a lesson other than the open one), `plainText.ts` (cards as sentences for Listen and Speed read), `Markdown.tsx`, `Viz.tsx`. Every layout takes the same props (`ReaderLayoutProps`) and ends in the end card's next stop
 - `src/lib/catalog.ts` — lookups over the lesson index: shelves, lesson places, next stop, resume point
 
 ### Routing (src/app/App.tsx)
@@ -128,6 +128,8 @@ interface PathwayLevel {
 
 **ID conventions**: Level IDs `{prefix}-level{n}`, Lesson IDs `{prefix}-{nnn}`. Typically 8 lessons/level. Lessons have no quizzes; `node scripts/strip-quizzes.mts` removes any that generated content brings back.
 
+Quiz checks are optional (Settings, off by default). They live apart from lesson content in `data/quizzes/{module-id}.json`, rebuilt by `scripts/extract-quizzes.mts`, and load lazily through `lib/quizzes.ts` only when the reader turns them on. Options are shuffled with the lesson id as seed, because the source data favours the longest option and never the last.
+
 ### Image System (`lib/moduleImages.ts`)
 
 - Module images: `assets/ai-images/modules/module-{id}.webp`
@@ -151,7 +153,7 @@ interface PathwayLevel {
 |--------|---------|
 | `check-cards.mts` | Proves splitting lessons into cards loses no text |
 | `check-migration.mts` | Proves stored progress from older versions survives |
-| `smoke-routes.cjs` | Every screen, redirect and a full lesson read at desktop and phone width, against `vite preview` |
+| `smoke-routes.cjs` | Every screen, redirect, a full lesson read in each of the 8 reading modes and quiz checks on and off, at desktop and phone width, against `vite preview` (`--modes` runs only the modes) |
 | `bench-routes.cjs` | Cold-load timing per route on a throttled phone |
 | `generate-ai-images.py` | Generate module/level images via Gemini API |
 | `compress-images.py` | Batch compress images |
