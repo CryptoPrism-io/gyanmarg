@@ -47,8 +47,19 @@ export interface ProgressData {
   bookmarks: LessonBookmark[];
 }
 
-export const READER_MODES = ['reels', 'pages', 'article', 'feed', 'stories', 'focus', 'listen', 'speed'] as const;
+export const READER_MODES = ['reels', 'pages', 'article', 'feed', 'stories', 'focus', 'listen', 'speed', 'twice'] as const;
 export type ReaderMode = (typeof READER_MODES)[number];
+
+/** Seconds a card stays up after its fast pass, or 'auto' to scale with its length. */
+export type ReviewSeconds = 'auto' | number;
+
+export const READER_LIMITS = {
+  fontScale: { min: 0.85, max: 1.4, step: 0.05 },
+  wpm: { min: 150, max: 600, step: 25 },
+  reviewSeconds: { min: 2, max: 12 },
+} as const;
+
+export const clamp = (v: number, { min, max }: { min: number; max: number }) => Math.min(max, Math.max(min, v));
 
 export interface ReaderPrefs {
   mode: ReaderMode;
@@ -60,6 +71,9 @@ export interface ReaderPrefs {
   /** At the end of a module, continue into a related one instead of stopping. */
   endless: boolean;
   fontScale: number;
+  /** Words a minute for Speed read and the fast pass of Read twice. */
+  wpm: number;
+  reviewSeconds: ReviewSeconds;
 }
 
 export interface PrefsData {
@@ -77,6 +91,8 @@ export const DEFAULT_READER: ReaderPrefs = {
   autoNext: true,
   endless: true,
   fontScale: 1.05,
+  wpm: 350,
+  reviewSeconds: 'auto',
 };
 
 export const EMPTY_PROGRESS: ProgressData = {
@@ -186,7 +202,9 @@ export function toProgressData(raw: unknown): ProgressData {
 export function toPrefsData(raw: unknown): PrefsData {
   const s = bag(raw);
   const reader = bag(s.reader);
-  const fontScale = typeof reader.fontScale === 'number' ? Math.min(1.4, Math.max(0.85, reader.fontScale)) : DEFAULT_READER.fontScale;
+  const fontScale = typeof reader.fontScale === 'number' ? clamp(reader.fontScale, READER_LIMITS.fontScale) : DEFAULT_READER.fontScale;
+  const wpm = num(reader.wpm) ? Math.round(clamp(num(reader.wpm), READER_LIMITS.wpm)) : DEFAULT_READER.wpm;
+  const reviewSeconds = num(reader.reviewSeconds) ? Math.round(clamp(num(reader.reviewSeconds), READER_LIMITS.reviewSeconds)) : DEFAULT_READER.reviewSeconds;
   return {
     name: str(s.name) ?? str(bag(s.profile).name),
     favoriteModules: [...new Set(strings(s.favoriteModules))],
@@ -199,6 +217,8 @@ export function toPrefsData(raw: unknown): PrefsData {
       autoNext: bool(reader.autoNext, DEFAULT_READER.autoNext),
       endless: bool(reader.endless, DEFAULT_READER.endless),
       fontScale,
+      wpm,
+      reviewSeconds,
     },
   };
 }

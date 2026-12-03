@@ -1,7 +1,11 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Pause, Play, SkipBack } from 'lucide-react';
+import { READER_LIMITS } from '@/state/migrate';
+import { usePrefs } from '@/state/prefs';
 import { EndCard } from './EndCard';
-import { proseOf } from './plainText';
+import { RsvpWord } from './RsvpWord';
+import { sentencesOf, wordMs, wordsIn } from './rsvp';
+import { useHeld, useReportCard } from './session';
 import { Slide } from './slides';
 import type { Card, ReaderLayoutProps } from './types';
 import { useReaderKeys } from './useReaderKeys';
@@ -14,46 +18,35 @@ interface Word {
 }
 
 function toWords(cards: Card[]): Word[] {
-  return cards.flatMap((card, c) => {
-    const { title, paragraphs } = proseOf(card);
-    const sentences = [...(title && card.type !== 'overview' ? [title] : []), ...paragraphs.flat()];
-    return sentences.flatMap((s) => s.split(/\s+/).filter(Boolean).map((text, k) => ({ text, card: c, startsSentence: k === 0 })));
-  });
-}
-
-/** The optimal recognition point: the letter the eye should land on, a little left of centre. */
-function pivotOf(word: string): number {
-  const lead = word.match(/^[^\p{L}\p{N}]*/u)?.[0].length ?? 0;
-  const letters = word.length - lead;
-  const at = letters <= 1 ? 0 : letters <= 5 ? 1 : letters <= 9 ? 2 : letters <= 13 ? 3 : 4;
-  return Math.min(word.length - 1, lead + at);
-}
-
-/** Longer stops at the ends of sentences and clauses give the reader a breath. */
-function pauseFactor(word: string): number {
-  if (/[.!?]["”’)]*$/.test(word)) return 2.2;
-  if (/[,;:—–]["”’)]*$/.test(word)) return 1.5;
-  return word.length > 9 ? 1.2 : 1;
+  return cards.flatMap((card, c) =>
+    sentencesOf(card, true).flatMap((s) => wordsIn(s).map((text, k) => ({ text, card: c, startsSentence: k === 0 }))),
+  );
 }
 
 /** Speed read: one word at a time in a fixed spot, its recognition point lit, at a pace the reader sets. */
-export default function SpeedRead({ lesson, cards, onComplete, next }: ReaderLayoutProps) {
+export default function SpeedRead({ lesson, cards, onComplete, next, start }: ReaderLayoutProps) {
   const words = useMemo(() => toWords(cards), [cards]);
   const extras = useMemo(() => cards.filter((c) => c.type === 'quiz' || c.type === 'visualization'), [cards]);
-  const [index, setIndex] = useState(0);
+  const [index, setIndex] = useState(() => {
+    const first = words.findIndex((w) => w.card >= start);
+    return first === -1 ? words.length : first;
+  });
   const [playing, setPlaying] = useState(false);
-  const [wpm, setWpm] = useState(300);
+  const wpm = usePrefs((s) => s.reader.wpm);
+  const setReader = usePrefs((s) => s.setReader);
+  const held = useHeld();
   const finished = index >= words.length;
+  useReportCard(words[index]?.card ?? cards.length);
 
   useEffect(() => {
     if (finished) onComplete();
   }, [finished, onComplete]);
 
   useEffect(() => {
-    if (!playing || finished) return;
-    const timer = setTimeout(() => setIndex((i) => i + 1), (60000 / wpm) * pauseFactor(words[index].text));
+    if (!playing || held || finished) return;
+    const timer = setTimeout(() => setIndex((i) => i + 1), wordMs(words[index].text, wpm));
     return () => clearTimeout(timer);
-  }, [playing, index, wpm, words, finished]);
+  }, [playing, held, index, wpm, words, finished]);
 
   const toggle = () => {
     if (finished) {
@@ -76,7 +69,6 @@ export default function SpeedRead({ lesson, cards, onComplete, next }: ReaderLay
   useReaderKeys({ ' ': toggle, ArrowLeft: backASentence });
 
   const word = words[Math.min(index, words.length - 1)]?.text ?? '';
-  const pivot = pivotOf(word);
   const heading = words[index] ? cards[words[index].card].title || cards[words[index].card].kicker || lesson.title : '';
   const started = index > 0 || playing;
 
@@ -86,24 +78,8 @@ export default function SpeedRead({ lesson, cards, onComplete, next }: ReaderLay
         {!finished ? (
           <div className="flex flex-1 flex-col">
             <p className="truncate text-sm text-[var(--color-accent)]">{started ? heading : `${lesson.title} · ${words.length} words`}</p>
-            <div className="flex flex-1 flex-col items-center justify-center py-10">
-              <div aria-hidden className="h-3 w-px bg-[var(--color-accent-dim)]" />
-              <div
-                className="grid w-full grid-cols-[1fr_auto_1fr] py-3 font-serif text-[calc(2.25rem*var(--reader-scale))] leading-none text-text-primary md:text-[calc(3rem*var(--reader-scale))]"
-                aria-live="off"
-                data-testid="rsvp-word"
-              >
-                {started ? (
-                  <>
-                    <span className="whitespace-pre text-right">{word.slice(0, pivot)}</span>
-                    <span className="text-[var(--color-accent-bright)]">{word.charAt(pivot)}</span>
-                    <span className="whitespace-pre">{word.slice(pivot + 1)}</span>
-                  </>
-                ) : (
-                  <span className="col-span-3 text-center text-[var(--color-text-muted)]">Ready</span>
-                )}
-              </div>
-              <div aria-hidden className="h-3 w-px bg-[var(--color-accent-dim)]" />
+            <div className="flex flex-1 flex-col justify-center py-10">
+              <RsvpWord word={word} idle={started ? undefined : 'Ready'} />
             </div>
             <div className="h-[2px] bg-white/[0.06]" aria-hidden>
               <div className="h-full origin-left bg-[var(--color-accent)]" style={{ transform: `scaleX(${index / Math.max(1, words.length)})` }} />
@@ -124,7 +100,7 @@ export default function SpeedRead({ lesson, cards, onComplete, next }: ReaderLay
               <span className="flex justify-between">
                 Speed <span className="tabular-nums text-text-primary">{wpm} words a minute</span>
               </span>
-              <input type="range" min={150} max={600} step={25} value={wpm} onChange={(e) => setWpm(Number(e.target.value))} className="mt-1 h-11 w-full accent-[var(--color-accent)]" />
+              <input type="range" min={READER_LIMITS.wpm.min} max={READER_LIMITS.wpm.max} step={READER_LIMITS.wpm.step} value={wpm} onChange={(e) => setReader({ wpm: Number(e.target.value) })} className="mt-1 h-11 w-full accent-[var(--color-accent)]" />
             </label>
           </div>
         ) : (

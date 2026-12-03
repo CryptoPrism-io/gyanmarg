@@ -1,9 +1,10 @@
 import { useRef, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { Download, LogOut, RefreshCw, Upload } from 'lucide-react';
-import { READER_MODE_LABELS } from '@/reader/layouts';
+import { Toggle } from '@/components/atoms/Toggle';
+import { READER_MODE_INFO } from '@/reader/layouts';
 import { KEYS } from '@/state/keys';
-import { READER_MODES, toPrefsData, toProgressData, type ReaderPrefs } from '@/state/migrate';
+import { READER_LIMITS, READER_MODES, toPrefsData, toProgressData, type ReaderPrefs } from '@/state/migrate';
 import { usePrefs } from '@/state/prefs';
 import { useProgress } from '@/state/progress';
 import { isSyncConfigured, loadSync, useSession } from '@/sync/session';
@@ -36,30 +37,6 @@ function Section({ title, children, description }: { title: string; description?
   );
 }
 
-function Toggle({ label, hint, checked, onChange, disabled }: { label: string; hint?: string; checked: boolean; onChange: (v: boolean) => void; disabled?: boolean }) {
-  return (
-    <label className={`flex min-h-[56px] items-center justify-between gap-4 py-2 ${disabled ? 'opacity-50' : 'cursor-pointer'}`}>
-      <span>
-        <span className="block text-[15px] text-text-primary">{label}</span>
-        {hint && <span className="block text-sm text-[var(--color-text-muted)]">{hint}</span>}
-      </span>
-      <button
-        type="button"
-        role="switch"
-        aria-checked={checked}
-        aria-label={label}
-        disabled={disabled}
-        onClick={() => onChange(!checked)}
-        className="grid h-11 w-14 shrink-0 place-items-center"
-      >
-        <span className={`relative h-6 w-11 rounded-full transition-colors motion-reduce:transition-none ${checked ? 'bg-[var(--color-accent)]' : 'bg-white/[0.15]'}`}>
-          <span className={`absolute top-0.5 h-5 w-5 rounded-full bg-[#1a1612] transition-[left] motion-reduce:transition-none ${checked ? 'left-[22px]' : 'left-0.5'}`} />
-        </span>
-      </button>
-    </label>
-  );
-}
-
 const button = 'inline-flex min-h-11 items-center gap-2 rounded-lg border border-white/15 px-4 text-sm text-text-primary transition-colors hover:border-white/30 disabled:opacity-50';
 const primary = 'inline-flex min-h-11 items-center gap-2 rounded-lg bg-[var(--color-accent)] px-4 text-sm font-medium text-[#1a1612] transition-colors hover:bg-[var(--color-accent-bright)] disabled:opacity-50';
 
@@ -76,8 +53,8 @@ function Reading() {
           <label key={mode} className="flex min-h-[56px] cursor-pointer items-center gap-3 py-2">
             <input type="radio" name="mode" value={mode} checked={reader.mode === mode} onChange={() => setReader({ mode })} className="h-5 w-5 accent-[var(--color-accent)]" />
             <span>
-              <span className="block text-[15px] text-text-primary">{READER_MODE_LABELS[mode].name}</span>
-              <span className="block text-sm text-[var(--color-text-muted)]">{READER_MODE_LABELS[mode].hint}</span>
+              <span className="block text-[15px] text-text-primary">{READER_MODE_INFO[mode].name}</span>
+              <span className="block text-sm text-[var(--color-text-muted)]">{READER_MODE_INFO[mode].hint}</span>
             </span>
           </label>
         ))}
@@ -99,9 +76,9 @@ function Reading() {
         <input
           id="font-scale"
           type="range"
-          min={0.85}
-          max={1.4}
-          step={0.05}
+          min={READER_LIMITS.fontScale.min}
+          max={READER_LIMITS.fontScale.max}
+          step={READER_LIMITS.fontScale.step}
           value={reader.fontScale}
           onChange={(e) => setReader({ fontScale: Number(e.target.value) })}
           className="mt-3 h-11 w-full accent-[var(--color-accent)]"
@@ -109,6 +86,44 @@ function Reading() {
         <p className="mt-2 font-serif leading-[1.7] text-[var(--color-text-secondary)]" style={{ fontSize: `calc(1.0625rem * ${reader.fontScale})` }}>
           The quick reader keeps going, one card at a time.
         </p>
+      </div>
+
+      <div className="mt-6">
+        <label htmlFor="wpm" className="flex items-baseline justify-between text-[15px] text-text-primary">
+          Speed for Speed read and Read twice <span className="tabular-nums text-sm text-[var(--color-text-muted)]">{reader.wpm} words a minute</span>
+        </label>
+        <input
+          id="wpm"
+          type="range"
+          min={READER_LIMITS.wpm.min}
+          max={READER_LIMITS.wpm.max}
+          step={READER_LIMITS.wpm.step}
+          value={reader.wpm}
+          onChange={(e) => setReader({ wpm: Number(e.target.value) })}
+          className="mt-3 h-11 w-full accent-[var(--color-accent)]"
+        />
+      </div>
+
+      <div className="mt-6">
+        <label htmlFor="review-seconds" className="flex items-baseline justify-between text-[15px] text-text-primary">
+          Review time in Read twice
+          <span className="tabular-nums text-sm text-[var(--color-text-muted)]">{reader.reviewSeconds === 'auto' ? 'By card length' : `${reader.reviewSeconds} seconds`}</span>
+        </label>
+        <p className="text-sm text-[var(--color-text-muted)]">How long a card stays up after its fast pass. The far left scales with the card: 3 to 10 seconds.</p>
+        <input
+          id="review-seconds"
+          type="range"
+          min={READER_LIMITS.reviewSeconds.min - 1}
+          max={READER_LIMITS.reviewSeconds.max}
+          step={1}
+          value={reader.reviewSeconds === 'auto' ? READER_LIMITS.reviewSeconds.min - 1 : reader.reviewSeconds}
+          aria-valuetext={reader.reviewSeconds === 'auto' ? 'By card length' : `${reader.reviewSeconds} seconds`}
+          onChange={(e) => {
+            const value = Number(e.target.value);
+            setReader({ reviewSeconds: value < READER_LIMITS.reviewSeconds.min ? 'auto' : value });
+          }}
+          className="mt-3 h-11 w-full accent-[var(--color-accent)]"
+        />
       </div>
     </Section>
   );

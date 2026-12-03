@@ -123,7 +123,7 @@ function Statement({ card, label, rule, flow }: { card: Card; label: string; rul
  * One card of a lesson. `meta` is the line above the title on the opening card.
  * `flow` drops the full-screen centring, for layouts that run cards one after another down a page.
  */
-export function Slide({ card, meta, flow = false }: { card: Card; meta: string; flow?: boolean }) {
+export function Slide({ card, meta, flow = false, onAnswer }: { card: Card; meta: string; flow?: boolean; onAnswer?: () => void }) {
   const content = (() => {
     switch (card.type) {
       case 'overview': return <Cover card={card} meta={meta} />;
@@ -131,7 +131,7 @@ export function Slide({ card, meta, flow = false }: { card: Card; meta: string; 
       case 'table': return <Table card={card} />;
       case 'takeaway': return <Statement card={card} label="Remember this" rule="bg-[var(--color-sage)]" flow={flow} />;
       case 'action': return <Statement card={card} label="Your move" rule="bg-[var(--color-accent)]" flow={flow} />;
-      case 'quiz': return card.quiz ? <QuizCard quiz={card.quiz} /> : null;
+      case 'quiz': return card.quiz ? <QuizCard quiz={card.quiz} onAnswer={onAnswer} /> : null;
       case 'visualization': return <div className="h-full min-h-[60vh]">{card.vizId && <VizCardRenderer vizId={card.vizId} />}</div>;
       case 'content':
         return (

@@ -4,6 +4,7 @@ import { ArrowRight, Check, Flame } from 'lucide-react';
 import { usePrefs } from '@/state/prefs';
 import { useProgress } from '@/state/progress';
 import { liveStreak } from '@/state/migrate';
+import { useHeld } from './session';
 import type { NextStop } from './types';
 
 const AUTO_NEXT_SECONDS = 6;
@@ -12,15 +13,17 @@ const AUTO_NEXT_SECONDS = 6;
 function Countdown({ to, onStay }: { to: string; onStay: () => void }) {
   const navigate = useNavigate();
   const [seconds, setSeconds] = useState(AUTO_NEXT_SECONDS);
+  const held = useHeld();
 
   useEffect(() => {
+    if (held) return;
     if (seconds <= 0) {
       navigate(to);
       return;
     }
     const timer = setTimeout(() => setSeconds((s) => s - 1), 1000);
     return () => clearTimeout(timer);
-  }, [seconds, navigate, to]);
+  }, [seconds, held, navigate, to]);
 
   return (
     <>

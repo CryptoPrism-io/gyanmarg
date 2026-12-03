@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { EndCard } from './EndCard';
+import { useReportCard } from './session';
 import { Slide } from './slides';
 import type { ReaderLayoutProps } from './types';
 import { useReaderKeys } from './useReaderKeys';
@@ -11,6 +12,7 @@ export default function PageStack({ lesson, cards, onComplete, next, start }: Re
   const [page, setPage] = useState(start);
   const last = cards.length;
   const atEnd = page === last;
+  useReportCard(page);
 
   useEffect(() => {
     const el = book.current;

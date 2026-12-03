@@ -1,4 +1,4 @@
-import { Suspense, useCallback, useEffect, useMemo, useState } from 'react';
+import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { X } from 'lucide-react';
 import { loadPathway } from '@/data/pathway-loader';
@@ -9,6 +9,7 @@ import { loadQuizzes, quizIfLoaded, withQuiz, type Quiz } from '@/lib/quizzes';
 import { READER_LAYOUTS } from '@/reader/layouts';
 import { cardContext } from '@/reader/lessonSource';
 import { ReelStack } from '@/reader/ReelStack';
+import { ReaderSessionContext } from '@/reader/session';
 import { useCardStack } from '@/reader/useCardStack';
 import type { NextStop } from '@/reader/types';
 import { usePrefs } from '@/state/prefs';
@@ -90,7 +91,7 @@ function ReaderStatus({ moduleId, retry }: { moduleId: string; retry?: () => voi
   );
 }
 
-function Lesson({ moduleId, level, lesson, index }: { moduleId: string; level: PathwayLevel; lesson: PathwayLesson; index: number }) {
+function Lesson({ moduleId, level, lesson, index, held }: { moduleId: string; level: PathwayLevel; lesson: PathwayLesson; index: number; held: boolean }) {
   const reader = usePrefs((s) => s.reader);
   const completeLesson = useProgress((s) => s.completeLesson);
   const setLastRead = useProgress((s) => s.setLastRead);
@@ -125,11 +126,21 @@ function Lesson({ moduleId, level, lesson, index }: { moduleId: string; level: P
 
   const onComplete = useCallback(() => completeLesson(lesson.id, lesson.xpReward), [completeLesson, lesson.id, lesson.xpReward]);
 
+  // The card the open layout is on, so switching modes mid-lesson opens the new one at the same card.
+  const position = useRef({ lessonId: lesson.id, card: start });
+  const report = useCallback((card: number) => {
+    position.current = { lessonId: lesson.id, card };
+  }, [lesson.id]);
+  const session = useMemo(() => ({ held, report }), [held, report]);
+  const at = position.current.lessonId === lesson.id ? position.current.card : start;
+
   return (
     <div className="h-full" style={{ '--reader-scale': reader.fontScale } as React.CSSProperties}>
-      <Suspense fallback={null}>
-        <Layout key={lesson.id} moduleId={moduleId} lesson={lesson} cards={cards} onComplete={onComplete} next={next} start={Math.min(start, cards.length)} />
-      </Suspense>
+      <ReaderSessionContext.Provider value={session}>
+        <Suspense fallback={null}>
+          <Layout key={lesson.id} moduleId={moduleId} lesson={lesson} cards={cards} onComplete={onComplete} next={next} start={Math.min(at, cards.length)} />
+        </Suspense>
+      </ReaderSessionContext.Provider>
     </div>
   );
 }
@@ -152,7 +163,7 @@ export function Reader() {
     const level = pathway.levels.find((l) => l.lessons.some((x) => x.id === lessonId));
     const index = level?.lessons.findIndex((x) => x.id === lessonId) ?? -1;
     if (!level || index === -1) return <Navigate to={modulePath(moduleId)} replace />;
-    body = <Lesson moduleId={moduleId} level={level} lesson={level.lessons[index]} index={index} />;
+    body = <Lesson moduleId={moduleId} level={level} lesson={level.lessons[index]} index={index} held={false} />;
   }
 
   return (

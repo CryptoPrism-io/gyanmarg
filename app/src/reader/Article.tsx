@@ -4,6 +4,7 @@ import { ArrowDown } from 'lucide-react';
 import { usePrefs } from '@/state/prefs';
 import { EndCard } from './EndCard';
 import { loadLesson, type LoadedLesson } from './lessonSource';
+import { useReaderSession } from './session';
 import { Slide } from './slides';
 import { useSeen } from './useSeen';
 import type { NextStop, ReaderLayoutProps } from './types';
@@ -32,6 +33,7 @@ export default function Article({ lesson, cards, onComplete, next, start }: Read
   const end = useRef<HTMLDivElement>(null);
   const nextHead = useRef<HTMLDivElement>(null);
   const navigate = useNavigate();
+  const { report } = useReaderSession();
   const autoNext = usePrefs((s) => s.reader.autoNext);
   const [progress, setProgress] = useState(0);
   const [done, setDone] = useState(false);
@@ -50,6 +52,12 @@ export default function Article({ lesson, cards, onComplete, next, start }: Read
         frame = 0;
         const total = (end.current?.offsetTop ?? el.scrollHeight) - el.clientHeight;
         setProgress(total > 0 ? Math.min(1, el.scrollTop / total) : 1);
+        let card = 0;
+        for (const node of el.querySelectorAll<HTMLElement>('article > [data-index]')) {
+          if (node.offsetTop > el.scrollTop + el.clientHeight / 3) break;
+          card = Number(node.dataset.index);
+        }
+        report(end.current && end.current.offsetTop < el.scrollTop + el.clientHeight / 3 ? cards.length : card);
       });
     };
     el.addEventListener('scroll', onScroll, { passive: true });

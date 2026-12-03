@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { parseBlocks, renderBlock } from '@/lib/lessonCards';
 import { EndCard } from './EndCard';
 import { Markdown, parseInline } from './Markdown';
+import { useReportCard } from './session';
 import { Slide } from './slides';
 import type { Card, ReaderLayoutProps } from './types';
 import { useReaderKeys } from './useReaderKeys';
@@ -30,6 +31,7 @@ export default function Focus({ lesson, cards, onComplete, next, start }: Reader
   const [index, setIndex] = useState(() => Math.max(0, thoughts.findIndex((t) => t.card === cards[start])));
   const last = thoughts.length;
   const atEnd = index === last;
+  useReportCard(thoughts[index] ? cards.indexOf(thoughts[index].card) : cards.length);
   const go = (step: number) => setIndex((i) => Math.max(0, Math.min(last, i + step)));
 
   useEffect(() => {

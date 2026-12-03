@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { EndCard } from './EndCard';
+import { useHeld, useReportCard } from './session';
 import { Slide } from './slides';
 import type { Card, ReaderLayoutProps } from './types';
 import { useReaderKeys } from './useReaderKeys';
@@ -41,7 +42,9 @@ export default function Stories({ lesson, cards, onComplete, next, start }: Read
   const hidden = usePageHidden();
   const last = cards.length;
   const atEnd = index === last;
-  const playing = !reduced && !held && !hidden && !holdsStill(cards[index]);
+  const sheetOpen = useHeld();
+  const playing = !reduced && !held && !sheetOpen && !hidden && !holdsStill(cards[index]);
+  useReportCard(index);
 
   const go = useCallback((step: number) => setIndex((i) => Math.max(0, Math.min(last, i + step))), [last]);
 

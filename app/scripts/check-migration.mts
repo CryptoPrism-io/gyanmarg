@@ -124,6 +124,11 @@ try {
   await useProgress.persist.rehydrate();
   assert(same(sorted(useProgress.getState().completed), union) && useProgress.getState().xp === 1730, 'a second load of the version 1 key changes nothing');
 
+  disk.set(KEYS.prefs, JSON.stringify({ state: { name: 'Asha', favoriteModules: [], reader: { mode: 'speed', quizzes: true, showXp: true, showStreak: true, celebrations: false, autoNext: true, endless: true, fontScale: 1.2 } }, version: 1 }));
+  await usePrefs.persist.rehydrate();
+  const v1Reader = usePrefs.getState().reader;
+  assert(v1Reader.mode === 'speed' && v1Reader.quizzes && v1Reader.fontScale === 1.2 && v1Reader.wpm === 350 && v1Reader.reviewSeconds === 'auto', `a version 1 key saved before speed and review time existed loads them at their defaults (${v1Reader.wpm}, ${v1Reader.reviewSeconds})`);
+
   useProgress.getState().completeLesson('stoic-001', 100);
   assert(useProgress.getState().xp === 1730, 'finishing an already completed lesson adds no XP');
   useProgress.getState().completeLesson('stoic-003', 100);
@@ -142,6 +147,12 @@ try {
   const chosen = m.toPrefsData({ reader: { mode: 'pages', endless: false, fontScale: 1.2 } }).reader;
   assert(chosen.mode === 'pages' && chosen.endless === false && chosen.fontScale === 1.2 && chosen.autoNext === true, 'a stored reading mode not built yet is kept, and missing fields take defaults');
   assert(m.toPrefsData({ reader: { mode: 'chat', fontScale: 9 } }).reader.mode === 'reels' && m.toPrefsData({ reader: { fontScale: 9 } }).reader.fontScale === 1.4, 'an unknown mode reads as reels and text size is clamped');
+  assert(m.DEFAULT_READER.wpm === 350 && m.DEFAULT_READER.reviewSeconds === 'auto' && chosen.wpm === 350 && chosen.reviewSeconds === 'auto', 'prefs stored before speed and review time existed read as 350 words a minute and auto review');
+  const paced = m.toPrefsData({ reader: { mode: 'twice', wpm: 425, reviewSeconds: 6 } }).reader;
+  assert(paced.mode === 'twice' && paced.wpm === 425 && paced.reviewSeconds === 6, 'Read twice, its speed and its review time are kept');
+  const wild = m.toPrefsData({ reader: { wpm: 5000, reviewSeconds: 0.5 } }).reader;
+  const junk = m.toPrefsData({ reader: { wpm: 'fast', reviewSeconds: 'later' } }).reader;
+  assert(wild.wpm === 600 && wild.reviewSeconds === 2 && junk.wpm === 350 && junk.reviewSeconds === 'auto', `speed and review time are clamped, junk falls back (${wild.wpm}, ${wild.reviewSeconds}, ${junk.wpm}, ${junk.reviewSeconds})`);
 
   const migrated = m.toProgressData(legacyProgress);
   const cloudDoc = { uid: 'u1', user: legacyUser, progress: legacyProgress, habits: { habits: [], completions: [] }, spacedRepetition: JSON.parse(spacedBlob).state };

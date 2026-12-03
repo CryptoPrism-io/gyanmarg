@@ -3,6 +3,7 @@ import { Pause, Play } from 'lucide-react';
 import { usePrefs } from '@/state/prefs';
 import { EndCard } from './EndCard';
 import { proseOf } from './plainText';
+import { useHeld, useReportCard } from './session';
 import { Slide } from './slides';
 import type { Card, ReaderLayoutProps } from './types';
 import { useSeen } from './useSeen';
@@ -19,22 +20,29 @@ interface Section {
   paragraphs: number[][];
 }
 
-function layout(cards: Card[]): { sections: Section[]; sentences: string[] } {
+/** `owner[k]` is the card sentence `k` belongs to. */
+function layout(cards: Card[]): { sections: Section[]; sentences: string[]; owner: number[] } {
   const sentences: string[] = [];
-  const add = (s: string) => sentences.push(s) - 1;
-  const sections = cards.map((card): Section => {
+  const owner: number[] = [];
+  const sections = cards.map((card, c): Section => {
+    const add = (s: string) => {
+      owner.push(c);
+      return sentences.push(s) - 1;
+    };
     const prose = proseOf(card);
     return { card, title: prose.title ? add(prose.title) : undefined, paragraphs: prose.paragraphs.map((p) => p.map(add)) };
   });
-  return { sections, sentences };
+  return { sections, sentences, owner };
 }
 
 const speechSupported = typeof window !== 'undefined' && 'speechSynthesis' in window;
 
 /** Listen: the lesson read aloud sentence by sentence, the current sentence highlighted and kept in view. */
-export default function Listen({ lesson, cards, onComplete, next }: ReaderLayoutProps) {
-  const { sections, sentences } = useMemo(() => layout(cards), [cards]);
-  const [current, setCurrent] = useState(0);
+export default function Listen({ lesson, cards, onComplete, next, start }: ReaderLayoutProps) {
+  const { sections, sentences, owner } = useMemo(() => layout(cards), [cards]);
+  const [current, setCurrent] = useState(() => Math.max(0, owner.findIndex((c) => c >= start)));
+  const held = useHeld();
+  useReportCard(current < sentences.length ? owner[current] : cards.length);
   const [playing, setPlaying] = useState(() => keepListening && speechSupported);
   const [rate, setRate] = useState<number>(1);
   const [problem, setProblem] = useState<string | null>(speechSupported ? null : 'This browser cannot read aloud. The text is all here to read.');
@@ -66,7 +74,7 @@ export default function Listen({ lesson, cards, onComplete, next }: ReaderLayout
   }, []);
 
   useEffect(() => {
-    if (!playing || current >= sentences.length) return;
+    if (!playing || held || current >= sentences.length) return;
     let live = true;
     const utterance = new SpeechSynthesisUtterance(sentences[current]);
     utterance.rate = rate;
@@ -94,10 +102,13 @@ export default function Listen({ lesson, cards, onComplete, next }: ReaderLayout
       live = false;
       speechSynthesis.cancel();
     };
-  }, [playing, current, rate, sentences, finish, autoNext, next.kind]);
+  }, [playing, held, current, rate, sentences, finish, autoNext, next.kind]);
 
   useEffect(() => {
     keepListening = false;
+    if (current > 0) scroller.current?.querySelector(`[data-sentence="${current}"]`)?.scrollIntoView({ block: 'center' });
+    // Opens at `start` once.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {

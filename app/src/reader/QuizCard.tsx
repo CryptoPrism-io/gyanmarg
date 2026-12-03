@@ -4,7 +4,7 @@ import type { Quiz } from '@/lib/quizzes';
 import { parseInline } from './Markdown';
 
 /** A quick check. Answering shows the explanation in place; it never holds the reader back and costs no XP. */
-export function QuizCard({ quiz }: { quiz: Quiz }) {
+export function QuizCard({ quiz, onAnswer }: { quiz: Quiz; onAnswer?: () => void }) {
   const [picked, setPicked] = useState<number | null>(null);
   const answered = picked !== null;
 
@@ -22,7 +22,10 @@ export function QuizCard({ quiz }: { quiz: Quiz }) {
               type="button"
               disabled={answered}
               aria-pressed={i === picked}
-              onClick={() => setPicked(i)}
+              onClick={() => {
+                setPicked(i);
+                onAnswer?.();
+              }}
               className={`flex min-h-12 items-center justify-between gap-3 rounded-lg border px-4 py-2.5 text-left text-[calc(0.9375rem*var(--reader-scale))] leading-snug transition-colors motion-reduce:transition-none ${
                 right ? 'border-[var(--color-sage)] text-text-primary'
                 : wrong ? 'border-[#FFB4AB] text-text-primary'

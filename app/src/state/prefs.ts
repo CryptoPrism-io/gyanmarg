@@ -36,6 +36,8 @@ export const usePrefs = create<PrefsState>()(
       name: KEYS.prefs,
       version: STORE_VERSION,
       migrate: (persisted) => toPrefsData(persisted),
+      // A version 1 key from before a field existed skips `migrate`, so every load goes through the parser.
+      merge: (persisted, current) => ({ ...current, ...toPrefsData(persisted) }),
       partialize: prefsData,
     },
   ),
