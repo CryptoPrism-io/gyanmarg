@@ -23,6 +23,7 @@ interface ParsedBlock {
   level?: number; // for headers
   calloutType?: 'tip' | 'warning' | 'info' | 'success' | 'brain' | 'action';
   listItems?: string[];
+  start?: number; // first number of an ordered list
   language?: string;
   tableHeaders?: string[];
   tableRows?: string[][];
@@ -265,13 +266,14 @@ function parseContent(content: string): ParsedBlock[] {
     }
 
     // Numbered list: 1. 2. etc
-    if (/^\d+\.\s+/.test(trimmed)) {
+    if (/^\d+[.)]\s+/.test(trimmed)) {
       const listItems: string[] = [];
-      while (i < lines.length && /^\d+\.\s+/.test(lines[i].trim())) {
-        listItems.push(lines[i].trim().replace(/^\d+\.\s+/, ''));
+      const start = parseInt(trimmed, 10);
+      while (i < lines.length && /^\d+[.)]\s+/.test(lines[i].trim())) {
+        listItems.push(lines[i].trim().replace(/^\d+[.)]\s+/, ''));
         i++;
       }
-      blocks.push({ type: 'list', content: '', listItems });
+      blocks.push({ type: 'list', content: 'ordered', listItems, start });
       continue;
     }
 
@@ -423,24 +425,25 @@ export function RichMarkdown({ content, className = '' }: RichMarkdownProps) {
           </motion.div>
         );
 
-      case 'list':
+      case 'list': {
         const isOrdered = block.content === 'ordered';
+        const ListTag = isOrdered ? 'ol' : 'ul';
+        const first = block.start ?? 1;
         return (
-          <motion.ul
-            key={index}
-            initial={{ opacity: 0, x: -10 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ delay: index * 0.02 }}
-            className={`my-4 space-y-2 ${isOrdered ? 'list-decimal' : ''} pl-0`}
-          >
+          <ListTag key={index} start={isOrdered ? first : undefined} className="my-4 space-y-2 pl-0">
             {block.listItems?.map((item, idx) => (
               <li key={idx} className="flex items-start gap-3 text-text-secondary">
-                <span className="w-1.5 h-1.5 rounded-full bg-accent mt-2.5 shrink-0" />
+                {isOrdered ? (
+                  <span className="min-w-[1.5rem] text-right font-medium tabular-nums text-accent shrink-0">{first + idx}.</span>
+                ) : (
+                  <span className="w-1.5 h-1.5 rounded-full bg-accent mt-2.5 shrink-0" />
+                )}
                 <span className="leading-relaxed">{parseInline(item)}</span>
               </li>
             ))}
-          </motion.ul>
+          </ListTag>
         );
+      }
 
       case 'callout':
         const config = calloutConfig[block.calloutType || 'info'];
