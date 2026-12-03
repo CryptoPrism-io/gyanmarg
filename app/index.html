@@ -1,17 +1,24 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-palette="sepia" data-theme="light">
   <head>
     <meta charset="UTF-8" />
-    <meta name="theme-color" content="#17140F" />
+    <meta name="theme-color" content="#F2EADB" />
     <script>
-      // Theme before first paint: the stored choice (prefs key gyanmarg-user, reader.theme), Auto follows the device.
-      // src/app/theme.ts keeps it in step after React mounts; the colours repeat its THEME_COLOR.
+      // Palette before first paint, from prefs key gyanmarg-user (reader.palette, or the older reader.theme), with
+      // Night after sunset from 19:00 to 06:00. src/app/theme.ts keeps it in step after React mounts; colours repeat its PALETTE_BG.
       (function () {
-        var choice = 'auto';
-        try { choice = JSON.parse(localStorage.getItem('gyanmarg-user')).state.reader.theme || 'auto'; } catch (e) {}
-        var light = choice === 'light' || (choice !== 'dark' && window.matchMedia('(prefers-color-scheme: light)').matches);
-        document.documentElement.setAttribute('data-theme', light ? 'light' : 'dark');
-        document.querySelector('meta[name="theme-color"]').setAttribute('content', light ? '#E8EBF0' : '#17140F');
+        var bg = { sepia: '#F2EADB', cyanotype: '#E8EBF0', night: '#0F0D0B', 'hc-dark': '#0B0A08', 'hc-light': '#FBF8F2' };
+        var legacy = { dark: 'night', light: 'cyanotype', auto: 'sepia' };
+        var r = {};
+        try { r = JSON.parse(localStorage.getItem('gyanmarg-user')).state.reader || {}; } catch (e) {}
+        var palette = bg[r.palette] ? r.palette : legacy[r.theme] || 'sepia';
+        var dark = palette === 'night' || palette === 'hc-dark';
+        var h = new Date().getHours();
+        if (r.nightAfterSunset === true && !dark && (h >= 19 || h < 6)) { palette = 'night'; dark = true; }
+        var root = document.documentElement;
+        root.setAttribute('data-palette', palette);
+        root.setAttribute('data-theme', dark ? 'dark' : 'light');
+        document.querySelector('meta[name="theme-color"]').setAttribute('content', bg[palette]);
       })();
     </script>
 
@@ -97,7 +104,7 @@
     <meta name="apple-mobile-web-app-title" content="Polymind" />
 
     <!-- Microsoft Tile -->
-    <meta name="msapplication-TileColor" content="#17140F" />
+    <meta name="msapplication-TileColor" content="#F2EADB" />
     <meta name="msapplication-TileImage" content="/icons/icon-144x144.png" />
 
     <title>Polymind, a library of short lessons</title>
@@ -124,14 +131,17 @@
     <!-- Inline loader styles: a half-title page, painted before any external CSS. Colours are the Folio tokens. -->
     <style>
       #app-loader {
-        --l-bg: #1F1B15; --l-text: #EAE2D2; --l-text-2: #A79C88; --l-rule: #3A3328; --l-accent: #C9A15E;
+        --l-bg: #F2EADB; --l-text: #33281D; --l-text-2: #5F5040; --l-rule: #D9CDB8; --l-accent: #25594F;
         position: fixed; inset: 0; z-index: 99999; margin: 0;
         display: flex; flex-direction: column; padding: 28px 30px 40px;
         background: var(--l-bg); color: var(--l-text);
         font-family: 'Newsreader', Charter, 'Iowan Old Style', Georgia, serif;
         transition: opacity 0.5s ease;
       }
-      [data-theme='light'] #app-loader { --l-bg: #E0E4EA; --l-text: #151D2D; --l-text-2: #586377; --l-rule: #C5CCD7; --l-accent: #365EA1; }
+      [data-palette='cyanotype'] #app-loader { --l-bg: #E8EBF0; --l-text: #151D2D; --l-text-2: #4E596C; --l-rule: #C5CCD7; --l-accent: #2C5394; }
+      [data-palette='hc-light'] #app-loader { --l-bg: #FBF8F2; --l-text: #14110D; --l-text-2: #38332B; --l-rule: #B9B1A3; --l-accent: #8A3600; }
+      [data-palette='night'] #app-loader { --l-bg: #0F0D0B; --l-text: #B5A58C; --l-text-2: #8A7B65; --l-rule: #2A241D; --l-accent: #C4866A; }
+      [data-palette='hc-dark'] #app-loader { --l-bg: #0B0A08; --l-text: #F5EFE4; --l-text-2: #D3CBBC; --l-rule: #4A443A; --l-accent: #FFC870; }
       #app-loader.loader-fade { opacity: 0; pointer-events: none; }
       .loader-mark { text-align: center; font-size: 21px; font-weight: 500; letter-spacing: -0.01em; }
       .loader-mid { flex: 1; display: grid; align-content: center; justify-items: center; }

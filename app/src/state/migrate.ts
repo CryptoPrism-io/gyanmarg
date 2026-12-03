@@ -59,19 +59,46 @@ export type ReviewSeconds = 'auto' | number;
 
 export const READER_LIMITS = {
   fontScale: { min: 0.85, max: 1.4, step: 0.05 },
+  lineHeight: { min: 1.4, max: 2.1, step: 0.05 },
+  letterSpacing: { min: 0, max: 0.06, step: 0.01 },
   wpm: { min: 150, max: 600, step: 25 },
   reviewSeconds: { min: 2, max: 12 },
 } as const;
 
 export const clamp = (v: number, { min, max }: { min: number; max: number }) => Math.min(max, Math.max(min, v));
 
-/** Colour theme. 'auto' follows the device. */
+/** Colour palettes. Each sets every colour token of the app; see the `data-palette` blocks in index.css. */
+export const PALETTES = ['sepia', 'cyanotype', 'night', 'hc-dark', 'hc-light'] as const;
+export type Palette = (typeof PALETTES)[number];
+export const LIGHT_PALETTES = ['sepia', 'cyanotype', 'hc-light'] as const;
+export type LightPalette = (typeof LIGHT_PALETTES)[number];
+export const isLightPalette = (p: Palette): p is LightPalette => (LIGHT_PALETTES as readonly string[]).includes(p);
+
+/** The colour setting palettes replaced, kept to read old stores. */
 export const THEME_CHOICES = ['light', 'auto', 'dark'] as const;
 export type ThemeChoice = (typeof THEME_CHOICES)[number];
+export const PALETTE_OF_THEME: Record<ThemeChoice, Palette> = { dark: 'night', light: 'cyanotype', auto: 'sepia' };
+
+export const READING_FONTS = ['newsreader', 'lexend', 'atkinson'] as const;
+export type ReadingFont = (typeof READING_FONTS)[number];
+/** Line length of reading text: 58, 66 or 76 characters. */
+export const MEASURES = ['narrow', 'medium', 'wide'] as const;
+export type Measure = (typeof MEASURES)[number];
+/** 'line' marks the line being read; 'focus' also dims the rest of the page. */
+export const RULERS = ['off', 'line', 'focus'] as const;
+export type Ruler = (typeof RULERS)[number];
+/** 'system' follows the device's reduce-motion setting. */
+export const MOTION_CHOICES = ['system', 'on', 'off'] as const;
+export type MotionChoice = (typeof MOTION_CHOICES)[number];
 
 export interface ReaderPrefs {
   mode: ReaderMode;
-  theme: ThemeChoice;
+  palette: Palette;
+  /** The last light palette chosen; the header's sun/moon switch returns to it from Night. Equals `palette` whenever that is light. */
+  lightPalette: LightPalette;
+  /** Show Night from 19:00 to 06:00 local time. */
+  nightAfterSunset: boolean;
+  font: ReadingFont;
   quizzes: boolean;
   showXp: boolean;
   showStreak: boolean;
@@ -79,10 +106,23 @@ export interface ReaderPrefs {
   autoNext: boolean;
   /** At the end of a module, continue into a related one instead of stopping. */
   endless: boolean;
+  /** 1 is a 19px reading body. */
   fontScale: number;
+  lineHeight: number;
+  /** In em. */
+  letterSpacing: number;
+  measure: Measure;
+  ruler: Ruler;
+  underlineKeyTerms: boolean;
+  reduceMotion: MotionChoice;
   /** Words a minute for Speed read and the fast pass of Read twice. */
   wpm: number;
   reviewSeconds: ReviewSeconds;
+  /**
+   * @deprecated Compat only, so Settings and the Aa sheet compile until feat/settings-v2 replaces them: never stored,
+   * and `setReader({ theme })` sets the matching palette. Delete with that merge.
+   */
+  theme?: ThemeChoice;
 }
 
 export interface PrefsData {
@@ -93,14 +133,23 @@ export interface PrefsData {
 
 export const DEFAULT_READER: ReaderPrefs = {
   mode: 'reels',
-  theme: 'auto',
+  palette: 'sepia',
+  lightPalette: 'sepia',
+  nightAfterSunset: false,
+  font: 'lexend',
   quizzes: false,
   showXp: true,
   showStreak: true,
   celebrations: false,
   autoNext: true,
   endless: true,
-  fontScale: 1.05,
+  fontScale: 1,
+  lineHeight: 1.75,
+  letterSpacing: 0.01,
+  measure: 'medium',
+  ruler: 'line',
+  underlineKeyTerms: true,
+  reduceMotion: 'system',
   wpm: 350,
   reviewSeconds: 'auto',
 };
@@ -126,6 +175,18 @@ const num = (v: unknown): number => (typeof v === 'number' && Number.isFinite(v)
 const str = (v: unknown): string | null => (typeof v === 'string' && v ? v : null);
 const strings = (v: unknown): string[] => (Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string' && x !== '') : []);
 const bool = (v: unknown, fallback: boolean): boolean => (typeof v === 'boolean' ? v : fallback);
+const oneOf = <T extends string>(choices: readonly T[], v: unknown, fallback: T): T => choices.find((c) => c === v) ?? fallback;
+/** A finite number clamped to its range and rounded to two places, so presets compare equal; anything else is the fallback. */
+const ranged = (v: unknown, limits: { min: number; max: number }, fallback: number): number =>
+  typeof v === 'number' && Number.isFinite(v) ? Math.round(clamp(v, limits) * 100) / 100 : fallback;
+
+/** The palette pair, reading the `theme` field that palettes replaced: dark is Night, light is the cyanotype, auto is Sepia. */
+function palettes(reader: Bag): Pick<ReaderPrefs, 'palette' | 'lightPalette'> {
+  const theme = THEME_CHOICES.find((t) => t === reader.theme);
+  const palette = oneOf(PALETTES, reader.palette, theme ? PALETTE_OF_THEME[theme] : DEFAULT_READER.palette);
+  if (isLightPalette(palette)) return { palette, lightPalette: palette };
+  return { palette, lightPalette: oneOf(LIGHT_PALETTES, reader.lightPalette, DEFAULT_READER.lightPalette) };
+}
 
 function uniqueBy<T>(items: T[], key: (item: T) => string): T[] {
   const seen = new Set<string>();
@@ -216,22 +277,30 @@ export function toProgressData(raw: unknown): ProgressData {
 export function toPrefsData(raw: unknown): PrefsData {
   const s = bag(raw);
   const reader = bag(s.reader);
-  const fontScale = typeof reader.fontScale === 'number' ? clamp(reader.fontScale, READER_LIMITS.fontScale) : DEFAULT_READER.fontScale;
   const wpm = num(reader.wpm) ? Math.round(clamp(num(reader.wpm), READER_LIMITS.wpm)) : DEFAULT_READER.wpm;
   const reviewSeconds = num(reader.reviewSeconds) ? Math.round(clamp(num(reader.reviewSeconds), READER_LIMITS.reviewSeconds)) : DEFAULT_READER.reviewSeconds;
+  const d = DEFAULT_READER;
   return {
     name: str(s.name) ?? str(bag(s.profile).name),
     favoriteModules: [...new Set(strings(s.favoriteModules))],
     reader: {
-      mode: READER_MODES.find((m) => m === reader.mode) ?? DEFAULT_READER.mode,
-      theme: THEME_CHOICES.find((t) => t === reader.theme) ?? DEFAULT_READER.theme,
-      quizzes: bool(reader.quizzes, DEFAULT_READER.quizzes),
-      showXp: bool(reader.showXp, DEFAULT_READER.showXp),
-      showStreak: bool(reader.showStreak, DEFAULT_READER.showStreak),
-      celebrations: bool(reader.celebrations, DEFAULT_READER.celebrations),
-      autoNext: bool(reader.autoNext, DEFAULT_READER.autoNext),
-      endless: bool(reader.endless, DEFAULT_READER.endless),
-      fontScale,
+      mode: oneOf(READER_MODES, reader.mode, d.mode),
+      ...palettes(reader),
+      nightAfterSunset: bool(reader.nightAfterSunset, d.nightAfterSunset),
+      font: oneOf(READING_FONTS, reader.font, d.font),
+      quizzes: bool(reader.quizzes, d.quizzes),
+      showXp: bool(reader.showXp, d.showXp),
+      showStreak: bool(reader.showStreak, d.showStreak),
+      celebrations: bool(reader.celebrations, d.celebrations),
+      autoNext: bool(reader.autoNext, d.autoNext),
+      endless: bool(reader.endless, d.endless),
+      fontScale: ranged(reader.fontScale, READER_LIMITS.fontScale, d.fontScale),
+      lineHeight: ranged(reader.lineHeight, READER_LIMITS.lineHeight, d.lineHeight),
+      letterSpacing: ranged(reader.letterSpacing, READER_LIMITS.letterSpacing, d.letterSpacing),
+      measure: oneOf(MEASURES, reader.measure, d.measure),
+      ruler: oneOf(RULERS, reader.ruler, d.ruler),
+      underlineKeyTerms: bool(reader.underlineKeyTerms, d.underlineKeyTerms),
+      reduceMotion: oneOf(MOTION_CHOICES, reader.reduceMotion, d.reduceMotion),
       wpm,
       reviewSeconds,
     },
