@@ -1192,6 +1192,8 @@ select:-webkit-autofill {
 .reel-nav:hover:not(:disabled) { color: var(--color-text-primary); border-color: var(--color-border-accent); }
 .reel-nav:disabled { opacity: 0.35; }
 
+@keyframes story-fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
 .reader-prose > * + * { margin-top: 1em; }
 .reader-prose strong { color: var(--color-text-primary); font-weight: 600; }
 .reader-prose a { color: var(--color-accent-bright); text-decoration: underline; text-underline-offset: 3px; }
