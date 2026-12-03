@@ -159,29 +159,38 @@ function DotRail({ count, active, goTo }: { count: number; active: number; goTo:
   );
 }
 
-function EndCard({ lessonId, xpReward, next, active }: { lessonId: string; xpReward: number; next: NextStop; active: boolean }) {
+/** Mounted only while counting, so every visit to the end card starts from the full count. */
+function Countdown({ to, onStay }: { to: string; onStay: () => void }) {
   const navigate = useNavigate();
+  const [seconds, setSeconds] = useState(AUTO_NEXT_SECONDS);
+
+  useEffect(() => {
+    if (seconds <= 0) {
+      navigate(to);
+      return;
+    }
+    const timer = setTimeout(() => setSeconds((s) => s - 1), 1000);
+    return () => clearTimeout(timer);
+  }, [seconds, navigate, to]);
+
+  return (
+    <>
+      Opens in {seconds}s.{' '}
+      <button type="button" onClick={onStay} className="min-h-11 px-1 font-medium text-text-primary underline underline-offset-4">
+        Stay here
+      </button>
+    </>
+  );
+}
+
+function EndCard({ lessonId, xpReward, next, active }: { lessonId: string; xpReward: number; next: NextStop; active: boolean }) {
   const { showXp, showStreak, autoNext, celebrations } = usePrefs((s) => s.reader);
   const xp = useProgress((s) => s.xp);
   const streak = useProgress((s) => liveStreak(s.streak, new Date()));
   // Whether this visit is the one that earned the XP: true only if the lesson was not complete when it opened.
   const [alreadyDone] = useState(() => useProgress.getState().completed.includes(lessonId));
   const [stay, setStay] = useState(false);
-  const [seconds, setSeconds] = useState(AUTO_NEXT_SECONDS);
   const counting = active && autoNext && !stay && next.kind !== 'library';
-
-  useEffect(() => {
-    if (!counting) {
-      setSeconds(AUTO_NEXT_SECONDS);
-      return;
-    }
-    if (seconds <= 0) {
-      navigate(next.to);
-      return;
-    }
-    const timer = setTimeout(() => setSeconds((s) => s - 1), 1000);
-    return () => clearTimeout(timer);
-  }, [counting, seconds, navigate, next.to]);
 
   return (
     <div>
@@ -214,14 +223,7 @@ function EndCard({ lessonId, xpReward, next, active }: { lessonId: string; xpRew
       </Link>
 
       <p className="mt-4 min-h-11 text-sm text-[var(--color-text-muted)]" aria-live="polite">
-        {counting && (
-          <>
-            Opens in {seconds}s.{' '}
-            <button type="button" onClick={() => setStay(true)} className="min-h-11 px-1 font-medium text-text-primary underline underline-offset-4">
-              Stay here
-            </button>
-          </>
-        )}
+        {counting && <Countdown to={next.to} onStay={() => setStay(true)} />}
       </p>
     </div>
   );

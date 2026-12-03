@@ -135,6 +135,8 @@ async function readToEnd(page, onMiddle) {
     await page.goto(BASE + '/m/stoicism/stoic-008');
     await readToEnd(page);
     check((await page.getByTestId('next-stop').textContent()).includes('Next level'), tag('the last lesson of a level leads to the next level'));
+    await page.waitForURL('**/m/stoicism/stoic-009', { timeout: 9000 }).catch(() => {});
+    check(new URL(page.url()).pathname === '/m/stoicism/stoic-009', tag('with auto-next on, the next lesson opens by itself after the countdown'));
     await page.goto(BASE + '/m/stoicism/stoic-080');
     await readToEnd(page);
     const moduleStop = await page.getByTestId('next-stop');

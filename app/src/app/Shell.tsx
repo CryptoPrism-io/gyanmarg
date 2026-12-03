@@ -29,9 +29,11 @@ function ScreenFallback() {
 export function Shell() {
   const { pathname } = useLocation();
   const reading = useMatch('/m/:moduleId/:lessonId') !== null;
-  const [searching, setSearching] = useState(false);
-  const openSearch = useCallback(() => setSearching(true), []);
-  const closeSearch = useCallback(() => setSearching(false), []);
+  // Search belongs to the screen it opened on, so moving to another screen (a result, or Back) closes it.
+  const [searchingOn, setSearchingOn] = useState<string | null>(null);
+  const searching = searchingOn === pathname;
+  const openSearch = useCallback(() => setSearchingOn(window.location.pathname), []);
+  const closeSearch = useCallback(() => setSearchingOn(null), []);
 
   const xp = useProgress((s) => s.xp);
   const streak = useProgress((s) => liveStreak(s.streak, new Date()));
@@ -47,14 +49,13 @@ export function Shell() {
     const onKey = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
-        setSearching((open) => !open);
+        setSearchingOn((on) => (on === window.location.pathname ? null : window.location.pathname));
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, []);
 
-  useEffect(() => setSearching(false), [pathname]);
 
   const context: ShellContext = { openSearch };
   const iconButton = 'grid h-11 w-11 place-items-center rounded-full text-[var(--color-text-muted)] transition-colors hover:bg-white/[0.06] hover:text-text-primary';
