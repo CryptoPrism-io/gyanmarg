@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { ArrowDown } from 'lucide-react';
 import { usePrefs } from '@/state/prefs';
 import { EndCard } from './EndCard';
 import { loadLesson, type LoadedLesson } from './lessonSource';
+import { useReaderSession } from './session';
 import { Slide } from './slides';
 import { useSeen } from './useSeen';
 import type { NextStop, ReaderLayoutProps } from './types';
@@ -27,11 +27,12 @@ function useRunOn(next: NextStop, enabled: boolean): LoadedLesson | null {
 const RUN_ON_CARDS = 3;
 
 /** The whole lesson on one page. With auto-next on, the next lesson starts below and takes over as it reaches the top. */
-export default function Article({ lesson, cards, onComplete, next, start }: ReaderLayoutProps) {
+export default function Article({ moduleId, lesson, cards, onComplete, next, start }: ReaderLayoutProps) {
   const scroller = useRef<HTMLDivElement>(null);
   const end = useRef<HTMLDivElement>(null);
   const nextHead = useRef<HTMLDivElement>(null);
   const navigate = useNavigate();
+  const { report } = useReaderSession();
   const autoNext = usePrefs((s) => s.reader.autoNext);
   const [progress, setProgress] = useState(0);
   const [done, setDone] = useState(false);
@@ -50,6 +51,12 @@ export default function Article({ lesson, cards, onComplete, next, start }: Read
         frame = 0;
         const total = (end.current?.offsetTop ?? el.scrollHeight) - el.clientHeight;
         setProgress(total > 0 ? Math.min(1, el.scrollTop / total) : 1);
+        let card = 0;
+        for (const node of el.querySelectorAll<HTMLElement>('article > [data-index]')) {
+          if (node.offsetTop > el.scrollTop + el.clientHeight / 3) break;
+          card = Number(node.dataset.index);
+        }
+        report(end.current && end.current.offsetTop < el.scrollTop + el.clientHeight / 3 ? cards.length : card);
       });
     };
     el.addEventListener('scroll', onScroll, { passive: true });
@@ -69,8 +76,8 @@ export default function Article({ lesson, cards, onComplete, next, start }: Read
 
   return (
     <div className="relative h-full">
-      <div role="progressbar" aria-label="Lesson progress" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress * 100)} className="absolute inset-x-0 top-0 z-20 h-[2px] bg-white/[0.06]">
-        <div className="h-full origin-left bg-[var(--color-accent)]" style={{ transform: `scaleX(${progress})` }} />
+      <div role="progressbar" aria-label="Lesson progress" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress * 100)} className="absolute inset-x-0 top-0 z-20 h-[2px] bg-ink/[0.06]">
+        <div className="h-full origin-left bg-accent" style={{ transform: `scaleX(${progress})` }} />
       </div>
 
       <div ref={scroller} tabIndex={0} role="region" aria-label={lesson.title} data-testid="article" className="h-full overflow-y-auto overscroll-contain outline-none">
@@ -85,11 +92,10 @@ export default function Article({ lesson, cards, onComplete, next, start }: Read
 
         {showRunOn ? (
           <div className="mx-auto w-full max-w-2xl pb-[60vh]">
-            <div className="mx-6 border-t border-white/[0.08] py-8 md:mx-0">
-              <p className="text-sm text-[var(--color-text-muted)]">
-                Lesson complete. Keep scrolling: <Link to={next.to} className="text-[var(--color-accent-bright)] underline underline-offset-4">{next.label.toLowerCase()}</Link> starts here.
+            <div className="mx-6 border-t border-rule py-8 md:mx-0">
+              <p className="text-sm text-ink-2">
+                Lesson complete. Keep scrolling: <Link to={next.to} className="text-accent underline underline-offset-4">{next.label.toLowerCase()}</Link> starts here.
               </p>
-              <ArrowDown size={18} className="mt-4 text-[var(--color-accent)] motion-safe:animate-bounce" aria-hidden />
             </div>
             <div ref={nextHead} aria-label={`Next: ${runOn.lesson.title}`}>
               {runOn.cards.slice(0, RUN_ON_CARDS).map((card) => (
@@ -99,7 +105,7 @@ export default function Article({ lesson, cards, onComplete, next, start }: Read
           </div>
         ) : (
           <div className="mx-auto flex min-h-[80%] w-full max-w-2xl flex-col justify-center px-6 py-10 md:px-0">
-            <EndCard lessonId={lesson.id} xpReward={lesson.xpReward} next={next} active={done} />
+            <EndCard moduleId={moduleId} lesson={lesson} next={next} active={done} />
           </div>
         )}
       </div>

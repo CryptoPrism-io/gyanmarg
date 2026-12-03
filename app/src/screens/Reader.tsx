@@ -1,15 +1,18 @@
-import { Suspense, useCallback, useEffect, useMemo, useState } from 'react';
+import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { X } from 'lucide-react';
 import { loadPathway } from '@/data/pathway-loader';
 import { usePathway } from '@/hooks/usePathway';
 import { isReadable, locate, modulePath, moduleById, nextModuleOf, nextStop } from '@/lib/catalog';
-import { getLevelImage } from '@/lib/moduleImages';
+import { levelPlate } from '@/lib/levelPlates';
 import { loadQuizzes, quizIfLoaded, withQuiz, type Quiz } from '@/lib/quizzes';
 import { READER_LAYOUTS } from '@/reader/layouts';
 import { cardContext } from '@/reader/lessonSource';
+import { QuickSettings } from '@/reader/QuickSettings';
 import { ReelStack } from '@/reader/ReelStack';
+import { ReaderSessionContext } from '@/reader/session';
 import { useCardStack } from '@/reader/useCardStack';
+import { useReadingLog } from '@/reader/useReadingLog';
 import type { NextStop } from '@/reader/types';
 import { usePrefs } from '@/state/prefs';
 import { useProgress } from '@/state/progress';
@@ -41,7 +44,7 @@ function usePrefetchNext(next: NextStop, quizzes: boolean): void {
       if (nextModule) loadPathway(nextModule).catch(() => {});
       if (nextModule && quizzes) loadQuizzes(nextModule).catch(() => {});
       const place = locate(moduleId, lessonId);
-      if (place) preloadImage(getLevelImage(place.level.id, moduleId));
+      if (place) preloadImage(levelPlate(place.level.id, moduleId, document.documentElement.dataset.theme === 'light' ? 'light' : 'dark'));
     });
   }, [next, quizzes]);
 }
@@ -66,42 +69,43 @@ function ReaderStatus({ moduleId, retry }: { moduleId: string; retry?: () => voi
     <div className="flex h-full items-center justify-center px-6">
       {retry ? (
         <div role="alert" className="text-center">
-          <p className="text-[15px] text-text-primary">This lesson did not download.</p>
-          <p className="mt-1 text-sm text-[var(--color-text-muted)]">Check the connection and try again.</p>
+          <p className="text-[15px] text-ink">This lesson did not download.</p>
+          <p className="mt-1 text-sm text-ink-2">Check the connection and try again.</p>
           <div className="mt-5 flex justify-center gap-3">
-            <button type="button" onClick={retry} className="min-h-11 rounded-lg bg-[var(--color-accent)] px-5 text-sm font-medium text-[#1a1612]">
+            <button type="button" onClick={retry} className="btn">
               Try again
             </button>
-            <Link to={modulePath(moduleId)} className="inline-flex min-h-11 items-center rounded-lg border border-white/15 px-5 text-sm text-text-primary">
+            <Link to={modulePath(moduleId)} className="btn btn-ghost">
               Back to module
             </Link>
           </div>
         </div>
       ) : (
         <div className="w-full max-w-xl animate-pulse motion-reduce:animate-none" aria-busy="true" aria-label="Loading lesson">
-          <div className="mb-6 h-[30vh] rounded-lg bg-white/[0.05]" />
-          <div className="mb-4 h-3 w-24 rounded bg-white/[0.06]" />
-          <div className="mb-6 h-8 w-3/4 rounded bg-white/[0.06]" />
-          <div className="mb-3 h-3 rounded bg-white/[0.06]" />
-          <div className="h-3 w-2/3 rounded bg-white/[0.06]" />
+          <div className="mb-6 h-8 w-3/4 bg-surface-2" />
+          <div className="mb-3 h-3 bg-surface-2" />
+          <div className="mb-3 h-3 bg-surface-2" />
+          <div className="h-3 w-2/3 bg-surface-2" />
         </div>
       )}
     </div>
   );
 }
 
-function Lesson({ moduleId, level, lesson, index }: { moduleId: string; level: PathwayLevel; lesson: PathwayLesson; index: number }) {
+function Lesson({ moduleId, level, lesson, index, held }: { moduleId: string; level: PathwayLevel; lesson: PathwayLesson; index: number; held: boolean }) {
   const reader = usePrefs((s) => s.reader);
   const completeLesson = useProgress((s) => s.completeLesson);
   const setLastRead = useProgress((s) => s.setLastRead);
   const [params] = useSearchParams();
   const start = Math.max(0, Number(params.get('card')) || 0);
   // A feed post opens its lesson at that card, read as reels; the feed itself starts from a plain lesson link.
-  const Layout = reader.mode === 'feed' && params.has('card') ? ReelStack : READER_LAYOUTS[reader.mode];
+  const feedPost = reader.mode === 'feed' && params.has('card');
+  const Layout = feedPost ? ReelStack : READER_LAYOUTS[reader.mode];
 
   const quiz = useQuiz(moduleId, lesson.id, reader.quizzes);
   const plain = useCardStack(lesson, cardContext(moduleId, level, index));
   const cards = useMemo(() => withQuiz(plain, quiz), [plain, quiz]);
+  const log = useReadingLog(moduleId, lesson.id, cards, feedPost ? 'reels' : reader.mode, start);
 
   // Read once per lesson: finishing this lesson must not move the target the end card already shows.
   const next = useMemo(() => {
@@ -123,13 +127,27 @@ function Lesson({ moduleId, level, lesson, index }: { moduleId: string; level: P
     };
   }, [lesson.title]);
 
-  const onComplete = useCallback(() => completeLesson(lesson.id, lesson.xpReward), [completeLesson, lesson.id, lesson.xpReward]);
+  const onComplete = useCallback(() => {
+    completeLesson(lesson.id, lesson.xpReward);
+    log.finished();
+  }, [completeLesson, lesson.id, lesson.xpReward, log]);
+
+  // The card the open layout is on, so switching modes mid-lesson opens the new one at the same card.
+  const position = useRef({ lessonId: lesson.id, card: start });
+  const report = useCallback((card: number) => {
+    position.current = { lessonId: lesson.id, card };
+    log.seen(card);
+  }, [lesson.id, log]);
+  const session = useMemo(() => ({ held, report }), [held, report]);
+  const at = position.current.lessonId === lesson.id ? position.current.card : start;
 
   return (
     <div className="h-full" style={{ '--reader-scale': reader.fontScale } as React.CSSProperties}>
-      <Suspense fallback={null}>
-        <Layout key={lesson.id} moduleId={moduleId} lesson={lesson} cards={cards} onComplete={onComplete} next={next} start={Math.min(start, cards.length)} />
-      </Suspense>
+      <ReaderSessionContext.Provider value={session}>
+        <Suspense fallback={null}>
+          <Layout key={lesson.id} moduleId={moduleId} lesson={lesson} cards={cards} onComplete={onComplete} next={next} start={Math.min(at, cards.length)} />
+        </Suspense>
+      </ReaderSessionContext.Provider>
     </div>
   );
 }
@@ -139,6 +157,7 @@ export function Reader() {
   const module = moduleById.get(moduleId);
   const pathway = usePathway(isReadable(moduleId) ? moduleId : undefined);
   const quizzes = usePrefs((s) => s.reader.quizzes);
+  const [sheetOpen, setSheetOpen] = useState(false);
   useEffect(() => {
     if (quizzes && isReadable(moduleId)) loadQuizzes(moduleId).catch(() => {});
   }, [moduleId, quizzes]);
@@ -152,19 +171,24 @@ export function Reader() {
     const level = pathway.levels.find((l) => l.lessons.some((x) => x.id === lessonId));
     const index = level?.lessons.findIndex((x) => x.id === lessonId) ?? -1;
     if (!level || index === -1) return <Navigate to={modulePath(moduleId)} replace />;
-    body = <Lesson moduleId={moduleId} level={level} lesson={level.lessons[index]} index={index} />;
+    body = <Lesson moduleId={moduleId} level={level} lesson={level.lessons[index]} index={index} held={sheetOpen} />;
   }
 
+  const place = locate(moduleId, lessonId);
+
   return (
-    <div className="relative h-full">
-      <Link
-        to={modulePath(moduleId)}
-        aria-label={`Close lesson, back to ${module.title}`}
-        className="absolute left-2 top-2 z-30 grid h-11 w-11 place-items-center rounded-full bg-base/70 text-[var(--color-text-secondary)] backdrop-blur-sm transition-colors hover:text-text-primary md:left-5 md:top-5"
-      >
-        <X size={20} aria-hidden />
-      </Link>
-      {body}
+    <div className="flex h-full flex-col">
+      <div className="relative z-30 flex h-14 shrink-0 items-center gap-1 border-b border-rule bg-bg px-2 md:px-4">
+        <Link to={modulePath(moduleId)} aria-label={`Close lesson, back to ${module.title}`} className="icon-btn">
+          <X size={20} strokeWidth={1.6} aria-hidden />
+        </Link>
+        <QuickSettings open={sheetOpen} onOpenChange={setSheetOpen} />
+        <p className="ml-auto flex min-w-0 items-baseline gap-4 pr-2 text-[15px] text-ink-2">
+          <span className="truncate italic text-ink">{module.title}</span>
+          {place && <span className="hidden whitespace-nowrap sm:inline">Level {place.levelIndex + 1}</span>}
+        </p>
+      </div>
+      <div className="relative min-h-0 flex-1">{body}</div>
     </div>
   );
 }

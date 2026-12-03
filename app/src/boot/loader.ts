@@ -19,16 +19,17 @@ export interface LoaderOptions {
 }
 
 const ROTATE_MS = 3500;
-const FADE_MS = 400;
+const FADE_MS = 700;
 const MIN_FIRST_VISIT_MS = 1200;
 /** Past this, the loader leaves as soon as React has mounted, core or not. Never block on the network. */
 const MAX_WAIT_MS = 6000;
 
-const KIND_LABEL: Record<LoaderFact['kind'], string> = {
-  number: 'By the numbers',
-  fact: 'From the library',
-  quote: 'Worth keeping',
-};
+/** The line under a fact: who said it, else the module it comes from, else the library itself. */
+function attribution(fact: LoaderFact, titles: ReadonlyMap<string, string>): string {
+  if (fact.by) return fact.by;
+  const title = fact.moduleId ? titles.get(fact.moduleId) : undefined;
+  return title ? `from ${title}` : 'the Polymind library';
+}
 
 function deferred() {
   let resolve!: () => void;
@@ -87,14 +88,14 @@ export function startLoader(options: LoaderOptions = {}): void {
   const firstVisit = options.firstVisit ?? !navigator.serviceWorker?.controller;
   minShowMs = firstVisit ? MIN_FIRST_VISIT_MS : 0;
   setCoreProgress(0, 1);
-  if (reducedMotion()) root.querySelector('svg')?.pauseAnimations();
   watchMount();
   capTimer = setTimeout(maybeClose, MAX_WAIT_MS);
   if (minShowMs) setTimeout(maybeClose, minShowMs);
 
   const load = options.facts ?? (() => import('@/data/loader-facts.generated.json').then((m) => m.default as LoaderFact[]));
-  load()
-    .then((facts) => rotate(order(facts, options.preferModule ?? null)))
+  const titles = import('@/data/modules-meta').then((m) => new Map(m.modulesMeta.map((x) => [x.id, x.title]))).catch(() => new Map<string, string>());
+  Promise.all([load(), titles])
+    .then(([facts, names]) => rotate(order(facts, options.preferModule ?? null), names))
     .catch(() => {});
 }
 
@@ -146,27 +147,25 @@ function slots(el: HTMLElement) {
   if (!box) {
     box = document.createElement('figure');
     box.className = 'loader-fact';
-    box.innerHTML = '<figcaption class="loader-fact-kind"></figcaption><blockquote class="loader-fact-text"></blockquote><div class="loader-fact-by"></div>';
-    (el.querySelector('.loader-inner') ?? el).appendChild(box);
+    box.innerHTML = '<blockquote class="loader-fact-text"></blockquote><figcaption class="loader-fact-by"></figcaption>';
+    (el.querySelector('.loader-mid') ?? el).appendChild(box);
   }
   return {
     box,
-    kind: box.querySelector<HTMLElement>('.loader-fact-kind'),
     text: box.querySelector<HTMLElement>('.loader-fact-text'),
     by: box.querySelector<HTMLElement>('.loader-fact-by'),
   };
 }
 
-function rotate(facts: LoaderFact[]) {
+function rotate(facts: LoaderFact[], titles: ReadonlyMap<string, string>) {
   if (!root || state.closing || facts.length === 0) return;
   const s = slots(root);
   let i = 0;
   const paint = () => {
     const f = facts[i % facts.length];
     i++;
-    if (s.kind) s.kind.textContent = KIND_LABEL[f.kind];
     if (s.text) s.text.textContent = f.text;
-    if (s.by) s.by.textContent = f.by ?? '';
+    if (s.by) s.by.textContent = attribution(f, titles);
     s.box.dataset.kind = f.kind;
     s.box.classList.remove('is-out');
   };

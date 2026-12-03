@@ -6,8 +6,8 @@ import type { Card } from './types';
 
 export interface CardContext {
   moduleId: string;
-  /** Shown on the opening card. */
-  image?: string;
+  /** The opening card shows this level's picture. */
+  levelId?: string;
   /** The action item only appears on the lesson that closes a level. */
   isLastLessonInLevel: boolean;
 }
@@ -46,7 +46,7 @@ export function buildCards(lesson: PathwayLesson, ctx: CardContext): Card[] {
   const cards: Card[] = [];
   let n = 0;
 
-  cards.push({ ...base, id: `${lesson.id}-overview-${n++}`, type: 'overview', title: lesson.title, content: lesson.content.overview, image: ctx.image });
+  cards.push({ ...base, id: `${lesson.id}-overview-${n++}`, type: 'overview', title: lesson.title, content: lesson.content.overview, levelId: ctx.levelId });
 
   let kicker: string | undefined;
   for (const section of splitIntoCards(lesson.content.mainContent)) {
@@ -81,6 +81,6 @@ export function buildCards(lesson: PathwayLesson, ctx: CardContext): Card[] {
 }
 
 export function useCardStack(lesson: PathwayLesson, ctx: CardContext): Card[] {
-  const { moduleId, image, isLastLessonInLevel } = ctx;
-  return useMemo(() => buildCards(lesson, { moduleId, image, isLastLessonInLevel }), [lesson, moduleId, image, isLastLessonInLevel]);
+  const { moduleId, levelId, isLastLessonInLevel } = ctx;
+  return useMemo(() => buildCards(lesson, { moduleId, levelId, isLastLessonInLevel }), [lesson, moduleId, levelId, isLastLessonInLevel]);
 }

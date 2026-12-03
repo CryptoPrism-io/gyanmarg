@@ -3,6 +3,9 @@
  * Pure on purpose: the stores, import, sync and scripts/check-migration.mts all go through these two parsers.
  */
 
+import { READER_MODES, type ReaderMode } from './modes';
+import { EMPTY_LOG, mergeLogs, mergeReviewed, parseLog, parseReviewed, type ReadingLog, type ReviewedAt } from './readingLog';
+
 export const XP_PER_LEVEL = 500;
 
 export interface StarredCard {
@@ -45,13 +48,30 @@ export interface ProgressData {
   lastRead: LastRead | null;
   starredCards: StarredCard[];
   bookmarks: LessonBookmark[];
+  readingLog: ReadingLog;
+  reviewedAt: ReviewedAt;
 }
 
-export const READER_MODES = ['reels', 'pages', 'article', 'feed', 'stories', 'focus', 'listen', 'speed'] as const;
-export type ReaderMode = (typeof READER_MODES)[number];
+export { READER_MODES, type ReaderMode } from './modes';
+
+/** Seconds a card stays up after its fast pass, or 'auto' to scale with its length. */
+export type ReviewSeconds = 'auto' | number;
+
+export const READER_LIMITS = {
+  fontScale: { min: 0.85, max: 1.4, step: 0.05 },
+  wpm: { min: 150, max: 600, step: 25 },
+  reviewSeconds: { min: 2, max: 12 },
+} as const;
+
+export const clamp = (v: number, { min, max }: { min: number; max: number }) => Math.min(max, Math.max(min, v));
+
+/** Colour theme. 'auto' follows the device. */
+export const THEME_CHOICES = ['light', 'auto', 'dark'] as const;
+export type ThemeChoice = (typeof THEME_CHOICES)[number];
 
 export interface ReaderPrefs {
   mode: ReaderMode;
+  theme: ThemeChoice;
   quizzes: boolean;
   showXp: boolean;
   showStreak: boolean;
@@ -60,6 +80,9 @@ export interface ReaderPrefs {
   /** At the end of a module, continue into a related one instead of stopping. */
   endless: boolean;
   fontScale: number;
+  /** Words a minute for Speed read and the fast pass of Read twice. */
+  wpm: number;
+  reviewSeconds: ReviewSeconds;
 }
 
 export interface PrefsData {
@@ -70,6 +93,7 @@ export interface PrefsData {
 
 export const DEFAULT_READER: ReaderPrefs = {
   mode: 'reels',
+  theme: 'auto',
   quizzes: false,
   showXp: true,
   showStreak: true,
@@ -77,6 +101,8 @@ export const DEFAULT_READER: ReaderPrefs = {
   autoNext: true,
   endless: true,
   fontScale: 1.05,
+  wpm: 350,
+  reviewSeconds: 'auto',
 };
 
 export const EMPTY_PROGRESS: ProgressData = {
@@ -87,6 +113,8 @@ export const EMPTY_PROGRESS: ProgressData = {
   lastRead: null,
   starredCards: [],
   bookmarks: [],
+  readingLog: EMPTY_LOG,
+  reviewedAt: {},
 };
 
 export const EMPTY_PREFS: PrefsData = { name: null, favoriteModules: [], reader: DEFAULT_READER };
@@ -179,6 +207,8 @@ export function toProgressData(raw: unknown): ProgressData {
       : null,
     starredCards: starred(s.starredCards),
     bookmarks: bookmarks(s.bookmarks),
+    readingLog: parseLog(s.readingLog),
+    reviewedAt: parseReviewed(s.reviewedAt),
   };
 }
 
@@ -186,12 +216,15 @@ export function toProgressData(raw: unknown): ProgressData {
 export function toPrefsData(raw: unknown): PrefsData {
   const s = bag(raw);
   const reader = bag(s.reader);
-  const fontScale = typeof reader.fontScale === 'number' ? Math.min(1.4, Math.max(0.85, reader.fontScale)) : DEFAULT_READER.fontScale;
+  const fontScale = typeof reader.fontScale === 'number' ? clamp(reader.fontScale, READER_LIMITS.fontScale) : DEFAULT_READER.fontScale;
+  const wpm = num(reader.wpm) ? Math.round(clamp(num(reader.wpm), READER_LIMITS.wpm)) : DEFAULT_READER.wpm;
+  const reviewSeconds = num(reader.reviewSeconds) ? Math.round(clamp(num(reader.reviewSeconds), READER_LIMITS.reviewSeconds)) : DEFAULT_READER.reviewSeconds;
   return {
     name: str(s.name) ?? str(bag(s.profile).name),
     favoriteModules: [...new Set(strings(s.favoriteModules))],
     reader: {
       mode: READER_MODES.find((m) => m === reader.mode) ?? DEFAULT_READER.mode,
+      theme: THEME_CHOICES.find((t) => t === reader.theme) ?? DEFAULT_READER.theme,
       quizzes: bool(reader.quizzes, DEFAULT_READER.quizzes),
       showXp: bool(reader.showXp, DEFAULT_READER.showXp),
       showStreak: bool(reader.showStreak, DEFAULT_READER.showStreak),
@@ -199,6 +232,8 @@ export function toPrefsData(raw: unknown): PrefsData {
       autoNext: bool(reader.autoNext, DEFAULT_READER.autoNext),
       endless: bool(reader.endless, DEFAULT_READER.endless),
       fontScale,
+      wpm,
+      reviewSeconds,
     },
   };
 }
@@ -221,6 +256,8 @@ export function mergeProgress(a: ProgressData, b: ProgressData): ProgressData {
     lastRead: !b.lastRead ? a.lastRead : !a.lastRead ? b.lastRead : a.lastRead.at >= b.lastRead.at ? a.lastRead : b.lastRead,
     starredCards: uniqueBy([...a.starredCards, ...b.starredCards], (c) => c.cardId),
     bookmarks: uniqueBy([...a.bookmarks, ...b.bookmarks], (m) => m.lessonId),
+    readingLog: mergeLogs(a.readingLog, b.readingLog),
+    reviewedAt: mergeReviewed(a.reviewedAt, b.reviewedAt),
   };
 }
 

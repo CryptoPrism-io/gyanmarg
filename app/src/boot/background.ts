@@ -2,7 +2,7 @@
 // page, then asks the worker to download and cache the rest of the build for offline reading.
 // Lesson chunks are never executed here: the worker only stores them (public/sw.js, 'download').
 import { isReadable, shelves } from '@/lib/catalog';
-import { getModuleImage } from '@/lib/moduleImages';
+import { coverPlate } from '@/lib/plates';
 
 type NetworkInformation = { saveData?: boolean; effectiveType?: string };
 
@@ -12,12 +12,13 @@ export function networkTooCostly(): boolean {
 }
 
 function warmCovers() {
+  const theme = document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
   const ids = [...new Set(shelves.flatMap((s) => s.modules.map((m) => m.id)))].filter(isReadable);
   for (const id of ids) {
     const img = new Image();
     img.fetchPriority = 'low';
     img.decoding = 'async';
-    img.src = getModuleImage(id);
+    img.src = coverPlate(id, theme);
   }
 }
 

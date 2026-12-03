@@ -1,7 +1,6 @@
 /** Lessons other than the open one, as cards: the article's run-on into the next lesson and the feed's stream. */
 import { loadPathway } from '@/data/pathway-loader';
 import { loadQuizzes, withQuiz } from '@/lib/quizzes';
-import { getLevelImage } from '@/lib/moduleImages';
 import type { PathwayLesson, PathwayLevel } from '@/types';
 import { buildCards, type CardContext } from './useCardStack';
 import type { Card } from './types';
@@ -14,7 +13,7 @@ export interface LoadedLesson {
 
 export const cardContext = (moduleId: string, level: PathwayLevel, index: number): CardContext => ({
   moduleId,
-  image: getLevelImage(level.id, moduleId),
+  levelId: level.id,
   isLastLessonInLevel: index === level.lessons.length - 1,
 });
 

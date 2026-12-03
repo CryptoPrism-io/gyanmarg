@@ -2,7 +2,18 @@
 <html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
-    <script>document.documentElement.setAttribute('data-theme','dark')</script>
+    <meta name="theme-color" content="#17140F" />
+    <script>
+      // Theme before first paint: the stored choice (prefs key gyanmarg-user, reader.theme), Auto follows the device.
+      // src/app/theme.ts keeps it in step after React mounts; the colours repeat its THEME_COLOR.
+      (function () {
+        var choice = 'auto';
+        try { choice = JSON.parse(localStorage.getItem('gyanmarg-user')).state.reader.theme || 'auto'; } catch (e) {}
+        var light = choice === 'light' || (choice !== 'dark' && window.matchMedia('(prefers-color-scheme: light)').matches);
+        document.documentElement.setAttribute('data-theme', light ? 'light' : 'dark');
+        document.querySelector('meta[name="theme-color"]').setAttribute('content', light ? '#E8EBF0' : '#17140F');
+      })();
+    </script>
 
     <!-- PWA Install Prompt Capture - MUST be first script to catch the event -->
     <script>
@@ -34,20 +45,17 @@
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- PWA Meta Tags -->
-    <meta name="theme-color" content="#F59E0B" />
-    <meta name="background-color" content="#0A0A0B" />
-    <meta name="description" content="Finally retain everything you learn. 1000+ bestselling authors. The world's most powerful ideas. One system to make them unforgettable." />
+    <meta name="description" content="72 modules and 5,173 short lessons on philosophy, psychology, science, money and history. Read them as cards, book pages or one long article. Free to read, no sign-in needed." />
     <link rel="canonical" href="https://ai-polymind.web.app/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Polymind" />
-    <meta property="og:title" content="Polymind - Your Mind, Unlimited" />
-    <meta property="og:description" content="Finally retain everything you learn. 1000+ bestselling authors. The world's most powerful ideas. One system to make them unforgettable." />
+    <meta property="og:title" content="Polymind, a library of short lessons" />
+    <meta property="og:description" content="72 modules and 5,173 short lessons on philosophy, psychology, science, money and history. Read them as cards, book pages or one long article. Free to read, no sign-in needed." />
     <meta property="og:url" content="https://ai-polymind.web.app/" />
     <meta property="og:image" content="https://ai-polymind.web.app/icons/icon-512x512.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Polymind - Your Mind, Unlimited" />
-    <meta name="twitter:description" content="Finally retain everything you learn. 1000+ bestselling authors. The world's most powerful ideas. One system to make them unforgettable." />
+    <meta name="twitter:title" content="Polymind, a library of short lessons" />
+    <meta name="twitter:description" content="72 modules and 5,173 short lessons on philosophy, psychology, science, money and history. Read them as cards, book pages or one long article. Free to read, no sign-in needed." />
     <meta name="twitter:image" content="https://ai-polymind.web.app/icons/icon-512x512.png" />
     <script type="application/ld+json">
     {
@@ -75,7 +83,7 @@
           "url": "https://ai-polymind.web.app",
           "applicationCategory": "EducationalApplication",
           "operatingSystem": "Web",
-          "description": "Gamified learning platform transforming curated ebooks into interactive experiences using spaced repetition, active recall, and interleaving.",
+          "description": "A reading app of 72 modules and 5,173 short lessons drawn from books, read as cards, pages or one long article.",
           "publisher": { "@id": "https://ai-polymind.web.app/#organization" }
         }
       ]
@@ -89,10 +97,10 @@
     <meta name="apple-mobile-web-app-title" content="Polymind" />
 
     <!-- Microsoft Tile -->
-    <meta name="msapplication-TileColor" content="#0A0A0B" />
+    <meta name="msapplication-TileColor" content="#17140F" />
     <meta name="msapplication-TileImage" content="/icons/icon-144x144.png" />
 
-    <title>Polymind - Your Mind, Unlimited</title>
+    <title>Polymind, a library of short lessons</title>
 
     <!-- Favicon & Icons -->
     <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
@@ -109,136 +117,54 @@
     <!-- Plausible Analytics (self-hosted, cookieless) -->
     <script async data-domain="ai-polymind.web.app" src="https://plausible.yogeshsahu.xyz/js/script.js"></script>
 
-    <!-- Preconnect for faster resource loading -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://firebaseinstalls.googleapis.com">
     <link rel="preconnect" href="https://firestore.googleapis.com">
     <link rel="dns-prefetch" href="https://identitytoolkit.googleapis.com">
 
-    <!-- Premium fonts: Playfair Display (editorial serif), Outfit (display), Inter (body) -- deferred non-render-blocking -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Outfit:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Outfit:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"></noscript>
-
-    <!-- Splash screens for iOS -->
-    <link rel="apple-touch-startup-image" href="/splash/splash-640x1136.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2)" />
-    <link rel="apple-touch-startup-image" href="/splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2)" />
-    <link rel="apple-touch-startup-image" href="/splash/splash-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3)" />
-    <link rel="apple-touch-startup-image" href="/splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3)" />
-
-    <!-- Inline loader styles — renders before any external CSS -->
+    <!-- Inline loader styles: a half-title page, painted before any external CSS. Colours are the Folio tokens. -->
     <style>
-      * { margin: 0; padding: 0; box-sizing: border-box; }
       #app-loader {
-        position: fixed; inset: 0; z-index: 99999;
-        background: #121110;
-        display: flex; align-items: center; justify-content: center;
+        --l-bg: #1F1B15; --l-text: #EAE2D2; --l-text-2: #A79C88; --l-rule: #3A3328; --l-accent: #C9A15E;
+        position: fixed; inset: 0; z-index: 99999; margin: 0;
+        display: flex; flex-direction: column; padding: 28px 30px 40px;
+        background: var(--l-bg); color: var(--l-text);
+        font-family: 'Newsreader', Charter, 'Iowan Old Style', Georgia, serif;
         transition: opacity 0.5s ease;
       }
+      [data-theme='light'] #app-loader { --l-bg: #E0E4EA; --l-text: #151D2D; --l-text-2: #586377; --l-rule: #C5CCD7; --l-accent: #365EA1; }
       #app-loader.loader-fade { opacity: 0; pointer-events: none; }
-      .loader-inner {
-        text-align: center; width: 100%; max-width: 560px; padding: 0 24px;
-        display: flex; flex-direction: column; align-items: center; gap: 28px;
-      }
-      /* Orbital logo */
-      .loader-logo { width: 96px; height: 96px; position: relative; }
-      .loader-logo svg { width: 100%; height: 100%; }
-      .orbital-ring { fill: none; stroke-width: 2; stroke-linecap: round; }
-      .orbital-core { fill: #121110; stroke: #C5A368; stroke-width: 2.5; }
-      .orbital-core-inner { fill: #FDE68A; }
-      .orbital-core-inner.pulse { animation: corePulse 2s ease-in-out infinite; }
-      @keyframes corePulse { 0%, 100% { r: 5; } 50% { r: 7; } }
-      .electron { fill: #FCD34D; }
-      .electron-2 { fill: #C5A368; }
-      .brand-text {
-        font-family: 'Outfit', -apple-system, system-ui, sans-serif;
-        font-weight: 700; letter-spacing: 0.2em; font-size: 18px;
-        color: #E6E1DF; opacity: 0.9;
-      }
-      /* Progress bar: --p is set by src/boot/loader.ts from real core-asset progress */
-      .loader-bar-track {
-        --p: 0.08;
-        width: 200px; height: 2px; border-radius: 1px;
-        background: rgba(230,225,223,0.08); overflow: hidden;
-      }
-      .loader-bar-fill {
-        height: 100%; border-radius: 1px;
-        background: linear-gradient(90deg, #C5A368, #E6C183);
-        transform: scaleX(var(--p)); transform-origin: left;
-        transition: transform 0.35s ease;
-      }
-      /* Rotating fact, number or quote */
-      .loader-fact {
-        min-height: 9.5em; display: flex; flex-direction: column; align-items: center; gap: 12px;
-        transition: opacity 0.4s ease, transform 0.4s ease;
-      }
-      .loader-fact.is-out { opacity: 0; transform: translateY(4px); }
-      .loader-fact-kind {
-        font: 600 11px/1 'Outfit', -apple-system, system-ui, sans-serif;
-        letter-spacing: 0.16em; text-transform: uppercase; color: #C5A368;
-      }
-      .loader-fact-text {
-        font-family: 'Playfair Display', Georgia, serif; font-size: clamp(17px, 4.6vw, 20px); line-height: 1.45;
-        color: #E6E1DF; max-width: 34ch; text-wrap: balance;
-      }
-      .loader-fact[data-kind="number"] .loader-fact-text {
-        font-family: 'Outfit', -apple-system, system-ui, sans-serif; font-variant-numeric: tabular-nums;
-      }
-      .loader-fact-by { font: 13px/1.3 'Inter', -apple-system, system-ui, sans-serif; color: #9A8F81; }
+      .loader-mark { text-align: center; font-size: 21px; font-weight: 500; letter-spacing: -0.01em; }
+      .loader-mid { flex: 1; display: grid; align-content: center; justify-items: center; }
+      .loader-fact { margin: 0; max-width: 30ch; width: 100%; transition: opacity 0.7s cubic-bezier(.16,1,.3,1); }
+      .loader-fact.is-out { opacity: 0; }
+      .loader-fact-text { margin: 0; font-style: italic; font-size: clamp(24px, 6.4vw, 34px); line-height: 1.22; font-weight: 400; text-wrap: balance; }
+      .loader-fact-by { margin-top: 22px; color: var(--l-text-2); font-size: 17px; display: flex; align-items: center; gap: 10px; }
+      .loader-fact-by::before { content: ''; width: 24px; height: 1px; background: var(--l-accent); }
       .loader-fact-by:empty { display: none; }
+      .loader-foot { display: grid; gap: 12px; justify-items: center; }
+      /* --p is set by src/boot/loader.ts from real core-asset progress */
+      .loader-bar-track { --p: 0.08; width: 120px; height: 1px; background: var(--l-rule); overflow: hidden; }
+      .loader-bar-fill { height: 100%; background: var(--l-accent); transform: scaleX(var(--p)); transform-origin: left; transition: transform 0.35s ease; }
+      .loader-foot small { font: 13px system-ui, -apple-system, 'Segoe UI', sans-serif; color: var(--l-text-2); }
       @media (prefers-reduced-motion: reduce) {
         #app-loader, .loader-fact, .loader-bar-fill { transition: none; }
-        .orbital-core-inner.pulse { animation: none; }
       }
     </style>
   </head>
   <body>
     <div id="app-loader" role="status" aria-label="Loading Polymind">
-      <div class="loader-inner">
-        <div class="loader-logo">
-          <svg viewBox="0 0 128 128">
-            <g fill="none" stroke-width="2" stroke-linecap="round">
-              <ellipse class="orbital-ring" cx="64" cy="64" rx="45" ry="15" stroke="#C5A368" transform="rotate(-20 64 64)" opacity="0.6">
-                <animateTransform attributeName="transform" type="rotate" from="-20 64 64" to="340 64 64" dur="8s" repeatCount="indefinite" />
-              </ellipse>
-              <ellipse class="orbital-ring" cx="64" cy="64" rx="45" ry="15" stroke="#C5A368" transform="rotate(40 64 64)" opacity="0.6">
-                <animateTransform attributeName="transform" type="rotate" from="40 64 64" to="400 64 64" dur="10s" repeatCount="indefinite" />
-              </ellipse>
-              <ellipse class="orbital-ring" cx="64" cy="64" rx="45" ry="15" stroke="#C5A368" transform="rotate(100 64 64)" opacity="0.6">
-                <animateTransform attributeName="transform" type="rotate" from="100 64 64" to="460 64 64" dur="12s" repeatCount="indefinite" />
-              </ellipse>
-            </g>
-            <circle class="orbital-core" cx="64" cy="64" r="12" />
-            <circle class="orbital-core-inner pulse" cx="64" cy="64" r="5" />
-            <g>
-              <circle class="electron" cx="64" cy="19" r="4">
-                <animateMotion dur="4s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" path="M0,-45 A45,15 0 0,1 0,45 A45,15 0 0,1 0,-45" />
-              </circle>
-              <circle class="electron-2" cx="64" cy="19" r="3.5">
-                <animateMotion dur="4s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" begin="-2s" path="M0,-45 A45,15 0 0,1 0,45 A45,15 0 0,1 0,-45" />
-              </circle>
-            </g>
-            <g transform="rotate(40 64 64)">
-              <circle class="electron-2" cx="19" cy="64" r="4">
-                <animateMotion dur="5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" path="M45,0 A45,15 0 0,0 -45,0 A45,15 0 0,0 45,0" />
-              </circle>
-            </g>
-            <g transform="rotate(100 64 64)">
-              <circle class="electron" cx="64" cy="109" r="4">
-                <animateMotion dur="6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" path="M0,-45 A45,15 0 0,1 0,45 A45,15 0 0,1 0,-45" />
-              </circle>
-            </g>
-          </svg>
-        </div>
-        <div class="brand-text">POLYMIND</div>
+      <div class="loader-mark">Polymind</div>
+      <div class="loader-mid">
+        <figure class="loader-fact" aria-live="off">
+          <blockquote class="loader-fact-text">Absorb what is useful, discard what is useless, add what is uniquely your own.</blockquote>
+          <figcaption class="loader-fact-by">Bruce Lee</figcaption>
+        </figure>
+      </div>
+      <div class="loader-foot">
         <div class="loader-bar-track" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="8">
           <div class="loader-bar-fill"></div>
         </div>
-        <figure class="loader-fact" data-kind="quote" aria-live="off">
-          <figcaption class="loader-fact-kind">Worth keeping</figcaption>
-          <blockquote class="loader-fact-text">Absorb what is useful, discard what is useless, add what is uniquely your own.</blockquote>
-          <div class="loader-fact-by">Bruce Lee</div>
-        </figure>
+        <small>Opening your library</small>
       </div>
     </div>
     <div id="root"></div>

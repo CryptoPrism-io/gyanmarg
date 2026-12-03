@@ -1,118 +1,104 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Search } from 'lucide-react';
-import { useShell } from '@/app/Shell';
-import { completedIn, isReadable, lessonIdsOf, lessonPath, locate, modulePath, moduleById, shelves } from '@/lib/catalog';
-import { getModuleImage } from '@/lib/moduleImages';
+import { useTheme } from '@/app/theme';
+import { completedIn, isReadable, lessonIdsOf, lessonPath, levelsOf, locate, modulePath, moduleById, shelves } from '@/lib/catalog';
+import { coverPlate } from '@/lib/plates';
 import { useProgress } from '@/state/progress';
 import type { ModuleMeta } from '@/data/modules-meta';
 
 function ContinueRow({ completed }: { completed: ReadonlySet<string> }) {
+  const theme = useTheme();
   const lastRead = useProgress((s) => s.lastRead);
   const place = lastRead && isReadable(lastRead.moduleId) ? locate(lastRead.moduleId, lastRead.lessonId) : null;
   if (!lastRead || !place) return null;
   const module = moduleById.get(lastRead.moduleId)!;
+  const ids = lessonIdsOf(module.id);
   const done = completedIn(module.id, completed);
-  const total = lessonIdsOf(module.id).length;
 
   return (
-    <section aria-labelledby="continue-heading" className="mb-12">
-      <h2 id="continue-heading" className="mb-3 text-sm text-[var(--color-text-muted)]">Continue reading</h2>
-      <Link
-        to={lessonPath(module.id, place.lesson.id)}
-        data-testid="continue"
-        className="group flex items-stretch overflow-hidden rounded-lg border border-white/[0.08] bg-elevated transition-colors hover:border-[var(--color-border-accent)]"
-      >
-        <img src={getModuleImage(module.id)} alt="" width={160} height={160} decoding="async" className="w-24 shrink-0 object-cover sm:w-40" />
-        <span className="flex min-w-0 flex-1 flex-col justify-center gap-1 px-4 py-4 sm:px-6">
-          <span className="truncate text-sm text-[var(--color-accent)]">{module.title}</span>
-          <span className="line-clamp-2 font-serif text-xl leading-snug text-text-primary sm:text-2xl">{place.lesson.title}</span>
-          <span className="text-xs tabular-nums text-[var(--color-text-muted)]">
-            {done} of {total} lessons read
-          </span>
+    <section aria-labelledby="continue-heading" className="border-b border-rule">
+      <Link to={lessonPath(module.id, place.lesson.id)} data-testid="continue" className="row-link flex items-center gap-4 py-4">
+        <span className="plate w-[52px] shrink-0" style={{ outlineOffset: 2 }}>
+          <img src={coverPlate(module.id, theme)} alt="" width={52} height={65} decoding="async" />
         </span>
-        <span className="hidden items-center pr-6 text-[var(--color-accent)] sm:flex">
-          <ArrowRight size={22} aria-hidden className="transition-transform group-hover:translate-x-1 motion-reduce:transition-none" />
+        <span className="min-w-0">
+          <span id="continue-heading" className="block font-sans text-[12.5px] text-ink-2">Continue reading</span>
+          <span className="row-title block text-[18px] font-medium leading-snug text-ink">{place.lesson.title}</span>
+          <span className="block text-[15px] italic text-ink-2">
+            {module.title}, lesson {ids.indexOf(place.lesson.id) + 1} of {ids.length}
+            {done > 0 && `, ${done} read`}
+          </span>
         </span>
       </Link>
     </section>
   );
 }
 
-function ModuleTile({ module, completed }: { module: ModuleMeta; completed: ReadonlySet<string> }) {
+/** A cloth spine: width follows the module's lesson count, height its number of levels. */
+function Spine({ module, cloth, completed }: { module: ModuleMeta; cloth: number; completed: ReadonlySet<string> }) {
   const total = lessonIdsOf(module.id).length;
   const done = completedIn(module.id, completed);
+  const width = Math.round(28 + total * 0.2);
+  const height = Math.round(196 + levelsOf(module.id).length * 5);
   return (
-    <li>
-      <Link to={modulePath(module.id)} className="group block rounded-lg focus-visible:outline-offset-4">
-        <span className="relative block aspect-[4/3] overflow-hidden rounded-lg bg-elevated">
-          <img
-            src={getModuleImage(module.id)}
-            alt=""
-            loading="lazy"
-            decoding="async"
-            width={400}
-            height={300}
-            className="h-full w-full object-cover opacity-90 transition-[opacity,transform] duration-300 group-hover:scale-[1.03] group-hover:opacity-100 motion-reduce:transition-none"
-          />
-          {done > 0 && (
-            <span className="absolute inset-x-0 bottom-0 h-[3px] bg-black/40">
-              <span className="block h-full bg-[var(--color-accent)]" style={{ width: `${(done / total) * 100}%` }} />
-            </span>
-          )}
+    <li className="shrink-0 snap-start">
+      <Link
+        to={modulePath(module.id)}
+        className="spine"
+        style={{ width, height, '--cloth': `var(--pm-cloth-${cloth})` } as React.CSSProperties}
+      >
+        <span className="spine-title">{module.title}</span>
+        <span className="text-[12px] italic tabular-nums">
+          <span className="sr-only">, </span>
+          {total}
+          <span className="sr-only"> lessons{done ? `, ${done} read` : ''}</span>
         </span>
-        <span className="mt-2.5 block font-serif text-[17px] leading-snug text-text-primary group-hover:text-[var(--color-accent-bright)]">{module.title}</span>
-        <span className="mt-0.5 block text-xs tabular-nums text-[var(--color-text-muted)]">
-          {done > 0 ? `${done} of ${total} read` : `${total} lessons`}
-        </span>
+        {done > 0 && <span aria-hidden className="absolute inset-x-0 bottom-0 h-[3px] origin-left bg-accent" style={{ transform: `scaleX(${done / total})` }} />}
       </Link>
     </li>
   );
 }
 
 export function Library() {
-  const { openSearch } = useShell();
   const completedList = useProgress((s) => s.completed);
   const completed = useMemo(() => new Set(completedList), [completedList]);
   const readableShelves = useMemo(
     () => shelves.map((s) => ({ ...s, modules: s.modules.filter((m) => isReadable(m.id)) })).filter((s) => s.modules.length > 0),
     [],
   );
-  const moduleCount = new Set(readableShelves.flatMap((s) => s.modules.map((m) => m.id))).size;
+  const moduleIds = [...new Set(readableShelves.flatMap((s) => s.modules.map((m) => m.id)))];
+  const lessonCount = moduleIds.reduce((n, id) => n + lessonIdsOf(id).length, 0);
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-5 pb-24 pt-8 md:px-8 md:pt-12">
-      <header className="mb-8 md:mb-10">
-        <h1 className="font-serif text-[2.25rem] font-medium leading-tight tracking-tight text-text-primary md:text-5xl">Library</h1>
-        <p className="mt-2 text-[15px] text-[var(--color-text-muted)]">{moduleCount} modules. Every lesson is open.</p>
-        <button
-          type="button"
-          onClick={openSearch}
-          className="mt-6 flex h-12 w-full max-w-xl items-center gap-3 rounded-lg border border-white/[0.09] bg-elevated px-4 text-left text-[15px] text-[var(--color-text-muted)] transition-colors hover:border-white/20"
-        >
-          <Search size={18} aria-hidden />
-          <span className="flex-1">Search lessons and modules</span>
-          <kbd className="hidden rounded border border-white/10 px-1.5 py-0.5 font-mono text-[11px] md:inline">Ctrl K</kbd>
-        </button>
+    <div className="mx-auto w-full max-w-6xl px-5 pb-24 pt-7 md:px-8 md:pt-12">
+      <header className="border-b border-rule pb-5">
+        <h1 className="text-[2rem] font-normal leading-[1.08] tracking-[-0.01em] text-ink md:text-[2.75rem]">The library</h1>
+        <p className="mt-2 text-[16px] text-ink-2">
+          {moduleIds.length} modules on {readableShelves.length} shelves. {lessonCount.toLocaleString()} lessons, read your way.
+        </p>
       </header>
 
       <ContinueRow completed={completed} />
 
-      {readableShelves.map((shelf) => (
-        <section key={shelf.category.id} aria-labelledby={`shelf-${shelf.category.id}`} className="mb-12">
-          <div className="mb-4 flex items-baseline justify-between gap-4 border-b border-white/[0.07] pb-2">
-            <h2 id={`shelf-${shelf.category.id}`} className="font-display text-sm font-semibold uppercase tracking-[0.12em] text-[var(--color-text-secondary)]">
-              {shelf.category.name}
-            </h2>
-            <span className="text-xs tabular-nums text-[var(--color-text-muted)]">{shelf.modules.length}</span>
-          </div>
-          <ul className="grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-3 lg:grid-cols-4 lg:gap-x-6">
-            {shelf.modules.map((m) => (
-              <ModuleTile key={m.id} module={m} completed={completed} />
-            ))}
-          </ul>
-        </section>
-      ))}
+      <div className="md:grid md:grid-cols-2 md:gap-x-12">
+        {readableShelves.map((shelf, i) => (
+          <section key={shelf.category.id} aria-labelledby={`shelf-${shelf.category.id}`} className="pt-7">
+            <div className="mb-3 flex items-baseline justify-between gap-3">
+              <h2 id={`shelf-${shelf.category.id}`} className="text-[19px] font-medium text-ink">
+                {shelf.category.name}
+              </h2>
+              <span className="whitespace-nowrap text-[15px] italic text-accent">
+                {shelf.modules.length} {shelf.modules.length === 1 ? 'book' : 'books'}
+              </span>
+            </div>
+            <ul className="-mx-5 flex snap-x md:mx-0 md:px-0 snap-proximity items-end gap-[3px] overflow-x-auto border-b-[3px] border-rule px-5 pt-3">
+              {shelf.modules.map((m) => (
+                <Spine key={m.id} module={m} cloth={(i % 5) + 1} completed={completed} />
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
     </div>
   );
 }

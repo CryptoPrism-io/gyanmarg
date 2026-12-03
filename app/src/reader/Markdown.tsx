@@ -1,14 +1,4 @@
 import { useMemo } from 'react';
-import {
-  Lightbulb,
-  AlertCircle,
-  CheckCircle2,
-  Code2,
-  Zap,
-  Brain,
-  Target,
-  Sparkles
-} from 'lucide-react';
 
 interface RichMarkdownProps {
   content: string;
@@ -28,49 +18,13 @@ interface ParsedBlock {
   tableRows?: string[][];
 }
 
-const calloutConfig = {
-  tip: {
-    icon: Lightbulb,
-    bg: 'bg-golden/10',
-    border: 'border-golden/30',
-    text: 'text-golden',
-    label: 'Pro Tip'
-  },
-  warning: {
-    icon: AlertCircle,
-    bg: 'bg-coral/10',
-    border: 'border-coral/30',
-    text: 'text-coral',
-    label: 'Important'
-  },
-  info: {
-    icon: Sparkles,
-    bg: 'bg-sky/10',
-    border: 'border-sky/30',
-    text: 'text-sky',
-    label: 'Did You Know?'
-  },
-  success: {
-    icon: CheckCircle2,
-    bg: 'bg-sage/10',
-    border: 'border-sage/30',
-    text: 'text-sage',
-    label: 'Key Insight'
-  },
-  brain: {
-    icon: Brain,
-    bg: 'bg-lavender/10',
-    border: 'border-lavender/30',
-    text: 'text-lavender',
-    label: 'Think About It'
-  },
-  action: {
-    icon: Target,
-    bg: 'bg-sunrise/10',
-    border: 'border-sunrise/30',
-    text: 'text-sunrise',
-    label: 'Try This'
-  },
+const calloutLabel: Record<NonNullable<ParsedBlock['calloutType']>, string> = {
+  tip: 'A tip',
+  warning: 'Mind this',
+  info: 'Did you know',
+  success: 'Key insight',
+  brain: 'Think about it',
+  action: 'Try this',
 };
 
 // Parse inline markdown (bold, italic, code, links)
@@ -84,7 +38,7 @@ export function parseInline(text: string): React.ReactNode[] {
     const boldMatch = remaining.match(/^\*\*(.+?)\*\*/);
     if (boldMatch) {
       nodes.push(
-        <strong key={keyIndex++} className="text-text-primary font-semibold">
+        <strong key={keyIndex++} className="font-medium text-ink">
           {boldMatch[1]}
         </strong>
       );
@@ -95,7 +49,7 @@ export function parseInline(text: string): React.ReactNode[] {
     // Italic: *text* or _text_
     const italicMatch = remaining.match(/^[*_]([^*_]+)[*_]/);
     if (italicMatch) {
-      nodes.push(<em key={keyIndex++} className="italic text-text-secondary">{italicMatch[1]}</em>);
+      nodes.push(<em key={keyIndex++} className="italic">{italicMatch[1]}</em>);
       remaining = remaining.slice(italicMatch[0].length);
       continue;
     }
@@ -104,7 +58,7 @@ export function parseInline(text: string): React.ReactNode[] {
     const codeMatch = remaining.match(/^`([^`]+)`/);
     if (codeMatch) {
       nodes.push(
-        <code key={keyIndex++} className="px-1.5 py-0.5 rounded bg-surface/80 text-sunrise font-mono text-sm">
+        <code key={keyIndex++} className="rounded-sm bg-surface-2 px-1 py-0.5 font-sans text-[0.85em] text-ink">
           {codeMatch[1]}
         </code>
       );
@@ -116,7 +70,7 @@ export function parseInline(text: string): React.ReactNode[] {
     const highlightMatch = remaining.match(/^==(.+?)==/);
     if (highlightMatch) {
       nodes.push(
-        <mark key={keyIndex++} className="bg-golden/20 text-golden px-1 rounded">
+        <mark key={keyIndex++} className="bg-accent/20 px-0.5 text-ink">
           {highlightMatch[1]}
         </mark>
       );
@@ -370,10 +324,10 @@ export function Markdown({ content, className = '' }: RichMarkdownProps) {
     switch (block.type) {
       case 'header':
         const headerClasses = {
-          1: 'text-2xl md:text-3xl font-display font-bold text-text-primary mt-8 mb-4',
-          2: 'text-xl md:text-2xl font-display font-bold text-text-primary mt-6 mb-3',
-          3: 'text-lg md:text-xl font-display font-semibold text-text-primary mt-5 mb-2',
-          4: 'text-base md:text-lg font-display font-semibold text-text-primary mt-4 mb-2',
+          1: 'text-[1.5em] font-medium leading-tight text-ink mt-8 mb-3',
+          2: 'text-[1.3em] font-medium leading-tight text-ink mt-7 mb-2',
+          3: 'text-[1.12em] font-medium leading-snug text-ink mt-6 mb-2',
+          4: 'text-[1em] font-medium italic text-ink mt-5 mb-1',
         };
         const level = Math.min(block.level || 3, 6);
         const headerClass = headerClasses[level as keyof typeof headerClasses] || headerClasses[3];
@@ -389,7 +343,7 @@ export function Markdown({ content, className = '' }: RichMarkdownProps) {
         return (
           <p
             key={index}
-            className="text-text-secondary leading-relaxed md:leading-loose mb-4"
+            className="mb-4"
           >
             {parseInline(block.content)}
           </p>
@@ -399,16 +353,13 @@ export function Markdown({ content, className = '' }: RichMarkdownProps) {
         return (
           <div
             key={index}
-            className="my-4 rounded-xl overflow-hidden border border-white/10"
+            className="my-4 overflow-hidden border border-rule"
           >
-            <div className="flex items-center justify-between px-4 py-2 bg-surface/50 border-b border-white/10">
-              <div className="flex items-center gap-2">
-                <Code2 className="w-4 h-4 text-text-muted" />
-                <span className="text-xs text-text-muted font-mono uppercase">{block.language}</span>
-              </div>
+            <div className="flex items-center justify-between px-4 py-2 bg-surface-2/50 border-b border-rule">
+              <span className="font-sans text-xs text-ink-2">{block.language}</span>
             </div>
-            <pre className="p-4 bg-base/50 overflow-x-auto">
-              <code className="text-sm font-mono text-text-primary leading-relaxed">
+            <pre className="p-4 bg-bg/50 overflow-x-auto">
+              <code className="text-sm font-sans text-ink leading-relaxed">
                 {block.content}
               </code>
             </pre>
@@ -422,11 +373,11 @@ export function Markdown({ content, className = '' }: RichMarkdownProps) {
         return (
           <ListTag key={index} start={isOrdered ? first : undefined} className="my-4 space-y-2 pl-0">
             {block.listItems?.map((item, idx) => (
-              <li key={idx} className="flex items-start gap-3 text-text-secondary">
+              <li key={idx} className="flex items-start gap-3">
                 {isOrdered ? (
-                  <span className="min-w-[1.5rem] text-right font-medium tabular-nums text-accent shrink-0">{first + idx}.</span>
+                  <span className="min-w-[1.5rem] shrink-0 text-right italic tabular-nums text-accent">{first + idx}.</span>
                 ) : (
-                  <span className="w-1.5 h-1.5 rounded-full bg-accent mt-2.5 shrink-0" />
+                  <span aria-hidden className="mt-[0.7em] h-px w-3 shrink-0 bg-accent" />
                 )}
                 <span className="leading-relaxed">{parseInline(item)}</span>
               </li>
@@ -436,69 +387,45 @@ export function Markdown({ content, className = '' }: RichMarkdownProps) {
       }
 
       case 'callout':
-        const config = calloutConfig[block.calloutType || 'info'];
-        const Icon = config.icon;
         return (
-          <div
-            key={index}
-            className={`my-5 p-4 rounded-xl ${config.bg} border ${config.border}`}
-          >
-            <div className="flex items-start gap-3">
-              <div className={`w-8 h-8 rounded-lg ${config.bg} flex items-center justify-center shrink-0`}>
-                <Icon className={`w-4 h-4 ${config.text}`} />
-              </div>
-              <div className="flex-1 min-w-0">
-                <p className={`text-sm font-semibold ${config.text} mb-1`}>{config.label}</p>
-                <div className="text-text-secondary text-sm leading-relaxed">
-                  {block.content.split('\n').map((line, i) => (
-                    <p key={i} className={i > 0 ? 'mt-2' : ''}>
-                      {parseInline(line)}
-                    </p>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
+          <aside key={index} className="my-6 border-t border-rule pt-3">
+            <p className="mb-1 italic text-accent">{calloutLabel[block.calloutType || 'info']}</p>
+            {block.content.split('\n').map((line, i) => (
+              <p key={i} className={i > 0 ? 'mt-2' : ''}>
+                {parseInline(line)}
+              </p>
+            ))}
+          </aside>
         );
 
       case 'keypoint':
         return (
-          <div
-            key={index}
-            className="my-4 p-4 rounded-xl bg-gradient-to-r from-golden/10 via-sunrise/5 to-transparent border-l-4 border-golden"
-          >
-            <div className="flex items-center gap-3">
-              <Zap className="w-5 h-5 text-golden shrink-0" />
-              <p className="text-text-primary font-medium">{parseInline(block.content)}</p>
-            </div>
-          </div>
+          <p key={index} className="my-6 text-[1.18em] italic leading-snug text-ink">
+            {parseInline(block.content)}
+          </p>
         );
 
       case 'divider':
         return (
-          <div
-            key={index}
-            className="my-8 flex items-center gap-4"
-          >
-            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-white/20 to-transparent" />
-            <Sparkles className="w-4 h-4 text-golden/50" />
-            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-white/20 to-transparent" />
-          </div>
+          <svg key={index} aria-hidden className="mx-auto my-8 block text-accent" width="120" height="14" viewBox="0 0 120 14">
+            <path d="M0 7h50M70 7h50" stroke="currentColor" strokeWidth="1" />
+            <path d="M60 1l6 6-6 6-6-6z" fill="none" stroke="currentColor" strokeWidth="1" />
+          </svg>
         );
 
       case 'table':
         return (
           <div
             key={index}
-            className="my-5 overflow-x-auto rounded-xl border border-white/10"
+            className="my-5 overflow-x-auto"
           >
-            <table className="w-full text-sm">
+            <table className="w-full border-collapse text-[0.9em]">
               <thead>
-                <tr className="bg-surface/50 border-b border-white/10">
+                <tr className="border-b border-accent/60">
                   {block.tableHeaders?.map((header, idx) => (
                     <th
                       key={idx}
-                      className="px-4 py-3 text-left font-semibold text-text-primary"
+                      className="py-2 pr-4 text-left font-medium text-ink"
                     >
                       {parseInline(header)}
                     </th>
@@ -509,14 +436,12 @@ export function Markdown({ content, className = '' }: RichMarkdownProps) {
                 {block.tableRows?.map((row, rowIdx) => (
                   <tr
                     key={rowIdx}
-                    className={`border-b border-white/5 ${
-                      rowIdx % 2 === 0 ? 'bg-base/30' : 'bg-surface/20'
-                    }`}
+                    className="border-b border-rule"
                   >
                     {row.map((cell, cellIdx) => (
                       <td
                         key={cellIdx}
-                        className="px-4 py-3 text-text-secondary"
+                        className="py-2 pr-4 align-top text-ink-2"
                       >
                         {parseInline(cell)}
                       </td>

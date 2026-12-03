@@ -2,13 +2,10 @@ import { Link } from 'react-router-dom';
 
 export function NotFound() {
   return (
-    <div className="min-h-[60vh] flex flex-col items-center justify-center gap-4 px-6 text-center">
-      <p className="text-[10px] uppercase tracking-[0.2em] font-semibold text-[var(--color-text-muted)]">404</p>
-      <h1 className="text-2xl font-serif italic tracking-tight text-text-primary">Page not found</h1>
-      <p className="text-sm text-text-muted">This page does not exist or has been removed.</p>
-      <Link to="/" className="text-sm font-semibold text-[var(--color-accent)] hover:underline">
-        Go to the Library
-      </Link>
+    <div className="flex min-h-[60vh] flex-col items-center justify-center gap-3 px-6 text-center">
+      <h1 className="text-[2rem] font-normal tracking-[-0.01em] text-ink">Page not found</h1>
+      <p className="text-ink-2">This page does not exist, or it has moved.</p>
+      <Link to="/" className="btn btn-ghost mt-3">Go to the Library</Link>
     </div>
   );
 }

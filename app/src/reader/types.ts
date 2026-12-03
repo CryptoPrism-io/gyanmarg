@@ -16,7 +16,8 @@ export interface Card {
   content: string;
   /** A heading that had no text of its own and so leads into this card. */
   kicker?: string;
-  image?: string;
+  /** On the opening card: the level whose picture it shows. */
+  levelId?: string;
   vizId?: string;
   quote?: { text: string; cite?: string };
   table?: { headers: string[]; rows: string[][] };

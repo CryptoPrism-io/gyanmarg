@@ -3,6 +3,7 @@ import { Pause, Play } from 'lucide-react';
 import { usePrefs } from '@/state/prefs';
 import { EndCard } from './EndCard';
 import { proseOf } from './plainText';
+import { useHeld, useReportCard } from './session';
 import { Slide } from './slides';
 import type { Card, ReaderLayoutProps } from './types';
 import { useSeen } from './useSeen';
@@ -19,22 +20,29 @@ interface Section {
   paragraphs: number[][];
 }
 
-function layout(cards: Card[]): { sections: Section[]; sentences: string[] } {
+/** `owner[k]` is the card sentence `k` belongs to. */
+function layout(cards: Card[]): { sections: Section[]; sentences: string[]; owner: number[] } {
   const sentences: string[] = [];
-  const add = (s: string) => sentences.push(s) - 1;
-  const sections = cards.map((card): Section => {
+  const owner: number[] = [];
+  const sections = cards.map((card, c): Section => {
+    const add = (s: string) => {
+      owner.push(c);
+      return sentences.push(s) - 1;
+    };
     const prose = proseOf(card);
     return { card, title: prose.title ? add(prose.title) : undefined, paragraphs: prose.paragraphs.map((p) => p.map(add)) };
   });
-  return { sections, sentences };
+  return { sections, sentences, owner };
 }
 
 const speechSupported = typeof window !== 'undefined' && 'speechSynthesis' in window;
 
 /** Listen: the lesson read aloud sentence by sentence, the current sentence highlighted and kept in view. */
-export default function Listen({ lesson, cards, onComplete, next }: ReaderLayoutProps) {
-  const { sections, sentences } = useMemo(() => layout(cards), [cards]);
-  const [current, setCurrent] = useState(0);
+export default function Listen({ moduleId, lesson, cards, onComplete, next, start }: ReaderLayoutProps) {
+  const { sections, sentences, owner } = useMemo(() => layout(cards), [cards]);
+  const [current, setCurrent] = useState(() => Math.max(0, owner.findIndex((c) => c >= start)));
+  const held = useHeld();
+  useReportCard(current < sentences.length ? owner[current] : cards.length);
   const [playing, setPlaying] = useState(() => keepListening && speechSupported);
   const [rate, setRate] = useState<number>(1);
   const [problem, setProblem] = useState<string | null>(speechSupported ? null : 'This browser cannot read aloud. The text is all here to read.');
@@ -66,7 +74,7 @@ export default function Listen({ lesson, cards, onComplete, next }: ReaderLayout
   }, []);
 
   useEffect(() => {
-    if (!playing || current >= sentences.length) return;
+    if (!playing || held || current >= sentences.length) return;
     let live = true;
     const utterance = new SpeechSynthesisUtterance(sentences[current]);
     utterance.rate = rate;
@@ -94,10 +102,13 @@ export default function Listen({ lesson, cards, onComplete, next }: ReaderLayout
       live = false;
       speechSynthesis.cancel();
     };
-  }, [playing, current, rate, sentences, finish, autoNext, next.kind]);
+  }, [playing, held, current, rate, sentences, finish, autoNext, next.kind]);
 
   useEffect(() => {
     keepListening = false;
+    if (current > 0) scroller.current?.querySelector(`[data-sentence="${current}"]`)?.scrollIntoView({ block: 'center' });
+    // Opens at `start` once.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {
@@ -120,7 +131,7 @@ export default function Listen({ lesson, cards, onComplete, next }: ReaderLayout
         setCurrent(k);
         if (speechSupported) setPlaying(true);
       }}
-      className={`cursor-pointer rounded-sm transition-colors motion-reduce:transition-none ${k === current && (playing || current > 0) ? 'bg-[color-mix(in_srgb,var(--color-accent)_24%,transparent)] text-text-primary' : ''}`}
+      className={`cursor-pointer rounded-sm transition-colors motion-reduce:transition-none ${k === current && (playing || current > 0) ? 'bg-[color-mix(in_srgb,var(--pm-accent)_24%,transparent)] text-ink' : ''}`}
     >
       {sentences[k]}{' '}
     </span>
@@ -130,7 +141,7 @@ export default function Listen({ lesson, cards, onComplete, next }: ReaderLayout
     <div className="relative flex h-full flex-col">
       <div ref={scroller} className="min-h-0 flex-1 overflow-y-auto" data-testid="listen">
         <div className="mx-auto w-full max-w-2xl px-6 pb-10 pt-16 md:px-0">
-          <h1 className="mb-6 font-serif text-[2rem] font-medium leading-[1.12] tracking-tight text-text-primary md:text-[2.5rem]">{lesson.title}</h1>
+          <h1 className="mb-6 text-[2rem] font-medium leading-[1.12] tracking-tight text-ink md:text-[2.5rem]">{lesson.title}</h1>
           {sections.map(({ card, title, paragraphs }) =>
             card.type === 'quiz' || card.type === 'visualization' ? (
               <div key={card.id} className="-mx-6 my-6 md:mx-0">
@@ -139,10 +150,10 @@ export default function Listen({ lesson, cards, onComplete, next }: ReaderLayout
             ) : (
               <section key={card.id} className="mb-6">
                 {title !== undefined && card.type !== 'overview' && (
-                  <h2 className="mb-2 font-serif text-[calc(1.25rem*var(--reader-scale))] font-medium text-text-primary">{sentence(title)}</h2>
+                  <h2 className="mb-2 text-[calc(1.25rem*var(--reader-scale))] font-medium text-ink">{sentence(title)}</h2>
                 )}
                 {paragraphs.map((p, i) => (
-                  <p key={i} className="mb-3 text-[calc(1.0625rem*var(--reader-scale))] leading-[1.75] text-[var(--color-text-secondary)]">
+                  <p key={i} className="mb-3 text-[calc(1.0625rem*var(--reader-scale))] leading-[1.75] text-ink-2">
                     {card.type === 'overview' && i === 0 && title !== undefined && <span className="sr-only">{sentence(title)}</span>}
                     {p.map((k) => <Fragment key={k}>{sentence(k)}</Fragment>)}
                   </p>
@@ -151,25 +162,25 @@ export default function Listen({ lesson, cards, onComplete, next }: ReaderLayout
             ),
           )}
           <div ref={end} className="pt-6">
-            <EndCard lessonId={lesson.id} xpReward={lesson.xpReward} next={next} active={done} />
+            <EndCard moduleId={moduleId} lesson={lesson} next={next} active={done} />
           </div>
         </div>
       </div>
 
-      <div className="border-t border-white/[0.07] bg-base/90 backdrop-blur-sm">
+      <div className="border-t border-rule bg-bg">
         <div className="mx-auto flex w-full max-w-2xl flex-wrap items-center gap-x-3 gap-y-1 px-4 py-2 md:px-0">
-          <button type="button" onClick={toggle} disabled={!speechSupported} className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-[var(--color-accent)] px-4 text-sm font-medium text-[#1a1612] disabled:opacity-40">
+          <button type="button" onClick={toggle} disabled={!speechSupported} className="btn">
             {playing ? <Pause size={16} aria-hidden /> : <Play size={16} aria-hidden />}
             {playing ? 'Pause' : current > 0 && current < sentences.length ? 'Resume' : 'Play'}
           </button>
           <div role="group" aria-label="Speed" className="flex">
             {RATES.map((r) => (
-              <button key={r} type="button" aria-pressed={rate === r} onClick={() => setRate(r)} className={`min-h-11 min-w-11 rounded-md px-1.5 text-sm tabular-nums ${rate === r ? 'text-[var(--color-accent-bright)]' : 'text-[var(--color-text-muted)] hover:text-text-primary'}`}>
+              <button key={r} type="button" aria-pressed={rate === r} onClick={() => setRate(r)} className={`min-h-11 min-w-11 rounded-md px-1.5 text-sm tabular-nums ${rate === r ? 'text-accent' : 'text-ink-2 hover:text-ink'}`}>
                 {r}×
               </button>
             ))}
           </div>
-          <span className="text-xs text-[var(--color-text-muted)]" role="status" data-testid="listen-status">
+          <span className="text-xs text-ink-2" role="status" data-testid="listen-status">
             {problem ?? `${Math.min(current + 1, sentences.length)} of ${sentences.length}`}
           </span>
         </div>

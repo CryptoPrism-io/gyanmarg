@@ -14,21 +14,21 @@ const PAGE = 3;
 function PostBody({ card }: { card: Card }) {
   switch (card.type) {
     case 'quiz': return card.quiz ? <QuizCard quiz={card.quiz} /> : null;
-    case 'visualization': return <p className="text-[var(--color-text-secondary)]">An interactive card. Open the lesson to try it.</p>;
+    case 'visualization': return <p className="text-ink-2">An interactive card. Open the lesson to try it.</p>;
     case 'quote':
       return (
-        <blockquote className="font-serif text-[calc(1.25rem*var(--reader-scale))] italic leading-snug text-text-primary">
+        <blockquote className="text-[calc(1.25rem*var(--reader-scale))] italic leading-snug text-ink">
           {parseInline(card.quote?.text ?? card.content)}
-          {card.quote?.cite && <footer className="mt-2 text-sm not-italic text-[var(--color-text-muted)]">{parseInline(card.quote.cite)}</footer>}
+          {card.quote?.cite && <footer className="mt-2 text-sm not-italic text-ink-2">{parseInline(card.quote.cite)}</footer>}
         </blockquote>
       );
     case 'overview':
     case 'takeaway':
     case 'action':
-      return <p className="text-[calc(1.0625rem*var(--reader-scale))] leading-[1.65] text-[var(--color-text-secondary)]">{card.content}</p>;
+      return <p className="text-[calc(1.0625rem*var(--reader-scale))] leading-[1.65] text-ink-2">{card.content}</p>;
     default:
       return (
-        <div className="reader-prose text-[calc(1.0625rem*var(--reader-scale))] leading-[1.65] text-[var(--color-text-secondary)]">
+        <div className="reader-prose text-[calc(1.0625rem*var(--reader-scale))] leading-[1.65] text-ink-2">
           <Markdown content={card.content} />
         </div>
       );
@@ -49,16 +49,16 @@ function Post({ entry, card, index }: { entry: LoadedLesson; card: Card; index: 
         if (interactive || (e.target as HTMLElement).closest('a, button, input, table')) return;
         navigate(to);
       }}
-      className={`border-b border-white/[0.07] px-6 py-6 md:px-0 ${interactive ? '' : 'cursor-pointer'}`}
+      className={`border-b border-rule px-6 py-6 md:px-0 ${interactive ? '' : 'cursor-pointer'}`}
     >
-      <p className="mb-2 flex items-center justify-between gap-3 text-xs text-[var(--color-text-muted)]">
+      <p className="mb-2 flex items-center justify-between gap-3 text-xs text-ink-2">
         <span className="truncate">{moduleById.get(entry.moduleId)?.title} · {entry.lesson.title}</span>
-        <Link to={to} aria-label={`Open ${entry.lesson.title} at this card`} className="-my-3 grid h-11 w-11 shrink-0 place-items-center rounded-full hover:text-text-primary">
+        <Link to={to} aria-label={`Open ${entry.lesson.title} at this card`} className="-my-3 grid h-11 w-11 shrink-0 place-items-center rounded-full hover:text-ink">
           <ArrowUpRight size={16} aria-hidden />
         </Link>
       </p>
       {heading && !interactive && (
-        <h3 className={`mb-2 font-serif font-medium leading-snug text-text-primary ${card.type === 'overview' ? 'text-[1.625rem]' : 'text-[1.25rem]'}`}>{parseInline(heading)}</h3>
+        <h3 className={`mb-2 font-medium leading-snug text-ink ${card.type === 'overview' ? 'text-[1.625rem]' : 'text-[1.25rem]'}`}>{parseInline(heading)}</h3>
       )}
       <PostBody card={card} />
     </article>
@@ -133,7 +133,7 @@ export default function Feed({ moduleId, lesson, cards, onComplete }: ReaderLayo
   return (
     <div ref={scroller} className="h-full overflow-y-auto overscroll-contain" data-testid="feed">
       <div className="mx-auto w-full max-w-xl pb-24 pt-14">
-        <p className="px-6 pb-2 text-sm text-[var(--color-accent)] md:px-0">For you · from {moduleById.get(moduleId)?.title} and related modules</p>
+        <p className="px-6 pb-2 text-sm text-accent md:px-0">For you · from {moduleById.get(moduleId)?.title} and related modules</p>
         {entries.map((entry) => (
           <section key={entry.lesson.id} data-lesson={entry.lesson.id} aria-label={entry.lesson.title}>
             {entry.cards.map((card, i) => (
@@ -142,7 +142,7 @@ export default function Feed({ moduleId, lesson, cards, onComplete }: ReaderLayo
             <div data-lesson-end={entry.lesson.id} className="h-px" />
           </section>
         ))}
-        <div ref={bottom} className="px-6 py-10 text-center text-sm text-[var(--color-text-muted)]" aria-live="polite">
+        <div ref={bottom} className="px-6 py-10 text-center text-sm text-ink-2" aria-live="polite">
           {exhausted ? (
             <Link to="/" className="underline underline-offset-4">You have read everything here. Back to the Library</Link>
           ) : loading ? (

@@ -1,8 +1,11 @@
 // Walks every screen, every redirect, and a full lesson read into the next one, at desktop and phone width.
-// Then reads a lesson into the next one in every reading mode, with quiz checks off and on.
-// Fails on any page error. Optional third argument: a directory for screenshots. --modes runs only the reading modes.
+// Then reads a lesson into the next one in every reading mode, with quiz checks off and on, and works the
+// quick settings sheet: mode switch at the same card, text size, holding timed modes, Read twice into the next lesson.
+// First it runs a theme pass: both device schemes on Auto, then a choice from Settings, which must paint before the app script runs.
+// Then the You screen in both themes: a seeded month of reading (opened from the header pill, Review 5, a path pick) and a new reader.
+// Fails on any page error. Optional third argument: a directory for screenshots. --modes runs only the reading modes, --you only the You screen.
 //   npm run build && npx vite preview --port 4173
-//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes]
+//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you]
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -11,16 +14,18 @@ const args = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 const BASE = args[0] || 'http://localhost:4173';
 const SHOTS = args[1];
 const ONLY_MODES = process.argv.includes('--modes');
+const ONLY_YOU = process.argv.includes('--you');
 const WIDTHS = [
   { name: 'desktop', viewport: { width: 1440, height: 900 }, isMobile: false },
   { name: 'phone', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
 ];
 
 const SCREENS = [
-  { path: '/', heading: 'Library' },
+  { path: '/', heading: 'The library' },
   { path: '/m/stoicism', heading: 'Stoicism' },
   { path: '/m/stoicism/stoic-001', heading: 'What is Stoicism' },
   { path: '/settings', heading: 'Settings' },
+  { path: '/you', heading: 'Your reading' },
   { path: '/privacy', heading: 'Privacy Policy' },
   { path: '/terms', heading: 'Terms' },
   { path: '/no-such-page', heading: 'Page not found' },
@@ -117,6 +122,7 @@ const STEP = {
   focus: (page) => page.keyboard.press('Enter'),
   listen: (page) => wheel(page, 700),
   speed: (page) => page.getByRole('button', { name: 'Skip to the end' }).click(),
+  twice: (page) => page.keyboard.press('ArrowRight'),
 };
 
 async function readInMode(page, mode, onMiddle) {
@@ -126,6 +132,114 @@ async function readInMode(page, mode, onMiddle) {
     await page.waitForTimeout(mode === 'article' || mode === 'listen' ? 120 : 60);
   }
   return visible(page, 'next-stop');
+}
+
+const stored = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-user')).state.reader);
+const twiceAt = (page) => page.evaluate(() => { const t = document.querySelector('[data-testid="twice"]'); return t ? { phase: t.dataset.phase, card: Number(t.dataset.card) } : null; });
+const waitForPhase = (page, phase, minCard = 0, timeout = 20000) =>
+  page.waitForFunction(([p, c]) => { const t = document.querySelector('[data-testid="twice"]'); return t && t.dataset.phase === p && Number(t.dataset.card) >= c; }, [phase, minCard], { timeout }).then(() => true, () => false);
+/** Read twice's timers run at this share of real time; set on the page, read as each timer starts. */
+const speedUp = (page, scale) => page.evaluate((s) => { window.__readerTimeScale = s; }, scale);
+
+async function checkQuickSheet(page, w, check, tag) {
+  await page.goto(BASE + '/');
+  await setPrefs(page, { mode: 'reels' });
+  await page.goto(BASE + '/m/stoicism/stoic-001');
+  await page.locator('.reel-scroller').waitFor();
+  for (let i = 0; i < 3; i++) {
+    await page.keyboard.press('ArrowDown');
+    await page.waitForTimeout(450);
+  }
+  const trigger = page.getByTestId('quick-settings');
+  const box = await trigger.boundingBox();
+  check(box.width >= 44 && box.height >= 44 && (await trigger.getAttribute('aria-label')) === 'Reading settings', tag(`the Aa button is a labelled 44px control (${box.width}x${box.height})`));
+  await page.keyboard.press('s');
+  const sheet = page.getByRole('dialog', { name: 'Reading' });
+  check(await sheet.isVisible(), tag('s opens the reading sheet'));
+  await shot(page, w.name, 'sheet-open');
+  let inside = true;
+  for (let i = 0; i < 16; i++) {
+    await page.keyboard.press(i % 5 === 4 ? 'Shift+Tab' : 'Tab');
+    inside &&= await page.evaluate(() => Boolean(document.activeElement?.closest('[role="dialog"]')));
+  }
+  check(inside, tag('Tab and Shift+Tab keep focus inside the sheet'));
+  const small = await sheet.evaluate((el) => [...el.querySelectorAll('button, label')].filter((e) => { const r = e.getBoundingClientRect(); return r.width > 1 && (r.width < 44 || r.height < 44); }).map((e) => e.getAttribute('aria-label') || e.textContent.trim().slice(0, 20)));
+  check(small.length === 0, tag(`every sheet control is at least 44px (${small.join(', ') || 'none smaller'})`));
+
+  await sheet.getByText('Stories', { exact: true }).click();
+  await page.getByTestId('stories').waitFor();
+  const slide = await page.locator('[data-testid="stories"]').locator('xpath=..').locator('p.sr-only').textContent();
+  check(/^Slide 4 of/.test(slide) && (await sheet.isVisible()), tag(`switching reels to stories mid-lesson keeps card 4 and the sheet (${slide})`));
+  await sheet.getByText('Read twice', { exact: true }).click();
+  await page.getByTestId('twice').waitFor();
+  check((await twiceAt(page)).card === 3, tag(`switching on to Read twice keeps card 4 (card ${(await twiceAt(page)).card + 1})`));
+  check((await sheet.getByRole('group', { name: 'Speed' }).count()) === 1 && (await sheet.getByRole('group', { name: 'Review time' }).count()) === 1, tag('Read twice shows its speed and review time in the sheet'));
+
+  const before = (await stored(page)).fontScale;
+  await sheet.getByRole('button', { name: 'More text size' }).click();
+  await page.keyboard.press(']');
+  const scale = await page.evaluate(() => getComputedStyle(document.querySelector('[style*="--reader-scale"]')).getPropertyValue('--reader-scale').trim());
+  check((await stored(page)).fontScale === Math.round((before + 0.1) * 100) / 100 && Number(scale) === (await stored(page)).fontScale, tag(`the + button and ] each raise the text size, stored and applied (${before} to ${scale})`));
+  await page.keyboard.press('Escape');
+  check(!(await sheet.isVisible()) && (await page.evaluate(() => document.activeElement?.dataset.testid)) === 'quick-settings', tag('Esc closes the sheet and focus returns to the Aa button'));
+  await page.keyboard.press('[');
+  check((await stored(page)).fontScale === Math.round((before + 0.05) * 100) / 100 && /Text \d+%/.test(await page.locator('[aria-live="polite"]').filter({ hasText: 'Text' }).first().textContent()), tag('[ lowers the text size with the sheet closed and says so'));
+  await page.keyboard.press('=');
+  check((await stored(page)).wpm === 375, tag(`= raises the speed (${(await stored(page)).wpm})`));
+  await page.keyboard.press('s');
+  await page.keyboard.press('s');
+  check(!(await sheet.isVisible()), tag('s closes the sheet again'));
+
+  await page.goto(BASE + '/');
+  await setPrefs(page, { mode: 'speed' });
+  await page.goto(BASE + '/m/stoicism/stoic-001');
+  await page.getByRole('button', { name: 'Start' }).click();
+  await page.waitForTimeout(500);
+  await page.keyboard.press('s');
+  const held = await page.getByTestId('rsvp-word').textContent();
+  await page.waitForTimeout(900);
+  const stillHeld = await page.getByTestId('rsvp-word').textContent();
+  await page.keyboard.press('Escape');
+  await page.waitForTimeout(900);
+  const resumed = await page.getByTestId('rsvp-word').textContent();
+  check(held === stillHeld && resumed !== held, tag(`speed read holds while the sheet is open and resumes on close ("${held}", "${stillHeld}", "${resumed}")`));
+
+  await page.goto(BASE + '/');
+  await setPrefs(page, { mode: 'twice' });
+  await page.goto(BASE + '/m/stoicism/stoic-001');
+  await page.getByTestId('twice').waitFor();
+  await speedUp(page, 0.25);
+  check(await waitForPhase(page, 'flash', 1), tag('Read twice moves from the cover to the first fast pass by itself'));
+  await page.keyboard.press(' ');
+  await shot(page, w.name, 'twice-flash');
+  const paused = await twiceAt(page);
+  await page.waitForTimeout(400);
+  check(JSON.stringify(paused) === JSON.stringify(await twiceAt(page)), tag('space pauses Read twice'));
+  await page.keyboard.press(' ');
+  check(await waitForPhase(page, 'hold', 1), tag('after the fast pass the whole card stays up to read again'));
+  await page.keyboard.press(' ');
+  await shot(page, w.name, 'twice-hold');
+  await page.keyboard.press('ArrowLeft');
+  check((await twiceAt(page)).phase === 'flash' && (await twiceAt(page)).card === paused.card, tag('left repeats the card from its fast pass'));
+  await page.keyboard.press('ArrowRight');
+  check((await twiceAt(page)).card === paused.card + 1, tag('right skips to the next card'));
+
+  await page.goto(BASE + '/');
+  await setPrefs(page, { mode: 'twice', autoNext: true, quizzes: true });
+  await page.goto(BASE + '/m/stoicism/stoic-001');
+  await page.getByTestId('twice').waitFor();
+  await speedUp(page, 0.02);
+  await page.waitForURL('**/m/stoicism/stoic-002', { timeout: 30000 }).catch(() => {});
+  const done = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress') || '{"state":{"completed":[]}}').state.completed);
+  check(new URL(page.url()).pathname === '/m/stoicism/stoic-002' && done.includes('stoic-001'), tag('Read twice plays through stoic-001, records it and opens stoic-002 by itself'));
+  check(await waitForPhase(page, 'flash', 1), tag('Read twice keeps playing in the next lesson'));
+  const waiting = await waitForPhase(page, 'wait', 1);
+  const quizCard = await twiceAt(page);
+  await page.waitForTimeout(300);
+  check(waiting && JSON.stringify(quizCard) === JSON.stringify(await twiceAt(page)), tag(`a quiz card waits for an answer (card ${quizCard.card + 1})`));
+  await page.getByTestId('quiz').getByRole('button').first().click();
+  await page.getByTestId('next-stop').waitFor({ timeout: 15000 }).catch(() => {});
+  check(await visible(page, 'next-stop'), tag('after the answer Read twice runs on to the end card'));
 }
 
 async function checkModes(page, w, check, tag) {
@@ -161,7 +275,8 @@ async function checkModes(page, w, check, tag) {
     await page.waitForURL('**/m/stoicism/stoic-002', { timeout: 10000 }).catch(() => {});
     check(new URL(page.url()).pathname === '/m/stoicism/stoic-002', tag(`${mode}: Next opens stoic-002 (at ${new URL(page.url()).pathname})`));
     await page.waitForTimeout(400);
-    const text = await page.locator('main, #root').first().innerText();
+    // The heading, not the page: the desktop spread lists the level's lessons, stoic-001 among them.
+    const text = await page.locator('h1').first().textContent().catch(() => '');
     check(!text.includes(lessonTitle['stoic-001']) || mode === 'article', tag(`${mode}: the next lesson replaces the last one`));
   }
 
@@ -201,6 +316,8 @@ async function checkModes(page, w, check, tag) {
   const opened = await page.evaluate(() => document.querySelector('.reel-scroller')?.scrollTop ?? -1);
   check(opened > 0, tag(`feed: a post opens its lesson at that card (${postHref}, scrollTop ${opened})`));
 
+  await checkQuickSheet(page, w, check, tag);
+
   for (const quizzes of [false, true]) {
     await page.goto(BASE + '/');
     await setPrefs(page, { mode: 'reels', quizzes });
@@ -220,9 +337,179 @@ async function checkModes(page, w, check, tag) {
   }
 }
 
+const THEME_COLOR = { dark: '#17140F', light: '#E8EBF0' };
+const BG = { dark: 'rgb(23, 20, 15)', light: 'rgb(232, 235, 240)' };
+const painted = (page) =>
+  page.evaluate(() => ({ theme: document.documentElement.dataset.theme, meta: document.querySelector('meta[name="theme-color"]').content, bg: getComputedStyle(document.body).backgroundColor }));
+
+/** Both themes: Auto follows the device, the choice in Settings wins and is applied before the app's script runs. */
+async function checkThemes(browser, w) {
+  const tag = (msg) => `[${w.name} themes] ${msg}`;
+  for (const scheme of ['dark', 'light']) {
+    const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce', colorScheme: scheme });
+    const page = await ctx.newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+    await page.goto(BASE + '/');
+    await page.evaluate(() => localStorage.clear());
+    for (const s of SCREENS) {
+      await page.goto(BASE + s.path);
+      const text = await h1(page);
+      const p = await painted(page);
+      check(text.includes(s.heading) && p.theme === scheme && p.meta === THEME_COLOR[scheme] && p.bg === BG[scheme], tag(`${scheme} device, Auto: ${s.path} is ${p.theme} (${p.bg}, theme-color ${p.meta})`));
+    }
+    await setPrefs(page, { mode: 'pages' });
+    await page.goto(BASE + '/m/stoicism/stoic-001');
+    check(await readInMode(page, 'pages'), tag(`${scheme} device: a lesson in book pages reads to its Next button`));
+
+    const other = scheme === 'dark' ? 'light' : 'dark';
+    await page.goto(BASE + '/settings');
+    await page.getByRole('radiogroup', { name: 'Theme' }).getByRole('radio', { name: other === 'dark' ? 'Dark' : 'Light', exact: true }).click();
+    const switched = await painted(page);
+    check(switched.theme === other && switched.meta === THEME_COLOR[other] && switched.bg === BG[other], tag(`choosing ${other} in Settings repaints at once (${switched.bg})`));
+    await page.route('**/assets/index-*.js', async (route) => { await new Promise((r) => setTimeout(r, 1500)); await route.continue(); });
+    const reload = page.reload();
+    await page.waitForTimeout(600);
+    const early = await painted(page);
+    check(early.theme === other && early.meta === THEME_COLOR[other], tag(`a reload paints ${other} before the app script runs (${early.theme})`));
+    await reload;
+    await page.unroute('**/assets/index-*.js');
+    await page.goto(BASE + '/m/stoicism/stoic-001');
+    await page.getByTestId('quick-settings').click();
+    await page.getByRole('dialog', { name: 'Reading' }).getByText('Auto', { exact: true }).first().click();
+    check((await painted(page)).theme === scheme, tag(`Auto in the reading sheet follows the ${scheme} device again`));
+    check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+    await ctx.close();
+  }
+}
+
+const DAY_MS = 86_400_000;
+
+/** A month of reading: stoicism most days, a few habit lessons, two left early, a saved quote. Synthetic, for the smoke only. */
+function seededProgress() {
+  const now = Date.now();
+  const lessons = [...Array.from({ length: 10 }, (_, i) => ['stoicism', `stoic-${String(i + 1).padStart(3, '0')}`]), ...[1, 2, 3, 4].map((i) => ['personal-development', `mm-habits-00${i}`])];
+  const modes = ['reels', 'reels', 'pages', 'article', 'reels', 'focus', 'speed'];
+  const hours = [7, 13, 20, 22, 8, 19, 21];
+  const sessions = lessons.map(([moduleId, lessonId], i) => {
+    const start = new Date(now - (lessons.length - i) * 2 * DAY_MS);
+    start.setHours(hours[i % hours.length], 15, 0, 0);
+    const activeSeconds = 280 + (i % 5) * 60;
+    const completed = i !== 4 && i !== 9;
+    return {
+      lessonId, moduleId, startedAt: start.toISOString(), endedAt: new Date(start.getTime() + activeSeconds * 1000).toISOString(),
+      activeSeconds, cardsSeen: completed ? 10 : 6, totalCards: 10, mode: modes[i % modes.length], completed, wordsRead: Math.round(activeSeconds * 3.6),
+    };
+  });
+  const completed = sessions.filter((v) => v.completed).map((v) => v.lessonId);
+  const today = new Date(now).toISOString().slice(0, 10);
+  return JSON.stringify({
+    state: {
+      completed, xp: completed.length * 50, level: 1, streak: { current: 2, longest: 5, lastActiveDate: today },
+      lastRead: { moduleId: 'stoicism', lessonId: 'stoic-010', at: new Date(now - DAY_MS).toISOString() },
+      starredCards: [{ cardId: 'stoic-001#q', lessonId: 'stoic-001', moduleId: 'stoicism', cardType: 'quote', title: 'Epictetus', content: 'Make the best use of what is in your power, and take the rest as it happens.', starredAt: new Date(now - DAY_MS).toISOString() }],
+      bookmarks: [], readingLog: { sessions, rollups: [], rolledBefore: null }, reviewedAt: {},
+    },
+    version: 2,
+  });
+}
+
+async function youShot(page, name) {
+  if (!SHOTS) return;
+  const dir = path.join(SHOTS, 'you');
+  fs.mkdirSync(dir, { recursive: true });
+  await page.locator('#app-loader').waitFor({ state: 'detached', timeout: 10000 }).catch(() => {});
+  await page.waitForTimeout(250);
+  await page.screenshot({ path: path.join(dir, `${name}.png`), fullPage: true });
+}
+
+/** The You screen in both themes: seeded with a month of reading, then as a brand-new reader. */
+async function checkYou(browser, w) {
+  for (const scheme of ['dark', 'light']) {
+    const tag = (msg) => `[${w.name} you ${scheme}] ${msg}`;
+    const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce', colorScheme: scheme });
+    let page = await ctx.newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+    const name = (state, tab) => `${w.name}-${scheme}-${state}-${tab}`;
+
+    await page.goto(BASE + '/');
+    await page.evaluate((seed) => { localStorage.clear(); localStorage.setItem('gyanmarg-progress', seed); }, seededProgress());
+    await page.goto(BASE + '/');
+    const pill = page.getByTestId('header-stats');
+    await pill.waitFor();
+    const box = await pill.boundingBox();
+    const label = await pill.getAttribute('aria-label');
+    check(box.height >= 44 && box.width >= 44 && /^You: 2 days, 600 XP$/.test(label), tag(`the header pill is a labelled 44px link (${Math.round(box.width)}x${Math.round(box.height)}, "${label}")`));
+    await pill.click();
+    await page.waitForURL((u) => u.pathname === '/you');
+    check(await page.locator('h1', { hasText: 'Your reading' }).waitFor().then(() => true, () => false), tag('the pill opens You'));
+
+    const totals = (await page.getByTestId('you-totals').textContent()).replace(/\s+/g, ' ');
+    check(/Lessons read\s*12/.test(totals) && /Minutes read\s*[1-9]/.test(totals) && /Days active\s*14/.test(totals) && /Longest streak\s*5 days/.test(totals), tag(`Reading shows the seeded totals (${totals})`));
+    const cells = await page.getByTestId('you-calendar').locator('span').count();
+    check(cells === 84, tag(`the calendar has twelve weeks of days (${cells})`));
+    check((await page.getByTestId('you-top-modules').locator('li').count()) === 2 && /\d+%/.test(await page.getByTestId('you-pace').textContent()), tag('most-read modules and the completion rate show'));
+    await youShot(page, name('seeded', 'reading'));
+
+    await page.getByTestId('you-tab-remember').click();
+    check(new URL(page.url()).searchParams.get('tab') === 'remember', tag('the tab is kept in the URL'));
+    const first = (await page.getByTestId('you-review').locator('h3').textContent()).trim();
+    await page.getByTestId('you-review-show').click();
+    await page.waitForFunction(() => !document.querySelector('[data-testid="you-review-note"]').textContent.includes('Loading'), null, { timeout: 10000 }).catch(() => {});
+    const note = await page.getByTestId('you-review-note').textContent();
+    check(note.length > 20 && !note.includes('Loading'), tag(`Review 5 shows the lesson's note ("${first}": ${note.trim().slice(0, 40)})`));
+    await page.getByTestId('you-review-next').click();
+    const reviewed = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state.reviewedAt);
+    check(Object.keys(reviewed).length === 1 && (await page.getByTestId('you-review').textContent()).includes('2 of 5'), tag(`Reviewed, next marks the note reviewed and moves on (${Object.keys(reviewed).join(', ')})`));
+    check((await page.getByTestId('you-saved').textContent()).includes('Make the best use'), tag('the saved quote is listed'));
+    await page.waitForFunction(() => [...document.querySelectorAll('[data-testid="you-notes"]')].every((g) => !g.textContent.includes('Loading')), null, { timeout: 10000 }).catch(() => {});
+    const groups = await page.getByTestId('you-notes').allTextContents();
+    check(groups.length === 2 && groups.every((g) => !g.includes('Loading')), tag(`notes are grouped by module (${groups.length} groups)`));
+    await youShot(page, name('seeded', 'remember'));
+
+    await page.getByTestId('you-tab-path').click();
+    const bal = await page.getByTestId('you-balance').textContent();
+    check(/Reading feels (too easy|just right|too hard)/.test(bal) && bal.includes('You finished'), tag(`Your path states the balance with its evidence (${bal.replace(/\s+/g, ' ').slice(0, 90)})`));
+    const picks = page.getByTestId('you-pick');
+    const kinds = await picks.evaluateAll((els) => els.map((e) => e.dataset.kind));
+    check(kinds.join() === 'comfort,just right,stretch', tag(`three picks: ${kinds.join(', ')}`));
+    await youShot(page, name('seeded', 'path'));
+    const start = picks.first().getByTestId('you-pick-start');
+    const target = await start.getAttribute('href');
+    const pickTitle = (await picks.first().locator('h3').textContent()).trim();
+    await start.click();
+    await page.waitForURL((u) => u.pathname === target);
+    check(await page.locator('h1', { hasText: pickTitle }).waitFor().then(() => true, () => false), tag(`Start opens the pick's lesson (${target}, "${pickTitle}")`));
+    check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+    await ctx.close();
+
+    const fresh = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce', colorScheme: scheme });
+    page = await fresh.newPage();
+    errors.length = 0;
+    page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+    await page.goto(BASE + '/you');
+    check((await page.getByTestId('you-empty').textContent()).includes('Finish your first lesson'), tag('a new reader sees what to do first on Reading'));
+    check((await page.getByTestId('you-empty-start').getAttribute('href')).startsWith('/m/'), tag('the empty state starts a lesson'));
+    await youShot(page, name('empty', 'reading'));
+    await page.getByTestId('you-tab-remember').click();
+    check(await page.getByTestId('you-empty').filter({ hasText: 'your notes start here' }).waitFor().then(() => true, () => false), tag('a new reader sees an empty Things to remember'));
+    await youShot(page, name('empty', 'remember'));
+    await page.getByTestId('you-tab-path').click();
+    await page.getByTestId('you-balance').waitFor();
+    check((await page.getByTestId('you-pick').count()) === 3 && (await page.getByTestId('you-balance').textContent()).includes('opened 0 lessons'), tag('a new reader gets three first lessons and a plain note on the balance'));
+    await youShot(page, name('empty', 'path'));
+
+    check(errors.length === 0, tag(`new reader: no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+    await fresh.close();
+  }
+}
+
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome' });
-  for (const w of WIDTHS) {
+  if (!ONLY_YOU) for (const w of WIDTHS) await checkThemes(browser, w);
+  if (!ONLY_MODES) for (const w of WIDTHS) await checkYou(browser, w);
+  for (const w of ONLY_YOU ? [] : WIDTHS) {
     const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce' });
     const page = await ctx.newPage();
     const errors = [];
@@ -268,6 +555,9 @@ async function checkModes(page, w, check, tag) {
     check(/\+\d+ XP/.test(stats), tag(`the end card shows the XP earned (${stats.trim()})`));
     const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state);
     check(stored.completed.includes('stoic-001') && stored.xp > 0, tag(`finishing records the lesson and XP (xp ${stored.xp})`));
+    const visit = stored.readingLog.sessions.find((v) => v.lessonId === 'stoic-001');
+    check(visit && visit.completed && visit.mode === 'reels' && visit.cardsSeen === visit.totalCards && visit.totalCards > 3 && visit.activeSeconds > 0 && visit.wordsRead > 200,
+      tag(`finishing logs the visit (${visit ? `${visit.cardsSeen}/${visit.totalCards} cards, ${visit.activeSeconds}s, ${visit.wordsRead} words` : 'none'})`));
     check((await page.getByTestId('next-stop').textContent()).includes('Next lesson'), tag('the end card offers the next lesson'));
     const fill = await page.getByTestId('next-stop').evaluate((e) => getComputedStyle(e).backgroundColor);
     check(fill !== 'rgba(0, 0, 0, 0)', tag(`the Next lesson button is filled with the accent (${fill})`));
@@ -278,6 +568,8 @@ async function checkModes(page, w, check, tag) {
     const top = await page.evaluate(() => document.querySelector('.reel-scroller').scrollTop);
     const firstTitle = await h1(page);
     check(top === 0 && firstTitle.length > 0, tag(`Next lesson opens the next lesson at its first card (scrollTop ${top}, "${firstTitle.trim().slice(0, 40)}")`));
+    const visits = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state.readingLog.sessions.map((v) => v.lessonId));
+    check(visits.filter((id) => id === 'stoic-001').length === 1, tag(`leaving a finished lesson updates its visit instead of adding one (${visits.join(', ')})`));
 
     await page.goto(BASE + '/m/stoicism/stoic-008');
     await readToEnd(page);
@@ -294,6 +586,22 @@ async function checkModes(page, w, check, tag) {
     await page.getByTestId('continue').waitFor();
     check((await page.getByTestId('continue').getAttribute('href')) === '/m/stoicism/stoic-080', tag('the Continue row resumes the last lesson read'));
     check(/XP/.test(await page.getByTestId('header-stats').textContent()), tag('the header shows XP'));
+
+    await page.goto(BASE + '/you?tab=remember');
+    const notes = page.getByTestId('you-notes').first();
+    await notes.waitFor();
+    await page.waitForFunction(() => !document.querySelector('[data-testid="you-notes"]').textContent.includes('Loading'), null, { timeout: 10000 }).catch(() => {});
+    const notesText = await notes.textContent();
+    check(notesText.includes('Stoicism') && !notesText.includes('Loading') && notesText.length > 200, tag(`You lists the takeaways of finished lessons (${notesText.trim().slice(0, 60)})`));
+    await page.getByTestId('you-tab-reading').click();
+    const totalsText = await page.getByTestId('you-totals').textContent();
+    check(/Lessons read[^0-9]*[1-9]/.test(totalsText) && !/Minutes read0/.test(totalsText.replace(/\s/g, '')), tag(`You counts lessons and minutes from the log (${totalsText.replace(/\s+/g, ' ').slice(0, 80)})`));
+    await page.getByTestId('you-tab-path').click();
+    await page.getByTestId('you-balance').waitFor();
+    check((await page.getByTestId('you-pick').count()) === 3, tag('You offers a comfort, a just-right and a stretch pick'));
+
+    await page.goto(BASE + '/');
+    await page.getByTestId('continue').waitFor();
     await shot(page, w.name, 'library');
 
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
@@ -321,7 +629,7 @@ async function checkModes(page, w, check, tag) {
     await page.goto(BASE + '/');
     await page.getByTestId('continue').waitFor();
     const legacy = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')));
-    check(legacy.version === 1 && legacy.state.xp === 1730 && legacy.state.completed.length === 3 && legacy.state.streak.current === 6, tag('a reader from before the store versions keeps XP, lessons and streak'));
+    check(legacy.version === 2 && legacy.state.readingLog.sessions.length === 0 && legacy.state.xp === 1730 && legacy.state.completed.length === 3 && legacy.state.streak.current === 6, tag('a reader from before the store versions keeps XP, lessons and streak'));
     check((await page.getByTestId('header-stats').textContent()).includes('1,730'), tag('their XP shows in the header'));
 
     check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));

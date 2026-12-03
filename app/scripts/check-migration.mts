@@ -114,7 +114,8 @@ try {
 
   const storedProgress = JSON.parse(disk.get(KEYS.progress)!);
   const storedPrefs = JSON.parse(disk.get(KEYS.prefs)!);
-  assert(storedProgress.version === 1 && storedPrefs.version === 1, 'both keys are rewritten at version 1');
+  assert(storedProgress.version === 2 && storedPrefs.version === 1, `progress is rewritten at version 2 and prefs at version 1 (${storedProgress.version}, ${storedPrefs.version})`);
+  assert(same(storedProgress.state.readingLog, m.EMPTY_PROGRESS.readingLog) && same(storedProgress.state.reviewedAt, {}), 'a pre-version reader starts with an empty reading log');
   assert(same(sorted(storedProgress.state.completed), union) && storedProgress.state.xp === 1730, 'the rewritten progress key holds the migrated data');
   const dead = ['pendingLevelUp', 'pendingVizUnlock', 'unlockedVisualizations', 'weeklyChallenge', 'notificationSchedule', 'userProgress', 'pathwayProgress'];
   assert(dead.every((k) => !(k in storedProgress.state)), 'dead state is gone from the progress key');
@@ -123,6 +124,11 @@ try {
 
   await useProgress.persist.rehydrate();
   assert(same(sorted(useProgress.getState().completed), union) && useProgress.getState().xp === 1730, 'a second load of the version 1 key changes nothing');
+
+  disk.set(KEYS.prefs, JSON.stringify({ state: { name: 'Asha', favoriteModules: [], reader: { mode: 'speed', quizzes: true, showXp: true, showStreak: true, celebrations: false, autoNext: true, endless: true, fontScale: 1.2 } }, version: 1 }));
+  await usePrefs.persist.rehydrate();
+  const v1Reader = usePrefs.getState().reader;
+  assert(v1Reader.mode === 'speed' && v1Reader.quizzes && v1Reader.fontScale === 1.2 && v1Reader.wpm === 350 && v1Reader.reviewSeconds === 'auto', `a version 1 key saved before speed and review time existed loads them at their defaults (${v1Reader.wpm}, ${v1Reader.reviewSeconds})`);
 
   useProgress.getState().completeLesson('stoic-001', 100);
   assert(useProgress.getState().xp === 1730, 'finishing an already completed lesson adds no XP');
@@ -142,6 +148,12 @@ try {
   const chosen = m.toPrefsData({ reader: { mode: 'pages', endless: false, fontScale: 1.2 } }).reader;
   assert(chosen.mode === 'pages' && chosen.endless === false && chosen.fontScale === 1.2 && chosen.autoNext === true, 'a stored reading mode not built yet is kept, and missing fields take defaults');
   assert(m.toPrefsData({ reader: { mode: 'chat', fontScale: 9 } }).reader.mode === 'reels' && m.toPrefsData({ reader: { fontScale: 9 } }).reader.fontScale === 1.4, 'an unknown mode reads as reels and text size is clamped');
+  assert(m.DEFAULT_READER.wpm === 350 && m.DEFAULT_READER.reviewSeconds === 'auto' && chosen.wpm === 350 && chosen.reviewSeconds === 'auto', 'prefs stored before speed and review time existed read as 350 words a minute and auto review');
+  const paced = m.toPrefsData({ reader: { mode: 'twice', wpm: 425, reviewSeconds: 6 } }).reader;
+  assert(paced.mode === 'twice' && paced.wpm === 425 && paced.reviewSeconds === 6, 'Read twice, its speed and its review time are kept');
+  const wild = m.toPrefsData({ reader: { wpm: 5000, reviewSeconds: 0.5 } }).reader;
+  const junk = m.toPrefsData({ reader: { wpm: 'fast', reviewSeconds: 'later' } }).reader;
+  assert(wild.wpm === 600 && wild.reviewSeconds === 2 && junk.wpm === 350 && junk.reviewSeconds === 'auto', `speed and review time are clamped, junk falls back (${wild.wpm}, ${wild.reviewSeconds}, ${junk.wpm}, ${junk.reviewSeconds})`);
 
   const migrated = m.toProgressData(legacyProgress);
   const cloudDoc = { uid: 'u1', user: legacyUser, progress: legacyProgress, habits: { habits: [], completions: [] }, spacedRepetition: JSON.parse(spacedBlob).state };
@@ -165,6 +177,55 @@ try {
 
   const firstEver = wire.planSync({ progress: migrated, prefs: m.toPrefsData(legacyUser), spacedRepetition: JSON.parse(spacedBlob).state }, null);
   assert(m.toProgressData(firstEver.push!.progress).completed.length === 6 && (firstEver.push!.spacedRepetition as { totalReviews: number }).totalReviews === 12, 'a first sign-in uploads this device as the cloud copy');
+
+  const log = await server.ssrLoadModule('/src/state/readingLog.ts');
+  const visit = (lessonId: string, startedAt: string, extra: Record<string, unknown> = {}) => ({
+    lessonId, moduleId: 'stoicism', startedAt, endedAt: startedAt, activeSeconds: 240, cardsSeen: 10, totalCards: 10, mode: 'reels', completed: true, wordsRead: 900, ...extra,
+  });
+  const v1Key = { state: { ...m.toProgressData(legacyProgress), readingLog: undefined, reviewedAt: undefined }, version: 1 };
+  disk.set(KEYS.progress, JSON.stringify(v1Key));
+  await useProgress.persist.rehydrate();
+  const fromV1 = useProgress.getState();
+  assert(same(sorted(fromV1.completed), union) && fromV1.xp === 1730 && fromV1.starredCards.length === 2, 'a version 1 key saved before the reading log keeps every lesson, XP and saved card');
+  assert(fromV1.readingLog.sessions.length === 0 && fromV1.readingLog.rollups.length === 0 && same(fromV1.reviewedAt, {}), 'a version 1 key loads with an empty reading log');
+  assert(JSON.parse(disk.get(KEYS.progress)!).version === 2, 'the version 1 key is rewritten at version 2');
+
+  useProgress.getState().logSession(visit('stoic-001', '2026-12-03T08:00:00.000Z', { completed: false, cardsSeen: 4, activeSeconds: 60 }));
+  useProgress.getState().logSession(visit('stoic-001', '2026-12-03T08:00:00.000Z', { endedAt: '2026-12-03T08:05:00.000Z' }));
+  useProgress.getState().logSession(visit('stoic-002', '2026-12-03T09:00:00.000Z'));
+  useProgress.getState().markReviewed('stoic-001');
+  const logged = useProgress.getState();
+  assert(logged.readingLog.sessions.length === 2 && logged.readingLog.sessions[0].completed && logged.readingLog.sessions[0].activeSeconds === 240, 'writing the same visit on finishing and again on leaving keeps one entry, the later one');
+  const savedKey = JSON.parse(disk.get(KEYS.progress)!);
+  assert(savedKey.state.readingLog.sessions.length === 2 && typeof savedKey.state.reviewedAt['stoic-001'] === 'string', 'the log and review dates are written to the progress key');
+
+  const imported = m.mergeProgress(m.EMPTY_PROGRESS, m.toProgressData(savedKey.state));
+  assert(same(imported.readingLog, logged.readingLog) && same(imported.reviewedAt, logged.reviewedAt), 'an exported backup imports with its reading log and review dates');
+  const reimported = m.mergeProgress(imported, m.toProgressData(savedKey.state));
+  assert(same(reimported.readingLog, imported.readingLog), 'importing the same backup twice adds nothing');
+
+  const many = Array.from({ length: log.LOG_LIMIT + 5 }, (_, i) => visit(`stoic-${i}`, new Date(Date.UTC(2026, 0, 1) + i * 3_600_000).toISOString()));
+  const full = many.reduce((acc: unknown, s: unknown) => log.recordSession(acc, s), log.EMPTY_LOG);
+  const tallied = log.allTallies(full);
+  const sum = (k: string) => tallied.reduce((n: number, t: Record<string, number>) => n + t[k], 0);
+  assert(full.sessions.length === log.LOG_LIMIT && full.rolledBefore === many[5].startedAt, `the log keeps the newest ${log.LOG_LIMIT} visits (${full.sessions.length})`);
+  assert(sum('sessions') === many.length && sum('activeSeconds') === many.length * 240 && sum('wordsRead') === many.length * 900, 'visits past the cap are rolled into tallies, so totals stay exact');
+  assert(same(log.mergeLogs(full, full), full), 'merging a capped log with itself changes nothing');
+  const olderDevice = many.slice(0, 10).reduce((acc: unknown, s: unknown) => log.recordSession(acc, s), log.EMPTY_LOG);
+  const both = log.mergeLogs(olderDevice, full);
+  assert(log.allTallies(both).reduce((n: number, t: { sessions: number }) => n + t.sessions, 0) === many.length, 'a device holding visits the other already rolled up does not double count them');
+  assert(log.parseLog({ sessions: [{ lessonId: 'x' }, 7, visit('a', 'nope')], rollups: 'no' }).sessions.length === 0, 'junk log entries are dropped');
+
+  const cloudWithLog = { ...cloudDoc, progress: wire.toCloudProgress(logged, cloudDoc.progress) };
+  const pulled = wire.planSync({ progress: m.EMPTY_PROGRESS, prefs: m.EMPTY_PREFS, spacedRepetition: null }, cloudWithLog);
+  assert(same(pulled.local.progress.readingLog, logged.readingLog) && same(pulled.local.progress.reviewedAt, logged.reviewedAt), 'an empty device pulls the reading log and review dates from the cloud');
+  const otherDevice = { ...m.EMPTY_PROGRESS, readingLog: log.recordSession(log.EMPTY_LOG, visit('stoic-009', '2026-12-04T07:00:00.000Z')) };
+  const synced = wire.planSync({ progress: otherDevice, prefs: m.EMPTY_PREFS, spacedRepetition: null }, cloudWithLog);
+  const pushedLog = m.toProgressData(synced.push!.progress).readingLog;
+  assert(pushedLog.sessions.length === 3 && synced.local.progress.readingLog.sessions.length === 3, 'sync unions the log by visit, so neither device loses one');
+  assert(wire.planSync(synced.local, { ...cloudWithLog, ...synced.push }).push === null, 'a second sync of the log sends nothing');
+  const legacyCloud = wire.planSync({ progress: logged, prefs: m.EMPTY_PREFS, spacedRepetition: null }, cloudDoc);
+  assert(m.toProgressData(legacyCloud.push!.progress).readingLog.sessions.length === 2, 'a cloud copy written before the log gains this device\'s log');
 
   assert(m.liveStreak({ current: 6, longest: 6, lastActiveDate: '2026-12-02' }, new Date('2026-12-03T10:00:00Z')) === 6 && m.liveStreak({ current: 6, longest: 6, lastActiveDate: '2026-11-30' }, new Date('2026-12-03T10:00:00Z')) === 0, 'a streak not kept up since the day before yesterday shows as 0');
   const next = m.streakAfterReading({ current: 6, longest: 6, lastActiveDate: '2026-12-02' }, new Date('2026-12-03T10:00:00Z'));

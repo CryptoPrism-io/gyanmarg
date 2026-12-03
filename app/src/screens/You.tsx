@@ -1,0 +1,61 @@
+import { useRef, type KeyboardEvent } from 'react';
+import { useSearchParams } from 'react-router-dom';
+import { useInsights } from '@/lib/insights/useInsights';
+import { PathTab } from './you/PathTab';
+import { ReadingTab } from './you/ReadingTab';
+import { RememberTab } from './you/RememberTab';
+
+const TABS = [
+  { id: 'reading', name: 'Reading', Panel: ReadingTab },
+  { id: 'remember', name: 'Things to remember', Panel: RememberTab },
+  { id: 'path', name: 'Your path', Panel: PathTab },
+] as const;
+
+/** The reader's ledger: what they read, what to remember, and where to go next. The tab lives in the URL, so Back returns to it. */
+export function You() {
+  const [params, setParams] = useSearchParams();
+  const at = Math.max(0, TABS.findIndex((t) => t.id === params.get('tab')));
+  const tab = TABS[at];
+  const insights = useInsights(tab.id === 'remember');
+  const buttons = useRef<(HTMLButtonElement | null)[]>([]);
+
+  const select = (i: number) => setParams(i === 0 ? {} : { tab: TABS[i].id }, { replace: true });
+  const onKey = (e: KeyboardEvent) => {
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+    if (!step) return;
+    e.preventDefault();
+    const next = (at + step + TABS.length) % TABS.length;
+    select(next);
+    buttons.current[next]?.focus();
+  };
+
+  return (
+    <div className="mx-auto w-full max-w-2xl px-5 pb-24 pt-8 md:px-8 md:pt-14">
+      <h1 className="text-[2rem] font-normal leading-[1.08] tracking-[-0.01em] text-ink md:text-[2.75rem]">Your reading</h1>
+      <div role="tablist" aria-label="Your reading" className="mt-6 flex border-b border-rule" onKeyDown={onKey}>
+        {TABS.map((t, i) => (
+          <button
+            key={t.id}
+            ref={(el) => {
+              buttons.current[i] = el;
+            }}
+            type="button"
+            role="tab"
+            id={`you-tab-${t.id}`}
+            data-testid={`you-tab-${t.id}`}
+            aria-selected={i === at}
+            aria-controls="you-panel"
+            tabIndex={i === at ? 0 : -1}
+            onClick={() => select(i)}
+            className={`-mb-px min-h-11 flex-auto whitespace-nowrap md:flex-1 border-b-2 px-2 font-sans text-[13.5px] md:text-[14px] font-medium transition-colors ${i === at ? 'border-accent text-ink' : 'border-transparent text-ink-2 hover:text-ink'}`}
+          >
+            {t.name}
+          </button>
+        ))}
+      </div>
+      <div role="tabpanel" id="you-panel" aria-labelledby={`you-tab-${tab.id}`} className="pt-8">
+        <tab.Panel x={insights} />
+      </div>
+    </div>
+  );
+}
