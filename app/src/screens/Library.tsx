@@ -102,7 +102,7 @@ function Shelf({ shelf, cloth, completed }: { shelf: ShelfData; cloth: number; c
   return (
     <section aria-labelledby={`shelf-${shelf.category.id}`} className="pt-7">
       <div className="mb-3 flex items-baseline justify-between gap-3">
-        <h2 id={`shelf-${shelf.category.id}`} className="text-[19px] font-medium text-ink">
+        <h2 id={`shelf-${shelf.category.id}`} className="text-[19px] font-medium text-head">
           {shelf.category.name}
         </h2>
         <span className="whitespace-nowrap text-[15px] italic text-accent">
@@ -146,7 +146,7 @@ export function Library() {
     <div className="mx-auto w-full max-w-6xl px-5 pb-24 pt-7 md:px-8 md:pt-12">
       <header className="border-b border-rule pb-5 md:flex md:items-start md:justify-between md:gap-12">
         <div>
-          <h1 className="text-[2rem] font-normal leading-[1.08] tracking-[-0.01em] text-ink md:text-[2.75rem]">The library</h1>
+          <h1 className="text-[2rem] font-normal leading-[1.08] tracking-[-0.01em] text-head md:text-[2.75rem]">The library</h1>
           <p className="mt-2 text-[16px] text-ink-2">
             {moduleIds.length} modules on {readableShelves.length} shelves. {lessonCount.toLocaleString()} lessons, read your way.
           </p>

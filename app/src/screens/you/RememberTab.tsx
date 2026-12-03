@@ -32,7 +32,7 @@ function ReviewFive({ x }: TabProps) {
         <span className="truncate">{card.moduleTitle}</span>
         <span className="shrink-0 tabular-nums">{at + 1} of {n}</span>
       </div>
-      <h3 className="mt-3 text-[20px] font-medium leading-snug text-ink">{card.title}</h3>
+      <h3 className="mt-3 text-[20px] font-medium leading-snug text-head">{card.title}</h3>
       <p className="mt-1 italic text-ink-2">What did this lesson teach?</p>
       {shown && (
         <p data-testid="you-review-note" className="mt-3 border-t border-rule pt-3 text-[17px] leading-relaxed text-ink">
@@ -78,7 +78,7 @@ function Saved({ x }: TabProps) {
       ))}
       {others.map((g) => (
         <div key={g.moduleId} className="mt-5">
-          <h3 className="text-[16px] font-medium text-ink">{g.title}</h3>
+          <h3 className="text-[16px] font-medium text-head">{g.title}</h3>
           <ul className="m-0 list-none p-0">
             {g.items.map((c) => (
               <li key={c.cardId} className="border-b border-rule py-3">
