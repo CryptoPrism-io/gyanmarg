@@ -363,3 +363,7 @@ export function liveStreak(streak: Streak, now: Date): number {
   const yesterday = utcDay(new Date(now.getTime() - 86_400_000));
   return streak.lastActiveDate === today || streak.lastActiveDate === yesterday ? streak.current : 0;
 }
+
+/** Names the Settings screen uses for the reading typefaces. */
+export const READER_FONTS = READING_FONTS;
+export type ReaderFont = ReadingFont;

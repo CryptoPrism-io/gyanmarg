@@ -1,4 +1,4 @@
-import { DEFAULT_READER, isLightPalette, type ReaderPrefs } from './migrate';
+import { DEFAULT_READER, isLightPalette, type Palette, type ReaderPrefs } from './migrate';
 
 export type PresetId = 'default' | 'calm' | 'speed' | 'low-vision' | 'night' | 'dyslexia';
 
@@ -75,3 +75,7 @@ const equal = (a: unknown, b: unknown) => (typeof a === 'number' && typeof b ===
 export function matchPreset(reader: ReaderPrefs): Preset | null {
   return PRESETS.find((p) => Object.entries(p.fields(reader)).every(([k, v]) => equal(reader[k as keyof ReaderPrefs], v))) ?? null;
 }
+
+/** A palette change, plus the remembered light palette when the new one is light. */
+export const withPalette = (palette: Palette): Partial<ReaderPrefs> =>
+  isLightPalette(palette) ? { palette, lightPalette: palette } : { palette };
