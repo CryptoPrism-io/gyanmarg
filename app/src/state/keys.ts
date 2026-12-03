@@ -10,4 +10,6 @@ export const KEYS = {
   sync: 'gyanmarg-sync',
 } as const;
 
-export const STORE_VERSION = 1;
+/** Version 2 added the reading log and review dates. */
+export const PROGRESS_VERSION = 2;
+export const PREFS_VERSION = 1;

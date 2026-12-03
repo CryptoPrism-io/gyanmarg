@@ -23,6 +23,7 @@ const SCREENS = [
   { path: '/m/stoicism', heading: 'Stoicism' },
   { path: '/m/stoicism/stoic-001', heading: 'What is Stoicism' },
   { path: '/settings', heading: 'Settings' },
+  { path: '/you', heading: 'Your reading' },
   { path: '/privacy', heading: 'Privacy Policy' },
   { path: '/terms', heading: 'Terms' },
   { path: '/no-such-page', heading: 'Page not found' },
@@ -429,6 +430,9 @@ async function checkThemes(browser, w) {
     check(/\+\d+ XP/.test(stats), tag(`the end card shows the XP earned (${stats.trim()})`));
     const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state);
     check(stored.completed.includes('stoic-001') && stored.xp > 0, tag(`finishing records the lesson and XP (xp ${stored.xp})`));
+    const visit = stored.readingLog.sessions.find((v) => v.lessonId === 'stoic-001');
+    check(visit && visit.completed && visit.mode === 'reels' && visit.cardsSeen === visit.totalCards && visit.totalCards > 3 && visit.activeSeconds > 0 && visit.wordsRead > 200,
+      tag(`finishing logs the visit (${visit ? `${visit.cardsSeen}/${visit.totalCards} cards, ${visit.activeSeconds}s, ${visit.wordsRead} words` : 'none'})`));
     check((await page.getByTestId('next-stop').textContent()).includes('Next lesson'), tag('the end card offers the next lesson'));
     const fill = await page.getByTestId('next-stop').evaluate((e) => getComputedStyle(e).backgroundColor);
     check(fill !== 'rgba(0, 0, 0, 0)', tag(`the Next lesson button is filled with the accent (${fill})`));
@@ -439,6 +443,8 @@ async function checkThemes(browser, w) {
     const top = await page.evaluate(() => document.querySelector('.reel-scroller').scrollTop);
     const firstTitle = await h1(page);
     check(top === 0 && firstTitle.length > 0, tag(`Next lesson opens the next lesson at its first card (scrollTop ${top}, "${firstTitle.trim().slice(0, 40)}")`));
+    const visits = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state.readingLog.sessions.map((v) => v.lessonId));
+    check(visits.filter((id) => id === 'stoic-001').length === 1, tag(`leaving a finished lesson updates its visit instead of adding one (${visits.join(', ')})`));
 
     await page.goto(BASE + '/m/stoicism/stoic-008');
     await readToEnd(page);
@@ -455,6 +461,16 @@ async function checkThemes(browser, w) {
     await page.getByTestId('continue').waitFor();
     check((await page.getByTestId('continue').getAttribute('href')) === '/m/stoicism/stoic-080', tag('the Continue row resumes the last lesson read'));
     check(/XP/.test(await page.getByTestId('header-stats').textContent()), tag('the header shows XP'));
+
+    await page.goto(BASE + '/you');
+    const notes = page.getByTestId('you-notes').first();
+    await notes.waitFor();
+    await page.waitForFunction(() => !document.querySelector('[data-testid="you-notes"]').textContent.includes('Loading'), null, { timeout: 10000 }).catch(() => {});
+    const notesText = await notes.textContent();
+    check(notesText.includes('Stoicism') && !notesText.includes('Loading') && notesText.length > 200, tag(`You lists the takeaways of finished lessons (${notesText.trim().slice(0, 60)})`));
+    const totalsText = await page.getByTestId('you-totals').textContent();
+    check(/Lessons read[^0-9]*[1-9]/.test(totalsText) && !/Minutes read0/.test(totalsText.replace(/\s/g, '')), tag(`You counts lessons and minutes from the log (${totalsText.replace(/\s+/g, ' ').slice(0, 80)})`));
+    check((await page.getByTestId('you-pick').count()) === 3, tag('You offers a comfort, a just-right and a stretch pick'));
     await shot(page, w.name, 'library');
 
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
@@ -482,7 +498,7 @@ async function checkThemes(browser, w) {
     await page.goto(BASE + '/');
     await page.getByTestId('continue').waitFor();
     const legacy = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')));
-    check(legacy.version === 1 && legacy.state.xp === 1730 && legacy.state.completed.length === 3 && legacy.state.streak.current === 6, tag('a reader from before the store versions keeps XP, lessons and streak'));
+    check(legacy.version === 2 && legacy.state.readingLog.sessions.length === 0 && legacy.state.xp === 1730 && legacy.state.completed.length === 3 && legacy.state.streak.current === 6, tag('a reader from before the store versions keeps XP, lessons and streak'));
     check((await page.getByTestId('header-stats').textContent()).includes('1,730'), tag('their XP shows in the header'));
 
     check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
