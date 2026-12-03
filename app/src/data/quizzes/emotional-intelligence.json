@@ -1,0 +1,827 @@
+{
+ "eq-001": {
+  "question": "Who first formally defined \"emotional intelligence\" as an academic construct in 1990?",
+  "options": [
+   "Daniel Goleman",
+   "Peter Salovey and John Mayer",
+   "Howard Gardner",
+   "Travis Bradberry"
+  ],
+  "correct": 1,
+  "explanation": "Peter Salovey and John Mayer published the first formal academic model of emotional intelligence in 1990. Goleman later popularized the concept in 1995 with his bestselling book."
+ },
+ "eq-002": {
+  "question": "In Goleman's EQ framework, which competency is considered the \"foundation\" upon which all others depend?",
+  "options": [
+   "Social Skills",
+   "Empathy",
+   "Self-Awareness",
+   "Motivation"
+  ],
+  "correct": 2,
+  "explanation": "Self-awareness is the foundational competency. You cannot regulate emotions you don't recognize, empathize with others without understanding your own feelings, or build social skills without first knowing yourself."
+ },
+ "eq-003": {
+  "question": "What did UCLA researcher Matthew Lieberman discover about the technique of \"affect labeling\" (naming your emotions)?",
+  "options": [
+   "It increases amygdala activation by 25%",
+   "It has no measurable effect on brain activity",
+   "It reduces amygdala activation by up to 50%",
+   "It only works for positive emotions"
+  ],
+  "correct": 2,
+  "explanation": "Lieberman's 2007 research showed that the simple act of naming an emotion -- \"I feel angry\" -- reduces amygdala activation by up to 50%. This is why emotional labeling is one of the most powerful and accessible EQ techniques."
+ },
+ "eq-004": {
+  "question": "According to the TalentSmart study of over one million people, what percentage of top performers score high in emotional intelligence?",
+  "options": [
+   "50%",
+   "70%",
+   "90%",
+   "100%"
+  ],
+  "correct": 2,
+  "explanation": "The TalentSmart study found that 90% of top performers across all job types have high emotional intelligence, while only 20% of bottom performers do -- making EQ the strongest single predictor of workplace performance."
+ },
+ "eq-005": {
+  "question": "Which EQ assessment tool is considered the most scientifically rigorous because it uses performance-based testing rather than self-report?",
+  "options": [
+   "EQ-i 2.0 (Bar-On)",
+   "ESCI (Goleman)",
+   "MSCEIT (Salovey & Mayer)",
+   "Emotional Intelligence 2.0 Assessment (Bradberry)"
+  ],
+  "correct": 2,
+  "explanation": "The MSCEIT (Mayer-Salovey-Caruso Emotional Intelligence Test) is the most scientifically rigorous because it measures EQ through performance tasks -- solving emotional problems -- rather than relying on self-report, which is vulnerable to self-perception biases."
+ },
+ "eq-006": {
+  "question": "What did Lisa Feldman Barrett's research find about people with high \"emotional granularity\"?",
+  "options": [
+   "They experience fewer emotions overall",
+   "They are better at regulating emotions, make more nuanced decisions, and have better mental health",
+   "They are more likely to suppress their emotions",
+   "They score lower on traditional IQ tests"
+  ],
+  "correct": 1,
+  "explanation": "Barrett's research shows that people who make fine-grained distinctions between emotions (high emotional granularity) are better at regulation, make more nuanced decisions, experience less emotional overwhelm, and have better mental health outcomes."
+ },
+ "eq-007": {
+  "question": "According to the Finnish body-mapping study (Nummenmaa et al., 2014), which emotion is characterized by heat concentrated in the chest, hands, and head?",
+  "options": [
+   "Fear",
+   "Happiness",
+   "Anger",
+   "Sadness"
+  ],
+  "correct": 2,
+  "explanation": "The cross-cultural body-mapping study found that anger is consistently felt as heat in the chest, hands, and head -- explaining the common expressions \"hot-headed\" and \"seeing red.\" Fear, by contrast, is felt as tightness in the chest with cold hands."
+ },
+ "eq-008": {
+  "question": "According to the American Society of Training and Development, by how much does having an accountability partner increase the success rate of behavior change?",
+  "options": [
+   "25%",
+   "45%",
+   "65%",
+   "85%"
+  ],
+  "correct": 2,
+  "explanation": "The ASTD research found that accountability increases success rates by 65%. This is why finding an EQ partner, maintaining a journal streak, or establishing a feedback loop is critical for sustaining your EQ development practice."
+ },
+ "eq-009": {
+  "question": "According to Tasha Eurich's research, what percentage of people are truly self-aware on both internal and external dimensions?",
+  "options": [
+   "50-60%",
+   "30-40%",
+   "10-15%",
+   "1-5%"
+  ],
+  "correct": 2,
+  "explanation": "Eurich found that while 95% of people believe they are self-aware, only 10-15% actually demonstrate high levels of both internal self-awareness (understanding their own values, patterns, and reactions) and external self-awareness (understanding how others perceive them)."
+ },
+ "eq-010": {
+  "question": "In Albert Ellis's A-B-C model, what is the primary determinant of your emotional response (C) to a triggering event (A)?",
+  "options": [
+   "The severity of the activating event (A)",
+   "Your belief or interpretation (B)",
+   "Your personality type",
+   "The other person's intention"
+  ],
+  "correct": 1,
+  "explanation": "Ellis's REBT model demonstrates that it is not the activating event (A) but your belief or interpretation (B) that determines the emotional consequence (C). Two people can experience the same trigger but have completely different emotional responses based on their interpretation of the event."
+ },
+ "eq-011": {
+  "question": "What did Damasio's Iowa Gambling Task reveal about the relationship between body signals and decision-making?",
+  "options": [
+   "Conscious analysis always precedes body signals",
+   "Body signals (skin conductance) detected advantageous patterns 10-15 decisions before conscious awareness",
+   "Body signals are irrelevant to decision quality",
+   "Only people with high IQ showed body-signal patterns"
+  ],
+  "correct": 1,
+  "explanation": "The Iowa Gambling Task showed that participants' bodies (measured via skin conductance) responded to the advantageous deck pattern 10-15 decisions before they could consciously explain their preference -- proving that somatic markers guide decisions before rational analysis catches up."
+ },
+ "eq-012": {
+  "question": "Which cognitive distortion involves treating your feelings as evidence of reality (\"I feel stupid, therefore I must be stupid\")?",
+  "options": [
+   "Personalization",
+   "Overgeneralization",
+   "Emotional Reasoning",
+   "Mental Filter"
+  ],
+  "correct": 2,
+  "explanation": "Emotional reasoning is the distortion of using your feelings as evidence for truth. Just because you feel anxious doesn't mean a situation is dangerous; just because you feel incompetent doesn't mean you are. Feelings are data, not facts."
+ },
+ "eq-013": {
+  "question": "In the RAIN mindfulness technique, what does the \"A\" stand for, and why is it paradoxically effective?",
+  "options": [
+   "Analyze -- because detailed analysis resolves emotions faster",
+   "Avoid -- because stepping away from emotions gives them time to fade",
+   "Allow -- because emotions that are permitted to exist tend to move through more quickly than emotions that are resisted",
+   "Act -- because taking immediate action prevents emotional buildup"
+  ],
+  "correct": 2,
+  "explanation": "The \"A\" in RAIN stands for Allow -- letting the emotion be present without trying to fix, change, or resist it. The paradox is that emotions allowed to exist fully tend to dissipate faster than emotions we fight against. Resistance actually prolongs and intensifies emotional experiences."
+ },
+ "eq-015": {
+  "question": "In ACT (Acceptance and Commitment Therapy), what is the term for the unchanging awareness within which all thoughts and emotions arise and pass?",
+  "options": [
+   "Self-as-Story",
+   "Self-as-Process",
+   "Self-as-Context (Observer Self)",
+   "Self-as-Emotion"
+  ],
+  "correct": 2,
+  "explanation": "Self-as-Context (the Observer Self) is ACT's term for the stable, unchanging awareness that holds all experiences. Unlike the Conceptualized Self (self-as-story), which is rigid and can be threatened, the Observer Self is the \"sky\" that remains constant while the \"weather\" of thoughts and emotions changes."
+ },
+ "eq-016": {
+  "question": "According to the Self-Awareness Mastery Continuum, which stage is characterized by the ability to PREDICT your emotional responses before situations occur?",
+  "options": [
+   "Stage 2: Retrospective Awareness",
+   "Stage 3: Real-Time Awareness",
+   "Stage 4: Anticipatory Awareness",
+   "Stage 5: Integrated Awareness"
+  ],
+  "correct": 2,
+  "explanation": "Stage 4, Anticipatory Awareness, emerges after sustained trigger journaling and pattern recognition. At this stage, you can predict which situations will trigger you and prepare your response strategies in advance -- for example, knowing that a particular meeting format will activate your competence need and pre-planning a RAIN process."
+ },
+ "eq-018": {
+  "question": "Why does the 6-second pause work as a self-regulation technique?",
+  "options": [
+   "It gives you time to think of a witty comeback",
+   "It takes approximately 6 seconds for initial stress chemicals to dissipate enough for prefrontal cortex re-engagement",
+   "It allows you to suppress the emotion completely",
+   "It activates the amygdala's calming center"
+  ],
+  "correct": 1,
+  "explanation": "The 6-second pause works because it takes roughly 6 seconds for the initial surge of cortisol and adrenaline to begin dissipating, allowing the prefrontal cortex to reassert rational control over your emotional response."
+ },
+ "eq-019": {
+  "question": "In Albert Ellis's ABC model, what directly causes the emotional consequence (C)?",
+  "options": [
+   "The activating event (A) -- what happens to you",
+   "The belief (B) -- your interpretation of the event",
+   "The combination of A and C working together",
+   "Your personality type and temperament"
+  ],
+  "correct": 1,
+  "explanation": "Ellis's central insight is that it is not the activating event (A) itself that causes the emotional consequence (C), but rather your belief (B) -- your interpretation and meaning-making about the event. This is why the same event can produce different emotions in different people."
+ },
+ "eq-020": {
+  "question": "According to the Anger Iceberg model, anger is primarily:",
+  "options": [
+   "A primary emotion that arises on its own without deeper causes",
+   "A secondary emotion that often masks deeper feelings like hurt, fear, or powerlessness",
+   "A purely physiological response with no psychological component",
+   "An emotion that should always be suppressed for social harmony"
+  ],
+  "correct": 1,
+  "explanation": "The Anger Iceberg model reveals that visible anger is almost always a secondary emotion -- the tip of the iceberg. Below the surface lie deeper feelings like hurt, fear, shame, powerlessness, or grief that anger is protecting you from fully experiencing."
+ },
+ "eq-021": {
+  "question": "What does the Worry Tree technique recommend for hypothetical worries (things that have not happened and may never happen)?",
+  "options": [
+   "Create a detailed contingency plan for each possible outcome",
+   "Discuss the worry with as many people as possible for reassurance",
+   "Let it go and redirect attention, because you cannot solve a problem that does not exist yet",
+   "Analyze the worry in detail to determine the probability of it occurring"
+  ],
+  "correct": 2,
+  "explanation": "The Worry Tree distinguishes between real problems (which need action plans) and hypothetical worries (\"what if\" scenarios). For hypothetical worries, the recommendation is to let them go and redirect attention, since you cannot productively solve a problem that does not yet exist."
+ },
+ "eq-022": {
+  "question": "According to Gottman's research, what is the MOST important thing to avoid during a self-soothing break after emotional flooding?",
+  "options": [
+   "Eating food, because digestion diverts energy from emotional processing",
+   "Talking to other people about the conflict",
+   "Mentally rehearsing the argument and building your case",
+   "Physical movement, because it increases heart rate further"
+  ],
+  "correct": 2,
+  "explanation": "Gottman found that the most common mistake during a self-soothing break is continuing to rehearse the conflict mentally -- replaying what was said, building counterarguments, and nursing grievances. This mental rehearsal maintains the physiological flooding state, defeating the purpose of the break."
+ },
+ "eq-023": {
+  "question": "In the TIPP distress tolerance skills, what does the \"T\" stand for and why is it effective?",
+  "options": [
+   "Thinking -- because rational thought overrides emotions",
+   "Temperature -- because cold exposure activates the mammalian dive reflex, rapidly lowering heart rate",
+   "Time -- because waiting 10 minutes allows emotions to pass naturally",
+   "Talking -- because expressing emotions verbally reduces their intensity"
+  ],
+  "correct": 1,
+  "explanation": "The \"T\" in TIPP stands for Temperature. Applying cold water to the face (or holding ice) activates the mammalian dive reflex, which immediately slows heart rate by up to 25% and redirects blood flow to vital organs. This is the single fastest voluntary method for downregulating intense emotional states."
+ },
+ "eq-024": {
+  "question": "According to researcher George Bonanno, what is \"regulatory flexibility\"?",
+  "options": [
+   "The ability to suppress any emotion on command",
+   "Having one powerful technique that works in all situations",
+   "The ability to recognize when regulation is needed, select the most appropriate strategy, implement it, monitor effectiveness, and switch if needed",
+   "Being able to control other people's emotional reactions"
+  ],
+  "correct": 2,
+  "explanation": "Regulatory flexibility, as defined by George Bonanno, is the meta-skill of recognizing when regulation is needed, selecting the most context-appropriate strategy from your repertoire, implementing it effectively, monitoring whether it is working, and switching to a different strategy if it is not. This flexibility predicts better outcomes than any single technique alone."
+ },
+ "eq-025": {
+  "question": "What is the \"overjustification effect\" discovered by Edward Deci?",
+  "options": [
+   "People become more motivated when they receive increasingly large rewards",
+   "Adding external rewards to an intrinsically enjoyable activity can decrease intrinsic motivation",
+   "People who are overly justified in their beliefs become more resistant to change",
+   "External motivation always enhances performance on creative tasks"
+  ],
+  "correct": 1,
+  "explanation": "The overjustification effect occurs when adding external rewards (like payment) to an activity someone already finds intrinsically interesting actually decreases their intrinsic motivation. The external reward shifts the person's perceived reason for doing the activity from internal enjoyment to external compensation."
+ },
+ "eq-026": {
+  "question": "According to Csikszentmihalyi's research, flow occurs when:",
+  "options": [
+   "The task is easy and requires minimal effort",
+   "The challenge is significantly beyond your current skill level",
+   "The challenge slightly exceeds your current skill level (approximately 4%)",
+   "You are in a completely relaxed state with no pressure"
+  ],
+  "correct": 2,
+  "explanation": "Flow occurs in the \"flow channel\" where challenge slightly exceeds skill -- approximately 4% beyond your current ability. This creates productive tension that pulls you into complete absorption. Too much challenge creates anxiety; too little creates boredom."
+ },
+ "eq-027": {
+  "question": "According to Duckworth's equations, why does effort count twice in achievement?",
+  "options": [
+   "Because effort is always more important than talent in every domain",
+   "Because effort first builds skill (Talent x Effort = Skill), then effort applies that skill to produce achievement (Skill x Effort = Achievement)",
+   "Because you need to try twice as hard as everyone else to succeed",
+   "Because Duckworth's research showed that people who practice twice as much always win"
+  ],
+  "correct": 1,
+  "explanation": "In Duckworth's model, effort appears in both equations: Talent x Effort = Skill (effort builds your abilities), and Skill x Effort = Achievement (effort applies those abilities to produce results). This means effort is the double multiplier -- without sustained effort, talent remains unrealized skill, and skill remains unproductive potential."
+ },
+ "eq-028": {
+  "question": "What did the 2018 replication study by Tyler Watts reveal about the marshmallow test?",
+  "options": [
+   "The original findings were completely wrong and delayed gratification does not matter",
+   "The predictive power was dramatically reduced when controlling for socioeconomic status and environment, suggesting context matters more than pure willpower",
+   "Children who waited actually had worse life outcomes than those who did not",
+   "The marshmallow test only works with American children and not other cultures"
+  ],
+  "correct": 1,
+  "explanation": "Watts's 2018 replication with 900+ children showed that the marshmallow test's predictive power was dramatically reduced when controlling for socioeconomic status, home environment, and cognitive ability. This suggests that delayed gratification ability reflects environmental trust and resources, not just individual willpower."
+ },
+ "eq-029": {
+  "question": "In the Temporal Motivation Theory equation (Motivation = Expectancy x Value / Impulsiveness x Delay), what explains why students suddenly become productive the night before a deadline?",
+  "options": [
+   "Their Expectancy increases because they feel more confident under pressure",
+   "Their Value increases because the grade becomes more important",
+   "The Delay variable shrinks dramatically, reducing the denominator and increasing motivation",
+   "Their Impulsiveness decreases because they turn off all distractions"
+  ],
+  "correct": 2,
+  "explanation": "When a deadline approaches, the Delay variable (distance to the reward/consequence) shrinks dramatically. Since Delay is in the denominator, a smaller number increases the overall motivation. This is why people can suddenly write papers, prepare presentations, or complete projects they have been avoiding -- the math of motivation has shifted in their favor."
+ },
+ "eq-030": {
+  "question": "According to Alison Wood Brooks's research at Harvard, what is the most effective way to handle pre-performance anxiety?",
+  "options": [
+   "Practice deep relaxation techniques to calm down completely",
+   "Suppress the anxiety and pretend it is not there",
+   "Reinterpret the anxiety as excitement, since the physiological states are nearly identical",
+   "Avoid high-stakes situations that trigger anxiety"
+  ],
+  "correct": 2,
+  "explanation": "Brooks found that reinterpreting anxiety as excitement (\"I am excited\" rather than \"I am anxious\") significantly improved performance across multiple domains. This works because anxiety and excitement share nearly identical physiological signatures -- racing heart, heightened arousal, increased energy. Only the cognitive label differs, and changing it redirects the energy productively."
+ },
+ "eq-031": {
+  "question": "What are the \"Three P's\" that distinguish a pessimistic explanatory style from an optimistic one, according to Seligman?",
+  "options": [
+   "Patience, Persistence, and Passion",
+   "Permanence (this will last forever), Pervasiveness (this ruins everything), and Personalization (this is entirely my fault)",
+   "Performance, Perfectionism, and Procrastination",
+   "Power, Pleasure, and Purpose"
+  ],
+  "correct": 1,
+  "explanation": "Seligman's three dimensions are: Permanence (pessimists believe setbacks are permanent vs. optimists see them as temporary), Pervasiveness (pessimists believe setbacks affect all areas of life vs. optimists contain them to the specific situation), and Personalization (pessimists blame themselves entirely vs. optimists consider multiple contributing factors)."
+ },
+ "eq-032": {
+  "question": "What is the Motivation Flywheel described in the Motivation Blueprint, and why is it self-reinforcing?",
+  "options": [
+   "A cycle of reward and punishment that keeps you on track through external pressure",
+   "A sequence where Purpose fuels Grit, Grit enables Practice, Practice creates Competence, Competence generates Flow, and Flow deepens Purpose -- each element strengthening the others",
+   "A daily routine of meditation, exercise, and goal-setting that must be followed in exact order",
+   "A technique for using peer pressure to maintain motivation through group accountability"
+  ],
+  "correct": 1,
+  "explanation": "The Motivation Flywheel is a self-reinforcing cycle: Purpose gives direction to Grit, Grit sustains the Practice needed for improvement, Practice builds Competence and mastery, Competence enables Flow experiences, and Flow deepens your sense of Purpose. Each cycle strengthens the subsequent elements, creating compound momentum over time."
+ },
+ "eq-033": {
+  "question": "Which type of empathy, according to Tania Singer's research, combines emotional resonance with a motivation to take helpful action?",
+  "options": [
+   "Cognitive empathy",
+   "Emotional empathy",
+   "Compassionate empathy",
+   "Mirror empathy"
+  ],
+  "correct": 2,
+  "explanation": "Compassionate empathy (also called empathic concern) uniquely combines understanding and feeling with an action orientation -- the motivation to actually help. Singer's research showed this type activates reward circuits in the brain, making it sustainable unlike pure emotional empathy."
+ },
+ "eq-034": {
+  "question": "In Simon Baron-Cohen's Empathizing-Systemizing theory, what does cognitive empathy specifically involve?",
+  "options": [
+   "Feeling the same emotions as another person",
+   "Attributing mental states to others and understanding their thoughts and beliefs",
+   "Automatically mirroring another person's body language",
+   "Experiencing physical pain when seeing others in distress"
+  ],
+  "correct": 1,
+  "explanation": "Cognitive empathy, rooted in Theory of Mind, is specifically about understanding others' mental states -- their thoughts, beliefs, intentions, and reasoning. It is distinct from emotional empathy (sharing feelings) and involves the prefrontal cortex and temporoparietal junction rather than mirror neuron systems."
+ },
+ "eq-035": {
+  "question": "What did Tania Singer's brain imaging research reveal about the anterior cingulate cortex (ACC)?",
+  "options": [
+   "It is only active during personal physical pain",
+   "It activates both during personal pain and when watching a loved one in pain",
+   "It controls mirror neuron firing in emotional situations",
+   "It is responsible for suppressing emotional empathy"
+  ],
+  "correct": 1,
+  "explanation": "Singer's landmark research showed that the ACC, normally involved in processing your own pain, also activates when you observe a loved one receiving a painful stimulus. This neural overlap between self-pain and empathic-pain circuits is why emotional empathy feels so real and can be so draining."
+ },
+ "eq-036": {
+  "question": "According to Tania Singer's research, what is the key neurological difference between empathic distress and compassion?",
+  "options": [
+   "Empathic distress uses more brain energy than compassion",
+   "Compassion activates reward centers and positive affect, while empathic distress activates pain circuits and negative affect",
+   "Empathic distress requires more cognitive effort than compassion",
+   "Compassion only develops after years of meditation practice"
+  ],
+  "correct": 1,
+  "explanation": "Singer's neuroimaging studies showed that empathic distress activates the anterior insula and cingulate cortex (pain/distress circuits), creating negative affect and withdrawal. Compassion activates the medial orbitofrontal cortex and ventral striatum (reward/affiliation circuits), creating positive affect and approach motivation. This is why compassion is sustainable while pure empathic distress leads to burnout."
+ },
+ "eq-037": {
+  "question": "In the SOLER model for active listening body language, what does the \"L\" stand for?",
+  "options": [
+   "Look directly at the speaker without blinking",
+   "Listen without interrupting for the first 5 minutes",
+   "Lean slightly forward to show interest",
+   "Lower your voice to match the speaker's tone"
+  ],
+  "correct": 2,
+  "explanation": "In Gerard Egan's SOLER model, \"L\" stands for Lean slightly forward, which nonverbally communicates interest and engagement. The full model is: Sit Squarely, Open posture, Lean forward, Eye contact, and Relaxed presence."
+ },
+ "eq-039": {
+  "question": "What did Lasana Harris's fMRI research at UCL reveal about dehumanization?",
+  "options": [
+   "Dehumanized individuals showed reduced brain activity themselves",
+   "The medial prefrontal cortex (social cognition region) did not activate when viewing severely dehumanized groups",
+   "Dehumanization only occurs in people with low baseline empathy",
+   "Mirror neurons become hyperactive when viewing dehumanized individuals"
+  ],
+  "correct": 1,
+  "explanation": "Harris's research showed that when participants viewed images of severely dehumanized groups, their medial prefrontal cortex -- the brain region essential for social cognition and empathy -- simply did not activate. The brain was not processing these individuals as fully human, demonstrating how dehumanization eliminates the neurological basis for empathy."
+ },
+ "eq-040": {
+  "question": "In an empathy map, what do the \"Pains\" and \"Gains\" sections represent?",
+  "options": [
+   "The person's past traumas and future therapy goals",
+   "Their frustrations, fears, and obstacles (pains) and what success looks like to them (gains)",
+   "Their physical health complaints and financial aspirations",
+   "The pain they cause others and the benefits they receive from relationships"
+  ],
+  "correct": 1,
+  "explanation": "In an empathy map, \"Pains\" captures the person's frustrations, obstacles, fears, and risks they face, while \"Gains\" captures what they want to achieve and what success looks like to them. Together with the four quadrants (Think/Feel, See, Hear, Say/Do), these sections create a comprehensive picture of another person's inner world and external reality."
+ },
+ "eq-041": {
+  "question": "In Karl Albrecht's SPACE model of social intelligence, what does the \"A\" stand for?",
+  "options": [
+   "Adaptability -- adjusting your behavior to different contexts",
+   "Assertiveness -- expressing your needs clearly",
+   "Authenticity -- being genuine and transparent in interactions",
+   "Awareness -- noticing nonverbal cues in others"
+  ],
+  "correct": 2,
+  "explanation": "In Albrecht's SPACE model, \"A\" stands for Authenticity -- being genuine, honest, and transparent in your interactions. Albrecht emphasized that people have finely tuned \"authenticity detectors\" and that authentic behavior builds trust while inauthenticity destroys it, regardless of how socially skilled someone appears on the surface."
+ },
+ "eq-042": {
+  "question": "According to Uri Hasson's neuroscience research at Princeton, what happens in the brains of two people during high-rapport conversation?",
+  "options": [
+   "Both brains show reduced activity to conserve energy",
+   "The listener's brain activity mirrors and even anticipates the speaker's brain patterns",
+   "Only the speaker's brain shows increased activity",
+   "The emotional centers deactivate so logical processing can dominate"
+  ],
+  "correct": 1,
+  "explanation": "Hasson's fMRI research discovered \"neural coupling\" -- during high-rapport conversations, the listener's brain activity literally mirrors the speaker's brain activity. In the strongest cases, the listener's brain anticipates the speaker's patterns (predictive coupling). Greater neural coupling correlates with better comprehension and recall."
+ },
+ "eq-043": {
+  "question": "What are the four steps of the DESC framework for assertive communication?",
+  "options": [
+   "Demand, Explain, Suggest, Confront",
+   "Describe, Express, Specify, Consequences",
+   "Discuss, Empathize, Summarize, Conclude",
+   "Define, Evaluate, State, Compromise"
+  ],
+  "correct": 1,
+  "explanation": "The DESC framework (Bower & Bower) stands for Describe the situation objectively, Express your feelings using \"I\" statements, Specify your clear request, and state the positive Consequences of meeting the request. This structure ensures assertive communication is clear, respectful, and solution-oriented."
+ },
+ "eq-044": {
+  "question": "In the Thomas-Kilmann conflict model, which style is HIGH in both assertiveness and cooperativeness?",
+  "options": [
+   "Competing",
+   "Compromising",
+   "Accommodating",
+   "Collaborating"
+  ],
+  "correct": 3,
+  "explanation": "Collaborating is high in both assertiveness (concern for your own needs) and cooperativeness (concern for the other's needs). It aims to find solutions that fully satisfy both parties, though it requires more time and trust than other styles. Competing is high assertive/low cooperative; accommodating is low assertive/high cooperative; compromising is medium on both."
+ },
+ "eq-045": {
+  "question": "According to Christakis and Fowler's research on emotional contagion in social networks, how far can happiness spread?",
+  "options": [
+   "Only to people in direct contact (1 degree)",
+   "Up to 2 degrees of separation (friend of a friend)",
+   "Up to 3 degrees of separation (friend of a friend of a friend)",
+   "Unlimited degrees of separation through social media"
+  ],
+  "correct": 2,
+  "explanation": "Christakis and Fowler's landmark research tracking 4,739 people over 20 years showed that happiness spreads up to three degrees of separation: a direct friend's happiness increases your happiness probability by 25%, a friend-of-friend by 10%, and a friend-of-friend-of-friend by 6%. Beyond three degrees, the effect dissipates."
+ },
+ "eq-046": {
+  "question": "In the SBI feedback model, why is it critical to describe \"Behavior\" as observable actions rather than character interpretations?",
+  "options": [
+   "Because character interpretations are always wrong",
+   "Because observable behaviors are specific, non-judgmental, and actionable -- the person can change a behavior but not who they \"are\"",
+   "Because it makes the feedback shorter and more efficient",
+   "Because legal regulations require behavioral documentation"
+  ],
+  "correct": 1,
+  "explanation": "Describing observable behaviors (what a camera would record) rather than character judgments keeps feedback specific, non-threatening, and actionable. Telling someone \"you were dismissive\" is an interpretation that triggers defensiveness. Telling them \"you checked your phone three times while they were speaking\" is a specific behavior they can recognize and change."
+ },
+ "eq-047": {
+  "question": "According to Stone, Patton, and Heen's Harvard framework, what are the three simultaneous conversations within every difficult conversation?",
+  "options": [
+   "The logic conversation, the emotion conversation, and the solution conversation",
+   "The \"What Happened?\" conversation, the Feelings conversation, and the Identity conversation",
+   "The past conversation, the present conversation, and the future conversation",
+   "The content conversation, the process conversation, and the relationship conversation"
+  ],
+  "correct": 1,
+  "explanation": "The Harvard framework identifies three layers: (1) The \"What Happened?\" conversation about facts and interpretations, (2) The Feelings conversation about unexpressed emotions, and (3) The Identity conversation about what the situation threatens in our self-image (Am I competent? Am I a good person? Am I worthy of love?). Addressing all three is essential for resolution."
+ },
+ "eq-048": {
+  "question": "What are the three phases of integrating social skills from knowledge to natural behavior?",
+  "options": [
+   "Learning, practicing, and teaching",
+   "Reading, writing, and performing",
+   "Conscious incompetence, conscious competence, and unconscious competence",
+   "Awareness, application, and mastery certification"
+  ],
+  "correct": 2,
+  "explanation": "The three phases are: (1) Conscious Incompetence -- you learn frameworks and become painfully aware of gaps; (2) Conscious Competence -- you can apply skills deliberately but it feels effortful; (3) Unconscious Competence -- skills become natural and automatic. The transition from Phase 2 to Phase 3 typically requires 3-6 months of consistent practice."
+ },
+ "eq-049": {
+  "question": "According to Ainsworth's research, what percentage of the population tends to develop a secure attachment style?",
+  "options": [
+   "30-40%",
+   "55-65%",
+   "75-85%",
+   "90-95%"
+  ],
+  "correct": 1,
+  "explanation": "Research consistently finds that approximately 55-65% of the population develops a secure attachment style, meaning they had caregivers who were generally responsive and attuned to their needs."
+ },
+ "eq-050": {
+  "question": "According to Gottman's research, what percentage of the time did happily married couples \"turn toward\" each other's emotional bids?",
+  "options": [
+   "50%",
+   "67%",
+   "86%",
+   "95%"
+  ],
+  "correct": 2,
+  "explanation": "Gottman's longitudinal research found that couples in stable, happy marriages turned toward each other's emotional bids approximately 86% of the time, compared to only 33% for couples who eventually divorced."
+ },
+ "eq-051": {
+  "question": "According to Gottman's research, which of the four horsemen is the single greatest predictor of divorce?",
+  "options": [
+   "Criticism",
+   "Contempt",
+   "Defensiveness",
+   "Stonewalling"
+  ],
+  "correct": 1,
+  "explanation": "Contempt -- communicating disgust, superiority, or disrespect through eye-rolling, sneering, mocking, or name-calling -- is the single greatest predictor of divorce. It conveys \"you are beneath me\" and makes conflict resolution nearly impossible."
+ },
+ "eq-052": {
+  "question": "Which of the following is an example of a \"non-apology\" that fails to take genuine responsibility?",
+  "options": [
+   "\"I'm sorry for raising my voice. That was wrong of me.\"",
+   "\"I overreacted, and I take responsibility for that.\"",
+   "\"I'm sorry you feel that way.\"",
+   "\"When I said that, it was disrespectful. I'm sorry.\""
+  ],
+  "correct": 2,
+  "explanation": "\"I'm sorry you feel that way\" is a classic non-apology because it places the problem on the other person's feelings rather than acknowledging the speaker's specific behavior. It shifts responsibility and often leaves the recipient feeling more frustrated."
+ },
+ "eq-053": {
+  "question": "What is the key difference between emotional walls and emotional boundaries?",
+  "options": [
+   "Walls are permanent while boundaries are temporary",
+   "Walls are built from fear and isolate you; boundaries are built from self-respect and enable healthy connection",
+   "Walls protect you from all emotions; boundaries only protect from negative emotions",
+   "Walls are set by others; boundaries are set by yourself"
+  ],
+  "correct": 1,
+  "explanation": "Walls are rigid, fear-based defense mechanisms that keep everything out and isolate you. Boundaries are flexible, self-respect-based guidelines that define what is and isn't acceptable while still allowing healthy emotional exchange and connection."
+ },
+ "eq-054": {
+  "question": "In Brene Brown's BRAVING framework, what does the \"V\" (Vault) specifically refer to?",
+  "options": [
+   "Keeping your emotions locked away until the right time",
+   "Being valuable and irreplaceable in the relationship",
+   "Keeping confidences and not sharing information that isn't yours to share",
+   "Maintaining a reserve of positive experiences to draw from during conflict"
+  ],
+  "correct": 2,
+  "explanation": "The Vault in BRAVING means you keep what others share with you in confidence, AND you don't share with others information that isn't yours to share. If someone gossips about others to you, you can't trust they won't gossip about you to others."
+ },
+ "eq-055": {
+  "question": "Which cognitive distortion is most common in jealousy, where a person assumes they know what their partner is thinking or feeling?",
+  "options": [
+   "Catastrophizing",
+   "Emotional reasoning",
+   "Mind reading",
+   "Personalization"
+  ],
+  "correct": 2,
+  "explanation": "Mind reading -- assuming you know what another person is thinking or feeling without evidence -- is one of the most common cognitive distortions fueling jealousy. People assume negative intentions or secret desires in their partner based on feelings rather than facts."
+ },
+ "eq-057": {
+  "question": "According to research cited by Goleman, what percentage of career derailments at senior levels are caused by emotional competency failures?",
+  "options": [
+   "25%",
+   "50%",
+   "75%",
+   "90%"
+  ],
+  "correct": 2,
+  "explanation": "The Center for Creative Leadership found that approximately 75% of careers that derailed did so because of emotional competency issues -- inability to handle interpersonal problems, unsatisfactory team leadership during difficulty, and inability to adapt to change or elicit trust."
+ },
+ "eq-058": {
+  "question": "What was the single most important factor Google's Project Aristotle identified in high-performing teams?",
+  "options": [
+   "Having the smartest team members",
+   "Psychological safety",
+   "Clear goals and roles",
+   "Strong executive sponsorship"
+  ],
+  "correct": 1,
+  "explanation": "Google's Project Aristotle, after studying 180 teams, found that psychological safety was by far the most important factor in team effectiveness -- more important than team composition, clarity, meaning, or impact. Who was on the team mattered less than how team members treated each other."
+ },
+ "eq-059": {
+  "question": "According to Goleman's research, which leadership style has the most strongly positive impact on organizational climate?",
+  "options": [
+   "Coaching",
+   "Visionary (Authoritative)",
+   "Affiliative",
+   "Democratic"
+  ],
+  "correct": 1,
+  "explanation": "Goleman's research across 3,871 executives found that the visionary (authoritative) style had the most strongly positive impact on organizational climate. It works because it connects people's daily work to a larger purpose while giving them freedom in how to achieve it."
+ },
+ "eq-060": {
+  "question": "According to Sigal Barsade's research on emotional contagion in organizations, who is most likely to be the \"sender\" of emotional contagion?",
+  "options": [
+   "The most extroverted person in the group",
+   "The person with the strongest emotions",
+   "The person with the most power or authority",
+   "The person who speaks first in a meeting"
+  ],
+  "correct": 2,
+  "explanation": "Barsade's research at Wharton found that emotional contagion follows the power hierarchy -- people in positions of authority are more likely to be senders of emotional contagion, while those with less power are more likely to be receivers. This is because people pay more attention to and take more cues from leaders."
+ },
+ "eq-061": {
+  "question": "According to William Bridges' transition model, what is the most critical and potentially dangerous phase of any change?",
+  "options": [
+   "Endings",
+   "The Neutral Zone",
+   "New Beginnings",
+   "The initial announcement"
+  ],
+  "correct": 1,
+  "explanation": "The Neutral Zone -- the in-between period after the old way has ended but before the new way has fully taken hold -- is the most critical phase. Productivity drops, anxiety peaks, and people are most vulnerable. However, it is also where genuine transformation happens if leaders hold the space well."
+ },
+ "eq-062": {
+  "question": "In Kim Scott's Radical Candor framework, what is \"Ruinous Empathy\"?",
+  "options": [
+   "Being so caring that you become emotionally drained",
+   "Caring about someone but failing to challenge them directly with honest feedback",
+   "Giving brutally honest feedback without any regard for the person's feelings",
+   "Pretending to care about someone while secretly undermining them"
+  ],
+  "correct": 1,
+  "explanation": "Ruinous Empathy occurs when you care about someone (high on the \"Care Personally\" axis) but fail to be honest with them (low on the \"Challenge Directly\" axis). It is the most common feedback failure because it feels kind in the moment but ultimately harms the person by denying them the truth they need to grow."
+ },
+ "eq-063": {
+  "question": "According to MIT's research on team communication patterns, which of the following best predicts team performance?",
+  "options": [
+   "The IQ of the smartest team member",
+   "The amount of time spent planning before executing",
+   "Equal turn-taking in communication, where every member speaks roughly the same amount",
+   "Having a strong, decisive leader who gives clear direction"
+  ],
+  "correct": 2,
+  "explanation": "MIT's Human Dynamics Laboratory found that communication patterns -- particularly equal turn-taking, social sensitivity, and face-to-face interaction -- predicted team performance more accurately than any other factor, including individual intelligence, personality, or the content of discussions."
+ },
+ "eq-065": {
+  "question": "What does the \"RVO\" in DARVO stand for?",
+  "options": [
+   "Reject, Vilify, Overcome",
+   "Reverse Victim and Offender",
+   "Redirect, Validate, Oppose",
+   "Rationalize, Victimize, Obfuscate"
+  ],
+  "correct": 1,
+  "explanation": "DARVO stands for Deny, Attack, Reverse Victim and Offender. Coined by Jennifer Freyd, it describes the pattern where manipulators deny their behavior, attack the person confronting them, and then reverse roles so they appear to be the victim."
+ },
+ "eq-066": {
+  "question": "In Karpman's Drama Triangle, what happens when a Rescuer becomes exhausted and resentful?",
+  "options": [
+   "They leave the relationship entirely",
+   "They switch to the Victim role",
+   "They switch to the Persecutor role",
+   "They become an emotional vampire"
+  ],
+  "correct": 2,
+  "explanation": "The key insight of the Drama Triangle is that people rotate between roles. When Rescuers become exhausted and resentful from over-helping, they typically shift into the Persecutor role, criticizing and blaming the very people they were trying to save."
+ },
+ "eq-067": {
+  "question": "What is \"narcissistic supply\" in the context of narcissistic personality dynamics?",
+  "options": [
+   "The medication used to treat Narcissistic Personality Disorder",
+   "The constant flow of attention, admiration, and emotional reactions narcissists require",
+   "The financial resources narcissists accumulate through manipulation",
+   "The circle of enablers who support the narcissist's behavior"
+  ],
+  "correct": 1,
+  "explanation": "Narcissistic supply, a term from psychoanalyst Otto Kernberg, refers to the constant flow of attention, admiration, and emotional reactions that narcissists require to maintain their self-image. It comes in primary form (direct attention and adoration) and secondary form (status symbols and achievements)."
+ },
+ "eq-068": {
+  "question": "According to Robin Stern's framework, which gaslighting tactic involves saying things like \"You're too sensitive\" or \"You're blowing this out of proportion\"?",
+  "options": [
+   "Countering",
+   "Diverting",
+   "Trivializing",
+   "Withholding"
+  ],
+  "correct": 2,
+  "explanation": "Trivializing is the gaslighting tactic where the manipulator minimizes and dismisses your feelings and reactions, making you doubt the validity of your emotional responses. It trains victims to suppress their natural reactions and accept poor treatment."
+ },
+ "eq-069": {
+  "question": "In the DEAR MAN technique from DBT, what does the \"R\" stand for?",
+  "options": [
+   "Reflect -- mirror the other person's emotions",
+   "Respect -- show respect during the conversation",
+   "Reinforce -- explain the positive outcome of respecting your boundary",
+   "Restate -- repeat your boundary if challenged"
+  ],
+  "correct": 2,
+  "explanation": "The \"R\" in DEAR MAN stands for Reinforce. After Describing the situation, Expressing your feelings, and Asserting your need, you Reinforce by explaining the positive outcome that will result from the other person respecting your boundary. This gives them motivation to comply beyond just avoiding conflict."
+ },
+ "eq-070": {
+  "question": "According to Susan Forward, what type of emotional blackmailer makes statements like \"If you leave me, I don't know what I'll do to myself\"?",
+  "options": [
+   "Punishers",
+   "Self-Punishers",
+   "Sufferers",
+   "Tantalizers"
+  ],
+  "correct": 1,
+  "explanation": "Self-Punishers turn threats inward, making you feel responsible for their potential self-harm. They weaponize your care for their wellbeing, making it psychologically very difficult to set boundaries because non-compliance is framed as causing them direct harm."
+ },
+ "eq-071": {
+  "question": "What is the \"fawn\" trauma response, as identified by Pete Walker?",
+  "options": [
+   "Becoming physically frozen and unable to move during a threat",
+   "Fleeing the situation as quickly as possible",
+   "Appeasing and pleasing the threatening person to ensure safety",
+   "Becoming aggressive and confrontational toward the threat"
+  ],
+  "correct": 2,
+  "explanation": "The fawn response, identified by Pete Walker in his work on Complex PTSD, involves appeasing and pleasing the threatening person as a survival strategy. It is especially common in those who experienced childhood emotional abuse, where compliance and caretaking of the abuser was the safest available strategy."
+ },
+ "eq-072": {
+  "question": "What is the correct four-step Emergency Response Protocol when you recognize manipulation in real-time?",
+  "options": [
+   "Fight, Flight, Freeze, Fawn",
+   "Stop, Observe, Strategize, Speak",
+   "Pause, Name, Ground, Respond",
+   "Deny, Deflect, Disengage, Document"
+  ],
+  "correct": 2,
+  "explanation": "The Emergency Response Protocol is: Pause (don't react immediately), Name (identify the tactic internally), Ground (reconnect with your body through breathing), and Respond (choose a conscious response rather than a reactive one). This breaks the automatic compliance that manipulators rely on."
+ },
+ "eq-073": {
+  "question": "What is the key difference between emotional intelligence and emotional wisdom?",
+  "options": [
+   "Emotional intelligence is innate while emotional wisdom is learned",
+   "Emotional intelligence is a set of measurable skills while emotional wisdom is the accumulated discernment from applying those skills over time",
+   "Emotional wisdom only applies to older adults while emotional intelligence is for all ages",
+   "Emotional intelligence is about managing your own emotions while emotional wisdom is about managing others' emotions"
+  ],
+  "correct": 1,
+  "explanation": "Emotional intelligence refers to measurable skills (perceiving, understanding, managing, using emotions), while emotional wisdom goes deeper -- it is the accumulated discernment that comes from years of applying EQ through success and failure, including knowing when NOT to intervene and accepting emotional paradox."
+ },
+ "eq-074": {
+  "question": "According to UCLA psychologist Matthew Lieberman's research, what happens when you precisely label your emotions (affect labeling)?",
+  "options": [
+   "It increases emotional intensity, helping you process feelings faster",
+   "It reduces amygdala activation by up to 50%, calming the emotional brain",
+   "It shifts emotional processing from the right brain to the left brain",
+   "It triggers the release of serotonin, creating a sense of calm"
+  ],
+  "correct": 1,
+  "explanation": "Matthew Lieberman's neuroimaging research at UCLA demonstrated that the simple act of putting a precise label on an emotion (called \"affect labeling\") can reduce amygdala activation by up to 50%. This is why naming emotions is one of the most powerful and accessible emotional regulation tools available."
+ },
+ "eq-075": {
+  "question": "In Susan David's Emotional Agility framework, what are the two forms of emotional rigidity that most people default to?",
+  "options": [
+   "Fight and flight",
+   "Suppression and expression",
+   "Bottling and brooding",
+   "Avoidance and confrontation"
+  ],
+  "correct": 2,
+  "explanation": "Susan David identified bottling (pushing emotions aside and ignoring them) and brooding (obsessively analyzing and over-identifying with emotions) as the two primary forms of emotional rigidity. Both predict lower wellbeing and worse relationships. Emotional agility is the alternative to both."
+ },
+ "eq-076": {
+  "question": "In the PATTERN journal analysis method, what does the \"A\" stand for and why is it significant?",
+  "options": [
+   "Achievement patterns -- tracking your emotional wins",
+   "Avoidance patterns -- what emotions or topics you rarely mention, because absence is often more informative than presence",
+   "Anxiety patterns -- tracking how anxiety manifests across situations",
+   "Attachment patterns -- analyzing your attachment style in relationships"
+  ],
+  "correct": 1,
+  "explanation": "The \"A\" in PATTERN stands for Avoidance patterns -- the emotions you rarely mention and topics you avoid in your journal. This is significant because emotional avoidance patterns are often more revealing than the emotions you readily acknowledge. They point to areas of unconscious suppression or discomfort that represent important growth opportunities."
+ },
+ "eq-077": {
+  "question": "In Paul Ekman's 1972 study comparing American and Japanese emotional expression, what happened when an authority figure was present?",
+  "options": [
+   "Both groups expressed their emotions more freely",
+   "Japanese participants masked distress with neutral expressions while Americans continued expressing freely",
+   "American participants suppressed their emotions more than Japanese participants",
+   "Both groups suppressed their emotional expressions equally"
+  ],
+  "correct": 1,
+  "explanation": "Ekman's study demonstrated that while emotional experience may be universal (both groups showed identical expressions when alone), emotional expression is culturally regulated. Japanese participants followed cultural display rules by masking distress in the presence of an authority figure, while American participants continued to express freely."
+ },
+ "eq-078": {
+  "question": "According to psychologist Sara Konrath's research, what happened to empathy levels among college students between 2000 and 2010?",
+  "options": [
+   "Empathy increased by 20% due to global connectivity",
+   "Empathy remained stable despite technological changes",
+   "Empathy declined by approximately 40%, coinciding with the rise of social media",
+   "Empathy increased for women but decreased for men"
+  ],
+  "correct": 2,
+  "explanation": "Sara Konrath's meta-analysis of 72 studies found a 40% decline in empathy among college students between 2000 and 2010. This significant decline coincided with the rise of social media and digital communication, which strips away the emotional cues (facial expressions, voice tone, body language) that naturally activate empathy circuits."
+ },
+ "eq-079": {
+  "question": "According to research by Christakis and Fowler on emotional contagion in social networks, through how many degrees of social separation can happiness spread?",
+  "options": [
+   "One degree (direct contacts only)",
+   "Two degrees (friends of friends)",
+   "Three degrees (friends of friends of friends)",
+   "Five degrees (most of your extended network)"
+  ],
+  "correct": 2,
+  "explanation": "Research by Nicholas Christakis and James Fowler, published in the British Medical Journal, demonstrated that happiness can spread through up to three degrees of social separation. This means your emotional state affects not only your friends but their friends and even their friends' friends -- creating a powerful ripple effect."
+ },
+ "eq-080": {
+  "question": "What is the central insight of \"beginner's mind\" as it applies to EQ mastery?",
+  "options": [
+   "True mastery means knowing all the answers to emotional challenges",
+   "Beginners are actually better at emotional intelligence than experts",
+   "True mastery includes the humility to remain open, curious, and willing to be surprised by emotional experiences",
+   "You should forget everything you learned and start over periodically"
+  ],
+  "correct": 2,
+  "explanation": "Beginner's mind (from the Zen tradition) applied to EQ mastery means that the true expert maintains openness, eagerness, and lack of preconceptions. After extensive study, the most valuable quality is the willingness to be surprised, the humility to be wrong, and the curiosity to keep exploring -- because human emotions are infinitely complex and no framework captures them completely."
+ }
+}

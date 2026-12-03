@@ -1,0 +1,794 @@
+{
+ "decide-009": {
+  "question": "What is the primary purpose of studying cognitive biases in decision-making?",
+  "options": [
+   "To understand and mitigate systematic errors in judgment.",
+   "To prove that humans are inherently irrational.",
+   "To develop faster, more intuitive decision-making processes.",
+   "To solely focus on the emotional aspects of choices."
+  ],
+  "correct": 0,
+  "explanation": "Studying cognitive biases helps us recognize the predictable ways our minds can deviate from rationality, allowing us to implement strategies to make more accurate and effective decisions. It's about improvement, not just critique."
+ },
+ "decide-010": {
+  "question": "Which of the following best describes anchoring bias?",
+  "options": [
+   "Over-relying on the first piece of information encountered when making a decision.",
+   "The tendency to remember vivid or emotionally charged events more easily.",
+   "Seeking out information that confirms existing beliefs.",
+   "The preference for the current state of affairs over change."
+  ],
+  "correct": 0,
+  "explanation": "Anchoring bias specifically refers to the human tendency to depend too heavily on an initial piece of information (the \"anchor\") when making subsequent judgments, often leading to insufficient adjustment away from that anchor."
+ },
+ "decide-011": {
+  "question": "Which scenario best illustrates confirmation bias?",
+  "options": [
+   "A doctor only focuses on symptoms that support their initial diagnosis, ignoring others.",
+   "A shopper buys an item because it's on sale, even if they don't really need it.",
+   "An investor sells stocks immediately after a small dip, fearing a larger crash.",
+   "A student remembers the first few items on a list better than the middle ones."
+  ],
+  "correct": 0,
+  "explanation": "The doctor's behavior exemplifies confirmation bias because they are selectively interpreting information (symptoms) to confirm their pre-existing belief (initial diagnosis), rather than considering all available evidence objectively."
+ },
+ "decide-012": {
+  "question": "Which situation is an example of the sunk cost fallacy?",
+  "options": [
+   "Continuing to eat an unappetizing meal because you already paid for it.",
+   "Choosing a cheaper brand of coffee to save money.",
+   "Investing in a new technology after careful market research.",
+   "Selling a stock that has increased significantly in value."
+  ],
+  "correct": 0,
+  "explanation": "Continuing to eat an unappetizing meal solely because you paid for it exemplifies the sunk cost fallacy. The money is already spent (a sunk cost), and continuing to eat provides no future benefit and may even cause discomfort, yet people persist to avoid feeling wasteful."
+ },
+ "decide-013": {
+  "question": "A person believes that plane crashes are much more common than car crashes after seeing a dramatic news report about a plane accident. This is primarily an example of:",
+  "options": [
+   "Availability bias",
+   "Sunk cost fallacy",
+   "Confirmation bias",
+   "Overconfidence bias"
+  ],
+  "correct": 0,
+  "explanation": "This is a classic example of availability bias. The dramatic, easily recalled news report about the plane crash makes that event more \"available\" in memory, leading the person to overestimate its frequency compared to car crashes, which are statistically more common but often less sensationalized."
+ },
+ "decide-014": {
+  "question": "A company presents two versions of a new product: \"Option X has a 75% success rate\" and \"Option Y has a 25% failure rate.\" People overwhelmingly choose Option X. This is an example of:",
+  "options": [
+   "Framing effects",
+   "Hindsight bias",
+   "Availability bias",
+   "Sunk cost fallacy"
+  ],
+  "correct": 0,
+  "explanation": "This scenario perfectly illustrates framing effects. Both options describe the same objective outcome (75% success / 25% failure), but the positive framing (\"success rate\") makes Option X more appealing than the negative framing (\"failure rate\") for Option Y."
+ },
+ "decide-015": {
+  "question": "A company automatically enrolls its employees in a moderately risky retirement plan, but allows them to opt out. Most employees stick with the default plan. This is primarily an example of:",
+  "options": [
+   "Status quo bias",
+   "Hindsight bias",
+   "Overconfidence bias",
+   "Availability bias"
+  ],
+  "correct": 0,
+  "explanation": "This scenario demonstrates status quo bias. Employees prefer to stick with the default option (the current state) even if they might have chosen differently if they had to actively opt-in. The inertia and aversion to change associated with the status quo are powerful influences."
+ },
+ "decide-016": {
+  "question": "In the \"ConnectSphere\" scenario, the board's hesitation to abandon the project due to their $5 million investment is a clear example of which bias?",
+  "options": [
+   "Sunk cost fallacy",
+   "Anchoring bias",
+   "Overconfidence bias",
+   "Hindsight bias"
+  ],
+  "correct": 0,
+  "explanation": "The board's reluctance to abandon the ConnectSphere project primarily due to the $5 million already invested, despite new negative data, is a classic example of the sunk cost fallacy. They are continuing an endeavor based on past unrecoverable costs rather than future prospects."
+ },
+ "decide-017": {
+  "question": "What is the primary goal of probabilistic thinking in decision-making?",
+  "options": [
+   "To quantify uncertainty and evaluate the likelihood of different outcomes.",
+   "To predict future events with absolute certainty.",
+   "To eliminate all risk from decision-making processes.",
+   "To rely solely on intuition for complex decisions."
+  ],
+  "correct": 0,
+  "explanation": "Probabilistic thinking aims to quantify uncertainty and evaluate the likelihood of various outcomes, not to predict with certainty or eliminate all risk. It provides a framework to make informed choices despite incomplete information."
+ },
+ "decide-018": {
+  "question": "What is the \"base rate fallacy\"?",
+  "options": [
+   "The tendency to ignore base-rate information in favor of specific, but less reliable, evidence.",
+   "The error of overestimating the base rate of a rare event.",
+   "The belief that all events have an equal base rate.",
+   "The correct application of base rates in complex probabilistic problems."
+  ],
+  "correct": 0,
+  "explanation": "The base rate fallacy describes the common cognitive error where people neglect the general frequency (base rate) of an event, instead focusing too heavily on specific, sometimes misleading, individual case information. This can lead to significant misjudgments."
+ },
+ "decide-019": {
+  "question": "Which component of Bayes' Theorem represents the initial probability of an event before new evidence is considered?",
+  "options": [
+   "P(A), the prior probability",
+   "P(A|B), the posterior probability",
+   "P(B|A), the likelihood",
+   "P(B), the evidence probability"
+  ],
+  "correct": 0,
+  "explanation": "P(A) represents the prior probability, which is the initial belief or base rate of event A occurring before any new evidence (B) is taken into account. Bayes' Theorem then updates this prior to a posterior probability."
+ },
+ "decide-020": {
+  "question": "What does a negative expected value for a decision imply?",
+  "options": [
+   "That, on average, you expect to lose money or value over many repetitions of the decision.",
+   "That you are guaranteed to lose money or value in a single instance.",
+   "That the decision has no risk associated with it.",
+   "That the decision will always result in a positive outcome."
+  ],
+  "correct": 0,
+  "explanation": "A negative expected value means that if you were to repeat the decision many times, on average, you would expect to lose money or value. It does not guarantee a loss in a single instance, but it indicates a statistically unfavorable long-term outcome."
+ },
+ "decide-021": {
+  "question": "What does it mean for a person's probability judgments to be \"well-calibrated\"?",
+  "options": [
+   "Their stated probabilities accurately reflect the actual frequencies of the events they predict.",
+   "They always predict events with 100% certainty, and they are always correct.",
+   "They never make predictions about uncertain events.",
+   "They consistently overestimate the probability of positive outcomes."
+  ],
+  "correct": 0,
+  "explanation": "Well-calibrated probability judgments mean that if you state an event has a 70% chance of occurring, it actually occurs 70% of the time across all instances where you made that prediction. It's about the accuracy of your confidence levels, not absolute certainty."
+ },
+ "decide-022": {
+  "question": "What is the primary purpose of a Monte Carlo simulation?",
+  "options": [
+   "To model complex systems and estimate the distribution of possible outcomes through repeated random sampling.",
+   "To calculate the exact outcome of a deterministic system.",
+   "To prove the certainty of a single prediction.",
+   "To replace the need for any probabilistic thinking in decision-making."
+  ],
+  "correct": 0,
+  "explanation": "Monte Carlo simulations are used to model complex systems with many uncertain variables. By running thousands of random trials, they generate a distribution of possible outcomes, providing a richer understanding of uncertainty than a single point estimate."
+ },
+ "decide-023": {
+  "question": "Which statement best describes the Bayesian interpretation of probability?",
+  "options": [
+   "Probability is a degree of belief that is updated with new evidence.",
+   "Probability is the long-run relative frequency of an event in repeatable experiments.",
+   "Probability is an objective, inherent property of the physical world.",
+   "Probability can only be applied to events that have occurred in the past."
+  ],
+  "correct": 0,
+  "explanation": "The Bayesian interpretation views probability as a subjective degree of belief or certainty. This belief is then formally updated using Bayes' Theorem as new evidence becomes available, contrasting with the frequentist view of probability as a long-run frequency."
+ },
+ "decide-024": {
+  "question": "In the \"Startup Investment Dilemma\" challenge, what is the initial piece of probabilistic information that should serve as the prior?",
+  "options": [
+   "The historical success rate of AI startups (1 in 10).",
+   "The consultant's track record of identifying successful startups.",
+   "The potential profit if QuantumLeap AI succeeds.",
+   "Your personal uncertainty about the consultant's accuracy."
+  ],
+  "correct": 0,
+  "explanation": "The historical success rate of AI startups (1 in 10) serves as the base rate or prior probability. This is the initial, general probability of success before considering any specific evidence about QuantumLeap AI or the consultant's recommendation."
+ },
+ "decide-025": {
+  "question": "Why are decision frameworks particularly important in today's complex world?",
+  "options": [
+   "They help mitigate cognitive biases and provide a structured approach to overwhelming choices.",
+   "They allow for faster, purely intuitive decision-making without much thought.",
+   "They are primarily used to delegate difficult decisions to others.",
+   "They eliminate the need for any personal judgment or critical thinking."
+  ],
+  "correct": 0,
+  "explanation": "Decision frameworks are crucial because they provide a structured method to navigate complex choices, helping to reduce the impact of cognitive biases and information overload that can lead to suboptimal outcomes."
+ },
+ "decide-026": {
+  "question": "What is the primary purpose of assigning weights to criteria in a decision matrix?",
+  "options": [
+   "To reflect the relative importance of each criterion to the decision-maker.",
+   "To artificially inflate the scores of preferred options.",
+   "To simplify the matrix by reducing the number of criteria.",
+   "To ensure all options receive an equal overall score."
+  ],
+  "correct": 0,
+  "explanation": "Assigning weights to criteria allows the decision-maker to quantify which factors are most important to them, ensuring that the final score accurately reflects their priorities and values in the decision."
+ },
+ "decide-027": {
+  "question": "What is the primary benefit of adding the \"Fixes\" component to a traditional Pros and Cons list?",
+  "options": [
+   "It encourages proactive problem-solving and mitigation of potential negatives.",
+   "It makes the list longer and more visually appealing.",
+   "It eliminates the need to consider any cons at all.",
+   "It ensures that all decisions have a perfectly positive outcome."
+  ],
+  "correct": 0,
+  "explanation": "The \"Fixes\" component allows decision-makers to actively brainstorm solutions or strategies to address the identified disadvantages, transforming potential obstacles into manageable challenges and fostering a proactive mindset."
+ },
+ "decide-028": {
+  "question": "According to the Eisenhower Matrix, which quadrant should you ideally spend most of your time in to foster long-term success and prevent crises?",
+  "options": [
+   "Quadrant 2: Important but Not Urgent (Decide/Schedule)",
+   "Quadrant 1: Urgent & Important (Do)",
+   "Quadrant 3: Urgent but Not Important (Delegate)",
+   "Quadrant 4: Not Urgent & Not Important (Delete)"
+  ],
+  "correct": 0,
+  "explanation": "Quadrant 2 focuses on proactive planning, relationship building, and preventative measures. By investing time here, you can prevent many tasks from becoming urgent crises in Quadrant 1, leading to greater long-term success and reduced stress."
+ },
+ "decide-029": {
+  "question": "Which component of the WRAP framework encourages you to explicitly look for evidence that contradicts your initial assumptions?",
+  "options": [
+   "R - Reality-Test Your Assumptions",
+   "W - Widen Your Options",
+   "A - Attain Distance Before Deciding",
+   "P - Prepare to Be Wrong"
+  ],
+  "correct": 0,
+  "explanation": "The \"Reality-Test Your Assumptions\" step specifically advises seeking out disconfirming evidence and conducting small experiments to challenge your beliefs, rather than just confirming what you already suspect."
+ },
+ "decide-030": {
+  "question": "According to Jeff Bezos's framework, what is the key characteristic of a \"Type 2\" decision?",
+  "options": [
+   "It is easily reversible and should be made quickly.",
+   "It is irreversible and requires extensive deliberation.",
+   "It involves high financial stakes and potential regret.",
+   "It is typically delegated to a team rather than made individually."
+  ],
+  "correct": 0,
+  "explanation": "Type 2 decisions are characterized by being easily reversible, meaning that if the choice proves suboptimal, it can be changed without significant cost or consequence. Therefore, these decisions should be made quickly to maintain momentum."
+ },
+ "decide-031": {
+  "question": "What is the primary factor in determining which decision framework is \"best\" for a particular situation?",
+  "options": [
+   "The specific nature of the decision, its context, and the time available.",
+   "The framework that is most popular among peers or colleagues.",
+   "The framework that yields the fastest conclusion, regardless of accuracy.",
+   "The framework that requires the least amount of effort and thought."
+  ],
+  "correct": 0,
+  "explanation": "The most effective decision-maker understands that different frameworks are suited for different situations. The \"best\" choice depends on factors like the complexity of the decision, the number of options, the stakes involved, and the time constraints."
+ },
+ "decide-032": {
+  "question": "Considering the \"Ultimate Decision Challenge\" scenario (Job A, Job B, Job C), which of the following best represents a comprehensive application of the frameworks learned?",
+  "options": [
+   "Using a decision matrix to weigh salary, growth, and impact, applying the 10-10-10 rule to gauge long-term satisfaction, and considering the opportunity cost of foregone values/benefits for each option.",
+   "Choosing Job B immediately because it offers the highest salary, without considering any other factors or frameworks.",
+   "Selecting Job C based purely on emotional appeal, ignoring potential financial drawbacks or future career limitations.",
+   "Delaying the decision indefinitely due to the complexity, hoping a clearer option will emerge without active analysis."
+  ],
+  "correct": 0,
+  "explanation": "A comprehensive approach involves using multiple frameworks. A decision matrix helps quantify criteria, the 10-10-10 rule provides long-term perspective, and opportunity cost highlights the trade-offs, all contributing to a well-rounded and structured decision."
+ },
+ "decide-033": {
+  "question": "Which of the following best describes the core tension in group decision making?",
+  "options": [
+   "Balancing the wisdom of crowds with the risk of groupthink.",
+   "Ensuring all members agree versus making quick decisions.",
+   "Prioritizing individual expertise over collective experience.",
+   "Focusing on creativity instead of practical implementation."
+  ],
+  "correct": 0,
+  "explanation": "The core tension in group decision making lies in harnessing the benefits of diverse perspectives and collective intelligence (wisdom of crowds) while actively preventing the negative effects of social conformity and premature consensus (groupthink)."
+ },
+ "decide-034": {
+  "question": "According to James Surowiecki, which of the following is NOT a necessary condition for a crowd to be \"wise\"?",
+  "options": [
+   "Strong charismatic leadership to guide discussions.",
+   "Diversity of opinion among individuals.",
+   "Independence of individuals' judgments.",
+   "A mechanism to aggregate individual opinions."
+  ],
+  "correct": 0,
+  "explanation": "Strong charismatic leadership can actually hinder the wisdom of crowds by influencing individual opinions and reducing independence, potentially leading to groupthink. The other options are all crucial conditions for a crowd to be wise."
+ },
+ "decide-035": {
+  "question": "Which of the following is a symptom of groupthink?",
+  "options": [
+   "Members actively seek out and discuss dissenting opinions.",
+   "There is a robust debate and critical evaluation of all alternatives.",
+   "Members engage in self-censorship to avoid disrupting group harmony.",
+   "Leaders openly state their preferences early to guide the discussion."
+  ],
+  "correct": 2,
+  "explanation": "Self-censorship is a key symptom of groupthink, where individuals withhold their doubts or disagreements to maintain group harmony, even if they believe the group's decision is flawed. The other options describe behaviors that prevent or are absent in groupthink."
+ },
+ "decide-036": {
+  "question": "What is the primary benefit of assigning a \"devil's advocate\" role in group decision making?",
+  "options": [
+   "To ensure that one person is always responsible for questioning the leader's ideas.",
+   "To formally introduce constructive dissent and challenge assumptions, improving decision robustness.",
+   "To speed up the decision-making process by quickly identifying flaws.",
+   "To allow a specific individual to express personal grievances without consequence."
+  ],
+  "correct": 1,
+  "explanation": "The primary benefit of a devil's advocate is to formally introduce constructive dissent. This role legitimizes challenging the prevailing opinion, forcing the group to critically examine assumptions and potential flaws, which ultimately leads to more robust and well-vetted decisions."
+ },
+ "decide-037": {
+  "question": "What is a key difference between the Nominal Group Technique (NGT) and the Delphi Method?",
+  "options": [
+   "NGT requires face-to-face interaction, while Delphi typically uses anonymous, iterative questionnaires.",
+   "Delphi prioritizes silent idea generation, whereas NGT focuses on open group debate.",
+   "NGT is primarily for forecasting, while Delphi is for immediate decision-making.",
+   "Delphi ensures anonymity throughout, while NGT reveals individual votes publicly."
+  ],
+  "correct": 0,
+  "explanation": "NGT involves direct, structured interaction within a small group, progressing from silent generation to round-robin sharing and individual ranking. The Delphi Method, in contrast, is characterized by anonymity and iterative feedback through questionnaires, with participants typically not meeting in person, making it suitable for geographically dispersed experts."
+ },
+ "decide-038": {
+  "question": "What is the primary difference between \"consensus\" and \"consent\" in group decision making?",
+  "options": [
+   "Consensus means everyone fully agrees and supports the decision, while consent means no one has a significant, reasoned objection.",
+   "Consent is a faster process than consensus, but results in less commitment.",
+   "Consensus is suitable for minor decisions, while consent is for major strategic choices.",
+   "Consent requires a majority vote, whereas consensus requires unanimous approval."
+  ],
+  "correct": 0,
+  "explanation": "Consensus implies that everyone in the group genuinely agrees with and supports the decision. Consent, on the other hand, means that while individuals might not view it as the absolute best option, they have no significant, reasoned objections and are willing to let the decision proceed. This distinction is vital for choosing the appropriate decision-making approach."
+ },
+ "decide-039": {
+  "question": "What is a key personal takeaway from understanding concepts like groupthink and the wisdom of crowds?",
+  "options": [
+   "That individual opinions are always superior to group decisions.",
+   "That group decisions are inherently flawed and should be avoided.",
+   "That conscious effort and structured approaches are needed to leverage group strengths and mitigate weaknesses.",
+   "That leaders are solely responsible for all successes and failures in group decisions."
+  ],
+  "correct": 2,
+  "explanation": "Understanding group dynamics like groupthink and the wisdom of crowds highlights that group decisions are neither inherently good nor bad. Instead, their quality depends on how well the group is managed and structured. Conscious effort and the application of learned techniques are essential for leveraging collective strengths and avoiding pitfalls."
+ },
+ "decide-040": {
+  "question": "In the InnovateTech scenario, if the steering committee wants to ensure a broad range of unbiased technical input from engineers across all three product lines without direct confrontation, which technique would be most suitable for gathering this specific input?",
+  "options": [
+   "A traditional face-to-face brainstorming session with all VPs present.",
+   "Assigning one VP to be the \"devil's advocate\" for the re-architecture option.",
+   "Implementing a multi-round Delphi Method with anonymous submissions from key engineers.",
+   "Using the Nominal Group Technique (NGT) in a single meeting with all 500 employees."
+  ],
+  "correct": 2,
+  "explanation": "The Delphi Method is ideal for gathering unbiased technical input from a dispersed group of experts (engineers) without direct confrontation. Its anonymity and iterative feedback rounds help to reduce social pressures and biases, allowing for more objective and diverse contributions from each product line. Traditional brainstorming might be dominated by VPs, a single devil's advocate addresses groupthink in the committee, and NGT with 500 employees is impractical and not designed for anonymous, iterative expert input."
+ },
+ "decide-041": {
+  "question": "What is the primary difference between \"risk\" and \"uncertainty\" in decision theory?",
+  "options": [
+   "Risk involves known outcomes with estimable probabilities, while uncertainty involves unknown outcomes or probabilities.",
+   "Risk refers to negative outcomes, while uncertainty refers to any unpredictable outcome.",
+   "Uncertainty is a subset of risk, dealing with less severe potential losses.",
+   "Risk is quantifiable, whereas uncertainty is always qualitative and subjective."
+  ],
+  "correct": 0,
+  "explanation": "According to Frank Knight's distinction, risk deals with situations where probabilities can be assigned to known outcomes, making them measurable. Uncertainty, however, involves situations where either the outcomes themselves are unknown, or their probabilities cannot be reliably estimated, making it unmeasurable."
+ },
+ "decide-042": {
+  "question": "What is \"ambiguity tolerance\" in the context of decision-making?",
+  "options": [
+   "The ability to comfortably make decisions with incomplete, conflicting, or vague information.",
+   "The tendency to avoid situations where outcomes are unclear.",
+   "A cognitive bias that causes people to overestimate known probabilities.",
+   "The skill of quickly finding definitive answers in complex situations."
+  ],
+  "correct": 0,
+  "explanation": "Ambiguity tolerance is the capacity to accept and function effectively in situations where information is incomplete or unclear. Individuals with high ambiguity tolerance are less perturbed by uncertainty and can navigate complex, novel situations more effectively, rather than avoiding them or seeking premature closure."
+ },
+ "decide-043": {
+  "question": "What is the primary goal of Robust Decision Making (RDM)?",
+  "options": [
+   "To identify strategies that perform acceptably across a wide range of plausible future scenarios.",
+   "To predict the single most likely future with high accuracy and optimize for it.",
+   "To minimize the immediate costs of a decision, regardless of future outcomes.",
+   "To find the strategy that yields the highest possible return in the best-case scenario."
+  ],
+  "correct": 0,
+  "explanation": "RDM aims to find \"robust\" strategies that are resilient and perform \"well enough\" across a broad spectrum of plausible futures. It explicitly avoids relying on a single prediction of the future, recognizing the inherent uncertainty in complex systems and long-term planning."
+ },
+ "decide-044": {
+  "question": "What does \"Real Options Thinking\" primarily value in decision-making under uncertainty?",
+  "options": [
+   "The flexibility to adapt future decisions based on new information or changing conditions.",
+   "The certainty of immediate returns from an investment.",
+   "The ability to accurately predict future market trends.",
+   "The lowest possible initial investment cost for a project."
+  ],
+  "correct": 0,
+  "explanation": "Real Options Thinking values the inherent flexibility in strategic decisions. It recognizes that the ability to expand, defer, abandon, or switch courses of action in response to evolving information adds significant value, especially when the future is uncertain. This contrasts with static analyses that assume a fixed path."
+ },
+ "decide-045": {
+  "question": "What is the main purpose of using scenario planning in decision-making under uncertainty?",
+  "options": [
+   "To explore a range of plausible future environments and identify strategies that are robust across them.",
+   "To accurately predict the single most likely future outcome for a given decision.",
+   "To reduce the number of variables considered in a complex decision.",
+   "To optimize a strategy for a predetermined, best-case future scenario."
+  ],
+  "correct": 0,
+  "explanation": "Scenario planning is designed not to predict one future, but to explore multiple plausible futures. By understanding how different strategies might perform in a variety of potential environments, decision-makers can identify strategies that are robust and resilient, preparing them for a wider range of eventualities."
+ },
+ "decide-046": {
+  "question": "Which of the following is NOT a characteristic of a \"Black Swan\" event as defined by Nassim Nicholas Taleb?",
+  "options": [
+   "It is highly predictable given enough historical data.",
+   "It is an outlier, falling outside regular expectations.",
+   "It carries an extreme impact.",
+   "It is explainable and seemingly predictable only in hindsight."
+  ],
+  "correct": 0,
+  "explanation": "A defining characteristic of a Black Swan event is its unpredictability; it falls outside the realm of regular expectations and cannot be accurately predicted from historical data. It is only in hindsight that people often construct narratives to make it seem predictable, a phenomenon Taleb calls the \"narrative fallacy.\""
+ },
+ "decide-047": {
+  "question": "What is meant by \"informed ignorance\" in the context of decision-making under uncertainty?",
+  "options": [
+   "Consciously acknowledging the limits of our knowledge while still making adaptive and resilient decisions.",
+   "Making decisions based solely on intuition, ignoring available data.",
+   "The act of purposely withholding information to create uncertainty for others.",
+   "Believing that all future events are entirely random and uncontrollable."
+  ],
+  "correct": 0,
+  "explanation": "\"Informed ignorance\" refers to the deliberate recognition of what we don't know, especially when facing deep uncertainty. It emphasizes that while complete knowledge is impossible, we can still make better decisions by designing strategies that are robust, flexible, and adaptive, rather than pretending to have perfect foresight."
+ },
+ "decide-048": {
+  "question": "In the EcoTech Innovations challenge, which approach best demonstrates an integrated strategy for navigating deep uncertainty?",
+  "options": [
+   "Developing a product roadmap that includes staged investments (real options), stress-testing it against diverse market scenarios (scenario planning), and building supply chain redundancies (robust decision making).",
+   "Focusing all resources on predicting the competitor's breakthrough and investing heavily in a counter-technology as soon as possible.",
+   "Lobbying heavily for favorable government regulations and assuming market stability for the next five years.",
+   "Minimizing all R&D spending until all market uncertainties are resolved, even if it means losing market share."
+  ],
+  "correct": 0,
+  "explanation": "The best approach integrates multiple concepts: staged investments (real options) provide flexibility; stress-testing against scenarios helps understand performance across futures; and supply chain redundancies (robustness/antifragility) protect against shocks. This holistic strategy acknowledges uncertainty and builds adaptive capacity, rather than relying on prediction or avoidance."
+ },
+ "decide-049": {
+  "question": "According to the lesson, what is a primary reason emotions were traditionally seen as detrimental to decision-making?",
+  "options": [
+   "They were believed to introduce irrationality and bias.",
+   "They were too difficult to measure and quantify.",
+   "They slowed down the decision-making process significantly.",
+   "They always led to negative outcomes."
+  ],
+  "correct": 0,
+  "explanation": "Historically, emotions were often viewed as a source of irrationality that clouded judgment and led to biased decisions, leading to the belief that they should be suppressed for optimal choice-making."
+ },
+ "decide-050": {
+  "question": "Which concept, proposed by Antonio Damasio, describes the physical sensations or \"gut feelings\" that guide our decisions by associating past experiences with predicted outcomes?",
+  "options": [
+   "Somatic markers",
+   "Cognitive biases",
+   "Emotional intelligence",
+   "Heuristic shortcuts"
+  ],
+  "correct": 0,
+  "explanation": "Antonio Damasio's Somatic Marker Hypothesis describes how \"somatic markers\" – physical sensations or gut feelings – provide rapid, subconscious information that influences our decision-making by linking past experiences to potential future outcomes."
+ },
+ "decide-051": {
+  "question": "What does the hot-cold empathy gap primarily describe?",
+  "options": [
+   "The tendency to underestimate the influence of visceral states on behavior when in a different emotional state.",
+   "The inability to feel empathy for others who are experiencing distress.",
+   "The difference in body temperature between two people during an argument.",
+   "The gap in understanding between logical and emotional thinkers."
+  ],
+  "correct": 0,
+  "explanation": "The hot-cold empathy gap refers to our systematic tendency to underestimate how much visceral drives (like hunger, anger, or arousal) influence our own and others' attitudes and behaviors when we are not currently experiencing those drives."
+ },
+ "decide-052": {
+  "question": "According to the Yerkes-Dodson Law, what is the relationship between stress/arousal and performance?",
+  "options": [
+   "Performance increases with arousal up to an optimal point, then decreases.",
+   "Performance always decreases as arousal increases.",
+   "Performance always increases with arousal, without limit.",
+   "Arousal has no significant effect on performance."
+  ],
+  "correct": 0,
+  "explanation": "The Yerkes-Dodson Law states that performance improves with increased arousal (stress) up to a certain point, after which further increases in arousal lead to a decline in performance. There's an optimal level of stress for peak performance."
+ },
+ "decide-053": {
+  "question": "Which emotional regulation strategy involves changing the way you think about a situation to alter its emotional impact?",
+  "options": [
+   "Cognitive reappraisal",
+   "Expressive suppression",
+   "Emotional avoidance",
+   "Impulse acting"
+  ],
+  "correct": 0,
+  "explanation": "Cognitive reappraisal is an emotional regulation strategy where you reframe or reinterpret a situation in a different light, thereby changing your emotional response to it. This allows for a more balanced perspective during decision-making."
+ },
+ "decide-054": {
+  "question": "How do somatic markers primarily function in the interplay between System 1 (intuitive) and System 2 (analytical) thinking, according to Antonio Damasio?",
+  "options": [
+   "They act as a bridge, providing rapid emotional signals that guide System 2's analytical focus.",
+   "They replace System 2 analysis entirely, allowing for purely intuitive decisions.",
+   "They are only relevant for System 2, providing raw data for logical processing.",
+   "They are a form of cognitive bias that System 1 must overcome."
+  ],
+  "correct": 0,
+  "explanation": "Somatic markers, or gut feelings, serve as a bridge between System 1 and System 2. They provide rapid, emotional appraisals that act as warning or encouragement signals, guiding System 2's analytical attention towards or away from certain options, thus making the analytical process more efficient."
+ },
+ "decide-055": {
+  "question": "According to the lesson, which of the following is a common symptom of decision fatigue?",
+  "options": [
+   "Increased impulsivity and tendency to stick with default options.",
+   "Enhanced creativity and problem-solving abilities.",
+   "Improved ability to consider all available options thoroughly.",
+   "A heightened sense of emotional clarity."
+  ],
+  "correct": 0,
+  "explanation": "Decision fatigue, as described by Roy Baumeister, leads to a depletion of mental energy, resulting in increased impulsivity, a tendency to avoid making decisions, or sticking with the easiest default options rather than making well-thought-out choices."
+ },
+ "decide-056": {
+  "question": "In the \"Startup Dilemma\" challenge, if you were to prioritize managing your emotional response to Dr. Sharma's departure before making a decision, which emotional intelligence principle would you be primarily applying?",
+  "options": [
+   "Emotional regulation",
+   "Somatic marker hypothesis",
+   "Hot-cold empathy gap",
+   "Decision fatigue management"
+  ],
+  "correct": 0,
+  "explanation": "Emotional regulation is the ability to influence which emotions you have, when you have them, and how you experience and express them. In this scenario, managing feelings of betrayal and panic before responding to Dr. Sharma is a direct application of emotional regulation to ensure a more thoughtful decision."
+ },
+ "decide-057": {
+  "question": "What is a defining characteristic of a high-stakes decision?",
+  "options": [
+   "It involves significant, often irreversible, consequences and high uncertainty.",
+   "It can always be easily reversed if the outcome is negative.",
+   "It primarily relies on quick, intuitive judgments without much analysis.",
+   "It affects only a single individual with no broader impact."
+  ],
+  "correct": 0,
+  "explanation": "High-stakes decisions are defined by their significant, often irreversible, consequences and the inherent uncertainty surrounding their outcomes. They rarely allow for easy reversals and demand careful analysis."
+ },
+ "decide-058": {
+  "question": "Which stage of the OODA Loop is considered the most critical by its creator, John Boyd, for shaping how one perceives and reacts to a situation?",
+  "options": [
+   "Orient",
+   "Observe",
+   "Decide",
+   "Act"
+  ],
+  "correct": 0,
+  "explanation": "John Boyd emphasized that the \"Orient\" stage is the most critical. It's where an individual's mental models, cultural traditions, and past experiences profoundly shape how they perceive and interpret the observed data, directly influencing subsequent decisions and actions."
+ },
+ "decide-059": {
+  "question": "What does a strong BATNA (Best Alternative to a Negotiated Agreement) primarily provide in a negotiation?",
+  "options": [
+   "It gives you power by setting your walk-away point and minimum acceptable outcome.",
+   "It guarantees that you will reach an agreement with the other party.",
+   "It forces the other party to accept your initial offer without contention.",
+   "It eliminates all cognitive biases from the negotiation process."
+  ],
+  "correct": 0,
+  "explanation": "A strong BATNA provides power in a negotiation because it defines what you will do if an agreement is not reached. It sets your lowest acceptable terms, giving you the confidence to walk away from unfavorable deals."
+ },
+ "decide-060": {
+  "question": "Which ethical framework primarily focuses on the consequences of an action, aiming to produce the greatest good for the greatest number?",
+  "options": [
+   "Utilitarianism",
+   "Deontology",
+   "Virtue Ethics",
+   "Existentialism"
+  ],
+  "correct": 0,
+  "explanation": "Utilitarianism, championed by philosophers like Jeremy Bentham and John Stuart Mill, is a consequentialist ethical framework. It judges the morality of an action based on its outcome, specifically whether it maximizes overall happiness or welfare for the majority."
+ },
+ "decide-061": {
+  "question": "When using an Expected Value (EV) calculation for an investment, what does the EV represent?",
+  "options": [
+   "The statistically probable average outcome of the investment over many trials.",
+   "The guaranteed profit or loss from a single investment.",
+   "The maximum potential gain achievable from the investment.",
+   "The minimum acceptable return that an investor would consider."
+  ],
+  "correct": 0,
+  "explanation": "Expected Value represents the long-term average outcome of a decision if it were repeated many times. It's a statistical prediction, not a guarantee for a single instance, helping to assess which option is better on average."
+ },
+ "decide-062": {
+  "question": "In the context of leadership and resource allocation, what does \"bet sizing\" primarily refer to?",
+  "options": [
+   "Deciding how much resource (money, time, people) to commit to a specific course of action under uncertainty.",
+   "The practice of making small, incremental decisions to avoid large risks.",
+   "A strategy to bluff competitors into making unfavorable investments.",
+   "The process of evaluating past decisions to determine if they were successful."
+  ],
+  "correct": 0,
+  "explanation": "Bet sizing refers to the strategic decision of how much resource to allocate to a particular project or initiative, considering the potential upside, downside, and probability of success. It's about making calculated commitments under uncertainty."
+ },
+ "decide-063": {
+  "question": "What is the primary purpose of conducting a post-mortem analysis after a high-stakes decision?",
+  "options": [
+   "To identify what went well and what went wrong to improve future decision-making, without assigning blame.",
+   "To publicly assign blame for failures and reward individuals for successes.",
+   "To justify the initial decision to stakeholders and external parties.",
+   "To quickly forget about the decision and move on to new projects."
+  ],
+  "correct": 0,
+  "explanation": "A post-mortem analysis is a structured review aimed at learning from past decisions. Its primary purpose is to objectively identify contributing factors to success or failure, extract lessons learned, and improve processes for future decisions, focusing on learning rather than blame."
+ },
+ "decide-064": {
+  "question": "In the \"BioPharma Breach\" challenge, if Alex Chen decides to pay the ransom to protect patient lives and the company's future, which ethical framework would primarily justify this decision?",
+  "options": [
+   "Utilitarianism",
+   "Deontology",
+   "Virtue Ethics",
+   "Egoism"
+  ],
+  "correct": 0,
+  "explanation": "Utilitarianism focuses on producing the greatest good for the greatest number. Paying the ransom, if it successfully restores critical data and prevents patient harm and massive company failure, could be justified from a utilitarian perspective as it minimizes overall suffering and maximizes positive outcomes for the largest group (patients, employees, company stakeholders)."
+ },
+ "decide-065": {
+  "question": "According to modern research, what is a primary benefit of approaching decision-making as a science with structured systems?",
+  "options": [
+   "It helps mitigate cognitive biases and emotional interference.",
+   "It eliminates the need for intuition and experience.",
+   "It guarantees perfect outcomes for all decisions.",
+   "It significantly speeds up the decision-making process in all scenarios."
+  ],
+  "correct": 0,
+  "explanation": "Structured decision systems are designed to provide a framework that helps minimize the impact of cognitive biases and emotional interference, which are known to distort intuitive judgments, thereby improving decision quality and consistency. They don't eliminate intuition but rather complement it."
+ },
+ "decide-066": {
+  "question": "What is the primary benefit of regularly reviewing your decision journal entries?",
+  "options": [
+   "To identify recurring cognitive biases and improve the calibration of your predictions.",
+   "To prove that your initial decisions were always correct.",
+   "To solely focus on the outcomes rather than the decision process.",
+   "To avoid making any future decisions based on intuition."
+  ],
+  "correct": 0,
+  "explanation": "Regularly reviewing a decision journal allows you to identify patterns in your reasoning, spot recurring cognitive biases, and compare your predicted outcomes with actual results. This helps you to calibrate your judgment and improve your decision-making process over time, rather than just focusing on the outcomes."
+ },
+ "decide-067": {
+  "question": "What is the primary psychological mechanism a premortem analysis leverages to improve decision-making?",
+  "options": [
+   "Prospective hindsight, by imagining future failure to identify present risks.",
+   "Retrospective analysis, by reviewing past successes to replicate them.",
+   "Confirmation bias, by reinforcing existing positive beliefs about a project.",
+   "Anchoring, by setting an initial positive expectation for the outcome."
+  ],
+  "correct": 0,
+  "explanation": "A premortem leverages prospective hindsight. By asking participants to imagine a future failure and work backward, it helps them identify potential risks and vulnerabilities that might be overlooked due to optimism bias or groupthink in a traditional planning session."
+ },
+ "decide-068": {
+  "question": "What is the key difference between a postmortem review and decision auditing?",
+  "options": [
+   "A postmortem reviews a specific completed project or decision, while decision auditing systematically evaluates the overall decision-making process over time.",
+   "A postmortem focuses on assigning blame, while decision auditing focuses on celebrating success.",
+   "A postmortem is conducted before a project starts, while decision auditing occurs after.",
+   "A postmortem only considers financial outcomes, while decision auditing considers all outcomes."
+  ],
+  "correct": 0,
+  "explanation": "A postmortem is a retrospective analysis of a specific completed project or decision to learn what went well and what went wrong. Decision auditing, on the other hand, is a broader, ongoing process of systematically evaluating the quality and effectiveness of an organization's or individual's decision-making processes over a period of time, aiming for continuous improvement."
+ },
+ "decide-069": {
+  "question": "According to Dr. Atul Gawande's work, what is the primary benefit of using checklists in complex situations?",
+  "options": [
+   "They prevent failures due to memory lapses and oversights, even by experts under pressure.",
+   "They replace the need for expert knowledge and intuition entirely.",
+   "They significantly speed up decision-making by forcing quick choices.",
+   "They guarantee perfect outcomes for every decision made."
+  ],
+  "correct": 0,
+  "explanation": "Dr. Gawande's research emphasizes that checklists are not about replacing expertise but about preventing human errors caused by memory lapses, distractions, and oversights, especially in complex or high-stakes environments. They serve as cognitive aids to ensure critical steps are consistently followed."
+ },
+ "decide-070": {
+  "question": "What is a primary benefit of establishing an organizational decision-making process like a RACI matrix?",
+  "options": [
+   "It clarifies roles and responsibilities, preventing confusion and ensuring accountability in decision-making.",
+   "It eliminates the need for any individual to make a decision, relying solely on automation.",
+   "It ensures all decisions are made by a single, high-level authority.",
+   "It guarantees immediate consensus on all complex issues without discussion."
+  ],
+  "correct": 0,
+  "explanation": "An organizational decision-making process like a RACI matrix (Responsible, Accountable, Consulted, Informed) is designed to clarify who is responsible for what action, who is accountable for the outcome, who needs to be consulted before a decision, and who needs to be informed afterward. This structure prevents confusion, ensures accountability, and streamlines collective decision-making."
+ },
+ "decide-071": {
+  "question": "What is the primary purpose of integrating various tools like decision journals and premortems into a personalized decision system?",
+  "options": [
+   "To create a coherent framework for continuous learning and improvement in decision-making.",
+   "To eliminate the need for any personal judgment or intuition in decision-making.",
+   "To guarantee perfect outcomes for all future decisions, regardless of external factors.",
+   "To simplify decision-making to the point where no effort or reflection is required."
+  ],
+  "correct": 0,
+  "explanation": "The primary purpose of integrating various decision tools into a system is to establish a coherent framework that supports continuous learning. This system allows for the systematic application of different techniques to gather data, reflect on choices, anticipate risks, and learn from outcomes, leading to ongoing improvement in decision quality."
+ },
+ "decide-072": {
+  "question": "When designing a personal decision-making system, what is the most crucial consideration for its long-term effectiveness?",
+  "options": [
+   "Selecting tools that are most impactful for your specific needs and decision challenges, and committing to continuous refinement.",
+   "Incorporating every single tool learned in the module, regardless of relevance.",
+   "Ensuring the system is extremely complex to cover all theoretical possibilities.",
+   "Designing a system that requires no effort or review once established."
+  ],
+  "correct": 0,
+  "explanation": "The most crucial consideration for a personal decision-making system's long-term effectiveness is its relevance to your specific needs and challenges, along with a commitment to continuous refinement. An overly complex or irrelevant system will likely be abandoned, while a tailored and adaptable one will foster ongoing improvement."
+ },
+ "decide-073": {
+  "question": "What is a primary focus of Decision Mastery & Integration?",
+  "options": [
+   "Developing a personal decision philosophy and integrating all prior knowledge.",
+   "Learning entirely new, advanced statistical models for decision-making.",
+   "Focusing exclusively on eliminating all cognitive biases through intensive training.",
+   "Memorizing a comprehensive list of all possible decision frameworks."
+  ],
+  "correct": 0,
+  "explanation": "Decision Mastery & Integration emphasizes synthesizing previous knowledge, refining intuition, and developing a personal decision philosophy that aligns with one's values and goals. It's about a holistic, integrated approach rather than just new tools or singular focus areas."
+ },
+ "decide-074": {
+  "question": "According to Kahneman and Tversky, what is expert intuition primarily a function of?",
+  "options": [
+   "System 1 thinking, developed through extensive experience and clear feedback.",
+   "Purely System 2 analytical processing, sped up over time.",
+   "Innate, untrainable psychic abilities.",
+   "Random chance and lucky guesses."
+  ],
+  "correct": 0,
+  "explanation": "Expert intuition is primarily a function of System 1 thinking, which, in experts, becomes highly refined through extensive experience and consistent, clear feedback in a regular environment. It's not random or purely analytical, but a trained skill."
+ },
+ "decide-075": {
+  "question": "In which scenario would prioritizing decision speed likely be more critical than exhaustive quality?",
+  "options": [
+   "An emergency room doctor diagnosing a critical patient.",
+   "A company planning its five-year strategic market entry into a new country.",
+   "An individual deciding on a retirement investment portfolio.",
+   "A government committee drafting a new constitutional amendment."
+  ],
+  "correct": 0,
+  "explanation": "In an emergency room, the cost of delay (e.g., patient's life) is often extremely high, making rapid, \"good enough\" decisions critical. The other scenarios involve high stakes but also allow for, and often demand, more thorough, quality-focused analysis due to the lower cost of delay."
+ },
+ "decide-076": {
+  "question": "What does \"meta-decision making\" primarily involve?",
+  "options": [
+   "Deciding *how* to make decisions, often leading to a personal decision philosophy.",
+   "Making decisions about which meta-analysis to use for research.",
+   "Only making decisions that affect other decision-making processes.",
+   "Delegating all decision-making responsibilities to a higher authority."
+  ],
+  "correct": 0,
+  "explanation": "Meta-decision making is the act of deciding *how* one will go about making decisions. This often culminates in the development of a personal decision philosophy, which outlines the principles, values, and approaches one will use when faced with choices."
+ },
+ "decide-077": {
+  "question": "What is the \"curse of knowledge\" in the context of teaching decision skills?",
+  "options": [
+   "Difficulty for a knowledgeable person to explain concepts from a beginner's perspective.",
+   "The inability of less knowledgeable people to grasp complex ideas.",
+   "The tendency to overestimate one's own decision-making abilities.",
+   "A psychological bias where people prefer familiar decision methods."
+  ],
+  "correct": 0,
+  "explanation": "The \"curse of knowledge\" refers to the difficulty experienced by a knowledgeable person in understanding problems or explaining concepts from the perspective of someone less knowledgeable. It's a common barrier to effective teaching, as the expert forgets what it's like not to know the information."
+ },
+ "decide-078": {
+  "question": "What is the core idea behind compound decision effects?",
+  "options": [
+   "Small, consistent decisions accumulate over time to create significant long-term outcomes.",
+   "Major decisions always have a larger impact than minor ones.",
+   "Decisions always become easier to make as time progresses.",
+   "Only financial decisions exhibit compounding effects."
+  ],
+  "correct": 0,
+  "explanation": "Compound decision effects refer to how seemingly insignificant, repeated choices build upon each other over time, leading to substantial and often unforeseen long-term results, similar to how compound interest works."
+ },
+ "decide-079": {
+  "question": "According to Aristotle, what does *phronesis* (practical wisdom) primarily involve?",
+  "options": [
+   "The ability to deliberate well about what is good and advantageous for living a good life, integrating context and moral implications.",
+   "Mastering logical deduction and abstract mathematical reasoning.",
+   "Possessing an encyclopedic knowledge of all facts and figures.",
+   "Making decisions based purely on emotional responses and gut feelings."
+  ],
+  "correct": 0,
+  "explanation": "Aristotle's *phronesis* refers to practical wisdom, which is the ability to deliberate well about what is good and advantageous for living a good life, integrating context-specific knowledge, ethical considerations, and a nuanced understanding of human affairs. It's more than just logic or raw knowledge."
+ },
+ "decide-080": {
+  "question": "What is a key characteristic of \"lifelong decision excellence\"?",
+  "options": [
+   "It is a continuous process of learning, adapting, and refining one's decision-making approach.",
+   "It involves reaching a point where no further improvement in decision-making is possible.",
+   "It focuses solely on analytical models, disregarding intuition and emotion.",
+   "It requires avoiding all uncertain situations to ensure perfect outcomes."
+  ],
+  "correct": 0,
+  "explanation": "Lifelong decision excellence is not a static achievement but an ongoing commitment to continuous learning, reflection, adaptability, and refinement. It embraces uncertainty and integrates all facets of decision-making, rather than seeking an endpoint or avoiding complex situations."
+ }
+}

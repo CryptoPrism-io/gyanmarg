@@ -1,0 +1,695 @@
+{
+ "ae-002": {
+  "question": "According to the lesson, what three critical problems did rivers solve for early civilizations?",
+  "options": [
+   "Agriculture, transportation, and communication",
+   "Defense, religion, and entertainment",
+   "Mining, forestry, and fishing",
+   "Weaponry, shelter, and clothing"
+  ],
+  "correct": 0,
+  "explanation": "Rivers solved agriculture (flood-deposited fertile soil), transportation (barges moved far more cargo than overland routes), and communication (messages traveled faster along waterways), making large-scale civilization possible."
+ },
+ "ae-003": {
+  "question": "What was Cyrus the Great's unconventional strategy when conquering Babylon?",
+  "options": [
+   "He burned the city to terrify other nations",
+   "He freed the population and respected local customs",
+   "He installed a puppet king from a rival dynasty",
+   "He forced mass conversion to Zoroastrianism"
+  ],
+  "correct": 1,
+  "explanation": "Cyrus pioneered tolerance as a strategic weapon. When he conquered Babylon in 539 BCE, he freed the population and respected local religions and customs, turning conquered peoples into willing subjects rather than resentful enemies."
+ },
+ "ae-004": {
+  "question": "What key organizational principle made the Roman legion superior to the Greek phalanx?",
+  "options": [
+   "Individual soldiers were physically stronger",
+   "They had better weapons and armor",
+   "Modularity — independent sub-units that could split and recombine",
+   "They outnumbered every opponent"
+  ],
+  "correct": 2,
+  "explanation": "The Roman legion's genius was modularity. Divided into centuries, cohorts, and legions with independent command capability, Roman armies could split, recombine, and adapt to changing battlefield conditions in ways that rigid phalanx formations could not."
+ },
+ "ae-006": {
+  "question": "According to historian Joseph Tainter, when does imperial collapse occur?",
+  "options": [
+   "When the military is defeated in a single decisive battle",
+   "When citizens conclude the costs of maintaining the empire outweigh its benefits",
+   "When a more technologically advanced rival appears",
+   "When the ruling dynasty runs out of heirs"
+  ],
+  "correct": 1,
+  "explanation": "Joseph Tainter argued in The Collapse of Complex Societies that collapse occurs when the population perceives that the costs of maintaining complex social structures (taxes, military service, bureaucratic compliance) exceed the benefits those structures provide."
+ },
+ "ae-007": {
+  "question": "In Glubb's model, what distinguishes the Age of Intellect from the Age of Decadence?",
+  "options": [
+   "The Age of Intellect features military innovation while Decadence features military decline",
+   "The Age of Intellect features great debate and analysis but declining action; Decadence features pessimism and celebrity culture",
+   "The Age of Intellect is marked by religious revival while Decadence is marked by atheism",
+   "The Age of Intellect lasts longer than the Age of Decadence"
+  ],
+  "correct": 1,
+  "explanation": "The Age of Intellect is characterized by great intellectual achievement and debate but where discussion replaces action. The Age of Decadence that follows is marked by defensiveness, pessimism, celebrity culture, frivolity, and weakening of shared moral frameworks."
+ },
+ "ae-009": {
+  "question": "Why was the Nile uniquely advantageous compared to other major river systems like the Tigris-Euphrates or Yellow River?",
+  "options": [
+   "It was the longest river in the world",
+   "Its floods were remarkably predictable and gentle, unlike the violent and erratic floods of other rivers",
+   "It had the largest volume of water",
+   "It was the only river that supported irrigation"
+  ],
+  "correct": 1,
+  "explanation": "The Nile's annual flooding was uniquely predictable and gentle, arriving like clockwork each June and depositing fertile silt. Other major rivers like the Tigris-Euphrates flooded unpredictably and violently, while the Yellow River was known as \"China's Sorrow\" for its devastating floods."
+ },
+ "ae-010": {
+  "question": "What was the concept of ma'at in ancient Egyptian governance?",
+  "options": [
+   "The pharaoh's divine right to unlimited power",
+   "A military strategy for defending the Nile Delta",
+   "Cosmic order, truth, justice, and balance that the pharaoh was duty-bound to maintain",
+   "The annual measurement of the Nile flood levels"
+  ],
+  "correct": 2,
+  "explanation": "Ma'at represented cosmic order, truth, justice, and balance. The pharaoh's primary duty was to maintain ma'at through effective governance — just taxation, fair justice, infrastructure maintenance, and ritual performance. When ma'at was maintained, the entire system functioned smoothly."
+ },
+ "ae-012": {
+  "question": "Why did the unpredictable flooding of the Tigris and Euphrates paradoxically benefit Sumerian civilization?",
+  "options": [
+   "The floods brought gold and precious metals from the mountains",
+   "The floods forced the development of irrigation systems, cooperative labor, and centralized authority",
+   "The floods made Sumer uninhabitable, forcing migration to better lands",
+   "The floods created natural walls that defended the city-states"
+  ],
+  "correct": 1,
+  "explanation": "The unpredictable flooding forced the Sumerians to develop complex irrigation canals (requiring engineering), cooperative labor (no single family could manage canals alone), and central authority (someone had to coordinate water management and settle disputes). This necessity-driven innovation produced the organizational complexity that became civilization."
+ },
+ "ae-014": {
+  "question": "Why was the \"eye for an eye\" principle (lex talionis) actually progressive in its historical context?",
+  "options": [
+   "It was the first time any culture punished crime",
+   "It set a maximum penalty, restraining disproportionate vengeance and blood feuds",
+   "It applied equally to all social classes",
+   "It replaced capital punishment with proportional fines"
+  ],
+  "correct": 1,
+  "explanation": "Before codified law, an injured party's family might kill the offender and his entire clan, triggering generations-long blood feuds. \"An eye for an eye\" was a restraint — it set a maximum penalty of proportional restitution, preventing escalating cycles of vengeance."
+ },
+ "ae-016": {
+  "question": "What long-term problem did Mesopotamian irrigation systems inadvertently create?",
+  "options": [
+   "They diverted too much water, drying up the rivers",
+   "They attracted invasions from water-scarce neighbors",
+   "Salinization — evaporating irrigation water left salt deposits that gradually poisoned the soil",
+   "They flooded neighboring city-states, causing political conflicts"
+  ],
+  "correct": 2,
+  "explanation": "As irrigation water evaporated from fields, it left behind salt deposits that accumulated over centuries. Sumerian records from around 2000 BCE document declining wheat yields and a shift to more salt-tolerant barley. By 1700 BCE, southern Mesopotamia's agricultural productivity had significantly declined — a cautionary tale about unintended consequences of engineering solutions."
+ },
+ "ae-018": {
+  "question": "Why did Sparta develop its extreme militaristic culture?",
+  "options": [
+   "To conquer the entire Mediterranean world",
+   "To suppress the helot population that vastly outnumbered Spartan citizens",
+   "Because the god Ares commanded them to become warriors",
+   "To compete in the Olympic Games"
+  ],
+  "correct": 1,
+  "explanation": "Sparta's militarism was fundamentally driven by the need to control the helots—conquered Messenians who outnumbered Spartans roughly 7:1. The entire social system was designed to maintain this domination and prevent revolt."
+ },
+ "ae-019": {
+  "question": "What strategic decision by Themistocles proved most critical to the Greek victory in the Persian Wars?",
+  "options": [
+   "Convincing Athens to build a fleet of 200 triremes using silver mine revenues",
+   "Leading the 300 Spartans at Thermopylae",
+   "Sending runners to ask Persia for peace terms",
+   "Building the Long Walls connecting Athens to Piraeus"
+  ],
+  "correct": 0,
+  "explanation": "Themistocles persuaded Athens to invest silver revenues in building a powerful fleet of 200 triremes. This fleet proved decisive at the Battle of Salamis, where the Greek navy destroyed the Persian armada and turned the tide of the war."
+ },
+ "ae-020": {
+  "question": "What was the most significant long-term cultural consequence of Alexander's conquests?",
+  "options": [
+   "The permanent unification of Greece and Persia under one government",
+   "The creation of Hellenistic civilization blending Greek and Eastern cultures across a vast region",
+   "The complete replacement of Eastern religions with Greek religion",
+   "The establishment of democracy throughout the conquered territories"
+  ],
+  "correct": 1,
+  "explanation": "Alexander's most enduring legacy was the creation of Hellenistic civilization—a cosmopolitan fusion of Greek and Eastern cultures that spread the Greek language, philosophy, and science across a vast region, while absorbing Eastern influences in return. This cultural synthesis lasted for centuries after his empire fragmented."
+ },
+ "ae-021": {
+  "question": "What is the central insight of Socrates's philosophical method?",
+  "options": [
+   "That the gods determine all truth and humans must accept it",
+   "That wisdom begins with recognizing the limits of your own knowledge",
+   "That all physical matter is composed of atoms",
+   "That the ideal state should be ruled by military leaders"
+  ],
+  "correct": 1,
+  "explanation": "Socrates's method was built on the principle that \"I know that I know nothing.\" By systematically questioning assumed knowledge and exposing contradictions, Socrates showed that genuine wisdom begins with intellectual humility—recognizing what you don't know."
+ },
+ "ae-022": {
+  "question": "How did Aristotle's approach to knowledge fundamentally differ from Plato's?",
+  "options": [
+   "Aristotle believed knowledge was impossible, while Plato believed it was certain",
+   "Aristotle grounded knowledge in empirical observation, while Plato believed true knowledge came through rational intuition of eternal Forms",
+   "Aristotle relied entirely on mathematics, while Plato rejected it",
+   "Aristotle believed only poets could achieve true knowledge"
+  ],
+  "correct": 1,
+  "explanation": "Plato believed that true knowledge required transcending the physical world to grasp the eternal Forms through reason and mathematical training. Aristotle reversed this, arguing that knowledge begins with careful observation of the physical world and proceeds through logical classification and induction to universal principles."
+ },
+ "ae-024": {
+  "question": "Which civilization played a crucial role in preserving and extending Greek philosophical works during Europe's early Middle Ages?",
+  "options": [
+   "The Viking kingdoms of Scandinavia",
+   "The Aztec Empire of Mesoamerica",
+   "Islamic civilization, through scholars like Avicenna and Averroes",
+   "The Shang Dynasty of China"
+  ],
+  "correct": 2,
+  "explanation": "Arab and Persian scholars of the Islamic Golden Age (8th-13th centuries) translated Greek philosophical and scientific works into Arabic, preserved them, and developed them further. Without this crucial bridge, much of Aristotle, Plato, and Greek science would have been lost to history."
+ },
+ "ae-026": {
+  "question": "What was the most lasting practical reform introduced by Julius Caesar?",
+  "options": [
+   "The creation of the Roman Senate",
+   "The Julian Calendar, which remained in use for over 1,600 years",
+   "The invention of the Roman legion",
+   "The construction of the Colosseum"
+  ],
+  "correct": 1,
+  "explanation": "Caesar's reform of the Roman calendar, creating the Julian Calendar with its 365.25-day year, was remarkably accurate and remained the standard calendar in the Western world until Pope Gregory XIII's reform in 1582 CE—over 1,600 years of continuous use."
+ },
+ "ae-027": {
+  "question": "How did Augustus disguise his absolute power within the Roman political system?",
+  "options": [
+   "He declared himself king and demanded worship as a god",
+   "He accumulated multiple traditional Republican offices and titles that collectively gave him total control while maintaining the fiction of the Republic",
+   "He abolished the Senate and ruled through the military alone",
+   "He shared power equally with the Senate through a formal constitution"
+  ],
+  "correct": 1,
+  "explanation": "Augustus's political genius lay in never claiming a title like \"king\" or \"dictator.\" Instead, he accumulated a combination of traditional Republican offices—military command, tribunician power, religious authority—that together gave him absolute power while allowing Romans to believe the Republic still existed."
+ },
+ "ae-028": {
+  "question": "What principle of the Five Good Emperors most contributed to the Pax Romana's success?",
+  "options": [
+   "Each emperor appointed his eldest son as successor",
+   "Emperors were chosen by popular vote in the Senate",
+   "Each emperor adopted and trained the most capable successor, regardless of bloodline",
+   "Military generals automatically became emperor after each campaign"
+  ],
+  "correct": 2,
+  "explanation": "The Five Good Emperors (96-180 CE) maintained stability by selecting successors based on merit through adoption rather than hereditary succession. Each emperor identified and trained the most capable candidate, ensuring competent leadership. When Marcus Aurelius broke this pattern by appointing his biological son Commodus, the results were disastrous."
+ },
+ "ae-029": {
+  "question": "Why was the publication of the Twelve Tables (450 BCE) considered revolutionary?",
+  "options": [
+   "It was the first time any civilization had written laws",
+   "It made the law public and equally applicable to all citizens, ending the aristocratic monopoly on legal interpretation",
+   "It abolished slavery throughout the Roman Republic",
+   "It established democratic elections for all Roman officials"
+  ],
+  "correct": 1,
+  "explanation": "Before the Twelve Tables, Roman law was unwritten and interpreted exclusively by aristocratic priests (pontifices) who could manipulate it against common citizens. By inscribing the law on bronze tablets and displaying them publicly, the Twelve Tables gave all citizens the ability to know their rights, establishing the foundational principle that law must be written, public, and equally applicable."
+ },
+ "ae-030": {
+  "question": "What recent scientific discovery explains why Roman concrete has outlasted modern concrete in marine environments?",
+  "options": [
+   "Roman concrete contained gold particles that prevented erosion",
+   "Seawater reacting with volcanic ash in Roman concrete creates mineral crystals that strengthen the material over time",
+   "Roman concrete was made at extremely high temperatures impossible to replicate today",
+   "Romans added animal blood to their concrete mixture as a binding agent"
+  ],
+  "correct": 1,
+  "explanation": "A 2017 study in American Mineralogist found that seawater seeping through Roman concrete dissolves the volcanic ash (pozzolana) and creates interlocking mineral crystals (aluminum tobermorite and phillipsite) that actually strengthen the material over centuries—the opposite of what happens with modern Portland cement in marine environments."
+ },
+ "ae-031": {
+  "question": "What made the Marian Reforms (107 BCE) a turning point in Roman military and political history?",
+  "options": [
+   "They introduced cavalry as the primary fighting force",
+   "They eliminated property requirements for military service and created a professional army loyal to its generals rather than the state",
+   "They abolished the legion system in favor of guerrilla warfare",
+   "They made military service voluntary for the first time"
+  ],
+  "correct": 1,
+  "explanation": "Marius's reforms opened military service to landless citizens and created a professional army equipped by the state. While this produced a superb fighting force, soldiers now owed their livelihoods and retirement bonuses to their generals, not the Republic. This shift in loyalty enabled ambitious commanders like Sulla, Pompey, and Caesar to use their armies against the state, ultimately destroying the Republic."
+ },
+ "ae-032": {
+  "question": "What was the fundamental structural problem that the Roman Republic could not resolve?",
+  "options": [
+   "The Roman army was too small to defend the empire's borders",
+   "Roman religion was incompatible with governing non-Roman peoples",
+   "Institutions designed for a city-state could not effectively govern a vast empire without concentrating dangerous levels of power",
+   "Roman citizens refused to pay taxes to fund the government"
+  ],
+  "correct": 2,
+  "explanation": "The Republic's institutions—annual magistracies, citizen assemblies, a small Senate—were designed for governing a city-state. But ruling a Mediterranean empire required professional armies with long-term commands and centralized decision-making, which inevitably concentrated power in the hands of individual commanders. This structural incompatibility between republican government and imperial administration could not be resolved without fundamentally changing the system—which is exactly what happened under Augustus."
+ },
+ "ae-033": {
+  "question": "What ancient artifact records Cyrus the Great's policy of religious tolerance and restoration of deported peoples?",
+  "options": [
+   "The Cyrus Cylinder",
+   "The Rosetta Stone",
+   "The Behistun Inscription",
+   "The Code of Hammurabi"
+  ],
+  "correct": 0,
+  "explanation": "The Cyrus Cylinder, discovered in 1879 in Babylon, is a clay barrel inscribed in Akkadian cuneiform that records Cyrus' policies of religious tolerance and his restoration of exiled peoples to their homelands."
+ },
+ "ae-034": {
+  "question": "What was the primary purpose of Darius I's \"Eyes and Ears of the King\"?",
+  "options": [
+   "To serve as royal inspectors auditing provincial officials",
+   "To collect taxes from distant satrapies",
+   "To lead military campaigns against rebels",
+   "To translate royal decrees into local languages"
+  ],
+  "correct": 0,
+  "explanation": "The \"Eyes and Ears of the King\" were royal inspectors who traveled unannounced throughout the empire to audit satraps, military commanders, and other officials, ensuring loyalty and compliance with imperial directives."
+ },
+ "ae-035": {
+  "question": "How long did the Achaemenid mounted courier relay system take to carry a message the full length of the Royal Road?",
+  "options": [
+   "Approximately 7 days",
+   "Approximately 30 days",
+   "Approximately 90 days",
+   "Approximately 14 days"
+  ],
+  "correct": 0,
+  "explanation": "The angareion (mounted relay system) could carry a message approximately 2,700 km from Sardis to Susa in just 7 days, using a relay of fresh riders and horses at 111 stations. An ordinary traveler on foot needed 90 days for the same journey."
+ },
+ "ae-036": {
+  "question": "Which three ethical pillars form the foundation of Zoroastrian morality?",
+  "options": [
+   "Good thoughts, good words, good deeds",
+   "Faith, charity, pilgrimage",
+   "Truth, justice, mercy",
+   "Purity, obedience, sacrifice"
+  ],
+  "correct": 0,
+  "explanation": "The three pillars of Zoroastrian ethics are Humata (good thoughts), Hukhta (good words), and Hvarshta (good deeds). These form the moral foundation that every Zoroastrian is expected to follow in the cosmic battle between truth (asha) and falsehood (druj)."
+ },
+ "ae-037": {
+  "question": "Why did the Achaemenid Empire adopt Aramaic as its bureaucratic lingua franca?",
+  "options": [
+   "Its alphabetic script with 22 characters was more efficient than cuneiform",
+   "It was the native language of Cyrus the Great",
+   "It was the most widely spoken language in Persia",
+   "The Zoroastrian scriptures were written in Aramaic"
+  ],
+  "correct": 0,
+  "explanation": "Aramaic was adopted as the administrative language because its alphabetic script (only 22 characters) was far more efficient for record-keeping than cuneiform (which required hundreds of signs). This pragmatic choice made bureaucracy faster and more accessible."
+ },
+ "ae-038": {
+  "question": "Who were the Sogdians in the context of the Silk Road?",
+  "options": [
+   "An Iranian-speaking people who served as the dominant merchant class for centuries",
+   "Chinese imperial envoys who established the first trade routes",
+   "Roman soldiers who guarded the western terminus of the trade routes",
+   "Indian Buddhist monks who spread religion along the trade routes"
+  ],
+  "correct": 0,
+  "explanation": "The Sogdians were an Iranian-speaking people from Central Asia (modern Uzbekistan/Tajikistan) who dominated Silk Road commerce from roughly 500-1000 CE. Their merchant colonies extended from China to the Byzantine Empire, making them the ancient world's preeminent trading diaspora."
+ },
+ "ae-041": {
+  "question": "What was arguably the most consequential of Qin Shi Huang's unification measures for the long-term development of Chinese civilization?",
+  "options": [
+   "Standardization of the writing system",
+   "Construction of the Great Wall",
+   "Burning of rival philosophical texts",
+   "Abolition of feudal aristocratic privilege"
+  ],
+  "correct": 0,
+  "explanation": "The standardization of writing was arguably the most consequential measure because a single written language enabled bureaucratic communication across a linguistically diverse territory. It created cultural unity that persisted through political fragmentation, and the standardized script remains the basis of Chinese writing over two millennia later."
+ },
+ "ae-042": {
+  "question": "What was the key innovation of Han governance that distinguished it from the preceding Qin dynasty?",
+  "options": [
+   "Synthesizing Legalist administrative structure with Confucian moral legitimacy",
+   "Replacing centralized bureaucracy with feudal aristocratic governance",
+   "Abandoning all Legalist institutions in favor of pure Confucianism",
+   "Adopting Daoist non-interference as the sole governing philosophy"
+  ],
+  "correct": 0,
+  "explanation": "The Han's genius was synthesizing the best elements of competing philosophies: they kept the Legalist centralized bureaucratic structure while adding Confucian moral legitimacy and emphasis on education. This \"Legalist structure with a Confucian face\" became the operating system of Chinese governance for two thousand years."
+ },
+ "ae-043": {
+  "question": "According to Legalist philosophy, what are the three tools of governance?",
+  "options": [
+   "Fa (Law), Shi (Authority), and Shu (Technique/Statecraft)",
+   "Ren (Benevolence), Li (Ritual), and Xiao (Filial Piety)",
+   "Dao (The Way), Wuwei (Non-Action), and Ziran (Naturalness)",
+   "Wen (Culture), Wu (Military), and De (Virtue)"
+  ],
+  "correct": 0,
+  "explanation": "Han Feizi identified three tools of Legalist governance: Fa (clear laws applied equally), Shi (positional authority of the ruler), and Shu (techniques for controlling officials). Together, these provided a comprehensive system for maintaining state power without relying on the personal virtue of either ruler or subjects."
+ },
+ "ae-045": {
+  "question": "How does the Mandate of Heaven fundamentally differ from the European concept of the Divine Right of Kings?",
+  "options": [
+   "The Mandate is conditional and revocable based on the ruler's virtue, while Divine Right is permanent and hereditary",
+   "The Mandate applies only to Chinese emperors while Divine Right is universal",
+   "The Mandate comes from the gods while Divine Right comes from the people",
+   "The Mandate forbids revolution while Divine Right permits it"
+  ],
+  "correct": 0,
+  "explanation": "The Mandate of Heaven is fundamentally conditional—granted based on virtue and revocable when a ruler becomes corrupt. The European Divine Right of Kings held that royal authority was permanent, hereditary, and God-given, making revolution always sinful. The Mandate of Heaven actually contained a built-in right of revolution."
+ },
+ "ae-046": {
+  "question": "Why was movable type printing less revolutionary in China than in Europe?",
+  "options": [
+   "Chinese requires thousands of characters, making a full movable type set impractical compared to a 26-letter alphabet",
+   "Chinese paper was too thin to handle the pressure of movable type presses",
+   "The Chinese government banned movable type to protect woodblock printers",
+   "Chinese ink was incompatible with metal movable type characters"
+  ],
+  "correct": 0,
+  "explanation": "Chinese has thousands of characters (a literate person needs 3,000-5,000), making a complete movable type set enormous and difficult to manage. European alphabets, with only 26 letters, made movable type far more practical and economical, which is why Gutenberg's press triggered a greater revolution in Europe than Bi Sheng's earlier invention did in China."
+ },
+ "ae-047": {
+  "question": "What was the typical pass rate for the elite jinshi examination during the Tang dynasty?",
+  "options": [
+   "Approximately 1-2%",
+   "Approximately 10-15%",
+   "Approximately 25-30%",
+   "Approximately 50%"
+  ],
+  "correct": 0,
+  "explanation": "The jinshi (\"presented scholar\") examination had a pass rate of only 1-2%, making it extraordinarily competitive. This elite qualification guaranteed a government career and social prestige, creating a governing class selected by educational achievement rather than birth—what Max Weber called a \"literati\" class."
+ },
+ "ae-049": {
+  "question": "What did Chandragupta Maurya send to Seleucus Nicator as part of their peace treaty?",
+  "options": [
+   "500 war elephants",
+   "1,000 chariots",
+   "Gold and precious stones",
+   "A province in the Deccan"
+  ],
+  "correct": 0,
+  "explanation": "Chandragupta sent 500 war elephants to Seleucus in exchange for territories in Afghanistan and Baluchistan. These elephants later proved decisive at the Battle of Ipsus in 301 BCE."
+ },
+ "ae-050": {
+  "question": "What is the core principle of Kautilya's Mandala (Circle of Kings) theory?",
+  "options": [
+   "All kingdoms should unite under one emperor",
+   "Your neighbor is your natural enemy and your neighbor's neighbor is your ally",
+   "Military power alone determines a kingdom's survival",
+   "Trade agreements create permanent peace between states"
+  ],
+  "correct": 1,
+  "explanation": "The Rajamandala theory posits that neighboring states are natural rivals (sharing borders and competing for resources), while states separated by a common neighbor become natural allies—anticipating balance-of-power theory by nearly 2,000 years."
+ },
+ "ae-051": {
+  "question": "What event triggered Ashoka's transformation from a warrior-king to a proponent of non-violence?",
+  "options": [
+   "A vision from the Buddha",
+   "The Kalinga War",
+   "His coronation ceremony",
+   "A meeting with a Jain monk"
+  ],
+  "correct": 1,
+  "explanation": "The devastating Kalinga War (c. 261 BCE), where over 100,000 people were killed and 150,000 deported, caused Ashoka such profound remorse that he renounced violence and dedicated his reign to dharma (righteous governance)."
+ },
+ "ae-052": {
+  "question": "Which Gupta-era mathematician calculated pi to 3.1416 and proposed that the Earth rotates on its axis?",
+  "options": [
+   "Varahamihira",
+   "Brahmagupta",
+   "Aryabhata",
+   "Bhaskara"
+  ],
+  "correct": 2,
+  "explanation": "Aryabhata (476-550 CE) made these groundbreaking calculations in his work Aryabhatiya (499 CE). He also correctly explained lunar and solar eclipses as shadow phenomena rather than mythological events."
+ },
+ "ae-053": {
+  "question": "Who was the first mathematician to formally define arithmetic rules for zero as a number?",
+  "options": [
+   "Aryabhata",
+   "Brahmagupta",
+   "Al-Khwarizmi",
+   "Fibonacci"
+  ],
+  "correct": 1,
+  "explanation": "Brahmagupta, in his Brahmasphutasiddhanta (628 CE), was the first to establish explicit rules for adding, subtracting, multiplying, and dividing with zero, treating it as a full number rather than just a placeholder."
+ },
+ "ae-055": {
+  "question": "Why did Pliny the Elder complain about Rome's trade with India?",
+  "options": [
+   "Indian merchants were dishonest",
+   "Rome had a massive trade deficit, losing gold and silver to India",
+   "Indian ships were attacking Roman vessels",
+   "Indian goods were of poor quality"
+  ],
+  "correct": 1,
+  "explanation": "Pliny complained that Rome spent 50 million sesterces annually on Indian luxury goods (pepper, spices, textiles, gems), draining gold and silver from the Roman economy. Thousands of Roman coins found in southern India confirm this trade imbalance."
+ },
+ "ae-056": {
+  "question": "What is the most enduring global legacy of the Gupta period that affects everyday modern life?",
+  "options": [
+   "The Ajanta Cave paintings",
+   "The decimal numeral system and concept of zero",
+   "Ashoka's rock edicts",
+   "The Arthashastra's political theory"
+  ],
+  "correct": 1,
+  "explanation": "The decimal place-value system using nine digits and zero, developed during and after the Gupta period, spread to the Arab world and then Europe, becoming the universal mathematical notation used in all modern computing, science, commerce, and daily life."
+ },
+ "ae-057": {
+  "question": "What was Genghis Khan's key organizational innovation that broke traditional tribal loyalties?",
+  "options": [
+   "Requiring all soldiers to convert to Buddhism",
+   "Organizing the army into decimal units that mixed members from different tribes",
+   "Appointing only his family members as generals",
+   "Forcing conquered peoples to fight in the front lines"
+  ],
+  "correct": 1,
+  "explanation": "The decimal military system (units of 10, 100, 1,000, and 10,000) deliberately mixed members from different tribes, breaking old tribal loyalties and forging a unified Mongol identity loyal to Genghis Khan rather than to clan chiefs."
+ },
+ "ae-058": {
+  "question": "What was the tactical purpose of leaving a gap in the Mongol encirclement during battle?",
+  "options": [
+   "They lacked enough soldiers to complete the circle",
+   "Fleeing troops are easier to destroy than desperate ones fighting to the death",
+   "It was a religious requirement",
+   "The gap was used to funnel in reinforcements"
+  ],
+  "correct": 1,
+  "explanation": "The Mongols deliberately left an escape route so that surrounded enemies would flee rather than fight with the desperation of trapped men. Fleeing soldiers could be pursued and cut down by light cavalry with far fewer Mongol casualties than a frontal assault on desperate defenders."
+ },
+ "ae-059": {
+  "question": "What world-changing technology was transmitted from China to Europe primarily through Mongol Empire trade routes?",
+  "options": [
+   "The printing press",
+   "Gunpowder",
+   "The steam engine",
+   "The telescope"
+  ],
+  "correct": 1,
+  "explanation": "Gunpowder, invented in China during the Tang Dynasty, traveled westward across the Mongol Empire during the Pax Mongolica. By the early 14th century, both Islamic and European powers had acquired this technology, fundamentally transforming global warfare."
+ },
+ "ae-060": {
+  "question": "What innovative tactic did Mehmed II use to bypass the Byzantine chain barrier across the Golden Horn during the siege of Constantinople?",
+  "options": [
+   "He sent divers to cut the chain underwater",
+   "He had ships dragged overland on greased logs",
+   "He built a bridge over the chain",
+   "He waited for a storm to break the chain"
+  ],
+  "correct": 1,
+  "explanation": "In one of the most audacious military engineering feats in history, Mehmed II had approximately 70 ships hauled overland on greased wooden tracks behind the Genoese colony of Galata, bypassing the chain entirely and placing an Ottoman fleet inside the Golden Horn."
+ },
+ "ae-061": {
+  "question": "What was the devshirme system?",
+  "options": [
+   "A tax on Muslim merchants to fund the army",
+   "The periodic collection of Christian boys from the Balkans for conversion and military/administrative training",
+   "A method of recruiting Turkish tribal cavalry",
+   "A system of diplomatic marriages with European royal families"
+  ],
+  "correct": 1,
+  "explanation": "The devshirme (\"blood tax\") was the Ottoman practice of periodically collecting Christian boys, primarily from the Balkans, converting them to Islam, and training them as elite Janissary soldiers or palace administrators. The most talented could rise to become Grand Vizier."
+ },
+ "ae-062": {
+  "question": "Why was Suleiman called \"The Lawgiver\" (Kanuni) by his own subjects?",
+  "options": [
+   "He conquered more territory than any other sultan",
+   "He codified and reformed Ottoman law, harmonizing Islamic and secular legal traditions",
+   "He was the first sultan to adopt a written constitution",
+   "He abolished the death penalty throughout the empire"
+  ],
+  "correct": 1,
+  "explanation": "Suleiman earned the title Kanuni (Lawgiver) for his comprehensive codification of Ottoman law, harmonizing Islamic sharia with secular kanun (sultanic law) into a legal framework covering taxation, criminal justice, property rights, and administration that lasted over 300 years."
+ },
+ "ae-063": {
+  "question": "What happened when Spain expelled its Jewish population in 1492?",
+  "options": [
+   "The Jews dispersed throughout northern Europe",
+   "The Ottoman Empire actively welcomed them, gaining valuable skilled citizens",
+   "Most converted to Christianity and stayed",
+   "They settled in the Mongol-controlled territories"
+  ],
+  "correct": 1,
+  "explanation": "The Ottoman Empire, particularly under Sultan Bayezid II, actively welcomed the expelled Sephardic Jews. Cities like Thessaloniki and Istanbul gained skilled merchants, physicians, and artisans, strengthening the Ottoman economy while Spain lost some of its most productive citizens."
+ },
+ "ae-064": {
+  "question": "How did the Ottoman Empire's dissolution after World War I directly shape the modern world?",
+  "options": [
+   "It led to the creation of the European Union",
+   "It created the modern Middle Eastern state system, with borders that often ignored ethnic and religious realities",
+   "It caused the Russian Revolution",
+   "It established democracy throughout the Middle East"
+  ],
+  "correct": 1,
+  "explanation": "The post-WWI dissolution of the Ottoman Empire, shaped by agreements like Sykes-Picot and treaties like Sevres and Lausanne, created artificial borders for new states (Iraq, Syria, Lebanon, Jordan) that often ignored ethnic, religious, and tribal realities—a source of ongoing conflict in the region."
+ },
+ "ae-065": {
+  "question": "According to Sir John Glubb's study of empires across 3,000 years, what is the average lifespan of an empire?",
+  "options": [
+   "100 years (4 generations)",
+   "250 years (10 generations)",
+   "500 years (20 generations)",
+   "1,000 years (40 generations)"
+  ],
+  "correct": 1,
+  "explanation": "Glubb found that empires last an average of 250 years, roughly 10 generations, passing through six predictable ages from Pioneers to Decadence, regardless of geography or technology."
+ },
+ "ae-066": {
+  "question": "Which emperor recognized Rome's overextension problem and withdrew from Mesopotamia, building fixed defensive walls instead?",
+  "options": [
+   "Trajan",
+   "Hadrian",
+   "Marcus Aurelius",
+   "Diocletian"
+  ],
+  "correct": 1,
+  "explanation": "Hadrian withdrew from Trajan's conquests in Mesopotamia and built defensive walls (including Hadrian's Wall in Britain, 122 CE) to establish fixed, defensible borders—recognizing that Rome had reached its sustainable limits."
+ },
+ "ae-067": {
+  "question": "By what percentage was the silver content of the Roman denarius reduced between Augustus (27 BCE) and Gallienus (268 CE)?",
+  "options": [
+   "50%",
+   "75%",
+   "85%",
+   "95%"
+  ],
+  "correct": 3,
+  "explanation": "The denarius went from 95-98% silver under Augustus to roughly 5% silver under Gallienus—a 95% reduction in intrinsic value over about 300 years, mirroring the empire's fiscal and political decline."
+ },
+ "ae-068": {
+  "question": "What did Ibn Khaldun call the group solidarity that enables new dynasties to rise and whose erosion causes them to fall?",
+  "options": [
+   "Shura (consultation)",
+   "Asabiyyah (group solidarity)",
+   "Ijma (consensus)",
+   "Tawhid (unity)"
+  ],
+  "correct": 1,
+  "explanation": "Ibn Khaldun's concept of asabiyyah describes the group solidarity and shared purpose that binds founding generations of dynasties. As comfort and luxury erode asabiyyah over generations, the dynasty weakens and is eventually replaced."
+ },
+ "ae-070": {
+  "question": "What was the immediate trigger for the Visigothic revolt against Rome that led to the Battle of Adrianople (378 CE)?",
+  "options": [
+   "The Visigoths wanted to conquer Rome and replace the emperor",
+   "Roman officials exploited and abused the Visigoths after admitting them as refugees",
+   "The Visigoths were secretly allied with the Huns",
+   "A Visigothic king claimed descent from Roman royalty"
+  ],
+  "correct": 1,
+  "explanation": "The Visigoths initially petitioned Rome for asylum from the Huns. After being admitted, Roman officials exploited them—selling them dog meat at inflated prices and enslaving their children. This abuse turned potential allies into enemies who destroyed a Roman army and killed Emperor Valens."
+ },
+ "ae-071": {
+  "question": "According to Joseph Tainter's theory, what is the fundamental cause of societal collapse?",
+  "options": [
+   "Foreign invasion overwhelms military defenses",
+   "Natural disasters destroy infrastructure",
+   "Diminishing returns on complexity make the system too expensive to maintain",
+   "Moral decay causes citizens to abandon civic duties"
+  ],
+  "correct": 2,
+  "explanation": "Tainter argues that societies solve problems by adding complexity, but each additional layer yields less benefit. Eventually, maintaining the complex system costs more than it delivers, and collapse becomes a rational simplification."
+ },
+ "ae-072": {
+  "question": "Which empire survived the fall of its western counterpart by approximately 1,000 years through administrative reform and diplomatic flexibility?",
+  "options": [
+   "The Holy Roman Empire",
+   "The Byzantine Empire",
+   "The Sassanid Empire",
+   "The Carolingian Empire"
+  ],
+  "correct": 1,
+  "explanation": "The Byzantine (Eastern Roman) Empire survived the fall of Western Rome in 476 CE and continued until 1453 CE—roughly 1,000 additional years—by adapting administratively, maintaining economic strength, and using diplomacy alongside military power."
+ },
+ "ae-073": {
+  "question": "Which ancient leader is unique among great conquerors for publicly confessing and repenting his crimes of conquest, then establishing a welfare state?",
+  "options": [
+   "Cyrus the Great",
+   "Augustus",
+   "Ashoka",
+   "Tang Taizong"
+  ],
+  "correct": 2,
+  "explanation": "Ashoka of the Mauryan Empire underwent a profound transformation after the bloody Kalinga War. He publicly expressed remorse through rock edicts and devoted the rest of his reign to dharma (moral law), establishing hospitals, rest houses, and spreading Buddhism across Asia."
+ },
+ "ae-074": {
+  "question": "What strategy did Fabius Maximus employ against Hannibal after two Roman armies had been destroyed?",
+  "options": [
+   "Massive frontal assault with newly recruited legions",
+   "Refusing battle while shadowing and harassing Hannibal's army",
+   "Negotiating a peace treaty with Carthage",
+   "Hiring Celtic mercenaries to fight Hannibal"
+  ],
+  "correct": 1,
+  "explanation": "Fabius adopted a strategy of attrition—shadowing Hannibal, cutting supply lines, and refusing direct battle. Though initially mocked as \"the Delayer,\" his approach proved correct when Rome's abandonment of his tactics led to the catastrophic defeat at Cannae."
+ },
+ "ae-076": {
+  "question": "Which Mughal emperor abolished the jizya tax on non-Muslims, created a syncretic faith, and appointed Hindu Rajputs to high positions—producing the empire's most stable period?",
+  "options": [
+   "Babur",
+   "Akbar",
+   "Shah Jahan",
+   "Aurangzeb"
+  ],
+  "correct": 1,
+  "explanation": "Emperor Akbar (1556-1605) pursued radical religious tolerance and syncretism, abolishing the jizya, creating Din-i-Ilahi, and integrating Hindus into the highest levels of administration. His great-grandson Aurangzeb reversed these policies, triggering the empire's decline."
+ },
+ "ae-077": {
+  "question": "During which 84-year period did Rome use adoptive succession (selecting the most capable heir regardless of bloodline), producing what is considered the empire's peak?",
+  "options": [
+   "The Julio-Claudian Dynasty (27 BCE - 68 CE)",
+   "The Five Good Emperors (96-180 CE)",
+   "The Severan Dynasty (193-235 CE)",
+   "The Tetrarchy (284-313 CE)"
+  ],
+  "correct": 1,
+  "explanation": "The Five Good Emperors—Nerva, Trajan, Hadrian, Antoninus Pius, and Marcus Aurelius—each adopted the most capable available successor. This 84-year period (96-180 CE) is considered the height of Roman civilization, ending when Marcus Aurelius selected his biological son Commodus instead."
+ },
+ "ae-078": {
+  "question": "What legal codification, compiled under Emperor Justinian (529-534 CE), became the foundation of European civil law and still influences legal systems today?",
+  "options": [
+   "The Twelve Tables",
+   "The Corpus Juris Civilis",
+   "The Edict of Maximum Prices",
+   "The Constitutio Antoniniana"
+  ],
+  "correct": 1,
+  "explanation": "Justinian's Corpus Juris Civilis (Body of Civil Law) codified centuries of Roman legal tradition into a single comprehensive system. It became the basis for civil law traditions across Europe and continues to influence legal systems in dozens of countries nearly 1,500 years later."
+ },
+ "ae-080": {
+  "question": "What is the single most important variable that distinguishes great empire-building leaders from mere conquerors, according to the synthesis of all lessons in this course?",
+  "options": [
+   "Military genius and tactical innovation",
+   "The ability to build institutions and systems that outlast the individual leader",
+   "Personal charisma and ability to inspire followers",
+   "Ruthlessness in eliminating rivals and consolidating power"
+  ],
+  "correct": 1,
+  "explanation": "Across all empires studied, the defining trait of the greatest leaders was institution-building. Alexander was a military genius but left no institutions; his empire died with him. Augustus built a system that lasted 1,500 years. The ultimate measure of leadership is what survives your departure."
+ }
+}

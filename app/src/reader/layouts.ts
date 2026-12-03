@@ -2,10 +2,7 @@ import type { ReaderMode } from '@/state/migrate';
 import { ReelStack } from './ReelStack';
 import type { ReaderLayout } from './types';
 
-/**
- * One layout per reading mode. A mode not built yet renders as reels, so a choice saved by a newer
- * version still opens a lesson here. Building a mode means replacing its entry and adding it to IMPLEMENTED_MODES.
- */
+/** Reels is the default and ships with the reader; every other mode is its own chunk, fetched when chosen. */
 export const READER_LAYOUTS: Record<ReaderMode, ReaderLayout> = {
   reels: ReelStack,
   pages: ReelStack,
@@ -17,15 +14,13 @@ export const READER_LAYOUTS: Record<ReaderMode, ReaderLayout> = {
   speed: ReelStack,
 };
 
-export const IMPLEMENTED_MODES: readonly ReaderMode[] = ['reels'];
-
 export const READER_MODE_LABELS: Record<ReaderMode, { name: string; hint: string }> = {
   reels: { name: 'Reels', hint: 'One card per screen. Swipe up or scroll.' },
-  pages: { name: 'Book pages', hint: 'Turn pages left and right.' },
-  article: { name: 'One long article', hint: 'The whole lesson on one page.' },
-  feed: { name: 'Endless feed', hint: 'Lessons run on in one stream.' },
-  stories: { name: 'Stories', hint: 'Tap through, like stories.' },
-  focus: { name: 'Focus', hint: 'One paragraph at a time.' },
-  listen: { name: 'Listen', hint: 'Read aloud.' },
-  speed: { name: 'Speed read', hint: 'One word at a time.' },
+  pages: { name: 'Book pages', hint: 'Turn pages sideways, like a paperback.' },
+  article: { name: 'One long article', hint: 'Read top to bottom. The next lesson flows in below.' },
+  feed: { name: 'Endless feed', hint: 'Short posts from this module and related ones. Tap one to read its lesson.' },
+  stories: { name: 'Stories', hint: 'Tap right to go on, left to go back, or let it play.' },
+  focus: { name: 'Focus', hint: 'One thought at a time in large type. Tap for the next.' },
+  listen: { name: 'Listen', hint: 'Read aloud, with each sentence highlighted.' },
+  speed: { name: 'Speed read', hint: 'Words flash in one spot. Set the speed.' },
 };

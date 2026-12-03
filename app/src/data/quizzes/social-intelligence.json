@@ -1,0 +1,761 @@
+{
+ "si-001": {
+  "question": "What did Giacomo Rizzolatti's team discover about certain neurons in macaque monkeys?",
+  "options": [
+   "They fired both when the monkey acted and when it observed the same action",
+   "They only fired during sleep and dreaming states",
+   "They were exclusively active during feeding behavior",
+   "They responded only to auditory stimuli from other monkeys"
+  ],
+  "correct": 0,
+  "explanation": "Rizzolatti's team found that mirror neurons fired both when the monkey performed an action and when it watched another individual perform the same action -- forming the neural basis for empathy and imitation."
+ },
+ "si-002": {
+  "question": "In Ambady and Rosenthal's \"thin-slice\" study, how much silent video footage did participants need to accurately predict teacher evaluations?",
+  "options": [
+   "Thirty seconds",
+   "Two seconds",
+   "Five minutes",
+   "Ten seconds"
+  ],
+  "correct": 1,
+  "explanation": "Ambady and Rosenthal found that just two seconds of silent video was enough for participants to make judgments that strongly correlated (r = 0.76) with actual end-of-semester evaluations, demonstrating the power of rapid low-road social processing."
+ },
+ "si-003": {
+  "question": "Which type of empathy involves feeling another person's emotional state viscerally, such as your heart racing when you watch someone in danger?",
+  "options": [
+   "Cognitive empathy",
+   "Compassionate empathy",
+   "Emotional empathy",
+   "Analytical empathy"
+  ],
+  "correct": 2,
+  "explanation": "Emotional empathy (affective resonance) is the automatic, visceral sharing of another person's emotional state, driven by the mirror neuron system and insula. It is distinct from cognitive empathy (understanding perspectives) and compassionate empathy (being moved to help)."
+ },
+ "si-004": {
+  "question": "What is Dunbar's number, and what does it represent?",
+  "options": [
+   "The number of facial expressions humans can produce (43)",
+   "The approximate limit of stable social relationships one person can maintain (150)",
+   "The number of mirror neurons in the human brain (10,000)",
+   "The average number of words spoken per day (16,000)"
+  ],
+  "correct": 1,
+  "explanation": "Dunbar's number (approximately 150) represents the cognitive limit on the number of stable social relationships a human can maintain, calculated from the ratio of neocortex size to social group size across primate species."
+ },
+ "si-005": {
+  "question": "According to Bond and DePaulo's meta-analysis, how accurately do humans detect lies?",
+  "options": [
+   "About 80% of the time",
+   "About 54% -- barely above chance",
+   "About 70% of the time",
+   "Less than 30% of the time"
+  ],
+  "correct": 1,
+  "explanation": "Bond and DePaulo's 2006 meta-analysis found that humans detect deception at only about 54% accuracy -- barely above the 50% chance level. This is one of the most consistent findings in deception research and highlights a major limitation of thin-slicing."
+ },
+ "si-006": {
+  "question": "According to Fowler and Christakis's research, having a happy friend who lives within a mile increases your probability of being happy by how much?",
+  "options": [
+   "5%",
+   "10%",
+   "25%",
+   "50%"
+  ],
+  "correct": 2,
+  "explanation": "Fowler and Christakis found that having a happy friend living within a mile increases your own probability of happiness by 25%. The effect extends to friends of friends (10%) and even three degrees out (5.6%), demonstrating the remarkable reach of emotional contagion through social networks."
+ },
+ "si-008": {
+  "question": "According to research by Yeager and colleagues, what effect does teaching students a growth mindset about social skills have?",
+  "options": [
+   "It has no measurable effect on social behavior",
+   "It reduces aggressive behavior and improves peer relationships",
+   "It increases academic performance but not social skills",
+   "It only works for students under age 10"
+  ],
+  "correct": 1,
+  "explanation": "Yeager and colleagues (2011) found that teaching students a growth mindset about personality and social skills reduced aggressive behavior and improved peer relationships over an entire school year, demonstrating that believing social intelligence is learnable actually makes it more learnable."
+ },
+ "si-009": {
+  "question": "According to Joe Navarro, how many concurrent changes from baseline should you observe before making a reliable body language reading?",
+  "options": [
+   "Just one strong signal is enough",
+   "At least two changes",
+   "At least three concurrent changes",
+   "At least five concurrent changes"
+  ],
+  "correct": 2,
+  "explanation": "Navarro emphasizes that no single gesture means anything in isolation. You need at least three concurrent changes from baseline (a \"cluster\") to make a reliable reading, reducing the risk of misinterpretation from individual signals."
+ },
+ "si-010": {
+  "question": "According to Navarro's honesty gradient, which body part is the MOST honest indicator of a person's true feelings?",
+  "options": [
+   "The face, because it shows microexpressions",
+   "The hands, because gestures reveal intentions",
+   "The feet and legs, because they are least consciously controlled",
+   "The eyes, because they are the window to the soul"
+  ],
+  "correct": 2,
+  "explanation": "Navarro ranks the feet and legs as the most honest body part because they are furthest from the brain and receive the least conscious management. People carefully manage their facial expressions but often forget about their lower body, making feet direction and leg position highly reliable indicators."
+ },
+ "si-011": {
+  "question": "Which microexpression did John Gottman identify as the single strongest predictor of relationship dissolution?",
+  "options": [
+   "Anger -- raised eyebrows with pressed lips",
+   "Sadness -- inner eyebrow raise with downturned mouth",
+   "Contempt -- unilateral lip raise on one side",
+   "Disgust -- wrinkled nose with raised upper lip"
+  ],
+  "correct": 2,
+  "explanation": "Gottman found that contempt -- the only asymmetric universal expression, shown as a tightening and rise of one corner of the mouth -- predicted divorce with 93% accuracy over 6 years. It signals deep disrespect and is the most toxic emotion in relationships."
+ },
+ "si-012": {
+  "question": "What does the TEMP checklist stand for in body language interpretation?",
+  "options": [
+   "Tension, Emotion, Movement, Posture",
+   "Temperature/Environment, Existing baseline, Multiple signals, Preceding stimulus",
+   "Timing, Expression, Mirroring, Proximity",
+   "Trust, Empathy, Monitoring, Prediction"
+  ],
+  "correct": 1,
+  "explanation": "TEMP stands for Temperature/Environment (is the room cold?), Existing baseline (is this normal for them?), Multiple signals (do you see a cluster of 3+?), and Preceding stimulus (what triggered the change?). This checklist prevents misinterpretation by ensuring you consider context before drawing conclusions."
+ },
+ "si-013": {
+  "question": "Why do pacifying behaviors (self-touching) actually reduce stress?",
+  "options": [
+   "They distract the conscious mind from the stressor",
+   "They stimulate the vagus nerve, triggering a parasympathetic calm-down response",
+   "They signal submission to others, reducing social threat",
+   "They increase blood flow to the brain for better thinking"
+  ],
+  "correct": 1,
+  "explanation": "Pacifying behaviors work because touch stimulates the vagus nerve, which runs through the neck and chest. Vagal stimulation activates the parasympathetic nervous system, decreasing heart rate and cortisol production. This is a neurological self-medication mechanism, not just a psychological distraction."
+ },
+ "si-014": {
+  "question": "According to Edward T. Hall's proxemics framework, what is the typical distance for the \"personal zone\" used with friends and trusted colleagues?",
+  "options": [
+   "0-18 inches",
+   "18 inches to 4 feet",
+   "4-12 feet",
+   "12+ feet"
+  ],
+  "correct": 1,
+  "explanation": "Hall defined the personal zone as 18 inches to 4 feet, the distance typically used for conversations with friends and trusted colleagues. The intimate zone (0-18 inches) is reserved for close relationships, while the social zone (4-12 feet) is for acquaintances and professional interactions."
+ },
+ "si-015": {
+  "question": "What does it typically indicate when someone's hand position shifts from a steeple (fingertips together) to tightly interlaced fingers?",
+  "options": [
+   "They have become more confident in their position",
+   "They are relaxing and becoming comfortable",
+   "Their confidence has dropped -- something undermined their certainty",
+   "They are preparing to make a strong argument"
+  ],
+  "correct": 2,
+  "explanation": "The steeple is a high-confidence gesture. When someone drops from a steeple to interlaced or wringing fingers, it indicates a real-time drop in confidence -- something that was just said or discussed undermined their certainty. This transition is one of the most diagnostic hand-behavior sequences."
+ },
+ "si-016": {
+  "question": "When observing group body language, which of the following is the most reliable indicator of genuine rapport between two people?",
+  "options": [
+   "They are standing close together",
+   "They are making frequent eye contact",
+   "They are mirroring each other's postures, gestures, and speech rhythm",
+   "They are both smiling throughout the conversation"
+  ],
+  "correct": 2,
+  "explanation": "Behavioral mirroring (matching posture, gesture timing, and speech rhythm) is the most reliable indicator of genuine rapport because it is largely unconscious and difficult to fake for extended periods. Proximity, eye contact, and smiling can all be managed consciously, but sustained natural mirroring indicates true limbic synchrony between two people."
+ },
+ "si-017": {
+  "question": "According to Michael Kraus's Yale research, when are people MOST accurate at reading emotions?",
+  "options": [
+   "When they can see the person's face but not hear their voice",
+   "When they can both see and hear the person",
+   "When they can ONLY hear the person's voice (no visual)",
+   "When they read a written transcript of the conversation"
+  ],
+  "correct": 2,
+  "explanation": "Kraus (2017) found that people were more accurate at reading emotions from voice alone than from voice plus visual cues. This is because vocal cues (pitch, speed, rhythm) are harder to consciously control than facial expressions, making them a more reliable emotional channel."
+ },
+ "si-018": {
+  "question": "What is \"affect labeling\" and what does it do in the brain?",
+  "options": [
+   "Categorizing people by personality type, which activates the hippocampus",
+   "Accurately naming an emotion, which decreases amygdala activity and increases prefrontal cortex activity",
+   "Assigning numerical values to feelings, which activates the parietal lobe",
+   "Expressing emotions through body language, which increases mirror neuron activity"
+  ],
+  "correct": 1,
+  "explanation": "Affect labeling, studied by Matthew Lieberman at UCLA, is the act of accurately naming an emotion. This reduces amygdala activation (the brain's threat/emotion center) and increases prefrontal cortex activity (the brain's regulation center). Simply naming what you or someone else feels helps regulate that emotion."
+ },
+ "si-019": {
+  "question": "According to James Gross's research at Stanford, what happens when someone actively suppresses an emotion over time?",
+  "options": [
+   "The emotion gradually fades and disappears",
+   "The emotion stays at the same intensity",
+   "The emotion paradoxically INCREASES in intensity, making leaks more likely",
+   "The emotion converts into a different, less intense emotion"
+  ],
+  "correct": 2,
+  "explanation": "Gross found that active emotional suppression is cognitively expensive and paradoxically increases the intensity of the suppressed emotion over time. This means the longer someone suppresses a feeling, the more likely and dramatic the eventual leakage will be."
+ },
+ "si-020": {
+  "question": "Why does Bradberry recommend counting to 6 seconds before responding when emotionally triggered?",
+  "options": [
+   "It gives you time to think of a polite response",
+   "It is the approximate time the prefrontal cortex needs to catch up to the amygdala's faster reaction",
+   "It calms the heart rate back to baseline",
+   "It is a symbolic gesture of self-control"
+  ],
+  "correct": 1,
+  "explanation": "The amygdala fires an emotional response faster than the prefrontal cortex can process the situation. The 6-second pause provides time for the cortex to catch up, allowing you to evaluate whether your reaction is proportional to the actual situation rather than a past pattern."
+ },
+ "si-022": {
+  "question": "How does compassion differ from empathic distress at the neural level?",
+  "options": [
+   "Compassion activates the same regions as personal pain, while empathic distress activates reward circuits",
+   "Compassion deactivates all emotional centers",
+   "Compassion activates reward and caregiving circuits, while empathic distress activates personal pain circuits",
+   "There is no neural difference"
+  ],
+  "correct": 2,
+  "explanation": "Singer's research showed that compassion activates reward/caregiving circuits (warmth, motivation to help), while empathic distress activates the same regions as personal pain experience (overwhelm, withdrawal). The neural pathways are fundamentally different."
+ },
+ "si-023": {
+  "question": "What is \"emotional convergence\" in groups?",
+  "options": [
+   "When members consciously agree on how they should feel",
+   "When group emotions amplify beyond the sum of individual emotions, creating escalating spirals",
+   "When a leader tells the group what emotion is appropriate",
+   "When all members independently arrive at the same state"
+  ],
+  "correct": 1,
+  "explanation": "Emotional convergence is the phenomenon where group emotions amplify rather than simply add up. One person's emotion triggers similar emotions in others, which feed back and escalate, creating spirals more intense than any individual's starting emotion."
+ },
+ "si-024": {
+  "question": "Which represents the ideal integration of emotional awareness skills?",
+  "options": [
+   "Maximizing emotional empathy to feel everything others feel as intensely as possible",
+   "Relying exclusively on cognitive empathy without feeling",
+   "Perceiving emotions accurately across all channels, responding wisely, and maintaining sustainable compassion",
+   "Suppressing your own emotions to focus entirely on reading others"
+  ],
+  "correct": 2,
+  "explanation": "The goal is integrating accurate perception, wise response, and sustainable compassion -- not maximizing feeling or suppressing it. This balanced approach is the hallmark of true emotional intelligence."
+ },
+ "si-025": {
+  "question": "According to Cuddy's research, which dimension do people evaluate FIRST when meeting someone?",
+  "options": [
+   "Competence/Power",
+   "Intelligence",
+   "Warmth",
+   "Attractiveness"
+  ],
+  "correct": 2,
+  "explanation": "Cuddy showed that warmth is evaluated before competence. The priority question is \"Is this person safe?\" before \"Is this person capable?\" This is why warmth is the foundation of charisma."
+ },
+ "si-026": {
+  "question": "Why does focusing on the other person (curiosity) work better than monitoring your own presence?",
+  "options": [
+   "Because self-monitoring is too difficult",
+   "Because monitoring \"Am I present enough?\" puts you in your head, destroying the very presence you seek",
+   "Because the other person will tell you if you are not present",
+   "Because presence only matters in professional contexts"
+  ],
+  "correct": 1,
+  "explanation": "This is the Presence Paradox: monitoring your own presence pulls attention inward, away from the other person, destroying presence. Focusing outward -- on curiosity about them -- naturally generates presence without self-monitoring interference."
+ },
+ "si-027": {
+  "question": "What is Keltner's \"Power Paradox\"?",
+  "options": [
+   "Power makes people more generous over time",
+   "The behaviors that help gain power (empathy, generosity) are opposite to what power often produces (entitlement, rudeness)",
+   "Power is always corrupting",
+   "The most powerful people are the least charismatic"
+  ],
+  "correct": 1,
+  "explanation": "Keltner's Power Paradox is that qualities that earn power (empathy, enthusiasm, generosity) are undermined by the psychological effects of holding power (entitlement, self-focus, reduced empathy). Maintaining charisma requires consciously preserving the warmth that earned influence."
+ },
+ "si-028": {
+  "question": "According to Fiske's Stereotype Content Model, in what order do people evaluate others?",
+  "options": [
+   "Competence first, then warmth",
+   "Attractiveness first, then competence",
+   "Warmth first, then competence",
+   "Intelligence first, then warmth"
+  ],
+  "correct": 2,
+  "explanation": "Fiske showed warmth is evaluated before competence. The priority question is \"Is this person friend or foe?\" before \"Are they capable?\" This is why warmth is the foundation of trust."
+ },
+ "si-029": {
+  "question": "What did Gilovich's spotlight effect research find?",
+  "options": [
+   "People accurately estimate how much others judge them",
+   "People underestimate how much others notice their flaws",
+   "People overestimate how much others notice and judge them by roughly double",
+   "People do not care about social judgment"
+  ],
+  "correct": 2,
+  "explanation": "Gilovich found people dramatically overestimate social judgment. Participants estimated 50% noticed their embarrassing shirt; only 25% did. The feared judgment is roughly twice as intense in imagination as in reality."
+ },
+ "si-031": {
+  "question": "Why does Cabane recommend a \"delayed smile\"?",
+  "options": [
+   "Smiling too quickly signals nervousness",
+   "Starting neutral then smiling creates the impression that your smile is specifically for THEM",
+   "Delayed smiles are perceived as more attractive",
+   "It gives you time to assess whether to smile"
+  ],
+  "correct": 1,
+  "explanation": "The delayed smile (neutral first, then emerging after eye contact) creates the impression of a genuine response to this specific person, not an automatic social performance. The other person's mirror neurons register this as authentic warmth directed at them personally."
+ },
+ "si-032": {
+  "question": "What is the most effective ongoing charisma maintenance practice?",
+  "options": [
+   "Reading books about charisma weekly",
+   "Choosing one micro-habit and practicing daily until automatic",
+   "Watching charismatic speakers on video daily",
+   "Attending large social gatherings weekly"
+  ],
+  "correct": 1,
+  "explanation": "Cabane recommends choosing one micro-habit addressing your biggest weakness and practicing daily until automatic. Consistent micro-practice beats occasional intensive effort."
+ },
+ "si-033": {
+  "question": "What is the purpose of \"labeling\" in Chris Voss's negotiation framework?",
+  "options": [
+   "Categorizing the type of negotiation you are in",
+   "Naming the emotion you sense in the other person, which reduces their amygdala activation and signals empathy",
+   "Assigning a difficulty rating to the conversation",
+   "Identifying the other person's personality type"
+  ],
+  "correct": 1,
+  "explanation": "Labeling means naming the emotion you detect: \"It sounds like you feel frustrated.\" This activates the affect labeling mechanism (reducing amygdala activation and increasing prefrontal activity) while signaling empathic accuracy -- making the person feel understood and calmer simultaneously."
+ },
+ "si-034": {
+  "question": "According to Karen Huang's Harvard research, what type of question was the single strongest predictor of being liked?",
+  "options": [
+   "Opening questions about the person's background",
+   "Follow-up questions that reference what the person just said",
+   "Deep philosophical questions about life meaning",
+   "Humorous or unexpected questions"
+  ],
+  "correct": 1,
+  "explanation": "Huang's research found that follow-up questions -- those that directly reference what the person just said -- were the strongest predictor of likability. They demonstrate genuine listening, interest, and desire to go deeper, which are the hallmarks of social intelligence."
+ },
+ "si-035": {
+  "question": "What did Chartrand and Bargh's \"chameleon effect\" research demonstrate about mirroring?",
+  "options": [
+   "People who mimic others are perceived as awkward",
+   "Mirroring only works when both parties are aware of it",
+   "People who were subtly mimicked rated the mimicker as significantly more likable, without any awareness of the mimicry",
+   "Mirroring decreases trust because it feels manipulative"
+  ],
+  "correct": 2,
+  "explanation": "Chartrand and Bargh (1999) found that when a confederate subtly mimicked a participant's posture and gestures, the participant rated the confederate as more likable -- without any conscious awareness that mimicry had occurred. This \"chameleon effect\" demonstrates that rapport-building through mirroring operates below conscious awareness."
+ },
+ "si-037": {
+  "question": "What is the \"dyadic effect\" discovered by Sidney Jourard?",
+  "options": [
+   "People communicate better in pairs than in groups",
+   "When one person shares something personal, the other feels compelled to share at a similar level",
+   "Two people always agree more than three people",
+   "Eye contact between two people produces mirror neuron activation"
+  ],
+  "correct": 1,
+  "explanation": "Jourard discovered that self-disclosure is reciprocal -- when one person shares something personal, the other naturally reciprocates at a similar depth level. This dyadic effect is the mechanism that moves conversations from surface to depth and can be used intentionally by sharing first at the level you want the conversation to reach."
+ },
+ "si-038": {
+  "question": "What does the \"pratfall effect\" (Aronson, 1966) demonstrate about social blunders?",
+  "options": [
+   "All social blunders permanently damage your reputation",
+   "Competent people who make small blunders are rated as MORE likable because the mistake makes them seem human",
+   "People who never make mistakes are always the most liked",
+   "Blunders are only acceptable in casual settings"
+  ],
+  "correct": 1,
+  "explanation": "Aronson found that competent people who made small mistakes were rated as MORE likable than equally competent people who made no mistakes. The blunder made them seem human and approachable. However, this only works when the person is already perceived as competent -- for someone already seen as incompetent, mistakes reduce likability further."
+ },
+ "si-039": {
+  "question": "According to Kruger's research, how often is tone (sarcasm, humor, seriousness) correctly detected in email?",
+  "options": [
+   "About 90% of the time",
+   "About 78% of the time",
+   "About 56% of the time -- barely above chance",
+   "Less than 30% of the time"
+  ],
+  "correct": 2,
+  "explanation": "Kruger found that tone was correctly detected only about 56% of the time -- barely above chance. Crucially, senders predicted 78% accuracy, meaning people dramatically overestimate their ability to convey tone through text. This gap is the primary source of digital miscommunication."
+ },
+ "si-040": {
+  "question": "Which single conversational technique has the dual benefit of encouraging elaboration AND calming the speaker's nervous system?",
+  "options": [
+   "Asking open-ended questions",
+   "Labeling -- naming the emotion you detect",
+   "Telling a personal story to build connection",
+   "Giving advice to show competence"
+  ],
+  "correct": 1,
+  "explanation": "Labeling (naming the emotion you detect: \"It sounds like you feel frustrated\") has a dual effect: it encourages the person to elaborate on their experience, AND it activates the affect labeling mechanism in their brain, reducing amygdala activity and helping them regulate the emotion. No other single technique achieves both goals simultaneously."
+ },
+ "si-041": {
+  "question": "According to the social thermostat principle, what is the correct approach when you want to shift a room's energy?",
+  "options": [
+   "Immediately bring the energy you want and others will follow",
+   "Match the room's current energy first, then lead gradually toward the desired state",
+   "Ask the group directly to change their energy level",
+   "Wait until the room shifts on its own"
+  ],
+  "correct": 1,
+  "explanation": "The social thermostat principle requires matching the room first (meeting people where they are) then leading gradually. Abruptly trying to shift a room's energy creates resistance because people's limbic systems register the mismatch as jarring. Gradual shifts starting from the current state feel natural and build influence."
+ },
+ "si-042": {
+  "question": "What is Hollander's \"idiosyncrasy credit\" theory?",
+  "options": [
+   "Only eccentric people can build social influence",
+   "People earn permission to deviate from norms by first conforming and contributing to the group",
+   "Social norms only apply to newcomers, not established members",
+   "Breaking norms always increases social status"
+  ],
+  "correct": 1,
+  "explanation": "Hollander's theory explains that individuals earn \"credits\" to deviate from group norms by first conforming and contributing value. The more you have built trust and contributed, the more deviation the group accepts. This is why conforming first, then deviating strategically, is more effective than immediately challenging norms."
+ },
+ "si-043": {
+  "question": "According to Cheng's research, which type of status produces more stable, long-lasting influence?",
+  "options": [
+   "Dominant status (power, assertiveness, intimidation)",
+   "Prestige status (skill, generosity, social contribution)",
+   "Both produce identical levels of influence",
+   "Neither -- only formal authority creates lasting influence"
+  ],
+  "correct": 1,
+  "explanation": "Cheng and colleagues at UBC found that while both dominance and prestige pathways achieve influence, prestige-based status (earned through skill, generosity, and social contribution) produces more stable, longer-lasting influence and greater group cooperation than dominance-based status."
+ },
+ "si-044": {
+  "question": "In Edward T. Hall's framework, what characterizes \"high-context\" cultures?",
+  "options": [
+   "Communication relies on explicit, direct words with minimal ambiguity",
+   "Meaning is carried in the context -- relationships, tone, and situation -- with indirect communication as the norm",
+   "People prefer to communicate only through written documents",
+   "Social hierarchies are eliminated in favor of egalitarian communication"
+  ],
+  "correct": 1,
+  "explanation": "High-context cultures (such as Japan, China, and Middle Eastern countries) carry meaning primarily in the context -- relationships, tone, shared knowledge, and situational cues -- rather than in explicit words. Communication tends to be indirect, and understanding requires reading between the lines. This contrasts with low-context cultures where meaning is primarily in the explicit words."
+ },
+ "si-046": {
+  "question": "According to the Platinum Rule, how should you treat people?",
+  "options": [
+   "Treat them as you want to be treated (Golden Rule)",
+   "Treat them as they want to be treated, adapting to their preferences",
+   "Treat everyone identically regardless of personality",
+   "Treat them based on their social status"
+  ],
+  "correct": 1,
+  "explanation": "The Platinum Rule (Tony Alessandra) goes beyond the Golden Rule by adapting to others' preferences rather than projecting your own. Treating an Analytical person with the expressive enthusiasm YOU prefer may feel overwhelming to them. Social intelligence means leading with what THEY need, not what you prefer."
+ },
+ "si-047": {
+  "question": "According to Goffman's framework, what is the difference between \"front stage\" and \"back stage\" behavior?",
+  "options": [
+   "Front stage is your true self; back stage is your fake self",
+   "Front stage is your public performance; back stage is your private, unfiltered self -- both are authentically you",
+   "Front stage only exists in professional settings",
+   "Back stage behavior is always more honest"
+  ],
+  "correct": 1,
+  "explanation": "Goffman argued that both front stage (public performance) and back stage (private self) are authentically you. Social intelligence involves managing the front stage effectively while maintaining connection to the backstage for authenticity. Behaving differently with your boss versus your best friend is not dishonesty -- it is appropriate social calibration."
+ },
+ "si-048": {
+  "question": "What is the essential difference between social calibration and social manipulation?",
+  "options": [
+   "There is no difference -- all social adaptation is manipulation",
+   "Calibration adapts HOW you communicate while maintaining authentic values; manipulation adapts WHAT you believe to exploit others",
+   "Calibration only works with strangers; manipulation works with everyone",
+   "Calibration requires formal training; manipulation is instinctive"
+  ],
+  "correct": 1,
+  "explanation": "Social calibration means adapting your communication style (how you express yourself) to what the situation and person need, while maintaining your authentic values and beliefs. Manipulation involves changing what you profess to believe or feel in order to exploit others. The test: are you adapting your style to connect genuinely, or are you misrepresenting yourself to gain an advantage?"
+ },
+ "si-049": {
+  "question": "In Cialdini's restaurant mint study, what behavior produced the largest increase in tips (23%)?",
+  "options": [
+   "Giving one mint with the bill",
+   "Giving two mints with the bill",
+   "Giving one mint, starting to leave, then returning to give an extra mint as a personal gesture",
+   "Asking customers how many mints they wanted"
+  ],
+  "correct": 2,
+  "explanation": "The personalized, unexpected gesture -- giving one mint, starting to walk away, then turning back and saying \"For you nice people, here is an extra mint\" -- increased tips by 23%. This worked because it combined reciprocity with personalization (it felt special) and unexpectedness (surprise amplifies impact)."
+ },
+ "si-050": {
+  "question": "What is \"pluralistic ignorance\" and how does it relate to social proof?",
+  "options": [
+   "When everyone in a group has the same opinion",
+   "When everyone privately disagrees with a norm but assumes others support it, so no one speaks up",
+   "When a group ignores evidence in favor of group consensus",
+   "When people pretend to be less intelligent than they are"
+  ],
+  "correct": 1,
+  "explanation": "Pluralistic ignorance occurs when everyone privately disagrees but assumes everyone else agrees, so no one speaks up. This is the dark side of social proof -- inaction or conformity becomes the visible norm, which reinforces more inaction and conformity, even when everyone privately disagrees."
+ },
+ "si-051": {
+  "question": "According to Drachman's research, what was surprising about the effect of compliments on liking?",
+  "options": [
+   "Compliments only work when they are completely accurate",
+   "Compliments increased liking even when participants suspected the complimenter had an ulterior motive",
+   "Compliments from strangers had no effect on liking",
+   "Only compliments about intelligence increased liking"
+  ],
+  "correct": 1,
+  "explanation": "Drachman, deCarufel, and Insko (1978) found that compliments increased liking even when participants suspected an ulterior motive. This demonstrates the raw psychological power of being appreciated -- we like people who express positive regard for us, even when we know the expression might be strategic."
+ },
+ "si-053": {
+  "question": "What is \"reactance\" and why does it matter for persuasion?",
+  "options": [
+   "A chemical reaction in the brain that makes people more open to new ideas",
+   "The tendency to push back harder when people feel their freedom of choice is threatened",
+   "A state of deep relaxation that makes people more suggestible",
+   "The inability to understand complex arguments"
+  ],
+  "correct": 1,
+  "explanation": "Reactance (Brehm, 1966) is the psychological resistance triggered when people feel their freedom of choice is threatened. The more directly you try to change someone's mind, the more they dig in. This is why soft approaches (questions, empathy, steelmanning) are more effective than hard persuasion with resistant individuals."
+ },
+ "si-055": {
+  "question": "What is the best defense against manufactured scarcity (\"Only 3 left! Act now!\")?",
+  "options": [
+   "Always say no to any time-limited offer",
+   "Buy immediately to avoid missing out",
+   "Remove yourself from the time pressure -- say \"I will think about it and get back to you\"",
+   "Ask for a discount to test if the scarcity is real"
+  ],
+  "correct": 2,
+  "explanation": "The most effective defense is removing yourself from the manufactured urgency: \"I will think about it and get back to you.\" If the offer is genuine, it will still be available (or a similar one will). If it vanishes solely because you took time to think, the scarcity was artificial and the pressure was manipulative."
+ },
+ "si-056": {
+  "question": "What is the ultimate measure of effective influence, according to ethical persuasion research?",
+  "options": [
+   "The number of people who comply with your requests immediately",
+   "Your ability to get people to do things they do not want to do",
+   "Long-term trust -- how many people trust you enough to keep cooperating over years",
+   "The size of your social network"
+  ],
+  "correct": 2,
+  "explanation": "The ultimate measure of effective influence is long-term trust. Short-term compliance through manipulation erodes trust and relationships. Ethical influence builds trust steadily, creating a compound effect where people become more willing to cooperate with you over time because you have consistently demonstrated integrity."
+ },
+ "si-057": {
+  "question": "What is the key distinction between situationally difficult and characterologically difficult people?",
+  "options": [
+   "Situationally difficult people are more intelligent",
+   "Situationally difficult people change with circumstances and respond to feedback; characterologically difficult people show persistent patterns resistant to feedback",
+   "Characterologically difficult people are always aware of their behavior",
+   "There is no meaningful distinction -- all difficult people are the same"
+  ],
+  "correct": 1,
+  "explanation": "Situationally difficult people's behavior changes with circumstances (stress, grief, illness) and they respond to feedback. Characterologically difficult people show persistent patterns across contexts that are resistant to feedback. This distinction is crucial because it determines whether compassion and patience or firm boundaries are the appropriate response."
+ },
+ "si-058": {
+  "question": "According to Cloud and Townsend's research, what is the paradox of boundaries?",
+  "options": [
+   "People with the strictest boundaries have the fewest friends",
+   "People with the clearest boundaries often have the STRONGEST relationships",
+   "Boundaries always create conflict before improving relationships",
+   "Only introverts benefit from setting boundaries"
+  ],
+  "correct": 1,
+  "explanation": "The boundary paradox is that people who set the clearest boundaries often have the strongest relationships. Clear boundaries eliminate resentment, create predictability, and build trust. Others know where they stand with you, which creates psychological safety and healthier connections."
+ },
+ "si-059": {
+  "question": "Why does saying \"Calm down\" typically ESCALATE rather than de-escalate a conflict?",
+  "options": [
+   "Because people do not understand the words when emotional",
+   "Because it is perceived as a command that threatens their autonomy, triggering reactance",
+   "Because it is always said in an angry tone",
+   "Because people interpret it as agreement with their position"
+  ],
+  "correct": 1,
+  "explanation": "Telling someone to \"calm down\" is a command that implies their emotional response is wrong and attempts to control their behavior. This triggers reactance (resistance to perceived threats to freedom) and invalidates their emotional experience, both of which intensify rather than reduce the emotional response."
+ },
+ "si-060": {
+  "question": "Why does the Gray Rock method work with narcissistic or drama-seeking individuals?",
+  "options": [
+   "Because it makes them feel sorry for you",
+   "Because boring, unreactive responses remove the emotional reaction they seek, reducing their incentive to target you",
+   "Because it makes them think you agree with them",
+   "Because it confuses them into changing their behavior permanently"
+  ],
+  "correct": 1,
+  "explanation": "Narcissistic and drama-seeking individuals feed on emotional reactions. The Gray Rock method works by denying them the reaction they seek -- becoming as boring and unreactive as possible. Without the emotional payoff, they lose interest and redirect their attention to more reactive targets."
+ },
+ "si-062": {
+  "question": "What is the key distinction between \"positions\" and \"interests\" in conflict resolution?",
+  "options": [
+   "Positions are honest while interests are deceptive",
+   "Positions are what people say they want; interests are WHY they want it -- and moving to interests opens creative solutions",
+   "Interests are more important than positions in every situation",
+   "Positions are held by leaders; interests are held by followers"
+  ],
+  "correct": 1,
+  "explanation": "Fisher and Ury's crucial insight is that positions (stated demands) are surface-level, while interests (underlying motivations) are the real drivers. Conflicts fought at the position level often deadlock because positions appear incompatible. Moving to interests reveals shared ground and creative solutions that satisfy both parties' real needs."
+ },
+ "si-063": {
+  "question": "According to Ann Masten's resilience research, what is the single strongest predictor of resilience in adverse environments?",
+  "options": [
+   "High intelligence",
+   "Financial resources",
+   "Social support -- having even one person who genuinely understands and supports you",
+   "Physical fitness"
+  ],
+  "correct": 2,
+  "explanation": "Masten's research identifies social support as the single strongest predictor of resilience. Having even one person who genuinely understands and supports you provides the psychological buffering needed to navigate toxic environments. This is why investing in relationships outside the difficult context is the most important resilience strategy."
+ },
+ "si-064": {
+  "question": "What is the primary goal of developing skills for navigating difficult people?",
+  "options": [
+   "Winning arguments and proving you are right",
+   "Making all difficult people change their behavior",
+   "Eliminating difficult people from your life entirely",
+   "Eliminating the power difficult people have over your emotional state while maintaining your wellbeing"
+  ],
+  "correct": 3,
+  "explanation": "The goal is not to change difficult people (you usually cannot) or eliminate them (often not possible), but to eliminate the power they have over your emotional state. This is achieved through pattern recognition, boundaries, de-escalation, protection strategies, and resilience -- maintaining your wellbeing regardless of their behavior."
+ },
+ "si-065": {
+  "question": "What is \"groupthink\" and what causes it?",
+  "options": [
+   "When groups make better decisions than individuals due to collective intelligence",
+   "When cohesive groups prioritize consensus over critical thinking, suppressing dissent and ignoring warning signs",
+   "When groups take longer to make decisions than individuals",
+   "When group members think identically from the start"
+  ],
+  "correct": 1,
+  "explanation": "Groupthink (Janis, 1972) occurs when cohesive groups prioritize harmony and consensus over critical evaluation. Symptoms include self-censorship, pressure on dissenters, and the illusion of unanimity. It leads to catastrophically poor decisions because alternative viewpoints are suppressed."
+ },
+ "si-066": {
+  "question": "According to Ronald Burt's research, who holds the most influence in social networks?",
+  "options": [
+   "The person with the most total connections",
+   "The formal leader of the group",
+   "The person who bridges between disconnected groups (fills structural holes)",
+   "The oldest or most experienced member"
+  ],
+  "correct": 2,
+  "explanation": "Burt's structural holes theory shows that the most influential network positions are not the most connected but the ones that bridge between otherwise disconnected groups. These bridge positions control information flow, broker relationships, and gain access to diverse perspectives -- all of which create disproportionate influence."
+ },
+ "si-067": {
+  "question": "What did Google's Project Aristotle identify as the single most important factor in high-performing teams?",
+  "options": [
+   "Having the smartest team members",
+   "Psychological safety -- the belief that you can take risks without being punished",
+   "Clear goals and deadlines",
+   "A strong, directive team leader"
+  ],
+  "correct": 1,
+  "explanation": "Google's Project Aristotle (2015), which analyzed 180 teams, found that psychological safety -- the belief that you will not be punished for taking interpersonal risks (asking questions, admitting mistakes, proposing ideas) -- was the single most important factor in team effectiveness, more important than team composition or resources."
+ },
+ "si-068": {
+  "question": "Why do groups tend to spend most of their time discussing information everyone already knows?",
+  "options": [
+   "Because shared information is more accurate than unique information",
+   "Because groups are lazy and do not want to process new information",
+   "Because shared information feels validating and safe, while unique information challenges the existing consensus",
+   "Because meeting facilitators deliberately suppress new information"
+  ],
+  "correct": 2,
+  "explanation": "Stasser's research showed that groups gravitate toward shared information because discussing what everyone already knows feels validating and builds consensus. Unique information (held by only one member) is less likely to be mentioned, and when mentioned, less likely to be taken seriously. This systematic bias means groups often fail to leverage their full collective knowledge."
+ },
+ "si-069": {
+  "question": "According to Gerald Ferris's research, which political skill is most important because it determines whether your other skills are perceived as leadership or manipulation?",
+  "options": [
+   "Social astuteness",
+   "Interpersonal influence",
+   "Networking ability",
+   "Apparent sincerity"
+  ],
+  "correct": 3,
+  "explanation": "Apparent sincerity -- being perceived as genuine, honest, and well-intentioned -- is the most critical political skill because it frames everything else. Without perceived sincerity, social astuteness looks like manipulation, influence looks like scheming, and networking looks like social climbing."
+ },
+ "si-070": {
+  "question": "In Maister's Trust Equation, what is the effect of high self-orientation?",
+  "options": [
+   "It increases trust because people respect confidence",
+   "It has no effect on trust",
+   "It DECREASES trust because the denominator increases, reducing the overall trust score",
+   "It only affects trust in professional settings"
+  ],
+  "correct": 2,
+  "explanation": "In the Trust Equation (Trust = (Credibility + Reliability + Intimacy) / Self-Orientation), self-orientation is the denominator. As self-orientation increases (focus on yourself rather than others), the overall trust score decreases. This is why even highly credible and reliable people can be untrusted if they are perceived as self-serving."
+ },
+ "si-071": {
+  "question": "According to Microsoft's research, what is the primary challenge of hybrid meetings?",
+  "options": [
+   "Technology failures disrupt the meeting flow",
+   "Remote participants feel significantly less included and influential than in-room participants",
+   "In-room participants cannot hear remote participants",
+   "Hybrid meetings always take longer than fully virtual or fully in-person meetings"
+  ],
+  "correct": 1,
+  "explanation": "Microsoft's Work Trend Index found that remote participants in hybrid meetings feel significantly less included and influential. The in-room participants naturally form a social unit with richer communication (body language, side conversations), leaving remote participants as observers rather than full participants."
+ },
+ "si-072": {
+  "question": "What is the most important single contribution a socially intelligent person can make to any group?",
+  "options": [
+   "Always having the best ideas",
+   "Speaking the most to ensure their views are heard",
+   "Creating psychological safety so all members contribute their best thinking",
+   "Taking control and making all important decisions"
+  ],
+  "correct": 2,
+  "explanation": "Creating psychological safety -- the environment where all members feel safe to contribute ideas, ask questions, and take risks without fear of punishment -- is the most valuable group contribution. Google's Project Aristotle confirmed this is the single most important factor in team performance. It multiplies the group's collective intelligence."
+ },
+ "si-073": {
+  "question": "According to Phillippa Lally's research, approximately how long does it take for a new behavior to become automatic (unconscious competence)?",
+  "options": [
+   "21 days",
+   "30 days",
+   "66 days of consistent practice",
+   "6 months"
+  ],
+  "correct": 2,
+  "explanation": "Lally's UCL research (2009) found that it takes an average of 66 days of consistent practice for a new behavior to become automatic. This is significantly longer than the popular \"21 days\" myth and highlights the importance of sustained practice in developing social intelligence skills to the point of unconscious competence."
+ },
+ "si-074": {
+  "question": "What did Arthur Aron's \"36 Questions\" study demonstrate about deep connection?",
+  "options": [
+   "That deep connection requires years of shared experience",
+   "That structured, gradually deepening self-disclosure can create closeness comparable to lifelong friendships in just 45 minutes",
+   "That deep questions make people uncomfortable and should be avoided",
+   "That only extroverts benefit from deep conversation"
+  ],
+  "correct": 1,
+  "explanation": "Aron's study showed that structured self-disclosure (36 questions that gradually deepen) created feelings of closeness comparable to lifelong friendships in just 45 minutes. This demonstrates that depth is not about time -- it is about willingness to be vulnerable and the structure to facilitate it."
+ },
+ "si-076": {
+  "question": "According to BJ Fogg's Tiny Habits research, what are the three keys to maintaining a new practice long-term?",
+  "options": [
+   "Intensity, duration, and frequency",
+   "Making it tiny, anchoring it to an existing habit, and celebrating each practice",
+   "Having a partner, setting deadlines, and using rewards",
+   "Writing it down, telling others, and tracking metrics"
+  ],
+  "correct": 1,
+  "explanation": "Fogg's research shows that sustainable habits require three elements: making the behavior tiny (smaller than seems necessary), anchoring it to an existing habit (doing it right after something you already do), and celebrating each instance (a brief positive feeling). These three elements make the practice self-reinforcing and sustainable."
+ },
+ "si-077": {
+  "question": "According to Fowler and Christakis's research, how far does your social behavior ripple through your network?",
+  "options": [
+   "Only to direct contacts (one degree)",
+   "Up to two degrees of separation",
+   "Up to three degrees of separation (friends of friends of friends)",
+   "It does not extend beyond the individual interaction"
+  ],
+  "correct": 2,
+  "explanation": "Fowler and Christakis found that social behavior (including happiness, kindness, and cooperation) influences people up to three degrees of separation. Your positive social intelligence practices improve the experience of your friends, their friends, and their friends' friends -- affecting hundreds of people you may never meet."
+ },
+ "si-080": {
+  "question": "What is the ultimate goal of the Social Intelligence course, as expressed in the final lesson?",
+  "options": [
+   "To become the most influential person in every room",
+   "To win every social interaction and negotiation",
+   "To move through the world with awareness and care, leaving every person and room a little better than you found them",
+   "To read people so well that no one can ever deceive you"
+  ],
+  "correct": 2,
+  "explanation": "The ultimate goal of social intelligence is not personal dominance or manipulation-proof awareness, but a way of being in the world -- moving with awareness, care, and the intent to create positive ripple effects. It is about genuine human connection and making the social environment better for everyone, not just yourself."
+ }
+}

@@ -1,11 +1,14 @@
-import { useCallback, useEffect, useMemo } from 'react';
-import { Link, Navigate, useParams } from 'react-router-dom';
+import { Suspense, useCallback, useEffect, useMemo, useState } from 'react';
+import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { X } from 'lucide-react';
 import { loadPathway } from '@/data/pathway-loader';
 import { usePathway } from '@/hooks/usePathway';
 import { isReadable, locate, modulePath, moduleById, nextModuleOf, nextStop } from '@/lib/catalog';
 import { getLevelImage } from '@/lib/moduleImages';
+import { loadQuizzes, quizIfLoaded, withQuiz, type Quiz } from '@/lib/quizzes';
 import { READER_LAYOUTS } from '@/reader/layouts';
+import { cardContext } from '@/reader/lessonSource';
+import { ReelStack } from '@/reader/ReelStack';
 import { useCardStack } from '@/reader/useCardStack';
 import type { NextStop } from '@/reader/types';
 import { usePrefs } from '@/state/prefs';
@@ -28,18 +31,34 @@ function preloadImage(src: string): void {
   img.src = src;
 }
 
-/** Warms what the end card links to: the next module's lesson chunk and the next level's cover. */
-function usePrefetchNext(next: NextStop): void {
+/** Warms what the end card links to: the next module's lesson chunk and quizzes, and the next level's cover. */
+function usePrefetchNext(next: NextStop, quizzes: boolean): void {
   useEffect(() => {
     if (next.kind === 'lesson' || next.kind === 'library') return;
     return whenIdle(() => {
       const [, , moduleId, lessonId] = next.to.split('/');
       const nextModule = nextModuleOf(next);
       if (nextModule) loadPathway(nextModule).catch(() => {});
+      if (nextModule && quizzes) loadQuizzes(nextModule).catch(() => {});
       const place = locate(moduleId, lessonId);
       if (place) preloadImage(getLevelImage(place.level.id, moduleId));
     });
-  }, [next]);
+  }, [next, quizzes]);
+}
+
+/** The lesson's quiz when quiz checks are on and the lesson has one. */
+function useQuiz(moduleId: string, lessonId: string, on: boolean): Quiz | null {
+  const [, setLoads] = useState(0);
+  const quiz = on ? quizIfLoaded(moduleId, lessonId) : null;
+  useEffect(() => {
+    if (quiz !== undefined) return;
+    let live = true;
+    loadQuizzes(moduleId).then(() => live && setLoads((n) => n + 1), () => {});
+    return () => {
+      live = false;
+    };
+  }, [moduleId, quiz]);
+  return quiz ?? null;
 }
 
 function ReaderStatus({ moduleId, retry }: { moduleId: string; retry?: () => void }) {
@@ -71,13 +90,18 @@ function ReaderStatus({ moduleId, retry }: { moduleId: string; retry?: () => voi
   );
 }
 
-function Lesson({ moduleId, level, lesson, isLastInLevel }: { moduleId: string; level: PathwayLevel; lesson: PathwayLesson; isLastInLevel: boolean }) {
+function Lesson({ moduleId, level, lesson, index }: { moduleId: string; level: PathwayLevel; lesson: PathwayLesson; index: number }) {
   const reader = usePrefs((s) => s.reader);
   const completeLesson = useProgress((s) => s.completeLesson);
   const setLastRead = useProgress((s) => s.setLastRead);
-  const Layout = READER_LAYOUTS[reader.mode];
+  const [params] = useSearchParams();
+  const start = Math.max(0, Number(params.get('card')) || 0);
+  // A feed post opens its lesson at that card, read as reels; the feed itself starts from a plain lesson link.
+  const Layout = reader.mode === 'feed' && params.has('card') ? ReelStack : READER_LAYOUTS[reader.mode];
 
-  const cards = useCardStack(lesson, { moduleId, image: getLevelImage(level.id, moduleId), isLastLessonInLevel: isLastInLevel });
+  const quiz = useQuiz(moduleId, lesson.id, reader.quizzes);
+  const plain = useCardStack(lesson, cardContext(moduleId, level, index));
+  const cards = useMemo(() => withQuiz(plain, quiz), [plain, quiz]);
 
   // Read once per lesson: finishing this lesson must not move the target the end card already shows.
   const next = useMemo(() => {
@@ -85,7 +109,7 @@ function Lesson({ moduleId, level, lesson, isLastInLevel }: { moduleId: string; 
     if (!place) return { kind: 'library', to: modulePath(moduleId), label: 'Lesson finished', title: 'Back to the module' } satisfies NextStop;
     return nextStop(moduleId, place, { endless: reader.endless, completed: new Set(useProgress.getState().completed) });
   }, [moduleId, lesson.id, reader.endless]);
-  usePrefetchNext(next);
+  usePrefetchNext(next, reader.quizzes);
 
   useEffect(() => {
     setLastRead(moduleId, lesson.id);
@@ -101,13 +125,23 @@ function Lesson({ moduleId, level, lesson, isLastInLevel }: { moduleId: string; 
 
   const onComplete = useCallback(() => completeLesson(lesson.id, lesson.xpReward), [completeLesson, lesson.id, lesson.xpReward]);
 
-  return <Layout key={lesson.id} lesson={lesson} cards={cards} onComplete={onComplete} next={next} />;
+  return (
+    <div className="h-full" style={{ '--reader-scale': reader.fontScale } as React.CSSProperties}>
+      <Suspense fallback={null}>
+        <Layout key={lesson.id} moduleId={moduleId} lesson={lesson} cards={cards} onComplete={onComplete} next={next} start={Math.min(start, cards.length)} />
+      </Suspense>
+    </div>
+  );
 }
 
 export function Reader() {
   const { moduleId = '', lessonId = '' } = useParams();
   const module = moduleById.get(moduleId);
   const pathway = usePathway(isReadable(moduleId) ? moduleId : undefined);
+  const quizzes = usePrefs((s) => s.reader.quizzes);
+  useEffect(() => {
+    if (quizzes && isReadable(moduleId)) loadQuizzes(moduleId).catch(() => {});
+  }, [moduleId, quizzes]);
 
   if (!module || !isReadable(moduleId)) return <NotFound />;
 
@@ -118,7 +152,7 @@ export function Reader() {
     const level = pathway.levels.find((l) => l.lessons.some((x) => x.id === lessonId));
     const index = level?.lessons.findIndex((x) => x.id === lessonId) ?? -1;
     if (!level || index === -1) return <Navigate to={modulePath(moduleId)} replace />;
-    body = <Lesson moduleId={moduleId} level={level} lesson={level.lessons[index]} isLastInLevel={index === level.lessons.length - 1} />;
+    body = <Lesson moduleId={moduleId} level={level} lesson={level.lessons[index]} index={index} />;
   }
 
   return (

@@ -1,6 +1,7 @@
 import { Bookmark } from 'lucide-react';
 import { useProgress } from '@/state/progress';
 import { Markdown, parseInline } from './Markdown';
+import { QuizCard } from './QuizCard';
 import { VizCardRenderer } from './Viz';
 import type { Card } from './types';
 
@@ -59,10 +60,12 @@ function Cover({ card, meta }: { card: Card; meta: string }) {
   );
 }
 
-function Quote({ card }: { card: Card }) {
+const standalone = (flow: boolean) => (flow ? 'py-6' : 'flex min-h-full flex-col justify-center py-10');
+
+function Quote({ card, flow }: { card: Card; flow: boolean }) {
   const quote = card.quote!;
   return (
-    <figure className="flex min-h-full flex-col justify-center py-10">
+    <figure className={standalone(flow)}>
       <Heading card={card} />
       <span aria-hidden className="font-serif text-6xl leading-none text-[var(--color-accent)]">&ldquo;</span>
       <blockquote className="-mt-3 font-serif text-[calc(1.5rem*var(--reader-scale))] italic leading-[1.35] text-text-primary md:text-[calc(1.875rem*var(--reader-scale))]">
@@ -106,9 +109,9 @@ function Table({ card }: { card: Card }) {
   );
 }
 
-function Statement({ card, label, rule }: { card: Card; label: string; rule: string }) {
+function Statement({ card, label, rule, flow }: { card: Card; label: string; rule: string; flow: boolean }) {
   return (
-    <div className="flex min-h-full flex-col justify-center py-10">
+    <div className={standalone(flow)}>
       <div className={`mb-6 h-px w-12 ${rule}`} />
       <p className="mb-3 text-sm text-[var(--color-text-muted)]">{label}</p>
       <p className="font-serif text-[calc(1.5rem*var(--reader-scale))] leading-[1.35] text-text-primary md:text-[calc(1.75rem*var(--reader-scale))]">{card.content}</p>
@@ -116,15 +119,19 @@ function Statement({ card, label, rule }: { card: Card; label: string; rule: str
   );
 }
 
-/** One card of a lesson. `meta` is the line above the title on the opening card. */
-export function Slide({ card, meta }: { card: Card; meta: string }) {
+/**
+ * One card of a lesson. `meta` is the line above the title on the opening card.
+ * `flow` drops the full-screen centring, for layouts that run cards one after another down a page.
+ */
+export function Slide({ card, meta, flow = false }: { card: Card; meta: string; flow?: boolean }) {
   const content = (() => {
     switch (card.type) {
       case 'overview': return <Cover card={card} meta={meta} />;
-      case 'quote': return <Quote card={card} />;
+      case 'quote': return <Quote card={card} flow={flow} />;
       case 'table': return <Table card={card} />;
-      case 'takeaway': return <Statement card={card} label="Remember this" rule="bg-[var(--color-sage)]" />;
-      case 'action': return <Statement card={card} label="Your move" rule="bg-[var(--color-accent)]" />;
+      case 'takeaway': return <Statement card={card} label="Remember this" rule="bg-[var(--color-sage)]" flow={flow} />;
+      case 'action': return <Statement card={card} label="Your move" rule="bg-[var(--color-accent)]" flow={flow} />;
+      case 'quiz': return card.quiz ? <QuizCard quiz={card.quiz} /> : null;
       case 'visualization': return <div className="h-full min-h-[60vh]">{card.vizId && <VizCardRenderer vizId={card.vizId} />}</div>;
       case 'content':
         return (
@@ -139,11 +146,13 @@ export function Slide({ card, meta }: { card: Card; meta: string }) {
   })();
 
   return (
-    <div className="relative flex flex-1 flex-col px-6 pb-8 pt-2 md:px-0">
-      <div className={`flex justify-end ${card.type === 'overview' && card.image ? 'absolute right-2 top-2 z-10 md:right-2 md:top-8' : '-mr-3 md:-mr-12'}`}>
-        <SaveButton card={card} />
-      </div>
-      <div className={`flex flex-1 flex-col ${card.type === 'overview' ? '' : 'justify-center pb-[8vh]'}`}>{content}</div>
+    <div className={`relative flex flex-col px-6 md:px-0 ${flow ? 'py-2 [&_header]:pr-7 md:[&_header]:pr-0' : 'flex-1 pb-8 pt-2'}`}>
+      {card.type !== 'quiz' && (
+        <div className={`flex justify-end ${card.type === 'overview' && card.image ? 'absolute right-2 top-2 z-10 md:right-2 md:top-8' : flow ? 'absolute right-0 top-1 z-10 md:-right-14' : '-mr-3 md:-mr-12'}`}>
+          <SaveButton card={card} />
+        </div>
+      )}
+      <div className={`flex flex-col ${flow ? '' : 'flex-1'} ${card.type === 'overview' || flow ? '' : 'justify-center pb-[8vh]'}`}>{content}</div>
     </div>
   );
 }

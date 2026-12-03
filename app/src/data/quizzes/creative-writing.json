@@ -1,0 +1,728 @@
+{
+ "cw-002": {
+  "question": "What is the primary advantage of third person limited POV over first person?",
+  "options": [
+   "It allows character intimacy while giving more prose flexibility and the option to shift between multiple characters",
+   "It provides complete knowledge of all characters' thoughts simultaneously",
+   "It creates more distance between reader and character",
+   "It works better for experimental postmodern fiction"
+  ],
+  "correct": 0,
+  "explanation": "Third person limited offers the intimacy of first person while allowing more elegant prose than the character might use and the flexibility to shift POV between chapters."
+ },
+ "cw-004": {
+  "question": "What does 'enter late, leave early' mean in scene construction?",
+  "options": [
+   "Start the scene as close to the conflict as possible and end as soon as the key moment resolves",
+   "Make all scenes as short as possible for better pacing",
+   "Arrive late to parties and leave before they end",
+   "Begin scenes with backstory and end with foreshadowing"
+  ],
+  "correct": 0,
+  "explanation": "This principle means cutting unnecessary setup and aftermath, starting scenes when tension begins and ending when the dramatic question is answered."
+ },
+ "cw-005": {
+  "question": "What is Chekhov's Gun principle in plotting?",
+  "options": [
+   "If you introduce an element early, it must pay off later; don't include details that don't matter",
+   "Every story needs a literal gun or weapon",
+   "The protagonist should always be armed for the final confrontation",
+   "Writers should eliminate all unnecessary descriptions"
+  ],
+  "correct": 0,
+  "explanation": "Chekhov's Gun means every element you introduce should have narrative purpose—if you show a gun in Act One, it must be used by Act Three."
+ },
+ "cw-006": {
+  "question": "What is the 'iceberg principle' of worldbuilding?",
+  "options": [
+   "You should know 90% more about your world than you show, giving the visible 10% weight and depth",
+   "Fantasy worlds should always be cold and icy like icebergs",
+   "You should show all the worldbuilding details to prove you did research",
+   "Only the top-level facts matter, everything else can be improvised"
+  ],
+  "correct": 0,
+  "explanation": "Like an iceberg with most of its mass underwater, effective worldbuilding requires knowing far more than you show, giving the visible details weight and authenticity."
+ },
+ "cw-007": {
+  "question": "According to Mark Twain, what is the difference between the right word and the almost right word?",
+  "options": [
+   "The difference between lightning and a lightning bug",
+   "The difference between day and night",
+   "The difference between a sentence and a paragraph",
+   "The difference between poetry and prose"
+  ],
+  "correct": 0,
+  "explanation": "Twain's famous quote emphasizes that precise word choice matters immensely—similar words are not interchangeable; the exact right word is transformative."
+ },
+ "cw-008": {
+  "question": "Why did Stephen King say you must 'kill your darlings' in revision?",
+  "options": [
+   "You must cut beloved but unnecessary passages that don't serve the story, even when it hurts",
+   "You should eliminate all the characters readers love for shock value",
+   "Writers should avoid emotional attachment to their work entirely",
+   "The most beautiful prose is always the first thing that should be deleted"
+  ],
+  "correct": 0,
+  "explanation": "King's famous advice means cutting passages you're personally attached to if they don't serve the story—loving a sentence isn't enough reason to keep it."
+ },
+ "cw-010": {
+  "question": "In Breaking Bad, Walter White's wound is being forced out of Gray Matter. How does this wound manifest as a \"false belief\" that drives the story?",
+  "options": [
+   "He believes only power and empire-building can restore his stolen genius identity",
+   "He believes his family doesn't love him enough",
+   "He believes chemistry is the most important science",
+   "He believes cancer is a punishment for his past mistakes"
+  ],
+  "correct": 0,
+  "explanation": "Walter's wound (being cheated out of Gray Matter) creates the false belief that the world owes him and only building his own empire can make him whole -- driving the entire series' tragic arc."
+ },
+ "cw-011": {
+  "question": "You're writing a thriller where the protagonist discovers her best friend is the killer. She must decide what to do. Which approach best demonstrates character agency?",
+  "options": [
+   "She calls the police immediately and the friend is arrested",
+   "She confronts her friend alone, knowing the risks, because their shared history makes her believe she can reach the person underneath",
+   "She faints from shock and wakes up in the hospital",
+   "Another character discovers the truth and handles the situation"
+  ],
+  "correct": 1,
+  "explanation": "Option B demonstrates agency because the character makes an active, risky choice driven by her specific psychology and relationship history. It costs her safety and reveals character through a decision under pressure."
+ },
+ "cw-013": {
+  "question": "You're creating an antagonist for a story about a journalist exposing corruption. Which approach creates the most compelling opposition?",
+  "options": [
+   "A shadowy figure who wants to destroy journalism for no clear reason",
+   "A corrupt mayor who genuinely believes suppressing the story protects the city from panic and economic collapse",
+   "A generic crime boss who threatens the journalist's family",
+   "A hacker who deletes the journalist's files as a prank"
+  ],
+  "correct": 1,
+  "explanation": "The corrupt mayor creates the strongest opposition because he has a coherent philosophy (protecting the city), a legitimate concern (panic and economic damage), and opposes the protagonist's worldview (truth vs. stability) rather than just their goal."
+ },
+ "cw-015": {
+  "question": "You've designed a character whose wound is childhood poverty and whose false belief is \"money equals safety.\" Which transformation scene best completes the arc?",
+  "options": [
+   "The character wins the lottery and realizes money doesn't buy happiness",
+   "The character loses their fortune in a market crash and must choose between rebuilding their wealth or staying present for their sick child",
+   "A wise mentor explains that money isn't everything",
+   "The character reads a self-help book about gratitude and changes their perspective"
+  ],
+  "correct": 1,
+  "explanation": "Option B forces the character into a dilemma where their false belief (money = safety) directly conflicts with their deeper need (connection with their child). The transformation is earned through a costly choice, not given through luck or lecture."
+ },
+ "cw-016": {
+  "question": "You're writing a character-driven scene between a mother and adult daughter at a kitchen table. The daughter has just announced she's moving abroad. Which approach best creates character-driven conflict?",
+  "options": [
+   "The mother receives a phone call with bad news, shifting the conversation",
+   "A neighbor interrupts, providing comic relief",
+   "The mother begins aggressively cleaning dishes while saying \"That sounds wonderful, sweetheart\" -- her actions contradicting her words, revealing her wound of abandonment",
+   "The daughter explains her reasons in a long monologue about career advancement"
+  ],
+  "correct": 2,
+  "explanation": "Option C uses physical action to externalize emotion, creates subtext (words vs. actions), and connects to the mother's specific wound. The conflict is driven entirely by character psychology, not external events."
+ },
+ "cw-018": {
+  "question": "You're writing a scene set in an old library. Which sensory approach creates the most immersive atmosphere?",
+  "options": [
+   "Describing every bookshelf, painting, and piece of furniture in visual detail",
+   "Foregrounding the smell of aged paper and leather, the whisper of turning pages, the cool smooth wood of the reading table under fingertips",
+   "Telling the reader \"the library felt old and atmospheric\"",
+   "Using elaborate metaphors comparing the library to a cathedral of knowledge"
+  ],
+  "correct": 1,
+  "explanation": "Option B engages smell, sound, and touch -- three often-neglected senses -- with specific, concrete details. This multi-sensory approach creates immersion far more effectively than visual cataloging or abstract telling."
+ },
+ "cw-019": {
+  "question": "You're writing a scene where a character returns to their childhood home after twenty years. You want to create an atmosphere of melancholy nostalgia. Which opening is most effective?",
+  "options": [
+   "\"The house was sad and nostalgic, full of old memories that made her melancholy.\"",
+   "\"Dust motes drifted through a blade of afternoon light that fell across the hallway carpet -- the same carpet, she realized, though the red had faded to the color of dried roses.\"",
+   "\"She walked up to the front door and noticed the house had changed a lot since she last visited.\"",
+   "\"The architecture of the house was a typical 1970s colonial design with three bedrooms and a detached garage.\""
+  ],
+  "correct": 1,
+  "explanation": "Option B creates atmosphere through specific sensory details (dust motes, light, faded carpet) that imply the passage of time without stating the emotion directly. The faded color detail is both concrete and metaphorical -- time has drained the vibrancy, just as it has from the character's memories."
+ },
+ "cw-021": {
+  "question": "A character has just been fired from their dream job. Which weather treatment creates the most sophisticated atmosphere?",
+  "options": [
+   "A thunderstorm mirrors their inner turmoil as they walk to their car",
+   "It's a flawlessly beautiful spring day, birdsong everywhere, and the character notices every perfect detail with numb disbelief",
+   "Heavy fog symbolizes their confusion about the future",
+   "It starts raining the moment they step outside, as if the sky is crying for them"
+  ],
+  "correct": 1,
+  "explanation": "Option B uses counterpoint -- the perfect weather against the devastating news -- creating a more complex emotional effect than simple mirroring. The character's hyper-awareness of beauty they can't enjoy deepens the sense of loss."
+ },
+ "cw-023": {
+  "question": "You need to describe an apartment that a character has lived in for thirty years. Which approach creates the most authentic \"long-time resident\" perspective?",
+  "options": [
+   "Describe every piece of furniture, every wall color, every decoration in thorough visual detail",
+   "Focus on what's changed or unusual today -- the new crack in the ceiling, the neighbor's unfamiliar music -- while the familiar details pass without notice",
+   "Have the character think about how they first decorated the apartment decades ago",
+   "Compare the apartment to apartments in home design magazines"
+  ],
+  "correct": 1,
+  "explanation": "Long-time residents don't see their own spaces anymore -- they notice only what's changed or out of place. This selective attention is the hallmark of genuine familiarity, creating a more authentic POV than exhaustive description."
+ },
+ "cw-024": {
+  "question": "You're writing a scene set in an abandoned school at dusk, aiming for an atmosphere of dread. Which opening line is most effective?",
+  "options": [
+   "\"The abandoned school was very scary and creepy.\"",
+   "\"The school had been closed for fifteen years following a budget crisis in the district.\"",
+   "\"The hallway lockers stood open like mouths mid-sentence, and something in the gymnasium was making a sound that was almost, but not quite, a bouncing ball.\"",
+   "\"She walked into the school, which was dark and had broken windows.\""
+  ],
+  "correct": 2,
+  "explanation": "Option C creates dread through specific, unsettling imagery (lockers as open mouths) and ambiguous sensory detail (a sound that's \"almost\" a bouncing ball). The personification and the \"not quite\" create unease without stating it, letting the atmosphere do the work."
+ },
+ "cw-026": {
+  "question": "You're writing a novel about a woman reflecting on a failed marriage while attending her daughter's wedding. Which nonlinear structure best serves this story?",
+  "options": [
+   "Reverse chronology, starting with the divorce and ending with the couple's first meeting",
+   "Parallel timelines alternating between the wedding day (present) and key moments in the marriage (past), with present events triggering specific memories",
+   "A completely random arrangement of scenes from different time periods",
+   "Flash-forwards showing the daughter's future marriage problems"
+  ],
+  "correct": 1,
+  "explanation": "Parallel timelines with emotionally triggered memories best serves this story because it mirrors how the character actually experiences the day -- present moments evoking past associations. The wedding creates natural emotional triggers for specific marriage memories."
+ },
+ "cw-027": {
+  "question": "You're writing a novel with three POV characters: a detective, a suspect, and a victim's family member. The detective's chapters feel flat compared to the others. What's the most likely problem?",
+  "options": [
+   "The detective needs more backstory revealed through flashbacks",
+   "The detective's voice sounds too similar to the other POV characters, and their chapters reveal information the reader already knows from other perspectives",
+   "The detective chapters need more action scenes",
+   "You should cut the detective POV entirely"
+  ],
+  "correct": 1,
+  "explanation": "Flat POV chapters usually result from insufficient voice distinction and redundant information. Each POV must sound different AND reveal something new. If the detective's chapters just confirm what we've learned elsewhere, they feel unnecessary."
+ },
+ "cw-029": {
+  "question": "You're planning a twist where the protagonist's trusted mentor turns out to be the antagonist. Which approach makes this twist feel earned rather than cheap?",
+  "options": [
+   "Reveal the betrayal with no prior hints, maximizing shock value",
+   "Have another character simply tell the protagonist about the betrayal",
+   "Plant subtle moments throughout the story where the mentor steers the protagonist toward decisions that secretly benefit the mentor, so on re-read the clues are visible",
+   "Have the mentor suddenly act out of character in the reveal scene"
+  ],
+  "correct": 2,
+  "explanation": "Option C creates an earned twist because the clues are present throughout but interpreted differently before the reveal. On re-read, those moments where the mentor \"helpfully\" guided the protagonist now look like manipulation -- the gasp and the nod."
+ },
+ "cw-031": {
+  "question": "You've mapped a thriller plot where the midpoint reveal is that the detective's partner is secretly working for the antagonist. But beta readers say the midpoint feels flat. What's the most likely structural problem?",
+  "options": [
+   "The reveal needs more dramatic music described in the prose",
+   "The betrayal isn't sufficiently planted earlier -- there aren't enough subtle clues in Acts 1-2 that the partner has divided loyalties, so the reveal feels arbitrary rather than inevitable",
+   "The midpoint should happen earlier in the story",
+   "The partner character needs to be more likeable before the reveal"
+  ],
+  "correct": 1,
+  "explanation": "A flat midpoint reveal usually means insufficient planting. The betrayal needs subtle seeds throughout Acts 1-2 (unexplained absences, questionable decisions, small inconsistencies) so the reveal creates both surprise AND recognition."
+ },
+ "cw-032": {
+  "question": "You're designing a novel with three POV characters whose stories converge at the climax. Beta readers say the convergence feels forced. What's the most likely structural problem?",
+  "options": [
+   "The three POV characters need to meet earlier in the story",
+   "The convergence is only geographical (they end up in the same place) rather than thematic -- their separate journeys don't illuminate the same central question from different angles",
+   "You need a fourth POV character to bridge the gaps",
+   "The convergence scene needs to be longer and more dramatic"
+  ],
+  "correct": 1,
+  "explanation": "Convergence feels forced when it's merely physical (characters in the same room) rather than thematic (separate journeys illuminating the same truth). When each POV explores the central theme from a different angle, convergence feels inevitable rather than coincidental."
+ },
+ "cw-034": {
+  "question": "You're writing an action scene where a character is being chased through a building. Which sentence strategy best creates urgency?",
+  "options": [
+   "Long, complex sentences with multiple subordinate clauses describing each room in detail",
+   "A mix dominated by short, punchy sentences with occasional fragments, varied by one or two longer sentences that build and break",
+   "All sentences exactly the same length for consistency",
+   "Compound-complex sentences that explore the character's childhood memories while running"
+  ],
+  "correct": 1,
+  "explanation": "Short sentences and fragments create urgency by mimicking the rapid, fragmented perception of someone in danger. The occasional longer sentence prevents monotony and can build to a crashing climax. Uniform length -- whether all short or all long -- flattens the rhythm."
+ },
+ "cw-035": {
+  "question": "You're writing a novel about grief. You've established water as your central image system. Which use of the water motif is most effective for the climax?",
+  "options": [
+   "The character says \"I feel like I'm drowning in sadness\"",
+   "It rains during the funeral scene",
+   "The character, who has avoided the ocean since the death, finally walks into the waves -- not to drown, but to feel the cold, the salt, the pull of the tide, and to let it carry some weight she's been holding",
+   "The character drinks a glass of water"
+  ],
+  "correct": 2,
+  "explanation": "Option C pays off the water image system through a physical, character-driven action that embodies the theme without stating it. The ocean is both literal and metaphorical, and the character's choice to enter it represents a new relationship with grief -- engagement rather than avoidance."
+ },
+ "cw-037": {
+  "question": "You've written a passage that builds romantically for a full page, then the character discovers their partner has been lying. Which rhythmic technique best delivers the emotional impact of the revelation?",
+  "options": [
+   "Continue the same flowing rhythm to maintain consistency",
+   "Add more flowing, romantic language to soften the blow",
+   "A sudden short sentence or fragment that shatters the established rhythm -- the rhythmic break mirrors the emotional break",
+   "Switch to a new scene entirely to show the passage of time"
+  ],
+  "correct": 2,
+  "explanation": "Rhythmic contrast is one of prose's most powerful tools. After sustained flowing cadence, a sudden short sentence creates a shock that the reader feels physically -- the break in rhythm mirrors the character's emotional break."
+ },
+ "cw-039": {
+  "question": "A writer completes the imitation exercise and finds that the Woolf-style version felt most natural, but the Hemingway-style version created the strongest emotional impact. What does this suggest for developing their voice?",
+  "options": [
+   "They should abandon their natural style and write like Hemingway exclusively",
+   "They should ignore Hemingway's techniques since they don't come naturally",
+   "They might develop a powerful personal style by incorporating Hemingway's restraint and compression into their naturally flowing, associative prose",
+   "They need to choose one style and commit to it permanently"
+  ],
+  "correct": 2,
+  "explanation": "Voice develops by combining what comes naturally (Woolf's flow) with techniques that create desired effects (Hemingway's compression). The most distinctive voices often blend seemingly contradictory influences -- flowing prose with moments of sharp restraint."
+ },
+ "cw-040": {
+  "question": "You've written a novel that's predominantly lyrical in style. Your editor notes that the climactic confrontation scene feels sluggish and overwritten. What's the most effective revision strategy?",
+  "options": [
+   "Add more lyrical imagery to make the scene even more immersive",
+   "Cut the scene entirely and summarize the confrontation",
+   "Shift to a more restrained or raw style for the confrontation -- shorter sentences, less imagery, more dialogue and action -- creating rhythmic contrast that amplifies the scene's intensity",
+   "Keep the style exactly the same for consistency"
+  ],
+  "correct": 2,
+  "explanation": "A climactic scene in a lyrical novel often benefits from a style shift -- the sudden restraint or rawness creates rhythmic contrast that amplifies emotional intensity. The reader feels the change in prose rhythm as a physical jolt, mirroring the scene's dramatic impact."
+ },
+ "cw-041": {
+  "question": "What did T.S. Eliot call an external object or situation that serves as the formula for a particular emotion?",
+  "options": [
+   "Pathetic fallacy",
+   "Objective correlative",
+   "Emotional proxy",
+   "Symbolic resonance"
+  ],
+  "correct": 1,
+  "explanation": "T.S. Eliot coined the term \"objective correlative\" to describe external objects, situations, or chains of events that serve as the formula for a particular emotion, allowing writers to evoke feelings without naming them directly."
+ },
+ "cw-042": {
+  "question": "What is the key difference between a theme and a thesis in fiction?",
+  "options": [
+   "A theme is longer than a thesis",
+   "A thesis is a question while a theme is an answer",
+   "A theme explores a question through narrative while a thesis argues a fixed position",
+   "A theme only applies to literary fiction while a thesis applies to genre fiction"
+  ],
+  "correct": 2,
+  "explanation": "A theme explores a question through narrative, allowing multiple interpretations and honest complexity, while a thesis argues a fixed position, which risks turning fiction into propaganda where characters become mouthpieces for the author's views."
+ },
+ "cw-043": {
+  "question": "Which Hemingway story is famous for its use of subtext, where the central topic is never directly named?",
+  "options": [
+   "The Old Man and the Sea",
+   "A Clean, Well-Lighted Place",
+   "Hills Like White Elephants",
+   "The Snows of Kilimanjaro"
+  ],
+  "correct": 2,
+  "explanation": "In \"Hills Like White Elephants,\" Hemingway never uses the word \"abortion,\" yet the entire story revolves around a couple's conversation about whether to have the procedure. It's one of literature's most celebrated examples of subtext."
+ },
+ "cw-044": {
+  "question": "Why are emotional \"valleys\" (quiet, reflective moments) essential in fiction?",
+  "options": [
+   "They pad the word count to meet publisher requirements",
+   "They signal to the reader that the story is literary rather than commercial",
+   "They provide contrast that makes emotional peaks more powerful and allow readers to process events",
+   "They are only necessary in literary fiction, not genre fiction"
+  ],
+  "correct": 2,
+  "explanation": "Emotional valleys serve critical functions: they let readers catch their breath, create contrast that amplifies the next dramatic peak, allow space for character development, and provide verisimilitude. Without valleys, sustained high intensity becomes numbing rather than exciting."
+ },
+ "cw-045": {
+  "question": "How do symbols accumulate meaning in fiction?",
+  "options": [
+   "By being explained to the reader through a narrator's commentary",
+   "Through repetition in different contexts, with each appearance adding new associations",
+   "By being introduced with a clear definition of what they represent",
+   "Through footnotes or epigraphs that establish symbolic meaning"
+  ],
+  "correct": 1,
+  "explanation": "Symbols gain meaning through repetition and context -- each appearance in a different situation adds new shades of significance, so that by the final appearance, the symbol has absorbed layers of accumulated meaning without ever being explicitly explained."
+ },
+ "cw-046": {
+  "question": "According to the lesson, why is delayed emotional reaction an effective technique for writing grief?",
+  "options": [
+   "It makes the character seem stronger and more admirable",
+   "It builds pressure behind the dam so that when emotion breaks through a small trigger, the impact is devastating",
+   "It is more realistic because people never cry immediately",
+   "It allows the author to avoid writing emotional scenes entirely"
+  ],
+  "correct": 1,
+  "explanation": "Delaying the emotional reaction creates a buildup of pressure that the reader feels accumulating. When grief finally breaks through -- often triggered by something small and unexpected rather than the loss itself -- the release is far more devastating than an immediate reaction would have been."
+ },
+ "cw-047": {
+  "question": "What is a \"thematic echo\" in fiction?",
+  "options": [
+   "When a character repeats another character's dialogue word for word",
+   "When the narrator directly references an earlier theme",
+   "Scenes that mirror or parallel each other across the narrative, inviting the reader to compare and find meaning in the transformation",
+   "When a theme from one novel appears in the author's next novel"
+  ],
+  "correct": 2,
+  "explanation": "Thematic echoes are scenes that parallel each other across the narrative -- they may be inverted, escalated, transferred to different characters, or made ironic by new context. They invite the reader to compare the two moments and discover meaning in how things have changed."
+ },
+ "cw-048": {
+  "question": "What is the best test of whether a scene successfully integrates emotion and theme through subtext?",
+  "options": [
+   "The writer can explain the scene's meaning in a single sentence",
+   "Multiple readers can identify different valid thematic interpretations without being told what to look for",
+   "The scene makes every reader cry",
+   "A literary critic has analyzed and approved the scene's symbolism"
+  ],
+  "correct": 1,
+  "explanation": "When a scene successfully integrates emotion and theme through subtext, thoughtful readers can identify the emotional state and thematic concerns without being told -- and may arrive at slightly different but equally valid interpretations. This multiplicity of meaning is the sign of truly layered writing."
+ },
+ "cw-049": {
+  "question": "What are the three layers of genre fiction described in the lesson?",
+  "options": [
+   "Plot, character, and setting",
+   "Conventions, tropes, and your unique angle",
+   "Beginning, middle, and end",
+   "World-building, dialogue, and pacing"
+  ],
+  "correct": 1,
+  "explanation": "The three layers are: conventions (the non-negotiable reader expectations), tropes (common narrative patterns within the genre that serve as shorthand), and your unique angle (what makes your story different -- your voice, themes, and particular obsessions)."
+ },
+ "cw-050": {
+  "question": "What is the fundamental difference between a mystery and a thriller?",
+  "options": [
+   "Mysteries are literary while thrillers are commercial",
+   "Mysteries are driven by curiosity about what happened while thrillers are driven by anxiety about what might happen",
+   "Mysteries have detectives while thrillers have spies",
+   "Mysteries are longer than thrillers"
+  ],
+  "correct": 1,
+  "explanation": "The fundamental engines are different: mysteries are driven by curiosity (the reader wants to know what happened), while thrillers are driven by anxiety (the reader knows what might happen and fears for the characters). This distinction shapes every aspect of structure, pacing, and information control."
+ },
+ "cw-051": {
+  "question": "What is the \"iceberg principle\" of science fiction world-building?",
+  "options": [
+   "Only write about cold, harsh environments",
+   "Build ten times more world than you show, using deep knowledge to drop in telling details without info dumps",
+   "Reveal your world gradually from the surface down to the depths",
+   "Start with a massive world and then cut it down in editing"
+  ],
+  "correct": 1,
+  "explanation": "The iceberg principle means building far more world than you ever show the reader. Having deep knowledge of your world's systems allows you to include telling details organically -- through casual reference, environmental storytelling, and conflict-driven revelation -- without stopping the story for exposition dumps."
+ },
+ "cw-052": {
+  "question": "According to Sanderson's Second Law of Magic, what is more interesting than a magic system's powers?",
+  "options": [
+   "Its history and origin story",
+   "Its visual spectacle and dramatic effects",
+   "Its limitations and what it cannot do",
+   "Its connection to the natural world"
+  ],
+  "correct": 2,
+  "explanation": "Sanderson's Second Law states that limitations are more interesting than powers. What magic cannot do creates conflict, which creates story. A wizard who can do anything is boring because there are no stakes; a wizard whose magic has clear costs and constraints faces genuine dilemmas that drive compelling narrative."
+ },
+ "cw-053": {
+  "question": "According to Stephen King, which register of horror is the \"finest emotion\"?",
+  "options": [
+   "Revulsion -- the physical disgust response",
+   "Horror -- the moment of confrontation with the threat",
+   "Terror -- the anticipation before the door opens",
+   "Shock -- the sudden unexpected scare"
+  ],
+  "correct": 2,
+  "explanation": "King identified terror -- the moment before the door opens, when the reader's imagination is doing all the work -- as the finest emotion. The reader's imagination will always conjure something more frightening than anything explicitly described on the page."
+ },
+ "cw-054": {
+  "question": "What makes the \"Dark Moment\" in a romance effective?",
+  "options": [
+   "It should involve a dramatic external event like an accident or emergency",
+   "It must be rooted in genuine character psychology so the threat to the relationship feels real, not just a misunderstanding",
+   "It should last as long as possible to build maximum suspense",
+   "One character must be clearly at fault to create clear dramatic stakes"
+  ],
+  "correct": 1,
+  "explanation": "The Dark Moment works when the threat to the relationship is rooted in genuine character psychology -- real fears, real conflicts, real incompatibilities -- rather than a misunderstanding that could be resolved with a simple conversation. The reader should genuinely worry, even knowing the genre promises a happy ending."
+ },
+ "cw-055": {
+  "question": "In the dominant-subordinate model of genre blending, what role does the dominant genre play?",
+  "options": [
+   "It provides the action scenes while the subordinate genre provides the quiet scenes",
+   "It determines the word count and chapter length",
+   "It provides the primary structure and reader contract that must be fulfilled",
+   "It is always the literary fiction element"
+  ],
+  "correct": 2,
+  "explanation": "The dominant genre provides the primary structure and reader contract -- the fundamental promise that must be fulfilled. The subordinate genre adds texture, tools, and unexpected elements that enrich the story. Knowing which genre is dominant helps the writer understand which expectations they must meet."
+ },
+ "cw-056": {
+  "question": "According to the lesson, what does \"writing to market\" actually mean?",
+  "options": [
+   "Copying the most successful current books in your genre",
+   "Abandoning your artistic vision to write commercially",
+   "Understanding genre conventions and reader expectations to communicate your unique story effectively",
+   "Writing only what publishers tell you they want to buy"
+  ],
+  "correct": 2,
+  "explanation": "Writing to market means understanding your audience and speaking their language -- knowing genre conventions, recognizing what tropes are resonating and why, and presenting your unique story in packaging that clearly signals its genre while delivering the emotional experience readers expect."
+ },
+ "cw-057": {
+  "question": "What did Edgar Allan Poe argue a short story should create?",
+  "options": [
+   "A complete world with detailed history",
+   "A single effect to which every element contributes",
+   "As many plot twists as possible in limited space",
+   "A character arc comparable to a novel's"
+  ],
+  "correct": 1,
+  "explanation": "Poe argued that the short story should create a \"single effect\" -- every element (word, image, detail) should contribute to one unified impression. This principle of concentration is what gives short fiction its unique power and intensity."
+ },
+ "cw-058": {
+  "question": "What does \"in medias res\" mean as an opening strategy?",
+  "options": [
+   "Opening with a description of the setting",
+   "Dropping the reader into the middle of an ongoing action or conversation",
+   "Starting at the chronological beginning of the story",
+   "Beginning with the narrator introducing themselves"
+  ],
+  "correct": 1,
+  "explanation": "In medias res (Latin for \"in the middle of things\") drops the reader into an ongoing action, conversation, or situation. Context fills in as the story progresses, creating immediate momentum because the reader must catch up with events already in motion."
+ },
+ "cw-059": {
+  "question": "What does the \"double-duty principle\" mean in short fiction?",
+  "options": [
+   "Every story should work as both literary and genre fiction",
+   "Every element should serve at least two purposes simultaneously (e.g., revealing character AND advancing plot)",
+   "Writers should revise each story at least twice",
+   "Every character should appear in at least two scenes"
+  ],
+  "correct": 1,
+  "explanation": "The double-duty principle means every element in a short story should serve at least two purposes simultaneously -- a line of dialogue reveals character AND advances plot, a setting detail creates atmosphere AND foreshadows, an action establishes physical reality AND conveys emotion. This compression is essential in a form where every word must earn its place."
+ },
+ "cw-060": {
+  "question": "What is the difference between a plot twist and a Joycean epiphany?",
+  "options": [
+   "A plot twist is longer while an epiphany is a single moment",
+   "A plot twist changes external events while an epiphany is a moment of inner seeing or recognition about truth that was already present",
+   "A plot twist is for genre fiction while an epiphany is for literary fiction",
+   "There is no difference; they are the same thing"
+  ],
+  "correct": 1,
+  "explanation": "A plot twist changes external events or reveals hidden information, while an epiphany is a moment of inner recognition -- the character (or reader) suddenly sees a truth that was already present but invisible. The epiphany doesn't change what happened; it changes how we understand what happened."
+ },
+ "cw-061": {
+  "question": "What is \"free indirect discourse\"?",
+  "options": [
+   "When a character speaks directly to the reader without quotation marks",
+   "When the narration takes on the character's voice and thoughts without attribution, blurring the line between narrator and character",
+   "When two characters share the same narrative perspective",
+   "When the narrator comments directly on the character's thoughts"
+  ],
+  "correct": 1,
+  "explanation": "Free indirect discourse is a technique where the third-person narration takes on the character's voice, vocabulary, and thought patterns without explicit attribution (no \"she thought\" or \"he felt\"). It blurs the line between narrator and character, creating intimate access to a character's inner world while maintaining the flexibility of third person."
+ },
+ "cw-062": {
+  "question": "What is the most common problem with first-draft short story endings?",
+  "options": [
+   "They are too short and need to be expanded",
+   "They are usually too dramatic and need to be toned down",
+   "They come one or two paragraphs too late -- the story has already ended and the writer wrote past it",
+   "They always need a twist to be effective"
+  ],
+  "correct": 2,
+  "explanation": "Most first-draft endings go on too long -- the story reaches its natural resting point, but the writer continues for another paragraph or two of explanation or resolution. A useful revision technique is to cut the final paragraph and see if the penultimate paragraph provides a more powerful, resonant ending."
+ },
+ "cw-063": {
+  "question": "What is the typical ratio of surface content to implied content in flash fiction?",
+  "options": [
+   "50% surface, 50% implied",
+   "70% surface, 30% implied",
+   "10% surface, 90% implied -- the reader must construct most of the story from fragments",
+   "90% surface, 10% implied -- flash fiction is mostly explicit"
+  ],
+  "correct": 2,
+  "explanation": "In flash fiction, the iceberg method is amplified to an extreme: approximately 10% is on the surface and 90% is implied. The reader must construct most of the story from fragments, which is why flash fiction demands extraordinary precision -- every visible element must suggest vast amounts of unseen content."
+ },
+ "cw-064": {
+  "question": "Why is setting the constraint of a single location and 24-hour timeframe useful for short story writing?",
+  "options": [
+   "It makes the story easier to write because there are fewer decisions",
+   "It forces compression and intensity by eliminating the possibility of sprawl",
+   "All classic short stories follow this constraint",
+   "Publishers prefer stories set in a single location"
+  ],
+  "correct": 1,
+  "explanation": "Constraining a short story to a single location and limited timeframe forces compression and intensity. Without the ability to sprawl across locations and time periods, the writer must find all their drama, character development, and meaning in concentrated form -- which is exactly what short fiction demands."
+ },
+ "cw-065": {
+  "question": "According to the lesson, what is the most important test of whether a novel concept will sustain the writer through the full drafting process?",
+  "options": [
+   "Whether the concept can be easily explained in one sentence",
+   "Whether similar books have been commercially successful",
+   "Whether the writer has genuine emotional investment in the material",
+   "Whether the concept has an obvious ending"
+  ],
+  "correct": 2,
+  "explanation": "The most important test is genuine emotional investment. Novels are marathons, and the only fuel that sustains a writer through 80,000+ words of drafting and revision is caring deeply about the material -- even if that connection is hidden or metaphorical. Without it, the novel will die in the middle."
+ },
+ "cw-066": {
+  "question": "What is the \"signpost method\" of novel planning?",
+  "options": [
+   "Writing detailed descriptions of every setting in the novel",
+   "Identifying 5-7 major turning points while leaving the journey between them open to discovery",
+   "Using road metaphors throughout the novel for thematic unity",
+   "Outlining only the first and last chapters"
+  ],
+  "correct": 1,
+  "explanation": "The signpost method is a hybrid approach where you identify 5-7 major turning points (the destinations) but leave the journey between them open to discovery. This provides structural confidence -- you know where you're heading -- while preserving the creative spontaneity that comes from discovering the path organically."
+ },
+ "cw-067": {
+  "question": "Why did Hemingway recommend stopping each day's writing in the middle of a sentence?",
+  "options": [
+   "To create suspense for the reader",
+   "To avoid writing too many words in one session",
+   "So the next day you can start immediately rather than facing a blank page",
+   "To practice compression and economy of language"
+  ],
+  "correct": 2,
+  "explanation": "Hemingway stopped mid-sentence so he would know exactly how to begin the next day. Instead of facing the terrifying blank page, he could start by finishing a sentence he already knew, building momentum that carried him into new territory. It's a practical technique for maintaining daily writing momentum."
+ },
+ "cw-068": {
+  "question": "What typically happens at the \"midpoint\" of a three-act structured novel?",
+  "options": [
+   "The protagonist gives up and returns to ordinary life",
+   "A major turning point that shifts the story's direction",
+   "The villain is introduced for the first time",
+   "The protagonist achieves their goal halfway through"
+  ],
+  "correct": 1,
+  "explanation": "The midpoint is a major turning point roughly halfway through the novel that shifts the story's direction. It often changes the protagonist's understanding of their situation, raises the stakes significantly, or reverses the story's trajectory from positive to negative (or vice versa). It prevents the long middle act from sagging."
+ },
+ "cw-069": {
+  "question": "What is the primary difference between a \"scene\" and a \"summary\" in novel pacing?",
+  "options": [
+   "Scenes are important while summaries are unimportant",
+   "Scenes use dialogue while summaries use description",
+   "Scenes dramatize events in real time while summaries compress time",
+   "Scenes are in present tense while summaries are in past tense"
+  ],
+  "correct": 2,
+  "explanation": "Scenes dramatize events in real time, showing moment-by-moment action and dialogue, while summaries compress time by covering hours, days, or months in a few sentences or paragraphs. The ratio between scenes and summaries controls the novel's pacing -- more scenes create urgency, more summary creates a sense of time passing."
+ },
+ "cw-070": {
+  "question": "Why should revision be done in discrete, focused passes rather than trying to fix everything at once?",
+  "options": [
+   "Because it's faster to make multiple passes",
+   "Because fixing structural problems may make line-level changes irrelevant, and each pass requires a different type of attention",
+   "Because publishers require evidence of multiple revision rounds",
+   "Because each pass should be reviewed by a different person"
+  ],
+  "correct": 1,
+  "explanation": "Discrete passes are essential because structural changes (cutting chapters, rearranging scenes) make line-level edits in those sections irrelevant. Each level of revision also requires a different type of attention -- structural thinking is global and analytical, while line editing is local and aesthetic. Trying to do both simultaneously means doing neither well."
+ },
+ "cw-071": {
+  "question": "What is the \"right/wrong diagnosis distinction\" in receiving feedback?",
+  "options": [
+   "Some feedback is right and some is wrong, and you must sort between them",
+   "Beta readers are usually right about where a problem exists but wrong about what the problem is and how to fix it",
+   "Professional editors give right diagnoses while beta readers give wrong ones",
+   "You should only accept feedback that diagnoses technical problems, not subjective ones"
+  ],
+  "correct": 1,
+  "explanation": "Beta readers are almost always accurate about where a problem exists -- if they say Chapter 7 is boring, there's likely a real issue in Chapter 7. However, their diagnosis of what's wrong and their suggested fix are often off-target. The writer's job is to trust the reader's instinct about location while diagnosing and solving the underlying problem themselves."
+ },
+ "cw-072": {
+  "question": "According to the lesson, what is the primary purpose of creating a detailed novel plan?",
+  "options": [
+   "To have something to show agents and publishers",
+   "To make the writing process completely predictable and controlled",
+   "To identify and solve problems before investing months of drafting, dramatically increasing the chances of finishing",
+   "To ensure the novel follows a proven commercial formula"
+  ],
+  "correct": 2,
+  "explanation": "The primary purpose of a novel plan is to identify and solve problems before you invest months of drafting. A plan doesn't guarantee a great novel, but it dramatically increases the chances of a finished one -- by testing concept strength, structural integrity, and character depth before the marathon of drafting begins."
+ },
+ "cw-073": {
+  "question": "What is the typical royalty rate range for ebooks in self-publishing?",
+  "options": [
+   "8-15% of cover price",
+   "25-35% of cover price",
+   "Up to 70% of list price",
+   "5-10% of net revenue"
+  ],
+  "correct": 2,
+  "explanation": "Self-published ebooks can earn up to 70% royalty rates (on platforms like Amazon KDP at certain price points), which is significantly higher than the 8-15% print royalty rate typical in traditional publishing. This higher per-unit income is one of self-publishing's primary financial advantages."
+ },
+ "cw-074": {
+  "question": "Why is an email list considered more valuable than a large social media following for authors?",
+  "options": [
+   "Email lists are free while social media requires paid advertising",
+   "Email is direct and owned by you, while social media depends on algorithms you don't control and platforms that may change or die",
+   "Email subscribers always buy books while social media followers never do",
+   "Email lists are easier to build than social media followings"
+  ],
+  "correct": 1,
+  "explanation": "An email list is more valuable because it's direct (every subscriber receives your email) and owned by you (no algorithm decides who sees it). Social media platforms change their algorithms, reduce organic reach, and can even disappear. An email list is an asset you control regardless of what happens to any particular social media platform."
+ },
+ "cw-075": {
+  "question": "What does it mean for a book to \"earn out\" its advance?",
+  "options": [
+   "The publisher has recovered their printing costs",
+   "The book has generated royalties that exceed the advance amount, so the author begins receiving additional royalty payments",
+   "The author has paid back the advance to the publisher",
+   "The book has been in print for one full year"
+  ],
+  "correct": 1,
+  "explanation": "When a book \"earns out,\" it means the royalties generated by sales have exceeded the advance amount. The advance is essentially a pre-payment against future royalties -- until the book earns out, the author doesn't receive additional royalty payments because they've already been paid that money upfront."
+ },
+ "cw-076": {
+  "question": "What does Steven Pressfield mean by \"Resistance\" in the context of creative work?",
+  "options": [
+   "Negative feedback from editors and publishers",
+   "The difficulty of finding original ideas",
+   "The internal force that fights against creative work, manifesting as procrastination, self-doubt, and perfectionism",
+   "The competitive pressure from other writers in the market"
+  ],
+  "correct": 2,
+  "explanation": "Pressfield's concept of Resistance is the internal force that fights against creative work. It manifests as procrastination, self-doubt, perfectionism, and all the creative excuses we generate to avoid the difficult act of writing. It is not external opposition but an internal saboteur that must be overcome through discipline and habit."
+ },
+ "cw-077": {
+  "question": "What is the purpose of the \"copywork\" exercise for writers?",
+  "options": [
+   "To learn how to imitate another writer's style for commercial purposes",
+   "To absorb the rhythms, cadences, and mechanics of great prose through the physical act of writing it out",
+   "To memorize famous passages for use in your own work",
+   "To improve handwriting and penmanship"
+  ],
+  "correct": 1,
+  "explanation": "Copywork teaches writers the rhythms and mechanics of great prose through physical experience, much like pianists learn by playing other composers' work. The act of handwriting someone else's sentences lets you feel their cadences in your muscles and absorb their techniques at a level deeper than intellectual analysis alone can achieve."
+ },
+ "cw-078": {
+  "question": "What is the recommended approach when a rejection letter contains specific feedback about your manuscript?",
+  "options": [
+   "Ignore it because the rejector obviously didn't understand your vision",
+   "Immediately rewrite based on every suggestion in the letter",
+   "Treat it as a gift -- extract useful information, consider it rationally after the initial sting passes",
+   "Respond to the agent or editor explaining why their feedback is wrong"
+  ],
+  "correct": 2,
+  "explanation": "Specific feedback in a rejection letter is genuinely valuable information from a professional reader. After allowing yourself to feel the initial disappointment, evaluate the feedback rationally -- it may identify real problems in your manuscript. This is a gift because most rejections provide no explanation at all."
+ },
+ "cw-079": {
+  "question": "According to the lesson, what is the risk at the \"mastery\" stage of a writer's evolution?",
+  "options": [
+   "Running out of ideas entirely",
+   "Becoming too experimental for readers to follow",
+   "Complacency -- mastery can become formula if the writer stops taking risks",
+   "Losing the ability to write at a basic level"
+  ],
+  "correct": 2,
+  "explanation": "At the mastery stage, the writer can execute at a consistently high level -- but this very consistency carries the risk of complacency. Mastery can become formula if the writer stops pushing themselves. The most enduring writers move beyond mastery to reinvention, using their skills as a foundation for new creative risks."
+ },
+ "cw-080": {
+  "question": "What is the primary purpose of writing a personal creative writing manifesto?",
+  "options": [
+   "To impress literary agents and publishers with your seriousness",
+   "To lock in your style so it never changes",
+   "To articulate your artistic values and create an anchor during the inevitable storms of doubt, rejection, and confusion",
+   "To establish rules that must never be broken under any circumstances"
+  ],
+  "correct": 2,
+  "explanation": "A writing manifesto articulates your creative values, goals, and commitments. It provides an anchor during the storms of doubt, rejection, and confusion that every writing career encounters. It is not rigid or permanent -- it evolves as the writer evolves -- but having a written declaration of principles helps maintain direction and purpose over a long career."
+ }
+}

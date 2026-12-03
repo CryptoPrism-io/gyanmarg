@@ -1,0 +1,464 @@
+{
+ "mm-meaning-001": {
+  "question": "According to Logotherapy, what is the primary motivation in human life?",
+  "options": [
+   "The pursuit of pleasure (Freud's will to pleasure)",
+   "The drive for power and superiority (Adler's will to power)",
+   "The search for meaning (Frankl's will to meaning)",
+   "The avoidance of pain and suffering"
+  ],
+  "correct": 2,
+  "explanation": "Frankl's Logotherapy posits that the search for meaning is the primary motivation in life, more fundamental than pleasure or power."
+ },
+ "mm-meaning-002": {
+  "question": "What did Frankl identify as \"the last of human freedoms\"?",
+  "options": [
+   "The freedom to escape difficult circumstances",
+   "The freedom to choose one's attitude in any circumstance",
+   "The freedom from physical suffering",
+   "The freedom to control other people's actions"
+  ],
+  "correct": 1,
+  "explanation": "Frankl identified the freedom to choose one's attitude as the ultimate freedom - the one thing that can never be taken away, even in the most extreme circumstances."
+ },
+ "mm-meaning-003": {
+  "question": "According to Frankl, suffering becomes meaningful when:",
+  "options": [
+   "It is completely eliminated from life",
+   "It cannot be avoided and we find personal meaning in it",
+   "We pretend it doesn't exist",
+   "We blame others for causing it"
+  ],
+  "correct": 1,
+  "explanation": "Frankl taught that when suffering is unavoidable and we find personal meaning within it, suffering transforms from mere pain into purpose, growth, or sacrifice."
+ },
+ "mm-meaning-004": {
+  "question": "Which of the following is NOT one of Frankl's three sources of meaning?",
+  "options": [
+   "Creative values - what we give to the world",
+   "Experiential values - what we receive from the world",
+   "Material values - what we accumulate and own",
+   "Attitudinal values - our stance toward suffering"
+  ],
+  "correct": 2,
+  "explanation": "Frankl's three sources of meaning are Creative, Experiential, and Attitudinal values. Material accumulation is not included as a pathway to authentic meaning."
+ },
+ "mm-meaning-005": {
+  "question": "According to Frankl, what is the \"existential vacuum\"?",
+  "options": [
+   "The space between stimulus and response",
+   "A widespread feeling of emptiness and meaninglessness in modern life",
+   "The void left after someone dies",
+   "A meditation technique for finding inner peace"
+  ],
+  "correct": 1,
+  "explanation": "The existential vacuum is Frankl's term for the widespread phenomenon of inner emptiness that characterizes modern life, despite material prosperity."
+ },
+ "mm-meaning-006": {
+  "question": "What does \"Sunday neurosis\" typically indicate?",
+  "options": [
+   "That we need to work more on weekends",
+   "That busyness has been masking a lack of deeper meaning",
+   "That weekends are inherently depressing",
+   "That we need more entertainment options"
+  ],
+  "correct": 1,
+  "explanation": "Sunday neurosis reveals that busyness during the week was masking an underlying lack of meaning, which becomes apparent when the rush stops."
+ },
+ "mm-meaning-007": {
+  "question": "How does tragic optimism differ from positive thinking?",
+  "options": [
+   "They are essentially the same concept",
+   "Tragic optimism denies negative emotions",
+   "Tragic optimism fully acknowledges suffering while still finding meaning",
+   "Positive thinking is more effective than tragic optimism"
+  ],
+  "correct": 2,
+  "explanation": "Unlike positive thinking, tragic optimism doesn't deny or minimize suffering. It fully acknowledges the tragic realities of existence while still maintaining that meaning is possible."
+ },
+ "mm-meaning-008": {
+  "question": "According to Frankl, self-actualization:",
+  "options": [
+   "Should be our primary life goal",
+   "Is only possible as a side-effect of self-transcendence",
+   "Comes before helping others",
+   "Requires eliminating self-transcendence"
+  ],
+  "correct": 1,
+  "explanation": "Frankl taught that self-actualization comes only as a side-effect of self-transcendence - dedicating ourselves to something beyond ourselves."
+ },
+ "mm-meaning-009": {
+  "question": "What is the technique of \"paradoxical intention\"?",
+  "options": [
+   "Trying even harder to achieve your goal",
+   "Deliberately wishing for or trying to produce the feared symptom",
+   "Avoiding all situations that cause anxiety",
+   "Suppressing negative thoughts"
+  ],
+  "correct": 1,
+  "explanation": "Paradoxical intention involves deliberately wishing for or trying to produce the very symptom you fear, which breaks the cycle of anticipatory anxiety."
+ },
+ "mm-meaning-010": {
+  "question": "According to Frankl, the \"defiant power of the human spirit\" refers to:",
+  "options": [
+   "The ability to physically resist captors",
+   "The capacity to choose one's stance toward any circumstance",
+   "The power of positive thinking",
+   "Religious faith in a higher power"
+  ],
+  "correct": 1,
+  "explanation": "The defiant power of the human spirit is our capacity to take a stand and choose our attitude toward any circumstance, maintaining our humanity even when external forces try to strip it away."
+ },
+ "mm-meaning-011": {
+  "question": "Frankl's \"second time\" technique involves:",
+  "options": [
+   "Literally living life twice through reincarnation",
+   "Imagining you made the wrong choice the first time and now have a do-over",
+   "Waiting until the second attempt to make a decision",
+   "Copying what worked for others"
+  ],
+  "correct": 1,
+  "explanation": "The technique involves imagining you're living life again, having made the wrong choice the first time. This clarifies what you truly believe is right and heightens responsibility."
+ },
+ "mm-meaning-012": {
+  "question": "According to Frankl, what does love uniquely enable us to do?",
+  "options": [
+   "Control another person",
+   "Avoid suffering",
+   "See another's essential nature and potential",
+   "Guarantee happiness"
+  ],
+  "correct": 2,
+  "explanation": "Frankl taught that love enables us to see another human being's innermost core and potential - what they are and what they could become."
+ },
+ "mm-meaning-013": {
+  "question": "What does Frankl's \"statue in the stone\" metaphor suggest about human potential?",
+  "options": [
+   "We must build ourselves from nothing",
+   "Our essential self already exists and needs to be revealed",
+   "Only artists have hidden potential",
+   "External achievements define who we become"
+  ],
+  "correct": 1,
+  "explanation": "The statue metaphor suggests that our essential self and potential already exist within us, waiting to be revealed by removing what conceals it."
+ },
+ "mm-meaning-014": {
+  "question": "According to Frankl, the proper question about meaning is:",
+  "options": [
+   "\"What can I expect from life?\"",
+   "\"Why is life so difficult?\"",
+   "\"What does life expect from me?\"",
+   "\"How can I avoid suffering?\""
+  ],
+  "correct": 2,
+  "explanation": "Frankl inverted the usual question. Instead of asking what we can get from life, we should ask what life is asking of us - what is our responsibility in each situation."
+ },
+ "mm-meaning-015": {
+  "question": "A personal meaning inventory should include:",
+  "options": [
+   "Only your career goals and financial targets",
+   "Creative, experiential, and attitudinal sources of meaning plus your unique assignment and commitments",
+   "A list of things that make you happy",
+   "Other people's expectations for you"
+  ],
+  "correct": 1,
+  "explanation": "A complete meaning inventory covers all three sources of meaning (creative, experiential, attitudinal), your unique assignment, and your core commitments and values."
+ },
+ "mm-prod-001": {
+  "question": "According to GTD, why should you capture everything externally?",
+  "options": [
+   "To impress others with your organization",
+   "Because your brain is designed for processing, not storage, and uncaptured items create cognitive load",
+   "To avoid using technology",
+   "Because paper systems are more reliable than memory"
+  ],
+  "correct": 1,
+  "explanation": "GTD is based on the principle that your mind is for having ideas, not holding them. Uncaptured open loops create background anxiety and use mental bandwidth that could be used for creative thinking."
+ },
+ "mm-prod-002": {
+  "question": "What are the three phases of the GTD Weekly Review?",
+  "options": [
+   "Plan, Execute, Reflect",
+   "Get Clear, Get Current, Get Creative",
+   "Capture, Organize, Do",
+   "Review, Process, Complete"
+  ],
+  "correct": 1,
+  "explanation": "The Weekly Review has three phases: Get Clear (empty inboxes), Get Current (update all lists), and Get Creative (think bigger about what matters)."
+ },
+ "mm-prod-003": {
+  "question": "Which quadrant contains the highest-leverage activities according to the Eisenhower Matrix?",
+  "options": [
+   "Quadrant 1: Urgent and Important",
+   "Quadrant 2: Important but Not Urgent",
+   "Quadrant 3: Urgent but Not Important",
+   "Quadrant 4: Neither Urgent nor Important"
+  ],
+  "correct": 1,
+  "explanation": "Quadrant 2 (Important but Not Urgent) contains the highest-leverage activities because these are the proactive investments that prevent crises and create long-term value. Most people neglect Q2 because it never feels urgent."
+ },
+ "mm-prod-004": {
+  "question": "Why does \"Eat the Frog\" recommend doing your hardest task first thing in the morning?",
+  "options": [
+   "Because mornings are when you have the most time",
+   "Because willpower is highest in the morning and completing hard tasks first creates momentum",
+   "Because other people are not awake yet to interrupt you",
+   "Because it is a good warm-up for easier tasks"
+  ],
+  "correct": 1,
+  "explanation": "Willpower depletes throughout the day, so tackling your hardest task first uses peak willpower on peak priorities. Additionally, completing it creates psychological momentum for the rest of the day."
+ },
+ "mm-prod-005": {
+  "question": "What is the standard Pomodoro cycle?",
+  "options": [
+   "50 minutes work, 10 minutes break",
+   "25 minutes work, 5 minutes break, with a longer break after 4 cycles",
+   "45 minutes work, 15 minutes break",
+   "30 minutes work, 30 minutes break"
+  ],
+  "correct": 1,
+  "explanation": "The standard Pomodoro is 25 minutes of focused work followed by a 5-minute break. After completing 4 pomodoros, you take a longer break of 15-30 minutes."
+ },
+ "mm-prod-006": {
+  "question": "According to the energy management model, what are the four dimensions of energy?",
+  "options": [
+   "Morning, Afternoon, Evening, Night",
+   "Physical, Emotional, Mental, Spiritual",
+   "Work, Rest, Play, Sleep",
+   "Focus, Flow, Fun, Freedom"
+  ],
+  "correct": 1,
+  "explanation": "The four dimensions of energy are Physical (foundation), Emotional (engagement), Mental (focus), and Spiritual (purpose). Managing all four dimensions enables sustainable high performance."
+ },
+ "mm-prod-007": {
+  "question": "What is Biological Prime Time (BPT)?",
+  "options": [
+   "The first hour after waking up when cortisol is highest",
+   "The 2-4 hour window when your energy, focus, and motivation are naturally at peak levels",
+   "The time right before bed when the brain consolidates memories",
+   "The afternoon period when most people feel sleepy"
+  ],
+  "correct": 1,
+  "explanation": "Biological Prime Time is your personal 2-4 hour window of peak energy, focus, and motivation. It varies by chronotype and identifying it allows you to schedule your most important work during natural peak performance."
+ },
+ "mm-prod-008": {
+  "question": "What is the main benefit of task batching?",
+  "options": [
+   "It makes you look more organized to colleagues",
+   "It reduces context-switching costs and allows for cognitive flow on similar tasks",
+   "It helps you work longer hours without noticing",
+   "It ensures you never forget any task"
+  ],
+  "correct": 1,
+  "explanation": "Task batching reduces the cognitive cost of switching between different types of work. When similar tasks are grouped together, you maintain flow, reduce setup time, and avoid the attention residue that comes from constant switching."
+ },
+ "mm-prod-009": {
+  "question": "When should the GTD two-minute rule be applied?",
+  "options": [
+   "All the time, whenever any task comes to mind",
+   "Only during inbox processing time, not during focused execution",
+   "Only for email, not other types of tasks",
+   "Only in the morning before starting real work"
+  ],
+  "correct": 1,
+  "explanation": "The two-minute rule is specifically for inbox processing time. Applying it constantly would lead to endless interruptions. During execution time, stay focused on your chosen task."
+ },
+ "mm-prod-010": {
+  "question": "What is the main advantage of context-based task lists over project-based lists?",
+  "options": [
+   "They look more organized to others",
+   "They allow instant identification of actionable tasks based on your current situation",
+   "They require less total tasks to be tracked",
+   "They work better with paper than digital systems"
+  ],
+  "correct": 1,
+  "explanation": "Context-based lists allow you to quickly see what you can do RIGHT NOW based on your current location, available tools, or energy level, without scanning through multiple project lists."
+ },
+ "mm-prod-011": {
+  "question": "In PARA, what is the key difference between Projects and Areas?",
+  "options": [
+   "Projects are work-related while Areas are personal",
+   "Projects have deadlines while Areas are ongoing with standards to maintain",
+   "Projects are small tasks while Areas are large goals",
+   "Projects are shared with others while Areas are private"
+  ],
+  "correct": 1,
+  "explanation": "The defining characteristic of a Project is having a deadline - it has a clear end point. Areas are ongoing spheres of activity with standards to maintain but no completion date."
+ },
+ "mm-prod-012": {
+  "question": "What is the true meaning of Inbox Zero?",
+  "options": [
+   "Always having exactly zero emails in your inbox",
+   "Responding to every email within minutes",
+   "Minimizing the time and mental energy your brain spends in your inbox",
+   "Having a complex folder system to organize all emails"
+  ],
+  "correct": 2,
+  "explanation": "Inbox Zero is about processing efficiency, not email count. The goal is to minimize the mental load of email by processing completely at set times rather than constantly checking and worrying."
+ },
+ "mm-prod-013": {
+  "question": "How do defaults help combat decision fatigue?",
+  "options": [
+   "They eliminate the need for any decisions ever",
+   "They pre-make routine decisions, conserving mental energy for important choices",
+   "They make decisions faster but with lower quality",
+   "They delegate all decisions to other people"
+  ],
+  "correct": 1,
+  "explanation": "Defaults are pre-made decisions for routine situations. By not having to decide recurring low-stakes matters, you preserve mental energy for the high-stakes decisions that truly need your full cognitive capacity."
+ },
+ "mm-prod-014": {
+  "question": "According to the paradox of choice, what happens when people have unlimited options?",
+  "options": [
+   "They make better decisions because they have more information",
+   "They feel more satisfied with their eventual choice",
+   "They often take longer, make worse choices, and feel less satisfied",
+   "They complete tasks faster because they have more freedom"
+  ],
+  "correct": 2,
+  "explanation": "The paradox of choice reveals that unlimited options often lead to decision paralysis, worse choices, and less satisfaction. Constraints actually improve decision-making by forcing focus and prioritization."
+ },
+ "mm-prod-015": {
+  "question": "What happens in your brain when you think you are multitasking?",
+  "options": [
+   "Your brain processes both tasks simultaneously in parallel",
+   "Your brain rapidly switches between tasks, paying a cognitive cost each time",
+   "Your brain creates a third mental process to manage the other two",
+   "Your brain works at double speed to handle both tasks"
+  ],
+  "correct": 1,
+  "explanation": "The brain cannot truly multitask on cognitive work. What feels like multitasking is actually rapid task-switching, and each switch costs time, energy, and accuracy. Both tasks suffer."
+ },
+ "mm-learn-001": {
+  "question": "Which stage of memory is MOST important for strengthening long-term retention?",
+  "options": [
+   "Encoding - getting information into the brain",
+   "Storage - maintaining information over time",
+   "Retrieval - actively recalling information",
+   "All stages are equally important"
+  ],
+  "correct": 2,
+  "explanation": "Research shows that the act of retrieval (actively recalling information) strengthens memory traces more than additional encoding or passive review. This is known as the testing effect."
+ },
+ "mm-learn-002": {
+  "question": "According to the forgetting curve, approximately how much do we forget within ONE WEEK of learning?",
+  "options": [
+   "25%",
+   "50%",
+   "75%",
+   "90%"
+  ],
+  "correct": 2,
+  "explanation": "Ebbinghaus found that without review, we forget approximately 75% of learned material within one week. This makes spaced repetition essential for long-term retention."
+ },
+ "mm-learn-003": {
+  "question": "Why do passive study methods (re-reading, highlighting) feel effective even when they are not?",
+  "options": [
+   "They actually ARE effective for most people",
+   "They create familiarity that we mistake for true knowledge",
+   "They require too much mental effort",
+   "They work well for short-term but not long-term memory"
+  ],
+  "correct": 1,
+  "explanation": "Passive methods create an \"illusion of competence\" - increased familiarity and fluency that we mistake for actual learning. We recognize the material but cannot reproduce it from memory."
+ },
+ "mm-learn-004": {
+  "question": "During practice, interleaved learning typically:",
+  "options": [
+   "Feels easier and produces better results",
+   "Feels harder and produces worse results",
+   "Feels harder but produces better long-term results",
+   "Feels easier but produces worse long-term results"
+  ],
+  "correct": 2,
+  "explanation": "Interleaved practice creates a \"desirable difficulty\" - it feels harder and performance during practice is lower, but long-term retention and transfer are significantly better."
+ },
+ "mm-learn-005": {
+  "question": "What makes elaborative interrogation effective for learning?",
+  "options": [
+   "It helps you read faster",
+   "It forces deep processing by connecting new facts to existing knowledge",
+   "It reduces the amount of material you need to learn",
+   "It replaces the need for practice"
+  ],
+  "correct": 1,
+  "explanation": "Elaborative interrogation works by forcing deep processing - asking \"why\" activates your existing knowledge and creates meaningful connections, making the new information much more memorable."
+ },
+ "mm-learn-006": {
+  "question": "In the Roediger & Karpicke study, students who spent 75% of their time testing (vs. studying) remembered how much more after one week?",
+  "options": [
+   "10% more",
+   "25% more",
+   "50% more (doubled)",
+   "100% more (doubled)"
+  ],
+  "correct": 3,
+  "explanation": "Students who spent most of their time on retrieval practice (testing) remembered approximately twice as much (80% vs 40%) after one week, despite spending the same total amount of time."
+ },
+ "mm-learn-007": {
+  "question": "What makes a difficulty \"desirable\" for learning?",
+  "options": [
+   "It should be as hard as possible to maximize learning",
+   "It should be easy enough to always succeed",
+   "It should be achievable with effort and trigger deeper processing",
+   "It should create frustration to build mental toughness"
+  ],
+  "correct": 2,
+  "explanation": "A desirable difficulty is one that can be overcome with effort and that triggers deeper cognitive processing. It must be appropriately challenging - neither too easy nor impossibly hard."
+ },
+ "mm-learn-008": {
+  "question": "During which phase of sleep does memory consolidation primarily occur?",
+  "options": [
+   "Only during REM sleep (dreaming)",
+   "Only during light sleep (Stage 1-2)",
+   "Primarily during slow-wave deep sleep (Stage 3-4), with different processing in REM",
+   "Consolidation does not occur during sleep"
+  ],
+  "correct": 2,
+  "explanation": "Memory consolidation primarily occurs during slow-wave (deep) sleep, where the hippocampus replays and transfers memories to the neocortex. REM sleep also contributes, especially for procedural and emotional memories."
+ },
+ "mm-learn-009": {
+  "question": "According to the Feynman Technique, if you cannot explain a concept simply, what does that indicate?",
+  "options": [
+   "The concept is too advanced for simple explanation",
+   "You need more technical vocabulary",
+   "You do not truly understand the concept",
+   "Simple explanations are less accurate"
+  ],
+  "correct": 2,
+  "explanation": "Feynman believed that inability to explain something simply reveals gaps in understanding. True comprehension allows you to express ideas in accessible terms."
+ },
+ "mm-learn-010": {
+  "question": "How do chess masters remember board positions better than novices?",
+  "options": [
+   "They have naturally better memory",
+   "They have organized pieces into meaningful chunks through expertise",
+   "They use memory palace techniques",
+   "They study more hours per day"
+  ],
+  "correct": 1,
+  "explanation": "Chess masters see meaningful patterns (chunks) where novices see individual pieces. This chunking, developed through practice, allows them to hold more information in working memory."
+ },
+ "mm-learn-011": {
+  "question": "What is the most effective way to enable far transfer of learning?",
+  "options": [
+   "Practice the same type of problem repeatedly until mastery",
+   "Learn the underlying principle through multiple varied examples",
+   "Focus on memorizing specific procedures",
+   "Study in the same context where you will be tested"
+  ],
+  "correct": 1,
+  "explanation": "Far transfer is enabled by learning underlying principles (not just procedures) through multiple varied examples. This helps the brain extract what is transferable from what is context-specific."
+ },
+ "mm-learn-012": {
+  "question": "What is \"calibration\" in the context of metacognition?",
+  "options": [
+   "Setting appropriate learning goals",
+   "The match between your confidence and your actual knowledge",
+   "Choosing the right learning strategy",
+   "Scheduling study sessions appropriately"
+  ],
+  "correct": 1,
+  "explanation": "Calibration is how well your confidence matches your actual knowledge. Most people are overconfident. Good calibration - accurate self-assessment - is a key metacognitive skill."
+ }
+}

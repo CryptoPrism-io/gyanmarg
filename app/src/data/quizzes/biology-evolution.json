@@ -1,0 +1,794 @@
+{
+ "bio-009": {
+  "question": "Who was the first scientist to coin the term \"cell\" after observing cork under a microscope?",
+  "options": [
+   "Robert Hooke",
+   "Anton van Leeuwenhoek",
+   "Gregor Mendel",
+   "Charles Darwin"
+  ],
+  "correct": 0,
+  "explanation": "Robert Hooke first observed and named \"cells\" in cork in 1665. Anton van Leeuwenhoek later observed living cells, while Mendel is known for genetics and Darwin for evolution."
+ },
+ "bio-010": {
+  "question": "Which of the following is a key distinguishing feature of eukaryotic cells compared to prokaryotic cells?",
+  "options": [
+   "Presence of a cell wall",
+   "Presence of a membrane-bound nucleus",
+   "Presence of ribosomes",
+   "Presence of a circular chromosome"
+  ],
+  "correct": 1,
+  "explanation": "Eukaryotic cells are defined by the presence of a true, membrane-bound nucleus that houses their genetic material. Prokaryotes lack this feature, although they can have cell walls, ribosomes, and circular chromosomes."
+ },
+ "bio-011": {
+  "question": "According to the Central Dogma of molecular biology, what is the correct flow of genetic information?",
+  "options": [
+   "RNA → DNA → Protein",
+   "Protein → RNA → DNA",
+   "DNA → RNA → Protein",
+   "DNA → Protein → RNA"
+  ],
+  "correct": 2,
+  "explanation": "The Central Dogma, proposed by Francis Crick, states that genetic information flows from DNA to RNA through transcription, and then from RNA to protein through translation. This is the fundamental pathway for gene expression."
+ },
+ "bio-012": {
+  "question": "Which characteristic of the genetic code means that multiple codons can specify the same amino acid?",
+  "options": [
+   "Universal",
+   "Unambiguous",
+   "Triplet",
+   "Degenerate"
+  ],
+  "correct": 3,
+  "explanation": "The genetic code is \"degenerate\" (or redundant), meaning that most amino acids are specified by more than one codon. This provides some robustness against point mutations in the DNA."
+ },
+ "bio-013": {
+  "question": "If a DNA template strand reads 3'- A T G C C A -5', what would be the corresponding mRNA sequence?",
+  "options": [
+   "5'- U A C G G U -3'",
+   "5'- T A C G G T -3'",
+   "3'- U A C G G U -5'",
+   "5'- A T G C C A -3'"
+  ],
+  "correct": 0,
+  "explanation": "When transcribing DNA to mRNA, A pairs with U, T pairs with A, C pairs with G, and G pairs with C. Also, the mRNA strand is synthesized in the 5' to 3' direction, antiparallel to the DNA template. So, 3'-ATGCCA-5' DNA becomes 5'-UACGGU-3' mRNA."
+ },
+ "bio-014": {
+  "question": "Which type of cell division results in two genetically identical diploid daughter cells?",
+  "options": [
+   "Meiosis I",
+   "Meiosis II",
+   "Mitosis",
+   "Binary Fission"
+  ],
+  "correct": 2,
+  "explanation": "Mitosis is the process of cell division that produces two daughter cells that are genetically identical to the parent cell and are diploid (contain a full set of chromosomes). Meiosis produces haploid, genetically diverse cells, and binary fission is prokaryotic cell division."
+ },
+ "bio-015": {
+  "question": "Which of the following is a direct application of our understanding of DNA, RNA, and protein synthesis in modern medicine?",
+  "options": [
+   "Developing new methods for constructing buildings",
+   "Predicting weather patterns",
+   "Creating mRNA vaccines for infectious diseases",
+   "Designing more efficient automobile engines"
+  ],
+  "correct": 2,
+  "explanation": "mRNA vaccines directly utilize our understanding of how mRNA carries genetic instructions for protein synthesis. The vaccine introduces mRNA that codes for a viral protein, prompting the body's cells to produce that protein and trigger an immune response."
+ },
+ "bio-016": {
+  "question": "In the challenge scenario, the cells are stuck in metaphase during division and have uneven chromosome distribution. Which cellular component is most likely malfunctioning?",
+  "options": [
+   "Ribosomes",
+   "Mitochondria",
+   "Cell wall",
+   "Spindle fibers"
+  ],
+  "correct": 3,
+  "explanation": "The spindle fibers are responsible for attaching to chromosomes and aligning them at the metaphase plate, then pulling sister chromatids apart during anaphase. Malfunctions in spindle fibers directly lead to metaphase arrest and uneven chromosome distribution during cell division."
+ },
+ "bio-017": {
+  "question": "Which two naturalists independently conceived the theory of evolution by natural selection?",
+  "options": [
+   "Charles Darwin and Alfred Russel Wallace",
+   "Jean-Baptiste Lamarck and Charles Lyell",
+   "Thomas Malthus and Charles Darwin",
+   "Alfred Russel Wallace and Gregor Mendel"
+  ],
+  "correct": 0,
+  "explanation": "Charles Darwin and Alfred Russel Wallace both independently developed the theory of evolution by natural selection. Darwin published his extensive work, 'On the Origin of Species,' after receiving Wallace's manuscript."
+ },
+ "bio-018": {
+  "question": "Which of the following is NOT a core principle of natural selection?",
+  "options": [
+   "All offspring produced by a species survive to adulthood.",
+   "Individuals within a population exhibit variation in their traits.",
+   "Some variations are heritable and can be passed to offspring.",
+   "Individuals with advantageous traits are more likely to survive and reproduce."
+  ],
+  "correct": 0,
+  "explanation": "A core principle of natural selection is that species produce more offspring than can survive (overproduction), leading to competition. Therefore, not all offspring survive to adulthood; instead, there's differential survival."
+ },
+ "bio-019": {
+  "question": "What is the most accurate definition of \"evolutionary fitness\" in biology?",
+  "options": [
+   "The ability of an organism to survive the longest in its habitat.",
+   "The physical strength and speed of an organism compared to others.",
+   "An organism's relative ability to survive and produce viable offspring.",
+   "The size and complexity of an organism's brain and nervous system."
+  ],
+  "correct": 2,
+  "explanation": "Evolutionary fitness is measured by an organism's reproductive success relative to others in its population. It's about passing on genes effectively, not just individual longevity or physical prowess."
+ },
+ "bio-020": {
+  "question": "Which of the following is an example of a prezygotic reproductive barrier?",
+  "options": [
+   "Hybrid offspring fail to develop past the embryonic stage.",
+   "Male and female gametes from different species are incompatible.",
+   "First-generation hybrids are fertile, but their offspring are sterile.",
+   "Hybrid offspring are sterile, like a mule."
+  ],
+  "correct": 1,
+  "explanation": "Gametic isolation, where sperm and egg are incompatible, is a prezygotic barrier because it prevents fertilization from occurring in the first place. The other options describe postzygotic barriers, which occur after fertilization."
+ },
+ "bio-021": {
+  "question": "In a phylogenetic tree, what does a \"node\" typically represent?",
+  "options": [
+   "An extinct species that left no descendants.",
+   "The most recent common ancestor of the diverging lineages.",
+   "A physical barrier that caused speciation.",
+   "The oldest living species in the tree."
+  ],
+  "correct": 1,
+  "explanation": "A node (or branch point) on a phylogenetic tree signifies the most recent common ancestor from which two or more evolutionary lineages diverged. It represents a speciation event."
+ },
+ "bio-022": {
+  "question": "Which of the following is the best example of convergent evolution?",
+  "options": [
+   "The different beak shapes of finches on the Galapagos Islands, adapted to various food sources.",
+   "The similar streamlined body shapes of sharks, dolphins, and extinct ichthyosaurs.",
+   "The increasing resistance of bacteria to antibiotics over time.",
+   "The elaborate tail feathers of a male peacock used to attract mates."
+  ],
+  "correct": 1,
+  "explanation": "The streamlined bodies of sharks (fish), dolphins (mammals), and ichthyosaurs (reptiles) are analogous structures that evolved independently due to similar aquatic environments, which is a classic example of convergent evolution. The other options describe adaptation, natural selection, and sexual selection, respectively."
+ },
+ "bio-023": {
+  "question": "Which scenario best describes an \"evolutionary arms race\"?",
+  "options": [
+   "Two unrelated species evolving similar traits due to similar environmental pressures.",
+   "A predator population evolving better hunting skills, leading to prey evolving better escape mechanisms.",
+   "A plant species developing a new flower color to attract a specific pollinator species.",
+   "Individuals of a species competing for access to mates through elaborate displays."
+  ],
+  "correct": 1,
+  "explanation": "An evolutionary arms race involves an antagonistic relationship where adaptations in one species (like a predator's hunting skills) drive counter-adaptations in another (like a prey's escape mechanisms), leading to continuous escalation. Convergent evolution, mutualism, and sexual selection describe other evolutionary processes."
+ },
+ "bio-024": {
+  "question": "In the Volcania scenario, if the coastal Seed-Eaters develop very strong, thick beaks for cracking nuts, and the forest Seed-Eaters develop slender, probing beaks for insects, what primary evolutionary process is at play?",
+  "options": [
+   "Sexual selection, as beak size is a mating display.",
+   "Convergent evolution, as they are evolving similar traits.",
+   "Natural selection, adapting to different food resources.",
+   "An evolutionary arms race with the nuts and insects."
+  ],
+  "correct": 2,
+  "explanation": "The development of different beak types in response to distinct food resources (hard nuts vs. insects) is a classic example of natural selection driving adaptation to specific ecological niches. This leads to specialized traits that enhance survival and reproduction in those environments."
+ },
+ "bio-025": {
+  "question": "Which scientific discipline primarily focuses on the study of human evolution?",
+  "options": [
+   "Paleoanthropology",
+   "Archaeology",
+   "Genetics",
+   "Primatology"
+  ],
+  "correct": 0,
+  "explanation": "Paleoanthropology is the specific scientific discipline dedicated to the study of human evolution, combining aspects of archaeology, genetics, and primatology to understand our ancestral past."
+ },
+ "bio-026": {
+  "question": "Which of the following is considered the earliest defining characteristic that distinguished hominins from other primates?",
+  "options": [
+   "Large brain size",
+   "Complex tool use",
+   "Bipedalism",
+   "Control of fire"
+  ],
+  "correct": 2,
+  "explanation": "Bipedalism, or walking upright on two legs, is recognized as the earliest defining characteristic of hominins, preceding significant increases in brain size, complex tool use, or the control of fire."
+ },
+ "bio-027": {
+  "question": "What crucial evidence for *Australopithecus afarensis* bipedalism was discovered at Laetoli, Tanzania?",
+  "options": [
+   "A complete skeletal fossil nicknamed \"Lucy\"",
+   "Stone tools indicating complex manufacturing",
+   "Fossilized footprints showing upright walking",
+   "Evidence of controlled fire usage"
+  ],
+  "correct": 2,
+  "explanation": "The Laetoli footprints are fossilized tracks left by *Australopithecus afarensis* individuals walking through volcanic ash, providing direct and undeniable evidence of their bipedal locomotion."
+ },
+ "bio-028": {
+  "question": "Which of the following achievements is most closely associated with *Homo erectus*?",
+  "options": [
+   "The first undisputed evidence of symbolic art",
+   "The development of the Acheulean handaxe and migration out of Africa",
+   "The earliest evidence of fully obligate bipedalism",
+   "The first use of Oldowan pebble tools"
+  ],
+  "correct": 1,
+  "explanation": "*Homo erectus* is strongly associated with the innovation of Acheulean handaxes and was the first hominin species to successfully migrate out of Africa, spreading across Asia and Europe."
+ },
+ "bio-029": {
+  "question": "Which type of genetic evidence has been most crucial in supporting the \"Out of Africa\" model for *Homo sapiens* migration?",
+  "options": [
+   "Nuclear DNA analysis of all 23 chromosome pairs",
+   "Mitochondrial DNA (mtDNA) and Y-chromosome DNA analysis",
+   "Analysis of ancient plant DNA found near human settlements",
+   "Comparative studies of primate gene sequences"
+  ],
+  "correct": 1,
+  "explanation": "Mitochondrial DNA (mtDNA) and Y-chromosome DNA are inherited uniparentally, making them excellent markers for tracing direct maternal and paternal lineages back to a common African ancestor, providing strong support for the \"Out of Africa\" model."
+ },
+ "bio-030": {
+  "question": "What is a key difference between Neanderthal tool technology (Mousterian) and the earlier Acheulean tools of *Homo erectus*?",
+  "options": [
+   "Mousterian tools were exclusively made from bone, not stone.",
+   "Mousterian tools were simpler, consisting only of unmodified flakes.",
+   "Mousterian tools utilized the Levallois technique to produce more refined, sharp flakes.",
+   "Acheulean tools were used for hunting, while Mousterian tools were only for gathering."
+  ],
+  "correct": 2,
+  "explanation": "Mousterian tools, associated with Neanderthals, represent an advancement over Acheulean tools by employing the Levallois technique, which allowed for the controlled production of sharper, more standardized flakes from a prepared stone core."
+ },
+ "bio-031": {
+  "question": "Which of the following best describes the relationship between human brain evolution, tool use, and culture?",
+  "options": [
+   "Brain evolution primarily drove tool use, with culture being a separate, later development.",
+   "Tool use developed independently, and then facilitated brain growth and cultural spread.",
+   "They co-evolved in a feedback loop, each influencing and accelerating the development of the others.",
+   "Culture was the initial driver, leading to the need for larger brains and complex tools."
+  ],
+  "correct": 2,
+  "explanation": "The human brain, tool use, and culture are understood to have co-evolved in a complex feedback loop. Advancements in one area created selective pressures and opportunities that drove development in the others, leading to the rapid and unique trajectory of human evolution."
+ },
+ "bio-032": {
+  "question": "Which of the following best describes the primary way human evolution is thought to be occurring today?",
+  "options": [
+   "Mainly through large-scale biological mutations driven by environmental pollution.",
+   "Solely through the natural selection of physical traits, similar to early hominins.",
+   "Through a combination of ongoing biological adaptations and rapid cultural/technological evolution.",
+   "Human evolution has largely ceased due to modern medicine and global interconnectedness."
+  ],
+  "correct": 2,
+  "explanation": "Human evolution continues through ongoing, albeit sometimes subtle, biological adaptations, but it is increasingly and profoundly influenced by rapid cultural and technological evolution, which allows us to adapt to and modify our environment at an accelerated pace."
+ },
+ "bio-033": {
+  "question": "Which of the following best defines an ecosystem?",
+  "options": [
+   "A community of living organisms interacting with their non-living physical environment.",
+   "A group of organisms of the same species living in a specific area.",
+   "The study of how humans impact the environment.",
+   "All the plants and animals in a particular geographic region."
+  ],
+  "correct": 0,
+  "explanation": "An ecosystem encompasses both the biotic (living) and abiotic (non-living) components of an environment and their complex interactions. It's more than just the organisms; it's the complete system."
+ },
+ "bio-034": {
+  "question": "According to the 10% Rule, what happens to the majority of energy transferred between trophic levels?",
+  "options": [
+   "It is lost as heat during metabolic processes and inefficient consumption.",
+   "It is stored indefinitely in the consumer's biomass.",
+   "It is directly converted back into sunlight.",
+   "It is recycled back to the producers at the base of the food web."
+  ],
+  "correct": 0,
+  "explanation": "The 10% Rule states that only about 10% of energy is transferred to the next trophic level, with the vast majority (around 90%) being lost as heat during metabolic activities or remaining in unconsumed/undigested parts of the organism."
+ },
+ "bio-035": {
+  "question": "Which process in the nitrogen cycle converts atmospheric nitrogen gas (N2) into a form usable by most organisms?",
+  "options": [
+   "Nitrogen fixation",
+   "Denitrification",
+   "Nitrification",
+   "Assimilation"
+  ],
+  "correct": 0,
+  "explanation": "Nitrogen fixation is the crucial step where atmospheric N2, which is unusable by most life, is converted into ammonia or ammonium by specialized bacteria, making it available for plants to absorb."
+ },
+ "bio-036": {
+  "question": "Which terrestrial biome is characterized by permafrost, extremely cold temperatures, and low-growing vegetation like mosses and lichens?",
+  "options": [
+   "Tundra",
+   "Taiga",
+   "Savanna",
+   "Temperate Grassland"
+  ],
+  "correct": 0,
+  "explanation": "The Tundra biome is uniquely defined by its permanently frozen subsoil (permafrost), extremely cold conditions, and a short growing season that only supports low-growing plants."
+ },
+ "bio-037": {
+  "question": "What is the primary difference between primary and secondary ecological succession?",
+  "options": [
+   "Primary succession begins on newly formed land without soil, while secondary succession occurs in areas where soil remains after a disturbance.",
+   "Primary succession involves only plants, while secondary succession involves both plants and animals.",
+   "Primary succession leads to a climax community, while secondary succession does not.",
+   "Secondary succession is a much slower process than primary succession."
+  ],
+  "correct": 0,
+  "explanation": "Primary succession starts from bare ground (e.g., volcanic rock) where no soil exists, requiring pioneer species to create soil. Secondary succession occurs in areas where a disturbance has removed vegetation but left the soil intact, allowing for faster recolonization."
+ },
+ "bio-038": {
+  "question": "Which of the following is an example of a \"regulating service\" provided by an ecosystem?",
+  "options": [
+   "Pollination of crops by insects",
+   "Timber for construction",
+   "A scenic view for tourism",
+   "The formation of new soil"
+  ],
+  "correct": 0,
+  "explanation": "Regulating services are benefits obtained from the regulation of ecosystem processes. Pollination by insects directly regulates the production of many crops, making it a key regulating service. Timber is a provisioning service, a scenic view is cultural, and soil formation is a supporting service."
+ },
+ "bio-039": {
+  "question": "Which of the following is considered the leading cause of biodiversity loss globally?",
+  "options": [
+   "Habitat loss and fragmentation",
+   "Pollution from industrial activities",
+   "Climate change and global warming",
+   "Introduction of invasive species"
+  ],
+  "correct": 0,
+  "explanation": "While all options contribute significantly to biodiversity loss, habitat loss and fragmentation, driven by land conversion for human use, is widely recognized as the primary driver globally. It directly eliminates the physical spaces where species can live and thrive."
+ },
+ "bio-040": {
+  "question": "In the coastal wetland scenario, the increased algal blooms leading to \"dead zones\" are most likely linked to a disruption in which biogeochemical cycle?",
+  "options": [
+   "The Nitrogen Cycle, due to excess nutrient runoff.",
+   "The Carbon Cycle, due to increased CO2 absorption.",
+   "The Water Cycle, due to excessive evaporation.",
+   "The Phosphorus Cycle, primarily from atmospheric deposition."
+  ],
+  "correct": 0,
+  "explanation": "Algal blooms, or eutrophication, are commonly caused by an excess of nutrients, particularly nitrogen and phosphorus, entering aquatic systems, often from agricultural runoff or sewage. This over-enrichment stimulates rapid algal growth, which then decomposes and depletes oxygen, creating \"dead zones.\" The Nitrogen Cycle is a primary suspect here."
+ },
+ "bio-041": {
+  "question": "Which of the following processes is NOT typically described by the Central Dogma of Molecular Biology?",
+  "options": [
+   "DNA replication",
+   "Transcription (DNA to RNA)",
+   "Translation (RNA to protein)",
+   "Protein to DNA synthesis"
+  ],
+  "correct": 3,
+  "explanation": "The Central Dogma describes the flow from DNA to RNA to protein. While DNA replicates itself, and RNA can be reverse-transcribed into DNA in specific cases, the synthesis of DNA directly from a protein template is not part of the Central Dogma."
+ },
+ "bio-042": {
+  "question": "What is the primary role of tRNA during translation?",
+  "options": [
+   "To carry the genetic code from the nucleus to the ribosome.",
+   "To synthesize new ribosomal RNA molecules.",
+   "To transport specific amino acids to the ribosome for protein synthesis.",
+   "To unwind the DNA helix during transcription."
+  ],
+  "correct": 2,
+  "explanation": "tRNA (transfer RNA) molecules are crucial for translation. Each tRNA molecule has an anticodon that matches an mRNA codon and carries the corresponding amino acid, delivering it to the ribosome to be added to the growing polypeptide chain."
+ },
+ "bio-043": {
+  "question": "Which of the following is a primary mechanism of epigenetic regulation?",
+  "options": [
+   "Deletion of a gene from the DNA sequence.",
+   "Substitution of one nucleotide for another within a gene.",
+   "Addition of methyl groups to DNA bases, often silencing gene expression.",
+   "Reversal of the Central Dogma, synthesizing DNA from protein."
+  ],
+  "correct": 2,
+  "explanation": "DNA methylation, specifically the addition of methyl groups to cytosine bases, is a key epigenetic mechanism. This modification does not change the DNA sequence but can significantly alter gene expression, often leading to gene silencing."
+ },
+ "bio-044": {
+  "question": "What is the primary function of the Cas9 enzyme in CRISPR gene editing?",
+  "options": [
+   "To synthesize new DNA strands from an RNA template.",
+   "To bind to the promoter region of a gene and initiate transcription.",
+   "To cut DNA at a specific location guided by an RNA molecule.",
+   "To package DNA into nucleosomes within the cell nucleus."
+  ],
+  "correct": 2,
+  "explanation": "The Cas9 enzyme is a nuclease, meaning it cuts DNA. In CRISPR gene editing, it is guided by a specific guide RNA molecule to a precise location in the genome, where it creates a double-strand break, initiating the editing process."
+ },
+ "bio-045": {
+  "question": "What is a common challenge associated with using viral vectors in gene therapy?",
+  "options": [
+   "The inability of viruses to enter human cells.",
+   "The risk of the patient's immune system rejecting the viral vector.",
+   "The difficulty in obtaining sufficient quantities of viral vectors.",
+   "The requirement for viruses to replicate within the patient's cells to deliver the gene."
+  ],
+  "correct": 1,
+  "explanation": "A significant challenge in gene therapy is the patient's immune system. It can recognize the viral vector as foreign and mount an immune response, neutralizing the therapy or causing inflammation. Researchers are working on developing less immunogenic vectors and strategies to suppress immune responses."
+ },
+ "bio-046": {
+  "question": "What is the primary difference between genomics and proteomics?",
+  "options": [
+   "Genomics studies individual genes, while proteomics studies individual proteins.",
+   "Genomics focuses on DNA replication, while proteomics focuses on protein folding.",
+   "Genomics is the study of an organism's entire set of DNA, while proteomics is the study of its entire set of proteins.",
+   "Genomics uses computational tools, while proteomics relies solely on laboratory experiments."
+  ],
+  "correct": 2,
+  "explanation": "Genomics is the large-scale study of the genome, the complete set of an organism's DNA. Proteomics, on the other hand, is the large-scale study of the proteome, the complete set of proteins expressed by a cell or organism at a given time. Both involve large-scale analysis but focus on different molecular components."
+ },
+ "bio-047": {
+  "question": "Which molecular biology field is most directly involved in understanding how an individual's genes affect their response to drugs?",
+  "options": [
+   "Proteomics",
+   "Bioinformatics",
+   "Epigenetics",
+   "Pharmacogenomics"
+  ],
+  "correct": 3,
+  "explanation": "Pharmacogenomics is the specific field that studies how an individual's genetic makeup influences their response to drugs. It aims to predict drug efficacy and potential adverse effects based on genetic variations, a key component of personalized medicine."
+ },
+ "bio-048": {
+  "question": "In the challenge scenario, if the primary goal is to directly correct the point mutation in Gene X, which technology would offer the most precise approach?",
+  "options": [
+   "Traditional viral gene therapy for Gene X replacement.",
+   "Pharmacogenomics to find an existing drug that bypasses the mutation.",
+   "CRISPR-Cas9 gene editing to directly alter the DNA sequence of Gene X.",
+   "Epigenetic modulation to increase expression of Gene Y."
+  ],
+  "correct": 2,
+  "explanation": "CRISPR-Cas9 gene editing is specifically designed for precise alterations of DNA sequences. While gene therapy could introduce a functional copy of Gene X, and epigenetic modulation could increase Gene Y, only CRISPR offers the capability to directly correct the specific point mutation within the patient's own Gene X."
+ },
+ "bio-049": {
+  "question": "Who is credited with first observing microorganisms, opening the door to the field of microbiology?",
+  "options": [
+   "Antonie van Leeuwenhoek",
+   "Louis Pasteur",
+   "Robert Koch",
+   "Alexander Fleming"
+  ],
+  "correct": 0,
+  "explanation": "Antonie van Leeuwenhoek, a Dutch draper and scientist, was the first to observe and describe single-celled organisms, which he called \"animalcules,\" using his self-made microscopes in the 17th century."
+ },
+ "bio-050": {
+  "question": "Which of the following is a key distinguishing feature of bacterial cell walls that is absent in archaea?",
+  "options": [
+   "Cellulose",
+   "Chitin",
+   "Peptidoglycan",
+   "Lipopolysaccharide"
+  ],
+  "correct": 2,
+  "explanation": "Bacterial cell walls are characterized by the presence of peptidoglycan, a polymer unique to bacteria. Archaea have cell walls made of various other materials, but not peptidoglycan, which is a major reason for their classification into separate domains."
+ },
+ "bio-051": {
+  "question": "What is the primary mode of nutrition for fungi?",
+  "options": [
+   "Photosynthesis",
+   "Ingestion of food particles",
+   "Absorptive heterotrophy",
+   "Chemosynthesis"
+  ],
+  "correct": 2,
+  "explanation": "Fungi are absorptive heterotrophs. They secrete digestive enzymes externally onto their food source, breaking down complex organic molecules, and then absorb the resulting smaller nutrient molecules."
+ },
+ "bio-052": {
+  "question": "Which of the following is a defining characteristic of viruses?",
+  "options": [
+   "They possess their own ribosomes for protein synthesis.",
+   "They are free-living, single-celled organisms.",
+   "They are obligate intracellular parasites.",
+   "They have cell walls made of peptidoglycan."
+  ],
+  "correct": 2,
+  "explanation": "Viruses are obligate intracellular parasites, meaning they cannot replicate or carry out metabolic processes independently. They must infect a host cell and utilize its machinery to produce new viral particles."
+ },
+ "bio-053": {
+  "question": "Which of the following is NOT a primary role of the human gut microbiome?",
+  "options": [
+   "Digesting complex carbohydrates",
+   "Synthesizing essential vitamins",
+   "Producing insulin to regulate blood sugar",
+   "Training the immune system"
+  ],
+  "correct": 2,
+  "explanation": "While the gut microbiome is crucial for many physiological processes, the production of insulin to regulate blood sugar is a function of the pancreas, not the gut microbes. They do, however, play a role in nutrient absorption that can indirectly affect blood sugar."
+ },
+ "bio-054": {
+  "question": "Which of the following is NOT a significant factor contributing to the rise of antibiotic resistance?",
+  "options": [
+   "Over-prescription of antibiotics for viral infections.",
+   "Horizontal gene transfer between bacteria.",
+   "Bacteria developing resistance through photosynthesis.",
+   "Antibiotic use in livestock farming."
+  ],
+  "correct": 2,
+  "explanation": "Antibiotic resistance is primarily driven by natural selection, genetic mutations, and gene transfer, not by photosynthesis. Photosynthesis is a metabolic process used by some organisms to produce energy from light, unrelated to antibiotic resistance mechanisms."
+ },
+ "bio-055": {
+  "question": "Which component of the immune system provides specific, memory-based protection against previously encountered pathogens?",
+  "options": [
+   "Skin and mucous membranes",
+   "Phagocytic cells like macrophages",
+   "Adaptive (acquired) immunity",
+   "The inflammatory response"
+  ],
+  "correct": 2,
+  "explanation": "Adaptive (acquired) immunity, primarily involving T cells and B cells, is characterized by its specificity to particular pathogens and its ability to develop immunological memory, leading to a faster and stronger response upon subsequent exposure."
+ },
+ "bio-056": {
+  "question": "Which statement best synthesizes the relationship between humans, microbes, and global health challenges discussed in this level?",
+  "options": [
+   "Microbes are universally harmful and the primary target of our immune system, which can always overcome them.",
+   "Humans are entirely independent of microbes, and all microbial interactions lead to disease.",
+   "Microbes are essential for life and human health, but their rapid evolution, combined with human actions, creates significant challenges like antibiotic resistance and pandemics.",
+   "Antibiotic resistance and pandemics are primarily caused by human genetic mutations, not microbial evolution."
+  ],
+  "correct": 2,
+  "explanation": "This option correctly captures the dual nature of microbes (beneficial and harmful), their evolutionary capacity, and the role of human actions in exacerbating challenges like antibiotic resistance and pandemics. It highlights the complex, interconnected relationship."
+ },
+ "bio-057": {
+  "question": "Which historical figure is often called the \"father of modern neuroscience\" for his detailed mapping of neurons?",
+  "options": [
+   "Santiago Ramón y Cajal",
+   "Luigi Galvani",
+   "Charles Darwin",
+   "Ivan Pavlov"
+  ],
+  "correct": 0,
+  "explanation": "Santiago Ramón y Cajal was a Spanish neuroscientist who made groundbreaking contributions to the understanding of the nervous system's structure, establishing the neuron doctrine which states that the brain is composed of individual cells called neurons."
+ },
+ "bio-058": {
+  "question": "Which part of a neuron is primarily responsible for receiving incoming signals from other neurons?",
+  "options": [
+   "Dendrites",
+   "Axon",
+   "Soma",
+   "Myelin sheath"
+  ],
+  "correct": 0,
+  "explanation": "Dendrites are the branch-like extensions of a neuron that receive chemical signals from the axon terminals of other neurons, initiating the process of information transfer within the nervous system."
+ },
+ "bio-059": {
+  "question": "What is the primary event that triggers the release of neurotransmitters from the presynaptic neuron?",
+  "options": [
+   "Influx of calcium ions",
+   "Binding of neurotransmitters to receptors",
+   "Repolarization of the postsynaptic membrane",
+   "Enzymatic degradation in the synaptic cleft"
+  ],
+  "correct": 0,
+  "explanation": "When an action potential arrives at the presynaptic terminal, it opens voltage-gated calcium channels. The influx of calcium ions into the presynaptic terminal is the crucial signal that causes synaptic vesicles to fuse with the membrane and release neurotransmitters."
+ },
+ "bio-060": {
+  "question": "Which brain region is primarily associated with vital functions like heart rate, breathing, and blood pressure?",
+  "options": [
+   "Medulla oblongata",
+   "Hippocampus",
+   "Frontal lobe",
+   "Cerebellum"
+  ],
+  "correct": 0,
+  "explanation": "The medulla oblongata, located in the brainstem, controls essential autonomic functions necessary for survival, such as regulating heart rate, breathing, and blood pressure, making it a critical component of the nervous system."
+ },
+ "bio-061": {
+  "question": "Which brain structure is critically involved in the consolidation of new declarative memories?",
+  "options": [
+   "Hippocampus",
+   "Cerebellum",
+   "Amygdala",
+   "Brainstem"
+  ],
+  "correct": 0,
+  "explanation": "The hippocampus is a vital component of the limbic system, essential for transforming new experiences and facts from short-term memory into long-term declarative memories. Damage to this area, as seen in patient H.M., severely impairs the ability to form new memories."
+ },
+ "bio-062": {
+  "question": "Which brain structure is considered the \"master clock\" that regulates circadian rhythms?",
+  "options": [
+   "Suprachiasmatic nucleus (SCN)",
+   "Amygdala",
+   "Cerebellum",
+   "Frontal cortex"
+  ],
+  "correct": 0,
+  "explanation": "The suprachiasmatic nucleus (SCN), located in the hypothalamus, acts as the body's master clock, receiving light input from the eyes and orchestrating various circadian rhythms, including the sleep-wake cycle, hormone release, and body temperature."
+ },
+ "bio-063": {
+  "question": "Who coined the term \"fixed action pattern\" and conducted influential studies on innate behaviors like egg retrieval in geese?",
+  "options": [
+   "Konrad Lorenz",
+   "Ivan Pavlov",
+   "B.F. Skinner",
+   "Sigmund Freud"
+  ],
+  "correct": 0,
+  "explanation": "Konrad Lorenz was a prominent ethologist who extensively studied innate behaviors in animals, including the concept of fixed action patterns, which are highly stereotyped, unlearned behavioral sequences triggered by specific stimuli."
+ },
+ "bio-064": {
+  "question": "In a sudden \"fight or flight\" response, which brain structure is primarily responsible for the rapid, initial emotional processing of a threat?",
+  "options": [
+   "Amygdala",
+   "Cerebellum",
+   "Hippocampus",
+   "Occipital Lobe"
+  ],
+  "correct": 0,
+  "explanation": "The amygdala, a key part of the limbic system, plays a crucial role in processing emotions, particularly fear. It receives rapid sensory input via a \"low road\" pathway, allowing for an immediate, often unconscious, emotional response to potential threats, initiating the \"fight or flight\" cascade."
+ },
+ "bio-065": {
+  "question": "What is the primary distinction between traditional biotechnology and modern genetic engineering?",
+  "options": [
+   "Modern genetic engineering involves direct manipulation of DNA, while traditional biotechnology relies on indirect methods like selective breeding or fermentation.",
+   "Traditional biotechnology focuses on microbes, while modern genetic engineering only works with plants and animals.",
+   "Modern genetic engineering is much older than traditional biotechnology.",
+   "Traditional biotechnology uses advanced laboratory equipment, whereas modern genetic engineering does not."
+  ],
+  "correct": 0,
+  "explanation": "Modern genetic engineering, pioneered in the 1970s, directly alters an organism's genetic material (DNA). Traditional biotechnology, on the other hand, involves older, less precise methods like selective breeding or using microorganisms for fermentation, without direct manipulation of genes."
+ },
+ "bio-066": {
+  "question": "Which genetic engineering tool is often referred to as \"molecular scissors\" due to its ability to cut DNA at specific recognition sequences?",
+  "options": [
+   "Restriction enzyme",
+   "DNA ligase",
+   "Plasmid",
+   "Cas9 protein (without guide RNA)"
+  ],
+  "correct": 0,
+  "explanation": "Restriction enzymes are specific enzymes that recognize particular DNA sequences and cut the DNA at or near those sites, effectively acting as \"molecular scissors.\" DNA ligase joins DNA fragments, and plasmids are vectors for carrying DNA."
+ },
+ "bio-067": {
+  "question": "Which of the following is a primary benefit of genetically modified Bt corn?",
+  "options": [
+   "It produces a protein that is toxic to certain insect pests, reducing the need for chemical insecticides.",
+   "It is resistant to drought, allowing it to grow in arid regions without irrigation.",
+   "It has an enhanced nutritional profile, specifically higher levels of Vitamin A.",
+   "It can fix nitrogen from the atmosphere, reducing the need for nitrogen fertilizers."
+  ],
+  "correct": 0,
+  "explanation": "Bt corn contains a gene from *Bacillus thuringiensis* that produces a protein effective against insect pests, thus reducing the reliance on chemical insecticides. Golden Rice has enhanced Vitamin A, and drought resistance is a different GM trait."
+ },
+ "bio-068": {
+  "question": "What is the primary purpose of \"BioBricks\" in synthetic biology?",
+  "options": [
+   "To serve as standardized, interchangeable DNA sequences with specific biological functions, facilitating the assembly of complex genetic circuits.",
+   "To provide a physical structure for growing bacteria in a laboratory.",
+   "To generate random mutations in DNA for evolutionary studies.",
+   "To measure the metabolic output of engineered organisms."
+  ],
+  "correct": 0,
+  "explanation": "BioBricks are standardized DNA parts designed for easy assembly, allowing synthetic biologists to combine different genetic elements with predictable functions, much like LEGO bricks. This modularity is key to designing and building new biological systems."
+ },
+ "bio-069": {
+  "question": "What is a key advantage of using synthetic biology to produce advanced biofuels, compared to traditional biofuels like corn ethanol?",
+  "options": [
+   "Synthetic biology can engineer organisms to produce fuels that are chemically identical to gasoline or diesel, and can potentially utilize non-food biomass.",
+   "Synthetic biology biofuels are significantly cheaper to produce at scale right now.",
+   "Synthetic biology biofuels do not require any land for production.",
+   "Synthetic biology biofuels produce no carbon emissions when burned."
+  ],
+  "correct": 0,
+  "explanation": "Synthetic biology aims to engineer microorganisms to produce a wider range of fuels, often with higher energy density, and can utilize feedstocks that do not compete with food crops (like waste biomass or algae). While costs are still a challenge, the potential for non-food feedstocks and advanced fuel types is a major advantage."
+ },
+ "bio-070": {
+  "question": "What is the primary aim of expanding the genetic alphabet in xenobiology?",
+  "options": [
+   "To encode new, unnatural amino acids, leading to proteins with novel functions and properties.",
+   "To make DNA replication more efficient and faster in synthetic organisms.",
+   "To create bacteria that are resistant to all known antibiotics.",
+   "To simplify the process of gene editing using CRISPR-Cas9."
+  ],
+  "correct": 0,
+  "explanation": "By adding unnatural base pairs to the genetic alphabet, researchers aim to expand the number of possible codons, which in turn allows for the incorporation of new amino acids into proteins. This could lead to proteins with functions not found in nature, opening up new possibilities for therapeutics and materials."
+ },
+ "bio-071": {
+  "question": "What is the primary ethical concern associated with \"germline gene editing\" in humans?",
+  "options": [
+   "Germline edits are heritable, meaning they would be passed down to future generations, raising concerns about unforeseen long-term consequences and societal implications.",
+   "Germline editing is currently too expensive to be widely accessible, making it impractical.",
+   "Germline editing only affects non-reproductive cells, so its impact is limited to the individual.",
+   "Germline editing uses outdated technology that is less precise than somatic gene editing."
+  ],
+  "correct": 0,
+  "explanation": "The main concern with germline gene editing is its heritability. Changes made to germline cells (sperm, eggs, or embryos) would be passed on to all subsequent generations, introducing permanent alterations into the human gene pool with potentially unpredictable and irreversible consequences for future humans and society."
+ },
+ "bio-072": {
+  "question": "When designing a synthetic biology solution for an environmental problem, what is a crucial initial step before implementing any genetic modifications?",
+  "options": [
+   "Thoroughly identifying the specific biological problem or bottleneck that the engineered system needs to address.",
+   "Immediately synthesizing the longest possible DNA sequence for the desired function.",
+   "Ignoring all potential ethical concerns to speed up the development process.",
+   "Focusing solely on cost-effectiveness without considering biological feasibility."
+  ],
+  "correct": 0,
+  "explanation": "A crucial initial step is thorough problem identification. Understanding the specific biological mechanisms contributing to the environmental problem allows for targeted and effective design of an engineered solution, ensuring that the chosen biological approach is relevant and impactful."
+ },
+ "bio-073": {
+  "question": "Which of the following topics will NOT be a primary focus of \"The Future of Life\" level?",
+  "options": [
+   "De-extinction and genetic engineering",
+   "The search for extraterrestrial life (astrobiology)",
+   "The origins of life on early Earth",
+   "Artificial life and post-biological evolution"
+  ],
+  "correct": 2,
+  "explanation": "While the origins of life on early Earth are fundamental to biology, this level specifically focuses on the *future* trajectory of life, including human intervention, extraterrestrial life, and advanced forms of existence. The other options are core themes."
+ },
+ "bio-074": {
+  "question": "Which of the following is a primary ethical concern regarding de-extinction efforts?",
+  "options": [
+   "The lack of suitable surrogate mothers for extinct species.",
+   "The potential for resurrected species to introduce new diseases to existing ecosystems.",
+   "The cost of de-extinction being too high compared to traditional conservation.",
+   "The difficulty in obtaining complete and undamaged ancient DNA."
+  ],
+  "correct": 1,
+  "explanation": "While all options present challenges, the potential for resurrected species to introduce new diseases or disrupt existing ecosystems is a significant ethical and ecological concern. The other options are primarily technical or resource-based challenges."
+ },
+ "bio-075": {
+  "question": "Which of the following is considered a potential biosignature that astrobiologists search for in exoplanet atmospheres?",
+  "options": [
+   "High concentrations of helium.",
+   "Significant amounts of water vapor in cold, dry environments.",
+   "Unusual ratios of oxygen and methane, suggesting biological activity.",
+   "The presence of carbon dioxide alone."
+  ],
+  "correct": 2,
+  "explanation": "While water vapor and carbon dioxide are important, a *disequilibrium* of gases like oxygen and methane is a stronger biosignature. This specific combination is often produced by living organisms on Earth and is difficult to explain by non-biological processes alone."
+ },
+ "bio-076": {
+  "question": "Which form of panspermia suggests that microorganisms could survive a journey through space embedded within rocks ejected by asteroid impacts?",
+  "options": [
+   "Directed panspermia",
+   "Radiopanspermia",
+   "Lithopanspermia",
+   "Pseudopanspermia"
+  ],
+  "correct": 2,
+  "explanation": "Lithopanspermia specifically describes the transfer of microbial life within rock fragments, such as those ejected from a planet by a large impact. Directed panspermia implies intentional seeding, while the others are not recognized scientific terms for this mechanism."
+ },
+ "bio-077": {
+  "question": "For the exoplanet Aqua-Prime, an ocean world with potential volcanic activity, which gas combination would be a particularly strong indicator of biological activity if detected in its atmosphere?",
+  "options": [
+   "High levels of nitrogen and water vapor.",
+   "Significant amounts of sulfur dioxide and carbon dioxide.",
+   "A persistent combination of methane and oxygen in disequilibrium.",
+   "Trace amounts of noble gases like argon and neon."
+  ],
+  "correct": 2,
+  "explanation": "While nitrogen and water are atmospheric components, and sulfur dioxide/carbon dioxide can come from volcanoes, a persistent disequilibrium of methane and oxygen is a very strong biosignature. Both are reactive gases, and their co-existence at significant levels usually requires constant biological production to replenish them."
+ },
+ "bio-078": {
+  "question": "What was a significant achievement of Craig Venter's team in the field of synthetic biology in 2010?",
+  "options": [
+   "They successfully de-extincted the woolly mammoth.",
+   "They created the first synthetic cell with a completely synthetic genome.",
+   "They discovered a new form of extraterrestrial life on Mars.",
+   "They developed the first commercially viable biofuel from engineered algae."
+  ],
+  "correct": 1,
+  "explanation": "Craig Venter's team achieved a major milestone by creating *Mycoplasma laboratorium*, a cell \"booted up\" with a completely synthetic genome, demonstrating the ability to design and build a living organism from scratch. This was a foundational step in synthetic biology."
+ },
+ "bio-079": {
+  "question": "Which of the following is a primary ethical concern regarding the use of CRISPR-Cas9 for human germline editing?",
+  "options": [
+   "The technology is too expensive for widespread use.",
+   "It only works on a limited number of genetic diseases.",
+   "The potential for unintended genetic consequences and the creation of \"designer babies\" with enhanced traits.",
+   "The difficulty in obtaining sufficient quantities of DNA for editing."
+  ],
+  "correct": 2,
+  "explanation": "While cost and limitations are practical concerns, the ethical debate around germline editing primarily focuses on the irreversible changes to the human gene pool and the slippery slope towards non-medical enhancements, often termed \"designer babies,\" which raise profound societal and ethical questions."
+ },
+ "bio-080": {
+  "question": "In the Cosmic Ark Challenge, if you were to design a designer organism specifically for atmospheric modification on Elysium (high CO2, low O2), what would be its most crucial engineered capability?",
+  "options": [
+   "Enhanced ability to fix nitrogen from the atmosphere.",
+   "Superior photosynthetic efficiency, perhaps utilizing different light spectra.",
+   "Extreme resistance to high radiation levels.",
+   "The ability to break down complex inorganic compounds."
+  ],
+  "correct": 1,
+  "explanation": "To modify an atmosphere with high CO2 and low O2, an organism with superior photosynthetic efficiency would be most crucial. Photosynthesis consumes CO2 and releases O2, directly addressing the atmospheric imbalance. While other capabilities are useful, this directly tackles the primary atmospheric challenge."
+ }
+}

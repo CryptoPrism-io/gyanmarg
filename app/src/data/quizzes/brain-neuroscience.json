@@ -1,0 +1,68 @@
+{
+ "brain-002": {
+  "question": "What does \"neurons that fire together, wire together\" mean?",
+  "options": [
+   "Brain cells are connected by wires",
+   "Repeated activation of neural pathways strengthens their connections",
+   "Neurons communicate through electrical wires",
+   "The brain generates electricity like a power plant"
+  ],
+  "correct": 1,
+  "explanation": "Hebbian learning describes how repeated co-activation of neurons strengthens their synaptic connections, forming the basis of learning and memory."
+ },
+ "brain-004": {
+  "question": "Which brainwave state is associated with creativity and relaxed awareness?",
+  "options": [
+   "Beta waves (13-30 Hz)",
+   "Alpha waves (8-13 Hz)",
+   "Delta waves (0.5-4 Hz)",
+   "Gamma waves (30-100 Hz)"
+  ],
+  "correct": 1,
+  "explanation": "Alpha waves (8-13 Hz) are associated with relaxed awareness and creativity. This is why creative insights often come during relaxed states like showering or walking."
+ },
+ "brain-007": {
+  "question": "Why is active recall more effective than re-reading?",
+  "options": [
+   "It takes more time",
+   "It strengthens retrieval pathways and identifies knowledge gaps",
+   "It's more relaxing",
+   "It requires less effort"
+  ],
+  "correct": 1,
+  "explanation": "Active recall strengthens the neural pathways used to retrieve information and reveals what you actually know versus what feels familiar. The productive struggle of retrieval enhances memory formation."
+ },
+ "brain-010": {
+  "question": "What happens in your brain during deep sleep (N3)?",
+  "options": [
+   "The brain shuts down completely",
+   "Rapid eye movements and dreaming occur",
+   "Memory consolidation and glymphatic cleaning occur",
+   "The brain becomes more active than during waking"
+  ],
+  "correct": 2,
+  "explanation": "During deep sleep (N3), the brain consolidates declarative memories by replaying learning from the day, and the glymphatic system clears metabolic waste including beta-amyloid proteins."
+ },
+ "brain-016": {
+  "question": "What is BDNF and why is it important for the brain?",
+  "options": [
+   "A type of brain cell that stores memories",
+   "A protein that promotes neuron growth and supports learning",
+   "A hormone that causes sleepiness",
+   "A neurotransmitter for focus"
+  ],
+  "correct": 1,
+  "explanation": "Brain-Derived Neurotrophic Factor (BDNF) is a protein that supports neuron survival, promotes growth of new neurons and synapses, and enhances learning and memory. Exercise dramatically increases BDNF production."
+ },
+ "brain-019": {
+  "question": "How does chronic stress affect the hippocampus?",
+  "options": [
+   "It makes the hippocampus grow larger",
+   "It has no effect on the hippocampus",
+   "It causes the hippocampus to shrink, impairing memory",
+   "It only affects the hippocampus during sleep"
+  ],
+  "correct": 2,
+  "explanation": "Chronic high cortisol levels cause hippocampal atrophy (shrinkage), impairing memory formation and recall. This is why chronic stress makes it hard to learn and remember."
+ }
+}

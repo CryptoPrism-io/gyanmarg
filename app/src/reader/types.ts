@@ -1,7 +1,8 @@
 import type { ComponentType } from 'react';
 import type { PathwayLesson } from '@/types';
+import type { Quiz } from '@/lib/quizzes';
 
-export type CardType = 'overview' | 'content' | 'quote' | 'table' | 'takeaway' | 'action' | 'visualization';
+export type CardType = 'overview' | 'content' | 'quote' | 'table' | 'takeaway' | 'action' | 'visualization' | 'quiz';
 
 /** One screen of a lesson. Layouts render these and nothing else, so a new reading mode never parses lesson text. */
 export interface Card {
@@ -19,6 +20,8 @@ export interface Card {
   vizId?: string;
   quote?: { text: string; cite?: string };
   table?: { headers: string[]; rows: string[][] };
+  /** Options already in display order. */
+  quiz?: Quiz;
 }
 
 /** Where the reader goes after this lesson. */
@@ -32,11 +35,14 @@ export interface NextStop {
 }
 
 export interface ReaderLayoutProps {
+  moduleId: string;
   lesson: PathwayLesson;
   cards: Card[];
   /** Call when the reader reaches the end. Safe to call more than once. */
   onComplete: () => void;
   next: NextStop;
+  /** The card to open at, from a feed post. 0 for the start of the lesson. */
+  start: number;
 }
 
 export type ReaderLayout = ComponentType<ReaderLayoutProps>;

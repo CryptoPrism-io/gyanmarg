@@ -1,9 +1,9 @@
 import { useRef, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { Download, LogOut, RefreshCw, Upload } from 'lucide-react';
-import { IMPLEMENTED_MODES, READER_MODE_LABELS } from '@/reader/layouts';
+import { READER_MODE_LABELS } from '@/reader/layouts';
 import { KEYS } from '@/state/keys';
-import { toPrefsData, toProgressData, type ReaderPrefs } from '@/state/migrate';
+import { READER_MODES, toPrefsData, toProgressData, type ReaderPrefs } from '@/state/migrate';
 import { usePrefs } from '@/state/prefs';
 import { useProgress } from '@/state/progress';
 import { isSyncConfigured, loadSync, useSession } from '@/sync/session';
@@ -72,7 +72,7 @@ function Reading() {
     <Section title="Reading">
       <fieldset>
         <legend className="mb-2 text-sm text-[var(--color-text-muted)]">Reading mode</legend>
-        {IMPLEMENTED_MODES.map((mode) => (
+        {READER_MODES.map((mode) => (
           <label key={mode} className="flex min-h-[56px] cursor-pointer items-center gap-3 py-2">
             <input type="radio" name="mode" value={mode} checked={reader.mode === mode} onChange={() => setReader({ mode })} className="h-5 w-5 accent-[var(--color-accent)]" />
             <span>
@@ -89,7 +89,7 @@ function Reading() {
         <Toggle label="Show XP" checked={reader.showXp} onChange={set('showXp')} />
         <Toggle label="Show streak" checked={reader.showStreak} onChange={set('showStreak')} />
         <Toggle label="Celebrations" hint="A small animation when a lesson ends." checked={reader.celebrations} onChange={set('celebrations')} />
-        <Toggle label="Quiz checks" hint="Coming in a later update." checked={reader.quizzes} onChange={set('quizzes')} disabled />
+        <Toggle label="Quiz checks" hint="One quick question before a lesson ends. Never blocks Next." checked={reader.quizzes} onChange={set('quizzes')} />
       </div>
 
       <div className="mt-6">

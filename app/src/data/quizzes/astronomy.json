@@ -1,0 +1,794 @@
+{
+ "astro-009": {
+  "question": "What was a crucial discovery that proved the existence of galaxies beyond the Milky Way?",
+  "options": [
+   "Edwin Hubble's identification of Cepheid variables in the Andromeda Nebula",
+   "Vera Rubin's observations of galaxy rotation curves",
+   "The detection of the Cosmic Microwave Background radiation",
+   "The first image of a black hole by the Event Horizon Telescope"
+  ],
+  "correct": 0,
+  "explanation": "Edwin Hubble's meticulous observations of Cepheid variable stars in the Andromeda Nebula (M31) allowed him to determine its immense distance, proving it was a separate galaxy far beyond our own, thus expanding the known universe."
+ },
+ "astro-010": {
+  "question": "Which type of galaxy is characterized by a smooth, featureless, ellipsoidal shape and typically contains older, redder stars with little ongoing star formation?",
+  "options": [
+   "Elliptical galaxy",
+   "Spiral galaxy",
+   "Irregular galaxy",
+   "Barred spiral galaxy"
+  ],
+  "correct": 0,
+  "explanation": "Elliptical galaxies are known for their smooth, oval shapes and lack of active star formation, leading to a population dominated by older, redder stars. Spiral and irregular galaxies typically have ongoing star formation and distinct structural features."
+ },
+ "astro-011": {
+  "question": "What observational evidence led Vera Rubin and her colleagues to conclude the existence of dark matter halos around galaxies?",
+  "options": [
+   "The unexpected flatness of galaxy rotation curves at large distances from the galactic center",
+   "The detection of gravitational waves from merging black holes",
+   "The expansion of the universe at an accelerating rate",
+   "The presence of supermassive black holes at the centers of galaxies"
+  ],
+  "correct": 0,
+  "explanation": "Vera Rubin's work on galaxy rotation curves showed that stars and gas far from the galactic center orbit much faster than expected based on visible matter alone. This implied the presence of a large amount of unseen mass – dark matter – extending far beyond the visible galaxy."
+ },
+ "astro-012": {
+  "question": "What term describes the largest known structures in the universe, characterized by vast interconnected filaments and walls of galaxies and galaxy clusters surrounding immense, empty regions?",
+  "options": [
+   "The Cosmic Web",
+   "A galaxy cluster",
+   "A supercluster",
+   "The Local Group"
+  ],
+  "correct": 0,
+  "explanation": "The Cosmic Web refers to the largest-scale structure of the universe, where galaxies and clusters are arranged in a network of filaments and walls enclosing vast voids. Superclusters are components of this web, and galaxy clusters and groups are smaller, gravitationally bound structures within it."
+ },
+ "astro-013": {
+  "question": "What is a primary benefit of using online astronomical databases like the SDSS SkyServer for learning about galaxies?",
+  "options": [
+   "It provides access to real observational data, allowing for direct exploration and classification of galaxies.",
+   "It allows users to control powerful ground-based telescopes in real-time.",
+   "It generates entirely fictional galaxies for educational purposes.",
+   "It is the only way for professional astronomers to publish their research."
+  ],
+  "correct": 0,
+  "explanation": "Online astronomical databases like SDSS SkyServer provide public access to vast amounts of real observational data and images. This enables anyone to explore, identify, and classify actual galaxies, fostering a deeper understanding of cosmic structures without needing to operate a physical telescope."
+ },
+ "astro-014": {
+  "question": "What is the primary mechanism by which Active Galactic Nuclei (AGN) are believed to influence the evolution of their host galaxies?",
+  "options": [
+   "AGN feedback, where powerful radiation and jets heat and expel gas, suppressing star formation.",
+   "The direct gravitational pull of the supermassive black hole on distant stars.",
+   "The creation of new stars by the intense radiation from the accretion disk.",
+   "AGN provide the primary source of dark matter for the galaxy's halo."
+  ],
+  "correct": 0,
+  "explanation": "AGN feedback is a crucial process where the intense energy output (radiation and jets) from the active supermassive black hole can heat and expel gas from the host galaxy. This process can suppress star formation and significantly impact the galaxy's overall growth and evolution."
+ },
+ "astro-015": {
+  "question": "Which of the following concepts from this level represents the largest known structure in the universe?",
+  "options": [
+   "The Cosmic Web",
+   "A supercluster like Laniakea",
+   "A galaxy cluster like Virgo",
+   "A barred spiral galaxy like the Milky Way"
+  ],
+  "correct": 0,
+  "explanation": "The Cosmic Web, composed of interconnected filaments and walls of galaxies and clusters, is the largest known structure in the universe. Superclusters, galaxy clusters, and individual galaxies are progressively smaller components within this grand structure."
+ },
+ "astro-016": {
+  "question": "In the \"Galaxia Nova\" challenge scenario, the galaxy is described as having an active central region emitting strong X-rays and radio waves. What does this strongly suggest about the galaxy's core?",
+  "options": [
+   "It hosts an Active Galactic Nucleus (AGN) powered by an accreting supermassive black hole.",
+   "It is undergoing a period of extremely rapid star formation across its entire disk.",
+   "It is a rare type of galaxy that does not contain any dark matter.",
+   "It is about to merge with a much larger galaxy, triggering a supernova explosion."
+  ],
+  "correct": 0,
+  "explanation": "Strong X-ray and radio emissions from a galaxy's central region are classic indicators of an Active Galactic Nucleus (AGN). This activity is powered by a supermassive black hole at the galaxy's core, accreting surrounding matter and emitting intense radiation."
+ },
+ "astro-017": {
+  "question": "Which of the following best describes the primary focus of cosmology?",
+  "options": [
+   "The scientific study of the universe's origin, evolution, and large-scale structure.",
+   "The study of individual galaxies and their formation.",
+   "The philosophical contemplation of extraterrestrial life.",
+   "The analysis of planetary systems and their habitability."
+  ],
+  "correct": 0,
+  "explanation": "Cosmology is a broad scientific field dedicated to understanding the universe as a whole, encompassing its beginning, its development over billions of years, and its overall structure. It seeks to answer fundamental questions about existence on the grandest scale."
+ },
+ "astro-018": {
+  "question": "Which of the following is NOT considered a primary pillar of evidence supporting the Big Bang theory?",
+  "options": [
+   "The observed expansion of the universe.",
+   "The existence of dark matter and dark energy.",
+   "The cosmic microwave background radiation.",
+   "The abundance of light elements (hydrogen, helium, lithium)."
+  ],
+  "correct": 1,
+  "explanation": "While dark matter and dark energy are crucial components of our current cosmological model, their existence is inferred from gravitational effects and accelerated expansion, not direct evidence for the Big Bang's initial conditions in the same way as expansion, CMB, and light element abundance are."
+ },
+ "astro-019": {
+  "question": "What event approximately 380,000 years after the Big Bang led to the formation of the Cosmic Microwave Background?",
+  "options": [
+   "The first stars began to fuse hydrogen into helium.",
+   "Protons and electrons combined to form neutral atoms, making the universe transparent.",
+   "Dark matter began to dominate the universe's energy density.",
+   "The universe underwent a period of rapid cosmic inflation."
+  ],
+  "correct": 1,
+  "explanation": "The CMB formed during the epoch of recombination, when the universe cooled enough for charged protons and electrons to combine into neutral hydrogen atoms. This allowed photons to decouple from matter and travel freely, creating the \"first light\" we observe as the CMB today."
+ },
+ "astro-020": {
+  "question": "According to Hubble's Law, what does a greater redshift in a distant galaxy's light indicate?",
+  "options": [
+   "The galaxy is moving towards us at a faster speed.",
+   "The galaxy is older and contains more heavy elements.",
+   "The galaxy is farther away and receding faster from us.",
+   "The galaxy is experiencing stronger gravitational lensing effects."
+  ],
+  "correct": 2,
+  "explanation": "A greater redshift implies that the light waves have been stretched more significantly due to the expansion of space. This stretching directly correlates with a greater distance and a faster recessional velocity, as described by Hubble's Law."
+ },
+ "astro-021": {
+  "question": "Why does Hubble's Law generally NOT apply to galaxies within our own Local Group, like the Andromeda galaxy?",
+  "options": [
+   "These galaxies are moving faster than the speed of light, violating the law.",
+   "Hubble's Law only applies to galaxies that are actively forming new stars.",
+   "Local gravitational forces between nearby galaxies are stronger than the cosmic expansion.",
+   "The light from these galaxies is not redshifted, making velocity measurements impossible."
+  ],
+  "correct": 2,
+  "explanation": "For galaxies in close proximity, such as those within the Local Group, their mutual gravitational attraction can overcome the general expansion of the universe, causing them to move towards each other. Hubble's Law is most accurate for galaxies far enough away that the cosmic expansion is the dominant factor in their relative motion."
+ },
+ "astro-022": {
+  "question": "What is the primary reason why heavier elements like carbon and oxygen were NOT formed during Big Bang Nucleosynthesis?",
+  "options": [
+   "The universe was too cold to allow any nuclear fusion to occur.",
+   "Magnetic monopoles interfered with the fusion processes of heavier elements.",
+   "The universe cooled and expanded too quickly to sustain the reactions needed for heavier elements.",
+   "Dark matter particles prevented the heavier elements from forming stable nuclei."
+  ],
+  "correct": 2,
+  "explanation": "Big Bang Nucleosynthesis lasted only for a few minutes. While hot enough for light element fusion, the universe rapidly expanded and cooled, preventing the sustained conditions necessary for the formation of elements heavier than lithium. These heavier elements are primarily forged much later in the cores of stars."
+ },
+ "astro-023": {
+  "question": "Which event on the cosmic timeline marks the end of the \"Dark Ages\" and the beginning of the formation of the first stars?",
+  "options": [
+   "Big Bang Nucleosynthesis",
+   "The recombination epoch and release of the CMB",
+   "Reionization, where the first stars and quasars emitted UV light",
+   "The epoch of cosmic inflation"
+  ],
+  "correct": 2,
+  "explanation": "The Dark Ages were a period after recombination when the universe was filled with neutral hydrogen and helium, and no stars existed. The end of this period, marked by reionization, occurred when the first stars and quasars formed, emitting ultraviolet light that reionized the neutral gas."
+ },
+ "astro-024": {
+  "question": "A distant galaxy is observed to have a very high redshift and appears to be receding from us at an accelerating rate. Which two concepts from cosmology are most directly relevant to understanding this observation?",
+  "options": [
+   "Big Bang Nucleosynthesis and the formation of the first stars.",
+   "The Cosmic Microwave Background and the Dark Ages.",
+   "Hubble's Law and the influence of Dark Energy.",
+   "Cosmic Inflation and the elimination of magnetic monopoles."
+  ],
+  "correct": 2,
+  "explanation": "A high redshift and recessional speed directly relate to Hubble's Law, which describes the expansion of the universe. The *accelerating* rate of recession is attributed to the influence of dark energy, a mysterious force causing the universe's expansion to speed up over time."
+ },
+ "astro-025": {
+  "question": "What percentage of the universe's total mass and energy is estimated to be composed of visible matter (stars, planets, gas)?",
+  "options": [
+   "Approximately 5%",
+   "Approximately 27%",
+   "Approximately 68%",
+   "Approximately 95%"
+  ],
+  "correct": 0,
+  "explanation": "Visible matter, including stars, planets, and gas, accounts for only about 5% of the universe's total mass and energy. The remaining 95% is attributed to dark matter and dark energy."
+ },
+ "astro-026": {
+  "question": "Which of the following phenomena provides direct evidence for dark matter by showing a separation between visible and invisible mass after a cosmic collision?",
+  "options": [
+   "Galaxy rotation curves",
+   "Cosmic Microwave Background (CMB)",
+   "Gravitational lensing in the Bullet Cluster",
+   "The accelerating expansion of the universe"
+  ],
+  "correct": 2,
+  "explanation": "The Bullet Cluster provides compelling evidence for dark matter through gravitational lensing, which shows the dark matter passing through the collision while the visible gas is slowed down and separated, demonstrating that dark matter is a distinct entity."
+ },
+ "astro-027": {
+  "question": "What is the primary reason why Massive Astrophysical Compact Halo Objects (MACHOs) are largely ruled out as the main component of dark matter?",
+  "options": [
+   "They interact too strongly with light, making them visible.",
+   "They are too light to provide the necessary gravitational pull.",
+   "Microlensing surveys have found too few of them to account for the observed dark matter.",
+   "They would have decayed into visible particles by now."
+  ],
+  "correct": 2,
+  "explanation": "Microlensing surveys, designed to detect MACHOs, observed far fewer events than would be required if MACHOs constituted a significant fraction of dark matter. This suggests they are not the primary component."
+ },
+ "astro-028": {
+  "question": "Which type of gravitational lensing is characterized by subtle, systematic distortions in the shapes of millions of distant galaxies, used to map large-scale dark matter distribution?",
+  "options": [
+   "Strong lensing",
+   "Microlensing",
+   "Weak lensing",
+   "Reflective lensing"
+  ],
+  "correct": 2,
+  "explanation": "Weak lensing involves tiny, systematic distortions of background galaxy shapes, which, when analyzed statistically over large areas, allow astronomers to map the distribution of dark matter on cosmic scales."
+ },
+ "astro-029": {
+  "question": "If a galaxy cluster exhibits strong gravitational lensing, creating prominent arcs and multiple images of background galaxies, what does this primarily indicate about the cluster?",
+  "options": [
+   "The cluster is primarily composed of visible gas and dust.",
+   "The cluster is rapidly expanding due to dark energy.",
+   "The cluster possesses a significantly large total mass, including a substantial dark matter component.",
+   "The cluster is very old and has ceased forming new stars."
+  ],
+  "correct": 2,
+  "explanation": "Strong gravitational lensing effects, such as arcs and multiple images, are direct consequences of a very strong gravitational field. This implies that the lensing cluster has a very large total mass, far exceeding what can be accounted for by its visible matter alone, thus pointing to a substantial dark matter component."
+ },
+ "astro-030": {
+  "question": "What type of celestial object was used as a \"standard candle\" to discover the accelerating expansion of the universe?",
+  "options": [
+   "Cepheid variable stars",
+   "Type Ia supernovae",
+   "Quasars",
+   "Gamma-ray bursts"
+  ],
+  "correct": 1,
+  "explanation": "Type Ia supernovae are stellar explosions that reach a consistent peak luminosity, making them excellent \"standard candles\" for measuring cosmic distances and, ultimately, the expansion rate of the universe."
+ },
+ "astro-031": {
+  "question": "According to the ΛCDM model and the observed accelerating expansion, what is the most likely ultimate fate of the universe?",
+  "options": [
+   "A \"Big Crunch,\" where the universe collapses back on itself.",
+   "A \"Big Rip,\" where dark energy tears apart all matter.",
+   "A \"Big Freeze\" (Heat Death), where the universe expands indefinitely, becoming cold and empty.",
+   "It will reach a static equilibrium, neither expanding nor contracting."
+  ],
+  "correct": 2,
+  "explanation": "The accelerating expansion driven by dark energy suggests that the universe will continue to expand indefinitely, leading to a \"Big Freeze\" or Heat Death, where it becomes increasingly cold, dark, and empty as stars die out and matter disperses."
+ },
+ "astro-032": {
+  "question": "Which statement accurately describes the primary roles of both dark matter and dark energy in the universe?",
+  "options": [
+   "Dark matter causes the universe to expand, while dark energy holds galaxies together.",
+   "Dark matter provides extra gravity for structure formation, and dark energy drives the universe's accelerating expansion.",
+   "Both dark matter and dark energy are forms of exotic visible matter that emit faint light.",
+   "Dark matter is a relic of the Big Bang, and dark energy is a hypothetical particle we hope to find soon."
+  ],
+  "correct": 1,
+  "explanation": "Dark matter's gravitational pull is essential for the formation and stability of galaxies and clusters, while dark energy is the mysterious repulsive force responsible for the observed accelerating expansion of the universe."
+ },
+ "astro-033": {
+  "question": "Which of the following best describes the overarching theme of space exploration history?",
+  "options": [
+   "A story of human curiosity, technological innovation, and international cooperation.",
+   "Primarily a military competition between superpowers to gain strategic advantage.",
+   "Mainly an effort to find new planets for human colonization.",
+   "Exclusively focused on sending humans to distant galaxies."
+  ],
+  "correct": 0,
+  "explanation": "Space exploration history is a rich tapestry of human curiosity and ingenuity, driven by scientific discovery, technological advancement, and increasingly, international collaboration, rather than solely military or colonization goals."
+ },
+ "astro-034": {
+  "question": "What event officially marked the beginning of the Space Race?",
+  "options": [
+   "The launch of Sputnik 1 by the Soviet Union.",
+   "Yuri Gagarin becoming the first human in space.",
+   "President Kennedy's speech committing to a Moon landing.",
+   "The establishment of NASA in the United States."
+  ],
+  "correct": 0,
+  "explanation": "The launch of Sputnik 1 on October 4, 1957, by the Soviet Union, was the first successful artificial satellite and is widely considered the start of the Space Race, demonstrating Soviet technological superiority."
+ },
+ "astro-035": {
+  "question": "Which Apollo mission was the first to successfully land humans on the Moon?",
+  "options": [
+   "Apollo 11",
+   "Apollo 8",
+   "Apollo 13",
+   "Apollo 1"
+  ],
+  "correct": 0,
+  "explanation": "Apollo 11, with astronauts Neil Armstrong and Buzz Aldrin, made history on July 20, 1969, by being the first mission to land humans on the Moon. Apollo 8 orbited the Moon, Apollo 13 experienced a major in-flight emergency, and Apollo 1 was a tragic fire during a ground test."
+ },
+ "astro-036": {
+  "question": "What was a primary goal of the Space Shuttle program?",
+  "options": [
+   "To make access to space more routine and less costly through reusability.",
+   "To land humans on Mars by the end of the 20th century.",
+   "To establish permanent human settlements on the Moon.",
+   "To develop faster-than-light travel for interstellar missions."
+  ],
+  "correct": 0,
+  "explanation": "The Space Shuttle program's primary objective was to provide a reusable spacecraft that could make access to Earth orbit more routine and economical, contrasting with the single-use rockets of previous eras. It was not designed for Mars landings or lunar settlements."
+ },
+ "astro-037": {
+  "question": "Which of the following is NOT a primary participating space agency in the International Space Station (ISS) program?",
+  "options": [
+   "CNSA (China National Space Administration)",
+   "NASA (United States)",
+   "Roscosmos (Russia)",
+   "ESA (European Space Agency)"
+  ],
+  "correct": 0,
+  "explanation": "While China has its own space station program (Tiangong), the China National Space Administration (CNSA) is not a primary participating agency in the International Space Station (ISS) program. The main partners are NASA, Roscosmos, ESA, JAXA, and CSA."
+ },
+ "astro-038": {
+  "question": "What unique achievement did Voyager 2 accomplish that Voyager 1 did not?",
+  "options": [
+   "It visited Uranus and Neptune.",
+   "It was the first spacecraft to enter interstellar space.",
+   "It carried the \"Golden Record\" with sounds and images from Earth.",
+   "It discovered active volcanoes on Jupiter's moon Io."
+  ],
+  "correct": 0,
+  "explanation": "Voyager 2 is the only spacecraft to have visited the ice giant planets Uranus and Neptune, completing a \"Grand Tour\" of the outer solar system. Voyager 1 visited Jupiter and Saturn and was the first to enter interstellar space, and both Voyagers carried Golden Records and observed Io."
+ },
+ "astro-039": {
+  "question": "Which of the following is NOT a common \"spin-off\" benefit from space exploration technologies?",
+  "options": [
+   "The invention of the internal combustion engine for cars.",
+   "Advancements in satellite communication and GPS.",
+   "Development of improved materials like memory foam.",
+   "Medical imaging techniques and water purification systems."
+  ],
+  "correct": 0,
+  "explanation": "The internal combustion engine predates the space age by many decades. However, technologies like satellite communication, GPS, memory foam, and various medical and environmental technologies have indeed been developed or significantly advanced through space exploration research and development."
+ },
+ "astro-040": {
+  "question": "Which of these events occurred EARLIEST in the history of space exploration?",
+  "options": [
+   "Yuri Gagarin becoming the first human in space.",
+   "The first crewed mission to orbit the Moon (Apollo 8).",
+   "The launch of the first module of the International Space Station (ISS).",
+   "The deployment of the Hubble Space Telescope by the Space Shuttle."
+  ],
+  "correct": 0,
+  "explanation": "Yuri Gagarin's flight occurred on April 12, 1961. Apollo 8 was in December 1968, Hubble was deployed in 1990, and the first ISS module (Zarya) launched in 1998. Gagarin's flight was one of the earliest major milestones after Sputnik 1."
+ },
+ "astro-041": {
+  "question": "Which of the following best describes a key characteristic of the current era of space exploration?",
+  "options": [
+   "Exclusive reliance on government-funded, single-nation missions.",
+   "A shift towards commercial ventures and international partnerships alongside scientific goals.",
+   "Focus solely on robotic missions to the outer solar system.",
+   "Decreased interest in human spaceflight due to high costs."
+  ],
+  "correct": 1,
+  "explanation": "The current era is defined by a significant increase in commercial spaceflight, international collaboration, and a broadened scope that includes both scientific discovery and human expansion beyond Earth."
+ },
+ "astro-042": {
+  "question": "What is the primary advantage of the James Webb Space Telescope's ability to observe in infrared light?",
+  "options": [
+   "It allows for higher resolution imaging of visible light objects.",
+   "It enables the telescope to penetrate dust clouds and observe highly redshifted, distant objects.",
+   "It provides clearer images of planets within our solar system.",
+   "It allows for direct detection of dark matter."
+  ],
+  "correct": 1,
+  "explanation": "Infrared light can pass through cosmic dust clouds that block visible light, and it is the wavelength at which highly redshifted light from the early universe is observed, making it crucial for studying distant galaxies and star formation."
+ },
+ "astro-043": {
+  "question": "What was a significant technological first achieved by the Ingenuity helicopter on Mars?",
+  "options": [
+   "It successfully drilled for subsurface water ice.",
+   "It demonstrated the production of oxygen from the Martian atmosphere.",
+   "It performed the first powered, controlled flight on another planet.",
+   "It collected the first rock samples for return to Earth."
+  ],
+  "correct": 2,
+  "explanation": "Ingenuity's primary achievement was demonstrating the feasibility of powered, controlled flight in Mars' thin atmosphere, paving the way for future aerial exploration of other worlds."
+ },
+ "astro-044": {
+  "question": "Why is Europa considered a prime target in the search for extraterrestrial life?",
+  "options": [
+   "It has a thick atmosphere rich in oxygen.",
+   "It is known to have active volcanoes on its surface.",
+   "It is believed to harbor a vast, salty ocean beneath its icy crust, potentially in contact with a rocky seafloor.",
+   "It is the closest moon to Jupiter, making it easy to study."
+  ],
+  "correct": 2,
+  "explanation": "Europa is compelling because evidence strongly suggests a subsurface ocean in contact with a rocky core, a condition that on Earth provides the chemical energy and environment necessary to support life."
+ },
+ "astro-045": {
+  "question": "What is a primary long-term goal of the Artemis program beyond simply landing humans on the Moon?",
+  "options": [
+   "To establish a permanent research station on Venus.",
+   "To develop technologies and experience for future human missions to Mars.",
+   "To deploy a large optical telescope on the lunar far side.",
+   "To mine asteroids for precious metals."
+  ],
+  "correct": 1,
+  "explanation": "While lunar exploration is a primary goal, Artemis is fundamentally designed to serve as a proving ground for the technologies and operational experience needed for human missions to Mars and other deep-space destinations."
+ },
+ "astro-046": {
+  "question": "What is the primary design philosophy behind SpaceX's Starship system that sets it apart from many traditional rockets?",
+  "options": [
+   "It is designed for single-use, high-power launches only.",
+   "It relies on solid rocket boosters for all stages.",
+   "It is designed to be fully and rapidly reusable for both its booster and spacecraft stages.",
+   "It is exclusively designed for launching small satellites into low Earth orbit."
+  ],
+  "correct": 2,
+  "explanation": "Starship's distinguishing feature is its design for full and rapid reusability of both its Super Heavy booster and Starship spacecraft, aiming to drastically reduce launch costs and enable frequent flights."
+ },
+ "astro-047": {
+  "question": "What is a primary resource that asteroid mining could provide to significantly aid future space exploration?",
+  "options": [
+   "Atmospheric gases for terraforming planets.",
+   "Large quantities of water ice for propellants and life support.",
+   "Direct energy from asteroid cores.",
+   "Exotic alien artifacts for study."
+  ],
+  "correct": 1,
+  "explanation": "Water ice from asteroids is a crucial resource because it can be processed into breathable air, drinking water, and rocket fuel (hydrogen and oxygen), essential for long-duration missions and sustainable space infrastructure."
+ },
+ "astro-048": {
+  "question": "Which of the following best exemplifies the integrated nature of modern space missions?",
+  "options": [
+   "Government agencies exclusively funding and operating all scientific missions.",
+   "Commercial companies solely focusing on satellite deployment without scientific objectives.",
+   "The use of commercial launch vehicles to deploy scientific telescopes and transport components for human lunar missions.",
+   "Scientific missions operating entirely independently of human exploration goals."
+  ],
+  "correct": 2,
+  "explanation": "Modern space exploration is characterized by the synergy between government and commercial entities, where commercial capabilities like launch services are crucial for deploying scientific instruments and supporting human exploration endeavors like the Artemis program."
+ },
+ "astro-049": {
+  "question": "What significant event marked the beginning of the modern era of exoplanet discovery?",
+  "options": [
+   "The confirmation of 51 Pegasi b in 1995",
+   "The launch of the Hubble Space Telescope in 1990",
+   "The first manned moon landing in 1969",
+   "The discovery of Pluto in 1930"
+  ],
+  "correct": 0,
+  "explanation": "The confirmation of 51 Pegasi b in 1995 by Michel Mayor and Didier Queloz was the first unequivocal detection of an exoplanet orbiting a sun-like star, fundamentally changing our understanding and opening the floodgates for further discoveries."
+ },
+ "astro-050": {
+  "question": "Which exoplanet detection method is best suited for determining a planet's radius?",
+  "options": [
+   "Transit method",
+   "Radial velocity method",
+   "Direct imaging",
+   "Gravitational microlensing"
+  ],
+  "correct": 0,
+  "explanation": "The transit method measures the dip in a star's brightness as a planet passes in front, and the depth of this dip is directly proportional to the square of the planet's radius relative to the star's radius, allowing for direct size determination."
+ },
+ "astro-051": {
+  "question": "What was the primary method used by the Kepler Space Telescope to detect exoplanets?",
+  "options": [
+   "Radial velocity method",
+   "Transit method",
+   "Direct imaging",
+   "Gravitational microlensing"
+  ],
+  "correct": 1,
+  "explanation": "The Kepler Space Telescope was specifically designed to use the transit method, continuously monitoring the brightness of thousands of stars to detect the slight dimming caused by planets passing in front of them."
+ },
+ "astro-052": {
+  "question": "What is the primary characteristic that defines a star's habitable zone?",
+  "options": [
+   "The region where a planet can have a breathable oxygen atmosphere.",
+   "The region where a planet can support liquid water on its surface.",
+   "The region where a planet experiences minimal stellar radiation.",
+   "The region where a planet is tidally locked to its star."
+  ],
+  "correct": 1,
+  "explanation": "The habitable zone is defined as the range of orbital distances from a star where a planet's surface temperature would allow for the presence of liquid water, which is considered essential for life as we know it."
+ },
+ "astro-053": {
+  "question": "Which type of exoplanet is characterized by being a gas giant orbiting very close to its host star, often with orbital periods of just a few days?",
+  "options": [
+   "Super-Earth",
+   "Hot Jupiter",
+   "Mini-Neptune",
+   "Ice Giant"
+  ],
+  "correct": 1,
+  "explanation": "Hot Jupiters are massive gas giants that orbit extremely close to their stars, often completing an orbit in just a few Earth days. Their existence challenged early planet formation theories, leading to concepts like planetary migration."
+ },
+ "astro-054": {
+  "question": "What is a \"biosignature\" in the context of exoplanet research?",
+  "options": [
+   "A unique geological feature on an exoplanet's surface.",
+   "A chemical compound or combination of compounds in an atmosphere that strongly suggests the presence of life.",
+   "A specific type of exoplanet that is guaranteed to host life.",
+   "A pattern of radio signals detected from an exoplanet."
+  ],
+  "correct": 1,
+  "explanation": "A biosignature is an observable feature, such as a specific gas in an atmosphere (e.g., oxygen or methane in specific abundances), that is thought to be produced by biological processes and serves as evidence for the past or present existence of life."
+ },
+ "astro-055": {
+  "question": "What is a significant philosophical implication of the discovery of thousands of exoplanets, including potentially habitable ones?",
+  "options": [
+   "It confirms that Earth is the only planet capable of supporting life.",
+   "It suggests that the conditions for life might be widespread, prompting questions about our uniqueness.",
+   "It proves that all planetary systems are identical to our solar system.",
+   "It indicates that all exoplanets are uninhabitable."
+  ],
+  "correct": 1,
+  "explanation": "The discovery of numerous exoplanets, especially those in habitable zones, challenges the notion of Earth's uniqueness and suggests that the conditions for life might be common, leading to profound reflections on whether we are alone in the universe."
+ },
+ "astro-056": {
+  "question": "Given an exoplanet with a mass of 8 Earth masses and a radius of 2 Earth radii, what type of planet is it most likely to be, and what is its approximate density compared to Earth?",
+  "options": [
+   "Hot Jupiter; much less dense than Earth",
+   "Super-Earth; slightly less dense than Earth",
+   "Mini-Neptune; much denser than Earth",
+   "Super-Earth; much denser than Earth"
+  ],
+  "correct": 1,
+  "explanation": "A planet with 8 Earth masses and 2 Earth radii would have a density of (8 / (2^3)) = 1 Earth density, meaning it's roughly as dense as Earth. This fits the description of a Super-Earth, which are rocky planets larger than Earth but smaller than Neptune, often with densities similar to or slightly less than Earth's."
+ },
+ "astro-057": {
+  "question": "Why are Einstein's theories of relativity essential for modern astrophysics?",
+  "options": [
+   "They accurately describe phenomena at high speeds and strong gravitational fields, where classical physics fails.",
+   "They primarily explain the chemical composition of stars and galaxies.",
+   "They provide a simpler mathematical framework for planetary motion than Newton's laws.",
+   "They are only relevant for understanding subatomic particles, not large-scale cosmic structures."
+  ],
+  "correct": 0,
+  "explanation": "Einstein's theories of relativity are crucial because classical physics, like Newton's laws, breaks down when dealing with objects moving near the speed of light or in regions with extremely strong gravity, such as near black holes or neutron stars."
+ },
+ "astro-058": {
+  "question": "Which of the following is a direct consequence of the Special Theory of Relativity?",
+  "options": [
+   "Time dilation, where moving clocks run slower relative to stationary ones.",
+   "Gravity is a curvature of spacetime caused by mass and energy.",
+   "The universe is expanding at an accelerating rate.",
+   "All celestial bodies orbit the Sun in elliptical paths."
+  ],
+  "correct": 0,
+  "explanation": "Time dilation is a direct consequence of Special Relativity, which posits that the speed of light is constant for all observers, leading to relative measurements of time and length. Gravity as spacetime curvature is a concept from General Relativity. The expansion of the universe and elliptical orbits are distinct astronomical observations/laws."
+ },
+ "astro-059": {
+  "question": "According to General Relativity, what causes the phenomenon we perceive as gravity?",
+  "options": [
+   "A fundamental attractive force between all objects with mass.",
+   "The curvature of spacetime caused by the presence of mass and energy.",
+   "The emission of gravitons, a hypothetical elementary particle.",
+   "The expansion of the universe pulling objects together."
+  ],
+  "correct": 1,
+  "explanation": "General Relativity explains gravity as the warping or curvature of the four-dimensional fabric of spacetime due to the presence of mass and energy. Objects then follow the shortest paths (geodesics) through this curved spacetime, which we interpret as gravitational attraction."
+ },
+ "astro-060": {
+  "question": "What is the primary reason the twin paradox is not a true paradox in Special Relativity?",
+  "options": [
+   "The traveling twin experiences acceleration, placing them in a non-inertial frame of reference for parts of the journey.",
+   "Both twins actually age the same amount; the perception is just an optical illusion.",
+   "The paradox only applies if the speed of light is not constant.",
+   "It is resolved by applying principles from General Relativity, not Special Relativity."
+  ],
+  "correct": 0,
+  "explanation": "The twin paradox is resolved because the traveling twin undergoes acceleration when turning around and returning, breaking the symmetry between the two frames of reference. Special Relativity applies to inertial frames, and the acceleration makes the traveling twin's experience different from the stationary twin's."
+ },
+ "astro-061": {
+  "question": "What type of cosmic event was responsible for the first direct detection of gravitational waves by LIGO in 2015?",
+  "options": [
+   "The merger of two black holes.",
+   "A powerful supernova explosion in a nearby galaxy.",
+   "The collision of two neutron stars.",
+   "The Big Bang echo from the early universe."
+  ],
+  "correct": 0,
+  "explanation": "The first direct detection of gravitational waves (GW150914) was caused by the inspiral and merger of two stellar-mass black holes, approximately 1.3 billion light-years away. This landmark event confirmed a key prediction of Einstein's General Relativity."
+ },
+ "astro-062": {
+  "question": "What significant discovery was made as a result of the multi-messenger observation of the neutron star merger GW170817?",
+  "options": [
+   "Direct evidence that neutron star mergers are the primary cosmic factories for heavy elements like gold and platinum.",
+   "Confirmation of the existence of dark matter and dark energy.",
+   "The first image of a black hole's event horizon.",
+   "Proof that the universe is not expanding but contracting."
+  ],
+  "correct": 0,
+  "explanation": "The multi-messenger observations of GW170817 provided direct evidence of a kilonova, an explosion rich in heavy elements, confirming that neutron star mergers are the primary cosmic source for elements heavier than iron, such as gold and platinum."
+ },
+ "astro-063": {
+  "question": "Which of the following statements best encapsulates the philosophical impact of Einstein's theories of relativity?",
+  "options": [
+   "They reinforced the classical view of an absolute and unchanging space and time.",
+   "They revealed space and time as malleable and interdependent, challenging our intuitive perceptions of reality.",
+   "They proved that the universe is entirely deterministic and predictable.",
+   "They showed that gravity is a universal force, but its effects are limited to massive objects."
+  ],
+  "correct": 1,
+  "explanation": "Einstein's theories of relativity fundamentally changed our understanding by demonstrating that space and time are not absolute but are relative, dynamic, and interconnected, forming spacetime, which is warped by mass and energy. This challenges our everyday intuition and has profound philosophical implications."
+ },
+ "astro-064": {
+  "question": "In the challenge scenario, why would the starship's clock run slower compared to an Earth-based clock?",
+  "options": [
+   "Due to both gravitational time dilation (stronger gravity near neutron stars) and special relativistic time dilation (the ship's high speed).",
+   "Only due to the ship's high speed, as gravitational effects are negligible.",
+   "Only due to the strong gravitational field of the neutron stars, as the ship's speed is irrelevant.",
+   "The ship's clock would actually run faster due to being closer to the neutron stars."
+  ],
+  "correct": 0,
+  "explanation": "The starship's clock would run slower due to two relativistic effects: special relativistic time dilation because the ship is moving at high speeds relative to Earth, and gravitational time dilation because the ship is in a stronger gravitational field near the neutron stars compared to Earth."
+ },
+ "astro-065": {
+  "question": "What fundamental principle drives the need for different types of telescopes in modern astronomy?",
+  "options": [
+   "Different celestial objects emit radiation across the entire electromagnetic spectrum, requiring specialized instruments to detect each part.",
+   "Astronomers prefer to build many small telescopes rather than one large one for redundancy.",
+   "Magnification levels vary significantly between different telescope designs, necessitating choice.",
+   "The Earth's atmosphere only allows certain types of light to pass through, so telescopes must be adapted."
+  ],
+  "correct": 0,
+  "explanation": "The universe emits radiation across the entire electromagnetic spectrum. Different telescopes are designed to detect specific wavelengths (like radio, infrared, X-ray) to gather unique information about various cosmic phenomena that are invisible to the human eye."
+ },
+ "astro-066": {
+  "question": "What is the primary advantage of reflecting telescopes over refracting telescopes for large-scale astronomical observations?",
+  "options": [
+   "Reflecting telescopes do not suffer from chromatic aberration and can be built with much larger apertures.",
+   "Refracting telescopes are more expensive to manufacture due to their complex lens grinding.",
+   "Reflecting telescopes can operate efficiently in space, unlike refractors.",
+   "Refracting telescopes provide better light-gathering power due to their solid glass lenses."
+  ],
+  "correct": 0,
+  "explanation": "Reflecting telescopes use mirrors, which do not cause chromatic aberration (color fringing) and can be made significantly larger and lighter than lenses, allowing for superior light-gathering and resolving power critical for observing faint, distant objects."
+ },
+ "astro-067": {
+  "question": "What unique advantage do radio telescopes offer compared to optical telescopes when observing distant celestial objects?",
+  "options": [
+   "They can penetrate thick clouds of interstellar dust and gas that block visible light.",
+   "They provide significantly higher magnification for much fainter objects.",
+   "They are less affected by light pollution on Earth, making them easier to operate in urban areas.",
+   "They can detect gravitational waves emitted by black holes and neutron stars."
+  ],
+  "correct": 0,
+  "explanation": "Radio waves have longer wavelengths and can pass through cosmic dust and gas clouds that are opaque to visible light. This allows radio telescopes to observe obscured regions of star formation, galactic centers, and other phenomena hidden from optical view."
+ },
+ "astro-068": {
+  "question": "Why are X-ray and gamma-ray telescopes almost exclusively space-based observatories?",
+  "options": [
+   "Earth's atmosphere completely absorbs X-rays and gamma rays, preventing them from reaching the ground.",
+   "Space provides a colder environment, which is essential for the sensitive detectors used in high-energy astronomy.",
+   "The vacuum of space is necessary to prevent these high-energy photons from interacting with air molecules.",
+   "Ground-based X-ray and gamma-ray telescopes are too large and heavy to be constructed economically."
+  ],
+  "correct": 0,
+  "explanation": "X-rays and gamma rays are high-energy forms of electromagnetic radiation that are effectively blocked by Earth's atmosphere. To detect these cosmic messengers, telescopes must be placed in orbit above the atmosphere, allowing them to directly observe these energetic phenomena."
+ },
+ "astro-069": {
+  "question": "What was the significance of the GW170817 event for multi-messenger astronomy?",
+  "options": [
+   "It was the first time gravitational waves were detected simultaneously with electromagnetic radiation (photons) from the same cosmic event.",
+   "It confirmed the existence of dark matter through the detection of gravitational waves from its interactions.",
+   "It was the first detection of neutrinos from a supernova, proving their existence.",
+   "It demonstrated that optical telescopes are no longer necessary for cutting-edge astronomical research."
+  ],
+  "correct": 0,
+  "explanation": "GW170817 was a landmark event because it was the first time a gravitational wave signal (from merging neutron stars) was observed in conjunction with a gamma-ray burst and subsequent optical and other electromagnetic emissions. This provided unprecedented insights into the event and validated the power of multi-messenger astronomy."
+ },
+ "astro-070": {
+  "question": "Which of the following is a significant contribution often made by amateur astronomers?",
+  "options": [
+   "Discovering new comets and supernovae in distant galaxies.",
+   "Designing and building multi-billion dollar space telescopes like the James Webb Space Telescope.",
+   "Developing new theories of quantum gravity and dark energy.",
+   "Operating and maintaining the world's largest professional observatories."
+  ],
+  "correct": 0,
+  "explanation": "Amateur astronomers, with their dedication and widespread coverage, are frequently the first to discover new comets, supernovae, and variable stars. Their observations provide crucial early data that professional astronomers then follow up on with more powerful instruments."
+ },
+ "astro-071": {
+  "question": "What is one of the primary scientific goals for next-generation extremely large optical telescopes like the ELT?",
+  "options": [
+   "Directly imaging exoplanets and characterizing their atmospheres for potential biosignatures.",
+   "Detecting gravitational waves from merging black holes in distant galaxies.",
+   "Mapping the distribution of cosmic microwave background radiation with unprecedented precision.",
+   "Discovering new subatomic particles produced in the cores of neutron stars."
+  ],
+  "correct": 0,
+  "explanation": "Extremely Large Telescopes (ELTs) are designed with immense light-gathering and resolving power, making them ideal for the challenging task of directly imaging faint exoplanets and analyzing the chemical composition of their atmospheres, which is crucial for the search for life beyond Earth."
+ },
+ "astro-072": {
+  "question": "You want to study the distribution of cold molecular gas clouds where new stars are actively forming, deep within the dusty spiral arms of a galaxy. Which type of telescope would be most effective?",
+  "options": [
+   "A radio telescope array (e.g., ALMA) operating at millimeter wavelengths.",
+   "A ground-based optical reflecting telescope with adaptive optics.",
+   "A space-based X-ray observatory (e.g., Chandra).",
+   "A gamma-ray space telescope (e.g., Fermi)."
+  ],
+  "correct": 0,
+  "explanation": "Cold molecular gas clouds are best observed using radio telescopes, particularly at millimeter and submillimeter wavelengths. Radio waves can penetrate the thick dust clouds that obscure visible light, allowing astronomers to map the distribution and dynamics of the gas where stars are born."
+ },
+ "astro-073": {
+  "question": "Which of the following is NOT a primary focus area for the future of astronomy as introduced in this lesson?",
+  "options": [
+   "Next-generation observational technology",
+   "Concepts for interstellar travel",
+   "The history of ancient human civilizations",
+   "Hypothetical advanced alien civilizations and cosmic mysteries"
+  ],
+  "correct": 2,
+  "explanation": "This lesson introduces next-generation telescopes, interstellar travel, advanced alien civilizations, and cosmic mysteries as key areas for the future of astronomy. The history of ancient human civilizations, while important, falls outside the scope of future astronomical study."
+ },
+ "astro-074": {
+  "question": "Which next-generation space telescope is primarily designed to study dark energy, dark matter, and discover exoplanets using a wide field of view?",
+  "options": [
+   "James Webb Space Telescope (JWST)",
+   "Nancy Grace Roman Space Telescope",
+   "Laser Interferometer Space Antenna (LISA)",
+   "Hubble Space Telescope (HST)"
+  ],
+  "correct": 1,
+  "explanation": "The Nancy Grace Roman Space Telescope (formerly WFIRST) is designed with a wide field of view to survey large areas of the sky, making it ideal for studying dark energy, dark matter, and discovering exoplanets via microlensing. JWST is optimized for infrared observations of the early universe, and LISA for gravitational waves."
+ },
+ "astro-075": {
+  "question": "What is the primary method of propulsion proposed by the Breakthrough Starshot project to reach Alpha Centauri?",
+  "options": [
+   "Nuclear pulse propulsion via atomic bombs",
+   "Ion engines with a long acceleration period",
+   "Powerful ground-based lasers pushing light sails",
+   "Warp drive technology manipulating spacetime"
+  ],
+  "correct": 2,
+  "explanation": "Breakthrough Starshot proposes using powerful ground-based lasers to push ultra-light \"nanocraft\" equipped with light sails to relativistic speeds, enabling them to reach Alpha Centauri within a few decades. Nuclear pulse propulsion was part of Project Orion, ion engines are for slower, longer-duration missions, and warp drives are highly theoretical."
+ },
+ "astro-076": {
+  "question": "According to the Kardashev scale, what defines a Type II civilization?",
+  "options": [
+   "A civilization capable of utilizing all the energy available on its home planet.",
+   "A civilization capable of harnessing all the energy from its home star.",
+   "A civilization capable of controlling the energy output of an entire galaxy.",
+   "A civilization capable of interstellar travel to multiple star systems."
+  ],
+  "correct": 1,
+  "explanation": "A Type II civilization, as defined by the Kardashev scale, is capable of harnessing and utilizing all the energy output of its home star, often hypothesized through megastructures like Dyson spheres. A Type I civilization uses all energy on its home planet, and a Type III uses galactic-scale energy."
+ },
+ "astro-077": {
+  "question": "Which of the following is considered a \"technosignature\" that SETI specifically looks for?",
+  "options": [
+   "The presence of liquid water on an exoplanet",
+   "Evidence of past volcanic activity on a moon",
+   "Unusual infrared radiation patterns from a star",
+   "The detection of complex organic molecules in a nebula"
+  ],
+  "correct": 2,
+  "explanation": "Technosignatures are measurable properties or effects of technology used by extraterrestrial life. Unusual infrared radiation patterns could be interpreted as waste heat from a Dyson sphere or other large-scale engineering, making it a technosignature. The other options relate to the conditions for life or natural astrophysical phenomena."
+ },
+ "astro-078": {
+  "question": "Which type of multiverse theory suggests that every possible outcome of a quantum measurement occurs in a different, parallel universe?",
+  "options": [
+   "Level I: The Infinite Universe",
+   "Level II: Bubble Universes",
+   "Level III: Many-Worlds Interpretation",
+   "Level IV: Mathematical Universes"
+  ],
+  "correct": 2,
+  "explanation": "The Many-Worlds Interpretation (Level III) of quantum mechanics posits that every time a quantum event occurs, all possible outcomes are realized in separate, parallel universes. Level I relates to infinite space, Level II to eternal inflation, and Level IV to mathematical structures."
+ },
+ "astro-079": {
+  "question": "Which of the following cosmic mysteries accounts for approximately 95% of the universe's mass-energy content but remains largely unknown?",
+  "options": [
+   "The origin of life on Earth",
+   "The nature of dark matter and dark energy",
+   "The mechanism of planetary formation",
+   "The existence of black holes"
+  ],
+  "correct": 1,
+  "explanation": "Dark matter and dark energy collectively make up about 95% of the universe's mass-energy content, yet their fundamental nature is one of the biggest unsolved mysteries in cosmology. The other options are significant but do not account for such a large proportion of the universe's composition."
+ },
+ "astro-080": {
+  "question": "In a multi-generational mission to a distant exoplanet, which of the following challenges would be most critical for the long-term survival and success of the human crew?",
+  "options": [
+   "Developing a warp drive capable of near-instantaneous travel",
+   "Maintaining a stable and self-sustaining onboard ecosystem and social structure",
+   "Detecting gravitational waves from distant black holes during transit",
+   "Building a telescope powerful enough to image the exoplanet from Earth before launch"
+  ],
+  "correct": 1,
+  "explanation": "While all options relate to future astronomy, maintaining a stable and self-sustaining onboard ecosystem and social structure is paramount for the survival of multiple generations of humans over centuries of interstellar travel. Warp drives are highly theoretical, gravitational wave detection is not directly related to crew survival, and pre-launch imaging is important but not a long-term survival challenge during transit."
+ }
+}

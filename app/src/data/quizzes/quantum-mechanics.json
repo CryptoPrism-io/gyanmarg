@@ -1,0 +1,728 @@
+{
+ "qm-002": {
+  "question": "What is the key philosophical implication of Newton's classical mechanics?",
+  "options": [
+   "The universe is fundamentally random",
+   "The universe is deterministic -- knowing all positions and velocities allows predicting the entire future",
+   "Particles can exist in multiple states simultaneously",
+   "Energy comes in discrete packets called quanta"
+  ],
+  "correct": 1,
+  "explanation": "Newton's classical mechanics is fully deterministic. Laplace's Demon is the thought experiment that captures this: given complete knowledge of all particles' positions and velocities at one instant, the entire past and future could (in principle) be calculated. Quantum mechanics would later overturn this deterministic worldview."
+ },
+ "qm-003": {
+  "question": "What did the Rayleigh-Jeans Law (based on classical physics) incorrectly predict about blackbody radiation?",
+  "options": [
+   "That hot objects would emit no radiation at all",
+   "That energy emitted would be constant across all frequencies",
+   "That energy emitted would increase without limit at higher frequencies, producing infinite energy",
+   "That only visible light would be emitted by hot objects"
+  ],
+  "correct": 2,
+  "explanation": "The Rayleigh-Jeans Law predicted that energy emitted by a blackbody would keep increasing as frequency increased, leading to infinite energy in the ultraviolet range -- the \"ultraviolet catastrophe.\" In reality, the emitted energy peaks at a certain frequency and then drops off."
+ },
+ "qm-004": {
+  "question": "What is the relationship between the energy of a quantum and its frequency, as described by Planck?",
+  "options": [
+   "E = mc^2 (energy equals mass times speed of light squared)",
+   "E = hf (energy equals Planck's constant times frequency)",
+   "E = 1/2 mv^2 (energy equals half mass times velocity squared)",
+   "E = kT (energy equals Boltzmann constant times temperature)"
+  ],
+  "correct": 1,
+  "explanation": "Planck's revolutionary equation E = hf states that energy comes in discrete quanta, each with energy equal to Planck's constant (h) multiplied by the frequency (f) of the radiation. Higher frequency means higher energy per quantum."
+ },
+ "qm-005": {
+  "question": "Why does dim ultraviolet light eject electrons from a metal surface, but extremely bright red light does not?",
+  "options": [
+   "Red light is too hot and melts the electrons",
+   "Each UV photon has enough energy (hf) to eject an electron, while each red photon does not -- brightness only increases the number of photons, not their individual energy",
+   "Ultraviolet light is a wave while red light is a particle",
+   "The metal surface reflects red light but absorbs ultraviolet light"
+  ],
+  "correct": 1,
+  "explanation": "The photoelectric effect depends on the energy of individual photons (E = hf), not the total amount of light. Ultraviolet photons have high frequency and therefore high energy per photon, enough to exceed the work function. Red photons have lower frequency and less energy per photon -- no matter how many you send, none has enough energy individually to free an electron."
+ },
+ "qm-007": {
+  "question": "According to Bohr's model, what happens when an electron \"jumps\" from a higher energy orbit to a lower energy orbit?",
+  "options": [
+   "It gradually spirals inward while continuously emitting radiation",
+   "It instantaneously transitions and emits a photon with energy equal to the difference between the two energy levels",
+   "It splits into two electrons",
+   "It absorbs a photon to gain enough energy for the transition"
+  ],
+  "correct": 1,
+  "explanation": "In Bohr's model, the electron makes a discontinuous \"quantum jump\" from one allowed orbit to another, instantaneously emitting a photon whose energy (E = hf) equals the energy difference between the two orbits. This was revolutionary because it violated the classical expectation of continuous, gradual change."
+ },
+ "qm-008": {
+  "question": "Why do macroscopic objects like baseballs not exhibit visible quantum behavior?",
+  "options": [
+   "Quantum mechanics does not actually apply to large objects",
+   "Baseballs are too heavy for gravity to allow quantum effects",
+   "Planck's constant is so small that macroscopic quantum wavelengths are negligible, and decoherence destroys quantum effects almost instantly",
+   "Classical physics and quantum physics are completely separate theories that apply to different objects"
+  ],
+  "correct": 2,
+  "explanation": "Quantum mechanics applies to everything, but Planck's constant is so tiny (6.626 x 10^-34 J.s) that the quantum wavelength of macroscopic objects is inconceivably small. Additionally, decoherence -- constant interaction with environmental particles -- destroys observable quantum effects in macroscopic objects almost instantaneously. The classical world emerges from quantum mechanics, not as a separate theory."
+ },
+ "qm-009": {
+  "question": "In the double-slit experiment, what happens when electrons are fired one at a time with no detector at the slits?",
+  "options": [
+   "Each electron goes through one slit randomly, producing two bands",
+   "The electrons bounce off the barrier and never reach the screen",
+   "Each electron arrives as a single dot, but collectively they form a wave interference pattern",
+   "The electrons form a random scatter pattern with no discernible structure"
+  ],
+  "correct": 2,
+  "explanation": "Each individual electron hits the screen at a single point (particle behavior), but after many electrons are recorded, the collective pattern is a wave interference pattern -- proving each electron somehow passed through both slits simultaneously and interfered with itself."
+ },
+ "qm-010": {
+  "question": "What is the de Broglie wavelength of a particle with high momentum compared to one with low momentum?",
+  "options": [
+   "Higher momentum means longer wavelength",
+   "Higher momentum means shorter wavelength",
+   "Momentum has no effect on wavelength",
+   "Higher momentum means the particle stops behaving as a wave"
+  ],
+  "correct": 1,
+  "explanation": "Since λ = h/p, wavelength is inversely proportional to momentum. Higher momentum (faster or heavier particles) means shorter wavelength. This is why massive everyday objects have negligibly tiny wavelengths and do not exhibit detectable wave behavior."
+ },
+ "qm-012": {
+  "question": "According to Bohr's complementarity principle, what determines whether a quantum entity behaves as a wave or a particle?",
+  "options": [
+   "The intrinsic nature of the entity -- some are waves and some are particles",
+   "The size of the entity -- large objects are particles and small objects are waves",
+   "The experimental setup and what is being measured",
+   "Random chance -- the entity randomly decides each time"
+  ],
+  "correct": 2,
+  "explanation": "Bohr's complementarity principle states that the experimental arrangement determines whether wave or particle properties are observed. No experiment reveals both simultaneously. The quantum entity is neither inherently a wave nor a particle -- it is something more fundamental that manifests as one or the other depending on how it is observed."
+ },
+ "qm-014": {
+  "question": "What did Wheeler's delayed-choice experiment demonstrate when the choice of measurement was made after the photon had already entered the apparatus?",
+  "options": [
+   "The photon always behaved as a particle regardless of the measurement choice",
+   "The experiment failed because you cannot change the setup after the photon enters",
+   "The photon's wave or particle behavior was determined by the later measurement choice, not by any property it had when it entered",
+   "The photon split into two photons to accommodate both measurement options"
+  ],
+  "correct": 2,
+  "explanation": "Wheeler's delayed-choice experiment showed that the measurement choice -- made after the photon entered the apparatus -- determined whether the photon exhibited wave or particle behavior. The photon did not \"decide\" its nature in advance; its behavior was determined by the complete experimental context, including the future measurement choice."
+ },
+ "qm-016": {
+  "question": "Why does quantum mechanics use probability amplitudes (complex numbers) instead of probabilities directly?",
+  "options": [
+   "To make the math more complicated and exclusive to physicists",
+   "Because amplitudes can interfere constructively and destructively, producing effects impossible with classical probability addition",
+   "Because probabilities are always positive and cannot describe negative energy",
+   "Because Einstein required it for the theory of relativity"
+  ],
+  "correct": 1,
+  "explanation": "Probability amplitudes are complex numbers that can interfere -- adding constructively (amplifying) or destructively (canceling). When you add amplitudes before squaring, you get cross-terms (interference) that do not exist when you add probabilities directly. This single mathematical difference between quantum and classical produces all quantum phenomena: superposition, the double-slit pattern, tunneling, and entanglement."
+ },
+ "qm-017": {
+  "question": "In the quantum state |psi> = alpha|0> + beta|1>, what do alpha and beta represent?",
+  "options": [
+   "The position and momentum of the particle",
+   "Probability amplitudes whose squared magnitudes give measurement probabilities",
+   "The spin-up and spin-down forces on the particle",
+   "Classical probabilities that must add to 1"
+  ],
+  "correct": 1,
+  "explanation": "Alpha and beta are complex probability amplitudes. Their squared magnitudes |alpha|^2 and |beta|^2 give the probabilities of measuring the system in state |0> or |1> respectively. Unlike classical probabilities, amplitudes are complex numbers that can interfere."
+ },
+ "qm-018": {
+  "question": "What was Schrödinger's original intention in proposing the cat thought experiment?",
+  "options": [
+   "To prove that cats have quantum properties",
+   "To demonstrate the beauty of superposition",
+   "To highlight what he saw as an absurd consequence of applying quantum mechanics to macroscopic objects",
+   "To propose a practical method for quantum computing"
+  ],
+  "correct": 2,
+  "explanation": "Schrödinger designed the thought experiment as a critique, not a celebration. He wanted to show that if you take the superposition principle literally and apply it to large-scale objects, you arrive at the absurd conclusion of a cat being simultaneously alive and dead."
+ },
+ "qm-020": {
+  "question": "What is the \"measurement problem\" in quantum mechanics?",
+  "options": [
+   "The difficulty of building precise enough instruments to measure quantum systems",
+   "The fundamental conflict between the deterministic Schrödinger equation and the probabilistic collapse postulate upon measurement",
+   "The uncertainty principle preventing simultaneous measurement of position and momentum",
+   "The challenge of measuring quantum systems without disturbing them"
+  ],
+  "correct": 1,
+  "explanation": "The measurement problem is the fundamental conflict between Rule 1 (smooth, deterministic evolution via the Schrödinger equation) and Rule 2 (abrupt, random collapse upon measurement). The formalism never defines what constitutes a \"measurement,\" leaving the boundary between quantum and classical undefined."
+ },
+ "qm-021": {
+  "question": "According to the Born Rule, the probability of measuring a quantum system in state |n> is given by:",
+  "options": [
+   "The absolute value of <n|psi>",
+   "The squared magnitude |<n|psi>|^2",
+   "The real part of <n|psi>",
+   "The wave function psi(x) directly"
+  ],
+  "correct": 1,
+  "explanation": "The Born Rule states that the probability of finding the system in state |n> equals the squared magnitude of the inner product between |n> and the system's state |psi>: P(n) = |<n|psi>|^2. This connects the complex-valued wave function to real, measurable probabilities."
+ },
+ "qm-022": {
+  "question": "What determines the SHAPE of an electron's probability cloud (orbital)?",
+  "options": [
+   "The principal quantum number n",
+   "The angular momentum quantum number l",
+   "The magnetic quantum number m",
+   "The electron's spin quantum number"
+  ],
+  "correct": 1,
+  "explanation": "The angular momentum quantum number l determines the shape of the orbital: l=0 gives spherical s orbitals, l=1 gives dumbbell-shaped p orbitals, l=2 gives cloverleaf d orbitals, and l=3 gives complex f orbitals. The principal quantum number n determines size and energy, while m determines spatial orientation."
+ },
+ "qm-023": {
+  "question": "In the double-slit experiment with electrons, why do dark fringes (zero probability) appear on the detection screen?",
+  "options": [
+   "The electrons are blocked by the barrier between the slits",
+   "The probability amplitudes from each slit interfere destructively, canceling each other at those locations",
+   "The electrons repel each other and avoid certain regions",
+   "The detector malfunctions at those specific locations"
+  ],
+  "correct": 1,
+  "explanation": "Dark fringes appear because quantum probability works through amplitude addition, not probability addition. At certain locations, the amplitude from slit 1 and the amplitude from slit 2 have opposite signs and cancel out, producing zero probability. This destructive interference is impossible in classical probability theory."
+ },
+ "qm-024": {
+  "question": "What is the Quantum Zeno Effect?",
+  "options": [
+   "The tendency of particles to slow down when passing through a medium",
+   "The phenomenon where frequent measurements prevent a quantum system from evolving away from its initial state",
+   "The impossibility of measuring a quantum system without changing it",
+   "The exponential decay of unstable quantum particles"
+  ],
+  "correct": 1,
+  "explanation": "The Quantum Zeno Effect is the phenomenon where rapidly repeated measurements \"freeze\" a quantum system in its initial state. Each measurement collapses the system back before it has time to evolve significantly, effectively preventing change -- a quantum version of \"a watched pot never boils.\""
+ },
+ "qm-025": {
+  "question": "Why can't quantum entanglement be used to send information faster than light?",
+  "options": [
+   "Because entangled particles can only be separated by short distances",
+   "Because each individual measurement yields a random result; the correlation is only visible when results are compared via classical communication",
+   "Because the entanglement breaks down over long distances",
+   "Because special relativity prevents particles from being entangled"
+  ],
+  "correct": 1,
+  "explanation": "Each observer sees completely random results when measuring their entangled particle. The perfect correlation only becomes apparent when the two observers compare their results, which requires classical communication limited to the speed of light. The randomness of individual outcomes prevents any superluminal signaling."
+ },
+ "qm-026": {
+  "question": "What did Einstein, Podolsky, and Rosen conclude from their thought experiment?",
+  "options": [
+   "That quantum mechanics is wrong and should be abandoned",
+   "That quantum mechanics is incomplete and particles must have hidden properties not described by the theory",
+   "That entanglement violates the speed of light",
+   "That the uncertainty principle is merely a measurement limitation"
+  ],
+  "correct": 1,
+  "explanation": "EPR concluded that quantum mechanics is incomplete -- not wrong, but missing something. They argued that entangled particles must possess definite, pre-existing values for all measurable properties (hidden variables), and quantum mechanics simply fails to describe these elements of reality."
+ },
+ "qm-027": {
+  "question": "What does a violation of Bell's inequality prove?",
+  "options": [
+   "That quantum mechanics is wrong",
+   "That faster-than-light communication is possible",
+   "That no theory of local hidden variables can explain quantum correlations",
+   "That the uncertainty principle is fundamental"
+  ],
+  "correct": 2,
+  "explanation": "A violation of Bell's inequality proves that no theory based on local hidden variables -- where particles have pre-determined values for all measurements and distant measurements cannot influence each other -- can reproduce the observed correlations. At least one of locality or realism must be abandoned."
+ },
+ "qm-028": {
+  "question": "What was unique about the 2018 \"Cosmic Bell Test\"?",
+  "options": [
+   "It was the first Bell test conducted in outer space",
+   "It used light from ancient quasars (billions of years old) to choose detector settings, addressing the freedom-of-choice loophole",
+   "It was the first test to achieve detection efficiency above 99%",
+   "It entangled particles across the entire galaxy"
+  ],
+  "correct": 1,
+  "explanation": "The Cosmic Bell Test chose detector settings based on the color of light from distant quasars -- photons that had been traveling for billions of years. This ensured that any hidden variable conspiracy would have had to be arranged billions of years before the experiment, effectively closing the freedom-of-choice loophole."
+ },
+ "qm-029": {
+  "question": "What makes quantum key distribution (QKD) provably secure?",
+  "options": [
+   "The encryption keys are very long",
+   "The no-cloning theorem ensures that any eavesdropper who tries to copy quantum states will inevitably disturb them, making interception detectable",
+   "Quantum computers are too slow to break the encryption",
+   "The quantum states are transmitted faster than light"
+  ],
+  "correct": 1,
+  "explanation": "QKD is provably secure because of the no-cloning theorem. An eavesdropper cannot perfectly copy the quantum states being transmitted without disturbing them. Any interception attempt introduces detectable errors, alerting Alice and Bob that their communication channel has been compromised."
+ },
+ "qm-030": {
+  "question": "What happens to the original quantum state during quantum teleportation?",
+  "options": [
+   "It remains intact at the sender's location, creating a copy at the receiver's location",
+   "It is destroyed (collapsed by the Bell measurement), so the state exists only at the receiver's location after teleportation",
+   "It slowly fades away as the teleportation proceeds",
+   "It is converted to classical information and reconstructed"
+  ],
+  "correct": 1,
+  "explanation": "The original quantum state is destroyed during the Bell measurement step of the protocol. After teleportation, the state exists only at the receiver's location. This destruction is required by the no-cloning theorem: if the original survived, teleportation would create a forbidden copy."
+ },
+ "qm-031": {
+  "question": "What is the Tsirelson bound?",
+  "options": [
+   "The maximum distance over which entanglement can be maintained",
+   "The minimum number of entangled particles needed for teleportation",
+   "The maximum violation of the CHSH Bell inequality allowed by quantum mechanics: S = 2*sqrt(2)",
+   "The maximum speed at which quantum information can travel"
+  ],
+  "correct": 2,
+  "explanation": "The Tsirelson bound (S = 2*sqrt(2) ≈ 2.828) is the maximum possible violation of the CHSH Bell inequality within quantum mechanics. It sits between the classical limit (S <= 2) and the algebraic maximum (S <= 4). Why quantum mechanics saturates at precisely this value, rather than the algebraic maximum, remains an open question."
+ },
+ "qm-032": {
+  "question": "Which statement best captures the relationship between superposition and entanglement?",
+  "options": [
+   "They are completely unrelated phenomena",
+   "Entanglement is what happens when superposition applies to composite (multi-particle) systems, creating correlations that cannot be factored into individual particle states",
+   "Superposition is a consequence of entanglement",
+   "Entanglement replaces superposition at large scales"
+  ],
+  "correct": 1,
+  "explanation": "Entanglement is fundamentally superposition applied to composite systems. A Bell pair is a superposition of two-particle states (e.g., |up,down> + |down,up>) that cannot be written as a product of individual particle states. The inability to factor the joint state into independent parts is precisely what makes it entangled."
+ },
+ "qm-033": {
+  "question": "What does Heisenberg's uncertainty principle state about position and momentum?",
+  "options": [
+   "They can both be measured exactly with sufficiently advanced technology",
+   "Their uncertainties have a minimum product that cannot be reduced below ħ/2",
+   "Position can always be known exactly but momentum cannot",
+   "The principle only applies to photons, not to matter particles"
+  ],
+  "correct": 1,
+  "explanation": "The uncertainty principle states that Δx·Δp ≥ ħ/2, meaning the product of the uncertainties in position and momentum can never be less than half the reduced Planck constant. This is a fundamental limit of nature, not a technological limitation."
+ },
+ "qm-034": {
+  "question": "Why does a perfectly localized particle (very small Δx) necessarily have a large momentum uncertainty?",
+  "options": [
+   "Because measuring position disturbs the particle's momentum",
+   "Because a narrow wave packet requires many different wavelengths, each corresponding to a different momentum",
+   "Because the particle moves too fast to measure accurately",
+   "Because Planck's constant is too large for precise measurements"
+  ],
+  "correct": 1,
+  "explanation": "A narrow wave packet (localized in space) must be constructed by superposing many sine waves of different wavelengths. Since each wavelength corresponds to a different momentum via de Broglie's relation λ = h/p, a narrow packet inherently contains a broad spread of momenta."
+ },
+ "qm-035": {
+  "question": "What does the energy-time uncertainty relation allow in quantum field theory?",
+  "options": [
+   "Perpetual motion machines that produce unlimited energy",
+   "Temporary \"borrowing\" of energy from the vacuum to create virtual particle pairs that quickly annihilate",
+   "Precise simultaneous measurement of both energy and time",
+   "Particles that travel faster than light for brief moments"
+  ],
+  "correct": 1,
+  "explanation": "The energy-time uncertainty relation allows energy to be temporarily borrowed from the vacuum, creating virtual particle-antiparticle pairs. The larger the energy borrowed, the shorter the time the particles can exist before annihilating, consistent with ΔE·Δt ≥ ħ/2."
+ },
+ "qm-036": {
+  "question": "Why does liquid helium-4 remain liquid even at absolute zero under normal pressure?",
+  "options": [
+   "Because helium atoms are too heavy to form a crystal",
+   "Because helium has no electrons to form chemical bonds",
+   "Because its zero-point energy exceeds the weak interatomic binding energy, preventing the atoms from settling into a rigid lattice",
+   "Because absolute zero cannot actually be reached in experiments"
+  ],
+  "correct": 2,
+  "explanation": "Helium-4 remains liquid at absolute zero because its zero-point energy (the irreducible quantum motion demanded by the uncertainty principle) is large enough relative to the weak van der Waals attraction between helium atoms that they cannot settle into a solid crystal lattice."
+ },
+ "qm-038": {
+  "question": "What is the key difference between the observer effect and the uncertainty principle?",
+  "options": [
+   "They are the same concept described in different ways",
+   "The observer effect is a practical disturbance from measurement; the uncertainty principle is a fundamental limit on simultaneous property values that exists regardless of measurement",
+   "The observer effect applies to quantum systems while the uncertainty principle applies to classical systems",
+   "The observer effect was discovered first, making the uncertainty principle obsolete"
+  ],
+  "correct": 1,
+  "explanation": "The observer effect describes the practical disturbance caused by the act of measurement and has classical analogs. The uncertainty principle is a fundamental quantum law stating that certain pairs of properties (like position and momentum) do not simultaneously exist with definite values, independent of any measurement."
+ },
+ "qm-039": {
+  "question": "How does LIGO improve its sensitivity beyond the standard quantum limit?",
+  "options": [
+   "By cooling its mirrors to absolute zero",
+   "By injecting squeezed light that reduces noise in one measurement quadrature at the expense of the conjugate quadrature",
+   "By using heavier mirrors that are less affected by quantum noise",
+   "By operating in a perfect vacuum that eliminates all quantum fluctuations"
+  ],
+  "correct": 1,
+  "explanation": "LIGO uses squeezed light to redistribute quantum noise between conjugate quadratures. By reducing noise in the quadrature relevant to its measurement (at the cost of increased noise in the unused quadrature), LIGO can surpass the standard quantum limit without violating the uncertainty principle."
+ },
+ "qm-040": {
+  "question": "What did Bell's theorem and subsequent experiments demonstrate about hidden variable theories?",
+  "options": [
+   "That hidden variables definitely exist and explain all quantum phenomena",
+   "That local hidden variable theories are ruled out because Bell's inequality is violated in experiments",
+   "That the uncertainty principle is merely an artifact of measurement disturbance",
+   "That Einstein was correct and quantum mechanics is incomplete"
+  ],
+  "correct": 1,
+  "explanation": "Bell's theorem showed that any local hidden variable theory must obey Bell's inequality. Experiments beginning with Aspect (1982) consistently show that quantum mechanical predictions violate Bell's inequality, ruling out local hidden variable theories and supporting the fundamental nature of quantum uncertainty."
+ },
+ "qm-041": {
+  "question": "Which factor does NOT increase the probability of quantum tunneling?",
+  "options": [
+   "Decreasing the width of the barrier",
+   "Increasing the mass of the particle",
+   "Decreasing the height of the barrier",
+   "Increasing the particle's energy (closer to the barrier height)"
+  ],
+  "correct": 1,
+  "explanation": "Increasing the particle's mass actually decreases tunneling probability exponentially, because the decay constant κ = √(2m(V-E))/ħ increases with mass, causing the wave function to decay more rapidly inside the barrier. Lighter particles tunnel much more readily."
+ },
+ "qm-042": {
+  "question": "Why does a small increase in alpha particle energy produce an enormous decrease in nuclear half-life?",
+  "options": [
+   "Because higher-energy particles move faster inside the nucleus",
+   "Because the tunneling probability depends exponentially on barrier parameters, and higher energy effectively reduces the barrier width",
+   "Because higher-energy particles are smaller and fit through gaps in the nucleus more easily",
+   "Because the strong nuclear force weakens for higher-energy particles"
+  ],
+  "correct": 1,
+  "explanation": "Tunneling probability depends exponentially on the barrier width and the difference between barrier height and particle energy. A higher-energy alpha particle faces an effectively thinner Coulomb barrier, and the exponential dependence means even a small reduction in effective barrier width produces a dramatic increase in tunneling probability."
+ },
+ "qm-043": {
+  "question": "How does flash memory store data using quantum tunneling?",
+  "options": [
+   "By tunneling photons through optical fibers embedded in the chip",
+   "By using Fowler-Nordheim tunneling to move electrons onto or off a floating gate surrounded by insulating oxide",
+   "By tunneling magnetic fields through thin barriers to flip bits",
+   "By storing data as the tunneling probability of electrons in a quantum dot"
+  ],
+  "correct": 1,
+  "explanation": "Flash memory uses Fowler-Nordheim tunneling: a high voltage causes electrons to tunnel through insulating oxide onto a floating gate (programming), and reversing the voltage tunnels them back off (erasing). The trapped electrons represent stored data that persists without power."
+ },
+ "qm-044": {
+  "question": "Why is the scanning tunneling microscope so sensitive to tiny changes in distance?",
+  "options": [
+   "Because it uses very high-powered lasers focused to atomic dimensions",
+   "Because the tunneling current depends exponentially on the tip-surface distance, so even 0.1 nm changes produce large current variations",
+   "Because the magnetic field between the tip and surface is extremely sensitive",
+   "Because the tip vibrates at a resonant frequency that changes with distance"
+  ],
+  "correct": 1,
+  "explanation": "The tunneling current varies exponentially with the tip-surface distance (I ∝ e^{-2κd}). A distance change of just 0.1 nm changes the current by roughly a factor of 10, giving the STM extraordinary sensitivity to atomic-scale surface features."
+ },
+ "qm-045": {
+  "question": "Why is quantum tunneling essential for nuclear fusion in the Sun?",
+  "options": [
+   "Because the Sun's core is too dense for classical collisions to occur",
+   "Because the average proton energy (~0.002 MeV) is nearly 1000 times less than the Coulomb barrier (~1.4 MeV), so protons must tunnel through the barrier",
+   "Because tunneling converts hydrogen directly into helium without intermediate steps",
+   "Because the Sun's magnetic field prevents classical fusion reactions"
+  ],
+  "correct": 1,
+  "explanation": "At the Sun's core temperature, the average proton kinetic energy is only about 0.002 MeV, while the Coulomb barrier between two protons is about 1.4 MeV. Classically, fusion would be impossible. Quantum tunneling allows protons to penetrate this barrier with small but nonzero probability, and the enormous number of protons ensures a sufficient overall fusion rate."
+ },
+ "qm-046": {
+  "question": "How might quantum tunneling contribute to spontaneous DNA mutations?",
+  "options": [
+   "By tunneling entire nucleotide bases out of the DNA strand",
+   "By allowing protons in hydrogen bonds between base pairs to tunnel to alternate positions, creating tautomeric forms that mispair during replication",
+   "By tunneling electrons through the DNA backbone, breaking the phosphodiester bonds",
+   "By causing entire chromosomes to tunnel between cells during division"
+  ],
+  "correct": 1,
+  "explanation": "Löwdin proposed that protons in the hydrogen bonds of DNA base pairs can tunnel to alternate positions, creating rare tautomeric forms of the bases. These tautomers can mispair during DNA replication (e.g., a tautomeric adenine pairing with cytosine instead of thymine), leading to point mutations."
+ },
+ "qm-047": {
+  "question": "What makes SQUID sensors, used in brain imaging (MEG), extraordinarily sensitive to magnetic fields?",
+  "options": [
+   "They use powerful permanent magnets cooled to very low temperatures",
+   "They exploit quantum tunneling of Cooper pairs through Josephson junctions, creating quantum interference effects that are exquisitely sensitive to magnetic flux",
+   "They amplify electrical signals from brain neurons using conventional transistors",
+   "They use the photoelectric effect to convert magnetic fields into light signals"
+  ],
+  "correct": 1,
+  "explanation": "SQUIDs use two Josephson junctions in a superconducting loop. Cooper pairs tunnel through the junctions, and the resulting quantum interference pattern is extraordinarily sensitive to the magnetic flux threading the loop. This allows SQUIDs to detect magnetic fields as weak as 10⁻¹³ Tesla."
+ },
+ "qm-048": {
+  "question": "Which statement best captures the broadest significance of quantum tunneling?",
+  "options": [
+   "Tunneling is primarily important for nuclear physics and has limited relevance elsewhere",
+   "Tunneling is a universal quantum phenomenon that enables stellar fusion, drives biological processes, powers modern technology, and may even be responsible for the origin of the universe",
+   "Tunneling is a theoretical prediction that has not yet been experimentally confirmed in most domains",
+   "Tunneling is important for electronics but plays no role in natural biological systems"
+  ],
+  "correct": 1,
+  "explanation": "Quantum tunneling is a universal phenomenon with consequences spanning every scale: it powers stars (nuclear fusion), shapes Earth's geology (radioactive decay), drives biological processes (enzyme catalysis, photosynthesis, DNA mutations), enables modern technology (flash memory, STM, quantum computers), and may have played a role in the origin of the universe itself."
+ },
+ "qm-050": {
+  "question": "Which quantum gate creates an equal superposition of |0> and |1> from a |0> input?",
+  "options": [
+   "Pauli-X gate",
+   "Hadamard gate",
+   "CNOT gate",
+   "Toffoli gate"
+  ],
+  "correct": 1,
+  "explanation": "The Hadamard (H) gate transforms |0> into (|0> + |1>)/sqrt(2), creating an equal superposition. It is the starting point of nearly all quantum algorithms."
+ },
+ "qm-051": {
+  "question": "Why can't we simply measure a quantum computer's superposition to read all function outputs at once?",
+  "options": [
+   "The computer overheats during measurement",
+   "Measurement collapses the superposition to a single random outcome",
+   "The outputs are encrypted by the quantum gates",
+   "Classical memory cannot store quantum results"
+  ],
+  "correct": 1,
+  "explanation": "Measurement collapses the quantum superposition to a single basis state with a probability determined by the amplitudes. This is why quantum algorithms must use interference to amplify the desired answer before measurement."
+ },
+ "qm-052": {
+  "question": "What mathematical technique does Shor's algorithm use to find the period of a function efficiently?",
+  "options": [
+   "Grover's amplitude amplification",
+   "Classical Fourier transform on random samples",
+   "Quantum Fourier Transform",
+   "Quantum annealing"
+  ],
+  "correct": 2,
+  "explanation": "Shor's algorithm uses the Quantum Fourier Transform (QFT) to extract the period of the modular exponentiation function. The QFT achieves an exponential speedup over classical Fourier methods, operating in O(n^2) gates on n qubits."
+ },
+ "qm-053": {
+  "question": "What is the query complexity of Grover's search algorithm for an unsorted database of N items?",
+  "options": [
+   "O(N)",
+   "O(log N)",
+   "O(sqrt(N))",
+   "O(N^2)"
+  ],
+  "correct": 2,
+  "explanation": "Grover's algorithm requires approximately sqrt(N) oracle queries to find the target item in an unsorted database, providing a quadratic speedup over the classical O(N) requirement. This has been proven to be optimal."
+ },
+ "qm-054": {
+  "question": "What task did Google's Sycamore processor perform to claim quantum supremacy in 2019?",
+  "options": [
+   "Factoring a 2048-bit RSA key",
+   "Simulating a complex molecule",
+   "Random Circuit Sampling",
+   "Solving a traveling salesman problem"
+  ],
+  "correct": 2,
+  "explanation": "Google's Sycamore performed Random Circuit Sampling — generating samples from the output distribution of random quantum circuits. While not a practically useful task, it demonstrated computational capability beyond classical reach."
+ },
+ "qm-055": {
+  "question": "What does NISQ stand for in the context of current quantum computing?",
+  "options": [
+   "Non-Interacting Sequential Quantum",
+   "Noisy Intermediate-Scale Quantum",
+   "New Integrated Superconducting Quantum",
+   "Networked Information and Signal Quantum"
+  ],
+  "correct": 1,
+  "explanation": "NISQ stands for Noisy Intermediate-Scale Quantum, a term coined by John Preskill to describe today's quantum devices: they have 50-1000+ qubits but are too noisy for full error correction, limiting them to specific near-term applications."
+ },
+ "qm-056": {
+  "question": "Why can't quantum error correction simply copy qubits for redundancy, as classical error correction copies bits?",
+  "options": [
+   "Qubits are too expensive to duplicate",
+   "The No-Cloning Theorem forbids copying an unknown quantum state",
+   "Quantum gates cannot operate on copied qubits",
+   "Classical bits are inherently more reliable than qubits"
+  ],
+  "correct": 1,
+  "explanation": "The No-Cloning Theorem proves that no physical process can create an identical copy of an arbitrary unknown quantum state. Quantum error correction circumvents this by encoding information into entangled states of many qubits and measuring syndromes rather than the qubits themselves."
+ },
+ "qm-058": {
+  "question": "Which force is mediated by the exchange of virtual gluons?",
+  "options": [
+   "Electromagnetic force",
+   "Gravitational force",
+   "Strong nuclear force",
+   "Weak nuclear force"
+  ],
+  "correct": 2,
+  "explanation": "The strong nuclear force, which binds quarks together inside protons and neutrons, is mediated by the exchange of virtual gluons. Unlike photons, gluons carry color charge and can interact with each other, making the strong force uniquely self-interacting."
+ },
+ "qm-059": {
+  "question": "In a Feynman diagram, what does a wavy line typically represent?",
+  "options": [
+   "An electron",
+   "A quark",
+   "A photon (electromagnetic force carrier)",
+   "A gluon (strong force carrier)"
+  ],
+  "correct": 2,
+  "explanation": "In the standard Feynman diagram convention, wavy lines represent photons — the carriers of the electromagnetic force. Gluons are represented by curly (coiled) lines, and fermions (electrons, quarks) by straight lines with arrows."
+ },
+ "qm-060": {
+  "question": "How many fundamental particles are described by the Standard Model?",
+  "options": [
+   "12",
+   "17",
+   "24",
+   "61"
+  ],
+  "correct": 1,
+  "explanation": "The Standard Model describes 17 distinct particle types: 6 quarks, 6 leptons, and 5 boson types (photon, gluon, W±, Z, and the Higgs — counting the 8 gluons as one type). Including the antiparticles of the fermions brings the count to 29."
+ },
+ "qm-061": {
+  "question": "What is the approximate mass of the Higgs boson as measured at CERN?",
+  "options": [
+   "9.1 MeV",
+   "80.4 GeV",
+   "125 GeV",
+   "173 GeV"
+  ],
+  "correct": 2,
+  "explanation": "The Higgs boson has a measured mass of approximately 125.25 GeV. It was discovered in 2012 at the Large Hadron Collider by the ATLAS and CMS experiments, confirming the Higgs mechanism predicted in 1964."
+ },
+ "qm-062": {
+  "question": "To what precision does QED predict the electron's anomalous magnetic moment?",
+  "options": [
+   "1 part in a thousand",
+   "1 part in a million",
+   "1 part in a billion",
+   "1 part in ten billion"
+  ],
+  "correct": 3,
+  "explanation": "QED predicts the electron's anomalous magnetic moment to better than 1 part in 10 billion (10^10), matching experimental measurements. This is the most precisely verified prediction in the history of science, involving calculations with over 12,000 Feynman diagrams."
+ },
+ "qm-063": {
+  "question": "What happens when an electron meets a positron?",
+  "options": [
+   "They form a hydrogen atom",
+   "They repel each other due to like charges",
+   "They annihilate, producing two photons of 511 keV each",
+   "The positron decays into the electron"
+  ],
+  "correct": 2,
+  "explanation": "When an electron meets its antiparticle (the positron), they annihilate — their combined mass converts entirely into energy, producing two photons each with 511 keV (the rest mass energy of an electron). This process is used in PET medical imaging."
+ },
+ "qm-064": {
+  "question": "What is widely considered the greatest unsolved problem in theoretical physics?",
+  "options": [
+   "Understanding why electrons have spin",
+   "Unifying quantum field theory with general relativity (quantum gravity)",
+   "Measuring the speed of light more precisely",
+   "Discovering the heaviest possible element"
+  ],
+  "correct": 1,
+  "explanation": "Unifying quantum field theory (which describes the electromagnetic, weak, and strong forces) with general relativity (which describes gravity) remains the greatest unsolved problem in theoretical physics. The two frameworks are mathematically incompatible at the quantum scale, and no experimentally confirmed theory of quantum gravity yet exists."
+ },
+ "qm-065": {
+  "question": "According to the Copenhagen interpretation, what does the wave function represent?",
+  "options": [
+   "The physical trajectory of a particle through space",
+   "Our knowledge and the probabilities of measurement outcomes",
+   "A hidden deterministic mechanism underneath quantum randomness",
+   "The gravitational field surrounding a quantum object"
+  ],
+  "correct": 1,
+  "explanation": "In the Copenhagen interpretation, the wave function (psi) encodes probabilities and represents our state of knowledge about a quantum system — not a direct description of physical reality. It collapses upon measurement to yield a definite outcome."
+ },
+ "qm-066": {
+  "question": "What is the key difference between Copenhagen and Many-Worlds regarding wave function collapse?",
+  "options": [
+   "Copenhagen says collapse is gradual; Many-Worlds says it is instant",
+   "Copenhagen says collapse happens at measurement; Many-Worlds says collapse never happens",
+   "Many-Worlds requires an additional collapse postulate that Copenhagen does not",
+   "Both interpretations agree collapse occurs but disagree on when"
+  ],
+  "correct": 1,
+  "explanation": "The fundamental difference is that Copenhagen requires a collapse postulate (the wave function collapses upon measurement), while Many-Worlds eliminates collapse entirely. In Many-Worlds, the Schrodinger equation applies universally and all branches of the wave function are physically real."
+ },
+ "qm-068": {
+  "question": "In QBism, what does the wave function represent?",
+  "options": [
+   "The objective physical state of a quantum system",
+   "An agent's personal beliefs about measurement outcomes",
+   "A deterministic guide wave that pilots particles",
+   "The branching structure of parallel universes"
+  ],
+  "correct": 1,
+  "explanation": "QBism treats the wave function as encoding an individual agent's personal degrees of belief about what will happen when they interact with a quantum system. It is not a property of the physical system itself but rather the agent's state of knowledge and expectation."
+ },
+ "qm-070": {
+  "question": "According to Maudlin's trilemma, which interpretation resolves the measurement problem by dropping the assumption of definiteness?",
+  "options": [
+   "Copenhagen interpretation",
+   "Bohmian mechanics (pilot wave theory)",
+   "Many-Worlds interpretation",
+   "GRW spontaneous collapse theory"
+  ],
+  "correct": 2,
+  "explanation": "The Many-Worlds interpretation resolves the measurement problem by dropping definiteness — it claims that all outcomes actually occur in different branches of the universal wave function. What appears to us as a single definite outcome is simply our perspective from within one branch."
+ },
+ "qm-071": {
+  "question": "What does relational quantum mechanics claim about quantum states?",
+  "options": [
+   "Quantum states are absolute properties of systems that exist independently of observation",
+   "Quantum states are always relative to a reference system — there is no God's-eye view",
+   "Quantum states only exist when a conscious observer is present",
+   "Quantum states are illusions created by our limited understanding of hidden variables"
+  ],
+  "correct": 1,
+  "explanation": "Carlo Rovelli's relational quantum mechanics holds that quantum states are not absolute properties of systems. They are always defined relative to another system. Just as in special relativity there is no absolute simultaneity, in RQM there is no absolute quantum state."
+ },
+ "qm-072": {
+  "question": "What was the significance of the 2022 Nobel Prize in Physics (awarded to Aspect, Clauser, and Zeilinger)?",
+  "options": [
+   "It proved the Copenhagen interpretation is the only correct one",
+   "It was awarded for experiments with entangled photons and violations of Bell inequalities, confirming quantum nonlocality",
+   "It demonstrated that consciousness causes wave function collapse",
+   "It proved the Many-Worlds interpretation by detecting parallel universes"
+  ],
+  "correct": 1,
+  "explanation": "The 2022 Nobel Prize in Physics was awarded to Alain Aspect, John Clauser, and Anton Zeilinger for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science. These experiments confirmed quantum nonlocality — an interpretation-independent result."
+ },
+ "qm-073": {
+  "question": "What did Philip Tetlock's research find about superforecasters?",
+  "options": [
+   "They commit quickly to a single hypothesis and defend it vigorously",
+   "They hold multiple hypotheses simultaneously and update them incrementally based on evidence",
+   "They rely on gut instinct rather than analytical thinking",
+   "They avoid making predictions about uncertain events"
+  ],
+  "correct": 1,
+  "explanation": "Tetlock's research on superforecasting revealed that the best predictors hold multiple hypotheses simultaneously and update them incrementally based on new evidence — resisting the urge to collapse prematurely to a single narrative. This cognitive flexibility is the essence of superposition thinking."
+ },
+ "qm-075": {
+  "question": "What did Rosenthal and Jacobson's \"Pygmalion in the Classroom\" study demonstrate?",
+  "options": [
+   "Students perform better when given more homework and stricter grading",
+   "Teachers' expectations about students' potential actually influenced students' IQ gains",
+   "Classroom size is the most important factor in student achievement",
+   "Students learn best when they are unaware of being observed"
+  ],
+  "correct": 1,
+  "explanation": "Rosenthal and Jacobson showed that when teachers were told (falsely) that certain randomly selected students were \"late bloomers,\" those students actually showed significantly higher IQ gains. The teachers' expectations — their \"observation\" of the students — literally changed what the students became, mirroring the quantum observer effect."
+ },
+ "qm-077": {
+  "question": "In Busemeyer and Bruza's Quantum Cognition Theory, which finding demonstrates that human decisions follow quantum rather than classical probability?",
+  "options": [
+   "People always make perfectly rational decisions that maximize expected utility",
+   "Asking questions in different orders produces different answers, violating classical probability (order effects)",
+   "People never change their minds once a decision is made",
+   "Human decisions can be perfectly predicted using classical Bayesian probability"
+  ],
+  "correct": 1,
+  "explanation": "Busemeyer and Bruza found that asking questions in different orders produces different answers — a violation of classical probability (where order shouldn't matter) that is perfectly consistent with quantum mechanics (where measurement order matters because operators don't commute). This suggests human cognition operates more like quantum probability than classical probability."
+ },
+ "qm-079": {
+  "question": "Which sequence correctly describes how quantum mechanics explains the emergence of the classical world?",
+  "options": [
+   "Measurement → Entanglement → Wave function → Classical behavior",
+   "Superposition → Environmental interaction → Decoherence → Classical appearance",
+   "Uncertainty → Tunneling → Entanglement → Classical collapse",
+   "Duality → Nonlocality → Observation → Classical certainty"
+  ],
+  "correct": 1,
+  "explanation": "The classical world emerges through a specific quantum process: systems exist in superposition, then interact with their environment, which causes decoherence (destruction of interference between branches), which makes the system appear classical with definite properties. The key insight is that the classical world is not separate from the quantum — it emerges from quantum mechanics through decoherence."
+ },
+ "qm-080": {
+  "question": "Which of the following is a legitimate application of quantum thinking to daily life?",
+  "options": [
+   "Positive thoughts directly alter physical reality through quantum wave functions",
+   "Keeping multiple possibilities open before committing to a decision mirrors superposition and leads to better outcomes",
+   "Quantum entanglement proves that telepathy between humans is real",
+   "The uncertainty principle means that planning is useless because the future is completely random"
+  ],
+  "correct": 1,
+  "explanation": "The legitimate application is keeping multiple possibilities open before committing — this mirrors quantum superposition and is supported by research on superforecasting and creative problem-solving. The other options misuse quantum concepts: thoughts don't affect wave functions, entanglement doesn't enable telepathy, and the uncertainty principle doesn't mean everything is random — it means complementary properties have irreducible limits on joint precision."
+ }
+}

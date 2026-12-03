@@ -1,0 +1,783 @@
+{
+ "sm-001": {
+  "question": "According to Daniel Pink's research in \"To Sell Is Human,\" what percentage of working time do people spend in non-sales selling?",
+  "options": [
+   "About 10%",
+   "About 25%",
+   "About 40%",
+   "About 60%"
+  ],
+  "correct": 2,
+  "explanation": "Pink's study of over 7,000 respondents found that people spend roughly 40% of their working time persuading, influencing, and convincing others -- even when their job title has nothing to do with sales."
+ },
+ "sm-002": {
+  "question": "According to Dr. Martin Seligman's study of MetLife insurance salespeople, how much more did optimistic salespeople outsell pessimistic ones by in the second year?",
+  "options": [
+   "22%",
+   "37%",
+   "56%",
+   "88%"
+  ],
+  "correct": 3,
+  "explanation": "Seligman's landmark study found that optimistic salespeople outsold pessimistic ones by 37% in the first year and an astonishing 88% in the second year, proving the power of positive expectancy in sales."
+ },
+ "sm-003": {
+  "question": "In the CEB study behind \"The Challenger Sale,\" which salesperson profile was found to be the WORST performer in complex B2B sales?",
+  "options": [
+   "Hard Worker",
+   "Lone Wolf",
+   "Relationship Builder",
+   "Problem Solver"
+  ],
+  "correct": 2,
+  "explanation": "Despite conventional wisdom that relationships win deals, the CEB study of 6,000 salespeople found that Relationship Builders were the worst performers in complex sales environments. Challengers, who teach and push back constructively, outperformed all others."
+ },
+ "sm-004": {
+  "question": "In David Maister's Trust Equation (Trust = Credibility + Reliability + Intimacy / Self-Orientation), which element is in the denominator?",
+  "options": [
+   "Credibility",
+   "Reliability",
+   "Intimacy",
+   "Self-Orientation"
+  ],
+  "correct": 3,
+  "explanation": "Self-Orientation is the denominator of the Trust Equation, meaning even high credibility, reliability, and intimacy are undermined if the buyer perceives you are focused on your own interests rather than theirs."
+ },
+ "sm-006": {
+  "question": "According to research cited by Daniel Pink, interrogative self-talk (\"Can I do this?\") outperforms declarative self-talk (\"I am the best!\") by approximately how much?",
+  "options": [
+   "10%",
+   "25%",
+   "50%",
+   "75%"
+  ],
+  "correct": 2,
+  "explanation": "Ibrahim Senay's research at the University of Illinois (2010) found that interrogative self-talk improved performance by roughly 50% because it triggers preparation and problem-solving rather than false confidence."
+ },
+ "sm-009": {
+  "question": "According to McKinsey's Consumer Decision Journey research, what percentage of the buyer's journey is typically completed before they contact a salesperson?",
+  "options": [
+   "25%",
+   "45%",
+   "67%",
+   "85%"
+  ],
+  "correct": 2,
+  "explanation": "McKinsey found that 67% of the buyer's journey is completed independently through online research, reviews, and peer conversations before the buyer ever engages with a sales representative."
+ },
+ "sm-010": {
+  "question": "Which DISC profile is most likely to ask \"Who else uses this?\" and make decisions based on how they feel about the salesperson?",
+  "options": [
+   "D -- Dominance",
+   "I -- Influence",
+   "S -- Steadiness",
+   "C -- Conscientiousness"
+  ],
+  "correct": 1,
+  "explanation": "The \"I\" (Influence) profile is motivated by social approval and recognition. They decide based on relationships and feelings, often asking for social proof (\"Who else uses this?\") and responding to enthusiasm and stories."
+ },
+ "sm-012": {
+  "question": "According to CEB research, what happens to the purchase probability when the number of stakeholders in a B2B deal increases from 1-2 to 6 or more?",
+  "options": [
+   "It stays roughly the same",
+   "It drops from about 81% to about 31%",
+   "It increases because more people means more buy-in",
+   "It drops from about 60% to about 45%"
+  ],
+  "correct": 1,
+  "explanation": "CEB research showed that purchase probability drops dramatically from ~81% with 1-2 stakeholders to just ~31% with 6+ stakeholders. This is primarily due to the difficulty of achieving consensus among many parties with different priorities."
+ },
+ "sm-013": {
+  "question": "According to Kahneman and Tversky's Prospect Theory, how much more painful do losses feel compared to equivalent gains?",
+  "options": [
+   "Losses feel about 1.2x more painful",
+   "Losses feel about 2x more painful",
+   "Losses feel about 5x more painful",
+   "Losses and gains feel equally impactful"
+  ],
+  "correct": 1,
+  "explanation": "Prospect Theory, which won Kahneman the Nobel Prize, demonstrates that losses feel approximately 2x more painful than equivalent gains feel good. This \"loss aversion\" is why buyers need to see potential benefits of at least 2x the perceived risks to switch from the status quo."
+ },
+ "sm-015": {
+  "question": "According to Maslow's hierarchy applied to buying, which level of need makes buyers LEAST price-sensitive?",
+  "options": [
+   "Physiological (survival)",
+   "Safety (security)",
+   "Belonging (connection)",
+   "Self-Actualization (growth and purpose)"
+  ],
+  "correct": 3,
+  "explanation": "The higher up Maslow's hierarchy a product addresses, the less price-sensitive buyers become. Self-actualization purchases (education, coaching, creative tools) command the highest premiums because they address fundamental human drives for growth and meaning."
+ },
+ "sm-016": {
+  "question": "In a complex B2B deal, who is typically the most dangerous unmapped stakeholder?",
+  "options": [
+   "The Economic Buyer, because they control the budget",
+   "The Technical Buyer, because they can veto on feasibility",
+   "The Blocker, because they can derail the deal without your knowledge",
+   "The User Buyer, because they can refuse adoption"
+  ],
+  "correct": 2,
+  "explanation": "Blockers are the most dangerous unmapped stakeholders because they can work behind the scenes to derail a deal through passive resistance, political maneuvering, or escalating concerns -- all without the salesperson knowing. This is why every DMU map must identify and address Blockers."
+ },
+ "sm-018": {
+  "question": "According to Gong.io research, what is the average length of a successful cold call?",
+  "options": [
+   "2:15 minutes",
+   "5:50 minutes",
+   "8:30 minutes",
+   "11:00 minutes"
+  ],
+  "correct": 1,
+  "explanation": "Successful cold calls average 5:50, while failed calls average just 11 seconds. The key is surviving the first 10 seconds to earn the full conversation."
+ },
+ "sm-019": {
+  "question": "According to Yesware research, which subject line type has the highest open rate?",
+  "options": [
+   "Question format (21.3%)",
+   "Personalized (22.1%)",
+   "Following up (8.9%)",
+   "Quick question (7.2%)"
+  ],
+  "correct": 1,
+  "explanation": "Personalized subject lines achieve 22.1% open rates, narrowly beating question-format subject lines at 21.3%. Generic pitches get just 4.1%."
+ },
+ "sm-020": {
+  "question": "According to LinkedIn data, how much more likely are personalized connection requests to be accepted?",
+  "options": [
+   "2x higher",
+   "3x higher",
+   "5x higher",
+   "10x higher"
+  ],
+  "correct": 1,
+  "explanation": "Personalized connection requests get 3x higher acceptance rates than generic ones. The key is referencing specific posts or shared connections."
+ },
+ "sm-021": {
+  "question": "According to Sales Benchmark Index, what is the close rate for referred leads compared to cold outreach?",
+  "options": [
+   "10-20% vs 5-10%",
+   "30-40% vs 5-20%",
+   "50-70% vs 5-20%",
+   "80-90% vs 5-20%"
+  ],
+  "correct": 2,
+  "explanation": "Referred leads close at 50-70% compared to just 5-20% for cold outreach. This 10x difference makes referrals the highest-ROI prospecting activity."
+ },
+ "sm-022": {
+  "question": "In Hormozi's $100M Leads framework, which method has the highest ROI despite lowest volume?",
+  "options": [
+   "Cold outreach",
+   "Paid ads",
+   "Warm outreach",
+   "Content posting"
+  ],
+  "correct": 2,
+  "explanation": "Warm outreach has 50x higher ROI than other methods, despite lower volume. The quality and trust factor make each conversation far more likely to convert."
+ },
+ "sm-023": {
+  "question": "What is the weekly limit for LinkedIn connection requests to avoid platform flags?",
+  "options": [
+   "50 requests/week",
+   "80 requests/week",
+   "100 requests/week",
+   "150 requests/week"
+  ],
+  "correct": 1,
+  "explanation": "While LinkedIn officially limits 100 requests/week, staying under 80 prevents triggering spam filters and account restrictions. Quality over quantity."
+ },
+ "sm-024": {
+  "question": "In the 5-day prospecting blitz, what is the minimum viable success target for meetings booked?",
+  "options": [
+   "1-2 meetings",
+   "3-5 meetings",
+   "8-10 meetings",
+   "15-20 meetings"
+  ],
+  "correct": 1,
+  "explanation": "Minimum viable success is 3-5 meetings booked from 100 touches. This represents a 3-5% conversion rate, which is realistic for well-executed cold outreach."
+ },
+ "sm-026": {
+  "question": "In Neil Rackham's SPIN framework, which question type has been shown to increase close rates by 17%?",
+  "options": [
+   "Situation questions",
+   "Problem questions",
+   "Implication questions",
+   "Need-Payoff questions"
+  ],
+  "correct": 2,
+  "explanation": "Implication questions increased close rates by 17% across Rackham's research. They work by amplifying pain and making the cost of inaction crystal clear."
+ },
+ "sm-027": {
+  "question": "According to research, what is the close rate for deals WITH an internal champion versus those WITHOUT?",
+  "options": [
+   "30% vs 15%",
+   "45% vs 20%",
+   "67% vs 12%",
+   "80% vs 25%"
+  ],
+  "correct": 2,
+  "explanation": "Deals with internal champions close at 67% compared to just 12% without. The champion is the single best predictor of deal success."
+ },
+ "sm-028": {
+  "question": "In the Sandler Pain Funnel, which layer asks \"How do you personally feel about this?\"",
+  "options": [
+   "Layer 3: The Impact",
+   "Layer 5: The History",
+   "Layer 7: The Personal Impact",
+   "Layer 4: The Quantification"
+  ],
+  "correct": 2,
+  "explanation": "Layer 7 (The Personal Impact) asks about feelings. This emotional layer is critical because people buy on emotion and justify with logic."
+ },
+ "sm-029": {
+  "question": "According to Gong.io research on 67,000 sales calls, what percentage of the call do top performers spend talking?",
+  "options": [
+   "30%",
+   "43%",
+   "50%",
+   "68%"
+  ],
+  "correct": 1,
+  "explanation": "Top performers talk 43% of the time (listen 57%), while average reps talk 68% (listen only 32%). The inverse relationship between talking and closing is clear."
+ },
+ "sm-030": {
+  "question": "In Keenan's Gap Selling framework, what is the formula for calculating Gap Cost?",
+  "options": [
+   "Future State - Current State",
+   "Current State Loss + Future State Opportunity Cost",
+   "Total Revenue × Conversion Rate",
+   "Problem Cost × Urgency Factor"
+  ],
+  "correct": 1,
+  "explanation": "Gap Cost = Current State Loss (what they're losing now) + Future State Opportunity Cost (what they could gain). This creates the total cost of inaction."
+ },
+ "sm-031": {
+  "question": "According to Gartner research, how many stakeholders are involved in the average B2B purchase decision?",
+  "options": [
+   "2-3 stakeholders",
+   "4-5 stakeholders",
+   "6-10 stakeholders",
+   "11-15 stakeholders"
+  ],
+  "correct": 2,
+  "explanation": "The average B2B purchase involves 6-10 stakeholders. This is why multi-threading is essential—relying on a single champion is high-risk."
+ },
+ "sm-032": {
+  "question": "In the 45-minute discovery framework, how much time should be spent on Current State diagnosis before moving to Gap + Implications?",
+  "options": [
+   "5-10 minutes",
+   "15-20 minutes",
+   "25-30 minutes",
+   "35-40 minutes"
+  ],
+  "correct": 1,
+  "explanation": "15-20 minutes should be spent on Current State (SPIN Situation + Problem). This builds foundation before moving to Implications (minutes 20-30) and Future State (minutes 30-35)."
+ },
+ "sm-033": {
+  "question": "According to Oren Klaff, which part of the brain evaluates sales pitches first?",
+  "options": [
+   "The neocortex (rational brain)",
+   "The limbic system (emotional brain)",
+   "The croc brain (basal ganglia)",
+   "The prefrontal cortex (planning brain)"
+  ],
+  "correct": 2,
+  "explanation": "Klaff's research shows the croc brain (basal ganglia) filters pitches within 3 seconds, responding to novelty, status, and threat—not rational arguments."
+ },
+ "sm-034": {
+  "question": "In the Hero's Journey sales framework, what role should your company play?",
+  "options": [
+   "The hero who saves the day",
+   "The mentor who guides the hero",
+   "The villain who creates urgency",
+   "The reward at the end"
+  ],
+  "correct": 1,
+  "explanation": "Donald Miller and StoryBrand framework emphasize: the customer is the hero, your company is the mentor/guide. Making yourself the hero diminishes the customer's agency."
+ },
+ "sm-035": {
+  "question": "According to Gong.io's analysis of 67,000+ demos, what percentage of time should winning demos spend on business impact vs. features?",
+  "options": [
+   "50% impact, 50% features",
+   "35% impact, 65% features",
+   "65% impact, 35% features",
+   "80% impact, 20% features"
+  ],
+  "correct": 2,
+  "explanation": "Winning demos spend 65% of time on business impact and only 35% on product features, while losing demos do the opposite (72% features)."
+ },
+ "sm-036": {
+  "question": "According to Neil Rackham's SPIN Selling research, what makes a value proposition 3x more credible?",
+  "options": [
+   "Using industry buzzwords and technical terms",
+   "Including specific quantified metrics and numbers",
+   "Making broad, ambitious claims about transformation",
+   "Focusing on features rather than benefits"
+  ],
+  "correct": 1,
+  "explanation": "Rackham found that value propositions with specific numbers (e.g., \"reduce time from 4 hours to 15 minutes\") have 3x higher credibility than vague claims."
+ },
+ "sm-037": {
+  "question": "In The Challenger Sale study of 6,000+ sales reps, which profile was the WORST performing?",
+  "options": [
+   "Hard Worker",
+   "Lone Wolf",
+   "Relationship Builder",
+   "Reactive Problem Solver"
+  ],
+  "correct": 2,
+  "explanation": "Relationship Builders made up 27% of reps but only 7% of high performers—the worst ratio. The focus on \"being liked\" doesn't drive complex sales."
+ },
+ "sm-038": {
+  "question": "According to Forrester Research, what percentage of lost sales opportunities are due to \"no decision\" rather than choosing a competitor?",
+  "options": [
+   "25%",
+   "40%",
+   "60%",
+   "85%"
+  ],
+  "correct": 2,
+  "explanation": "Forrester found that 60% of lost opportunities result from the customer choosing the status quo (\"no decision\"), not selecting a competitor."
+ },
+ "sm-039": {
+  "question": "What is Guy Kawasaki's 10/20/30 Rule for presentations?",
+  "options": [
+   "10 minutes, 20 slides, 30-point font",
+   "10 slides, 20 minutes, 30-point font",
+   "10 speakers, 20 topics, 30 slides",
+   "10 questions, 20 answers, 30 seconds each"
+  ],
+  "correct": 1,
+  "explanation": "Kawasaki's rule is 10 slides maximum, 20 minutes maximum (even in an hour slot), and 30-point font minimum to force clarity and simplicity."
+ },
+ "sm-041": {
+  "question": "According to Jeb Blount's analysis of 10,000+ sales calls, prospects who object multiple times are more or less likely to buy?",
+  "options": [
+   "Much less likely—objections signal rejection",
+   "About the same likelihood",
+   "Significantly more likely—62% more likely to buy",
+   "Slightly more likely, but not statistically significant"
+  ],
+  "correct": 2,
+  "explanation": "Blount found that prospects who object 3-5 times are 62% more likely to buy because objections signal engagement and consideration, not rejection."
+ },
+ "sm-042": {
+  "question": "In the Feel-Felt-Found framework, why is it important to say \"others felt\" rather than \"I felt\"?",
+  "options": [
+   "It sounds more professional and formal",
+   "It leverages social proof and removes the salesperson's bias",
+   "It's grammatically more correct",
+   "It makes the objection seem less important"
+  ],
+  "correct": 1,
+  "explanation": "Using \"others felt\" (past customers, peers) provides social proof and removes your personal bias from the equation, making the response more credible."
+ },
+ "sm-043": {
+  "question": "What is the primary purpose of Sandler's \"reversing\" technique when handling objections?",
+  "options": [
+   "To avoid answering difficult questions",
+   "To make the prospect feel uncomfortable",
+   "To uncover the hidden concern behind the surface objection",
+   "To demonstrate your superior knowledge"
+  ],
+  "correct": 2,
+  "explanation": "Reversing uncovers the real objection hidden beneath the surface statement, allowing you to address the actual concern rather than a smoke screen."
+ },
+ "sm-044": {
+  "question": "In Chris Voss's tactical empathy framework, what phrase signals that you've accurately understood the prospect's perspective?",
+  "options": [
+   "\"You're absolutely right\"",
+   "\"I agree completely\"",
+   "\"That's right\"",
+   "\"Exactly what I thought\""
+  ],
+  "correct": 2,
+  "explanation": "Voss found that \"That's right\" (said by the prospect) is the breakthrough moment—it means you've accurately summarized their worldview and emotions, creating trust."
+ },
+ "sm-045": {
+  "question": "In Jordan Belfort's Straight Line System, what are the three core certainties a prospect needs before buying?",
+  "options": [
+   "Price, timing, and features",
+   "Product, company, and self",
+   "Value, trust, and urgency",
+   "ROI, implementation, and support"
+  ],
+  "correct": 1,
+  "explanation": "Belfort identified three certainties: certainty about the product (does it work?), certainty about you/company (can I trust you?), and certainty about themselves (am I making the right call?)."
+ },
+ "sm-046": {
+  "question": "What is the \"Columbo Close\" technique for handling price objections?",
+  "options": [
+   "Offering a discount if they commit immediately",
+   "Asking \"If price weren't an issue, is this the right solution?\" to isolate price from other concerns",
+   "Presenting three pricing tiers and recommending the middle one",
+   "Comparing your price to competitors' higher prices"
+  ],
+  "correct": 1,
+  "explanation": "The Columbo Close asks \"If price weren't an issue, is this the right solution?\" to determine if price is the real objection or a smokescreen for other concerns."
+ },
+ "sm-047": {
+  "question": "According to CSO Insights, what percentage of deals that enter \"think it over\" status never close?",
+  "options": [
+   "28%",
+   "41%",
+   "58%",
+   "73%"
+  ],
+  "correct": 2,
+  "explanation": "CSO Insights found that 58% of deals that stall in \"think it over\" status never close, making it critical to address this objection in the moment rather than letting it linger."
+ },
+ "sm-049": {
+  "question": "According to Gartner research, what percentage of the purchase decision is made before a customer talks to sales?",
+  "options": [
+   "35% - Most decisions require sales interaction",
+   "57% - Over half the decision is already made",
+   "78% - Sales barely influences the outcome",
+   "92% - Buyers have completely decided before contact"
+  ],
+  "correct": 1,
+  "explanation": "Gartner found that 57% of the purchase decision is made before sales contact, meaning closing is about facilitating an already-forming decision, not creating desire from scratch."
+ },
+ "sm-050": {
+  "question": "What is the psychological principle that makes assumptive closes effective?",
+  "options": [
+   "Fear of missing out drives urgent action",
+   "Confidence signals that buying is normal and reduces decision anxiety",
+   "Confusion causes prospects to agree to end discomfort",
+   "Authority figures can command obedience through demands"
+  ],
+  "correct": 1,
+  "explanation": "Assumptive closes work because your confidence signals that buying is the normal, expected outcome. This reduces the prospect's decision anxiety and bypasses the \"should I buy?\" internal debate."
+ },
+ "sm-051": {
+  "question": "According to Daniel Kahneman's prospect theory, how much more intensely do people feel losses compared to gains?",
+  "options": [
+   "About the same intensity",
+   "Approximately twice as intensely",
+   "Approximately three times as intensely",
+   "Five times as intensely"
+  ],
+  "correct": 1,
+  "explanation": "Kahneman's Nobel Prize-winning research found that people feel losses roughly twice as intensely as equivalent gains, which is why framing urgency around the cost of inaction is more powerful than emphasizing potential benefits."
+ },
+ "sm-052": {
+  "question": "What psychological principle makes the \"Reduce to the Ridiculous\" close effective?",
+  "options": [
+   "Scarcity makes small amounts seem more valuable",
+   "Anchoring bias makes the daily cost seem trivial compared to the annual price",
+   "Social proof validates the small daily investment",
+   "Authority figures can justify any price breakdown"
+  ],
+  "correct": 1,
+  "explanation": "The technique works through anchoring bias—$3,600 per year feels expensive, but when reframed as $10/day, it seems trivial. The actual cost hasn't changed, but the psychological perception has."
+ },
+ "sm-053": {
+  "question": "According to Tom Hopkins, what are the three purposes of trial closes?",
+  "options": [
+   "Test readiness, uncover objections, build momentum",
+   "Create urgency, establish authority, overcome resistance",
+   "Qualify budget, confirm need, schedule follow-up",
+   "Demonstrate value, prove ROI, justify pricing"
+  ],
+  "correct": 0,
+  "explanation": "Hopkins identifies three functions: testing whether the prospect is ready to buy, uncovering objections that haven't been voiced, and building momentum through small commitments that lead to the final decision."
+ },
+ "sm-054": {
+  "question": "In the Freedman and Fraser study, how much more likely were people who made a small initial commitment to agree to a larger request?",
+  "options": [
+   "50% more likely—small increase",
+   "150% more likely—modest increase",
+   "400% more likely—massive increase",
+   "1000% more likely—dramatic increase"
+  ],
+  "correct": 2,
+  "explanation": "The study found that people who agreed to the small request (placing a postcard) were 400% more likely to agree to the large request (placing an ugly sign). The initial commitment changed their self-perception, making the larger action feel consistent."
+ },
+ "sm-055": {
+  "question": "What is the psychological principle behind the \"takeaway close\"?",
+  "options": [
+   "Scarcity creates desire for limited availability",
+   "Loss aversion makes people fear losing something they were considering",
+   "Social proof demonstrates others have already chosen",
+   "Authority establishes credibility through expertise"
+  ],
+  "correct": 1,
+  "explanation": "The takeaway close triggers loss aversion—the prospect suddenly faces losing the solution they were considering. The pain of that loss often motivates immediate commitment to prevent it."
+ },
+ "sm-056": {
+  "question": "In the challenge scenario, what is the strategic purpose of asking \"For the implementation kickoff, would your team prefer morning or afternoon sessions?\"",
+  "options": [
+   "To gather logistical information for planning",
+   "To use assumptive language that treats the purchase as decided",
+   "To create scarcity around implementation availability",
+   "To test whether they have authority to make scheduling decisions"
+  ],
+  "correct": 1,
+  "explanation": "This question uses assumptive language—it assumes they're moving forward and focuses on implementation details rather than the purchase decision itself. This psychologically shifts the conversation past \"should we buy?\" to \"how will we implement?\""
+ },
+ "sm-057": {
+  "question": "According to Harvard Business Review research, how much more expensive is acquiring a new customer compared to retaining an existing one?",
+  "options": [
+   "2-3x more expensive",
+   "5-25x more expensive",
+   "30-50x more expensive",
+   "About the same cost"
+  ],
+  "correct": 1,
+  "explanation": "HBR research found that new customer acquisition costs 5-25x more than retention, yet most organizations focus primarily on acquisition. This makes nurturing existing relationships one of the highest-ROI activities in sales."
+ },
+ "sm-058": {
+  "question": "In Michael Hyatt's research, what percentage of people identified reliability as the most important factor in business relationships?",
+  "options": [
+   "67% - A strong majority",
+   "78% - A clear preference",
+   "94% - An overwhelming consensus",
+   "51% - A slim majority"
+  ],
+  "correct": 2,
+  "explanation": "Hyatt found that 94% identified reliability as most important, yet only 63% consistently deliver on commitments. This gap represents a massive opportunity—simply doing what you say will differentiate you from most competitors."
+ },
+ "sm-059": {
+  "question": "According to Jeff Hoffmann's research, how much more likely are multi-threaded deals (4+ stakeholders) to close compared to single-threaded deals?",
+  "options": [
+   "50% more likely to close",
+   "2x more likely to close",
+   "3x more likely to close",
+   "5x more likely to close"
+  ],
+  "correct": 2,
+  "explanation": "Hoffmann found that deals with relationships across 4 or more stakeholders close at 3x the rate of single-threaded deals. This makes multi-threading one of the highest-impact activities in strategic selling."
+ },
+ "sm-060": {
+  "question": "According to Wharton School research, what is the lifetime value difference between referred and non-referred customers?",
+  "options": [
+   "5% higher lifetime value",
+   "16% higher lifetime value",
+   "37% higher lifetime value",
+   "52% higher lifetime value"
+  ],
+  "correct": 1,
+  "explanation": "Wharton found that referred customers have 16% higher lifetime value and 37% higher retention rates. This makes referrals not just easier to close, but more valuable over time—double ROI."
+ },
+ "sm-061": {
+  "question": "According to Keller Fay Group research, what percentage of sales come from word-of-mouth recommendations?",
+  "options": [
+   "3% - A small but meaningful portion",
+   "13% - A significant revenue driver",
+   "27% - A major channel",
+   "41% - The largest single source"
+  ],
+  "correct": 1,
+  "explanation": "Keller Fay found that 13% of sales come from word-of-mouth, making customer advocacy a significant revenue driver. Creating \"raving fans\" through surprise and delight directly impacts your bottom line."
+ },
+ "sm-062": {
+  "question": "According to David Maister's research, how long does it typically take to build full trusted advisor status with a client?",
+  "options": [
+   "3-6 months of consistent delivery",
+   "6-12 months of strategic engagement",
+   "18-36 months of consistent value delivery",
+   "5+ years of relationship building"
+  ],
+  "correct": 2,
+  "explanation": "Maister found it takes 18-36 months of consistent value delivery before clients fully trust you at the strategic level. This requires patience and long-term orientation—relationship selling is measured in years, not quarters."
+ },
+ "sm-063": {
+  "question": "According to Bob Burg, what percentage of salespeople regularly send handwritten notes?",
+  "options": [
+   "Fewer than 5% - a rare practice",
+   "About 15% - a small minority",
+   "Around 30% - less than a third",
+   "Approximately 50% - half of salespeople"
+  ],
+  "correct": 0,
+  "explanation": "Burg estimates fewer than 5% of salespeople send handwritten notes regularly. In a digital world, this physical touchpoint creates disproportionate impact and differentiates you from 95% of competitors."
+ },
+ "sm-064": {
+  "question": "What is the ultimate measure of sales mastery according to this framework?",
+  "options": [
+   "Quarterly quota attainment and commission earned",
+   "Number of deals closed and win rate percentage",
+   "Customer lifetime value and relationship depth",
+   "Market share growth and competitive displacement"
+  ],
+  "correct": 2,
+  "explanation": "While transactional metrics matter, true sales mastery is measured by customer lifetime value and relationship depth. This reflects the shift from transactional to relationship selling—building assets that compound over decades."
+ },
+ "sm-065": {
+  "question": "According to neuroscience research, which part of the brain makes purchasing decisions first?",
+  "options": [
+   "The prefrontal cortex (rational brain)",
+   "The limbic system (emotional brain)",
+   "The hippocampus (memory center)",
+   "The cerebellum (motor control)"
+  ],
+  "correct": 1,
+  "explanation": "The limbic system makes emotional decisions milliseconds before the prefrontal cortex rationalizes them with logic. This is why emotional appeals are so powerful in sales."
+ },
+ "sm-066": {
+  "question": "Which principle is activated when you provide a free diagnostic report before proposing a solution?",
+  "options": [
+   "Social Proof",
+   "Scarcity",
+   "Reciprocity",
+   "Authority"
+  ],
+  "correct": 2,
+  "explanation": "Reciprocity is triggered when you provide value first. People feel psychologically obligated to return favors, making them more receptive to your proposal."
+ },
+ "sm-067": {
+  "question": "According to MIT research, anchoring to ROI instead of price increases close rates by what percentage?",
+  "options": [
+   "15%",
+   "28%",
+   "42%",
+   "55%"
+  ],
+  "correct": 1,
+  "explanation": "MIT found that anchoring to ROI instead of price increases close rates by 28% and deal sizes by 34%, because it shifts focus from cost to value delivered."
+ },
+ "sm-068": {
+  "question": "According to Kahneman's Prospect Theory, people feel the pain of losing money how much more intensely than the pleasure of gaining it?",
+  "options": [
+   "Equally intense",
+   "Twice as intensely",
+   "Three times as intensely",
+   "Five times as intensely"
+  ],
+  "correct": 1,
+  "explanation": "Research shows that people feel losses approximately twice as intensely as equivalent gains, which is why loss framing is such a powerful sales tool when used ethically."
+ },
+ "sm-069": {
+  "question": "In Thaler's classic surgery study, what percentage more people chose surgery when presented with \"90% survive\" vs. \"10% die\"?",
+  "options": [
+   "20% more",
+   "40% more",
+   "60% more",
+   "80% more"
+  ],
+  "correct": 2,
+  "explanation": "The positive frame (\"90% survive\") led to 60% more people choosing surgery compared to the negative frame (\"10% die\"), despite being identical information. This demonstrates the power of framing."
+ },
+ "sm-070": {
+  "question": "According to neuroscience research, what percentage of purchase decisions happen in the subconscious mind?",
+  "options": [
+   "50%",
+   "70%",
+   "85%",
+   "95%"
+  ],
+  "correct": 3,
+  "explanation": "Research shows that 95% of purchase decisions happen subconsciously, which is why traditional sales training that only addresses the rational brain is ineffective."
+ },
+ "sm-071": {
+  "question": "In Cialdini's cloud and money study, what did pre-suasive images accomplish?",
+  "options": [
+   "They made products seem more expensive",
+   "They primed different evaluation criteria",
+   "They increased overall purchase intent",
+   "They shortened decision time"
+  ],
+  "correct": 1,
+  "explanation": "The images primed different evaluation criteria—clouds led to comfort prioritization, money led to price prioritization—showing that pre-suasion shapes what people value before they even see the product."
+ },
+ "sm-072": {
+  "question": "What is the optimal sequence for appealing to the three brain systems in a sales presentation?",
+  "options": [
+   "Neocortex → Limbic → Reptilian",
+   "Limbic → Neocortex → Reptilian",
+   "Reptilian → Limbic → Neocortex",
+   "Reptilian → Neocortex → Limbic"
+  ],
+  "correct": 2,
+  "explanation": "The optimal sequence is Reptilian (grab attention with visuals/contrast) → Limbic (build emotional connection with stories) → Neocortex (justify with logic/data). Most salespeople reverse this, leading with features instead of engagement."
+ },
+ "sm-073": {
+  "question": "According to Jason Jordan's research, what percentage of sales managers mistakenly focus on outcomes instead of activities?",
+  "options": [
+   "45%",
+   "65%",
+   "85%",
+   "95%"
+  ],
+  "correct": 2,
+  "explanation": "85% of sales managers focus on lagging indicators (revenue outcomes) instead of leading indicators (activities and behaviors), which leads to reactive management instead of proactive coaching."
+ },
+ "sm-074": {
+  "question": "In Mark Roberge's hiring framework, which trait carries the highest weight in predicting sales success?",
+  "options": [
+   "Prior Success",
+   "Work Ethic",
+   "Intelligence",
+   "Coachability"
+  ],
+  "correct": 3,
+  "explanation": "Coachability carries 40% of the total weight because it determines how quickly someone improves. A coachable person with average skills outperforms an uncoachable person with great skills over time."
+ },
+ "sm-075": {
+  "question": "According to Aaron Ross's research, deals with 3+ decision-maker interactions close at what rate compared to those with fewer touchpoints?",
+  "options": [
+   "1.5x",
+   "2.0x",
+   "2.7x",
+   "3.5x"
+  ],
+  "correct": 2,
+  "explanation": "Deals with 3+ decision-maker interactions close at 2.7x the rate of those with fewer touchpoints, which is why tracking decision-maker engagement is a critical leading indicator in your CRM."
+ },
+ "sm-076": {
+  "question": "According to Gong.io data, what pipeline coverage ratio do reps who hit quota 87% of the time maintain?",
+  "options": [
+   "2x or higher",
+   "3x or higher",
+   "4x or higher",
+   "5x or higher"
+  ],
+  "correct": 2,
+  "explanation": "Reps who maintain 4x or higher pipeline coverage hit quota 87% of the time, compared to only 34% for those below 3x coverage, making pipeline coverage one of the most predictive leading indicators."
+ },
+ "sm-077": {
+  "question": "According to SiriusDecisions research, focused coaching on one skill at a time produces how much faster improvement than generalized feedback?",
+  "options": [
+   "1.5x faster",
+   "2.3x faster",
+   "3.2x faster",
+   "4.1x faster"
+  ],
+  "correct": 2,
+  "explanation": "Focused coaching on one skill at a time produces 3.2x faster improvement than generalized feedback because it prevents overwhelm and allows for deliberate practice and mastery."
+ },
+ "sm-078": {
+  "question": "According to Aaron Ross's Predictable Revenue model, what was Salesforce's revenue growth using the specialized RevOps approach?",
+  "options": [
+   "$5M to $25M in five years",
+   "$5M to $50M in five years",
+   "$5M to $75M in five years",
+   "$5M to $100M in five years"
+  ],
+  "correct": 3,
+  "explanation": "Salesforce grew from $5M to $100M ARR in five years by separating revenue functions so each could specialize and optimize for their role, rather than having everyone do everything."
+ },
+ "sm-079": {
+  "question": "What is the primary goal of a sales playbook?",
+  "options": [
+   "To create documentation for compliance purposes",
+   "To reduce performance variance by scaling best practices",
+   "To provide talking points for marketing materials",
+   "To justify headcount increases to leadership"
+  ],
+  "correct": 1,
+  "explanation": "The primary goal is to reduce performance variance by capturing top performer tribal knowledge and scaling it across the team, which improves average performance and accelerates new hire ramp time."
+ },
+ "sm-080": {
+  "question": "What is the fundamental difference between average and elite sales leaders according to this framework?",
+  "options": [
+   "Elite leaders are better closers",
+   "Elite leaders work longer hours",
+   "Elite leaders build systems that make everyone successful",
+   "Elite leaders hire more experienced reps"
+  ],
+  "correct": 2,
+  "explanation": "Elite leaders build systems (hiring frameworks, CRM architecture, coaching models, RevOps processes) that make everyone successful, rather than relying on personal heroics or carrying the team."
+ }
+}

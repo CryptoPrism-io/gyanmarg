@@ -1,0 +1,68 @@
+{
+ "dp-manip-002": {
+  "question": "Why is the \"idealization\" phase of manipulation particularly dangerous?",
+  "options": [
+   "It shows the manipulator's true personality",
+   "It creates emotional investment that makes later abuse harder to leave",
+   "It is when most physical harm occurs",
+   "It typically lasts the longest"
+  ],
+  "correct": 1,
+  "explanation": "The idealization phase creates powerful emotional bonds and investment, making it psychologically difficult to leave even when the devaluation begins."
+ },
+ "dp-manip-004": {
+  "question": "What distinguishes love bombing from genuine affection?",
+  "options": [
+   "The amount of gifts given",
+   "Love bombing is intense from the start and creates pressure, while genuine love develops gradually and respects boundaries",
+   "Genuine love involves more physical affection",
+   "Love bombing only happens in romantic relationships"
+  ],
+  "correct": 1,
+  "explanation": "Love bombing is characterized by overwhelming intensity from the very beginning and pressure to commit quickly, while genuine love allows relationships to develop naturally."
+ },
+ "dp-manip-006": {
+  "question": "What is the key difference between legitimate guilt and manufactured guilt in relationships?",
+  "options": [
+   "Legitimate guilt involves money, manufactured guilt involves emotions",
+   "Legitimate guilt is proportionate to actual wrongdoing; manufactured guilt is used to override your reasonable boundaries",
+   "Manufactured guilt only happens in romantic relationships",
+   "Legitimate guilt comes from family, manufactured guilt from strangers"
+  ],
+  "correct": 1,
+  "explanation": "Legitimate guilt arises from actual wrongdoing and is proportionate, while manufactured guilt is a manipulation tool used to make you abandon reasonable boundaries."
+ },
+ "dp-manip-009": {
+  "question": "What is a \"flying monkey\" in the context of triangulation?",
+  "options": [
+   "A pet used to create jealousy",
+   "A third party recruited to pressure, spy on, or attack the manipulation target",
+   "Someone who mediates between conflicting parties",
+   "A nickname for the manipulator's main target"
+  ],
+  "correct": 1,
+  "explanation": "Flying monkeys are third parties recruited by the manipulator to do their bidding - whether spying, pressuring, or attacking the target on the manipulator's behalf."
+ },
+ "dp-manip-011": {
+  "question": "Which early warning sign is most reliable for identifying potential manipulators?",
+  "options": [
+   "They are very attractive",
+   "They speak badly of all their exes and have no long-term friendships",
+   "They have a successful career",
+   "They come from a difficult background"
+  ],
+  "correct": 1,
+  "explanation": "A pattern of destroyed relationships combined with blame on everyone else is a major red flag indicating the person may be the common denominator in relationship dysfunction."
+ },
+ "dp-manip-014": {
+  "question": "Why is documenting positive periods important when tracking manipulation?",
+  "options": [
+   "To prove the relationship was good sometimes",
+   "To help identify the idealization-devaluation cycle and counter \"it's not that bad\" minimization",
+   "Because courts only accept positive evidence",
+   "To remind yourself to stay in the relationship"
+  ],
+  "correct": 1,
+  "explanation": "Documenting positive periods helps identify the manipulation cycle, shows the intermittent reinforcement pattern, and prevents minimization of the harmful periods."
+ }
+}

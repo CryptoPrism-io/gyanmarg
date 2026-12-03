@@ -1,0 +1,805 @@
+{
+ "ent-001": {
+  "question": "According to the Kauffman Foundation study, what is the average age of a successful startup founder?",
+  "options": [
+   "25 years old",
+   "32 years old",
+   "42 years old",
+   "55 years old"
+  ],
+  "correct": 2,
+  "explanation": "The average age is 42, debunking the myth that successful entrepreneurs are always young dropouts. Experience and domain knowledge matter significantly."
+ },
+ "ent-002": {
+  "question": "According to Martin Obschonka's 15-year study, what was the strongest predictor of entrepreneurial success?",
+  "options": [
+   "Prior work experience",
+   "Initial funding amount",
+   "IQ level",
+   "Growth mindset"
+  ],
+  "correct": 3,
+  "explanation": "Growth mindset was the strongest predictor, outweighing IQ, experience, and capital. The belief that skills can be developed matters more than existing capabilities."
+ },
+ "ent-003": {
+  "question": "In Amar Bhidé's study of 100 Inc. 500 founders, what percentage described themselves as risk-averse?",
+  "options": [
+   "23%",
+   "47%",
+   "68%",
+   "93%"
+  ],
+  "correct": 3,
+  "explanation": "93% were risk-averse, demolishing the myth of the reckless entrepreneur. They managed risk carefully rather than taking big gambles."
+ },
+ "ent-004": {
+  "question": "What caused Dropbox beta signups to jump from 5,000 to 75,000 overnight?",
+  "options": [
+   "Adding new features",
+   "Lowering the price",
+   "Creating a demo video",
+   "Hiring a sales team"
+  ],
+  "correct": 2,
+  "explanation": "Drew Houston created a simple 4-minute demo video after struggling to explain Dropbox verbally. This experiment taught him that showing beats telling."
+ },
+ "ent-005": {
+  "question": "According to Noam Wasserman's study of 10,000 startups, what percentage of startup failures stem from co-founder conflict?",
+  "options": [
+   "25%",
+   "45%",
+   "65%",
+   "85%"
+  ],
+  "correct": 2,
+  "explanation": "65% of failures trace to co-founder issues, making partner selection one of the most critical early decisions. A bad co-founder is worse than no co-founder."
+ },
+ "ent-006": {
+  "question": "According to Michael Freeman's UCSF research, what percentage of entrepreneurs reported mental health concerns?",
+  "options": [
+   "32%",
+   "48%",
+   "62%",
+   "72%"
+  ],
+  "correct": 3,
+  "explanation": "72% of entrepreneurs vs. 48% of non-entrepreneurs reported mental health concerns. The entrepreneurial path has real psychological costs that must be managed."
+ },
+ "ent-008": {
+  "question": "According to Reid Hoffman, when should you be embarrassed by your first product version?",
+  "options": [
+   "Never—it should be perfect",
+   "Always—you should have launched earlier",
+   "Only if competitors launch first",
+   "Only if customers complain"
+  ],
+  "correct": 1,
+  "explanation": "Hoffman says \"If you're not embarrassed by the first version, you've launched too late.\" Speed of learning beats polish in early stages."
+ },
+ "ent-009": {
+  "question": "According to David Cancel's \"hair on fire\" test, which type of problem should you solve first?",
+  "options": [
+   "Problems that affect everyone",
+   "Problems that are urgent and painful",
+   "Problems that have the biggest market",
+   "Problems that are technically interesting"
+  ],
+  "correct": 1,
+  "explanation": "Urgent, painful problems create immediate demand. Users will adopt mediocre solutions immediately if their \"hair is on fire.\""
+ },
+ "ent-010": {
+  "question": "According to Clayton Christensen's Jobs-to-be-Done framework, what were McDonald's milkshakes really competing with for morning commuters?",
+  "options": [
+   "Other milkshake brands",
+   "Coffee and donuts",
+   "Bagels, bananas, and boredom",
+   "Smoothies and energy drinks"
+  ],
+  "correct": 2,
+  "explanation": "The real \"job\" was making the commute interesting and staying full until lunch. Competitors weren't other drinks but anything that solved that job."
+ },
+ "ent-011": {
+  "question": "Why did Drew Houston build Dropbox?",
+  "options": [
+   "Market research showed demand",
+   "He kept forgetting his USB drive",
+   "Investors suggested the idea",
+   "He saw competitors succeeding"
+  ],
+  "correct": 1,
+  "explanation": "Houston built Dropbox to solve his personal problem of forgetting USB drives. This personal pain gave him deep insight into the problem."
+ },
+ "ent-012": {
+  "question": "According to Bill Gurley, what is the difference between top-down and bottom-up market sizing?",
+  "options": [
+   "Top-down is more accurate",
+   "Bottom-up is math, top-down is astrology",
+   "They produce the same results",
+   "Top-down is preferred by investors"
+  ],
+  "correct": 1,
+  "explanation": "Gurley argues that bottom-up sizing based on unit economics is defensible math, while top-down percentages are essentially guessing."
+ },
+ "ent-013": {
+  "question": "According to Rob Fitzpatrick's \"Mom Test,\" what should you ask potential customers?",
+  "options": [
+   "Would you use my product?",
+   "Do you like my idea?",
+   "About their past behavior with the problem",
+   "If they would pay for a solution"
+  ],
+  "correct": 2,
+  "explanation": "The Mom Test teaches that you should ask about past behavior, not hypothetical futures. People are bad at predicting their own future actions."
+ },
+ "ent-014": {
+  "question": "According to Teresa Torres, which of these is a STRONG signal from a validation interview?",
+  "options": [
+   "\"Yeah, that sounds cool\"",
+   "Specific stories about recent problem experiences",
+   "\"I might use that someday\"",
+   "General compliments about your idea"
+  ],
+  "correct": 1,
+  "explanation": "Specific, recent stories about real behavior are strong signals. Vague hypotheticals and compliments are weak signals to ignore."
+ },
+ "ent-015": {
+  "question": "Why did Superhuman succeed at $30/month in the crowded email app market?",
+  "options": [
+   "They had better spam filters",
+   "They targeted power users who needed speed",
+   "They offered more features than Gmail",
+   "They had celebrity endorsements"
+  ],
+  "correct": 1,
+  "explanation": "Superhuman found a gap: power users (VCs, founders) who valued speed over price. They built for a specific underserved segment in a crowded market."
+ },
+ "ent-016": {
+  "question": "In the validation hierarchy, what is the STRONGEST form of validation?",
+  "options": [
+   "Customer interviews",
+   "Landing page signups",
+   "Pre-sales payments",
+   "Social media interest"
+  ],
+  "correct": 2,
+  "explanation": "Pre-sales (people paying before the product exists) is the strongest validation. Money is proof of real demand, not just interest."
+ },
+ "ent-017": {
+  "question": "According to CB Insights research, what percentage of startups fail because they build something nobody wants?",
+  "options": [
+   "22%",
+   "35%",
+   "42%",
+   "58%"
+  ],
+  "correct": 2,
+  "explanation": "CB Insights found that 42% of startups fail due to no market need—making customer discovery the most critical early-stage activity."
+ },
+ "ent-018": {
+  "question": "According to The Mom Test, what percentage of the time should the customer be talking in a discovery interview?",
+  "options": [
+   "50%",
+   "60%",
+   "70%",
+   "80%"
+  ],
+  "correct": 3,
+  "explanation": "Rob Fitzpatrick recommends the 80/20 rule: the customer should talk 80% of the time while you listen and ask follow-up questions."
+ },
+ "ent-019": {
+  "question": "In Clayton Christensen's milkshake study, what was the primary job morning commuters were hiring the milkshake to do?",
+  "options": [
+   "Taste delicious and satisfy a craving",
+   "Make a boring commute interesting while preventing hunger",
+   "Provide nutritious calories for breakfast",
+   "Be a cheaper alternative to coffee"
+  ],
+  "correct": 1,
+  "explanation": "Morning commuters hired milkshakes to make their drive more interesting while keeping them full until lunch—not for taste or nutrition. Understanding the job led to 7x sales growth."
+ },
+ "ent-020": {
+  "question": "According to Steve Blank, what is the most valuable question in customer discovery?",
+  "options": [
+   "Would you pay for this solution?",
+   "How are you solving this today?",
+   "What features would you want?",
+   "How much would you pay?"
+  ],
+  "correct": 1,
+  "explanation": "Blank teaches that \"How are you solving this today?\" reveals whether the problem is real (if they have no solution, it may not be painful) and validates willingness to invest time/money."
+ },
+ "ent-021": {
+  "question": "According to Geoffrey Moore, what percentage of the market do Early Adopters represent?",
+  "options": [
+   "2.5%",
+   "13.5%",
+   "34%",
+   "50%"
+  ],
+  "correct": 1,
+  "explanation": "Early Adopters are 13.5% of the market—visionaries willing to bet on incomplete solutions to gain competitive advantage. They're your MVP target."
+ },
+ "ent-022": {
+  "question": "What percentage of people who visited Buffer's pricing page clicked through, validating willingness to pay?",
+  "options": [
+   "5%",
+   "12%",
+   "18%",
+   "31%"
+  ],
+  "correct": 2,
+  "explanation": "Joel Gascoigne's two-page test showed 18% of visitors clicked through to see pricing—strong validation of willingness to pay before writing any code."
+ },
+ "ent-023": {
+  "question": "According to the Ebbinghaus forgetting curve, how much detail do you lose if you wait 24 hours to write up interview notes?",
+  "options": [
+   "15%",
+   "25%",
+   "40%",
+   "60%"
+  ],
+  "correct": 2,
+  "explanation": "Research shows memory degrades by roughly 40% after 24 hours—which is why Stripe requires founders to capture insights within 1 hour of each interview."
+ },
+ "ent-025": {
+  "question": "According to Steve Blank's research, what percentage of startups fail due to business model failure rather than product failure?",
+  "options": [
+   "23%",
+   "37%",
+   "53%",
+   "68%"
+  ],
+  "correct": 2,
+  "explanation": "Blank found that 53% of failures are business model failures—wrong pricing, wrong channels, wrong customers—not product quality issues."
+ },
+ "ent-026": {
+  "question": "In the Business Model Canvas, how many building blocks are there?",
+  "options": [
+   "6",
+   "9",
+   "12",
+   "15"
+  ],
+  "correct": 1,
+  "explanation": "The Business Model Canvas has 9 building blocks organized around value creation (right), value delivery (left), and economics (bottom)."
+ },
+ "ent-027": {
+  "question": "According to ProfitWell's analysis of 12,000 SaaS companies, pricing strategy impacts growth how many times more than acquisition or retention?",
+  "options": [
+   "2x",
+   "4x",
+   "6x",
+   "10x"
+  ],
+  "correct": 1,
+  "explanation": "Patrick Campbell found that pricing strategy (revenue model, packaging, willingness to pay) impacts growth 4x more than customer acquisition or retention improvements."
+ },
+ "ent-028": {
+  "question": "According to Hamilton Helmer, which Power is considered the strongest (winner-take-most)?",
+  "options": [
+   "Scale Economies",
+   "Network Effects",
+   "Branding",
+   "Switching Costs"
+  ],
+  "correct": 1,
+  "explanation": "Network Effects create winner-take-most markets because value compounds with users—Facebook, WhatsApp, and marketplaces dominate because new users make existing users better off."
+ },
+ "ent-029": {
+  "question": "According to Peter Thiel, what is the problem with perfect competition?",
+  "options": [
+   "It leads to monopolies",
+   "It drives profit margins to zero, leaving nothing for innovation",
+   "It's illegal in most countries",
+   "It only works for large companies"
+  ],
+  "correct": 1,
+  "explanation": "Thiel argues that perfect competition drives margins to zero, leaving no capital for R&D and innovation. Monopolies, despite bad reputation, fund moonshots like Google's self-driving cars."
+ },
+ "ent-030": {
+  "question": "According to ProfitWell research, a 1% improvement in pricing increases profit by what percentage?",
+  "options": [
+   "3.3%",
+   "6.7%",
+   "11.1%",
+   "18.5%"
+  ],
+  "correct": 2,
+  "explanation": "Patrick Campbell found that 1% pricing improvement yields 11.1% profit increase—3x more impactful than acquisition improvements and nearly 2x more than retention."
+ },
+ "ent-031": {
+  "question": "What is the minimum LTV:CAC ratio recommended for a sustainable, scalable business model?",
+  "options": [
+   "1.5:1",
+   "2:1",
+   "3:1",
+   "5:1"
+  ],
+  "correct": 2,
+  "explanation": "David Skok teaches that LTV must be at least 3x CAC to leave room for operating expenses, R&D, and market changes. Best-in-class companies achieve 5:1 or higher."
+ },
+ "ent-033": {
+  "question": "How many beta signups did Dropbox's demo video MVP generate overnight?",
+  "options": [
+   "5,000",
+   "15,000",
+   "75,000",
+   "200,000"
+  ],
+  "correct": 2,
+  "explanation": "Dropbox's 3-minute demo video posted to Hacker News generated 75,000 signups in one night—validating massive demand before building the product."
+ },
+ "ent-034": {
+  "question": "According to Eric Ries, what should you start with when designing a Build-Measure-Learn loop?",
+  "options": [
+   "Build: Create the MVP",
+   "Measure: Set up analytics",
+   "Learn: Define what you need to learn",
+   "Test: Run user interviews"
+  ],
+  "correct": 2,
+  "explanation": "Ries teaches to run the loop backwards: start with what you need to Learn, then determine what to Measure, then build the minimum to get that measurement."
+ },
+ "ent-035": {
+  "question": "How did Zappos validate demand for online shoe sales before holding inventory?",
+  "options": [
+   "Built a full e-commerce site with supplier partnerships",
+   "Photographed shoes at local stores, bought and shipped when ordered",
+   "Created a crowdfunding campaign",
+   "Surveyed 1000 customers about buying shoes online"
+  ],
+  "correct": 1,
+  "explanation": "Zappos' MVP was a concierge model: photograph local store inventory, post online, buy and ship when ordered—validating demand before investing in inventory."
+ },
+ "ent-036": {
+  "question": "According to Pieter Levels' 48-hour MVP challenge, when should you integrate payment functionality?",
+  "options": [
+   "Hour 1-4 (immediately)",
+   "Hour 13-24 (after first users)",
+   "Hour 25-36 (after concierge testing)",
+   "Hour 48+ (after launch)"
+  ],
+  "correct": 2,
+  "explanation": "Levels recommends adding payments (Stripe link) in hours 25-36, after you've manually served 10 users and validated they'll pay—not before."
+ },
+ "ent-037": {
+  "question": "According to research on Slack, what is their \"aha moment\" that predicts 93% retention?",
+  "options": [
+   "Add 10 team members",
+   "Send 100 messages",
+   "Team sends 2,000 messages",
+   "Use for 7 consecutive days"
+  ],
+  "correct": 2,
+  "explanation": "Slack discovered teams that send 2,000 messages have 93% retention—this became their north star activation metric and shaped their entire onboarding."
+ },
+ "ent-039": {
+  "question": "What type of pivot did Instagram execute when going from Burbn to Instagram?",
+  "options": [
+   "Customer Segment Pivot",
+   "Zoom-In Pivot",
+   "Platform Pivot",
+   "Channel Pivot"
+  ],
+  "correct": 1,
+  "explanation": "Instagram executed a Zoom-In Pivot: they took one feature of Burbn (photo filters) and made it the entire product, cutting location check-ins and other features."
+ },
+ "ent-040": {
+  "question": "According to the Superhuman method, what percentage of users saying they'd be \"very disappointed\" without your product indicates PMF?",
+  "options": [
+   "20%+",
+   "30%+",
+   "40%+",
+   "50%+"
+  ],
+  "correct": 2,
+  "explanation": "Rahul Vohra found that 40%+ users answering \"very disappointed\" is the threshold for product-market fit—below that, you're still searching for PMF."
+ },
+ "ent-041": {
+  "question": "According to Hormozi's value equation, which combination creates the HIGHEST perceived value?",
+  "options": [
+   "High dream outcome + Low perceived likelihood + Fast results + Low effort",
+   "Medium dream outcome + High perceived likelihood + Medium speed + Medium effort",
+   "High dream outcome + High perceived likelihood + Fast results + Low effort",
+   "Low dream outcome + High perceived likelihood + Slow results + High effort"
+  ],
+  "correct": 2,
+  "explanation": "The value equation is (Dream Outcome × Perceived Likelihood) / (Time Delay × Effort). Maximizing the numerator (dream outcome and likelihood) while minimizing the denominator (time and effort) creates exponentially higher value."
+ },
+ "ent-042": {
+  "question": "What is the primary function of a \"decoy\" price in a three-tier pricing structure?",
+  "options": [
+   "To maximize revenue from price-insensitive customers",
+   "To make the middle tier appear more valuable by comparison",
+   "To test customer price sensitivity",
+   "To appear more professional with multiple options"
+  ],
+  "correct": 1,
+  "explanation": "Decoy pricing (popularized by Dan Ariely's research) strategically positions an unattractive option to make the target option seem like obviously better value. The decoy itself rarely sells—it exists to influence the decision between the other two options."
+ },
+ "ent-043": {
+  "question": "Why do digital bonuses often have higher perceived value than their actual cost to produce?",
+  "options": [
+   "Customers don't understand technology costs",
+   "Perceived value is based on what it would cost the customer to create, not what it costs you to deliver",
+   "Digital products are naturally more valuable than physical products",
+   "People overestimate the value of things they don't understand"
+  ],
+  "correct": 1,
+  "explanation": "The key insight is that customers value bonuses based on what it would cost them (in time, money, or effort) to get that result independently—not your cost to deliver it. A template that took you 5 hours to create might save the customer 50 hours, making it worth thousands to them."
+ },
+ "ent-044": {
+  "question": "According to Hormozi's research, what is the primary benefit of a CONDITIONAL guarantee (refund if you do X, Y, Z and don't get results)?",
+  "options": [
+   "It completely eliminates refunds by making requirements impossible",
+   "It filters for committed customers and increases their follow-through on the program",
+   "It makes the guarantee sound more credible to skeptical buyers",
+   "It protects you legally from frivolous refund requests"
+  ],
+  "correct": 1,
+  "explanation": "Conditional guarantees serve a dual purpose: they attract serious, committed buyers (not tire-kickers) and increase accountability. When customers commit to specific actions, they're more likely to actually do the work and get results, which decreases refunds while increasing success rates."
+ },
+ "ent-045": {
+  "question": "In the offer stack formula, why is it critical to state a specific dollar value for each component and bonus?",
+  "options": [
+   "To justify your pricing legally",
+   "To create anchors that make the total value obviously exceed the price",
+   "To make your sales page look more professional",
+   "To track which bonuses have the highest ROI"
+  ],
+  "correct": 1,
+  "explanation": "Stating specific values for each component creates multiple price anchors in the customer's mind. When they see \"$3,700 in training + $1,200 in bonuses = $4,900 total value for just $2,997,\" the deal feels like a no-brainer. Each stated value is an anchor that makes your price seem small by comparison."
+ },
+ "ent-046": {
+  "question": "According to Dan Kennedy's research, in which scenario does raising prices MOST reliably increase sales?",
+  "options": [
+   "When selling commodity products where customers can easily compare features",
+   "When selling expertise, advice, or services where quality is hard to assess before purchase",
+   "When targeting price-conscious consumers looking for the best deal",
+   "When competing primarily on price in a crowded market"
+  ],
+  "correct": 1,
+  "explanation": "When customers can't easily assess quality before buying (coaching, consulting, creative services, complex B2B solutions), price becomes a quality signal. Higher prices suggest greater expertise, lower risk, and better results. This doesn't work for commodities where features are comparable and price is the main differentiator."
+ },
+ "ent-047": {
+  "question": "According to Hormozi's testing hierarchy, what should you optimize FIRST when trying to improve sales?",
+  "options": [
+   "Ad creative and targeting to reach more qualified leads",
+   "Sales page copy and testimonial placement",
+   "The core offer structure (price, guarantee, included components)",
+   "Email nurture sequence and follow-up campaigns"
+  ],
+  "correct": 2,
+  "explanation": "The offer itself has 10x more impact than copy, and 5x more impact than targeting. You can have perfect ads sending perfect customers to a mediocre offer and still lose. Start by making the offer so good that people want to buy despite mediocre marketing, then optimize everything else."
+ },
+ "ent-049": {
+  "question": "According to Andrew Chen's \"Cold Start Problem,\" what should you focus on BEFORE attempting to scale growth?",
+  "options": [
+   "Building a large advertising budget",
+   "Hiring a full marketing team",
+   "Solving the initial traction problem and creating network effects",
+   "Developing multiple product features"
+  ],
+  "correct": 2,
+  "explanation": "Chen argues that most products fail because they try to scale before solving the \"cold start problem\"—getting enough initial users to make the product valuable. Focus on manual traction first, then network effects, then viral loops, and only then paid scaling."
+ },
+ "ent-050": {
+  "question": "What is \"topical authority\" in modern SEO, and why does it matter more than individual keyword optimization?",
+  "options": [
+   "Writing more frequently than competitors on any topics",
+   "Creating comprehensive, interconnected content about a specific niche that establishes you as the go-to resource",
+   "Getting backlinks from high-authority domains",
+   "Using more keywords per article than competitors"
+  ],
+  "correct": 1,
+  "explanation": "Topical authority means Google recognizes you as a comprehensive, trustworthy resource on a specific topic because you've published in-depth, interconnected content covering all aspects of that niche. 50 great articles about \"B2B SaaS marketing\" will outrank scattered articles about \"marketing\" in general."
+ },
+ "ent-051": {
+  "question": "Why is it critical to wait until you have 50+ conversions per week before scaling a Facebook ad campaign?",
+  "options": [
+   "Facebook charges higher CPMs for campaigns with low conversion volume",
+   "The algorithm needs sufficient conversion data to optimize targeting and show ads to the right people",
+   "You need that many conversions to get approved for higher spending limits",
+   "Campaigns with fewer conversions get lower placement priority"
+  ],
+  "correct": 1,
+  "explanation": "Facebook's algorithm learns who to show your ads to based on conversion data. With <50 conversions/week, it doesn't have enough signal to optimize, so performance remains unpredictable. Either increase budget, shorten the conversion window (email signup instead of purchase), or improve conversion rate before scaling."
+ },
+ "ent-052": {
+  "question": "What is the primary difference between \"inherent virality\" and \"incentivized virality\"?",
+  "options": [
+   "Inherent virality works better for consumer products; incentivized works better for B2B",
+   "Inherent virality is built into the core product experience; incentivized virality rewards users for sharing",
+   "Inherent virality is free; incentivized virality costs money",
+   "Inherent virality spreads on social media; incentivized spreads through email"
+  ],
+  "correct": 1,
+  "explanation": "Inherent virality means the product can't be fully used without inviting others (Slack, Zoom, PayPal). Incentivized virality adds rewards for sharing an otherwise single-player product (Dropbox storage, Uber credits). Inherent virality is generally stronger and more sustainable."
+ },
+ "ent-053": {
+  "question": "According to David Spinks, what is the PRIMARY reason community-led companies have dramatically higher retention?",
+  "options": [
+   "Community members get better customer support from peers",
+   "Leaving the product means leaving relationships and accumulated social capital",
+   "Communities create more content, which improves SEO",
+   "Community feedback helps improve the product faster"
+  ],
+  "correct": 1,
+  "explanation": "While peer support and feedback are benefits, the primary retention driver is switching costs. When users build relationships, earn status, and create content within a community, leaving means losing all of that social capital. This makes churn dramatically more painful than switching between feature-equivalent products."
+ },
+ "ent-054": {
+  "question": "In Sean Ellis's growth hacking framework, what is an \"aha moment\"?",
+  "options": [
+   "When a potential customer first hears about your product",
+   "The specific user action that correlates most strongly with long-term retention",
+   "When you discover a growth tactic that works",
+   "The moment a user makes their first purchase"
+  ],
+  "correct": 1,
+  "explanation": "The \"aha moment\" is the specific behavior or milestone that indicates a user has experienced core product value and is likely to become a long-term customer. It's different for every product (Facebook: 7 friends in 10 days; Slack: 2,000 messages sent). Identifying and optimizing for this moment is the foundation of growth hacking."
+ },
+ "ent-055": {
+  "question": "Why is cohort analysis more valuable than overall retention rates for understanding product health?",
+  "options": [
+   "It's easier to calculate and requires less data",
+   "It shows whether you're improving retention over time by comparing users who joined in different periods",
+   "It predicts future revenue more accurately",
+   "It helps identify your best marketing channels"
+  ],
+  "correct": 1,
+  "explanation": "Cohort analysis groups customers by when they signed up and tracks each cohort's retention separately. This reveals if newer cohorts are sticking around better than older ones (indicating product improvements) or worse (indicating degrading experience). Overall retention can hide these trends by averaging across all time periods."
+ },
+ "ent-057": {
+  "question": "According to Michael Gerber's E-Myth, what is the fundamental difference between working IN your business vs. working ON your business?",
+  "options": [
+   "Working IN means doing technical work; working ON means strategic planning",
+   "Working IN means you're busy; working ON means you're productive",
+   "Working IN means doing tasks yourself; working ON means building systems so others can do the tasks",
+   "Working IN is short-term; working ON is long-term"
+  ],
+  "correct": 2,
+  "explanation": "The critical distinction is: IN the business = personally doing the work (which doesn't scale). ON the business = creating systems, processes, and training so the work can be done without you (which scales infinitely). Many founders stay trapped IN because they're the best at the technical work, but that prevents growth."
+ },
+ "ent-058": {
+  "question": "In Sam Carpenter's process documentation framework, why is defining \"Scope\" (when the process starts and ends) critical?",
+  "options": [
+   "It helps calculate how long the process should take",
+   "It clarifies ownership by defining exactly when someone's responsibility begins and ends",
+   "It makes the SOP look more professional",
+   "It's required for ISO certification"
+  ],
+  "correct": 1,
+  "explanation": "Defining scope prevents the \"that's not my job\" problem. When you specify \"This process starts when X happens and ends when Y is complete,\" everyone knows who's responsible for what. Without scope, tasks fall through the cracks because it's unclear who owns each phase."
+ },
+ "ent-059": {
+  "question": "In Geoff Smart's \"Who\" method, why is the chronological career interview 3 hours long?",
+  "options": [
+   "To exhaust candidates and see how they handle stress",
+   "To uncover patterns in behavior, decision-making, and performance across multiple roles",
+   "To justify the time spent recruiting",
+   "To intimidate weak candidates into withdrawing"
+  ],
+  "correct": 1,
+  "explanation": "By walking through their ENTIRE career (every job, what they were hired to do, accomplishments, failures, why they left), you see patterns. Do they leave when things get hard? Do they take accountability? Have they consistently delivered results? One job could be luck; a pattern across 5 jobs is predictive."
+ },
+ "ent-060": {
+  "question": "According to Dan Sullivan's \"Who Not How,\" when should you delegate a task even if you could do it better yourself?",
+  "options": [
+   "Never—if you can do it better, you should keep doing it",
+   "When someone can do it 80% as well as you, because the time you free up has higher-value uses",
+   "Only when the task is completely beneath your skill level",
+   "When you can no longer physically handle the workload"
+  ],
+  "correct": 1,
+  "explanation": "Sullivan argues that perfectionism kills growth. If someone can do it 80% as well as you, delegate it. Over time, they'll improve to 90-95%. Meanwhile, you spend your freed-up time on activities that ONLY you can do (strategy, key relationships, vision). Holding onto tasks because \"I do it better\" is the trap that keeps businesses small."
+ },
+ "ent-061": {
+  "question": "What is the key difference between being \"profitable on paper\" and having positive cash flow?",
+  "options": [
+   "Profitability measures revenue minus expenses; cash flow measures when money actually moves in and out of your bank account",
+   "Profitability is before taxes; cash flow is after taxes",
+   "Profitability includes depreciation; cash flow doesn't",
+   "They're the same thing—it's just different accounting terms"
+  ],
+  "correct": 0,
+  "explanation": "You can be profitable but have negative cash flow if customers pay you in 90 days but you pay vendors in 30 days. On paper, you made money. In reality, you're running out of cash. Many profitable businesses go bankrupt because they don't manage cash timing. This is why the Cash Flow Statement is critical."
+ },
+ "ent-062": {
+  "question": "In the EOS framework, what is a \"Rock\" and why is it limited to 90 days?",
+  "options": [
+   "A Rock is a major goal; 90 days creates urgency without burnout",
+   "A Rock is your #1 priority; you can only focus on one thing per quarter",
+   "A Rock is a quarterly priority (3-7 per person/company); 90 days provides focus, accountability, and measurability without being overwhelming",
+   "A Rock is an annual goal broken into quarters for easier tracking"
+  ],
+  "correct": 2,
+  "explanation": "Rocks are your 90-day priorities—the 3-7 most important things to accomplish this quarter. Why 90 days? Long enough to accomplish something meaningful, short enough to maintain focus and accountability. Annual goals feel distant; weekly goals are too tactical. Rocks balance strategic execution with tangible progress."
+ },
+ "ent-063": {
+  "question": "According to the Startup Genome Project, what is the #1 reason startups fail when attempting to scale?",
+  "options": [
+   "Running out of cash due to poor financial management",
+   "Premature scaling—adding costs before revenue justifies it",
+   "Losing focus and chasing too many opportunities",
+   "Hiring the wrong people too quickly"
+  ],
+  "correct": 1,
+  "explanation": "Premature scaling (74% of failures) means hiring a big team, renting office space, and building infrastructure before you have proven, repeatable revenue to support those costs. The right sequence: prove product-market fit → document processes → achieve profitability → THEN scale. Reversing this order burns cash and leads to collapse."
+ },
+ "ent-065": {
+  "question": "According to Brad Feld in \"Venture Deals,\" what return multiple do VCs typically need to justify an investment?",
+  "options": [
+   "3x return to cover their risk",
+   "5x return to beat public markets",
+   "10x return to make fund economics work",
+   "20x return to satisfy limited partners"
+  ],
+  "correct": 2,
+  "explanation": "VCs need approximately 10x returns because most investments fail, and the winners need to return the entire fund. This requirement drives their preference for billion-dollar outcomes over sustainable mid-size businesses."
+ },
+ "ent-066": {
+  "question": "According to DocSend's analysis of 200+ pitch decks, which slide do investors spend the most time reviewing?",
+  "options": [
+   "Problem slide (24% of time)",
+   "Team slide (24% of time)",
+   "Traction slide (24% of time)",
+   "Financial projections (24% of time)"
+  ],
+  "correct": 2,
+  "explanation": "The traction slide receives 24% of investor attention because it provides objective evidence that the business is working. Traction reduces perceived risk and validates that customers actually want what you're building."
+ },
+ "ent-067": {
+  "question": "In a $2M seed round at $8M post-money valuation, what percentage of the company do investors receive?",
+  "options": [
+   "20% ($2M ÷ $10M)",
+   "25% ($2M ÷ $8M)",
+   "33% ($2M ÷ $6M)",
+   "40% ($2M ÷ $5M)"
+  ],
+  "correct": 1,
+  "explanation": "Post-money valuation means the company is worth $8M *after* the investment. $2M ÷ $8M = 25% to investors. This is different from pre-money valuation ($6M) where $2M would represent 33% ($2M ÷ $6M)."
+ },
+ "ent-068": {
+  "question": "According to David Skok's SaaS Metrics framework, what is the minimum acceptable LTV:CAC ratio for a sustainable business?",
+  "options": [
+   "1:1 (break even on customers)",
+   "2:1 (double your acquisition cost)",
+   "3:1 (triple your acquisition cost)",
+   "5:1 (5x your acquisition cost)"
+  ],
+  "correct": 2,
+  "explanation": "A 3:1 LTV:CAC ratio is the minimum for sustainable SaaS economics. This provides enough margin to cover operating expenses, R&D, and generate profit. Below 3:1, you may be building an unsustainable business model."
+ },
+ "ent-069": {
+  "question": "According to Brad Feld in \"Venture Deals,\" what is the typical timeline from first investor conversation to closed funding round?",
+  "options": [
+   "2-4 weeks (if you have traction)",
+   "1-2 months (for experienced fundraisers)",
+   "3-6 months (standard process)",
+   "6-12 months (for complex deals)"
+  ],
+  "correct": 2,
+  "explanation": "The typical fundraising process takes 3-6 months from initial conversations to closed round. This includes preparation, first meetings, partner meetings, due diligence, term sheet negotiation, and legal documentation. Founders often underestimate this timeline."
+ },
+ "ent-070": {
+  "question": "What is the key advantage of a post-money SAFE over a pre-money SAFE?",
+  "options": [
+   "Lower legal costs and faster closing",
+   "Investors know exactly what % ownership they receive",
+   "No valuation cap required for investor protection",
+   "Can be used in both equity and debt financing"
+  ],
+  "correct": 1,
+  "explanation": "A post-money SAFE gives investors certainty about their ownership percentage ($2M on $10M cap = exactly 20%), regardless of other SAFEs or notes. Pre-money SAFEs create dilution uncertainty when multiple instruments stack."
+ },
+ "ent-071": {
+  "question": "According to Fred Wilson, what is the best governance tool a CEO has?",
+  "options": [
+   "Quarterly board meetings with formal presentations",
+   "The monthly investor update email",
+   "Annual shareholder meetings and voting",
+   "Weekly one-on-one calls with each board member"
+  ],
+  "correct": 1,
+  "explanation": "Fred Wilson considers the monthly investor update the best governance tool because it creates regular accountability, surfaces problems early, and keeps all stakeholders aligned—without the overhead of constant meetings."
+ },
+ "ent-072": {
+  "question": "According to AngelList data, what return do top-quartile angel investors achieve over 10 years?",
+  "options": [
+   "1.5x (beats inflation)",
+   "2.5x (beats public markets)",
+   "5x (venture-scale returns)",
+   "10x (outlier performance)"
+  ],
+  "correct": 1,
+  "explanation": "Top-quartile angel investors return approximately 2.5x over 10 years, outperforming public markets. However, power law dynamics mean a few outlier investors achieve 50-100x returns through early investments in companies like Uber, Airbnb, and Stripe."
+ },
+ "ent-073": {
+  "question": "According to Reid Hoffman's \"Blitzscaling,\" what is the defining characteristic of blitzscaling strategy?",
+  "options": [
+   "Achieving profitability as quickly as possible",
+   "Prioritizing speed over efficiency in the face of uncertainty",
+   "Building the best product before scaling distribution",
+   "Focusing on organic growth and word-of-mouth"
+  ],
+  "correct": 1,
+  "explanation": "Blitzscaling prioritizes speed over efficiency, accepting negative unit economics and operational chaos to capture winner-take-all markets before competitors. This is the opposite of traditional startup wisdom to optimize efficiency first."
+ },
+ "ent-074": {
+  "question": "According to Reed Hastings' Netflix Culture Deck, what is the \"Keeper Test\" for managers?",
+  "options": [
+   "Would you promote this person within 6 months?",
+   "Would you fight to keep this person if they told you they're leaving?",
+   "Would you recommend this person for your network?",
+   "Would you give this person equity or cash compensation?"
+  ],
+  "correct": 1,
+  "explanation": "The Keeper Test asks: \"Would you fight to keep this person if they told you they're leaving?\" If the answer is no, Netflix believes you should give them a generous severance now rather than tolerate mediocrity."
+ },
+ "ent-075": {
+  "question": "According to Andy Grove's framework, how should a CEO at 50-500 employees allocate their time?",
+  "options": [
+   "70% product, 20% recruiting, 10% fundraising",
+   "50% people, 30% strategy, 20% external",
+   "40% external, 30% strategy, 30% org design",
+   "60% execution, 20% hiring, 20% investors"
+  ],
+  "correct": 1,
+  "explanation": "At 50-500 employees (manager-CEO phase), the optimal allocation is 50% people (1-on-1s, recruiting, coaching), 30% strategy, and 20% external (fundraising, partnerships). The CEO has transitioned from doer to manager of managers."
+ },
+ "ent-076": {
+  "question": "According to Harvard Business Review research, what percentage of acquisitions fail to create value?",
+  "options": [
+   "30-40% (less than half)",
+   "50-60% (about half)",
+   "70-90% (vast majority)",
+   "95%+ (almost all fail)"
+  ],
+  "correct": 2,
+  "explanation": "Research shows 70-90% of acquisitions fail to create value, primarily due to culture clashes, talent exodus, and integration challenges. This is why companies like Facebook and Disney focus heavily on autonomy and retention in their acquisition playbooks."
+ },
+ "ent-077": {
+  "question": "What was Kevin Systrom's primary condition when selling Instagram to Facebook for $1B in 2012?",
+  "options": [
+   "Cash-only payment with no earnout provisions",
+   "Board seat on Facebook to influence product decisions",
+   "Stay as CEO and maintain Instagram as a separate brand",
+   "Guaranteed IPO for Instagram within 3 years"
+  ],
+  "correct": 2,
+  "explanation": "Systrom negotiated to stay as CEO and keep Instagram as a separate brand, which allowed the app to maintain its identity and culture while accessing Facebook's infrastructure. This autonomy was key to Instagram's success, though Facebook eventually exerted more control, leading to Systrom's departure in 2018."
+ },
+ "ent-078": {
+  "question": "What was the result of Sahil Lavingia's brutally honest post \"Reflecting on My Failure to Build a Billion-Dollar Company\"?",
+  "options": [
+   "Investor backlash and loss of funding opportunities",
+   "Viral post that rebuilt trust and attracted ideal customers",
+   "Privacy lawsuits from employees mentioned in the post",
+   "Acquisition offer from a competitor who read the post"
+  ],
+  "correct": 1,
+  "explanation": "Lavingia's honest reflection went viral (500K+ views), rebuilt trust with creators, and positioned Gumroad as the sustainable, creator-friendly alternative. This transparency attracted the right customers and helped grow revenue from $3M to $11M while achieving a $1B+ valuation."
+ },
+ "ent-079": {
+  "question": "Why did Elon Musk open-source all of Tesla's patents in 2014?",
+  "options": [
+   "To reduce legal costs and patent litigation risks",
+   "To accelerate EV adoption industry-wide and address climate change",
+   "To comply with government regulations for subsidies",
+   "To attract talent who value open-source philosophy"
+  ],
+  "correct": 1,
+  "explanation": "Musk open-sourced Tesla's patents to accelerate electric vehicle adoption across the entire automotive industry. He recognized that Tesla succeeding alone wouldn't solve climate change—this \"abundance mindset\" prioritized mission over maintaining a monopoly on innovation."
+ },
+ "ent-080": {
+  "question": "According to Peter Thiel's \"Zero to One,\" what is the fundamental difference between 0→1 innovation and 1→n innovation?",
+  "options": [
+   "0→1 is incremental improvement; 1→n is disruptive innovation",
+   "0→1 is creating something entirely new; 1→n is copying what exists",
+   "0→1 is bootstrapped growth; 1→n is venture-funded scaling",
+   "0→1 is local market entry; 1→n is global expansion"
+  ],
+  "correct": 1,
+  "explanation": "Thiel defines 0→1 as creating something entirely new that didn't exist before (vertical progress), while 1→n is copying or scaling what already works (horizontal progress). True innovation is 0→1—going from nothing to something, not from 1 to many."
+ }
+}

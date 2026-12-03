@@ -1,0 +1,24 @@
+{
+ "body-002": {
+  "question": "Why is VO2 max considered the best predictor of longevity?",
+  "options": [
+   "It measures flexibility",
+   "It reflects overall cardiovascular and metabolic health",
+   "It shows how fast you can run",
+   "It predicts cancer risk only"
+  ],
+  "correct": 1,
+  "explanation": "VO2 max integrates cardiovascular health, mitochondrial function, and metabolic efficiency—making it the strongest single biomarker for predicting all-cause mortality."
+ },
+ "body-008": {
+  "question": "What is autophagy and why is it important?",
+  "options": [
+   "A type of exercise for flexibility",
+   "Cellular recycling process that removes damaged components",
+   "A meditation technique",
+   "A type of protein supplement"
+  ],
+  "correct": 1,
+  "explanation": "Autophagy is the body's cellular recycling system, removing damaged proteins and organelles. Fasting is the primary trigger for autophagy, which may reduce disease risk and support healthy aging."
+ }
+}

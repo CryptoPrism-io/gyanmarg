@@ -1,0 +1,442 @@
+{
+ "wb-1": {
+  "question": "According to Benjamin Graham, what is the investor's chief problem?",
+  "options": [
+   "Lack of capital",
+   "Market volatility",
+   "Himself (psychology)",
+   "Bad stock picks"
+  ],
+  "correct": 2,
+  "explanation": "Graham believed that emotional discipline and psychological mastery were more important than technical analysis."
+ },
+ "wb-2": {
+  "question": "What is the recommended minimum percentage to pay yourself first?",
+  "options": [
+   "3%",
+   "5%",
+   "10%",
+   "25%"
+  ],
+  "correct": 2,
+  "explanation": "10% is the minimum recommended to build a solid wealth foundation. Higher percentages accelerate your path to financial freedom."
+ },
+ "wb-3": {
+  "question": "A $5 daily expense invested instead at 10% for 30 years becomes approximately:",
+  "options": [
+   "$54,000",
+   "$150,000",
+   "$339,000",
+   "$1,000,000"
+  ],
+  "correct": 2,
+  "explanation": "$5/day = $1,800/year. Invested at 10% for 30 years with compound interest, this grows to approximately $339,000."
+ },
+ "wb-4": {
+  "question": "Why does someone who starts investing at 25 often end up wealthier than someone who starts at 35?",
+  "options": [
+   "They earn higher returns",
+   "They invest more money",
+   "Compound interest has more time to work",
+   "They pick better stocks"
+  ],
+  "correct": 2,
+  "explanation": "The extra 10 years of compounding makes a massive difference. Time is the most powerful variable in the compound interest equation."
+ },
+ "wb-5": {
+  "question": "Using the Rule of 72, how long does money take to double at 8% annual return?",
+  "options": [
+   "6 years",
+   "8 years",
+   "9 years",
+   "12 years"
+  ],
+  "correct": 2,
+  "explanation": "72 divided by 8 equals 9 years. Your money doubles approximately every 9 years at an 8% return."
+ },
+ "wb-6": {
+  "question": "What is the recommended emergency fund size?",
+  "options": [
+   "1 month of expenses",
+   "3-6 months of expenses",
+   "1 year of income",
+   "$10,000 flat"
+  ],
+  "correct": 1,
+  "explanation": "3-6 months of expenses is the recommended range. This provides adequate buffer for most emergencies while not keeping too much cash uninvested."
+ },
+ "wb-7": {
+  "question": "Which is typically considered \"good debt\"?",
+  "options": [
+   "Credit card balance",
+   "Car loan",
+   "Mortgage on a reasonable home",
+   "Furniture financing"
+  ],
+  "correct": 2,
+  "explanation": "A mortgage on a reasonably priced home is considered good debt because the asset typically appreciates over time and interest rates are relatively low."
+ },
+ "wb-8": {
+  "question": "According to Benjamin Graham, what is the difference between investing and speculating?",
+  "options": [
+   "How much money you use",
+   "Whether you analyze the business and seek safety of principal",
+   "How long you hold the investment",
+   "Whether you use a broker"
+  ],
+  "correct": 1,
+  "explanation": "Graham defined investing as operations that, upon thorough analysis, promise safety of principal and adequate return. Everything else is speculation."
+ },
+ "wb-9": {
+  "question": "According to the Mr. Market parable, what should an intelligent investor do when the market crashes?",
+  "options": [
+   "Sell immediately to prevent further losses",
+   "See it as a potential buying opportunity",
+   "Stop checking their investments",
+   "Move everything to cash"
+  ],
+  "correct": 1,
+  "explanation": "When Mr. Market is depressed, he offers low prices. For a value investor, this can be a buying opportunity, not a reason to sell."
+ },
+ "wb-10": {
+  "question": "What does intrinsic value represent?",
+  "options": [
+   "The current stock price",
+   "What the business is actually worth based on fundamentals",
+   "The highest price a stock has ever reached",
+   "The company's total revenue"
+  ],
+  "correct": 1,
+  "explanation": "Intrinsic value is the true worth of a business based on its fundamentals, independent of what the market says."
+ },
+ "wb-11": {
+  "question": "If a stock has an intrinsic value of $100 and you buy it for $65, what is your margin of safety?",
+  "options": [
+   "65%",
+   "35%",
+   "100%",
+   "165%"
+  ],
+  "correct": 1,
+  "explanation": "Margin of Safety = (100 - 65) / 100 = 35%. This 35% buffer protects you against errors in your valuation or unexpected problems."
+ },
+ "wb-12": {
+  "question": "What happens to your share purchases when market prices drop during dollar cost averaging?",
+  "options": [
+   "You buy fewer shares",
+   "You buy more shares",
+   "You buy the same number of shares",
+   "Your purchases stop automatically"
+  ],
+  "correct": 1,
+  "explanation": "With a fixed dollar amount, lower prices mean you automatically buy more shares. This is the built-in advantage of dollar cost averaging."
+ },
+ "wb-13": {
+  "question": "What percentage of active fund managers beat their benchmark index over 15-year periods?",
+  "options": [
+   "About 50%",
+   "About 30%",
+   "About 10%",
+   "About 1%"
+  ],
+  "correct": 2,
+  "explanation": "Approximately 90% of active managers fail to beat their benchmark after fees over 15-year periods. This is why index funds are recommended for most investors."
+ },
+ "wb-14": {
+  "question": "According to the age-based rule, what percentage should a 40-year-old hold in stocks?",
+  "options": [
+   "40%",
+   "60%",
+   "70%",
+   "80%"
+  ],
+  "correct": 2,
+  "explanation": "110 - 40 = 70% in stocks. This traditional guideline adjusts risk as you age, though individual circumstances may warrant different allocations."
+ },
+ "wb-15": {
+  "question": "According to the Automatic Millionaire system, why does automation work better than willpower?",
+  "options": [
+   "It earns higher returns",
+   "It removes daily decisions and prevents lifestyle inflation",
+   "It provides better tax benefits",
+   "It allows for more aggressive investments"
+  ],
+  "correct": 1,
+  "explanation": "Automation eliminates the need for daily decisions, prevents lifestyle inflation from absorbing raises, and ensures consistent investing without willpower depletion."
+ },
+ "wb-16": {
+  "question": "According to Hormozi, what is the recommended first step for getting leads?",
+  "options": [
+   "Running paid ads",
+   "Building a website",
+   "Warm outreach to people who know you",
+   "Hiring a marketing agency"
+  ],
+  "correct": 2,
+  "explanation": "Warm outreach is free and has the highest conversion rate because these people already know and trust you. Start here before anything else."
+ },
+ "wb-17": {
+  "question": "What is a typical conversion rate difference between warm and cold leads?",
+  "options": [
+   "Warm converts 2x better",
+   "Warm converts 5-10x better",
+   "They convert about the same",
+   "Cold converts better because of scale"
+  ],
+  "correct": 1,
+  "explanation": "Warm leads typically convert at 10-30% while cold leads convert at 1-5%. This 5-10x difference makes warm outreach extremely valuable."
+ },
+ "wb-18": {
+  "question": "Why does Hormozi recommend giving away your secrets in content?",
+  "options": [
+   "It confuses competitors",
+   "Knowing and doing are different - those who want help will pay for implementation",
+   "It's required by advertising laws",
+   "Free content ranks better in search"
+  ],
+  "correct": 1,
+  "explanation": "Knowledge is freely available, but implementation requires help. By sharing secrets, you demonstrate expertise and attract people who want assistance applying it."
+ },
+ "wb-19": {
+  "question": "When should you start running paid ads according to Hormozi?",
+  "options": [
+   "Immediately when starting a business",
+   "After building a website",
+   "After profitably acquiring customers through free methods",
+   "Only during product launches"
+  ],
+  "correct": 2,
+  "explanation": "Free methods validate your offer and messaging first. Paid ads amplify whatever you have - if your offer doesn't convert, you'll just lose money faster."
+ },
+ "wb-20": {
+  "question": "What makes an effective lead magnet according to Hormozi?",
+  "options": [
+   "It should be as long and comprehensive as possible",
+   "It should solve a specific problem quickly and create desire for more",
+   "It should require payment, even if small",
+   "It should be difficult to understand to seem valuable"
+  ],
+  "correct": 1,
+  "explanation": "Effective lead magnets solve one specific problem quickly, deliver immediate value, and naturally create desire for your paid offer."
+ },
+ "wb-21": {
+  "question": "According to Hormozi, what should you focus on when building an audience?",
+  "options": [
+   "Growing follower count as fast as possible",
+   "Being on every platform simultaneously",
+   "Mastering one platform with consistent valuable content",
+   "Buying followers for social proof"
+  ],
+  "correct": 2,
+  "explanation": "Focus on one platform, post consistently, and provide massive value. Deep mastery beats wide presence when building a genuine audience."
+ },
+ "wb-22": {
+  "question": "What is the primary purpose of a value ladder?",
+  "options": [
+   "To confuse competitors about pricing",
+   "To progressively increase value and price, maximizing customer lifetime value",
+   "To discount products for loyal customers",
+   "To eliminate the need for marketing"
+  ],
+  "correct": 1,
+  "explanation": "A value ladder progressively offers more value at higher prices, building trust with each purchase and maximizing what each customer is worth over time."
+ },
+ "wb-23": {
+  "question": "In Hormozi's Value Equation, which of these INCREASES perceived value?",
+  "options": [
+   "Longer time to results",
+   "More effort required",
+   "Stronger guarantees and testimonials",
+   "Higher price"
+  ],
+  "correct": 2,
+  "explanation": "Guarantees and testimonials increase perceived likelihood of achievement, which increases value. Longer time and more effort decrease value."
+ },
+ "wb-24": {
+  "question": "Which business model characteristic does Hormozi prioritize?",
+  "options": [
+   "Maximum complexity",
+   "One-time purchases only",
+   "High margins and recurring revenue",
+   "Lowest possible prices"
+  ],
+  "correct": 2,
+  "explanation": "Hormozi looks for high margins (>50%), recurring revenue, and low fulfillment complexity. These characteristics create sustainable, profitable businesses."
+ },
+ "wb-25": {
+  "question": "What is a healthy LTV:CAC ratio?",
+  "options": [
+   "1:1",
+   "2:1",
+   "3:1 or higher",
+   "1:3"
+  ],
+  "correct": 2,
+  "explanation": "A 3:1 ratio means each customer is worth 3x what you spent to acquire them. This provides healthy margins for operations, profit, and reinvestment."
+ },
+ "wb-26": {
+  "question": "What is the key difference between profit and cash flow?",
+  "options": [
+   "They are the same thing",
+   "Profit is theoretical, cash flow is actual money movement",
+   "Cash flow is always higher than profit",
+   "Profit includes cash flow"
+  ],
+  "correct": 1,
+  "explanation": "Profit is earned on paper (revenue minus expenses), while cash flow is actual money moving in and out of your bank account. Timing differences can make profitable businesses cash-poor."
+ },
+ "wb-27": {
+  "question": "What is the recommended approach to building multiple income streams?",
+  "options": [
+   "Start 7 streams simultaneously",
+   "Master one stream first, then add others deliberately",
+   "Only focus on passive income",
+   "Avoid employment entirely"
+  ],
+  "correct": 1,
+  "explanation": "Trying to build many streams at once creates many weak streams. Master one first, generate surplus, then deliberately add others."
+ },
+ "wb-28": {
+  "question": "What is the main advantage of a Roth IRA?",
+  "options": [
+   "Immediate tax deduction",
+   "Tax-free growth and withdrawal in retirement",
+   "No contribution limits",
+   "Required employer match"
+  ],
+  "correct": 1,
+  "explanation": "Roth IRAs are funded with after-tax dollars, but all growth and qualified withdrawals are completely tax-free. This is powerful for long-term compounding."
+ },
+ "wb-29": {
+  "question": "What should be your first priority when saving for retirement?",
+  "options": [
+   "Max out Roth IRA",
+   "Contribute to 401(k) up to employer match",
+   "Open a taxable brokerage account",
+   "Pay off all debt first"
+  ],
+  "correct": 1,
+  "explanation": "Always capture the full employer match first - it's literally free money. A 50% match is an instant 50% return on your investment."
+ },
+ "wb-30": {
+  "question": "Why does most family wealth disappear within three generations?",
+  "options": [
+   "Taxes take everything",
+   "Investment returns decline over time",
+   "Lack of financial education and stewardship passed to heirs",
+   "Inflation destroys all wealth"
+  ],
+  "correct": 2,
+  "explanation": "90% of family wealth is lost by the third generation primarily due to lack of financial education, entitlement mindset, and failure to pass on values alongside assets."
+ },
+ "bill-001": {
+  "question": "What does \"believability-weighted decision making\" mean in Dalio's framework?",
+  "options": [
+   "Trusting only yourself",
+   "Weighting opinions by track record and expertise",
+   "Following the majority view",
+   "Ignoring expert opinions"
+  ],
+  "correct": 1,
+  "explanation": "Believability-weighted decisions give more weight to opinions from people with proven track records in the specific area being discussed."
+ },
+ "bill-002": {
+  "question": "What is an \"economic moat\" in Buffett's terminology?",
+  "options": [
+   "Physical security around factories",
+   "A sustainable competitive advantage that protects profits",
+   "Government subsidies",
+   "High marketing budgets"
+  ],
+  "correct": 1,
+  "explanation": "An economic moat is a durable competitive advantage that protects a company's profits from competitors, like brand power, network effects, or cost advantages."
+ },
+ "bill-003": {
+  "question": "What is \"inversion\" as a mental model?",
+  "options": [
+   "Turning businesses upside down",
+   "Instead of asking how to succeed, ask how to fail and avoid those things",
+   "Reversing stock positions",
+   "Opposing market trends"
+  ],
+  "correct": 1,
+  "explanation": "Inversion means approaching problems backwards - instead of asking \"how do I succeed?\", ask \"how would I fail?\" and then avoid those failure modes."
+ },
+ "bill-004": {
+  "question": "What does a PEG ratio below 1 potentially indicate?",
+  "options": [
+   "The company is overvalued",
+   "The company is potentially undervalued relative to its growth",
+   "The company has no growth",
+   "The company will go bankrupt"
+  ],
+  "correct": 1,
+  "explanation": "PEG (P/E divided by Growth Rate) below 1 suggests the stock may be undervalued relative to its growth rate - paying less than 1x the growth rate."
+ },
+ "bill-005": {
+  "question": "According to Howard Marks, what is the definition of risk?",
+  "options": [
+   "Volatility",
+   "Probability of permanent capital loss",
+   "Daily price movements",
+   "Leverage ratio"
+  ],
+  "correct": 1,
+  "explanation": "Marks defines risk as the probability of permanent capital loss, not volatility. A stock can be volatile but not risky if fundamental value is secure."
+ },
+ "bill-006": {
+  "question": "Why does the All-Weather portfolio have a 55% bond allocation?",
+  "options": [
+   "Bonds always outperform stocks",
+   "To balance risk contribution (stocks are 3x more volatile)",
+   "It's a mistake",
+   "Bonds pay higher dividends"
+  ],
+  "correct": 1,
+  "explanation": "Stocks are roughly 3x more volatile than bonds, so by dollar weighting, a 60/40 portfolio is actually 90/10 by risk. The All-Weather uses higher bond allocation to balance risk contributions."
+ },
+ "bill-007": {
+  "question": "According to Naval, what is the newest and most powerful form of leverage?",
+  "options": [
+   "Labor (people working for you)",
+   "Capital (money working for you)",
+   "Products with no marginal cost (code and media)",
+   "Real estate"
+  ],
+  "correct": 2,
+  "explanation": "Code and media can be replicated infinitely at zero marginal cost, require no permission to create, and can earn while you sleep - making them the most powerful modern leverage."
+ },
+ "bill-008": {
+  "question": "What is the \"barbell strategy\" in Taleb's framework?",
+  "options": [
+   "Balanced moderate-risk investments",
+   "Combining extremely safe assets with highly speculative bets, nothing in the middle",
+   "Only investing in blue-chip stocks",
+   "Avoiding all risk"
+  ],
+  "correct": 1,
+  "explanation": "The barbell strategy combines ultra-safe assets (85-90%) with highly speculative bets (10-15%), avoiding the deceptively \"moderate\" middle ground that often carries hidden risks."
+ },
+ "bill-009": {
+  "question": "What is \"reflexivity\" in Soros's theory?",
+  "options": [
+   "Markets always reflect true value",
+   "Participants' perceptions and actions change the fundamentals, creating feedback loops",
+   "Markets cannot be predicted",
+   "All market participants think alike"
+  ],
+  "correct": 1,
+  "explanation": "Reflexivity describes how market participants aren't passive observers - their biased perceptions lead to actions that actually change the fundamentals, creating self-reinforcing feedback loops."
+ },
+ "bill-010": {
+  "question": "What do all the billionaire investors studied in this module have in common?",
+  "options": [
+   "They all use the same strategy",
+   "They all got lucky",
+   "Long-term orientation, systematic thinking, emotional discipline, and continuous learning",
+   "They all invest only in stocks"
+  ],
+  "correct": 2,
+  "explanation": "Despite different specific strategies, billionaire investors share: long-term thinking, systematic approaches, emotional discipline, continuous learning, independent thinking, and comfort with uncertainty."
+ }
+}

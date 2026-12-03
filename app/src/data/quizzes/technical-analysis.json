@@ -1,0 +1,651 @@
+{
+ "ta-001": {
+  "question": "Which of the three core assumptions of technical analysis states that all known information is already reflected in the current price?",
+  "options": [
+   "The market discounts everything",
+   "Price moves in trends",
+   "History repeats itself",
+   "Volume confirms price"
+  ],
+  "correct": 0,
+  "explanation": "The \"market discounts everything\" assumption is foundational to TA. It means the current price already incorporates all publicly available information -- earnings, news, sentiment -- making the chart itself the most complete data source."
+ },
+ "ta-002": {
+  "question": "What does the acronym OHLCV stand for in the context of a price chart's information panel?",
+  "options": [
+   "Order, Hold, Limit, Cancel, Verify",
+   "Open, High, Low, Close, Volume",
+   "Offer, Hedge, Leverage, Collateral, Value",
+   "Open, Halt, Liquidate, Cover, Volatility"
+  ],
+  "correct": 1,
+  "explanation": "OHLCV stands for Open (first price), High (highest price), Low (lowest price), Close (last price), and Volume (total units traded) for each time period. This is the fundamental data set behind every price bar or candlestick."
+ },
+ "ta-003": {
+  "question": "On a standard candlestick chart, what does a candle with a green (or white) body indicate?",
+  "options": [
+   "The stock's price decreased during that period",
+   "The stock's volume was above average",
+   "The closing price was higher than the opening price",
+   "The stock hit a new all-time high"
+  ],
+  "correct": 2,
+  "explanation": "A green (or white) candlestick body means the close was higher than the open -- a bullish period. The body represents the range between open and close, while the wicks show the high and low extremes."
+ },
+ "ta-005": {
+  "question": "A stock breaks above a key resistance level, but volume is significantly below its 20-day average. What does this suggest?",
+  "options": [
+   "The breakout is strongly confirmed and you should buy immediately",
+   "The breakout lacks conviction and may be a false breakout",
+   "Volume is irrelevant to breakout analysis",
+   "The stock is about to gap up the next day"
+  ],
+  "correct": 1,
+  "explanation": "A breakout on below-average volume lacks the participation (conviction) to sustain the move. It's a classic false-breakout setup. Trustworthy breakouts come with volume surges typically 50%+ above the 20-day average."
+ },
+ "ta-006": {
+  "question": "You place a limit buy order at $50.00 for a stock currently trading at $52.00. What happens?",
+  "options": [
+   "The order executes immediately at $52.00",
+   "The order waits until the price drops to $50.00 or lower, then executes",
+   "The order is rejected by the broker",
+   "The order executes at the midpoint of $51.00"
+  ],
+  "correct": 1,
+  "explanation": "A limit buy order specifies the maximum price you're willing to pay. Since $50.00 is below the current market price of $52.00, the order sits in the order book and only executes if/when the price drops to $50.00 or lower."
+ },
+ "ta-009": {
+  "question": "A candlestick with a very small body and long wicks on both sides appears after a strong uptrend. What is this candle called and what does it suggest?",
+  "options": [
+   "A marubozu -- it confirms the uptrend will continue",
+   "A spinning top -- it signals indecision and possible trend weakening",
+   "A hammer -- it signals a bullish reversal",
+   "An engulfing candle -- it signals strong buying pressure"
+  ],
+  "correct": 1,
+  "explanation": "A spinning top (small body, long wicks on both sides) signals indecision -- both buyers and sellers fought but neither won. After a strong uptrend, this warns that bullish momentum may be fading and a reversal or consolidation could follow."
+ },
+ "ta-010": {
+  "question": "A Gravestone Doji appears at the top of a 2-week uptrend, right at a known resistance level, on above-average volume. What is the most appropriate interpretation?",
+  "options": [
+   "Strong bullish continuation -- buyers are aggressive",
+   "Meaningless -- doji candles have no predictive value",
+   "Bearish warning -- sellers rejected higher prices at resistance; watch for downside confirmation",
+   "Immediately sell all positions -- the reversal is guaranteed"
+  ],
+  "correct": 2,
+  "explanation": "A Gravestone Doji (long upper wick, no lower wick) at the top of an uptrend at resistance on high volume is a strong bearish warning. The long upper wick shows buyers tried to push higher but sellers slammed the price back to the open. Wait for downside confirmation (the next candle closing below the doji's low) before acting."
+ },
+ "ta-012": {
+  "question": "According to Bulkowski's research, which engulfing pattern has the higher reversal rate?",
+  "options": [
+   "Bullish Engulfing (at the bottom of downtrends)",
+   "Bearish Engulfing (at the top of uptrends)",
+   "Both have identical reversal rates of 50%",
+   "Neither is statistically significant"
+  ],
+  "correct": 1,
+  "explanation": "Bearish Engulfing patterns at the top of uptrends have a 79% reversal rate -- significantly higher than the Bullish Engulfing's 63%. This asymmetry exists because fear (selling) tends to be a more powerful and sudden emotion than greed (buying)."
+ },
+ "ta-013": {
+  "question": "In a Morning Star pattern, which candle is the \"star\" and what does it signal?",
+  "options": [
+   "Candle 1 -- it signals the downtrend is strong",
+   "Candle 2 -- it signals indecision and a potential shift in the balance of power",
+   "Candle 3 -- it signals the bullish reversal is confirmed",
+   "There is no specific \"star\" candle in the formation"
+  ],
+  "correct": 1,
+  "explanation": "Candle 2 is the \"star\" -- the small-bodied candle between the bearish Candle 1 and bullish Candle 3. It signals the critical moment of indecision where sellers lose momentum and the balance of power begins to shift. The pattern is named after the morning star (Venus), which appears just before sunrise."
+ },
+ "ta-015": {
+  "question": "You spot three consecutive bullish candles after a downtrend, but the second and third candles have progressively smaller bodies and longer upper wicks. What is this pattern called?",
+  "options": [
+   "Three White Soldiers -- a strong bullish reversal signal",
+   "An Advance Block -- a warning that bullish momentum is fading",
+   "A Morning Star -- a three-candle reversal pattern",
+   "A Bullish Harami -- a continuation signal"
+  ],
+  "correct": 1,
+  "explanation": "An Advance Block occurs when three bullish candles show progressively shrinking bodies and growing upper wicks. Unlike true Three White Soldiers (uniform bodies, tiny wicks), the Advance Block reveals that buyers are losing steam with each candle -- the \"soldiers\" are stumbling, and the rally may be about to fail."
+ },
+ "ta-018": {
+  "question": "A stock’s trendline angle increases from 30 degrees to 65 degrees over several weeks. What does this most likely indicate?",
+  "options": [
+   "The trend is becoming unsustainable and a correction is likely",
+   "The trend is getting stronger and will continue indefinitely",
+   "The stock is entering a sideways consolidation",
+   "Volume is declining and the stock will gap down"
+  ],
+  "correct": 0,
+  "explanation": "Trendlines steeper than 60 degrees are considered parabolic and unsustainable. When a trend accelerates to this degree, it almost always ends with a sharp correction or reversal back to a more sustainable angle."
+ },
+ "ta-020": {
+  "question": "A stock rallies from $80 to $120, then pulls back. At which Fibonacci retracement level would you most expect the trend to hold if it’s a healthy uptrend?",
+  "options": [
+   "The 78.6% level ($88.56)",
+   "The 61.8% level ($95.28)",
+   "The 38.2% level ($104.72)",
+   "The 23.6% level ($110.56)"
+  ],
+  "correct": 2,
+  "explanation": "The 38.2% retracement of a $40 move is $15.28, putting the level at $104.72. In a strong, healthy uptrend, the 38.2% retracement is the most common pullback level. If price holds here with a bullish candle, it signals the trend remains strong."
+ },
+ "ta-021": {
+  "question": "A stock in an uptrend has been making higher highs and higher lows. Price then drops below the most recent higher low. What is this event called?",
+  "options": [
+   "A golden cross",
+   "A Change of Character (ChoCH)",
+   "A Break of Structure (BOS)",
+   "A Fibonacci retracement"
+  ],
+  "correct": 2,
+  "explanation": "When price violates the most recent higher low in an uptrend, it’s called a Break of Structure (BOS). This is the first warning sign that bullish structure is weakening. A full Change of Character (ChoCH) requires the subsequent formation of a lower high to confirm the structural shift."
+ },
+ "ta-024": {
+  "question": "You’ve drawn a chart with 15 horizontal levels, 4 trendlines, 3 Fibonacci grids, and 6 supply/demand zones. What is the most likely problem with this analysis?",
+  "options": [
+   "You need to add more tools for better accuracy",
+   "The chart is overcrowded and you cannot make clear decisions from it",
+   "You should only use Fibonacci and nothing else",
+   "Supply/demand zones and horizontal levels should never be combined"
+  ],
+  "correct": 1,
+  "explanation": "An overcrowded chart creates analysis paralysis. The goal is to identify the 3-5 highest-confluence levels, not to mark every possible level. If your chart looks like a barcode, strip it back to only the levels confirmed by multiple tools."
+ },
+ "ta-026": {
+  "question": "On a daily chart, the 50-day SMA is above the 100-day SMA, which is above the 200-day SMA, and all three are rising. Price is above all three. What does this indicate?",
+  "options": [
+   "The market is in a strong downtrend",
+   "The market is ranging with no clear direction",
+   "The market is in a strong uptrend with all moving averages confirming",
+   "A crash is imminent because the market is overextended"
+  ],
+  "correct": 2,
+  "explanation": "When price is above all three major MAs and they are stacked in order (50 > 100 > 200) with all rising, it confirms a strong uptrend. This \"perfect stack\" is the most bullish moving average configuration and favors trend-following long strategies."
+ },
+ "ta-027": {
+  "question": "The 50-day SMA has just crossed below the 200-day SMA (death cross), but the 200-day SMA is still rising. What does this likely mean?",
+  "options": [
+   "A severe bear market has begun",
+   "The signal may be weaker because the long-term trend is still up",
+   "You should immediately sell everything and go to cash",
+   "The golden cross will happen tomorrow"
+  ],
+  "correct": 1,
+  "explanation": "A death cross where the 200-day SMA is still rising suggests the longer-term trend hasn’t turned bearish yet. This often occurs during temporary corrections within an uptrend, making the death cross weaker and more prone to being a false signal. Slope context matters."
+ },
+ "ta-029": {
+  "question": "Markets spend approximately what percentage of time in a trending state versus ranging?",
+  "options": [
+   "70% trending, 30% ranging",
+   "50% trending, 50% ranging",
+   "20-30% trending, 70-80% ranging",
+   "90% trending, 10% ranging"
+  ],
+  "correct": 2,
+  "explanation": "Markets spend roughly 70-80% of the time in ranges or transitions and only 20-30% in clear trends. This is why patience and capital preservation during ranging periods is crucial—the big profits come from the minority of time when markets are genuinely trending."
+ },
+ "ta-032": {
+  "question": "You complete your analysis and find the weekly trend is bullish, the daily shows a pullback to the 50 SMA, but ADX is at 15 and falling. What is the most appropriate action?",
+  "options": [
+   "Go all-in on the long trade since the weekly trend is bullish",
+   "Short the market since ADX is falling",
+   "Reduce position size or wait, since low ADX suggests the trend lacks strength and whipsaw risk is high",
+   "Switch to a 1-minute chart for a better entry"
+  ],
+  "correct": 2,
+  "explanation": "An ADX of 15 means the market is in a ranging or weakly trending regime. Even though the weekly chart is bullish and the daily shows a pullback to the 50 SMA (normally a good setup), the low ADX warns that trend-following setups have lower reliability in this environment. The smart move is to reduce position size or wait for ADX to rise above 20-25 before committing capital."
+ },
+ "ta-034": {
+  "question": "What does an RSI reading of 75 tell you about a stock?",
+  "options": [
+   "You should immediately sell the stock",
+   "Recent gains have significantly outpaced recent losses",
+   "The stock price will reverse within 24 hours",
+   "The stock is fundamentally overvalued"
+  ],
+  "correct": 1,
+  "explanation": "RSI measures the ratio of recent gains to recent losses. A reading of 75 means upward momentum has been strong, but it does NOT mean you should sell -- in strong uptrends, RSI can remain elevated for extended periods. Context and additional confirmation are always required."
+ },
+ "ta-035": {
+  "question": "What does the MACD histogram represent?",
+  "options": [
+   "The difference between the MACD line and the signal line",
+   "The volume of shares traded",
+   "The distance between price and the 200-day moving average",
+   "The number of days since the last trend change"
+  ],
+  "correct": 0,
+  "explanation": "The MACD histogram plots the difference between the MACD line and the Signal line. When the histogram is shrinking, it signals that momentum is fading -- often predicting a crossover before it actually occurs."
+ },
+ "ta-036": {
+  "question": "In which market condition does the stochastic oscillator perform best?",
+  "options": [
+   "Strong trending markets with clear direction",
+   "Range-bound, sideways markets",
+   "Markets with extremely low volume",
+   "Markets experiencing a crash"
+  ],
+  "correct": 1,
+  "explanation": "The stochastic oscillator was designed to measure where price closes within its recent range, making it ideal for range-bound markets where prices oscillate between support and resistance. In strong trending markets, it tends to generate premature reversal signals."
+ },
+ "ta-037": {
+  "question": "What is bullish regular divergence?",
+  "options": [
+   "Price makes a higher high while the indicator makes a higher high",
+   "Price makes a lower low while the indicator makes a higher low",
+   "Price makes a higher low while the indicator makes a lower low",
+   "Price and the indicator move in the same direction"
+  ],
+  "correct": 1,
+  "explanation": "Bullish regular divergence occurs when price makes a lower low but the momentum indicator makes a higher low. This shows that selling pressure is diminishing despite lower prices, signaling a potential reversal to the upside."
+ },
+ "ta-038": {
+  "question": "In a strong uptrend, what is the most useful dynamic \"oversold\" zone for RSI?",
+  "options": [
+   "Below 30, the standard textbook level",
+   "Below 20, using an even more extreme threshold",
+   "Around 40-50, adjusted for the bullish regime",
+   "RSI is useless in uptrends"
+  ],
+  "correct": 2,
+  "explanation": "In a strong uptrend, RSI typically oscillates between 40 and 90. The dynamic oversold zone shifts to 40-50 because in a bull market, RSI rarely reaches the traditional 30 level. Waiting for 30 means missing most buying opportunities."
+ },
+ "ta-039": {
+  "question": "Why is combining RSI with the stochastic oscillator considered a redundant combination?",
+  "options": [
+   "They use different mathematical formulas",
+   "They both measure momentum oscillation in similar ways, providing overlapping information",
+   "One is a leading indicator and the other is lagging",
+   "They cannot be displayed on the same chart"
+  ],
+  "correct": 1,
+  "explanation": "RSI and the stochastic oscillator both measure momentum as oscillators between fixed bounds. While their calculations differ slightly, they provide largely overlapping information. A better approach is combining indicators that measure different dimensions -- such as trend (MACD), momentum extreme (RSI), and entry timing (stochastic)."
+ },
+ "ta-040": {
+  "question": "What is curve-fitting in the context of indicator optimization?",
+  "options": [
+   "Using curved lines instead of straight lines on charts",
+   "Optimizing indicator settings to perfectly match past data, which then fails on future data",
+   "A technique for smoothing indicator signals",
+   "Adjusting chart zoom levels to see more data"
+  ],
+  "correct": 1,
+  "explanation": "Curve-fitting means tweaking indicator settings until they produce perfect historical results, but those over-optimized settings typically fail going forward because they captured random noise rather than genuine market patterns. Guard against it by testing across multiple assets and using out-of-sample validation."
+ },
+ "ta-042": {
+  "question": "What does it mean when OBV is rising but the stock price is flat or declining?",
+  "options": [
+   "The indicator is broken and should be reset",
+   "Smart money is quietly accumulating (buying) the stock before a potential move higher",
+   "The stock is about to crash because volume is increasing",
+   "There is no meaningful interpretation for this pattern"
+  ],
+  "correct": 1,
+  "explanation": "When OBV rises while price remains flat or declines, it indicates accumulation -- institutional investors are quietly buying shares. The rising OBV shows that volume on up days exceeds volume on down days, suggesting buying pressure that has not yet been reflected in price."
+ },
+ "ta-043": {
+  "question": "Why do institutional traders buy aggressively when a stock dips below VWAP?",
+  "options": [
+   "Because VWAP is a guaranteed support level",
+   "Because buying below VWAP gives them better-than-average execution quality",
+   "Because VWAP predicts the stock will go up",
+   "Because regulations require them to buy at VWAP"
+  ],
+  "correct": 1,
+  "explanation": "Institutional traders are benchmarked against VWAP for execution quality. Buying below VWAP means they acquired shares at a price better than the day's average, which is the standard measure of good execution. This incentive creates predictable buying behavior near and below VWAP."
+ },
+ "ta-044": {
+  "question": "How does the A/D Line differ from OBV in its treatment of volume?",
+  "options": [
+   "The A/D Line ignores volume entirely",
+   "The A/D Line adds or subtracts ALL volume based on the close, just like OBV",
+   "The A/D Line weights volume proportionally based on where price closes within its high-low range",
+   "The A/D Line only considers volume on days when the stock moves more than 2%"
+  ],
+  "correct": 2,
+  "explanation": "The A/D Line uses the Close Location Value (CLV) to determine what fraction of the day's volume to add or subtract. If price closes near the high of the range, nearly all volume is added. If it closes near the low, most volume is subtracted. This proportional approach is more nuanced than OBV's all-or-nothing method."
+ },
+ "ta-046": {
+  "question": "What does a Low-Volume Node (LVN) in a Volume Profile indicate?",
+  "options": [
+   "A strong support or resistance level where price will consolidate",
+   "A price area with minimal trading activity where price tends to move through quickly",
+   "The most actively traded price level over the period",
+   "An area where institutions have built large positions"
+  ],
+  "correct": 1,
+  "explanation": "Low-Volume Nodes represent price levels where very little trading occurred. Because there are few positions built at these levels, there is minimal support or resistance, causing price to move through LVNs rapidly. They create \"air pockets\" that produce fast, directional price moves."
+ },
+ "ta-047": {
+  "question": "What does it typically mean when a stock trades 3x its average daily volume on an up day with no news catalyst?",
+  "options": [
+   "It is a random statistical occurrence with no significance",
+   "Retail traders are panic-buying based on social media hype",
+   "Institutional investors are likely accumulating the stock",
+   "The stock is about to be delisted"
+  ],
+  "correct": 2,
+  "explanation": "Unusual volume (2x-5x average) without a news catalyst is one of the most reliable indicators of institutional activity. When this occurs on an up day with the close near the high of the range, it strongly suggests institutional accumulation -- large investors are building positions before an expected move higher."
+ },
+ "ta-048": {
+  "question": "In the combined momentum + volume framework, what does an RSI oversold reading with bullish divergence plus a volume climax and rising OBV suggest?",
+  "options": [
+   "A high-probability sell signal",
+   "A meaningless coincidence that should be ignored",
+   "A high-probability buy signal with multiple confirming factors",
+   "A signal to wait for more data before making any decision"
+  ],
+  "correct": 2,
+  "explanation": "RSI oversold with bullish divergence signals that selling pressure is exhausting (momentum). A volume climax with rising OBV confirms that institutional buying is absorbing the selling (volume). Multiple independent dimensions -- price, momentum, and volume -- all agreeing creates a high-confidence buy setup."
+ },
+ "ta-049": {
+  "question": "In a head and shoulders top pattern, where should you place your entry order?",
+  "options": [
+   "At the peak of the right shoulder",
+   "When price closes below the neckline on above-average volume",
+   "At the peak of the head",
+   "When the left shoulder forms"
+  ],
+  "correct": 1,
+  "explanation": "The confirmed entry for an H&S top is when price closes below the neckline on above-average volume. Entering before the neckline break is premature and risks the pattern not completing."
+ },
+ "ta-050": {
+  "question": "In a double top pattern, when is the reversal confirmed?",
+  "options": [
+   "When the second peak forms",
+   "When price drops below the trough between the two peaks",
+   "When volume increases on the second peak",
+   "When the first peak forms higher than the moving average"
+  ],
+  "correct": 1,
+  "explanation": "A double top is only confirmed when price breaks below the trough (confirmation line) between the two peaks. Until that happens, the pattern could still resolve upward."
+ },
+ "ta-051": {
+  "question": "An ascending triangle has which structure?",
+  "options": [
+   "Declining highs with declining lows",
+   "Flat resistance with rising lows",
+   "Rising highs with flat support",
+   "Converging highs and lows with no flat boundary"
+  ],
+  "correct": 1,
+  "explanation": "An ascending triangle has a flat (horizontal) resistance line at the top and rising lows forming an ascending support trendline. This shows buyers getting more aggressive while supply remains fixed."
+ },
+ "ta-053": {
+  "question": "A rising wedge pattern is considered:",
+  "options": [
+   "Bullish because price is making higher highs",
+   "Bearish because momentum is weakening despite higher prices",
+   "Neutral because it can break either way equally",
+   "Bullish continuation in an uptrend"
+  ],
+  "correct": 1,
+  "explanation": "Despite price making higher highs (which looks bullish on the surface), a rising wedge is bearish. The converging trendlines reveal weakening upside momentum, and the pattern breaks downward about 69% of the time."
+ },
+ "ta-054": {
+  "question": "According to William O'Neil, what should the handle of a cup and handle pattern do?",
+  "options": [
+   "Slope upward to show bullish momentum",
+   "Slope downward or sideways with declining volume",
+   "Form a V-shape for quick resolution",
+   "Retrace at least 50% of the cup's depth"
+  ],
+  "correct": 1,
+  "explanation": "O'Neil specified that the handle should slope downward or sideways, not upward. Volume should dry up during the handle, indicating that remaining sellers are exhausted and the stock is ready for its breakout."
+ },
+ "ta-055": {
+  "question": "What is the minimum volume level generally required to confirm a genuine breakout?",
+  "options": [
+   "Volume should be below average to show controlled buying",
+   "Volume should be at least 50% above the 20-day average",
+   "Volume doesn't matter for breakout confirmation",
+   "Volume should be exactly equal to the 20-day average"
+  ],
+  "correct": 1,
+  "explanation": "Breakout volume should be at least 50% above the 20-day average to confirm genuine institutional participation. Low-volume breakouts have a significantly higher failure rate because they lack conviction."
+ },
+ "ta-056": {
+  "question": "Why do institutions sometimes deliberately cause false breakouts?",
+  "options": [
+   "To test their trading software",
+   "To trigger retail stop-losses, create liquidity, and fill large orders at better prices",
+   "Because they don't understand chart patterns",
+   "To comply with market regulations"
+  ],
+  "correct": 1,
+  "explanation": "Institutional players sometimes push price through obvious pattern boundaries to trigger the clusters of retail stop-losses sitting just beyond those levels. This creates a burst of liquidity that allows them to fill their large orders at more favorable prices, after which the market reverses."
+ },
+ "ta-057": {
+  "question": "If you have a $100,000 account and risk 2% per trade, how much can you lose on any single trade?",
+  "options": [
+   "$200",
+   "$2,000",
+   "$20,000",
+   "$10,000"
+  ],
+  "correct": 1,
+  "explanation": "2% of $100,000 = $2,000. This is the maximum amount you should stand to lose if your stop-loss is triggered on any single trade. Your position size is then calculated based on this dollar risk and the distance to your stop-loss."
+ },
+ "ta-058": {
+  "question": "A trader with a 35% win rate and a 3:1 risk/reward ratio will be:",
+  "options": [
+   "Unprofitable because the win rate is below 50%",
+   "Profitable because the R:R compensates for the low win rate",
+   "Breakeven because 35% and 3:1 cancel out",
+   "It depends entirely on the market conditions"
+  ],
+  "correct": 1,
+  "explanation": "With a 3:1 R:R, you only need a 25% win rate to break even. At 35%, the trader has a healthy margin above breakeven. Expectancy = (0.35 x 3R) - (0.65 x 1R) = 1.05R - 0.65R = +0.40R per trade, which is solidly profitable."
+ },
+ "ta-059": {
+  "question": "Which stop-loss method automatically adjusts to a stock's current volatility?",
+  "options": [
+   "Percentage-based stops",
+   "Structure-based stops",
+   "ATR-based (volatility) stops",
+   "Time-based stops"
+  ],
+  "correct": 2,
+  "explanation": "ATR-based stops use the Average True Range to set stop distances that reflect actual price volatility. A volatile stock gets a wider stop, and a quiet stock gets a tighter stop -- automatically adapting to market conditions."
+ },
+ "ta-060": {
+  "question": "With a $100,000 account, 1.5% risk, entry at $50, and stop at $46, how many shares should you buy?",
+  "options": [
+   "375 shares",
+   "150 shares",
+   "750 shares",
+   "3,000 shares"
+  ],
+  "correct": 0,
+  "explanation": "Account risk = $100,000 x 1.5% = $1,500. Per-share risk = $50 - $46 = $4. Position size = $1,500 / $4 = 375 shares. The total position value would be 375 x $50 = $18,750 (18.75% of account)."
+ },
+ "ta-062": {
+  "question": "If you have five open positions each risking 2% of your account, and three of them are in the same sector, what is the primary concern?",
+  "options": [
+   "Total heat of 10% is acceptable regardless of correlation",
+   "The three correlated positions effectively act as one large 6% bet on that sector",
+   "You should always have exactly five positions open",
+   "Sector concentration only matters for long-term investors"
+  ],
+  "correct": 1,
+  "explanation": "When three positions are in the same sector, they are highly correlated and will likely move together. If the sector drops, all three hit their stops simultaneously, creating an effective 6% loss in one move -- far beyond the 2% intended per-trade risk."
+ },
+ "ta-063": {
+  "question": "If a trader has a 60% win rate and an average win/loss ratio of 2:1, what is the full Kelly percentage?",
+  "options": [
+   "40%",
+   "20%",
+   "10%",
+   "60%"
+  ],
+  "correct": 0,
+  "explanation": "Kelly % = W - [(1-W)/R] = 0.60 - [(1-0.60)/2] = 0.60 - [0.40/2] = 0.60 - 0.20 = 0.40 or 40%. In practice, a trader would use half-Kelly (20%) or quarter-Kelly (10%), and likely cap at 2-3% per trade regardless."
+ },
+ "ta-064": {
+  "question": "What should a trader do when their account drawdown reaches 20%?",
+  "options": [
+   "Double position sizes to recover faster",
+   "Continue trading normally because drawdowns are expected",
+   "Stop live trading, switch to paper trading, and conduct a full system audit",
+   "Add more capital to the account to reduce the percentage loss"
+  ],
+  "correct": 2,
+  "explanation": "At a 20% drawdown, the prescribed action is to stop live trading entirely, switch to paper trading, and conduct a comprehensive system audit. This prevents the drawdown from deepening further and gives you space to identify what went wrong without risking additional capital."
+ },
+ "ta-065": {
+  "question": "What is the formula for trading system expectancy?",
+  "options": [
+   "(Win Rate x Average Win) - (Loss Rate x Average Loss)",
+   "(Total Wins / Total Losses) x Average Trade",
+   "(Average Win - Average Loss) / Number of Trades",
+   "(Win Rate - Loss Rate) x Total Capital"
+  ],
+  "correct": 0,
+  "explanation": "Expectancy = (Win Rate x Average Win) - (Loss Rate x Average Loss). A positive expectancy means the system is expected to generate profit over a large sample of trades."
+ },
+ "ta-066": {
+  "question": "Which layer in the three-layer entry framework determines the specific event that causes trade execution?",
+  "options": [
+   "Context Filter",
+   "Setup Condition",
+   "Trigger Signal",
+   "Risk Filter"
+  ],
+  "correct": 2,
+  "explanation": "The Trigger Signal (Layer 3) is the precise candlestick or indicator event that causes actual trade execution. The Context Filter sets the direction, the Setup Condition narrows the timing, and the Trigger is the final execution catalyst."
+ },
+ "ta-067": {
+  "question": "According to Van Tharp's research, which has a greater impact on overall system performance?",
+  "options": [
+   "Entry signals",
+   "Exit rules",
+   "Indicator selection",
+   "Timeframe choice"
+  ],
+  "correct": 1,
+  "explanation": "Van Tharp's research demonstrated that exit rules have a greater impact on system performance than entry signals. A random entry with good exits can profit, while a perfect entry with bad exits almost always loses money."
+ },
+ "ta-068": {
+  "question": "Why should you split historical data into in-sample and out-of-sample sets during backtesting?",
+  "options": [
+   "To have more data points for optimization",
+   "To validate that the system works on data it was not designed on",
+   "To reduce the computational time required",
+   "To increase the win rate of the system"
+  ],
+  "correct": 1,
+  "explanation": "The out-of-sample (OOS) set is reserved data that was never used during system development. Testing on OOS data validates that the system's edge is genuine and not just overfit to the in-sample data."
+ },
+ "ta-070": {
+  "question": "What is a \"parameter plateau\" in system optimization?",
+  "options": [
+   "The single best parameter value that maximizes profit",
+   "A range of parameter values where performance is consistently good",
+   "The point where adding more parameters stops improving results",
+   "The maximum number of trades a system can generate"
+  ],
+  "correct": 1,
+  "explanation": "A parameter plateau is a range of values where performance remains consistently good, not just a single optimum. Choosing the middle of a plateau produces more robust systems than picking the absolute best (but fragile) single value."
+ },
+ "ta-071": {
+  "question": "What psychological mechanism makes trading journaling so effective for skill development?",
+  "options": [
+   "Confirmation bias",
+   "Metacognition -- thinking about your own thinking",
+   "Pattern recognition automation",
+   "Emotional suppression through writing"
+  ],
+  "correct": 1,
+  "explanation": "Metacognition -- the process of thinking about your own thinking -- creates a structured feedback loop that accelerates learning. Writing forces you to examine your decision-making process, not just the outcomes."
+ },
+ "ta-072": {
+  "question": "A trading system has a win rate of 40%, average win of $600, and average loss of $200. What is its expectancy per trade?",
+  "options": [
+   "$120",
+   "$240",
+   "$160",
+   "$80"
+  ],
+  "correct": 0,
+  "explanation": "Expectancy = (Win% x Avg Win) - (Loss% x Avg Loss) = (0.40 x $600) - (0.60 x $200) = $240 - $120 = $120 per trade."
+ },
+ "ta-073": {
+  "question": "According to the lesson, what is the correct way to judge a trade's quality?",
+  "options": [
+   "By how much profit it generated",
+   "By whether it followed your rules, regardless of the outcome",
+   "By comparing it to what the best traders would have done",
+   "By whether the market moved in the expected direction"
+  ],
+  "correct": 1,
+  "explanation": "A trade that followed your rules perfectly but lost money is a good trade. A trade that broke your rules but made money is a bad trade. Process-focused evaluation is the key to long-term consistency."
+ },
+ "ta-074": {
+  "question": "What did Terrance Odean's research on 10,000 trading accounts reveal?",
+  "options": [
+   "Most traders have positive expectancy but poor risk management",
+   "Investors were 1.5 times more likely to sell winners than losers",
+   "Professional traders experience less loss aversion than amateurs",
+   "Automated trading systems outperform discretionary traders 90% of the time"
+  ],
+  "correct": 1,
+  "explanation": "Odean's research found that investors were 1.5 times more likely to sell winning positions than losing ones -- a behavior called the disposition effect. This systematically cuts winners short and lets losers run."
+ },
+ "ta-075": {
+  "question": "What is the recommended \"3-Strike Rule\" for preventing revenge trading?",
+  "options": [
+   "Reduce position size by one-third after each loss",
+   "After 3 consecutive losses in a single session, stop trading for the day",
+   "Take 3 deep breaths before each trade entry",
+   "Only risk one-third of your normal position after a losing day"
+  ],
+  "correct": 1,
+  "explanation": "The 3-Strike Rule means stopping all trading for the rest of the day after 3 consecutive losses in a single session. This prevents the revenge trading cycle from escalating and gives your emotional brain time to reset."
+ },
+ "ta-077": {
+  "question": "According to Atul Gawande's research, by what percentage did a simple surgical safety checklist reduce deaths?",
+  "options": [
+   "17%",
+   "27%",
+   "47%",
+   "67%"
+  ],
+  "correct": 2,
+  "explanation": "Gawande's research showed that a simple 19-item surgical safety checklist reduced deaths by 47% and complications by 36%. This demonstrates the immense power of checklists in reducing errors among trained professionals."
+ },
+ "ta-078": {
+  "question": "According to the improvement hierarchy, which area has the highest impact on trading performance?",
+  "options": [
+   "Entry rules",
+   "Market selection",
+   "Risk management",
+   "Exit rules"
+  ],
+  "correct": 2,
+  "explanation": "Risk management has the highest impact on trading performance because it prevents account destruction. No matter how good your entries and exits are, poor risk management can wipe out an account during a normal losing streak."
+ },
+ "ta-079": {
+  "question": "What is \"confluence\" in technical analysis?",
+  "options": [
+   "When multiple timeframes show the same candlestick pattern",
+   "When multiple independent tools point to the same trading conclusion",
+   "When volume and price move in the same direction",
+   "When two different trading systems generate the same signal"
+  ],
+  "correct": 1,
+  "explanation": "Confluence occurs when multiple independent analytical tools (such as moving average support, horizontal support, Fibonacci retracement, and RSI) all point to the same conclusion. The more independent reasons supporting a trade, the higher its probability."
+ },
+ "ta-080": {
+  "question": "Which stage of trading competence describes a trader who can trade well when focused and deliberate, but it still requires conscious effort?",
+  "options": [
+   "Unconscious Incompetence",
+   "Conscious Incompetence",
+   "Conscious Competence",
+   "Unconscious Competence"
+  ],
+  "correct": 2,
+  "explanation": "Conscious Competence (Stage 3) describes a trader who can trade well with focused, deliberate effort. The checklists and trading plan are essential tools at this stage. Stage 4 (Unconscious Competence) is when trading becomes automatic, typically after 2-5 years of deliberate practice."
+ }
+}

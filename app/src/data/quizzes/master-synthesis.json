@@ -1,0 +1,13 @@
+{
+ "synthesis-mental-models": {
+  "question": "What mental model suggests you should ask \"How would I guarantee failure?\" before planning?",
+  "options": [
+   "Inertia",
+   "Inversion",
+   "Leverage",
+   "Opportunity Cost"
+  ],
+  "correct": 1,
+  "explanation": "Inversion flips the problem - avoiding guaranteed failure paths often reveals the path to success."
+ }
+}

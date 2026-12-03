@@ -1,0 +1,486 @@
+{
+ "epic-001": {
+  "question": "What is the key difference between the leadership models presented by the Ramayana and the Mahabharata?",
+  "options": [
+   "Ramayana is about war, Mahabharata is about peace",
+   "Ramayana presents ideal leadership, Mahabharata presents leadership amid moral ambiguity",
+   "Ramayana is older so it is less relevant",
+   "Mahabharata is fiction while Ramayana is historical"
+  ],
+  "correct": 1,
+  "explanation": "The Ramayana presents the ideal leader archetype — doing the right thing even at personal cost. The Mahabharata presents realistic leadership where every choice involves trade-offs and moral complexity."
+ },
+ "epic-002": {
+  "question": "What was Dasharatha's core governance failure that led to the succession crisis?",
+  "options": [
+   "He was a weak military leader",
+   "He made open-ended emotional commitments and lacked formalized succession processes",
+   "He had too many sons",
+   "He did not trust Rama enough"
+  ],
+  "correct": 1,
+  "explanation": "Dasharatha's failure was making blank-check promises during emotional highs (to Kaikeyi) and not formalizing succession through institutional processes rather than personal preference."
+ },
+ "epic-003": {
+  "question": "What learning science principle does Vishwamitra's training method exemplify?",
+  "options": [
+   "Spaced repetition only",
+   "Memorization through repetition",
+   "Interleaved practice — mixing theory and real application",
+   "Passive observation learning"
+  ],
+  "correct": 2,
+  "explanation": "Vishwamitra interleaved technical training with real-world application, ethical reasoning, and composure building — which research shows produces 43% better long-term retention than blocked practice."
+ },
+ "epic-004": {
+  "question": "Why did Rama succeed where hundreds of other kings failed at lifting Shiva's bow?",
+  "options": [
+   "He was physically the strongest person present",
+   "He used magic granted by Vishwamitra",
+   "He approached it as an alignment problem rather than a force problem, combining preparation with composure",
+   "He had prior experience with that specific bow"
+  ],
+  "correct": 2,
+  "explanation": "Rama succeeded because he combined deep preparation, emotional composure, and the right approach — treating it as an alignment problem rather than a raw force challenge, creating conditions for flow state."
+ },
+ "epic-005": {
+  "question": "According to Sita's partnership selection model, what is the most important factor in choosing a partner?",
+  "options": [
+   "Physical attractiveness and charisma",
+   "Wealth and social status",
+   "Values alignment and observed behavior under pressure",
+   "Similar personality traits"
+  ],
+  "correct": 2,
+  "explanation": "Sita's model prioritizes values alignment and observed behavior under pressure over surface metrics — which aligns with Gottman Institute research on relationship success predictors."
+ },
+ "epic-006": {
+  "question": "What is \"committed flexibility\" as described in the lesson?",
+  "options": [
+   "Being loyal only when it is convenient",
+   "Deep loyalty combined with honest feedback, personal boundaries, and willingness to course-correct",
+   "Changing commitments frequently to optimize outcomes",
+   "Committing unconditionally with no limits"
+  ],
+  "correct": 1,
+  "explanation": "Committed flexibility means deep loyalty to a person or cause while maintaining the ability to give honest feedback, hold personal boundaries, and course-correct when needed — avoiding both shallow transactionalism and self-destructive unconditional commitment."
+ },
+ "epic-007": {
+  "question": "Why did Kaikeyi's strategically sound power play ultimately fail?",
+  "options": [
+   "Dasharatha refused to honor his promise",
+   "She was not intelligent enough to plan properly",
+   "She gained compliance but destroyed all relational capital, causing her own son to reject her",
+   "Rama fought back militarily"
+  ],
+  "correct": 2,
+  "explanation": "Kaikeyi's plan was strategically sound in game theory terms, but it relied purely on transactional power (forcing compliance via promises). This destroyed her relational capital so completely that even Bharata — the intended beneficiary — rejected her and the throne."
+ },
+ "epic-008": {
+  "question": "What is the difference between \"giving up\" and \"letting go\" as described in this lesson?",
+  "options": [
+   "They are the same thing expressed differently",
+   "Giving up means fighting harder; letting go means retreat",
+   "Giving up stems from exhaustion and apathy; letting go is a deliberate strategic choice to serve a larger principle",
+   "Letting go is always wrong because leaders should fight for what is theirs"
+  ],
+  "correct": 2,
+  "explanation": "Giving up comes from exhaustion and lost motivation. Letting go is a deliberate, strength-based choice to not fight a particular battle because a larger principle (institutional integrity, relationships, values) is at stake."
+ },
+ "epic-009": {
+  "question": "According to research cited in this lesson, what effect do constraints typically have on creativity?",
+  "options": [
+   "Constraints always reduce creative output",
+   "Constraints have no measurable effect on creativity",
+   "Constraints consistently drive creativity and performance by forcing innovation",
+   "Constraints only help creative people, not analytical ones"
+  ],
+  "correct": 2,
+  "explanation": "Patricia Stokes' research at Columbia shows that constraints consistently drive creativity and performance. When resources are abundant, people default to established patterns. Scarcity forces innovation."
+ },
+ "epic-010": {
+  "question": "What does Kathy Kram's research say about mentorship?",
+  "options": [
+   "One great mentor is all anyone needs",
+   "Mentors are overrated compared to self-study",
+   "No single mentor can meet all developmental needs — you need a constellation of mentors",
+   "The best mentors are always in your immediate workplace"
+  ],
+  "correct": 2,
+  "explanation": "Kram's research shows you need a mentor portfolio — a constellation of mentors serving different functions (technical, strategic, emotional, values-based, and challenger), because no single person can meet all developmental needs."
+ },
+ "epic-011": {
+  "question": "What conflict management principle did Lakshmana violate in the Surpanakha episode?",
+  "options": [
+   "The principle of strategic withdrawal",
+   "The principle of proportional response — his reaction far exceeded the severity of the provocation",
+   "The principle of non-violence in all circumstances",
+   "The principle of ignoring all threats"
+  ],
+  "correct": 1,
+  "explanation": "Lakshmana violated the proportional response principle — his extreme violence (mutilation) was wildly disproportionate to the provocation (persistent unwanted advances), triggering an escalation spiral that led to war."
+ },
+ "epic-012": {
+  "question": "What is a \"pre-commitment device\" and how does it relate to the Lakshmana Rekha?",
+  "options": [
+   "A magical protection spell",
+   "A rule or boundary set during rational clarity to protect yourself during moments of temptation or impaired judgment",
+   "A military strategy for defending territory",
+   "A promise made to impress others"
+  ],
+  "correct": 1,
+  "explanation": "A pre-commitment device is a rule or boundary you set while thinking clearly (like the Lakshmana Rekha drawn before the crisis) that protects you during moments when temptation or emotion impairs judgment — like investment limits set before market euphoria."
+ },
+ "epic-013": {
+  "question": "What were the three strategic objectives Jatayu accomplished by fighting Ravana despite certain defeat?",
+  "options": [
+   "He defeated Ravana, rescued Sita, and became a hero",
+   "He delayed Ravana, gathered intelligence about the abductor and direction, and left a trail for Rama",
+   "He called for reinforcements, built an army, and negotiated Sita's release",
+   "He escaped with Sita, hid her safely, and found Rama"
+  ],
+  "correct": 1,
+  "explanation": "Jatayu accomplished three critical objectives in his losing battle: he delayed Ravana's escape, gathered intelligence (who took Sita and which direction), and survived long enough to pass that intelligence to Rama — making his sacrifice strategically decisive."
+ },
+ "epic-014": {
+  "question": "Which of the following is NOT one of the four pillars of psychological resistance demonstrated by Sita?",
+  "options": [
+   "Identity anchoring — maintaining a clear sense of who you are",
+   "Physical combat — fighting captors directly",
+   "Future orientation — connecting present suffering to a future positive outcome",
+   "Micro-resistance — small consistent acts of defiance"
+  ],
+  "correct": 1,
+  "explanation": "The four pillars are identity anchoring, meaning-making, future orientation, and micro-resistance. Physical combat was not Sita's resistance strategy — her resistance was psychological, maintaining mental autonomy through sustained internal practices."
+ },
+ "epic-016": {
+  "question": "What is the \"beneficiary problem\" as demonstrated by Bharata's situation?",
+  "options": [
+   "The problem of having too many beneficiaries in a will",
+   "The question of whether you are morally responsible for benefits received from unjust actions you did not commit",
+   "The difficulty of distributing benefits equally",
+   "The challenge of being both a beneficiary and a leader"
+  ],
+  "correct": 1,
+  "explanation": "The beneficiary problem asks whether you bear moral responsibility for benefits you receive from unjust actions even if you did not commit them. Bharata answered yes — refusing the throne because it was obtained through manipulation, even though he did not cause it."
+ },
+ "epic-017": {
+  "question": "What signal did Rama use to evaluate Hanuman's potential as an ally?",
+  "options": [
+   "His physical appearance and strength",
+   "His military rank and army size",
+   "His communication quality — verbal precision, emotional calibration, and genuine curiosity",
+   "His family connections and social status"
+  ],
+  "correct": 2,
+  "explanation": "Rama evaluated Hanuman by his speech quality — verbal precision, emotional calibration, genuine curiosity, and service orientation — using communication as a proxy for deeper capability, rather than judging by appearance or status."
+ },
+ "epic-018": {
+  "question": "Why did the Rama-Sugriva alliance succeed where most partnerships fail?",
+  "options": [
+   "They were friends from childhood",
+   "Rama was simply more powerful and forced Sugriva to comply",
+   "Their needs were complementary, capabilities non-overlapping, and success for one meant success for both",
+   "Sugriva had no other options"
+  ],
+  "correct": 2,
+  "explanation": "The alliance succeeded because it had complementary needs, non-overlapping capabilities (martial prowess + Vanara network), and aligned incentives where success for one required and enabled success for the other."
+ },
+ "epic-019": {
+  "question": "What psychological concept does Hanuman's forgotten powers illustrate?",
+  "options": [
+   "Cognitive dissonance — holding contradictory beliefs",
+   "Learned helplessness — past negative experiences causing you to underestimate your capabilities",
+   "Dunning-Kruger effect — overestimating your abilities",
+   "Confirmation bias — seeking information that confirms existing beliefs"
+  ],
+  "correct": 1,
+  "explanation": "Hanuman's forgotten powers illustrate learned helplessness — a childhood trauma (being struck by Indra) taught him that using his full power was dangerous, causing him to operate far below his actual capacity until Jambavan reminded him of his true strength."
+ },
+ "epic-020": {
+  "question": "What strategic framework does Hanuman's reconnaissance in Lanka exemplify?",
+  "options": [
+   "The SWOT analysis — Strengths, Weaknesses, Opportunities, Threats",
+   "The OODA loop — Observe, Orient, Decide, Act",
+   "The 4P marketing mix",
+   "Porter's Five Forces"
+  ],
+  "correct": 1,
+  "explanation": "Hanuman's approach exemplified the OODA loop (Observe, Orient, Decide, Act) by investing extensive time in Observing and Orienting — mapping Lanka's defenses, assessing morale, gathering intelligence — before making any Decisions or taking Action."
+ },
+ "epic-021": {
+  "question": "What is \"costly signaling\" as demonstrated by Hanuman burning Lanka?",
+  "options": [
+   "Wasting resources to impress people",
+   "Actions that demonstrate commitment and capability precisely because they are expensive or risky",
+   "Spending money on marketing",
+   "Destroying enemy property for revenge"
+  ],
+  "correct": 1,
+  "explanation": "Costly signaling (Thomas Schelling) refers to actions that credibly demonstrate commitment and capability because they require taking real risks or incurring real costs — like Hanuman burning Lanka to signal that Rama's forces could project power deep into enemy territory."
+ },
+ "epic-022": {
+  "question": "What project management principle does the squirrel's contribution to the bridge represent?",
+  "options": [
+   "Only large contributions matter in big projects",
+   "Animals should be included in all engineering projects",
+   "There are no small contributions to a large project — only unrecognized ones",
+   "Small team members should work harder to match large team members"
+  ],
+  "correct": 2,
+  "explanation": "The squirrel's contribution represents the principle that every contribution to a large project matters, regardless of size. The squirrel filled gaps between rocks with sand — a small but necessary step. Rama personally acknowledged it, demonstrating that great leaders recognize all contributions."
+ },
+ "epic-023": {
+  "question": "Which of the following is NOT one of the criteria that justified Vibhishana's defection?",
+  "options": [
+   "He had exhausted all internal remedies",
+   "He wanted personal power and advancement with Rama",
+   "The wrong was fundamental, not trivial",
+   "He brought solutions and intelligence, not just complaints"
+  ],
+  "correct": 1,
+  "explanation": "Vibhishana's defection was principled, not self-serving. He did not defect for personal power — he defected because internal remedies were exhausted, the wrong was fundamental, staying enabled harm, and he brought constructive intelligence, not just grievances."
+ },
+ "epic-024": {
+  "question": "What made Rama's escalation from request to threat effective?",
+  "options": [
+   "He was angry enough that the ocean feared him",
+   "He gave diplomacy genuine time first, and his threat was credible — the ocean knew he could follow through",
+   "He had already built the bridge as a backup plan",
+   "The ocean was programmed to respond to threats"
+  ],
+  "correct": 1,
+  "explanation": "Rama's escalation was effective because he first gave diplomacy genuine time (three days), and his threat was credible — the ocean knew Rama had the actual capability to dry it up. Incredible threats undermine credibility; Rama's was backed by demonstrated power."
+ },
+ "epic-026": {
+  "question": "What was the PRIMARY reason Rama accepted Vibhishana despite warnings it might be a trap?",
+  "options": [
+   "Rama believed anyone seeking refuge deserved protection, regardless of risk",
+   "Rama was desperate and needed insider intelligence at any cost",
+   "Sugriva convinced him Vibhishana could be controlled",
+   "Hanuman vouched for Vibhishana's character after investigating"
+  ],
+  "correct": 0,
+  "explanation": "Rama's decision was based on principle -- he believed in offering refuge to anyone who sought it, even if it posed a risk. This reflected his commitment to dharma over tactical safety. The intelligence value was a bonus, not the primary reason."
+ },
+ "epic-028": {
+  "question": "What was the PRIMARY strategic benefit of Rama's ethical rules of engagement during the war?",
+  "options": [
+   "Long-term legitimacy -- ethical conduct made post-war governance possible and prevented backlash",
+   "Divine favor -- the gods rewarded Rama's righteousness with supernatural aid",
+   "Moral superiority -- it made him feel better about the violence of war",
+   "Recruitment advantage -- more warriors joined him because of his reputation"
+  ],
+  "correct": 0,
+  "explanation": "While other factors played roles, the primary strategic benefit was long-term legitimacy. Rama's ethical conduct allowed him to install Vibhishana as king and govern Lanka effectively post-war. Ethical behavior built sustainable political capital, not just short-term military wins."
+ },
+ "epic-029": {
+  "question": "Why did Rama wait until the final day of the battle to use the Brahmastra (his ultimate weapon)?",
+  "options": [
+   "He saved it for the decisive moment after identifying the exact target (Ravana's heart) and exhausting other options",
+   "He needed permission from the gods, which took 9 days to receive",
+   "He wanted to give Ravana multiple chances to surrender honorably",
+   "He was testing his own strength to see if he could win without divine weapons"
+  ],
+  "correct": 0,
+  "explanation": "Rama used the Brahmastra only after 9 days of battle revealed that conventional weapons weren't enough, and after Vibhishana identified the precise target (Ravana's heart). The lesson: save your \"nuclear options\" for decisive moments, and use them with precision, not desperation."
+ },
+ "epic-031": {
+  "question": "What was the most significant OPPORTUNITY COST of Rama's 14-year exile and war?",
+  "options": [
+   "He didn't govern Ayodhya during his prime years, missing the chance to build institutions and consolidate power",
+   "He lost thousands of vanara allies in the war who died fighting for his cause",
+   "He had to publicly question Sita's purity, damaging their relationship",
+   "He spent his personal wealth funding the war effort against Ravana"
+  ],
+  "correct": 0,
+  "explanation": "Opportunity cost refers to what you CAN'T do while pursuing a goal. The vanara deaths and Sita's trial were visible/moral costs. The opportunity cost was the 14 years Rama didn't spend governing, building institutions, and developing non-military leadership skills -- time he could never recover."
+ },
+ "epic-034": {
+  "question": "What is the PRIMARY difference between healthy Lakshmana-style loyalty and toxic blind obedience?",
+  "options": [
+   "Healthy loyalty is to shared values and truth, with boundaries; toxic loyalty is fear-based obedience without dissent",
+   "Healthy loyalty requires a blood relationship like Rama and Lakshmana had",
+   "Healthy loyalty means never questioning decisions; toxic loyalty involves constant pushback",
+   "Healthy loyalty is only appropriate in family contexts, not professional ones"
+  ],
+  "correct": 0,
+  "explanation": "Lakshmana was loyal to Rama's dharma and mission, not blindly obedient. He questioned unjust decisions (like Sita's trial) while remaining committed. Healthy loyalty requires reciprocity, boundaries, and alignment to truth -- not just compliance based on fear or duty."
+ },
+ "epic-036": {
+  "question": "What is the PRIMARY reason Hanuman was so valuable to Rama?",
+  "options": [
+   "He combined mission devotion with autonomous execution -- he understood the goal and figured out creative solutions without micromanagement",
+   "He had supernatural strength and could fly, making him physically superior to all other allies",
+   "He never questioned Rama's orders and followed instructions exactly as given",
+   "He was more loyal than Lakshmana and willing to take on any task"
+  ],
+  "correct": 0,
+  "explanation": "While Hanuman's physical abilities helped, his true value was strategic autonomy within mission parameters. He understood Rama's goals and took bold, creative actions (burning Lanka, negotiating with Ravana) without explicit permission. This combination of devotion and agency is what made him irreplaceable."
+ },
+ "epic-037": {
+  "question": "What was Ravana's BIGGEST strategic mistake that led to his downfall?",
+  "options": [
+   "Refusing to return Sita despite all advisors warning it would destroy Lanka -- ego overrode strategic thinking",
+   "Kidnapping Sita in the first place, which provoked the war",
+   "Underestimating Rama and the vanara army due to their lower status",
+   "Fighting Rama in single combat rather than using his full remaining forces"
+  ],
+  "correct": 0,
+  "explanation": "While kidnapping Sita started the conflict, Ravana's BIGGEST mistake was refusing to course-correct. Every advisor (Vibhishana, Mandodari, ministers) told him to return Sita and avoid war. His ego -- \"I don't back down\" -- turned a recoverable mistake into total destruction. The lesson: Past the point of no return, adaptability beats pride."
+ },
+ "epic-039": {
+  "question": "According to the lesson, what makes Ravana's story particularly relevant to high achievers?",
+  "options": [
+   "It shows that ambition always leads to downfall",
+   "It demonstrates how intelligence without dharma multiplies delusions rather than liberating",
+   "It proves that powerful people are inherently immoral",
+   "It suggests that knowledge and achievement should be avoided"
+  ],
+  "correct": 1,
+  "explanation": "Ravana's ten heads represent how brilliance and knowledge, disconnected from dharma, don't liberate -- they multiply ego traps. The warning is for the intelligent: more knowledge without wisdom makes you ten times more deluded, not enlightened."
+ },
+ "epic-042": {
+  "question": "What was the PRIMARY lesson from Drona's \"bird's eye\" test with the princes?",
+  "options": [
+   "Mastery requires narrow focus on the precise target, eliminating all distractions",
+   "Archery is the most important martial skill for warriors to develop",
+   "Only naturally talented people like Arjuna can achieve mastery",
+   "Group training is less effective than individual instruction"
+  ],
+  "correct": 0,
+  "explanation": "The bird's eye test revealed that mastery requires seeing ONLY the target (the eye), not the surrounding context. Amateurs see everything; experts eliminate distractions and focus with surgical precision. This principle applies to any skill -- narrow your focus to what matters most."
+ },
+ "epic-044": {
+  "question": "What was the PRIMARY psychological trap that led Duryodhana to destroy himself and his kingdom?",
+  "options": [
+   "Zero-sum thinking -- he believed Pandava success meant his failure, even though both could prosper",
+   "Lack of skill -- he wasn't as talented as the Pandavas and knew it",
+   "Bad advisors like Shakuni who manipulated him into making poor decisions",
+   "Public humiliation at Indraprastha palace that damaged his reputation permanently"
+  ],
+  "correct": 0,
+  "explanation": "While the humiliation triggered his worst actions and Shakuni enabled him, the ROOT cause was zero-sum thinking. Duryodhana saw every Pandava win as his loss, even though Hastinapura was wealthy enough for both branches to thrive. This mindset made collaboration impossible and revenge inevitable."
+ },
+ "epic-045": {
+  "question": "What was Bhishma's FUNDAMENTAL ethical error that led him to enable injustice for decades?",
+  "options": [
+   "He made an absolute vow to a structure (the throne) rather than to principles (dharma/justice), trapping him when the throne became corrupt",
+   "He wasn't brave enough to stand up to Duryodhana and Dhritarashtra",
+   "He prioritized his father's happiness over his own life and future",
+   "He should have married and had children to pass on his wisdom to the next generation"
+  ],
+  "correct": 0,
+  "explanation": "Bhishma's core mistake was vowing loyalty to a STRUCTURE (whoever sits on the throne) rather than to PRINCIPLES (protecting innocents, upholding dharma). This meant when corrupt people held the throne, his vow forced him to serve corruption. The lesson: commit to principles, not structures. Structures can be captured; principles can't."
+ },
+ "epic-052": {
+  "question": "What distinguishes Bhima's approach to anger from both suppression and uncontrolled venting?",
+  "options": [
+   "He meditates to release anger and achieve inner peace",
+   "He expresses anger immediately to avoid building resentment",
+   "He channels rage into vows, long-term training, and strategic action governed by wisdom",
+   "He suppresses anger until it naturally dissolves over time"
+  ],
+  "correct": 2,
+  "explanation": "Bhima doesn't suppress anger or vent randomly. He transforms rage into commitment devices (vows), uses it to fuel years of disciplined training, and enacts strategic justice. Crucially, his rage is governed by Krishna and Yudhishthira to avoid becoming indiscriminate destruction."
+ },
+ "epic-055": {
+  "question": "Why did Arjuna learn dance and music from Chitrasena, and how did it prove valuable?",
+  "options": [
+   "It was required training for all warriors in heaven",
+   "He needed it to entertain his brothers during exile",
+   "The \"useless\" artistic skills enabled his disguise as a dance instructor during year 13, saving his life and mission",
+   "It was Shiva's test to see if he was worthy of weapons"
+  ],
+  "correct": 2,
+  "explanation": "Arjuna's dance training seemed irrelevant for a warrior, but during the 13th year of exile when the Pandavas lived incognito, he disguised himself as Brihannala, a eunuch dance instructor. The \"useless\" skill became essential survival tool, teaching the value of cross-domain learning."
+ },
+ "epic-058": {
+  "question": "What was Krishna's role during the Kurukshetra war after Arjuna chose him?",
+  "options": [
+   "He fought alongside Arjuna with divine weapons",
+   "He served as Arjuna's charioteer and strategic advisor",
+   "He commanded the Pandava army from behind",
+   "He used his army to secretly help the Pandavas"
+  ],
+  "correct": 1,
+  "explanation": "Krishna served as Arjuna's charioteer and strategic advisor throughout the war, providing counsel, strategy, and moral guidance (including the Bhagavad Gita) without directly fighting himself."
+ },
+ "epic-063": {
+  "question": "Why did Arjuna refuse to fight at the start of the Kurukshetra war?",
+  "options": [
+   "He was physically exhausted from the journey to the battlefield",
+   "He realized he would have to kill family members, teachers, and friends",
+   "He wanted to negotiate for more territory before the battle",
+   "Krishna advised him to demonstrate reluctance for strategic reasons"
+  ],
+  "correct": 1,
+  "explanation": "Arjuna refused to fight when he saw that the battle would require killing his grandfather Bhishma, his teacher Drona, his cousins, and others he loved. His breakdown wasn't cowardice -- it was the moral weight of necessary violence against people he cared about."
+ },
+ "epic-066": {
+  "question": "What was Bhishma's most significant teaching from his deathbed about vows and loyalty?",
+  "options": [
+   "Keep every vow you make, no matter what circumstances change",
+   "Vows to institutions are meaningless if the institution becomes corrupt",
+   "Never make vows because they limit your freedom",
+   "Loyalty to family always overrides loyalty to principles"
+  ],
+  "correct": 1,
+  "explanation": "Bhishma admitted from his deathbed that blind loyalty to vows was a mistake when those vows served injustice. He acknowledged that he should have broken his vow to the throne when it meant enabling corruption -- a profound admission from someone whose identity was built on keeping his word."
+ },
+ "epic-068": {
+  "question": "How did Krishna address Yudhisthira's survivor's guilt after the war?",
+  "options": [
+   "He told him to forget the past and focus only on the present",
+   "He said guilt is a form of self-indulgence that wastes the sacrifice of the fallen",
+   "He encouraged him to become a monk to atone for the deaths",
+   "He blamed Duryodhana entirely to remove Yudhisthira's sense of responsibility"
+  ],
+  "correct": 1,
+  "explanation": "Krishna reframed Yudhisthira's guilt by explaining that it doesn't honor the dead -- instead, ruling wisely so their deaths meant something does. He essentially said: transform guilt into commitment to build something worthy of their sacrifice, rather than withdrawing from life."
+ },
+ "epic-071": {
+  "question": "What was the Mahabharata's teaching about the first priority when rebuilding after devastation?",
+  "options": [
+   "Immediately expand territory and pursue new ambitious projects",
+   "Establish stability (food security, safety, basic infrastructure) before growth",
+   "Punish all former enemies to establish dominance",
+   "Focus on symbolic victories to boost morale rather than practical necessities"
+  ],
+  "correct": 1,
+  "explanation": "The Mahabharata teaches that reconstruction must prioritize stability before growth -- ensuring basic needs (food, safety, infrastructure) are met before pursuing expansion or ambitious new projects. This principle applies to personal, organizational, and societal rebuilding."
+ },
+ "epic-074": {
+  "question": "What are the three core functions of justice according to Bhishma's teaching in the Shanti Parva?",
+  "options": [
+   "Punishment, revenge, and deterrence",
+   "Protection of the vulnerable, accountability for actions, and rehabilitation",
+   "Maintaining order, enforcing hierarchy, and preserving tradition",
+   "Demonstrating power, instilling fear, and eliminating opposition"
+  ],
+  "correct": 1,
+  "explanation": "Bhishma teaches that justice serves three purposes: protecting the vulnerable from the powerful, holding people (including leaders) accountable for their actions, and enabling rehabilitation rather than just punishment. A justice system that ignores any of these three functions becomes unbalanced and fails its purpose."
+ },
+ "epic-076": {
+  "question": "What was the key difference between Yudhisthira's use of advisors and Duryodhana's council?",
+  "options": [
+   "Yudhisthira had more advisors than Duryodhana",
+   "Yudhisthira surrounded himself with diverse perspectives who would challenge him; Duryodhana surrounded himself with enablers who reinforced his biases",
+   "Yudhisthira ignored all counsel and decided alone; Duryodhana followed every advisor's recommendation",
+   "Yudhisthira only consulted Krishna; Duryodhana consulted many people"
+  ],
+  "correct": 1,
+  "explanation": "Yudhisthira built a council with diverse perspectives (Krishna as strategist, Bhishma as expert, his brothers with different views) who would challenge his thinking. Duryodhana surrounded himself with people like Shakuni and Dushasana who enabled his worst impulses and created an echo chamber. The result was catastrophically different decision-making quality."
+ },
+ "epic-079": {
+  "question": "What was Yudhisthira's approach to ensuring his kingdom would thrive after him?",
+  "options": [
+   "He focused on being the best king possible so people would remember him fondly",
+   "He concentrated power in his family to ensure his descendants ruled forever",
+   "He built systems, codified laws, trained successors, and embedded values -- creating institutions that worked regardless of who ruled",
+   "He conquered neighboring kingdoms to make his empire so large it couldn't fail"
+  ],
+  "correct": 2,
+  "explanation": "Yudhisthira's approach was institutional rather than personal. He built justice systems that didn't rely on the king being wise, trained the next generation of leaders, created economic resilience, and embedded values into culture. His legacy was creating systems that worked after he was gone -- the opposite of making everything dependent on himself."
+ }
+}

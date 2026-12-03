@@ -1,0 +1,552 @@
+{
+ "par-001": {
+  "question": "According to Daniel Siegel's brain model, which part of the brain is the LAST to fully mature?",
+  "options": [
+   "The brain stem (reptilian brain)",
+   "The limbic system (emotional brain)",
+   "The prefrontal cortex (upstairs brain)",
+   "The cerebellum (movement center)"
+  ],
+  "correct": 2,
+  "explanation": "The prefrontal cortex, responsible for reasoning, empathy, and impulse control, does not fully mature until the mid-20s. This explains why children and teens struggle with self-regulation."
+ },
+ "par-002": {
+  "question": "In Ainsworth's Strange Situation experiment, what percentage of infants were classified as securely attached?",
+  "options": [
+   "30-40%",
+   "60-65%",
+   "80-85%",
+   "45-50%"
+  ],
+  "correct": 1,
+  "explanation": "About 60-65% of infants in Ainsworth's studies showed secure attachment, characterized by distress at separation but quick soothing upon the caregiver's return."
+ },
+ "par-003": {
+  "question": "What is the concept of \"goodness of fit\" in temperament research?",
+  "options": [
+   "The ability of a child to fit into social groups easily",
+   "The match between a child's temperament and their environment",
+   "How well a child performs on standardized tests",
+   "The genetic compatibility between parent and child"
+  ],
+  "correct": 1,
+  "explanation": "Goodness of fit, developed by Thomas and Chess, refers to the match between a child's temperament and environmental demands. A poor fit -- not \"bad\" temperament -- causes most behavioral struggles."
+ },
+ "par-004": {
+  "question": "Which parenting style combines HIGH demandingness with HIGH responsiveness?",
+  "options": [
+   "Authoritarian",
+   "Permissive",
+   "Authoritative",
+   "Neglectful"
+  ],
+  "correct": 2,
+  "explanation": "Authoritative parenting is characterized by high expectations (demandingness) combined with high warmth and support (responsiveness). Research consistently shows this style produces the best child outcomes."
+ },
+ "par-005": {
+  "question": "What happens during synaptic pruning in a child's brain?",
+  "options": [
+   "New neurons are rapidly created",
+   "Unused neural connections are eliminated while active ones strengthen",
+   "The brain doubles in physical size",
+   "All emotional memories are consolidated"
+  ],
+  "correct": 1,
+  "explanation": "Synaptic pruning eliminates neural connections that are rarely used while strengthening frequently used pathways. This \"use it or lose it\" process is why early experiences have such lasting impact."
+ },
+ "par-006": {
+  "question": "According to the Harvard Center on the Developing Child, what is the PRIMARY factor that determines whether stress becomes toxic for a child?",
+  "options": [
+   "The severity of the stressful event",
+   "The child's genetic predisposition",
+   "The presence or absence of a supportive adult buffer",
+   "The child's age when the stress occurs"
+  ],
+  "correct": 2,
+  "explanation": "Research consistently shows that the presence of a caring, consistent adult is the primary buffer against toxic stress. The same adverse event can be tolerable with support or toxic without it."
+ },
+ "par-009": {
+  "question": "According to neuroscientist Jill Bolte Taylor, how long does the chemical lifespan of an emotion last in the body?",
+  "options": [
+   "About 5 minutes",
+   "About 90 seconds",
+   "About 30 minutes",
+   "About 10 seconds"
+  ],
+  "correct": 1,
+  "explanation": "Taylor's research found that the initial chemical cascade of an emotion lasts approximately 90 seconds. After that, any continued emotional charge is being sustained by your own thoughts and mental narratives about the situation."
+ },
+ "par-010": {
+  "question": "According to UCLA research by Matthew Lieberman, what happens in the brain when a person labels their emotion?",
+  "options": [
+   "The hippocampus stores the memory more permanently",
+   "The amygdala activation decreases by up to 50%",
+   "The prefrontal cortex shuts down temporarily",
+   "Cortisol levels increase to help process the emotion"
+  ],
+  "correct": 1,
+  "explanation": "Lieberman's neuroimaging research showed that the simple act of putting feelings into words (affect labeling) significantly reduces amygdala activation -- essentially calming the brain's threat response."
+ },
+ "par-011": {
+  "question": "Why does telling a child to \"calm down\" typically fail?",
+  "options": [
+   "Children are too stubborn to listen to instructions",
+   "A dysregulated child cannot self-regulate -- they need an adult's calm nervous system first",
+   "The words \"calm down\" trigger more anger in children",
+   "Children under age 10 do not understand the concept of calming"
+  ],
+  "correct": 1,
+  "explanation": "When a child is in fight-or-flight mode, their prefrontal cortex is offline and they literally cannot regulate themselves. They need to borrow regulation from a calm adult through co-regulation -- proximity, tone, and physiological calm."
+ },
+ "par-012": {
+  "question": "According to Sara Waters' 2020 research, what happens when parents suppress their emotions around children?",
+  "options": [
+   "Children feel safer because they see their parents in control",
+   "Children become more emotionally resilient",
+   "Children detect the suppression and become MORE anxious",
+   "Children learn to suppress their own emotions effectively"
+  ],
+  "correct": 2,
+  "explanation": "Waters' research showed that children detect suppressed emotions through subtle nonverbal cues. When parents suppressed stress, children showed higher cortisol levels and more anxious behavior than when parents were emotionally transparent."
+ },
+ "par-015": {
+  "question": "According to Ed Tronick's research, what percentage of the time are even the best parents in emotional sync with their infants?",
+  "options": [
+   "About 70%",
+   "About 50%",
+   "About 30%",
+   "About 90%"
+  ],
+  "correct": 2,
+  "explanation": "Tronick's research showed that even the most attuned parents are only in sync about 30% of the time. The critical factor is not perfection but the quality and frequency of repair after inevitable mismatches."
+ },
+ "par-017": {
+  "question": "According to research, what was the result of parents practicing reflective listening with their children?",
+  "options": [
+   "Children became more dependent on parents for solutions",
+   "Children had 40% fewer behavioral problems",
+   "Children talked less because they felt understood",
+   "There was no measurable difference in behavior"
+  ],
+  "correct": 1,
+  "explanation": "Reflective listening -- mirroring and validating children's emotions without jumping to advice -- reduced behavioral problems by 40% compared to advice-giving approaches."
+ },
+ "par-018": {
+  "question": "In the Faber-Mazlish framework, why is \"Describe What You See\" more effective than direct criticism?",
+  "options": [
+   "Children cannot understand criticism until age 10",
+   "Description invites cooperation while criticism invites defensiveness",
+   "Children respond better to visual cues than verbal ones",
+   "Describing is easier for parents to remember"
+  ],
+  "correct": 1,
+  "explanation": "When you describe the problem (\"I see a wet towel on the bed\") instead of attacking the person, children do not need to be defensive and are far more likely to cooperate."
+ },
+ "par-019": {
+  "question": "According to research, what happens when you give a child under 5 a multi-step instruction?",
+  "options": [
+   "They remember the first instruction only",
+   "They remember all instructions if repeated twice",
+   "They retain only the LAST instruction given",
+   "They perform the instructions in random order"
+  ],
+  "correct": 2,
+  "explanation": "Young children's working memory is limited. When given multiple instructions, children under 5 typically retain only the last one. Give one instruction at a time."
+ },
+ "par-020": {
+  "question": "In Carol Dweck's research, what happened to children praised for intelligence after they failed a difficult puzzle?",
+  "options": [
+   "Their performance improved by 30%",
+   "They showed no change in performance",
+   "Their performance dropped by 20%",
+   "They became more willing to take on challenges"
+  ],
+  "correct": 2,
+  "explanation": "Children praised for intelligence showed a 20% drop in performance after failure. They developed a fixed mindset -- believing ability is innate and failure means they are not smart enough."
+ },
+ "par-021": {
+  "question": "According to MIT research, what happens when parents avoid discussing difficult topics with children?",
+  "options": [
+   "Children feel protected and show lower anxiety",
+   "Children show HIGHER anxiety because they fill gaps with imagination",
+   "Children forget about the issue within a few days",
+   "Children develop better coping from independent processing"
+  ],
+  "correct": 1,
+  "explanation": "Research shows that avoidance increases child anxiety. Children sense when something is wrong, and without honest information, they fill the gap with their imagination -- which generates scenarios worse than reality."
+ },
+ "par-025": {
+  "question": "According to the 2016 meta-analysis of 160,000 children, what did 50 years of research show about spanking?",
+  "options": [
+   "Moderate spanking improves behavior when combined with warmth",
+   "Spanking is effective for children under 5 but not older children",
+   "Spanking increases aggression and shows zero evidence of improving long-term behavior",
+   "The results were mixed and no clear conclusion could be drawn"
+  ],
+  "correct": 2,
+  "explanation": "The largest meta-analysis on spanking found it consistently increases aggression and antisocial behavior while showing no evidence of improving long-term behavior."
+ },
+ "par-026": {
+  "question": "What are the Three R's that make a logical consequence effective according to Jane Nelsen?",
+  "options": [
+   "Rapid, Rigid, and Repetitive",
+   "Related, Respectful, and Reasonable",
+   "Reflective, Responsive, and Restorative",
+   "Rules-based, Reinforced, and Reliable"
+  ],
+  "correct": 1,
+  "explanation": "Nelsen's Three R's ensure consequences are Related (connected to the behavior), Respectful (no humiliation), and Reasonable (proportionate). When all three are present, consequences teach rather than punish."
+ },
+ "par-027": {
+  "question": "What is the core philosophy behind Dr. Ross Greene's model?",
+  "options": [
+   "Kids do well if they want to -- motivation is key",
+   "Kids do well if they can -- challenging behavior reflects lagging skills",
+   "Kids do well if parents are strict enough",
+   "Kids do well if they are rewarded consistently"
+  ],
+  "correct": 1,
+  "explanation": "Greene's foundational belief is that struggling children lack skills, not motivation. This reframes \"won't\" as \"can't\" and shifts the solution to collaborative skill-building."
+ },
+ "par-028": {
+  "question": "Why should parents use \"AND\" instead of \"BUT\" when setting boundaries?",
+  "options": [
+   "\"AND\" is grammatically correct while \"BUT\" is not",
+   "\"BUT\" negates everything before it, while \"AND\" holds both truths simultaneously",
+   "\"AND\" is softer and children respond to gentle language",
+   "There is no real difference"
+  ],
+  "correct": 1,
+  "explanation": "\"I know you want it BUT we cannot buy it\" erases the empathy. \"I know you want it AND we are not buying it today\" validates the feeling while maintaining the limit -- both truths coexist."
+ },
+ "par-029": {
+  "question": "According to Eisenberger et al. (2003), what happens in the brain during social exclusion?",
+  "options": [
+   "The prefrontal cortex becomes more active",
+   "The same brain regions activate as during physical pain",
+   "The hippocampus stores the lesson effectively",
+   "Mirror neurons shut down"
+  ],
+  "correct": 1,
+  "explanation": "Social exclusion activates the anterior cingulate cortex -- the same region activated by physical pain. A time-out can be experienced as genuinely painful rejection."
+ },
+ "par-031": {
+  "question": "When your 6-year-old hits their sibling, what should be your FIRST action?",
+  "options": [
+   "Demand the 6-year-old apologize immediately",
+   "Send the 6-year-old to time-out",
+   "Attend to the hurt child first, then address the hitter calmly",
+   "Take the toy away from both children"
+  ],
+  "correct": 2,
+  "explanation": "Attend to the hurt child first (modeling empathy), then calmly address the child who hit. This teaches that hurting others has relational consequences without shaming."
+ },
+ "par-033": {
+  "question": "According to Emmy Werner's Kauai study, what was the MOST important protective factor for high-risk children who became resilient adults?",
+  "options": [
+   "High intelligence",
+   "Financial stability in adolescence",
+   "At least one stable, caring adult in their life",
+   "An easy temperament from birth"
+  ],
+  "correct": 2,
+  "explanation": "Werner's 40-year study found that the single most important protective factor was having at least one stable, caring adult -- not necessarily a parent -- who provided consistent support and belief in the child."
+ },
+ "par-034": {
+  "question": "According to Dweck's research, what is the most effective way to praise a child to foster growth mindset?",
+  "options": [
+   "\"You are so talented!\"",
+   "\"You are the smartest kid in class!\"",
+   "\"I noticed you tried a new strategy when the first one did not work\"",
+   "\"Great job! You are a natural!\""
+  ],
+  "correct": 2,
+  "explanation": "Praising effective effort and strategy (\"I noticed you tried a new approach\") builds growth mindset. Praising traits (\"You are so smart/talented\") creates fixed mindset and fear of failure."
+ },
+ "par-035": {
+  "question": "According to Schiffrin et al. (2013), what did college students with helicopter parents report?",
+  "options": [
+   "Higher academic achievement and life satisfaction",
+   "Better social skills and independence",
+   "Higher depression, lower life satisfaction, and poorer coping",
+   "No significant differences from other students"
+  ],
+  "correct": 2,
+  "explanation": "Students with helicopter parents reported higher depression, lower life satisfaction, lower autonomy, and poorer coping skills -- despite their parents' best intentions to help them succeed."
+ },
+ "par-036": {
+  "question": "In Duckworth's grit formula, why does effort count twice?",
+  "options": [
+   "Because effort is always more important than rest",
+   "Because effort builds skill (Talent x Effort = Skill), and skill applied with effort produces achievement",
+   "Because IQ only matters half as much as effort",
+   "Because talent is irrelevant to success"
+  ],
+  "correct": 1,
+  "explanation": "Effort counts twice because: Talent x Effort = Skill, and then Skill x Effort = Achievement. A moderately talented person who works consistently will outperform a highly talented person who gives up."
+ },
+ "par-037": {
+  "question": "According to Borkovec et al., what was the result of implementing scheduled \"worry time\" for anxious individuals?",
+  "options": [
+   "Anxiety increased because they focused more on worries",
+   "Anxiety decreased by approximately 35%",
+   "There was no significant change in anxiety levels",
+   "Sleep quality improved but anxiety stayed the same"
+  ],
+  "correct": 1,
+  "explanation": "Scheduled worry time -- confining worry to a specific 10-minute daily window -- reduced anxiety by 35%. This technique gives the brain permission to let go of worries outside the designated time."
+ },
+ "par-041": {
+  "question": "According to Andrew Przybylski's study of 120,000 teenagers, what was the relationship between screen time and wellbeing?",
+  "options": [
+   "Any screen time was harmful to wellbeing",
+   "More screen time always meant better wellbeing",
+   "Moderate use (1-2 hours) was associated with slightly HIGHER wellbeing than no use",
+   "Screen time had no measurable effect on wellbeing"
+  ],
+  "correct": 2,
+  "explanation": "Przybylski found a \"Goldilocks effect\" -- moderate screen use was associated with slightly higher wellbeing than no use at all. Negative effects only appeared at very high usage (4+ hours on weekdays). The type of use mattered more than the amount."
+ },
+ "par-042": {
+  "question": "According to Jonathan Haidt, around what year did teen depression and anxiety begin rising sharply, and what correlated with this increase?",
+  "options": [
+   "2005, when Facebook became widely available",
+   "2008, during the financial crisis",
+   "2012, when smartphone ownership crossed 50% among teens",
+   "2020, during the pandemic"
+  ],
+  "correct": 2,
+  "explanation": "Haidt's research shows that teen mental health indicators began deteriorating around 2012 -- the year smartphone ownership crossed 50% among American teens and social media became the dominant social platform for adolescents."
+ },
+ "par-043": {
+  "question": "According to the Cyberbullying Research Center, what percentage of students ages 12-17 have experienced cyberbullying?",
+  "options": [
+   "About 10%",
+   "About 37%",
+   "About 60%",
+   "About 85%"
+  ],
+  "correct": 1,
+  "explanation": "Hinduja and Patchin report that 37% of students ages 12-17 have experienced cyberbullying, but only 1 in 10 tell a parent or trusted adult -- making open, non-punitive communication essential."
+ },
+ "par-045": {
+  "question": "According to McDaniel and Radesky (2018), what was associated with more child behavioral problems?",
+  "options": [
+   "Allowing children to play educational games",
+   "Having a television in the living room",
+   "Parental phone use during parent-child interactions (\"technoference\")",
+   "Giving children their own tablet before age 5"
+  ],
+  "correct": 2,
+  "explanation": "\"Technoference\" -- parental phone use that interrupts parent-child interactions -- was associated with increased behavioral problems in children. Parents modeling healthy tech use is as important as setting rules for children."
+ },
+ "par-047": {
+  "question": "According to the World Economic Forum and leading educators, which skills will remain most valuable as AI advances?",
+  "options": [
+   "Memorization, routine task execution, and data entry",
+   "Critical thinking, creativity, emotional intelligence, and adaptability",
+   "Programming, engineering, and technical skills exclusively",
+   "Speed, efficiency, and the ability to process large amounts of information"
+  ],
+  "correct": 1,
+  "explanation": "While technical skills matter, the skills most resistant to AI automation are distinctly human: critical thinking, creativity, emotional intelligence, and adaptability. These are best developed through rich human experiences, not screen time."
+ },
+ "par-049": {
+  "question": "According to Ebbinghaus's forgetting curve, how much new information do we typically forget within 24 hours without reinforcement?",
+  "options": [
+   "About 30%",
+   "About 50%",
+   "About 70%",
+   "About 90%"
+  ],
+  "correct": 2,
+  "explanation": "Ebbinghaus demonstrated that without reinforcement, we forget approximately 70% of new information within 24 hours. This is why spaced repetition and active recall are so important for effective learning."
+ },
+ "par-050": {
+  "question": "What did Pashler et al.'s 2008 review find about matching instruction to visual/auditory/kinesthetic learning styles?",
+  "options": [
+   "It significantly improved learning outcomes",
+   "It only worked for children under age 7",
+   "No credible evidence that it improves outcomes",
+   "It worked for auditory learners but not visual ones"
+  ],
+  "correct": 2,
+  "explanation": "The comprehensive 2008 review by Pashler et al. found no credible evidence that matching instruction to alleged learning styles (visual, auditory, kinesthetic) actually improves learning outcomes, though children do genuinely differ in their cognitive strengths."
+ },
+ "par-051": {
+  "question": "According to Harris Cooper's meta-analysis, what is the effect of homework for children in grades K-2?",
+  "options": [
+   "Strong positive academic benefit",
+   "Moderate positive benefit if kept short",
+   "No measurable academic benefit",
+   "Negative effect on all measures"
+  ],
+  "correct": 2,
+  "explanation": "Cooper's comprehensive meta-analysis found no measurable academic benefit of homework for children in kindergarten through second grade. The research supports the 10-minute rule -- 10 minutes per grade level as the optimal amount."
+ },
+ "par-052": {
+  "question": "According to Matthias Gruber's fMRI research, what happens when the brain is in a curious state?",
+  "options": [
+   "The prefrontal cortex shuts down to allow creative thinking",
+   "The brain absorbs even incidental, unrelated information better",
+   "Only visual memory improves while verbal memory declines",
+   "The amygdala becomes more active, increasing emotional responses"
+  ],
+  "correct": 1,
+  "explanation": "Gruber's 2014 fMRI research showed that when the brain is in a curious state, it absorbs even incidental, unrelated information better -- memory retention improved by 30% for material unrelated to the curiosity trigger. Curiosity primes the entire brain for learning."
+ },
+ "par-053": {
+  "question": "In Montessori philosophy, what should a parent do when they notice their child is deeply concentrated on an activity?",
+  "options": [
+   "Praise them enthusiastically to reinforce the behavior",
+   "Offer a snack to keep their energy up",
+   "Protect the concentration and avoid interrupting",
+   "Add more challenging elements to extend the activity"
+  ],
+  "correct": 2,
+  "explanation": "Montessori considered deep concentration the foundation of all development. When a child is deeply focused, the parent's role is to protect that concentration ruthlessly -- no interruptions for praise, snacks, or questions. Wait until the child naturally disengages."
+ },
+ "par-054": {
+  "question": "According to Sullivan and Brown's longitudinal study, what did reading for pleasure predict beyond academic subjects?",
+  "options": [
+   "Only vocabulary and spelling improvement",
+   "Significant progress in vocabulary, spelling, and math",
+   "Improvement in social skills but not academics",
+   "Better test scores only in language arts"
+  ],
+  "correct": 1,
+  "explanation": "Sullivan and Brown's 16-year study of 6,000 children found that reading for pleasure predicted significant progress in vocabulary, spelling, AND math -- demonstrating that reading benefits extend far beyond language skills into all academic domains."
+ },
+ "par-055": {
+  "question": "According to Russell Barkley, how should ADHD be understood?",
+  "options": [
+   "As a complete inability to pay attention",
+   "As a self-regulation deficit rather than an attention deficit",
+   "As a behavioral choice that children can control",
+   "As a condition that only affects academic performance"
+  ],
+  "correct": 1,
+  "explanation": "Barkley, the leading ADHD researcher, describes ADHD not as an attention deficit but as a self-regulation deficit. Children with ADHD can pay attention -- they struggle to regulate what they attend to, when, and for how long."
+ },
+ "par-056": {
+  "question": "Which research finding should inform a family's approach to homework for elementary-age children?",
+  "options": [
+   "More homework always leads to better academic outcomes",
+   "Harris Cooper's 10-minute rule: 10 minutes per grade level is optimal",
+   "Children should complete all assigned homework regardless of time",
+   "Homework is harmful at all ages and should be avoided entirely"
+  ],
+  "correct": 1,
+  "explanation": "Harris Cooper's extensive meta-analysis supports the 10-minute rule -- approximately 10 minutes of homework per grade level. For elementary children, homework beyond this threshold shows no measurable academic benefit and can create significant family stress."
+ },
+ "par-057": {
+  "question": "According to Salvador Minuchin's structural family therapy research, what percentage of child behavior problems resolved when the family structure was adjusted?",
+  "options": [
+   "About 30%",
+   "About 50%",
+   "About 80%",
+   "About 95%"
+  ],
+  "correct": 2,
+  "explanation": "Minuchin found that approximately 80% of child behavior problems resolved when the family structure was adjusted -- without directly addressing the child's behavior. This demonstrates the power of the systems approach over individual-focused interventions."
+ },
+ "par-058": {
+  "question": "What did researcher Hildy Ross find about parental intervention in sibling conflicts?",
+  "options": [
+   "It reduces fighting by about 50%",
+   "It is most effective when parents mediate calmly",
+   "It actually increases the frequency of fighting",
+   "It only works when parents consistently side with the younger child"
+  ],
+  "correct": 2,
+  "explanation": "Ross found that parental intervention in sibling conflicts actually increases the frequency of fighting because children learn that conflict is an effective way to gain parental attention. Unless there is physical danger, stepping back and expressing confidence in their problem-solving is more effective."
+ },
+ "par-059": {
+  "question": "According to the Cowans' research, what is a stronger predictor of child outcomes than the romantic relationship quality?",
+  "options": [
+   "Family income level",
+   "The quality of the co-parenting relationship",
+   "The number of children in the family",
+   "The parents' own childhood experiences"
+  ],
+  "correct": 1,
+  "explanation": "Philip and Carolyn Cowan's long-running research found that the quality of the co-parenting relationship -- how well parents work together as a parenting team -- is a stronger predictor of child outcomes than the quality of the romantic relationship itself."
+ },
+ "par-060": {
+  "question": "According to Jane Nelsen's Positive Discipline framework, what should family meetings always begin with?",
+  "options": [
+   "A review of the previous week's problems",
+   "Appreciations -- each person thanks or compliments another family member",
+   "Setting ground rules for the discussion",
+   "The parent presenting the agenda for the meeting"
+  ],
+  "correct": 1,
+  "explanation": "Nelsen emphasizes that family meetings should always begin with appreciations -- each person thanking or complimenting another family member. This sets a positive tone, reinforces connection, and makes the meeting feel safe rather than punitive."
+ },
+ "par-061": {
+  "question": "What did Marshall Duke's research at Emory University find about children who know their family stories?",
+  "options": [
+   "They performed better in reading but not math",
+   "They had higher self-esteem and a stronger sense of control over their lives",
+   "They were more likely to pursue careers in the arts",
+   "They showed no significant differences from children who did not know family stories"
+  ],
+  "correct": 1,
+  "explanation": "Duke found that children who know their family stories -- what he calls the \"intergenerational self\" -- show higher self-esteem and a stronger sense of control over their lives. Knowing where you come from helps you navigate where you are going."
+ },
+ "par-062": {
+  "question": "According to James Bray's longitudinal research, how long does full integration in a blended family typically take?",
+  "options": [
+   "6-12 months",
+   "1-2 years",
+   "4-7 years",
+   "10 or more years"
+  ],
+  "correct": 2,
+  "explanation": "Bray's research -- the largest longitudinal study of stepfamilies -- found that full integration typically takes 4-7 years. This is much longer than most families expect, and understanding this timeline reduces frustration and unrealistic expectations."
+ },
+ "par-063": {
+  "question": "According to Siegel and Hartzell in Parenting from the Inside Out, what is the most important parenting work?",
+  "options": [
+   "Learning the latest discipline techniques",
+   "Reading parenting books and attending workshops",
+   "Making sense of your own childhood experiences",
+   "Ensuring children have the best educational opportunities"
+  ],
+  "correct": 2,
+  "explanation": "Siegel and Hartzell argue that the most important parenting work is not learning techniques but making sense of your own childhood. Parents who have reflected on and integrated their childhood experiences -- even difficult ones -- are significantly more likely to raise securely attached children."
+ },
+ "par-064": {
+  "question": "In family systems theory, what happens when one family member changes their behavior pattern?",
+  "options": [
+   "Nothing -- other members continue their patterns independently",
+   "Only the children are affected because they are more adaptable",
+   "The entire system shifts because all members are interconnected",
+   "Change only occurs if all members agree to change simultaneously"
+  ],
+  "correct": 2,
+  "explanation": "Family systems theory holds that because all members are interconnected in an emotional unit, when one person changes their behavior, the entire system shifts in response. This means a parent can create positive change for the whole family by changing their own patterns."
+ },
+ "par-068": {
+  "question": "According to Jean Twenge's research, what is the strongest risk factor for social media-related depression in teens?",
+  "options": [
+   "Heavy use (5+ hours/day) among girls, particularly social comparison",
+   "Using TikTok specifically rather than Instagram",
+   "Posting frequently rather than passively scrolling",
+   "Having more than 500 followers"
+  ],
+  "correct": 0,
+  "explanation": "Twenge's data shows **heavy social media use (5+ hours/day) triples depression risk for girls**, with social comparison and cyberbullying being the strongest mechanisms. The platform matters less than the intensity of use and how it's used (comparing oneself to curated images of others)."
+ },
+ "par-075": {
+  "question": "According to the Gap Year American Study, what is the most consistent benefit of taking a structured gap year before college?",
+  "options": [
+   "Higher college GPAs and greater academic engagement compared to peers who went straight through",
+   "Earning enough money to graduate debt-free",
+   "Getting into better colleges after reapplying",
+   "Deciding not to attend college at all and pursuing entrepreneurship"
+  ],
+  "correct": 0,
+  "explanation": "Karl Haigler and Rae Nelson's research found that students who took structured gap years returned to college with **higher GPAs, greater motivation, and higher graduation rates** compared to peers. The time for maturity, purpose-finding, and real-world experience translated into better academic performance."
+ }
+}

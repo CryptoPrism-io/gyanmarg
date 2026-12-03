@@ -1,0 +1,442 @@
+{
+ "myth-002": {
+  "question": "What was Joseph Campbell primary methodological innovation in studying mythology?",
+  "options": [
+   "Proving that one mythology was more accurate than others",
+   "Demonstrating that myths from different cultures share universal structures and themes",
+   "Translating ancient texts more accurately than previous scholars",
+   "Showing that all myths are scientifically false"
+  ],
+  "correct": 1,
+  "explanation": "Campbell revolutionized mythology studies by comparing myths across cultures and revealing universal patterns, rather than studying each tradition in isolation. This comparative approach showed that beneath cultural differences lie shared human psychological structures."
+ },
+ "myth-004": {
+  "question": "According to Carl Jung, why do the same archetypal characters appear in myths from cultures that never had contact with each other?",
+  "options": [
+   "Ancient cultures secretly communicated and shared stories",
+   "Archetypes are universal patterns stored in the collective unconscious inherited by all humans",
+   "All myths were originally created in one location and spread through migration",
+   "Humans simply prefer certain story types due to cultural conditioning"
+  ],
+  "correct": 1,
+  "explanation": "Jung proposed that archetypes exist in the collective unconscious—a shared psychological foundation inherited by all humans—which explains why the same figures appear independently across cultures without any historical contact or cultural transmission."
+ },
+ "myth-005": {
+  "question": "What is the primary difference between myth and history?",
+  "options": [
+   "Myths are false while history is true",
+   "Myths are older than historical records",
+   "Myths convey symbolic and cosmic truth while history conveys factual truth about past events",
+   "Myths always involve gods while history never does"
+  ],
+  "correct": 2,
+  "explanation": "The key distinction is that myths and history make different kinds of truth claims. Myths use symbolic narrative to convey psychological, spiritual, and cosmic truths, while history aims to accurately record verifiable past events. Both can be \"true\" in their respective domains."
+ },
+ "myth-006": {
+  "question": "What do creation myths from unconnected cultures sharing similar patterns suggest, according to Jung and Campbell?",
+  "options": [
+   "Ancient cultures had more contact than we realize",
+   "There is only one true creation story that all others copied",
+   "Creation myths reflect universal psychological processes and the structure of human consciousness",
+   "All creation myths are equally false and should be rejected"
+  ],
+  "correct": 2,
+  "explanation": "Jung and Campbell argued that the recurring patterns in creation myths across isolated cultures reflect universal psychological processes—specifically the emergence of consciousness from the unconscious—rather than cultural borrowing or historical truth claims."
+ },
+ "myth-008": {
+  "question": "What distinguishes the collective unconscious from the personal unconscious in Jung theory?",
+  "options": [
+   "The collective unconscious is larger and contains more memories",
+   "The collective unconscious is inherited and universal while the personal unconscious is acquired through individual experience",
+   "The collective unconscious is conscious while the personal unconscious is repressed",
+   "The collective unconscious only appears in dreams while the personal unconscious affects waking life"
+  ],
+  "correct": 1,
+  "explanation": "Jung distinguished the collective unconscious as an inherited, universal layer of the psyche shared by all humans containing archetypes, whereas the personal unconscious contains individually acquired repressed memories and forgotten experiences unique to each person."
+ },
+ "myth-009": {
+  "question": "Why does the hero initially refuse the call to adventure in Stage 3?",
+  "options": [
+   "The hero is lazy and prefers comfort",
+   "The call is not important enough to pursue",
+   "The refusal represents the ego natural resistance to transformation and the unknown",
+   "The hero does not understand the message"
+  ],
+  "correct": 2,
+  "explanation": "The Refusal of the Call represents the ego natural fear and resistance to change and transformation. This is a psychologically necessary stage showing that genuine growth requires overcoming fear and leaving the comfort zone, making the eventual acceptance of the journey more meaningful."
+ },
+ "myth-013": {
+  "question": "What is the primary psychological function of the Abyss or Ordeal in the hero journey?",
+  "options": [
+   "To punish the hero for leaving the Ordinary World",
+   "To test whether the hero deserves the treasure",
+   "To create ego death and rebirth, allowing transformation from false self to authentic self",
+   "To provide exciting action for the audience"
+  ],
+  "correct": 2,
+  "explanation": "The Abyss serves the essential psychological function of ego death and rebirth. The limited, conditioned false self must symbolically die so the authentic self can emerge. This is why confronting death (literal or symbolic) is the central turning point—it forces the dissolution of old identity and the possibility of transformation."
+ },
+ "myth-016": {
+  "question": "How does Frodo journey in The Lord of the Rings differ from the traditional hero journey, and what does this variation represent?",
+  "options": [
+   "Frodo never leaves the Ordinary World and therefore is not a real hero",
+   "Frodo ultimately fails to destroy the Ring himself, suggesting salvation comes through grace rather than heroic willpower alone",
+   "Frodo refuses the call completely and Sam becomes the real hero",
+   "Frodo never meets a mentor and must complete the journey alone"
+  ],
+  "correct": 1,
+  "explanation": "Frodo journey is unique because he fails at the crucial moment—claiming the Ring for himself at Mount Doom rather than destroying it. Gollum interference saves the quest, suggesting that salvation comes through Providence and grace, not just human heroism. This reflects Tolkien Catholic theology and offers a profound variation on Campbell monomyth pattern."
+ },
+ "myth-017": {
+  "question": "What distinguished Athena from Ares in Greek mythology?",
+  "options": [
+   "Athena was stronger in battle than Ares",
+   "Athena represented strategic wisdom in warfare while Ares embodied bloodlust",
+   "Athena was a minor goddess while Ares was an Olympian",
+   "Athena refused to fight while Ares loved combat"
+  ],
+  "correct": 1,
+  "explanation": "Athena embodied strategic, disciplined warfare guided by wisdom, contrasting with Ares who represented the chaotic, brutal aspects of combat. This distinction reflected Greek values favoring intelligence over brute force."
+ },
+ "myth-019": {
+  "question": "What triggers Achilles to return to battle in the Iliad?",
+  "options": [
+   "Agamemnon apologizes and returns Briseis",
+   "The Greeks are about to lose the war",
+   "Hector kills his beloved companion Patroclus",
+   "The gods command him to fight"
+  ],
+  "correct": 2,
+  "explanation": "Achilles returns to battle only after Hector kills Patroclus, transforming his rage from wounded pride into grief-fueled vengeance. This shift demonstrates how personal loss affects him more than collective obligation."
+ },
+ "myth-021": {
+  "question": "Why does Oedipus blind himself after discovering the truth?",
+  "options": [
+   "The oracle commanded this punishment",
+   "To punish himself for crimes he committed knowingly",
+   "To symbolize the blindness that prevented him from seeing truth earlier",
+   "Because he could no longer serve as king with sight"
+  ],
+  "correct": 2,
+  "explanation": "Oedipus blinds himself to externalize the metaphorical blindness he suffered while investigating—unable to see that he was hunting himself. The self-blinding represents both punishment and paradoxical enlightenment through darkness."
+ },
+ "myth-024": {
+  "question": "How did James Joyce use Greek mythology in his novel Ulysses?",
+  "options": [
+   "He retold the Odyssey in ancient Greece",
+   "He structured a day in modern Dublin to parallel the Odyssey journey",
+   "He wrote a sequel to Homer epic",
+   "He analyzed the psychological meaning of Greek heroes"
+  ],
+  "correct": 1,
+  "explanation": "Joyce used what T.S. Eliot called the mythic method, structuring his novel about a single day in 1904 Dublin to parallel Odysseus journey home, using myth to give shape and significance to contemporary life."
+ },
+ "myth-025": {
+  "question": "What fundamental difference distinguishes Norse creation from Greek creation myths?",
+  "options": [
+   "Norse creation involved a single all-powerful creator god",
+   "Norse creation emerged from violent conflict and sacrifice rather than divine command",
+   "Norse creation was peaceful and orderly",
+   "Norse creation denied the existence of chaos"
+  ],
+  "correct": 1,
+  "explanation": "Norse creation emerged from violent collision of fire and ice, then the killing of the giant Ymir, whose corpse became the world. This contrasts with Greek myths of divine ordering or Christian creation through speech, establishing violence and sacrifice as fundamental to existence."
+ },
+ "myth-027": {
+  "question": "Why was Thor more popular than Odin among common Norse people?",
+  "options": [
+   "Thor was stronger than Odin",
+   "Thor was the king of the gods",
+   "Thor directly protected farmers, fishermen, and families while Odin favored aristocrats and warriors",
+   "Thor promised life after death while Odin did not"
+  ],
+  "correct": 2,
+  "explanation": "Thor was invoked for favorable weather, protection from natural disasters, and fertility—concerns of farmers and common people. His straightforward, reliable protection contrasted with Odin inscrutable wisdom, making Thor the people god while Odin remained patron of the elite."
+ },
+ "myth-029": {
+  "question": "What was the ultimate purpose of Valhalla in Norse mythology?",
+  "options": [
+   "To reward virtuous people with eternal peace",
+   "To assemble an army of dead warriors for the final battle at Ragnarok",
+   "To punish warriors who died in shameful ways",
+   "To provide rest for weary heroes"
+  ],
+  "correct": 1,
+  "explanation": "Valhalla served Odin instrumental purpose: gathering an army of the greatest warriors who would fight alongside the gods at Ragnarok. The eternal feasting and fighting was preparation for final battle, not reward for its own sake."
+ },
+ "myth-031": {
+  "question": "Why did Snorri Sturluson write the Prose Edda in Christian Iceland?",
+  "options": [
+   "To promote conversion back to paganism",
+   "To preserve mythological knowledge necessary for understanding traditional poetry",
+   "To prove Christianity was superior to Norse paganism",
+   "To record historical events that actually happened"
+  ],
+  "correct": 1,
+  "explanation": "Snorri explicitly created a handbook for poets, preserving the mythological allusions and kennings necessary to understand and compose traditional poetry, which remained valued artistic forms even after conversion to Christianity."
+ },
+ "myth-032": {
+  "question": "How did J.R.R. Tolkien adapt Norse mythology in his Middle-earth works?",
+  "options": [
+   "He retold the myths exactly as they appeared in the Eddas",
+   "He borrowed characters, cosmology, and themes but transformed the tragic ending into Christian-influenced hope",
+   "He rejected Norse mythology entirely in favor of Greek myths",
+   "He created a sequel to the Norse myths set in modern times"
+  ],
+  "correct": 1,
+  "explanation": "Tolkien, a scholar of Old Norse, borrowed extensively from Norse mythology but transformed its tragic, doom-laden worldview through his Christian faith, replacing inevitable Ragnarok with eucatastrophe—the sudden turn toward joy and redemption."
+ },
+ "myth-033": {
+  "question": "Why is Brahma, despite being the creator, the least worshipped deity in the Trimurti?",
+  "options": [
+   "He was cursed by other gods to receive no worship",
+   "Creation is a completed action while preservation and transformation are ongoing processes",
+   "His mythology is less interesting than Vishnu and Shiva",
+   "He refused to help humanity in ancient times"
+  ],
+  "correct": 1,
+  "explanation": "Brahma represents completed creation, while Vishnu (preservation) and Shiva (transformation) embody continuous cosmic processes that devotees engage with daily. This reflects the Hindu insight that maintenance and change require more ongoing attention than initial creation."
+ },
+ "myth-035": {
+  "question": "What makes Ravana, the demon-king antagonist, particularly complex and dangerous in Hindu mythology?",
+  "options": [
+   "He possessed ten physical heads that could not be destroyed",
+   "He was born a god but chose to become a demon",
+   "He was a brahmin scholar who used vast learning for selfish ends",
+   "He could shapeshift into any form to deceive his enemies"
+  ],
+  "correct": 2,
+  "explanation": "Ravana was born a brahmin and mastered the Vedas and philosophical schools (symbolized by his ten heads), but used this knowledge selfishly. This makes him represent the danger of learning without wisdom or ethics - knowledge in service of ego rather than dharma."
+ },
+ "myth-037": {
+  "question": "What theological principle does the myth of Durga emergence to defeat Mahishasura establish?",
+  "options": [
+   "Male gods are superior but occasionally need feminine assistance",
+   "Feminine shakti is the active power required for divine action; consciousness without energy is inert",
+   "Demons can only be defeated by goddesses, not by gods",
+   "The Goddess is kind and nurturing, unlike fierce male deities"
+  ],
+  "correct": 1,
+  "explanation": "The myth establishes that even Brahma, Vishnu, and Shiva were powerless until they manifested Durga by pooling their energies. This encodes the theology that shakti (feminine energy) is the active principle of reality, while male gods represent passive consciousness - energy is required to transform potential into action."
+ },
+ "myth-040": {
+  "question": "What profound insight does Shiva drinking the halahala poison and holding it in his blue throat represent?",
+  "options": [
+   "Gods are powerful enough to consume anything without consequences",
+   "Poison should be eliminated completely from existence",
+   "Confronted toxicity becomes part of identity; it can be contained and transformed into distinguishing feature rather than eliminated",
+   "Only Shiva among all gods was brave enough to protect the universe"
+  ],
+  "correct": 2,
+  "explanation": "Shiva holds the poison in his throat rather than swallowing or rejecting it - the blue throat becomes his distinguishing feature. This encodes the insight that confronted toxicity becomes integrated into identity, that some problems are contained rather than solved, and that what seems purely negative can transform into defining characteristic."
+ },
+ "myth-042": {
+  "question": "What political and theological principle does Horus winning the throne through divine legal judgment (rather than mere strength) establish?",
+  "options": [
+   "Physical power is irrelevant to legitimate rule",
+   "Legitimate kingship passes through rightful succession and law rather than through strongest rival",
+   "The gods always favor younger deities over older ones",
+   "Set was too evil to be allowed any power whatsoever"
+  ],
+  "correct": 1,
+  "explanation": "The divine council awarding the throne to Horus despite Set being stronger establishes that legitimate rule derives from rightful succession (son inheriting from father) and legal judgment rather than from mere might. This mythologizes Egyptian dynastic succession principles and positions law as superior to force."
+ },
+ "myth-045": {
+  "question": "What transformation does Gilgamesh undergo from the epic beginning to its conclusion?",
+  "options": [
+   "From mortal king to immortal god through divine favor",
+   "From civilized ruler to wild hermit rejecting society",
+   "From selfish tyrant seeking personal immortality to mature king finding meaning in cultural achievements that transcend individual mortality",
+   "From friendship with Enkidu to complete solitary isolation"
+  ],
+  "correct": 2,
+  "explanation": "Gilgamesh begins as tyrannical king, desperately seeks personal immortality after Enkidu death, fails to achieve it, but returns to Uruk to build enduring monuments. He evolves from seeking to transcend death personally to accepting mortality while creating works (city walls, temples) that outlast individual lives - finding meaning through cultural contribution."
+ },
+ "myth-047": {
+  "question": "How does Inanna gain release from the underworld, and what does this reveal about transformation?",
+  "options": [
+   "She defeats Ereshkigal in battle and escapes through strength",
+   "She promises to worship Ereshkigal if released from death",
+   "Tiny beings offer empathy to Ereshkigal pain, who then grants the corpse as gift; transformation comes through acknowledging shadow rather than conquering it",
+   "The sun god destroys the underworld and frees all captives"
+  ],
+  "correct": 2,
+  "explanation": "Enki creates beings who simply echo Ereshkigal pain with empathy rather than demanding, conquering, or judging. Grateful for this recognition of her suffering, Ereshkigal offers a gift. This reveals that transformation comes through empathizing with shadow aspects and acknowledging the underworld rather than through heroic conquest or rejection."
+ },
+ "myth-049": {
+  "question": "What did the myth of Nuada losing and regaining his kingship teach about Celtic leadership values?",
+  "options": [
+   "Kings must be wealthy above all else",
+   "Physical perfection was required for legitimate rule",
+   "Magical power determined rightful sovereignty",
+   "Strength in battle was the only qualification"
+  ],
+  "correct": 1,
+  "explanation": "Celtic tradition required physical wholeness in rulers. When Nuada lost his arm, he lost his kingship, demonstrating that kings must embody perfection to represent their people."
+ },
+ "myth-052": {
+  "question": "Why did Anansi stories survive and thrive in the Caribbean and Americas during slavery?",
+  "options": [
+   "They were simple enough for children to remember",
+   "They encoded lessons about overcoming overwhelming power through cunning",
+   "They focused on African geography that enslaved people wanted to remember",
+   "They replaced all other African cultural traditions"
+  ],
+  "correct": 1,
+  "explanation": "Anansi stories taught how intelligence and cunning could defeat superior force, providing both entertainment and coded lessons about navigating oppressive power structures, making them vital for cultural survival."
+ },
+ "myth-054": {
+  "question": "What makes Native American trickster figures like Coyote effective teachers despite their foolish behavior?",
+  "options": [
+   "They demonstrate perfect behavior for people to copy",
+   "They show both wisdom and foolishness, teaching through positive and negative examples",
+   "They always win, inspiring people to be clever",
+   "They have nothing to do with education or values"
+  ],
+  "correct": 1,
+  "explanation": "Tricksters teach through both successes and failures. Their foolish mistakes show what not to do, while their clever successes demonstrate good strategies, making them complex, memorable teachers."
+ },
+ "myth-057": {
+  "question": "According to Jung, why do similar mythological themes appear in unrelated cultures?",
+  "options": [
+   "Ancient cultures had more contact than historians realize",
+   "Humans share a collective unconscious containing inherited archetypal patterns",
+   "All myths ultimately derive from a single ancient source",
+   "The similarities are coincidental and overstated"
+  ],
+  "correct": 1,
+  "explanation": "Jung proposed the collective unconscious as a shared psychological foundation containing archetypes that manifest in similar ways across cultures, explaining cross-cultural mythological similarities."
+ },
+ "myth-059": {
+  "question": "What does Jung mean by shadow integration, and why does it matter?",
+  "options": [
+   "Eliminating all negative traits to become purely good",
+   "Consciously acknowledging and relating to denied aspects of self",
+   "Accepting that some people are naturally evil",
+   "Learning to hide negative qualities more effectively"
+  ],
+  "correct": 1,
+  "explanation": "Shadow integration means bringing denied or repressed parts of self into conscious awareness and relationship, preventing unconscious acting out and enabling fuller, more authentic living."
+ },
+ "myth-061": {
+  "question": "Why does the Great Mother archetype include both creative and destructive aspects?",
+  "options": [
+   "Ancient peoples feared women and projected this into mythology",
+   "Motherhood and nature encompass the full cycle of birth, life, and death",
+   "Different cultures had different mother goddesses",
+   "Patriarchy wanted to make the feminine seem dangerous"
+  ],
+  "correct": 1,
+  "explanation": "The Great Mother includes both creative and destructive aspects because motherhood and nature authentically encompass the entire life cycle, from birth through nourishment to inevitable death and transformation."
+ },
+ "myth-063": {
+  "question": "Why do symbols like water, fire, tree, and serpent appear across unrelated mythologies?",
+  "options": [
+   "Ancient cultures had more contact than we realize",
+   "They reflect universal human experiences and psychological patterns",
+   "Pure coincidence given enough cultures",
+   "They all derive from a single original source culture"
+  ],
+  "correct": 1,
+  "explanation": "These symbols appear universally because they reflect fundamental human experiences, birth from water, need for fire, connection to growing things, and encounter with nature, creating similar symbolic meanings across cultures."
+ },
+ "myth-065": {
+  "question": "According to Campbell, why did Star Wars succeed as modern mythology?",
+  "options": [
+   "It had impressive special effects",
+   "Lucas showed mythological truth in a way modern audiences could participate in",
+   "It was simple enough for children to understand",
+   "It avoided religious themes"
+  ],
+  "correct": 1,
+  "explanation": "Campbell praised Lucas for being able to present mythological truth on screen in a way that enabled modern audience participation, showing that ancient patterns still resonate when properly adapted."
+ },
+ "myth-067": {
+  "question": "How do superhero origin stories parallel traditional mythology?",
+  "options": [
+   "They always involve cosmic accidents",
+   "They mirror shamanic initiation and divine election through transformative events",
+   "They focus on ordinary people doing ordinary things",
+   "They reject the concept of chosen heroes"
+  ],
+  "correct": 1,
+  "explanation": "Superhero origin stories parallel shamanic initiation and divine election in traditional myths through transformative events that grant powers, followed by a moral choice about how to use them."
+ },
+ "myth-069": {
+  "question": "What innovation did Wagner develop to convey mythological meaning through music?",
+  "options": [
+   "The electric guitar",
+   "The leitmotif, musical themes for characters and ideas",
+   "The concept album",
+   "Sampling technology"
+  ],
+  "correct": 1,
+  "explanation": "Wagner developed the leitmotif, recurring musical themes associated with characters, objects, or ideas that evolve throughout the work, conveying mythological meaning through pure sound."
+ },
+ "myth-070": {
+  "question": "According to Roland Barthes, what is the primary danger of brand mythology?",
+  "options": [
+   "It makes products too expensive",
+   "It makes historical and cultural constructions appear as eternal truths",
+   "It confuses consumers about product features",
+   "It reduces product quality"
+  ],
+  "correct": 1,
+  "explanation": "Barthes warned that myths make historical and cultural constructions appear as natural and eternal truths, naturalizing ideologies and making commercial agendas seem inevitable."
+ },
+ "myth-071": {
+  "question": "What distinguishes potentially harmful political myths from those that inspire genuine human flourishing?",
+  "options": [
+   "The age of the myth",
+   "Whether the myth extends moral consideration to all humans or only chosen people",
+   "The complexity of the narrative",
+   "Whether the myth involves supernatural elements"
+  ],
+  "correct": 1,
+  "explanation": "A key criterion for evaluating political myths is whether they extend moral consideration to all humans or only the chosen people, and whether they allow for self-criticism and acknowledge past injustices."
+ },
+ "myth-074": {
+  "question": "According to Jung and Michael Meade, what is required for successful transition between life stages?",
+  "options": [
+   "Accumulating more achievements",
+   "Death and rebirth through conscious initiation",
+   "Returning to previous stages",
+   "Avoiding change as long as possible"
+  ],
+  "correct": 1,
+  "explanation": "Transitions between life stages require death and rebirth through conscious initiation, where the old identity must die for the new to emerge, which modern culture often fails to provide."
+ },
+ "myth-076": {
+  "question": "What is the key insight of narrative therapy regarding personal stories?",
+  "options": [
+   "There is one true story that must be discovered",
+   "Narratives are constructed, not discovered, giving us freedom to reshape them",
+   "Professional therapists must write the correct narrative",
+   "Narrative does not affect psychological wellbeing"
+  ],
+  "correct": 1,
+  "explanation": "Narrative therapy recognizes that narratives are constructed interpretations, not discovered truths, giving us freedom to co-author alternative narratives that restore agency and possibility."
+ },
+ "myth-078": {
+  "question": "What is the primary function of death mythology according to this lesson?",
+  "options": [
+   "To provide scientifically accurate descriptions of what happens after death",
+   "To serve the living by reducing anxiety and providing meaning frameworks",
+   "To frighten people into religious belief",
+   "To explain biological processes of dying"
+  ],
+  "correct": 1,
+  "explanation": "Death myths primarily serve the living by reducing anxiety about the unknown, motivating ethical behavior, maintaining connections with the deceased, and providing meaning frameworks that dignify mortality and guide life."
+ },
+ "myth-080": {
+  "question": "What is the primary purpose of creating a mythic manifesto?",
+  "options": [
+   "To impress others with your wisdom",
+   "To create a fixed identity that never changes",
+   "To consciously articulate and commit to your personal mythology as a living guide",
+   "To copy mythological patterns from ancient traditions"
+  ],
+  "correct": 2,
+  "explanation": "A mythic manifesto consciously articulates your personal mythology as a living document that guides decisions and creates meaning, evolving as you grow while transforming vague aspirations into conscious commitment."
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "jyot-001": {
+  "question": "What does the word \"Jyotish\" literally mean in Sanskrit?",
+  "options": [
+   "The science of stars",
+   "The science of light",
+   "The science of fate",
+   "The science of time"
+  ],
+  "correct": 1,
+  "explanation": "Jyotish comes from the Sanskrit root \"jyoti\" meaning light or illumination. It is literally \"the science of light,\" reflecting its origins in astronomical observation rather than fortune-telling."
+ },
+ "jyot-002": {
+  "question": "What causes the difference between the Tropical (Western) and Sidereal (Jyotish) zodiacs?",
+  "options": [
+   "Different planets being observed",
+   "Earth's axial precession over thousands of years",
+   "Cultural preferences for different star groups",
+   "Errors in ancient calculations"
+  ],
+  "correct": 1,
+  "explanation": "Earth's axial precession -- a slow wobble of Earth's axis over a ~26,000-year cycle -- causes the spring equinox point to drift backward through the zodiac. Over 2,000+ years, this has created a ~24-degree gap between the tropical (equinox-based) and sidereal (star-based) zodiacs."
+ },
+ "jyot-003": {
+  "question": "What three pieces of information are needed to create a Jyotish birth chart (Kundali)?",
+  "options": [
+   "Name, age, and gender",
+   "Date of birth, time of birth, and place of birth",
+   "Sun sign, Moon sign, and Ascendant",
+   "Father's name, mother's name, and birth order"
+  ],
+  "correct": 1,
+  "explanation": "A Kundali requires the date of birth (for planetary positions), time of birth (for the Ascendant and house placements), and place of birth (for geographic adjustment). These three data points create the complete chart."
+ },
+ "jyot-004": {
+  "question": "What is the cognitive risk of pattern recognition that ancient Jyotish scholars guarded against?",
+  "options": [
+   "Forgetting the patterns after finding them",
+   "Seeing patterns where none exist (apophenia)",
+   "Finding too many patterns to be useful",
+   "Patterns only working in certain cultures"
+  ],
+  "correct": 1,
+  "explanation": "Apophenia -- seeing meaningful patterns in random data -- is a well-known cognitive bias. Ancient Jyotish scholars addressed this by requiring multiple confirming indicators before drawing conclusions, rather than relying on any single factor."
+ },
+ "jyot-005": {
+  "question": "What did the 2017 Nobel Prize in Physiology or Medicine recognize?",
+  "options": [
+   "The discovery of DNA structure",
+   "The molecular mechanisms controlling circadian rhythms",
+   "The link between stress and heart disease",
+   "The role of gut bacteria in health"
+  ],
+  "correct": 1,
+  "explanation": "Jeffrey Hall, Michael Rosbash, and Michael Young won the 2017 Nobel Prize for discovering the molecular mechanisms that control circadian rhythms, scientifically validating what Jyotish practitioners had observed for millennia -- that biological functions follow precise time-based cycles."
+ },
+ "jyot-006": {
+  "question": "What does \"Panchanga\" literally mean?",
+  "options": [
+   "Five planets",
+   "Five elements",
+   "Five limbs",
+   "Five seasons"
+  ],
+  "correct": 2,
+  "explanation": "Panchanga literally means \"five limbs\" (pancha = five, anga = limb). It refers to the five components tracked in the traditional daily calendar: Tithi, Vara, Nakshatra, Yoga, and Karana."
+ },
+ "jyot-007": {
+  "question": "According to the Guna framework, what happens when someone has excessive Rajas without sufficient Sattva?",
+  "options": [
+   "They become too relaxed and passive",
+   "They achieve peak performance",
+   "They experience burnout from unbalanced drive",
+   "They develop strong intuition"
+  ],
+  "correct": 2,
+  "explanation": "Excessive Rajas (drive, activity, ambition) without the balancing clarity of Sattva leads to burnout, anxiety, and scattered energy. The framework emphasizes that all three Gunas are necessary in proper balance."
+ },
+ "jyot-008": {
+  "question": "What is the primary purpose of keeping a Jyotish correlation journal?",
+  "options": [
+   "To prove that Jyotish is scientifically valid",
+   "To build a personal data set for evaluating which concepts work for you",
+   "To track your horoscope predictions",
+   "To share your findings on social media"
+  ],
+  "correct": 1,
+  "explanation": "The correlation journal serves as your personal evidence base. By tracking predictions against actual experience and scoring the correlation, you build your own data set for evaluating which Jyotish concepts genuinely apply to your life -- rather than relying on blind belief or blanket skepticism."
+ },
+ "jyot-009": {
+  "question": "What does the Sanskrit word \"Graha\" literally mean?",
+  "options": [
+   "Planet",
+   "Star",
+   "To grasp or seize",
+   "To orbit"
+  ],
+  "correct": 2,
+  "explanation": "\"Graha\" comes from the Sanskrit root \"grah\" meaning \"to grasp\" or \"to seize.\" It refers to any influence that seizes or grasps one's attention and energy -- a much broader concept than the English word \"planet.\""
+ },
+ "jyot-010": {
+  "question": "In Jyotish, what does the Moon (Chandra) primarily represent?",
+  "options": [
+   "Physical strength and courage",
+   "Mind, emotions, and comfort needs",
+   "Communication and intellectual ability",
+   "Career ambition and status"
+  ],
+  "correct": 1,
+  "explanation": "Chandra (Moon) represents the Manas -- the mind, emotions, instincts, and comfort needs. It governs how you process feelings, what makes you feel safe, and your intuitive responses. It is the fastest-changing influence in the chart, mirroring how emotions shift rapidly."
+ },
+ "jyot-011": {
+  "question": "What happens when someone has strong Mars energy but weak Mercury energy?",
+  "options": [
+   "They become excellent communicators",
+   "They achieve perfect work-life balance",
+   "They take action effectively but communicate poorly",
+   "They become creative artists"
+  ],
+  "correct": 2,
+  "explanation": "Strong Mars with weak Mercury creates someone who can execute and take action (the Mars strength) but struggles to explain their reasoning, adapt their communication, or strategize effectively (the Mercury weakness). This is the \"boss who acts but cannot explain why\" pattern."
+ },
+ "jyot-012": {
+  "question": "What is the key difference between Jupiter wealth and Venus wealth?",
+  "options": [
+   "Jupiter wealth is spiritual, Venus wealth is material",
+   "Jupiter focuses on expansion and more, Venus focuses on refinement and better",
+   "Jupiter is for men, Venus is for women",
+   "Jupiter wealth is earned, Venus wealth is inherited"
+  ],
+  "correct": 1,
+  "explanation": "Jupiter wealth is about expansion -- more knowledge, more influence, more revenue. Venus wealth is about refinement -- better quality, better relationships, better design. The most effective approach combines both: growing while maintaining quality."
+ },
+ "jyot-013": {
+  "question": "What is the most accurate reframe of Sade Sati (Saturn's 7.5-year transit)?",
+  "options": [
+   "A period of guaranteed bad luck",
+   "An intensive growth period that stress-tests your foundations",
+   "A time when you should avoid all major decisions",
+   "A punishment for past-life actions"
+  ],
+  "correct": 1,
+  "explanation": "Sade Sati is best understood as an intensive growth period during which Saturn stress-tests every area of your life. What is built well becomes stronger; what is built on weak foundations is dismantled. Many successful people credit their Sade Sati periods as transformative growth experiences."
+ },
+ "jyot-014": {
+  "question": "What are Rahu and Ketu astronomically?",
+  "options": [
+   "Physical planets beyond Neptune",
+   "Asteroids between Mars and Jupiter",
+   "Mathematical points where the Moon's orbit crosses the ecliptic",
+   "Distant stars visible only with telescopes"
+  ],
+  "correct": 2,
+  "explanation": "Rahu and Ketu are the North and South Nodes of the Moon -- mathematical points where the Moon's orbital plane intersects the ecliptic (the Sun's apparent path). These are the points where solar and lunar eclipses occur, which is why they are called \"shadow planets.\""
+ },
+ "jyot-015": {
+  "question": "According to the compensation principle, what should you do about a weak planetary area?",
+  "options": [
+   "Ignore it completely and hope it improves",
+   "Spend all your energy fixing it",
+   "Either strengthen it through practice or partner with someone strong in that area",
+   "Accept it as permanent and unchangeable"
+  ],
+  "correct": 2,
+  "explanation": "The compensation principle teaches that you do not need to be strong in every domain. You can either strengthen a weak area through deliberate practice, or partner with someone who naturally excels there. The key is awareness -- knowing where you are strong and where you need support."
+ },
+ "jyot-016": {
+  "question": "What is the underlying principle behind all Jyotish planetary remedies?",
+  "options": [
+   "Appeasing angry planetary deities",
+   "Deliberately engaging with the energy you lack through consistent practice",
+   "Canceling out negative planetary effects with gemstone frequencies",
+   "Avoiding activities associated with weak planets"
+  ],
+  "correct": 1,
+  "explanation": "The core principle behind all planetary remedies is deliberately engaging with the energy you are weak in -- through consistent, intentional practice. Whether the medium is traditional (mantras, gemstones) or modern (exercise, journaling, teaching), the mechanism is the same: targeted behavioral engagement."
+ },
+ "jyot-017": {
+  "question": "How many unique sign types does the Rashi system create, and how?",
+  "options": [
+   "7 types based on planetary rulers",
+   "12 types from 4 elements x 3 modalities",
+   "27 types from Nakshatras",
+   "9 types from Navagraha"
+  ],
+  "correct": 1,
+  "explanation": "The Rashi system creates 12 unique types from the combination of 4 elements (Fire, Earth, Air, Water) and 3 modalities (Cardinal, Fixed, Mutable). This ensures each sign has a unique behavioral signature -- there is no other Fire + Cardinal sign besides Aries, for example."
+ },
+ "jyot-018": {
+  "question": "What is the core progression of the three Fire signs?",
+  "options": [
+   "Think, plan, execute",
+   "Initiate (Aries), sustain and express (Leo), expand and find meaning (Sagittarius)",
+   "Research, develop, launch",
+   "Compete, win, celebrate"
+  ],
+  "correct": 1,
+  "explanation": "The Fire signs follow a natural progression: Aries sparks the initiative (starting energy), Leo sustains it through creative leadership and self-expression (fixed fire), and Sagittarius expands it by finding meaning and connecting it to the bigger picture (mutable fire)."
+ },
+ "jyot-019": {
+  "question": "Which Earth sign represents the optimization and continuous improvement principle?",
+  "options": [
+   "Taurus -- the Stabilizer",
+   "Virgo -- the Optimizer",
+   "Capricorn -- the Strategist",
+   "All Earth signs equally"
+  ],
+  "correct": 1,
+  "explanation": "Virgo represents the optimization principle -- the drive to analyze, refine, and improve systems and processes. Its mutable modality makes it adaptable and detail-oriented, similar to the Kaizen philosophy of continuous incremental improvement."
+ },
+ "jyot-020": {
+  "question": "What is the key progression across the three Air signs?",
+  "options": [
+   "Feel, process, release",
+   "Gather information (Gemini), create harmony (Libra), design systems (Aquarius)",
+   "Start, sustain, finish",
+   "Compete, negotiate, win"
+  ],
+  "correct": 1,
+  "explanation": "The Air signs progress from information gathering and communication (Gemini) to creating harmony and balance between perspectives (Libra) to designing innovative systems for collective benefit (Aquarius). Each builds on the previous, moving from individual communication to social harmony to systemic design."
+ },
+ "jyot-021": {
+  "question": "Which Water sign is associated with psychological safety and creating a nurturing environment?",
+  "options": [
+   "Scorpio -- the Transformer",
+   "Pisces -- the Mystic",
+   "Cancer -- the Nurturer",
+   "All Water signs equally"
+  ],
+  "correct": 2,
+  "explanation": "Cancer is the Nurturer -- the sign most associated with creating safe emotional containers, building belonging, and fostering psychological safety. Google's Project Aristotle finding that psychological safety is the #1 factor in high-performing teams is essentially a validation of Cancer energy in action."
+ },
+ "jyot-022": {
+  "question": "What does it mean when a planet is \"exalted\" in Jyotish?",
+  "options": [
+   "It is in the sign it rules",
+   "It is performing at its absolute peak in an ideal environment",
+   "It is weak and struggling",
+   "It is neutral and unremarkable"
+  ],
+  "correct": 1,
+  "explanation": "An exalted planet is in the sign where it performs at its absolute peak -- like an athlete on their best day at the Olympics. This is even stronger than being in its own sign (rulership), representing the ideal environment for that particular energy to express itself."
+ },
+ "jyot-023": {
+  "question": "What are the typical symptoms of an Air element deficit?",
+  "options": [
+   "Burnout and impulsiveness",
+   "Isolation, narrow-mindedness, and poor communication",
+   "Emotional numbness and shallow relationships",
+   "Financial instability and inconsistent habits"
+  ],
+  "correct": 1,
+  "explanation": "An Air deficit manifests as isolation, narrow-mindedness, poor communication, and being stuck in routine. Air is the element of connection, ideas, and social engagement. When it is deficient, you become intellectually and socially stagnant."
+ },
+ "jyot-024": {
+  "question": "If someone has no Fixed signs in their three key placements (Sun, Moon, Ascendant), what practical challenge might they face?",
+  "options": [
+   "Difficulty starting new projects",
+   "Difficulty following through and sustaining effort",
+   "Difficulty adapting to change",
+   "Difficulty communicating clearly"
+  ],
+  "correct": 1,
+  "explanation": "Fixed signs (Taurus, Leo, Scorpio, Aquarius) represent sustained effort, persistence, and follow-through. Someone with no Fixed placements may find it naturally harder to stick with things long-term and may need external accountability systems to compensate."
+ },
+ "jyot-061": {
+  "question": "What are the two most favorable directions for a home office or workspace according to Vastu principles?",
+  "options": [
+   "North and East (wealth generation, new beginnings, morning light)",
+   "South and West (stability, completion, afternoon focus)",
+   "Northeast and Southwest (purity and grounding)",
+   "Southeast and Northwest (fire and air elements)"
+  ],
+  "correct": 0,
+  "explanation": "North and East are optimal for workspaces. North governs analytical thinking and wealth generation while providing good indirect light. East captures morning light that enhances alertness and creativity. Both orientations support circadian rhythms and productivity."
+ },
+ "jyot-069": {
+  "question": "What distinguishes mandalas from yantras as contemplative geometric tools?",
+  "options": [
+   "Mandalas are exclusively Buddhist while yantras are Hindu",
+   "Mandalas emphasize circular symmetry with creative flexibility; yantras use precise geometric forms with specific symbolic meanings",
+   "Mandalas are three-dimensional sculptures; yantras are two-dimensional diagrams",
+   "Mandalas must be created by the practitioner; yantras are always pre-made"
+  ],
+  "correct": 1,
+  "explanation": "Mandalas offer creative flexibility within the framework of circular symmetry, while yantras tend toward precise geometric forms with specific symbolic meanings. Both serve contemplative purposes but through different approaches to pattern and structure."
+ },
+ "jyot-077": {
+  "question": "How can Jyotish birth chart analysis complement modern personality frameworks like Big Five or Myers-Briggs?",
+  "options": [
+   "Jyotish replaces these modern frameworks with more accurate cosmic personality measurement",
+   "Jyotish provides archetypal, developmental, and temporal dimensions while modern frameworks offer empirical validation and research-backed interventions",
+   "They cannot be combined because astrology and psychology use incompatible models",
+   "Modern frameworks should only be used when Jyotish readings are unavailable"
+  ],
+  "correct": 1,
+  "explanation": "Jyotish and modern personality psychology can complement each other. Jyotish offers archetypal thinking, developmental stages, and temporal dimensions. Modern psychology provides empirical measurement, statistical validation, and research-backed interventions. Together they create richer self-understanding than either alone."
+ }
+}

@@ -1,0 +1,662 @@
+{
+ "da-001": {
+  "question": "According to Helen Fisher's research, which three brain systems drive romantic behavior?",
+  "options": [
+   "Lust, attraction, and attachment",
+   "Desire, passion, and commitment",
+   "Chemistry, compatibility, and communication",
+   "Dopamine, serotonin, and oxytocin"
+  ],
+  "correct": 0,
+  "explanation": "Helen Fisher identified lust (driven by sex hormones), attraction (driven by dopamine/norepinephrine), and attachment (driven by oxytocin/vasopressin) as the three distinct brain systems underlying romantic love."
+ },
+ "da-002": {
+  "question": "According to Robert Trivers' parental investment theory, what determines which sex is more selective in mate choice?",
+  "options": [
+   "Cultural norms and social expectations",
+   "The amount of biological investment each sex makes in offspring",
+   "Hormone levels and brain chemistry differences",
+   "Physical size and strength differences between sexes"
+  ],
+  "correct": 1,
+  "explanation": "Trivers' parental investment theory states that the sex investing more in offspring (typically females in mammals due to pregnancy and nursing) will be more selective in choosing mates, while the less-investing sex competes more for mating access."
+ },
+ "da-003": {
+  "question": "According to Mark Manson in 'Models', what is the single most attractive quality a person can have?",
+  "options": [
+   "Physical fitness and grooming",
+   "Wealth and social status",
+   "Non-neediness -- not compromising identity for approval",
+   "Humor and storytelling ability"
+  ],
+  "correct": 2,
+  "explanation": "Mark Manson identifies non-neediness as the core of attractiveness -- the ability to maintain your identity and express yourself authentically without depending on others' approval for your sense of self-worth."
+ },
+ "da-004": {
+  "question": "According to the book 'Attached' by Amir Levine, which relationship pairing is described as the most common and most toxic?",
+  "options": [
+   "Two avoidant partners together",
+   "An anxious partner with an avoidant partner",
+   "Two anxious partners together",
+   "A secure partner with a fearful-avoidant partner"
+  ],
+  "correct": 1,
+  "explanation": "The anxious-avoidant pairing is the most common toxic dynamic because each partner triggers the other's core fears -- the anxious partner fears abandonment while the avoidant fears engulfment, creating a painful pursue-withdraw cycle."
+ },
+ "da-006": {
+  "question": "According to Eastwick and Finkel's research, how well do people's stated partner preferences predict who they actually feel attracted to in person?",
+  "options": [
+   "Very accurately -- people know what they want",
+   "Moderately well -- preferences give a rough guide",
+   "Poorly -- stated preferences predict almost nothing about real attraction",
+   "Only physical preferences are predictive"
+  ],
+  "correct": 2,
+  "explanation": "Eastwick and Finkel's research found that people's stated preferences (like wanting someone tall, funny, or ambitious) predict almost nothing about who they actually feel attracted to when meeting people in person. Real attraction is far more idiosyncratic and context-dependent than our conscious preferences suggest."
+ },
+ "da-008": {
+  "question": "Which of the following best represents a healthy, research-backed approach to improving your dating life?",
+  "options": [
+   "Memorize pickup lines and techniques to use on attractive people",
+   "Focus on maximizing your physical appearance above all else",
+   "Develop genuine self-awareness, emotional intelligence, and authentic confidence",
+   "Study what the opposite sex wants and become that person"
+  ],
+  "correct": 2,
+  "explanation": "Research consistently shows that genuine self-development -- building real confidence, emotional intelligence, and authenticity -- is far more effective than surface-level techniques or trying to become what you think others want. Attractive people are attractive because of who they genuinely are, not because of tactics."
+ },
+ "da-009": {
+  "question": "According to the research, what is the key difference between genuine confidence and arrogance?",
+  "options": [
+   "Confident people are louder and more dominant",
+   "Genuine confidence is rooted in self-acceptance while arrogance is rooted in insecurity",
+   "Confidence requires high social status while arrogance does not",
+   "There is no meaningful difference -- both are equally attractive"
+  ],
+  "correct": 1,
+  "explanation": "Genuine confidence comes from self-acceptance and comfort with one's emotions and flaws, while arrogance is actually a defense mechanism rooted in insecurity -- a need to appear superior to compensate for internal self-doubt."
+ },
+ "da-010": {
+  "question": "According to the Identity Investment Model, why does investing 80% of your identity in romantic relationships create problems?",
+  "options": [
+   "It makes you too busy for other activities",
+   "It creates emotional fragility because most of your self-worth is threatened when the relationship struggles",
+   "It makes your partner feel overwhelmed by attention",
+   "It prevents you from earning enough money"
+  ],
+  "correct": 1,
+  "explanation": "When most of your identity is invested in romantic relationships, any relationship difficulty threatens the majority of your sense of self-worth, leading to neediness, desperation, and insecurity -- all of which undermine attraction and relationship health."
+ },
+ "da-011": {
+  "question": "What did Naomi Eisenberger's UCLA neuroscience research reveal about social rejection?",
+  "options": [
+   "Rejection only affects people with low self-esteem",
+   "Social rejection activates the same brain regions as physical pain",
+   "Men experience rejection more intensely than women",
+   "Rejection becomes more painful with repeated exposure"
+  ],
+  "correct": 1,
+  "explanation": "Eisenberger's research showed that social rejection activates the dorsal anterior cingulate cortex and anterior insula -- the same brain regions involved in processing physical pain. This explains why rejection hurts so viscerally and why it is a universal human experience, not a sign of weakness."
+ },
+ "da-012": {
+  "question": "According to the University of Mannheim 'Beautiful Messiness' study, how do people perceive vulnerability?",
+  "options": [
+   "People see both their own and others' vulnerability as weakness",
+   "People see their own vulnerability as weakness but others' vulnerability as attractive and courageous",
+   "People see vulnerability as attractive only in romantic contexts",
+   "People prefer partners who never show vulnerability"
+  ],
+  "correct": 1,
+  "explanation": "The research found an asymmetry: people consistently rated others' vulnerability as attractive and courageous while viewing their own vulnerability as weakness. This means everyone is hiding behind the same wall, and the person brave enough to go first creates powerful connection."
+ },
+ "da-014": {
+  "question": "According to Rod Martin's research, which two humor styles are most attractive?",
+  "options": [
+   "Aggressive and self-defeating",
+   "Affiliative and self-enhancing",
+   "Sarcastic and dry",
+   "Self-defeating and affiliative"
+  ],
+  "correct": 1,
+  "explanation": "Martin's research identified affiliative humor (warm, inclusive) and self-enhancing humor (finding lightness in adversity) as the most attractive styles. Aggressive humor (put-downs) and self-defeating humor (making yourself the butt of jokes) were rated as less attractive and associated with lower relationship satisfaction."
+ },
+ "da-016": {
+  "question": "According to research on behavior change, what increases follow-through on personal development goals by approximately 65%?",
+  "options": [
+   "Reading more self-help books",
+   "Setting very ambitious goals",
+   "Public commitment and accountability partners",
+   "Rewarding yourself after each milestone"
+  ],
+  "correct": 2,
+  "explanation": "Research from the American Society of Training and Development (ASTD) found that having an accountability partner and making public commitments increases the likelihood of following through on goals by approximately 65%, compared to simply deciding privately to change."
+ },
+ "da-017": {
+  "question": "According to Princeton researcher Alexander Todorov, how quickly do people form judgments about trustworthiness and likability?",
+  "options": [
+   "About 5 minutes of conversation",
+   "Within the first 30 seconds",
+   "Within 100 milliseconds of seeing a face",
+   "After at least one full conversation"
+  ],
+  "correct": 2,
+  "explanation": "Todorov's research demonstrated that people form judgments about trustworthiness, competence, and likability within just 100 milliseconds -- a tenth of a second -- of seeing someone's face. These snap judgments, while not always accurate, create powerful first impression effects."
+ },
+ "da-018": {
+  "question": "According to Chartrand and Bargh's 'chameleon effect' research, what happens when you subtly mirror someone's body language?",
+  "options": [
+   "They become suspicious and uncomfortable",
+   "They like you more and rate the interaction as smoother, even without conscious awareness",
+   "It only works if you mirror their exact words",
+   "The effect is limited to people of the same gender"
+  ],
+  "correct": 1,
+  "explanation": "The chameleon effect research showed that people who were subtly mirrored liked the mimicker significantly more and rated the conversation as smoother and more enjoyable -- all without any conscious awareness that mirroring was occurring. This is a natural bonding mechanism."
+ },
+ "da-019": {
+  "question": "According to Eastwick and Finkel's research, what effect does directly expressing interest have on perceived attractiveness?",
+  "options": [
+   "It decreases attractiveness because it seems desperate",
+   "It has no effect on perceived attractiveness",
+   "It significantly increases perceived attractiveness",
+   "It only works for people who are already considered attractive"
+  ],
+  "correct": 2,
+  "explanation": "Research by Eastwick and Finkel found that direct expressions of interest significantly increased perceived attractiveness. People who clearly communicated their interest were rated as more attractive than those who played coy, likely because directness signals confidence and honesty."
+ },
+ "da-020": {
+  "question": "According to Daniel Kahneman's peak-end rule, how do people primarily judge social experiences?",
+  "options": [
+   "By the average quality of the entire interaction",
+   "By the first impression and opening moments",
+   "By the peak moment and the ending of the interaction",
+   "By how long the interaction lasted"
+  ],
+  "correct": 2,
+  "explanation": "Kahneman's peak-end rule shows that people judge experiences primarily by the most intense moment (peak) and the final moment (end), rather than by the average of the whole experience. In dating, this means creating one memorable high point and ending on a positive note matters more than making every moment perfect."
+ },
+ "da-022": {
+  "question": "According to Jeffrey Hall's research at the University of Kansas, which combination of flirting styles is most effective for building romantic connections?",
+  "options": [
+   "Physical and traditional",
+   "Polite and sincere",
+   "Playful and sincere",
+   "Physical and playful"
+  ],
+  "correct": 2,
+  "explanation": "Hall's research found that combining the playful style (humor, teasing, lighthearted banter) with the sincere style (genuine interest, deep questions, emotional connection) was most effective for building romantic connections because it creates both chemistry and genuine rapport."
+ },
+ "da-024": {
+  "question": "According to the graduated exposure approach used in this challenge, what is the most effective way to reduce approach anxiety?",
+  "options": [
+   "Reading more books about social skills",
+   "Waiting until you feel confident before approaching",
+   "Systematic, repeated exposure to increasingly challenging social situations",
+   "Focusing only on online dating to avoid in-person anxiety"
+  ],
+  "correct": 2,
+  "explanation": "Just as cognitive behavioral therapy uses graduated exposure to treat phobias, approach anxiety is best reduced through systematic, repeated exposure to social situations of increasing difficulty. Theory is helpful but insufficient -- the anxiety response only changes through direct experience."
+ },
+ "da-025": {
+  "question": "In Arthur Aron's famous '36 Questions' study, what was the key mechanism that created feelings of closeness between strangers?",
+  "options": [
+   "The specific content of each question",
+   "A pattern of escalating vulnerability between partners",
+   "Physical proximity during the conversation",
+   "The total time spent talking together"
+  ],
+  "correct": 1,
+  "explanation": "The power of Aron's 36 questions lay not in the specific content but in the pattern of escalating vulnerability -- starting with mild self-disclosure and gradually progressing to deeply personal sharing. This mutual vulnerability created rapid emotional intimacy."
+ },
+ "da-026": {
+  "question": "According to Harvard research by Tamir and Mitchell, what happens in the brain when people talk about themselves?",
+  "options": [
+   "The stress response is activated",
+   "The reward centers activate -- the same areas triggered by food and money",
+   "The analytical brain regions become more active",
+   "Memory formation is temporarily suppressed"
+  ],
+  "correct": 1,
+  "explanation": "Tamir and Mitchell's research showed that self-disclosure activates the brain's mesolimbic dopamine system -- the same reward centers activated by food, money, and sex. This means when you listen and encourage someone to share about themselves, you are literally giving them a neurological reward."
+ },
+ "da-027": {
+  "question": "According to neuroscientist Uri Hasson's research at Princeton, what happens in a listener's brain during a compelling story?",
+  "options": [
+   "The listener's brain shuts down to process information",
+   "The listener's brain activity begins to mirror the storyteller's brain activity",
+   "Only the language centers activate",
+   "The listener's critical thinking increases to evaluate the story"
+  ],
+  "correct": 1,
+  "explanation": "Hasson discovered neural coupling -- when someone tells a compelling story, the listener's brain patterns begin to mirror the storyteller's patterns. This synchronization creates a shared emotional experience and is one reason why stories are so powerful for building connection."
+ },
+ "da-028": {
+  "question": "According to John Gottman's research, what factor was the single strongest predictor of whether couples stayed together after 10 years?",
+  "options": [
+   "Physical attraction and sexual compatibility",
+   "Shared hobbies and interests",
+   "Emotional intelligence in both partners",
+   "Financial stability and similar backgrounds"
+  ],
+  "correct": 2,
+  "explanation": "Gottman's decades of research tracking thousands of couples found that emotional intelligence was the strongest predictor of long-term relationship success. Couples where both partners scored high in EQ had an 87% chance of still being together after 10 years."
+ },
+ "da-030": {
+  "question": "What did Dutton and Aron's famous 'bridge study' demonstrate about attraction?",
+  "options": [
+   "People are most attracted to partners they meet in beautiful locations",
+   "Fear makes people less attracted to potential partners",
+   "Physiological arousal from any source can be misattributed as romantic attraction",
+   "Attraction is purely based on physical appearance"
+  ],
+  "correct": 2,
+  "explanation": "The bridge study showed that men who experienced physiological arousal from crossing a scary suspension bridge misattributed that arousal as attraction to a woman they met immediately afterward. This demonstrates that arousal from any source -- excitement, adventure, even nervousness -- can amplify feelings of attraction."
+ },
+ "da-032": {
+  "question": "According to the Depth Ladder framework, at which level does genuine emotional connection begin to form?",
+  "options": [
+   "Level 1 -- Facts and basic information",
+   "Level 2 -- Opinions and preferences",
+   "Level 3 -- Feelings and emotional experiences",
+   "Level 5 -- Deep vulnerability and trauma sharing"
+  ],
+  "correct": 2,
+  "explanation": "While Levels 1-2 (facts and opinions) are necessary to establish rapport, genuine emotional connection begins at Level 3 when people start sharing feelings. This is where the conversation shifts from informational to relational, and where trust and intimacy begin to form."
+ },
+ "da-033": {
+  "question": "In the anxious-avoidant relationship cycle, what do both partners often mistake for 'true love' or 'intense chemistry'?",
+  "options": [
+   "Genuine compatibility and shared values",
+   "Physical attraction and sexual chemistry",
+   "The relief and intensity of the reconnection after a pursue-withdraw cycle",
+   "Intellectual stimulation and deep conversation"
+  ],
+  "correct": 2,
+  "explanation": "In the anxious-avoidant cycle, the intense relief of reconnection after a period of distance and pursuit is often misinterpreted as passion or chemistry. The emotional roller coaster creates adrenaline and dopamine spikes that feel like love but are actually attachment anxiety in action."
+ },
+ "da-034": {
+  "question": "According to research on love languages, what is the most important factor for relationship satisfaction?",
+  "options": [
+   "Both partners having the same primary love language",
+   "Expressing love in the way your partner receives it, even if it is not your natural style",
+   "Physical touch being the dominant love language for both",
+   "Spending equal amounts of time on each love language"
+  ],
+  "correct": 1,
+  "explanation": "Research shows that relationship satisfaction is highest when partners express love in the way the other person receives it best -- even if it requires learning a new 'language.' Having the same love language makes this easier but is not required; willingness to adapt is what matters."
+ },
+ "da-035": {
+  "question": "According to Harville Hendrix's Imago Theory, who are we unconsciously drawn to as romantic partners?",
+  "options": [
+   "People who are the exact opposite of our parents",
+   "People who resemble our primary caregivers, including their negative traits",
+   "People who share our exact personality type",
+   "People who are significantly more attractive than our parents"
+  ],
+  "correct": 1,
+  "explanation": "Hendrix's Imago Theory proposes that we are unconsciously attracted to partners who resemble our primary caregivers -- including their negative traits -- because our psyche is trying to recreate childhood dynamics in order to heal unresolved wounds. This explains why people often repeat unhealthy relationship patterns."
+ },
+ "da-036": {
+  "question": "According to Esther Perel's research, what fundamental tension exists in romantic relationships?",
+  "options": [
+   "The tension between wanting wealth and wanting love",
+   "The tension between safety/predictability (friendship) and novelty/mystery (passion)",
+   "The tension between family expectations and personal desire",
+   "The tension between physical attraction and intellectual compatibility"
+  ],
+  "correct": 1,
+  "explanation": "Perel identifies the core paradox that we want our partners to be both our safe haven (requiring predictability and comfort) and our source of passion (requiring novelty and mystery). These conditions often contradict each other, and navigating this tension is one of the central challenges of long-term relationships."
+ },
+ "da-038": {
+  "question": "According to Gottman's research, what is the single biggest predictor of relationship failure?",
+  "options": [
+   "Frequent arguments and disagreements",
+   "Different communication styles",
+   "Contempt -- mockery, eye-rolling, and communicating superiority",
+   "Financial stress and money disagreements"
+  ],
+  "correct": 2,
+  "explanation": "Of the Four Horsemen (criticism, contempt, defensiveness, stonewalling), contempt is the single most destructive. It communicates disgust and superiority, signaling fundamental disrespect. Gottman found that contempt alone could predict divorce with high accuracy."
+ },
+ "da-040": {
+  "question": "According to the Three-Month Assessment framework, what should you primarily evaluate in the first month of dating someone?",
+  "options": [
+   "Long-term compatibility and shared life goals",
+   "Chemistry, character consistency, and whether actions match words",
+   "Financial stability and career ambition",
+   "Sexual compatibility and physical chemistry"
+  ],
+  "correct": 1,
+  "explanation": "The first month should focus on chemistry and character -- do you enjoy their company, are they consistent and respectful, and do their actions match their words? Values alignment and life vision assessment come in months two and three, once basic character and chemistry are established."
+ },
+ "da-041": {
+  "question": "According to Barry Schwartz's research on the paradox of choice, what happens when dating app users have too many options?",
+  "options": [
+   "They make better decisions because they can be more selective",
+   "They feel more satisfied because they have more control",
+   "They experience decision fatigue, increased FOMO, and reduced commitment",
+   "They match with higher-quality partners"
+  ],
+  "correct": 2,
+  "explanation": "Schwartz's research shows that excessive options lead to decision fatigue, lower-quality decisions, increased fear of missing out, and reduced satisfaction with and commitment to chosen options -- exactly the pattern seen in heavy dating app users."
+ },
+ "da-042": {
+  "question": "According to research on dating profiles, what type of photo performs best as a primary profile photo?",
+  "options": [
+   "A professional headshot with a neutral expression",
+   "A group photo showing an active social life",
+   "A photo with a genuine smile, good lighting, and a clear face",
+   "A mirror selfie showing your outfit and style"
+  ],
+  "correct": 2,
+  "explanation": "Research from Photofeeler and other sources found that genuine smiles outperform posed expressions by 43%, and photos with good natural lighting and a clear, unobstructed face generate the most positive responses. Authenticity and warmth are more attractive than posed perfection."
+ },
+ "da-043": {
+  "question": "According to Hinge's analysis of millions of first messages, what increases the likelihood of getting a response by 29%?",
+  "options": [
+   "Using humor and emojis",
+   "Sending a longer, more detailed message",
+   "Referencing something specific in the person's profile",
+   "Complimenting their physical appearance"
+  ],
+  "correct": 2,
+  "explanation": "Hinge's data analysis found that messages referencing a specific detail from the person's profile were 29% more likely to receive a response than generic messages, because they demonstrate genuine interest and effort, making the recipient feel seen as an individual."
+ },
+ "da-044": {
+  "question": "According to Arthur Aron's research, what type of activity on a date increases reported relationship satisfaction?",
+  "options": [
+   "Relaxing, familiar activities like dinner at a known restaurant",
+   "Novel, exciting activities that create shared experiences",
+   "Competitive activities where one person wins",
+   "Passive activities like watching a movie"
+  ],
+  "correct": 1,
+  "explanation": "Aron's research found that couples who engaged in novel, exciting activities together reported significantly higher relationship satisfaction than those who did familiar, routine activities. Novelty creates arousal that can be attributed to the partner and generates unique shared memories."
+ },
+ "da-046": {
+  "question": "What is the primary strategic advantage of a video call before a first in-person date?",
+  "options": [
+   "It saves money on the date",
+   "It screens for basic chemistry and authenticity before investing time in a full date",
+   "It lets you see their home environment",
+   "It gives you more time to prepare talking points"
+  ],
+  "correct": 1,
+  "explanation": "A brief video call efficiently screens for basic chemistry, verifies the person matches their photos, and reduces anxiety before the in-person meeting. This saves both parties time and emotional investment that might be spent on clearly incompatible matches."
+ },
+ "da-048": {
+  "question": "According to research on first messages, what is the optimal approach for getting responses on dating apps?",
+  "options": [
+   "Send a witty, generic opener to as many people as possible",
+   "Compliment their appearance and express strong interest",
+   "Reference something specific in their profile and ask an open-ended question",
+   "Keep messages very short -- one or two words maximum"
+  ],
+  "correct": 2,
+  "explanation": "Research shows that messages referencing specific profile details and including open-ended questions receive significantly more responses. This approach demonstrates genuine interest and effort, makes the recipient feel seen as an individual, and provides an easy way for them to respond."
+ },
+ "da-049": {
+  "question": "According to Caryl Rusbult's Investment Model, what three factors predict relationship commitment?",
+  "options": [
+   "Love, trust, and communication",
+   "Physical attraction, shared interests, and proximity",
+   "Satisfaction, investment size, and quality of alternatives",
+   "Attachment style, love language, and emotional intelligence"
+  ],
+  "correct": 2,
+  "explanation": "Rusbult's Investment Model identifies satisfaction (how rewarding the relationship is), investment size (how much you have put in), and quality of alternatives (how good your other options seem) as the three factors predicting commitment. Healthy commitment comes from high satisfaction and investment, not merely from lack of alternatives."
+ },
+ "da-050": {
+  "question": "According to the Trust Equation, what factor in the denominator decreases trust?",
+  "options": [
+   "Lack of shared experiences",
+   "Different communication styles",
+   "High self-orientation -- being focused on oneself rather than the relationship",
+   "Physical distance between partners"
+  ],
+  "correct": 2,
+  "explanation": "In the Trust Equation (Trust = Credibility + Reliability + Intimacy / Self-Orientation), self-orientation sits in the denominator. When someone is highly focused on their own needs, interests, and agenda at the expense of the relationship, it divides and diminishes all the trust-building factors."
+ },
+ "da-051": {
+  "question": "What is the difference between interdependence and codependence in a relationship?",
+  "options": [
+   "Interdependence means spending equal time together and apart",
+   "Interdependence means two whole people choosing to share their lives while maintaining identity; codependence means losing yourself in the relationship",
+   "Codependence is healthier because it shows deeper commitment",
+   "There is no meaningful difference between the two"
+  ],
+  "correct": 1,
+  "explanation": "Interdependence is the healthy middle ground where two self-sufficient individuals choose to share their lives and support each other while maintaining their own identities, friendships, and interests. Codependence involves losing your identity in the relationship, making your mood dependent on your partner, and neglecting your own needs -- which ultimately harms both people."
+ },
+ "da-052": {
+  "question": "According to research by Sprecher and Felmlee, what role does social network approval play in relationship success?",
+  "options": [
+   "It has minimal impact -- couples succeed regardless of outside approval",
+   "It is one of the strongest predictors of relationship longevity, sometimes stronger than the couple's own satisfaction",
+   "It only matters for the first year of the relationship",
+   "Only family approval matters; friends' opinions have no impact"
+  ],
+  "correct": 1,
+  "explanation": "Sprecher and Felmlee's research found that social network approval is one of the strongest predictors of whether a relationship lasts -- sometimes even stronger than the couple's own reported satisfaction. This is because social networks provide reality checks, support, and integration that strengthen the relationship."
+ },
+ "da-054": {
+  "question": "According to researcher Scott Stanley, what approach to moving in together produces better relationship outcomes?",
+  "options": [
+   "Moving in as quickly as possible to test compatibility",
+   "A deliberate decision discussed explicitly as a relationship commitment",
+   "Gradually sliding into cohabitation without a formal conversation",
+   "Waiting until marriage to live together"
+  ],
+  "correct": 1,
+  "explanation": "Stanley's research distinguishes between 'deciding' and 'sliding' into cohabitation. Couples who make a deliberate, discussed decision to move in together -- with clear expectations about commitment, finances, and roles -- have significantly better relationship outcomes than those who gradually slide into living together without explicit conversation."
+ },
+ "da-056": {
+  "question": "According to the National Marriage Project research, how much more likely are couples who have a weekly date night to report being 'very happy' in their relationship?",
+  "options": [
+   "1.5 times more likely",
+   "2 times more likely",
+   "3.5 times more likely",
+   "5 times more likely"
+  ],
+  "correct": 2,
+  "explanation": "The National Marriage Project found that couples who maintain a weekly date night are 3.5 times more likely to report being 'very happy' in their relationships. This highlights the importance of dedicated, protected couple time for maintaining relationship satisfaction."
+ },
+ "da-057": {
+  "question": "According to Gottman's research, what percentage of relationship conflicts are perpetual (will never be fully resolved)?",
+  "options": [
+   "About 25%",
+   "About 40%",
+   "About 69%",
+   "About 90%"
+  ],
+  "correct": 2,
+  "explanation": "Gottman's research found that approximately 69% of conflicts in relationships are perpetual -- stemming from fundamental personality differences that will never be fully resolved. Happy couples learn to dialogue about these differences with humor and acceptance rather than trying to change each other."
+ },
+ "da-058": {
+  "question": "In Nonviolent Communication, what is the difference between a demand and a request?",
+  "options": [
+   "Demands are louder than requests",
+   "A request allows the other person to say no without punishment; a demand does not",
+   "Requests are for small things; demands are for important things",
+   "There is no meaningful difference in NVC"
+  ],
+  "correct": 1,
+  "explanation": "In NVC, a genuine request allows the other person to say no without facing punishment, resentment, or withdrawal. If saying no leads to consequences or guilt-tripping, it was a demand disguised as a request. True requests respect the other person's autonomy while clearly expressing your needs."
+ },
+ "da-059": {
+  "question": "According to Gottman's research, what predicts the outcome of a conflict discussion with 96% accuracy?",
+  "options": [
+   "The topic of the disagreement",
+   "How long the argument lasts",
+   "The tone and approach of the first three minutes (startup)",
+   "Whether the couple eventually reaches a compromise"
+  ],
+  "correct": 2,
+  "explanation": "Gottman found that the first three minutes of a conflict discussion predict its outcome with 96% accuracy. A harsh startup (beginning with criticism or contempt) virtually guarantees a negative resolution, while a soft startup (expressing feelings without blame) dramatically increases the chance of a productive conversation."
+ },
+ "da-060": {
+  "question": "According to Gottman's research, how long does it take for the body to return to baseline after emotional flooding?",
+  "options": [
+   "About 5 minutes",
+   "A minimum of 20 minutes",
+   "About 2 hours",
+   "It varies too much to predict"
+  ],
+  "correct": 1,
+  "explanation": "Gottman's research shows it takes a minimum of 20 minutes for the body to physiologically return to baseline after emotional flooding. During this time, the stress hormones need to clear and the prefrontal cortex needs to come back online. Attempting to resume a conflict discussion before this period has passed will likely result in continued escalation."
+ },
+ "da-062": {
+  "question": "According to relationship research, why is external stress (job loss, health issues) one of the top predictors of relationship breakdown?",
+  "options": [
+   "Because it causes direct conflicts between partners",
+   "Because it reveals fundamental incompatibilities",
+   "Because it depletes the emotional resources needed to maintain the relationship",
+   "Because it changes people's core values and personality"
+  ],
+  "correct": 2,
+  "explanation": "External stress depletes the emotional resources -- patience, tolerance, communication quality, emotional availability -- that relationships need to thrive. The stress itself does not cause relationship problems directly, but it reduces the capacity to handle normal relationship challenges, creating a spillover effect that erodes the partnership."
+ },
+ "da-064": {
+  "question": "According to Gottman's research, what is the most important factor in determining whether conflict strengthens or damages a relationship?",
+  "options": [
+   "The topic of the disagreement",
+   "How frequently the couple argues",
+   "Whether repair attempts are successful in preventing negativity from escalating",
+   "Whether both partners have the same conflict style"
+  ],
+  "correct": 2,
+  "explanation": "Gottman found that the success of repair attempts -- any statement or action that prevents negativity from spiraling during conflict -- is the single best predictor of relationship stability. Happy couples are not conflict-free; they are repair-skilled."
+ },
+ "da-065": {
+  "question": "According to Emily Nagoski's research, how does desire typically work in long-term relationships?",
+  "options": [
+   "Desire is always spontaneous and either there or not",
+   "Desire is primarily responsive -- it often follows arousal rather than preceding it",
+   "Desire always declines and cannot be recovered",
+   "Desire depends entirely on physical attraction"
+  ],
+  "correct": 1,
+  "explanation": "Nagoski's research reveals that desire in long-term relationships is predominantly responsive rather than spontaneous -- meaning it often follows arousal and the right context rather than appearing out of nowhere. Understanding this prevents the misconception that declining spontaneous desire means the relationship is failing."
+ },
+ "da-066": {
+  "question": "What is the 'Michelangelo Effect' in relationship psychology?",
+  "options": [
+   "The tendency to idealize a new partner based on appearance",
+   "Partners who support each other's ideal selves create a positive growth cycle",
+   "The phenomenon of partners becoming physically similar over time",
+   "The effect of artistic activities on relationship satisfaction"
+  ],
+  "correct": 1,
+  "explanation": "The Michelangelo Effect, researched by Drigotas et al., shows that when partners affirm and support each other's ideal selves -- who they aspire to become -- it creates a positive cycle of growth, gratitude, and deepening commitment. Like Michelangelo sculpting marble, partners help each other reveal their best selves."
+ },
+ "da-067": {
+  "question": "According to Emily Nagoski's research, what is often more effective for maintaining desire in long-term relationships?",
+  "options": [
+   "Pressing harder on accelerators (adding exciting new things)",
+   "Reducing brakes (addressing stress, resentment, and pressure)",
+   "Scheduling intimacy at regular intervals",
+   "Focusing exclusively on physical fitness"
+  ],
+  "correct": 1,
+  "explanation": "Nagoski's Accelerators and Brakes model shows that reducing brakes -- addressing stress, resentment, pressure, and other desire suppressors -- is often more effective than pressing harder on accelerators. When brakes are released, desire often returns naturally."
+ },
+ "da-068": {
+  "question": "According to Gottman's research, what does the way a couple tells their story predict?",
+  "options": [
+   "How successful they will be financially",
+   "How many children they will have",
+   "The longevity and health of the relationship",
+   "How their friends perceive the relationship"
+  ],
+  "correct": 2,
+  "explanation": "Gottman found that couples who tell their story with fondness, humor, and pride -- even when recounting challenges -- have significantly better relationship outcomes. The narrative reflects the couple's underlying sentiment about the relationship, which predicts its trajectory."
+ },
+ "da-070": {
+  "question": "According to Sara Algoe's research, what does expressed gratitude in relationships predict?",
+  "options": [
+   "Only the receiver's satisfaction increases",
+   "It predicts whether the relationship will still exist six months later",
+   "It only matters during the first year of the relationship",
+   "Gratitude has a weak effect compared to gift-giving"
+  ],
+  "correct": 1,
+  "explanation": "Algoe's research found that expressed gratitude is remarkably predictive of relationship longevity -- it literally predicts whether the relationship will still exist six months later. Gratitude works through a 'find-remind-bind' cycle that strengthens relational bonds for both the expresser and receiver."
+ },
+ "da-072": {
+  "question": "According to the relationship maintenance research covered in this level, what is the greatest long-term threat to relationships?",
+  "options": [
+   "Major betrayals like infidelity",
+   "Financial stress and money problems",
+   "Quiet complacency -- the slow erosion of effort and intentionality",
+   "Fundamental personality differences"
+  ],
+  "correct": 2,
+  "explanation": "While dramatic betrayals get the most attention, research consistently shows that quiet complacency -- the gradual decline in effort, attention, and intentionality -- is the most common and most dangerous threat to long-term relationships. Most relationships do not end in explosions; they fade through neglect."
+ },
+ "da-073": {
+  "question": "According to the four stages of skill mastery, what does 'unconscious competence' in dating look like?",
+  "options": [
+   "Memorizing and perfectly executing dating techniques",
+   "Being naturally nervous and awkward in every interaction",
+   "Social and emotional skills becoming natural and automatic -- part of who you are",
+   "Not needing any social skills because you are naturally charming"
+  ],
+  "correct": 2,
+  "explanation": "Unconscious competence -- the highest stage of mastery -- means that skills like active listening, emotional intelligence, vulnerability, and social calibration have been practiced so extensively that they become automatic and natural. You do not 'use techniques' -- you simply communicate and connect well as part of who you are."
+ },
+ "da-074": {
+  "question": "What are the three dimensions of advanced social calibration?",
+  "options": [
+   "Visual, verbal, and physical",
+   "Temporal (when), contextual (where), and personal (who)",
+   "Emotional, intellectual, and physical",
+   "Online, in-person, and group"
+  ],
+  "correct": 1,
+  "explanation": "Advanced social calibration operates across temporal calibration (knowing when to say or do something), contextual calibration (reading the environment and adjusting to it), and personal calibration (customizing your approach to the specific individual). Mastery requires fluency across all three dimensions."
+ },
+ "da-075": {
+  "question": "What is the key distinction between healthy 'standards' and potentially unhealthy 'expectations' in partner selection?",
+  "options": [
+   "Standards are higher than expectations",
+   "Standards are based on values and character while expectations are often based on external attributes",
+   "Standards apply to yourself while expectations apply to others",
+   "There is no meaningful difference between them"
+  ],
+  "correct": 1,
+  "explanation": "Healthy standards focus on character and values (emotional maturity, honesty, kindness, growth orientation), which predict long-term relationship success. Expectations often focus on external attributes (specific appearance, income level, social status), which are weaker predictors of compatibility and can cause you to overlook genuinely compatible partners."
+ },
+ "da-076": {
+  "question": "According to the Lifestyle Design Approach, what is the most effective dating strategy?",
+  "options": [
+   "Spending more time on dating apps",
+   "Learning and applying dating techniques",
+   "Building a genuinely interesting, fulfilling, and social lifestyle",
+   "Focusing exclusively on physical appearance"
+  ],
+  "correct": 2,
+  "explanation": "The most effective dating strategy is designing a lifestyle built on purpose, vitality, social abundance, continuous growth, and contribution. When your life is genuinely interesting and well-connected, dating becomes a natural byproduct rather than a forced activity -- and the partners you attract through lifestyle alignment tend to be more compatible."
+ },
+ "da-078": {
+  "question": "According to Brene Brown's research, what is often harder for people than giving love?",
+  "options": [
+   "Finding a compatible partner",
+   "Maintaining physical attraction",
+   "Fully receiving love without deflection or defense",
+   "Expressing anger constructively"
+  ],
+  "correct": 2,
+  "explanation": "Brown's research reveals that fully receiving love is harder than giving it for most people. We defend against vulnerability through patterns like foreboding joy (expecting disaster when things go well), deflecting compliments, numbing emotions, and testing our partner's commitment -- all of which prevent us from experiencing the full depth of love available to us."
+ },
+ "da-080": {
+  "question": "What is the ultimate measure of mastery in dating and attraction?",
+  "options": [
+   "The number of dates you go on per month",
+   "Finding a specific type of attractive partner",
+   "Having the courage and skill to show up authentically and create genuine connections",
+   "Never experiencing rejection or relationship failure"
+  ],
+  "correct": 2,
+  "explanation": "True mastery in dating and attraction is not measured by external outcomes like number of dates or partner attractiveness. It is the ability to show up as your authentic self, create genuine connections through emotional intelligence and social skill, and build relationships based on mutual respect, growth, and wholehearted love."
+ }
+}

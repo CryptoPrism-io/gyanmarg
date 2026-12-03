@@ -1,0 +1,453 @@
+{
+ "east-001": {
+  "question": "According to the Upanishads, what is the key difference between para vidya and apara vidya?",
+  "options": [
+   "Para vidya is easier to understand than apara vidya",
+   "Para vidya is direct realization while apara vidya is conceptual knowledge",
+   "Para vidya is Eastern knowledge while apara vidya is Western knowledge",
+   "Para vidya requires no practice while apara vidya requires meditation"
+  ],
+  "correct": 1,
+  "explanation": "Para vidya (higher knowledge) refers to direct realization of truth that transcends concepts, while apara vidya (lower knowledge) encompasses all facts, theories, and logical systems. The distinction is about the mode of knowing, not the difficulty or origin of knowledge."
+ },
+ "east-003": {
+  "question": "Why did the Buddha refuse to answer metaphysical questions about whether the universe is eternal?",
+  "options": [
+   "He did not know the answers to these questions",
+   "He believed such questions distract from the practical work of ending suffering",
+   "He thought these questions were too difficult for his students",
+   "He wanted to be different from other philosophers"
+  ],
+  "correct": 1,
+  "explanation": "Buddha used the parable of the poisoned arrow to illustrate that metaphysical speculation distracts from the urgent practical work of ending suffering. Like a man refusing treatment until he knows who shot him, such questions delay necessary action."
+ },
+ "east-004": {
+  "question": "In the Bhagavad Gita, why does Krishna tell Arjuna to fight even though Arjuna finds the battle morally troubling?",
+  "options": [
+   "Because warriors should never question orders from superiors",
+   "Because Arjuna must fulfill his dharma as a warrior, his unique duty",
+   "Because violence is always justified in war",
+   "Because Krishna wants to punish those on the other side"
+  ],
+  "correct": 1,
+  "explanation": "Krishna teaches that Arjuna, as a warrior (kshatriya), must fulfill his specific dharma. The teaching is about authenticity and duty, not blind obedience. Better to fail in your own dharma than succeed in someone else's path."
+ },
+ "east-006": {
+  "question": "What does the Buddhist concept of anicca (impermanence) teach about the nature of reality?",
+  "options": [
+   "That some things are permanent and some things change",
+   "That all conditioned phenomena are in constant flux with nothing remaining the same",
+   "That time moves in a straight line from past to future",
+   "That we should not care about anything because it will end"
+  ],
+  "correct": 1,
+  "explanation": "Anicca teaches that all conditioned phenomena are in constant flux. Nothing remains the same for two consecutive moments. Grasping for permanence in an impermanent world is the root of suffering, but recognizing impermanence can lead to liberation."
+ },
+ "east-009": {
+  "question": "Why does the Tao Te Ching begin by stating that the Tao that can be told is not the eternal Tao?",
+  "options": [
+   "To confuse readers and make the text seem mysterious",
+   "To indicate that ultimate reality transcends all concepts and definitions",
+   "To show that Lao Tzu was not a good writer",
+   "To discourage people from studying the text"
+  ],
+  "correct": 1,
+  "explanation": "The opening paradox establishes that ultimate reality (the Tao) cannot be captured in concepts or language. The moment you define something, you limit it. Yet language can point toward the Tao, even if it cannot contain it. This sets the tone for the entire text."
+ },
+ "east-010": {
+  "question": "How does the Tao Te Ching describe the relationship between complementary opposites like being and non-being?",
+  "options": [
+   "They are in constant conflict and one must triumph over the other",
+   "They give rise to and define each other as two aspects of one unity",
+   "They are completely separate and have nothing to do with each other",
+   "Non-being is superior to being and should be preferred"
+  ],
+  "correct": 1,
+  "explanation": "The Tao operates through polarity, not dualism. Complementary opposites like being and non-being, difficult and easy, or high and low give rise to and define each other. They are not separate forces but two aspects of one unified flow. This is the Taoist vision of dynamic balance."
+ },
+ "east-011": {
+  "question": "What does the story of the butcher who used the same knife for nineteen years illustrate about wu wei?",
+  "options": [
+   "That wu wei means doing nothing and letting knives sharpen themselves",
+   "That wu wei is aligning action with natural patterns, cutting along joints rather than hacking through bone",
+   "That Taoist butchers have magical powers",
+   "That it is better to use poor tools than to seek new ones"
+  ],
+  "correct": 1,
+  "explanation": "The butcher exemplifies wu wei by cutting along natural joints in the meat rather than hacking through bone. This is not magical but skillful - he knows anatomy and works with the natural structure. Wu wei is alignment with the way things are, which creates effortless efficiency."
+ },
+ "east-014": {
+  "question": "How does water exemplify wu wei (effortless action)?",
+  "options": [
+   "By being completely passive and never moving",
+   "By flowing persistently around obstacles without force or resistance",
+   "By freezing solid and refusing to change",
+   "By evaporating to avoid all challenges"
+  ],
+  "correct": 1,
+  "explanation": "Water exemplifies wu wei by flowing constantly yet without force or aggression. It adapts to obstacles by flowing around them, seeks the lowest places, and accomplishes tremendous transformation (like carving canyons) through persistent, gentle action rather than violent effort."
+ },
+ "east-016": {
+  "question": "Why does Taoism emphasize useless activities like watching clouds or walking without destination?",
+  "options": [
+   "Because Taoists are lazy and want to avoid work",
+   "Because such activities create space for integration, insight, and recovering natural spontaneity",
+   "Because productivity is evil and should be rejected completely",
+   "Because these activities help you earn money faster"
+  ],
+  "correct": 1,
+  "explanation": "Taoist emphasis on uselessness is not about laziness but about creating space. Just as the empty hub allows the wheel to turn and spaces between notes create music, non-productive time allows for integration, insight, and recovery of natural spontaneity. Our culture pathologizes this, but it is essential for wisdom."
+ },
+ "east-018": {
+  "question": "What is the Buddha's diagnosis for the root cause of human suffering according to the Second Noble Truth?",
+  "options": [
+   "External circumstances and other people",
+   "Craving and ignorance about the nature of reality",
+   "Moral failings and sin",
+   "Bad karma from past lives"
+  ],
+  "correct": 1,
+  "explanation": "The Second Noble Truth identifies craving (tanha) rooted in ignorance as the origin of suffering. We suffer because we crave permanence in an impermanent world and cling to the illusion of a permanent self."
+ },
+ "east-020": {
+  "question": "According to Buddhist teaching, why does impermanence lead to suffering?",
+  "options": [
+   "Because change is inherently painful",
+   "Because we crave permanence in an impermanent world",
+   "Because we cannot control impermanent things",
+   "Because impermanence means nothing has meaning"
+  ],
+  "correct": 1,
+  "explanation": "We suffer not because things change, but because we crave permanence and try to find lasting security in impermanent conditions. When we stop demanding that the impermanent be permanent, suffering ceases."
+ },
+ "east-022": {
+  "question": "What did the Buddha identify as the essential element that makes an action karmic?",
+  "options": [
+   "The external consequences of the action",
+   "The intention or volition behind the action",
+   "Whether the action follows religious rules",
+   "The reaction of other people to the action"
+  ],
+  "correct": 1,
+  "explanation": "The Buddha taught that karma is intentional action. It is the volition or intention behind body, speech, and mind actions that creates karmic consequences, not the mere mechanical performance of the action."
+ },
+ "east-024": {
+  "question": "What is the primary difference between the Theravada arahant ideal and the Mahayana bodhisattva ideal?",
+  "options": [
+   "Arahants meditate more intensively than bodhisattvas",
+   "Arahants seek personal liberation while bodhisattvas vow to liberate all beings",
+   "Arahants follow stricter ethical rules than bodhisattvas",
+   "Arahants study philosophy while bodhisattvas focus on practice"
+  ],
+  "correct": 1,
+  "explanation": "The key distinction is motivation and scope. The arahant aims for personal liberation from suffering, while the bodhisattva vows to achieve Buddhahood in order to liberate all sentient beings, postponing complete nirvana until all are free."
+ },
+ "east-026": {
+  "question": "What is the fundamental principle of shikantaza (just sitting) as taught by Dogen?",
+  "options": [
+   "Sitting meditation is the most effective method to achieve enlightenment",
+   "Sitting itself is the manifestation of enlightenment, not a means to attain it",
+   "Sitting prepares the mind for deeper visualization practices",
+   "Sitting must be combined with koan study to be effective"
+  ],
+  "correct": 1,
+  "explanation": "Dogen taught that zazen is not a means to become enlightened but the direct expression of Buddha nature. Practice is realization - sitting itself manifests the awakened state rather than being a technique to achieve it."
+ },
+ "east-027": {
+  "question": "What is the primary purpose of working with a koan in Zen practice?",
+  "options": [
+   "To develop logical reasoning and problem-solving skills",
+   "To learn about Buddhist philosophy and history",
+   "To exhaust conceptual thinking and provoke direct realization",
+   "To memorize traditional Zen stories and dialogues"
+  ],
+  "correct": 2,
+  "explanation": "Koans are designed to exhaust the rational, conceptual mind and create the \"great doubt\" that can lead to sudden, direct realization beyond intellectual understanding. They are not meant to be solved logically but to provoke a breakthrough in consciousness."
+ },
+ "east-029": {
+  "question": "What is the essential quality of shoshin (beginner's mind) in Zen practice?",
+  "options": [
+   "Acknowledging that you lack skill and need to learn from experts",
+   "Approaching each moment with openness and without preconceptions",
+   "Forgetting all previous training to start practice from scratch",
+   "Maintaining humility about your level of enlightenment"
+  ],
+  "correct": 1,
+  "explanation": "Beginner's mind means approaching each moment with openness, wonder, and lack of preconceptions, even after years of practice. It is not about lacking skill but about freeing perception from the limitations of thinking you already know."
+ },
+ "east-030": {
+  "question": "What does the concept \"ichigo ichie\" express in the context of tea ceremony?",
+  "options": [
+   "The importance of following traditional rules precisely",
+   "Each gathering is a unique, unrepeatable moment to be fully appreciated",
+   "One should only perform the ceremony once in their lifetime",
+   "The first cup of tea is the most important in the ceremony"
+  ],
+  "correct": 1,
+  "explanation": "Ichigo ichie means \"one time, one meeting\" - recognizing that this particular gathering with these people and circumstances will never occur again. This awareness brings complete presence and deep appreciation for the unrepeatable nature of each moment."
+ },
+ "east-032": {
+  "question": "What is the Zen teaching about the relationship between formal meditation practice and daily activities?",
+  "options": [
+   "Meditation is superior and daily activities are distractions to minimize",
+   "Daily activities are the real practice and meditation is just preparation",
+   "Meditation and mindful daily activity are equally important and mutually reinforcing",
+   "Meditation is for monks while laypeople should focus only on daily life"
+  ],
+  "correct": 2,
+  "explanation": "Zen emphasizes both formal meditation (zazen) and mindful activity (samu) as complementary practices. Meditation develops awareness which is then integrated into all daily activities, while daily activities provide context for deepening meditation practice. Together they form the complete path."
+ },
+ "east-033": {
+  "question": "What was Confucius's response when asked about serving ghosts and spirits?",
+  "options": [
+   "Spirits are the foundation of all morality",
+   "You are not yet able to serve people, how can you serve ghosts?",
+   "Ghosts and spirits do not exist",
+   "Only sages can communicate with the spirit world"
+  ],
+  "correct": 1,
+  "explanation": "Confucius redirected metaphysical questions toward practical ethics, emphasizing human relationships over spiritual speculation."
+ },
+ "east-035": {
+  "question": "According to Confucius, what is the relationship between ren and li?",
+  "options": [
+   "Ren is unnecessary if you have mastered li",
+   "Li is unnecessary if you have mastered ren",
+   "Ren without li is incomplete; li without ren is hollow",
+   "Ren and li are entirely separate domains"
+  ],
+  "correct": 2,
+  "explanation": "Confucius taught that inner virtue (ren) and outer forms (li) must complement each other - neither is sufficient alone."
+ },
+ "east-037": {
+  "question": "How does Confucius view filial piety when parents are making a mistake?",
+  "options": [
+   "Children must obey parents absolutely regardless of right or wrong",
+   "Children should gently remonstrate but maintain respect",
+   "Children should immediately sever ties with immoral parents",
+   "Filial piety does not apply when parents are wrong"
+  ],
+  "correct": 1,
+  "explanation": "Confucius taught that filial piety includes respectfully challenging parents when they are wrong, not blind obedience."
+ },
+ "east-039": {
+  "question": "What distinguishes the friend-friend relationship from the other four relationships?",
+  "options": [
+   "It requires no obligations",
+   "It is uniquely egalitarian rather than hierarchical",
+   "It is considered the least important",
+   "It applies only to business relationships"
+  ],
+  "correct": 1,
+  "explanation": "Unlike the other four relationships, which involve hierarchy, the friend-friend relationship is egalitarian, based on mutual trust and support."
+ },
+ "east-040": {
+  "question": "What did Mencius mean by saying he heard of the execution of a common fellow but not the killing of a ruler?",
+  "options": [
+   "Rulers can never be legitimately killed",
+   "Only common people can commit crimes worthy of execution",
+   "A ruler who violates morality forfeits his status as true ruler",
+   "Executions should only target the lower classes"
+  ],
+  "correct": 2,
+  "explanation": "Mencius argued that a ruler who violates ren and yi loses legitimacy and becomes a mere common fellow who can be justly overthrown."
+ },
+ "east-041": {
+  "question": "What distinguishes Vipassana from concentration meditation?",
+  "options": [
+   "Vipassana focuses only on breath, concentration on mantras",
+   "Vipassana cultivates insight into changing reality; concentration focuses mind on single object",
+   "Vipassana is easier and requires less discipline",
+   "Vipassana is religious while concentration is secular"
+  ],
+  "correct": 1,
+  "explanation": "Vipassana develops penetrating awareness of impermanent reality, while concentration practices stabilize attention on a single object."
+ },
+ "east-043": {
+  "question": "When the mind wanders during breath meditation, what is the correct response?",
+  "options": [
+   "Judge yourself harshly for lack of discipline",
+   "Gently return attention to breath without self-criticism",
+   "Give up because you are not suited for meditation",
+   "Force yourself to concentrate harder through willpower"
+  ],
+  "correct": 1,
+  "explanation": "Mind-wandering is normal and expected. The practice is gently returning attention to the breath each time you notice wandering, building awareness through repetition."
+ },
+ "east-046": {
+  "question": "Why does traditional metta practice begin with directing loving-kindness toward oneself?",
+  "options": [
+   "Because self-love is more important than love for others",
+   "Because you cannot offer genuine goodwill to others without first cultivating it toward yourself",
+   "Because Buddhism teaches that only the self truly exists",
+   "Because directing metta toward others is too difficult for beginners"
+  ],
+  "correct": 1,
+  "explanation": "The Buddha taught that we are as deserving of love as anyone else, and genuine metta toward others requires first establishing it toward ourselves."
+ },
+ "east-048": {
+  "question": "What structural brain change has been consistently found in long-term meditators?",
+  "options": [
+   "Increased gray matter in regions associated with empathy and memory; decreased gray matter in amygdala",
+   "Overall larger brain size in all regions equally",
+   "Decreased gray matter in all brain regions",
+   "No structural changes, only temporary functional changes"
+  ],
+  "correct": 0,
+  "explanation": "Research shows meditators have increased gray matter in areas like the hippocampus and prefrontal cortex, with decreased gray matter in the amygdala (associated with stress and anxiety)."
+ },
+ "east-049": {
+  "question": "According to Patanjali, what are the two main pillars that support the yogic journey?",
+  "options": [
+   "Strength and flexibility",
+   "Practice (abhyasa) and detachment (vairagya)",
+   "Faith and devotion",
+   "Knowledge and wisdom"
+  ],
+  "correct": 1,
+  "explanation": "Patanjali identifies practice (abhyasa) and detachment (vairagya) as the twin foundations of yoga. Consistent practice combined with non-attachment creates the conditions for mental transformation."
+ },
+ "east-051": {
+  "question": "What is the foundational yama from which all others flow according to yogic philosophy?",
+  "options": [
+   "Satya (truthfulness)",
+   "Brahmacharya (energy conservation)",
+   "Ahimsa (non-violence)",
+   "Aparigraha (non-possessiveness)"
+  ],
+  "correct": 2,
+  "explanation": "Ahimsa (non-violence) is considered the foundational yama. All other ethical principles flow from the commitment to refrain from causing harm in thought, word, and deed."
+ },
+ "east-053": {
+  "question": "What are the three main energy channels (nadis) that run along the spine in yogic anatomy?",
+  "options": [
+   "Prana, apana, and samana",
+   "Ida, pingala, and sushumna",
+   "Chakra, kundalini, and shakti",
+   "Sattva, rajas, and tamas"
+  ],
+  "correct": 1,
+  "explanation": "The three major nadis are ida (lunar, cooling), pingala (solar, heating), and sushumna (central, integrative). Pranayama practices aim to balance these channels."
+ },
+ "east-055": {
+  "question": "What are the three stages of developing dharana according to traditional yogic teaching?",
+  "options": [
+   "Breathing, focusing, meditating",
+   "Struggle with scattered attention, effortful sustained focus, effortless natural concentration",
+   "Physical posture, breath control, sense withdrawal",
+   "Beginner, intermediate, advanced"
+  ],
+  "correct": 1,
+  "explanation": "Dharana develops through struggling to hold attention briefly, maintaining focus with effort, and finally achieving effortless natural concentration where the mind spontaneously settles."
+ },
+ "east-057": {
+  "question": "According to the Hagakure, what is the foundational practice that makes a samurai truly free?",
+  "options": [
+   "Mastering sword technique",
+   "Accepting death completely in every moment",
+   "Serving the lord with absolute loyalty",
+   "Studying philosophy and literature"
+  ],
+  "correct": 1,
+  "explanation": "The Hagakure teaches that by accepting death completely in every moment, the warrior becomes truly free from fear and manipulation, able to act with complete authenticity."
+ },
+ "east-059": {
+  "question": "What are the four essential questions that define ikigai?",
+  "options": [
+   "What makes you happy, wealthy, famous, and powerful",
+   "What you love, what you are good at, what the world needs, what you can be paid for",
+   "What your parents want, what society expects, what you desire, what is realistic",
+   "What is easy, what is profitable, what is prestigious, what is secure"
+  ],
+  "correct": 1,
+  "explanation": "Ikigai exists at the intersection of four domains: what you love (passion), what you are good at (vocation), what the world needs (mission), and what you can be paid for (profession)."
+ },
+ "east-061": {
+  "question": "What is the core philosophical principle behind kintsugi?",
+  "options": [
+   "Hiding damage to maintain value",
+   "Replacing broken items with new ones",
+   "Celebrating and highlighting repair, making objects more beautiful and valuable after breaking",
+   "Preventing objects from ever breaking"
+  ],
+  "correct": 2,
+  "explanation": "Kintsugi philosophy celebrates repair rather than concealing it, using gold to highlight fracture lines and demonstrating that breaking and healing can make something more beautiful and valuable than the original."
+ },
+ "east-066": {
+  "question": "According to Alan Watts, what is the fundamental illusion causing suffering in Western culture?",
+  "options": [
+   "The belief in material possessions as the source of happiness",
+   "The sensation of being a separate self bounded by the physical body",
+   "The rejection of religious and spiritual traditions",
+   "The emphasis on rational thought over emotional intelligence"
+  ],
+  "correct": 1,
+  "explanation": "Watts identified the illusion of the separate self as the core problem—the false sensation that \"I myself\" is an isolated center of feeling and action confronting an external world, rather than recognizing our inseparability from the cosmos."
+ },
+ "east-068": {
+  "question": "What did Jung mean by \"synchronicity,\" a concept he developed partly through studying the I Ching?",
+  "options": [
+   "The coordination of conscious and unconscious processes",
+   "Meaningful coincidences that cannot be explained by linear causation",
+   "The timing of psychological breakthroughs during analysis",
+   "The alignment of individual development with collective evolution"
+  ],
+  "correct": 1,
+  "explanation": "Jung defined synchronicity as meaningful coincidences—events connected by meaning rather than cause and effect. The I Ching operates on this principle, suggesting that the hexagram drawn is meaningfully related to the situation through acausal correspondence."
+ },
+ "east-069": {
+  "question": "What core insight do Buddhism and Stoicism share about the cause of human suffering?",
+  "options": [
+   "Suffering is caused by physical pain and mortality",
+   "Suffering arises from our mental relationship to events, not the events themselves",
+   "Suffering results from separation from the divine",
+   "Suffering is an illusion that disappears with proper understanding"
+  ],
+  "correct": 1,
+  "explanation": "Both traditions teach that suffering arises from our judgments and attachments—how we relate to events mentally—rather than from the events themselves. This insight empowers us to reduce suffering by changing our mental habits."
+ },
+ "east-071": {
+  "question": "According to the perennial philosophy as presented by Aldous Huxley, what do genuine contemplatives across different traditions share?",
+  "options": [
+   "Similar theological beliefs about the nature of God",
+   "Direct mystical insights about a Divine Ground and unity of self with ultimate reality",
+   "Identical ritual practices and religious ceremonies",
+   "Agreement on moral codes and ethical commandments"
+  ],
+  "correct": 1,
+  "explanation": "Huxley argued that despite different theologies and practices, contemplatives across traditions report similar direct mystical insights: an ultimate reality beyond concepts, the unity of the soul with this reality, and the path to realizing this truth through direct experience."
+ },
+ "east-073": {
+  "question": "According to the lesson, what are the three essential elements of a complete contemplative practice?",
+  "options": [
+   "Meditation, prayer, and fasting",
+   "Formal sitting meditation, informal daily awareness, and study/reflection",
+   "Physical yoga, breathing exercises, and visualization",
+   "Attending retreats, reading scriptures, and following a teacher"
+  ],
+  "correct": 1,
+  "explanation": "A complete practice integrates formal meditation (dedicated sitting time), informal practice (mindfulness in daily activities), and study/reflection (conceptual learning). This combination develops direct experience, continuous awareness, and intellectual understanding."
+ },
+ "east-076": {
+  "question": "What does the STOP technique involve before using digital devices?",
+  "options": [
+   "Stopping all technology use completely",
+   "Stop, Take a breath, Observe your intention and state, Proceed mindfully",
+   "Setting time limits on applications",
+   "Scanning for harmful content before proceeding"
+  ],
+  "correct": 1,
+  "explanation": "The STOP technique creates mindful space before device use: Stop the automatic reach, Take a conscious breath, Observe what is motivating you (boredom, anxiety, habit?), then Proceed with awareness rather than compulsion."
+ },
+ "east-078": {
+  "question": "What does the Zen saying \"Before enlightenment, chop wood, carry water; after enlightenment, chop wood, carry water\" suggest about awakening?",
+  "options": [
+   "Enlightenment brings supernatural powers to everyday tasks",
+   "The external activities remain the same but consciousness transforms",
+   "Enlightenment eliminates the need for ordinary work",
+   "Practice is pointless if circumstances do not change"
+  ],
+  "correct": 1,
+  "explanation": "The saying points to awakening as transformation of consciousness rather than circumstances. You still engage in ordinary activities—work, chores, responsibilities—but with presence, freedom, and clarity rather than habitual reactivity."
+ }
+}
