@@ -85,10 +85,15 @@ export interface ReaderPrefs {
   reviewSeconds: ReviewSeconds;
 }
 
+/** How the Library lays out its books. 'auto' is List below 768px and Spines from 768px. */
+export const LIBRARY_VIEWS = ['auto', 'list', 'grid', 'shelves', 'stack', 'spines'] as const;
+export type LibraryViewChoice = (typeof LIBRARY_VIEWS)[number];
+
 export interface PrefsData {
   name: string | null;
   favoriteModules: string[];
   reader: ReaderPrefs;
+  libraryView: LibraryViewChoice;
 }
 
 export const DEFAULT_READER: ReaderPrefs = {
@@ -117,7 +122,7 @@ export const EMPTY_PROGRESS: ProgressData = {
   reviewedAt: {},
 };
 
-export const EMPTY_PREFS: PrefsData = { name: null, favoriteModules: [], reader: DEFAULT_READER };
+export const EMPTY_PREFS: PrefsData = { name: null, favoriteModules: [], reader: DEFAULT_READER, libraryView: 'auto' };
 
 type Bag = Record<string, unknown>;
 
@@ -235,6 +240,7 @@ export function toPrefsData(raw: unknown): PrefsData {
       wpm,
       reviewSeconds,
     },
+    libraryView: LIBRARY_VIEWS.find((v) => v === s.libraryView) ?? EMPTY_PREFS.libraryView,
   };
 }
 
@@ -267,6 +273,7 @@ export function mergePrefs(local: PrefsData, remote: PrefsData): PrefsData {
     name: local.name ?? remote.name,
     favoriteModules: [...new Set([...local.favoriteModules, ...remote.favoriteModules])],
     reader: local.reader,
+    libraryView: local.libraryView,
   };
 }
 
