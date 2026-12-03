@@ -213,6 +213,13 @@ button, input, select, textarea {
   .spine::after { bottom: 28px; height: 1px; opacity: 0.5; }
   .spine:hover,
   .spine:focus-visible { transform: translateY(-6px); }
+  /* The book shown face-out at the end of a shelf: swaps to whichever spine is hovered or focused. */
+  .face-out .plate { transition: transform var(--pm-dur-1) var(--pm-ease); }
+  .face-out:hover .plate { transform: translateY(-4px); }
+  @media (prefers-reduced-motion: no-preference) {
+    .face-out-img { animation: face-in 220ms var(--pm-ease); }
+    @keyframes face-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  }
   .spine-title {
     writing-mode: vertical-rl;
     max-height: calc(100% - 40px);

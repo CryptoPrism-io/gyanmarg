@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useTheme } from '@/app/theme';
 import { completedIn, isReadable, lessonIdsOf, lessonPath, levelsOf, locate, modulePath, moduleById, shelves } from '@/lib/catalog';
@@ -35,7 +35,7 @@ function ContinueRow({ completed }: { completed: ReadonlySet<string> }) {
 }
 
 /** A cloth spine: width follows the module's lesson count, height its number of levels. */
-function Spine({ module, cloth, completed }: { module: ModuleMeta; cloth: number; completed: ReadonlySet<string> }) {
+function Spine({ module, cloth, completed, onShow }: { module: ModuleMeta; cloth: number; completed: ReadonlySet<string>; onShow: () => void }) {
   const total = lessonIdsOf(module.id).length;
   const done = completedIn(module.id, completed);
   const width = Math.round(28 + total * 0.2);
@@ -46,6 +46,8 @@ function Spine({ module, cloth, completed }: { module: ModuleMeta; cloth: number
         to={modulePath(module.id)}
         className="spine"
         style={{ width, height, '--cloth': `var(--pm-cloth-${cloth})` } as React.CSSProperties}
+        onMouseEnter={onShow}
+        onFocus={onShow}
       >
         <span className="spine-title">{module.title}</span>
         <span className="text-[12px] italic tabular-nums">
@@ -56,6 +58,45 @@ function Spine({ module, cloth, completed }: { module: ModuleMeta; cloth: number
         {done > 0 && <span aria-hidden className="absolute inset-x-0 bottom-0 h-[3px] origin-left bg-accent" style={{ transform: `scaleX(${done / total})` }} />}
       </Link>
     </li>
+  );
+}
+
+type ShelfData = (typeof shelves)[number];
+
+/** One shelf of spines, with the hovered or focused book shown face-out beside it. */
+function Shelf({ shelf, cloth, completed }: { shelf: ShelfData; cloth: number; completed: ReadonlySet<string> }) {
+  const theme = useTheme();
+  const [shown, setShown] = useState(shelf.modules[0]);
+  return (
+    <section aria-labelledby={`shelf-${shelf.category.id}`} className="pt-7">
+      <div className="mb-3 flex items-baseline justify-between gap-3">
+        <h2 id={`shelf-${shelf.category.id}`} className="text-[19px] font-medium text-ink">
+          {shelf.category.name}
+        </h2>
+        <span className="whitespace-nowrap text-[15px] italic text-accent">
+          {shelf.modules.length} {shelf.modules.length === 1 ? 'book' : 'books'}
+        </span>
+      </div>
+      <div className="flex items-end gap-4 border-b-[3px] border-rule md:gap-5">
+        <ul className="-mx-5 flex min-w-0 flex-1 snap-x snap-proximity items-end gap-[3px] overflow-x-auto px-5 pt-3 md:mx-0 md:px-0">
+          {shelf.modules.map((m) => (
+            <Spine key={m.id} module={m} cloth={cloth} completed={completed} onShow={() => setShown(m)} />
+          ))}
+        </ul>
+        <Link
+          to={modulePath(shown.id)}
+          tabIndex={-1}
+          aria-hidden
+          data-testid="face-out"
+          className="face-out hidden w-[150px] shrink-0 pb-1 md:block"
+        >
+          <span className="plate block">
+            <img key={shown.id} src={coverPlate(shown.id, theme)} alt="" width={150} height={188} decoding="async" className="face-out-img block h-auto w-full" />
+          </span>
+          <span className="mt-1.5 block truncate text-[13px] italic text-ink-2">{shown.title}</span>
+        </Link>
+      </div>
+    </section>
   );
 }
 
@@ -82,21 +123,7 @@ export function Library() {
 
       <div className="md:grid md:grid-cols-2 md:gap-x-12">
         {readableShelves.map((shelf, i) => (
-          <section key={shelf.category.id} aria-labelledby={`shelf-${shelf.category.id}`} className="pt-7">
-            <div className="mb-3 flex items-baseline justify-between gap-3">
-              <h2 id={`shelf-${shelf.category.id}`} className="text-[19px] font-medium text-ink">
-                {shelf.category.name}
-              </h2>
-              <span className="whitespace-nowrap text-[15px] italic text-accent">
-                {shelf.modules.length} {shelf.modules.length === 1 ? 'book' : 'books'}
-              </span>
-            </div>
-            <ul className="-mx-5 flex snap-x md:mx-0 md:px-0 snap-proximity items-end gap-[3px] overflow-x-auto border-b-[3px] border-rule px-5 pt-3">
-              {shelf.modules.map((m) => (
-                <Spine key={m.id} module={m} cloth={(i % 5) + 1} completed={completed} />
-              ))}
-            </ul>
-          </section>
+          <Shelf key={shelf.category.id} shelf={shelf} cloth={(i % 5) + 1} completed={completed} />
         ))}
       </div>
     </div>
