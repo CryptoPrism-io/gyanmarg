@@ -85,31 +85,6 @@ Rocks seem eternal and unchanging. In human timescales, they are. But over geolo
     },
   },
   {
-    id: "earth-004",
-    title: "Quiz: Plate Tectonics Fundamentals",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of how Earth's tectonic plates shape the planet.",
-      mainContent: `## Knowledge Check
-
-Verify your grasp of plate boundaries and their geological consequences.`,
-      keyTakeaway: "Different types of plate boundaries produce characteristic geological features and hazards.",
-      quiz: {
-        question: "Why do the Himalayas continue to rise at about 5 millimeters per year despite millions of years of erosion?",
-        options: [
-          "The Indian and Eurasian continental plates continue to collide, compressing and uplifting the crust faster than erosion can wear it down",
-          "Volcanic activity beneath the Himalayas adds new material from the mantle",
-          "Climate change has reduced erosion rates in the region",
-          "The mountains are rebounding from the weight of glaciers that melted thousands of years ago",
-        ],
-        correct: 0,
-        explanation: "The Himalayas formed when the Indian Plate collided with the Eurasian Plate about 50 million years ago. This collision continues today at about 2 centimeters per year. Because both plates are continental crust (which is too buoyant to subduct), they crumple upward instead, continuously adding height faster than erosion can remove it. Mount Everest grows about 4mm taller each year.",
-      },
-    },
-  },
-  {
     id: "earth-005",
     title: "Climate: The Long View",
     type: "concept",
@@ -134,31 +109,6 @@ Over the past million years, Earth has cycled between ice ages (glacial periods)
 **Earth's climate system involves complex feedbacks.** Ice reflects sunlight, cooling the planet — but as ice melts, darker ocean and land absorb more heat, accelerating warming (positive feedback). Clouds can both reflect sunlight and trap heat. Changing ocean currents redistribute heat globally. These interactions make climate prediction challenging but do not change the fundamental physics: more greenhouse gases mean higher temperatures.`,
       keyTakeaway: "Earth's climate has varied dramatically over geological time due to orbital changes, tectonic processes, and atmospheric composition — but current CO₂ levels are unprecedented in human history.",
       actionItem: "Visit climate.nasa.gov to explore evidence of climate change. Compare current CO₂ levels (420+ ppm) to the natural range of the past 800,000 years (180-280 ppm).",
-    },
-  },
-  {
-    id: "earth-006",
-    title: "Quiz: The Rock Cycle",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your knowledge of how rocks transform through geological processes.",
-      mainContent: `## Knowledge Check
-
-Assess your understanding of the rock cycle and rock formation.`,
-      keyTakeaway: "Rocks continuously transform from one type to another through heat, pressure, weathering, and melting.",
-      quiz: {
-        question: "What evidence would indicate that a metamorphic rock like gneiss was once buried deep in Earth's crust?",
-        options: [
-          "The presence of minerals like garnet that only form under high pressure and temperature conditions deep underground",
-          "Layers of sediment compressed into the rock",
-          "Crystals formed from slowly cooling magma",
-          "Fossils preserved within the rock structure",
-        ],
-        correct: 0,
-        explanation: "Certain minerals called index minerals form only under specific temperature and pressure conditions. Garnet, for example, forms only at pressures corresponding to depths of 15-25 kilometers below Earth's surface. Finding garnet in gneiss tells geologists the rock was once buried that deep before being uplifted and exposed at the surface through tectonic processes.",
-      },
     },
   },
   {
@@ -188,31 +138,6 @@ Precipitation that falls on land takes several paths. Some evaporates back into 
 Water is the universal solvent, shaping Earth's surface through erosion and dissolution. Rivers carve canyons. Groundwater dissolves limestone, creating caves. Glaciers scour valleys. Water is geology's most powerful sculptor.`,
       keyTakeaway: "Water cycles continuously through Earth's systems, driven by solar energy, shaping landscapes and sustaining life while spending vastly different times in different reservoirs.",
       actionItem: "Check where your drinking water comes from. Is it from a river, lake, or groundwater aquifer? How long has it been cycling through the hydrological system before reaching you?",
-    },
-  },
-  {
-    id: "earth-008",
-    title: "Quiz: Climate and Earth Systems",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of Earth's climate system and its changes over time.",
-      mainContent: `## Knowledge Check
-
-Verify your grasp of the factors driving Earth's climate across different timescales.`,
-      keyTakeaway: "Multiple factors operate on different timescales to regulate Earth's climate, from orbital variations to atmospheric composition.",
-      quiz: {
-        question: "Why is the current rate of atmospheric CO₂ increase more concerning than higher CO₂ levels that existed millions of years ago?",
-        options: [
-          "The rate of change is unprecedented in geological history — rising 50% in just 200 years, giving ecosystems no time to adapt",
-          "Ancient CO₂ was natural while current CO₂ is human-made, making it chemically different",
-          "Previous high CO₂ periods did not affect global temperatures",
-          "Modern measurement techniques are more accurate than geological proxies",
-        ],
-        correct: 0,
-        explanation: "While Earth has had higher CO₂ levels in the distant past, those changes occurred over millions of years, allowing life to adapt gradually. Current CO₂ has increased from 280 to 420+ ppm in just 200 years — a rate of change faster than almost anything in the geological record. Ecosystems, agriculture, and human infrastructure adapted to relatively stable climate conditions cannot adjust this quickly. The speed of change, not just the magnitude, is what makes current climate change so disruptive.",
-      },
     },
   },
 ];
@@ -247,17 +172,6 @@ This level will delve into the core concepts of plate tectonics, exploring the d
 **Key Concept**: Plate Tectonics is the scientific theory that Earth's outer rigid layer (the lithosphere) is broken into large, rigid plates that are constantly moving, interacting at their boundaries, and causing most geological activity.`,
       keyTakeaway: 'Plate tectonics is the unifying theory explaining Earth\'s dynamic surface, driven by the movement of its rigid outer plates and responsible for major geological phenomena.',
       actionItem: 'Examine a world map and consider the shapes of the continents, especially South America and Africa. Imagine how they might fit together like puzzle pieces.',
-      quiz: {
-        question: 'Which historical hypothesis first proposed that continents move across the Earth\'s surface?',
-        options: [
-          'Continental Drift',
-          'Seafloor Spreading',
-          'Plate Tectonics',
-          'Isostasy',
-        ],
-        correct: 0,
-        explanation: 'Alfred Wegener proposed the Continental Drift hypothesis in the early 20th century, suggesting that continents were once joined and have since moved apart. Seafloor Spreading and Plate Tectonics later provided the mechanism and comprehensive theory.',
-      },
     },
   },
   {
@@ -294,17 +208,6 @@ The combination of continental drift and seafloor spreading provided the foundat
 **Key Takeaway**: The initial hypothesis of continental drift was validated by the discovery of seafloor spreading, providing the mechanism for plate movement through the generation and destruction of oceanic crust.`,
       keyTakeaway: 'Continental drift, initially lacking a mechanism, was validated by the discovery of seafloor spreading, supported by magnetic stripes, crustal age, and heat flow, forming the basis of plate tectonics.',
       actionItem: 'Research the specific fossil evidence (e.g., *Mesosaurus*, *Glossopteris*) that Alfred Wegener used to support his continental drift hypothesis and identify the continents where they were found.',
-      quiz: {
-        question: 'Which of the following was NOT a piece of evidence supporting Alfred Wegener\'s hypothesis of Continental Drift?',
-        options: [
-          'Matching fossil distributions across continents',
-          'Similar rock types and mountain ranges on separated continents',
-          'Symmetrical magnetic stripes on the ocean floor',
-          'Evidence of ancient glaciations in tropical regions',
-        ],
-        correct: 2,
-        explanation: 'Symmetrical magnetic stripes on the ocean floor were crucial evidence for Seafloor Spreading, which came decades after Wegener\'s initial proposal and provided the mechanism for continental movement. The other options were all part of Wegener\'s original evidence for Continental Drift.',
-      },
     },
   },
   {
@@ -341,17 +244,6 @@ Understanding these boundary types is crucial for interpreting geological maps, 
 **Key Takeaway**: The interaction between tectonic plates at their boundaries—divergent, convergent, or transform—dictates the specific geological features, seismic activity, and volcanic processes observed in that region.`,
       keyTakeaway: 'The three types of plate boundaries—divergent, convergent, and transform—each produce distinct geological features and hazards, from mid-ocean ridges and volcanoes to deep trenches and mountain ranges.',
       actionItem: 'Sketch the three types of plate boundaries (divergent, convergent, transform) and label the direction of plate movement, key geological features (e.g., trench, ridge, volcanic arc), and typical earthquake depths for each.',
-      quiz: {
-        question: 'Which type of plate boundary is characterized by the formation of deep ocean trenches and volcanic island arcs?',
-        options: [
-          'Divergent boundary',
-          'Continental-continental convergent boundary',
-          'Oceanic-oceanic convergent boundary',
-          'Transform boundary',
-        ],
-        correct: 2,
-        explanation: 'Oceanic-oceanic convergent boundaries involve one oceanic plate subducting beneath another, leading to the formation of a deep ocean trench and a parallel chain of volcanic islands known as an island arc (e.g., the Mariana Islands).',
-      },
     },
   },
   {
@@ -391,17 +283,6 @@ Understanding the distribution and characteristics of earthquakes and volcanoes 
 **Key Takeaway**: Earthquakes result from the sudden release of stress along faults at plate boundaries, while volcanoes form where magma reaches the surface, primarily at divergent and convergent plate boundaries or over mantle hotspots.`,
       keyTakeaway: 'Earthquakes and volcanoes are direct consequences of plate tectonics, with earthquakes caused by stress release along faults and volcanoes forming at plate boundaries or hotspots where magma rises.',
       actionItem: 'Research a specific historic earthquake (e.g., 1906 San Francisco, 2004 Sumatra-Andaman) or volcanic eruption (e.g., 79 AD Vesuvius, 1980 Mount St. Helens) and identify its tectonic setting and the type of plate boundary or hotspot involved.',
-      quiz: {
-        question: 'Which type of volcano is typically associated with subduction zones and is known for explosive eruptions of viscous lava and ash?',
-        options: [
-          'Shield volcano',
-          'Fissure volcano',
-          'Stratovolcano (Composite volcano)',
-          'Cinder cone',
-        ],
-        correct: 2,
-        explanation: 'Stratovolcanoes, also known as composite volcanoes, are characteristic of subduction zones. Their magma is typically more viscous, leading to a buildup of pressure and explosive eruptions of ash, lava, and pyroclastic flows, forming steep-sided cones.',
-      },
     },
   },
   {
@@ -441,17 +322,6 @@ By systematically analyzing these geological clues, you can reconstruct the tect
 **Key Takeaway**: Interpreting geological maps and data, such as earthquake distribution, volcanic activity, and topography, allows us to accurately identify and understand the types of plate boundaries and the ongoing tectonic processes in a region.`,
       keyTakeaway: 'Analyzing geological data like earthquake patterns, volcanic locations, and topographical features enables identification of plate boundary types and their associated tectonic processes.',
       actionItem: 'Find a geological map of a tectonically active region (e.g., Japan, Iceland, the Pacific Northwest of the USA). Try to identify specific plate boundaries and label the associated features like trenches, volcanic arcs, or rift valleys based on the concepts you\'ve learned.',
-      quiz: {
-        question: 'You observe a map showing a linear chain of active volcanoes running parallel to a deep oceanic trench, with earthquakes occurring at varying depths from shallow near the trench to very deep beneath the volcanoes. What type of plate boundary does this describe?',
-        options: [
-          'Divergent boundary',
-          'Continental-continental convergent boundary',
-          'Oceanic-oceanic convergent boundary',
-          'Transform boundary',
-        ],
-        correct: 2,
-        explanation: 'This scenario perfectly describes an oceanic-oceanic convergent boundary. One oceanic plate subducts beneath another, forming a deep trench and an island arc of explosive volcanoes, with deep earthquakes indicating the descending slab.',
-      },
     },
   },
   {
@@ -498,17 +368,6 @@ Plate tectonics provides a framework for understanding not only the dramatic eve
 **Key Takeaway**: The rock cycle, mountain formation, and the distribution of mineral resources are intrinsically linked to plate tectonics, all operating and evolving over the vast timescales of Earth's geological history.`,
       keyTakeaway: 'The rock cycle, mountain building, and the formation of mineral resources are all driven by plate tectonics, unfolding over the immense spans of geological time.',
       actionItem: 'Research the formation of a specific mountain range (e.g., the Alps, the Rockies, the Urals) and identify the primary tectonic forces and plate boundary types responsible for its creation and evolution.',
-      quiz: {
-        question: 'Which type of rock is formed when existing rocks are subjected to intense heat and pressure without melting, often found in mountain ranges formed by continental collision?',
-        options: [
-          'Igneous rock',
-          'Sedimentary rock',
-          'Metamorphic rock',
-          'Extrusive rock',
-        ],
-        correct: 2,
-        explanation: 'Metamorphic rocks are formed when existing rocks (igneous, sedimentary, or other metamorphic rocks) are transformed by heat, pressure, or chemical alteration without melting. This process is common in the deep roots of mountain ranges formed by continental collisions.',
-      },
     },
   },
   {
@@ -536,17 +395,6 @@ Reflect on how this understanding transforms your view of the Earth. It's not a 
 **Key Takeaway**: Plate tectonics is the unifying framework that explains Earth's dynamic surface, connecting continental drift, seafloor spreading, plate boundaries, earthquakes, volcanoes, mountain building, the rock cycle, and the distribution of resources over geological time.`,
       keyTakeaway: 'Plate tectonics is the unifying theory in Earth Sciences, explaining the planet\'s dynamic features, hazards, and resource distribution across vast geological timescales.',
       actionItem: 'Consider how the knowledge of plate tectonics helps us understand and mitigate natural disasters in specific regions of the world (e.g., earthquake preparedness in Japan, tsunami warnings in the Pacific, volcanic hazard zoning near Mount Rainier).',
-      quiz: {
-        question: 'Which of the following phenomena is NOT directly explained or influenced by the theory of plate tectonics?',
-        options: [
-          'The formation of the Himalayan Mountains',
-          'The occurrence of deep-sea trenches',
-          'The daily cycle of tides in the oceans',
-          'The distribution of active volcanoes along the Pacific Rim',
-        ],
-        correct: 2,
-        explanation: 'The daily cycle of tides is primarily caused by the gravitational pull of the Moon and, to a lesser extent, the Sun on Earth\'s oceans, not by plate tectonic movements. All other options are direct consequences or features explained by plate tectonics.',
-      },
     },
   },
   {
@@ -584,17 +432,6 @@ This exercise requires you to connect the dots between topography, seismic patte
 **Key Takeaway**: Complex geological scenarios can be deciphered by integrating multiple lines of evidence, allowing us to accurately identify plate boundary types, predict geological processes, and understand the deep history of a region.`,
       keyTakeaway: 'Applying a comprehensive understanding of plate tectonics allows for the interpretation of complex geological data, enabling identification of plate boundaries and prediction of associated phenomena in any given region.',
       actionItem: 'Choose a lesser-known region of the world with active geology (e.g., the Aegean Sea, the Lesser Antilles, the Kamchatka Peninsula). Research its geological data and describe its tectonic setting, identifying plate boundary types, dominant geological features, and associated hazards.',
-      quiz: {
-        question: 'In the "Dragon\'s Back" scenario, the presence of a deep ocean trench, a parallel chain of explosive volcanoes, and earthquakes increasing in depth inland most strongly indicates which type of plate boundary?',
-        options: [
-          'Divergent boundary with a continental rift',
-          'Continental-continental convergent boundary',
-          'Oceanic-continental convergent boundary',
-          'Transform boundary',
-        ],
-        correct: 2,
-        explanation: 'This combination of features is characteristic of an oceanic-continental convergent boundary. The oceanic plate subducts beneath the continental plate, creating a deep trench, melting in the mantle wedge to form explosive continental arc volcanoes, and producing a Wadati-Benioff zone of earthquakes that deepens inland.',
-      },
     },
   },
 ];
@@ -628,17 +465,6 @@ Understanding the atmosphere is fundamental to comprehending everything from dai
 **Key Concept**: The atmosphere is a complex, dynamic system of gases essential for life, regulating temperature, and driving all weather phenomena.`,
       keyTakeaway: 'Earth\'s atmosphere is a crucial, dynamic system composed mainly of nitrogen and oxygen, vital for sustaining life and governing all weather and climate.',
       actionItem: 'Research the current concentration of carbon dioxide in Earth\'s atmosphere (in parts per million - ppm) and compare it to pre-industrial levels (around 280 ppm). What trends do you observe?',
-      quiz: {
-        question: 'Which two gases make up the vast majority (approximately 99%) of Earth\'s atmosphere?',
-        options: [
-          'Nitrogen and Oxygen',
-          'Oxygen and Carbon Dioxide',
-          'Nitrogen and Argon',
-          'Carbon Dioxide and Methane',
-        ],
-        correct: 0,
-        explanation: 'Nitrogen (about 78%) and Oxygen (about 21%) are the two most abundant gases in Earth\'s atmosphere, together comprising nearly 99% of its volume. Other gases like argon, carbon dioxide, and water vapor exist in much smaller, yet significant, quantities.',
-      },
     },
   },
   {
@@ -671,17 +497,6 @@ The outermost layer, the **exosphere**, gradually fades into outer space, starti
 **Key Concept**: Earth's atmosphere is divided into five main layers—troposphere, stratosphere, mesosphere, thermosphere, and exosphere—each characterized by distinct temperature gradients and specific atmospheric phenomena.`,
       keyTakeaway: 'The atmosphere is structured into five layers—troposphere, stratosphere, mesosphere, thermosphere, and exosphere—each with unique temperature profiles and roles, from housing weather to protecting against UV radiation and meteors.',
       actionItem: 'Imagine you are a scientific probe ascending through the atmosphere. Describe two distinct changes you would observe or measure as you pass from the troposphere into the stratosphere, and then from the mesosphere into the thermosphere.',
-      quiz: {
-        question: 'Which atmospheric layer contains the ozone layer and experiences a temperature increase with increasing altitude?',
-        options: [
-          'Troposphere',
-          'Stratosphere',
-          'Mesosphere',
-          'Thermosphere',
-        ],
-        correct: 1,
-        explanation: 'The stratosphere is unique because it contains the ozone layer, which absorbs harmful UV radiation from the sun. This absorption causes the temperature to increase with altitude in this layer, unlike the troposphere and mesosphere where temperature decreases with height.',
-      },
     },
   },
   {
@@ -715,17 +530,6 @@ The movement and interaction of these air masses, driven by pressure systems and
 **Key Concept**: Atmospheric pressure differences create winds and are organized into high-pressure (stable, clear weather) and low-pressure (unstable, stormy weather) systems, which, along with the movement of distinct air masses, dictate regional weather patterns.`,
       keyTakeaway: 'Atmospheric pressure differences drive wind and form high-pressure (clear skies) and low-pressure (stormy weather) systems, while large, uniform air masses (cP, mP, cT, mT) dictate regional temperature and humidity.',
       actionItem: 'Observe a local weather forecast for your area. Identify if a high or low-pressure system is influencing your weather and how it aligns with the expected conditions (e.g., clear skies for high pressure, rain for low pressure).',
-      quiz: {
-        question: 'Which type of atmospheric pressure system is typically associated with clear skies, calm winds, and stable weather conditions?',
-        options: [
-          'Low-pressure system',
-          'High-pressure system',
-          'Tropical depression',
-          'Monsoon trough',
-        ],
-        correct: 1,
-        explanation: 'High-pressure systems are characterized by descending air, which warms and dries, suppressing cloud formation and leading to fair, stable weather. Low-pressure systems, conversely, involve rising air, leading to cloud formation and often stormy conditions.',
-      },
     },
   },
   {
@@ -755,17 +559,6 @@ An **occluded front** is a more complex type of front that forms when a faster-m
 **Key Concept**: Weather fronts are boundaries between contrasting air masses that drive significant weather changes, with cold fronts bringing rapid, intense storms, warm fronts bringing prolonged, lighter precipitation, and stationary or occluded fronts producing more complex, extended weather patterns.`,
       keyTakeaway: 'Weather fronts—cold, warm, stationary, and occluded—are boundaries between air masses that generate distinct weather patterns, from intense thunderstorms to prolonged drizzles, depending on how the air masses interact.',
       actionItem: 'Next time you check the weather forecast, pay attention to whether any fronts are mentioned. If so, try to predict what kind of weather they will bring based on what you\'ve learned about their characteristics.',
-      quiz: {
-        question: 'Which type of weather front is typically associated with a rapid drop in temperature, a shift in wind direction, and often intense, short-lived thunderstorms?',
-        options: [
-          'Warm front',
-          'Stationary front',
-          'Cold front',
-          'Occluded front',
-        ],
-        correct: 2,
-        explanation: 'A cold front occurs when cold air rapidly displaces warm air, forcing it to rise quickly. This often leads to the development of cumulonimbus clouds, resulting in thunderstorms, heavy precipitation, and a noticeable temperature drop after the front passes.',
-      },
     },
   },
   {
@@ -809,17 +602,6 @@ Imagine a map showing a large 'L' over the Great Lakes region, surrounded by tig
 **Key Concept**: Weather maps use standardized symbols for isobars, pressure systems, fronts, and precipitation to visually represent atmospheric conditions, enabling short-term weather prediction.`,
       keyTakeaway: 'By understanding symbols for isobars, pressure systems, fronts, and wind on a weather map, one can interpret current atmospheric conditions and make basic short-term weather predictions.',
       actionItem: 'Find a current synoptic weather map online (e.g., from your national meteorological service or a major weather site like NOAA). Identify and describe at least one high-pressure system, one low-pressure system, and any fronts present. Based on these, make a simple 24-hour weather prediction for a specific region on the map.',
-      quiz: {
-        question: 'On a weather map, what do tightly spaced isobars typically indicate?',
-        options: [
-          'Light winds and calm conditions',
-          'Strong winds and a steep pressure gradient',
-          'High humidity and potential for fog',
-          'Rapidly rising temperatures',
-        ],
-        correct: 1,
-        explanation: 'Isobars connect points of equal atmospheric pressure. When they are tightly spaced, it signifies a rapid change in pressure over a short distance, known as a steep pressure gradient, which results in stronger winds as air moves quickly from high to low pressure.',
-      },
     },
   },
   {
@@ -856,17 +638,6 @@ Their intensity is measured by the Enhanced Fujita (EF) Scale (EF0-EF5), based o
 **Key Concept**: Thunderstorms, tropical cyclones (hurricanes/typhoons), and tornadoes are severe weather phenomena driven by specific atmospheric conditions, each with distinct formation processes and destructive capabilities.`,
       keyTakeaway: 'Severe weather includes thunderstorms (requiring moisture, instability, lift), tropical cyclones (needing warm ocean water, low shear, Coriolis effect), and tornadoes (often from supercells), each possessing unique formation mechanisms and destructive potential.',
       actionItem: 'Research the deadliest hurricane or tornado in recorded history for your region or country. What were its impacts on human life and infrastructure? How have warning systems improved since then?',
-      quiz: {
-        question: 'Which of the following conditions is essential for the formation of a tropical cyclone (hurricane)?',
-        options: [
-          'Very cold ocean waters below 10°C (50°F)',
-          'Strong vertical wind shear that tears storms apart',
-          'Warm ocean waters of at least 26.5°C (80°F) to a significant depth',
-          'Formation directly on the Earth\'s equator',
-        ],
-        correct: 2,
-        explanation: 'Tropical cyclones require warm ocean waters (at least 26.5°C or 80°F) to a sufficient depth to provide the necessary moisture and latent heat energy. They also need low vertical wind shear and the Coriolis effect (which is absent at the equator) to develop and organize.',
-      },
     },
   },
   {
@@ -901,17 +672,6 @@ Our atmosphere is an interconnected system, sensitive to changes in its composit
 **Key Concept**: Weather is short-term atmospheric conditions, while climate is long-term averages. Human activities, primarily through increased greenhouse gas emissions, are altering the atmosphere's composition, intensifying the greenhouse effect, and leading to global climate change with significant impacts on future weather patterns.`,
       keyTakeaway: 'The distinction between short-term weather and long-term climate is crucial, as human activities, mainly through increased greenhouse gases, are altering the atmosphere\'s composition, intensifying the greenhouse effect, and driving global climate change with profound impacts on future weather patterns.',
       actionItem: 'Reflect on how your daily life is influenced by weather (e.g., clothing choices, travel, mood). Then, consider how projected changes in climate might affect these aspects in your region (e.g., more frequent heatwaves, changes in seasonal precipitation). Write down one practical change you could make to reduce your personal carbon footprint.',
-      quiz: {
-        question: 'What is the primary difference between "weather" and "climate"?',
-        options: [
-          'Weather refers to atmospheric conditions over a specific short period, while climate is the average weather patterns over a long period.',
-          'Weather describes conditions in the troposphere, while climate describes conditions in the stratosphere.',
-          'Weather is influenced by human activities, while climate is entirely natural.',
-          'Weather focuses on temperature and humidity, while climate focuses only on precipitation.',
-        ],
-        correct: 0,
-        explanation: 'Weather describes the atmospheric conditions (temperature, precipitation, wind, etc.) at a particular place and time. Climate, on the other hand, refers to the long-term average of these weather patterns in a region, typically calculated over decades.',
-      },
     },
   },
   {
@@ -946,17 +706,6 @@ This integrated understanding of atmospheric layers, pressure systems, air masse
 **Key Concept**: Accurate weather forecasting integrates knowledge of atmospheric layers, pressure systems, air masses, fronts, and severe storm mechanisms, utilizing advanced numerical models and real-time observations, while acknowledging the inherent chaotic nature of the atmosphere.`,
       keyTakeaway: 'Effective weather forecasting requires integrating knowledge of atmospheric layers, pressure systems, fronts, and severe storm mechanisms, using advanced numerical models and observations to predict conditions, despite the atmosphere\'s inherent chaotic nature.',
       actionItem: 'Imagine you are a meteorologist presenting a 60-second weather report for tomorrow on a local news channel. Describe the expected weather for your city, incorporating at least three specific atmospheric concepts learned in this level (e.g., a high-pressure system, a warm front, or the potential for thunderstorms).',
-      quiz: {
-        question: 'A meteorologist observes a rapidly developing low-pressure system, a strong cold front advancing into warm, moist air, and significant upper-level wind shear. What severe weather phenomenon is most likely to be a primary concern in this scenario?',
-        options: [
-          'A prolonged period of light drizzle from a stationary front',
-          'Widespread clear skies and calm conditions from a high-pressure system',
-          'The formation of supercell thunderstorms and potential for tornadoes',
-          'The development of a tropical cyclone in a mid-latitude landlocked area',
-        ],
-        correct: 2,
-        explanation: 'The combination of a strong low-pressure system, a cold front forcing warm, moist air to rise rapidly (instability), and significant wind shear are classic ingredients for the development of severe supercell thunderstorms, which are the primary producers of tornadoes. Tropical cyclones require warm ocean waters, and the other options describe conditions contrary to a rapidly developing severe weather event.',
-      },
     },
   },
 ];
@@ -990,17 +739,6 @@ The deep sea, still largely unexplored, holds mysteries about unique life forms 
 **Key Concept**: Oceanography is an interdisciplinary science essential for understanding Earth's climate, biodiversity, and geological processes, highlighting the ocean's profound influence on our planet. The ocean's vastness and complexity mean that much remains to be discovered, making it a frontier for ongoing scientific exploration.`,
       keyTakeaway: 'Oceans are fundamental to Earth\'s systems and life, encompassing diverse scientific fields that are crucial for understanding our planet and its future.',
       actionItem: 'Research a specific oceanographic expedition or discovery that fascinates you, like the Challenger expedition or the discovery of hydrothermal vents.',
-      quiz: {
-        question: 'Which percentage best represents the Earth\'s surface covered by oceans?',
-        options: [
-          '71%',
-          '50%',
-          '85%',
-          '60%',
-        ],
-        correct: 0,
-        explanation: 'Oceans cover approximately 71% of the Earth\'s surface, making our planet truly the "Blue Planet." This vast expanse of water plays a critical role in regulating global climate and supporting life.',
-      },
     },
   },
   {
@@ -1022,17 +760,6 @@ Another important concept is **Ekman transport**, which describes the net motion
 Major gyres, such as the North Pacific Gyre and the South Atlantic Gyre, are formed by a combination of prevailing winds, the Coriolis effect, and continental landmasses. These gyres are not just pathways for water; they are vital for redistributing heat from the equator to the poles, influencing global weather patterns, and transporting marine organisms and even pollutants across vast distances. For instance, the Great Pacific Garbage Patch, a notorious accumulation of marine debris, is trapped within the North Pacific Gyre. Understanding these dynamics is essential for climate modeling and marine conservation.`,
       keyTakeaway: 'Surface ocean currents are driven by wind and shaped by the Coriolis effect, forming large gyres that redistribute heat, influence global climate, and transport marine materials.',
       actionItem: 'Trace the path of the North Atlantic Gyre on a world map and identify the countries whose climates are significantly warmed by the Gulf Stream, a key component of this gyre.',
-      quiz: {
-        question: 'What is the primary force that initiates most ocean surface currents?',
-        options: [
-          'Wind friction on the ocean surface',
-          'Gravitational pull of the Moon',
-          'Differences in water density',
-          'Underwater volcanic activity',
-        ],
-        correct: 0,
-        explanation: 'Ocean surface currents are primarily initiated by the friction between global winds and the ocean\'s surface. These winds transfer energy to the water, setting it in motion, which is then influenced by other factors like the Coriolis effect.',
-      },
     },
   },
   {
@@ -1056,17 +783,6 @@ The American oceanographer Wallace Broecker popularized the concept of the "Grea
 **Key Concept**: Thermohaline circulation is a global, density-driven "conveyor belt" that distributes heat, nutrients, and carbon throughout the deep ocean, playing a critical role in Earth's climate system.`,
       keyTakeaway: 'Thermohaline circulation, driven by density differences from temperature and salinity, is a global "conveyor belt" critical for distributing heat, carbon, and nutrients throughout the deep ocean.',
       actionItem: 'Diagram the path of the thermohaline conveyor belt, labeling key sinking regions (e.g., North Atlantic, Antarctica) and general directions of deep water flow.',
-      quiz: {
-        question: 'What two properties of seawater primarily drive thermohaline circulation?',
-        options: [
-          'Temperature and salinity',
-          'Wind speed and direction',
-          'Ocean depth and pressure',
-          'Lunar and solar gravitational pull',
-        ],
-        correct: 0,
-        explanation: 'Thermohaline circulation is driven by differences in water density, which are primarily controlled by temperature (thermo) and salinity (haline). Cold, salty water is denser and sinks, initiating the deep ocean currents.',
-      },
     },
   },
   {
@@ -1090,17 +806,6 @@ However, coral reefs are among the most threatened ecosystems on Earth. They fac
 **Key Concept**: Coral reefs are critical biodiversity hotspots providing essential ecosystem services, but they face severe, interconnected threats from ocean warming and acidification due to climate change.`,
       keyTakeaway: 'Marine ecosystems, particularly coral reefs, are biodiversity hotspots providing essential services, but face severe threats from climate change and human activities like pollution and overfishing.',
       actionItem: 'Research a specific marine protected area (MPA) that includes coral reefs, such as Papahānaumokuākea Marine National Monument, and analyze its conservation strategies and challenges.',
-      quiz: {
-        question: 'What is the primary cause of coral bleaching?',
-        options: [
-          'Ocean warming causing corals to expel symbiotic algae',
-          'Increased ocean salinity due to evaporation',
-          'Overfishing of herbivorous fish species',
-          'Volcanic eruptions releasing ash into the ocean',
-        ],
-        correct: 0,
-        explanation: 'Coral bleaching occurs when rising ocean temperatures cause corals to expel the symbiotic algae (zooxanthellae) living in their tissues. Without these algae, corals lose their primary food source and color, leading to their eventual death if conditions persist.',
-      },
     },
   },
   {
@@ -1124,17 +829,6 @@ Adaptations of deep-sea creatures are fascinating. Many exhibit **bioluminescenc
 **Key Concept**: The deep sea is an extreme, largely unexplored environment that supports unique chemosynthetic ecosystems and organisms with extraordinary adaptations, continuously revealed by advanced exploration technologies.`,
       keyTakeaway: 'The deep sea is a vast, extreme, and largely unexplored frontier, home to unique life forms adapted to its harsh conditions, continuously revealed by advanced technology like ROVs and submersibles.',
       actionItem: 'Choose a specific deep-sea creature (e.g., Anglerfish, Giant Squid, Yeti Crab) or a deep-sea exploration mission (e.g., the discovery of hydrothermal vents, James Cameron\'s Challenger Deep dive) and write a short paragraph describing its significance and what makes it extraordinary.',
-      quiz: {
-        question: 'What is the primary source of energy for ecosystems found around deep-sea hydrothermal vents?',
-        options: [
-          'Chemosynthesis performed by bacteria',
-          'Photosynthesis from sunlight penetrating deep water',
-          'Energy derived from decaying organic matter falling from the surface',
-          'Geothermal heat directly consumed by organisms',
-        ],
-        correct: 0,
-        explanation: 'Deep-sea hydrothermal vent ecosystems rely on chemosynthesis, where specialized bacteria convert chemical compounds, primarily hydrogen sulfide, into energy. This process forms the base of the food web in environments completely devoid of sunlight.',
-      },
     },
   },
   {
@@ -1158,17 +852,6 @@ When the Sun, Moon, and Earth are aligned (during new and full moons), their gra
 **Key Concept**: Ocean chemistry, including its buffering capacity for carbon, is being altered by human-induced ocean acidification, while tides are a predictable consequence of lunar and solar gravitational forces that shape coastal environments.`,
       keyTakeaway: 'Ocean chemistry is vital for marine life and global climate regulation but is threatened by acidification, while tides are a predictable consequence of celestial mechanics, significantly impacting coastal environments.',
       actionItem: 'Observe local tide charts for a week and identify patterns corresponding to spring or neap tides, noting the moon\'s phase during these periods. Consider how these tides affect local coastal activities or ecosystems.',
-      quiz: {
-        question: 'What is the primary cause of ocean acidification?',
-        options: [
-          'Absorption of excess atmospheric carbon dioxide (CO2) by the ocean',
-          'Runoff of acidic pollutants from land into coastal waters',
-          'Increased volcanic activity releasing sulfur into the ocean',
-          'Decomposition of organic matter in deep-sea trenches',
-        ],
-        correct: 0,
-        explanation: 'Ocean acidification is primarily caused by the ocean absorbing excess carbon dioxide (CO2) from the atmosphere, largely from human activities. This CO2 reacts with seawater to form carbonic acid, increasing the ocean\'s acidity and lowering its pH.',
-      },
     },
   },
   {
@@ -1197,17 +880,6 @@ Reflecting on the lessons in this level, it becomes clear that ocean circulation
 **Key Concept**: Sea level rise, driven by thermal expansion and melting ice, poses significant threats to coastal communities and ecosystems, highlighting the urgent need for global action to protect ocean health from a range of human-induced pressures.`,
       keyTakeaway: 'Sea level rise, driven by thermal expansion and melting ice, poses significant threats to coastal communities and ecosystems, highlighting the urgent need for global action to protect ocean health from various human-induced pressures.',
       actionItem: 'Reflect on how your daily actions might indirectly impact ocean health (e.g., energy consumption, waste generation). Identify one specific change you could make to reduce your ecological footprint and contribute to ocean conservation.',
-      quiz: {
-        question: 'Which of the following is NOT a primary cause of global sea level rise?',
-        options: [
-          'Increased evaporation of ocean water',
-          'Thermal expansion of ocean water',
-          'Melting of glaciers and ice sheets',
-          'Changes in land ice storage',
-        ],
-        correct: 0,
-        explanation: 'Increased evaporation of ocean water does not directly cause global sea level rise, as the evaporated water eventually returns to the Earth\'s surface as precipitation. The primary drivers are thermal expansion and the melting of land-based ice.',
-      },
     },
   },
   {
@@ -1233,17 +905,6 @@ However, the challenge is not just scientific or technological; it is also socie
 **Key Concept**: The ocean is a complex, interconnected system facing unprecedented, human-induced challenges, requiring integrated global solutions, scientific understanding, technological innovation, and a collective commitment to sustainability for its future health.`,
       keyTakeaway: 'The ocean is a complex, interconnected system facing unprecedented challenges, requiring integrated global solutions, scientific understanding, and a collective commitment to sustainability for its future.',
       actionItem: 'Design a hypothetical public awareness campaign for a specific ocean issue (e.g., plastic pollution, coral reef protection, sustainable seafood) targeting a local community. Outline its key messages, target audience, and proposed activities or calls to action.',
-      quiz: {
-        question: 'Which of the following best describes the primary challenge in addressing global ocean health issues?',
-        options: [
-          'The interconnectedness of ocean systems and the global nature of human impacts requiring international cooperation.',
-          'The lack of advanced technology to study deep-sea environments effectively.',
-          'The inherent stability of ocean systems, making them resistant to change.',
-          'The limited number of species found in ocean ecosystems.',
-        ],
-        correct: 0,
-        explanation: 'The primary challenge lies in the complex interconnectedness of ocean systems and the global scale of human impacts, such as climate change and pollution. This necessitates widespread international cooperation and integrated solutions, rather than isolated efforts.',
-      },
     },
   },
 ];
@@ -1279,17 +940,6 @@ Understanding this distinction is crucial for comprehending climate change. A si
 The scientific study of climate began to formalize in the 19th and 20th centuries, with pioneers like Wladimir Köppen developing climate classification systems based on vegetation and temperature/precipitation data. Modern climate science uses vast datasets, satellite observations, and sophisticated models to analyze and predict these long-term trends, helping us understand the Earth's past, present, and future.`,
       keyTakeaway: 'Climate is the long-term average of weather, while weather is the short-term atmospheric conditions at a specific time and place.',
       actionItem: 'For one week, observe your local weather daily (temperature, rain, sun). At the end of the week, consider how this week\'s weather compares to your region\'s typical climate for this time of year.',
-      quiz: {
-        question: 'Which of the following best describes the difference between climate and weather?',
-        options: [
-          'Climate is the average weather over decades, while weather is the atmospheric conditions at a specific time and place.',
-          'Climate refers to daily temperature fluctuations, while weather refers to seasonal patterns.',
-          'Weather is predictable, while climate is entirely unpredictable.',
-          'Climate only considers temperature, while weather considers all atmospheric factors.',
-        ],
-        correct: 0,
-        explanation: 'Climate represents the long-term average of weather patterns in a region, typically over 30 years or more, including averages, variations, and extremes. Weather, in contrast, describes the immediate atmospheric conditions at a particular location and time, which can change rapidly.',
-      },
     },
   },
   {
@@ -1322,17 +972,6 @@ Today, atmospheric CO₂ concentrations have risen from pre-industrial levels of
 The consequences of an enhanced greenhouse effect include rising global temperatures, melting glaciers and ice sheets, sea-level rise, and more frequent and intense extreme weather events, impacting ecosystems and human societies worldwide.`,
       keyTakeaway: 'The natural greenhouse effect is crucial for life, but human-induced increases in greenhouse gas concentrations are causing an enhanced greenhouse effect and global warming.',
       actionItem: 'Research the current atmospheric CO₂ concentration using data from reputable sources like NOAA or Mauna Loa Observatory. Compare it to historical pre-industrial levels and reflect on the rate of increase.',
-      quiz: {
-        question: 'What is the primary difference between the natural and enhanced greenhouse effect?',
-        options: [
-          'The enhanced greenhouse effect is caused by human activities increasing greenhouse gas concentrations, while the natural one is a vital Earth process.',
-          'The natural greenhouse effect traps shortwave radiation, while the enhanced one traps longwave radiation.',
-          'The natural greenhouse effect involves only water vapor, while the enhanced one involves CO₂.',
-          'The enhanced greenhouse effect cools the planet, while the natural one warms it.',
-        ],
-        correct: 0,
-        explanation: 'The natural greenhouse effect is a fundamental process involving naturally occurring greenhouse gases that keeps Earth warm enough for life. The enhanced greenhouse effect refers to the additional warming caused by human activities that significantly increase the concentration of these gases, primarily CO₂, CH₄, and N₂O, leading to global warming.',
-      },
     },
   },
   {
@@ -1365,17 +1004,6 @@ Key proxy data sources include:
 By combining and cross-referencing data from multiple proxy sources, paleoclimatologists construct a comprehensive picture of Earth's climate history, providing essential context for understanding current climate change. This historical perspective reveals that while Earth's climate has always changed, the current rate of warming is unprecedented in the geological record.`,
       keyTakeaway: 'Paleoclimatology uses natural archives like ice cores, tree rings, and sediment cores to reconstruct Earth\'s ancient climates, revealing past ice ages and providing critical context for current climate change.',
       actionItem: 'Explore online resources (e.g., NOAA Paleoclimatology) to see examples of ice core data or tree ring chronologies. Observe how scientists use these proxies to infer past temperatures or atmospheric compositions.',
-      quiz: {
-        question: 'Which of the following is NOT a primary source of proxy data used in paleoclimatology?',
-        options: [
-          'Satellite imagery from the last 5 years',
-          'Ice cores from Antarctica',
-          'Tree rings from ancient forests',
-          'Ocean sediment cores',
-        ],
-        correct: 0,
-        explanation: 'Satellite imagery provides direct, modern observations, not proxy data for ancient climates. Ice cores, tree rings, and ocean sediment cores are all crucial sources of proxy data, offering indirect evidence of past atmospheric composition, temperature, and environmental conditions over thousands to millions of years.',
-      },
     },
   },
   {
@@ -1412,17 +1040,6 @@ There are three primary Milankovitch cycles:
 Milankovitch's theory was largely confirmed in the 1970s and 1980s through analysis of deep-sea sediment cores and ice cores, which showed strong correlations between these orbital cycles and past climate changes. While Milankovitch cycles are a primary driver of natural long-term climate shifts, it's important to note that they operate over tens to hundreds of thousands of years. The rapid warming observed in the last century cannot be explained by these cycles; rather, it is attributed to human-induced greenhouse gas emissions.`,
       keyTakeaway: 'Milankovitch cycles—variations in Earth\'s orbital eccentricity, axial tilt (obliquity), and axial wobble (precession)—are natural astronomical drivers of long-term climate changes, particularly ice ages, by altering the distribution of solar radiation.',
       actionItem: 'Visualize each Milankovitch cycle using online animations or diagrams. Consider how a change in each cycle would affect the amount of sunlight reaching the poles during summer, and how this relates to ice sheet growth.',
-      quiz: {
-        question: 'Which Milankovitch cycle describes the wobble of Earth\'s axis, affecting the timing of seasons relative to Earth\'s orbital position?',
-        options: [
-          'Precession',
-          'Eccentricity',
-          'Obliquity',
-          'Insolation',
-        ],
-        correct: 0,
-        explanation: 'Precession refers to the wobble of Earth\'s axis, changing its orientation relative to the stars and the timing of the solstices and equinoxes in Earth\'s orbit. Eccentricity describes the shape of Earth\'s orbit, and obliquity describes the tilt of Earth\'s axis.',
-      },
     },
   },
   {
@@ -1465,17 +1082,6 @@ These human-induced fluxes are much faster than natural removal processes, leadi
 **Key Concept**: The global carbon cycle involves carbon moving between the atmosphere, oceans, land, and lithosphere, with human activities significantly disrupting its natural balance by rapidly adding carbon to the atmosphere.`,
       keyTakeaway: 'The carbon cycle is the fundamental process governing carbon\'s movement through Earth\'s systems, and human actions like burning fossil fuels and deforestation are rapidly unbalancing it, leading to increased atmospheric CO₂.',
       actionItem: 'Draw a simplified diagram of the carbon cycle, labeling the major reservoirs (atmosphere, ocean, land, lithosphere) and the key fluxes (photosynthesis, respiration, combustion, ocean exchange, fossil fuel formation). Highlight where human activities are significantly impacting the cycle.',
-      quiz: {
-        question: 'Which of the following human activities contributes most significantly to the rapid increase of CO₂ in the atmosphere?',
-        options: [
-          'Burning of fossil fuels for energy',
-          'Volcanic eruptions',
-          'Ocean absorption of CO₂',
-          'Photosynthesis by plants',
-        ],
-        correct: 0,
-        explanation: 'The burning of fossil fuels (coal, oil, natural gas) releases carbon that has been sequestered in the Earth\'s crust for millions of years, rapidly adding large quantities of CO₂ to the atmosphere. Volcanic eruptions are a natural, slower source; ocean absorption and photosynthesis are natural sinks, though their capacity is being overwhelmed.',
-      },
     },
   },
   {
@@ -1514,17 +1120,6 @@ Key findings consistently highlighted in IPCC Assessment Reports (e.g., the Sixt
 The IPCC does not conduct its own research but rather synthesizes thousands of peer-reviewed scientific papers, providing policymakers with a comprehensive and authoritative scientific assessment. Its reports form the scientific basis for international climate negotiations and policies.`,
       keyTakeaway: 'Climate models are essential tools for projecting future climate scenarios, and the IPCC synthesizes global scientific research to provide authoritative assessments confirming human-caused global warming and the urgent need for emission reductions.',
       actionItem: 'Visit the IPCC website (www.ipcc.ch) and browse the summaries for policymakers of their latest assessment reports. Identify one key finding or projected impact that resonates with you.',
-      quiz: {
-        question: 'What is the primary function of the Intergovernmental Panel on Climate Change (IPCC)?',
-        options: [
-          'To synthesize and assess peer-reviewed scientific information on climate change for policymakers.',
-          'To conduct original climate research and experiments.',
-          'To enforce international climate change policies and regulations.',
-          'To develop and run Earth system models for climate projections.',
-        ],
-        correct: 0,
-        explanation: 'The IPCC\'s primary function is to provide objective, comprehensive scientific assessments of climate change by synthesizing thousands of peer-reviewed papers. It does not conduct its own research, enforce policies, or directly develop models, although it uses the outputs of climate modeling research.',
-      },
     },
   },
   {
@@ -1552,17 +1147,6 @@ This knowledge isn't just academic; it has profound implications for every aspec
 Reflecting on these concepts, it becomes clear that climate change is not just an environmental issue, but a complex challenge intertwined with economic, social, and ethical considerations. Our role, both individually and collectively, in shaping the planet's future is immense.`,
       keyTakeaway: 'Understanding climate science reveals the interconnectedness of Earth\'s systems, the significant human impact on global warming, and the urgent need for collective action based on scientific consensus.',
       actionItem: 'Consider one aspect of your daily life (e.g., food, transport, energy use) and reflect on how it connects to the global carbon cycle. Think about one small change you could make to reduce your carbon footprint.',
-      quiz: {
-        question: 'Why is the current rate of global warming considered unprecedented despite Earth\'s history of natural climate changes?',
-        options: [
-          'The current warming is driven primarily by human-induced greenhouse gas emissions, occurring much faster than natural cycles.',
-          'Past climate changes, like ice ages, were much less severe than current warming trends.',
-          'Milankovitch cycles are currently causing rapid warming, which is a new phenomenon.',
-          'Paleoclimatology only studies cooling periods, not warming periods.',
-        ],
-        correct: 0,
-        explanation: 'While Earth has experienced natural climate changes throughout its history, the current warming trend is unique due to its rapid rate and its primary driver: human-induced increases in greenhouse gas concentrations. Natural cycles like Milankovitch cycles operate over tens to hundreds of thousands of years, far slower than the warming observed in the last century.',
-      },
     },
   },
   {
@@ -1595,17 +1179,6 @@ Based on your knowledge from this level, answer the following questions:
 Take your time to connect the dots between **Milankovitch cycles**, **paleoclimatology**, the **carbon cycle**, and the **enhanced greenhouse effect** as revealed by this hypothetical data.`,
       keyTakeaway: 'This challenge demonstrates how to integrate paleoclimate data, natural climate drivers, and modern observations to understand Earth\'s climate history and the distinct nature of current human-induced warming.',
       actionItem: 'Write down your answers to the challenge questions, ensuring you use scientific terminology learned in this level and provide specific reasoning based on the provided data.',
-      quiz: {
-        question: 'Based on the challenge scenario, what is the most compelling evidence that the recent warming trend is distinct from natural climate cycles?',
-        options: [
-          'The unprecedented rapid increase in CO₂ concentrations above 420 ppm, deviating sharply from the historical 180-280 ppm range and the 100,000-year cycle.',
-          'The regular 100,000-year oscillations in oxygen isotope ratios.',
-          'The presence of pollen from tundra species in colder layers.',
-          'The fact that deep-sea sediment cores preserve climate records.',
-        ],
-        correct: 0,
-        explanation: 'The most compelling evidence is the dramatic and rapid increase in CO₂ concentrations to over 420 ppm in the most recent layers, far exceeding the natural range (180-280 ppm) observed over the preceding 500,000 years and breaking from the natural 100,000-year cycle. This indicates an external, non-natural forcing, consistent with human-induced emissions.',
-      },
     },
   },
 ];
@@ -1639,17 +1212,6 @@ Human activities and climate change are increasingly influencing the frequency a
 **Key Concept**: Natural disasters are extreme natural hazards that cause significant damage and loss. Their study involves understanding Earth's dynamic processes and the complex interplay between natural events and human society, a challenge exacerbated by climate change and increasing global population density in vulnerable areas.`,
       keyTakeaway: 'Natural disasters are powerful natural events with significant societal impact, and their increasing threat is influenced by both Earth\'s natural processes and human factors like climate change.',
       actionItem: 'Reflect on a natural disaster you\'ve heard about in the news. What type was it, and what were its primary impacts?',
-      quiz: {
-        question: 'Which of the following best defines a natural disaster?',
-        options: [
-          'An extreme natural hazard that causes significant loss of life, property damage, and societal disruption.',
-          'Any natural event, regardless of its impact on human populations.',
-          'A predictable geological event that occurs regularly in specific regions.',
-          'A human-caused environmental catastrophe mistaken for a natural event.',
-        ],
-        correct: 0,
-        explanation: 'A natural disaster is specifically defined by its significant negative impact on human populations and infrastructure, distinguishing it from general natural hazards that may not cause widespread harm.',
-      },
     },
   },
   {
@@ -1677,17 +1239,6 @@ While precise prediction is not yet possible, scientists employ sophisticated **
 Instead of prediction, the focus has shifted towards **earthquake early warning (EEW) systems**. These systems leverage the speed difference between seismic waves: P-waves (compressional, faster, less destructive) arrive before S-waves (shear, slower, more destructive). Sensors near the epicenter detect P-waves and quickly transmit data, allowing seconds to tens of seconds of warning before S-waves arrive at more distant locations. Systems like ShakeAlert in the U.S. and Japan's JMA system provide crucial moments for people to "Drop, Cover, and Hold On" and for automated systems to shut down critical infrastructure.`,
       keyTakeaway: 'Precise earthquake prediction remains scientifically unfeasible, but advanced monitoring helps assess long-term risks, and early warning systems provide crucial seconds of notice before strong shaking.',
       actionItem: 'Research the earthquake early warning system in your region or a region prone to earthquakes. How much warning time can it provide?',
-      quiz: {
-        question: 'What is the primary reason why precise earthquake prediction (time, location, magnitude) remains an elusive goal?',
-        options: [
-          'The highly complex and unpredictable nature of fault ruptures and stress accumulation.',
-          'Lack of advanced seismic monitoring equipment globally.',
-          'Scientists have not yet developed any theoretical models for earthquake behavior.',
-          'Earthquakes are entirely random events with no geological precursors.',
-        ],
-        correct: 0,
-        explanation: 'The complexity of fault mechanics, including rock properties and stress interactions, makes it extremely difficult to pinpoint when and where a fault will rupture with precision. While precursors exist, they are often inconsistent.',
-      },
     },
   },
   {
@@ -1726,17 +1277,6 @@ Once generated, tsunamis can travel across entire ocean basins at speeds compara
 When a potential tsunami-generating earthquake occurs, seismologists assess the seismic data, and if a tsunami is likely, warnings are issued. The DART buoys then provide crucial confirmation and real-time data on wave propagation. These systems offer precious minutes to hours for coastal communities to evacuate.`,
       keyTakeaway: 'Volcanoes are monitored through seismic activity, ground deformation, and gas emissions, enabling more reliable short-term forecasts, while tsunamis, primarily caused by submarine earthquakes, are detected and warned against by seismographs and deep-ocean buoys (DART).',
       actionItem: 'Explore the current alert level for a well-known volcano (e.g., Yellowstone, Mount Rainier, Sakurajima). What monitoring data is available for it?',
-      quiz: {
-        question: 'Which of the following is NOT a primary method used by volcanologists to monitor active volcanoes for signs of an impending eruption?',
-        options: [
-          'Monitoring changes in ocean currents around the volcano.',
-          'Measuring ground deformation using GPS and tiltmeters.',
-          'Analyzing changes in the composition and volume of volcanic gases.',
-          'Detecting increased seismic activity beneath the volcano.',
-        ],
-        correct: 0,
-        explanation: 'While ocean currents can be influenced by large-scale geological events, they are not a direct or primary indicator of an impending volcanic eruption. The other options are standard and effective volcanic monitoring techniques.',
-      },
     },
   },
   {
@@ -1774,17 +1314,6 @@ Causes of drought often involve persistent high-pressure systems diverting storm
 The impacts of drought are far-reaching: crop failure, livestock deaths, food insecurity, increased risk of wildfires, dust storms, reduced hydropower generation, and social unrest. Managing drought involves water conservation, developing drought-resistant crops, improving irrigation efficiency, and implementing early warning systems based on precipitation forecasts and soil moisture monitoring. Climate change is projected to increase the frequency and intensity of both floods and droughts in many regions.`,
       keyTakeaway: 'Floods result from excessive water overwhelming land, caused by heavy rain, snowmelt, or storm surges, while droughts are prolonged periods of water shortage due to insufficient rainfall, with both extremes exacerbated by climate change.',
       actionItem: 'Investigate the historical flood and drought patterns in your local area or country. What were the main causes and impacts?',
-      quiz: {
-        question: 'Which of the following is a primary cause of hydrological drought?',
-        options: [
-          'Reduced water levels in reservoirs, lakes, and rivers due to prolonged low rainfall.',
-          'An immediate overflow of river banks after a sudden heavy downpour.',
-          'Insufficient soil moisture specifically impacting agricultural crops.',
-          'A persistent high-pressure system diverting all storm tracks from a region.',
-        ],
-        correct: 0,
-        explanation: 'Hydrological drought specifically refers to the impact on surface and subsurface water supplies, manifesting as reduced water levels in natural and artificial storage bodies. While low rainfall (meteorological drought) is the precursor, hydrological drought describes the resulting water deficit in these systems.',
-      },
     },
   },
   {
@@ -1824,17 +1353,6 @@ Mitigation strategies focus on breaking the fire triangle and reducing vulnerabi
 The 2018 Camp Fire in California, which became the deadliest wildfire in state history, highlighted the devastating consequences when all these factors align – extreme drought, high winds, and dense fuels, combined with an ignition source in a vulnerable area. Effective risk assessment and proactive mitigation are paramount to reducing future losses.`,
       keyTakeaway: 'Wildfires are driven by the fire triangle (fuel, oxygen, heat) and influenced by weather, topography, and fuel characteristics, with risk assessment and mitigation focusing on fuel management, ignition prevention, and early detection.',
       actionItem: 'Imagine you live in a wildfire-prone area. Research and list three specific actions you would take to create a "defensible space" around your home, based on current wildfire safety guidelines.',
-      quiz: {
-        question: 'Which of the following factors would generally cause a wildfire to spread *faster*?',
-        options: [
-          'Strong winds and uphill slopes.',
-          'High humidity and dense, moist vegetation.',
-          'Flat terrain and light rain.',
-          'A lack of oxygen due to smoke accumulation.',
-        ],
-        correct: 0,
-        explanation: 'Strong winds significantly increase fire spread by pushing flames and carrying embers, while uphill slopes allow flames to preheat fuels above them more effectively, accelerating the fire\'s ascent. The other options describe conditions that would slow or suppress a fire.',
-      },
     },
   },
   {
@@ -1877,17 +1395,6 @@ An effective EWS is a system of integrated tools and procedures designed to dete
 The development of the Indian Ocean Tsunami Warning and Mitigation System (IOTWMS) after the devastating 2004 tsunami is a prime example of international cooperation in establishing a comprehensive EWS, integrating seismic data, DART buoys, and communication networks across numerous countries. These systems transform potential disasters into manageable hazards by providing the gift of time.`,
       keyTakeaway: 'Disaster preparedness involves comprehensive planning, education, and resource management, while effective early warning systems (EWS) integrate risk knowledge, hazard monitoring, clear communication, and community response capabilities to provide crucial time for action.',
       actionItem: 'Create a basic emergency contact list for your household, including family members, local emergency services, and out-of-area contacts. Discuss where you would meet if you had to evacuate your home.',
-      quiz: {
-        question: 'According to the UN Office for Disaster Risk Reduction (UNDRR), which of the following is NOT one of the four key elements of an effective Early Warning System?',
-        options: [
-          'Complete elimination of all natural disaster risks.',
-          'Risk knowledge, including data collection and assessment.',
-          'Monitoring and warning services with scientific capacity.',
-          'Dissemination and communication of warnings to at-risk populations.',
-        ],
-        correct: 0,
-        explanation: 'An effective EWS aims to mitigate risks and provide timely warnings, but it cannot completely eliminate natural disaster risks. The other options are indeed fundamental components of a robust early warning system according to UNDRR guidelines.',
-      },
     },
   },
   {
@@ -1924,17 +1431,6 @@ Understanding these interconnected systems, from the carbon cycle's impact on cl
 As we move forward, the challenge is not to stop natural hazards – that's impossible – but to minimize their transformation into human disasters. This requires a deep scientific understanding, courageous policy decisions, and a collective commitment to creating a more sustainable and resilient future for all.`,
       keyTakeaway: 'Building resilience against natural disasters requires understanding the interconnectedness of Earth\'s systems and human impacts, shifting towards proactive risk reduction, and integrating scientific knowledge with community-based adaptation strategies.',
       actionItem: 'Consider a community you are familiar with. What specific natural disaster risks does it face? How resilient do you think it is, and what are one or two practical steps that could enhance its resilience?',
-      quiz: {
-        question: 'Which of the following best describes the concept of "resilience" in the context of natural disasters?',
-        options: [
-          'The capacity of communities and systems to adapt, withstand, and rapidly recover from disruptions.',
-          'The complete elimination of all natural hazards through advanced technology.',
-          'The ability of a region to predict the exact timing and magnitude of future disasters.',
-          'The immediate and spontaneous response of individuals without prior planning or coordination.',
-        ],
-        correct: 0,
-        explanation: 'Resilience is about the ability to bounce back and adapt. It acknowledges that hazards will occur but focuses on minimizing their impact and enabling a quick recovery, rather than preventing them entirely or relying on unproven prediction methods.',
-      },
     },
   },
   {
@@ -1972,17 +1468,6 @@ It's a hot, dry summer, following several years of below-average rainfall. Wildf
 This challenge requires you to integrate your understanding of earthquake early warning, tsunami dynamics, wildfire behavior, and general disaster preparedness principles. Think critically about the sequence of events and the cascading impacts. Your decisions will directly affect the lives and safety of Port Resilience's citizens.`,
       keyTakeaway: 'In a multi-hazard disaster scenario, effective response requires immediate prioritization of life safety, rapid dissemination of warnings, strategic resource allocation, continuous information gathering, and consideration of cascading risks.',
       actionItem: 'Outline a 5-step emergency response plan for Port Resilience, detailing the immediate actions for each step within the first hour of the earthquake and tsunami warning.',
-      quiz: {
-        question: 'Given the scenario in Port Resilience, what would be the *absolute top priority* for the Chief of Emergency Management immediately after the Magnitude 8.5 earthquake and tsunami warning?',
-        options: [
-          'Issuing an immediate tsunami evacuation order for all coastal areas.',
-          'Deploying all firefighting resources to suppress the brush fires in the hills.',
-          'Assessing structural damage to critical city infrastructure like bridges.',
-          'Coordinating with utility companies to restore power as quickly as possible.',
-        ],
-        correct: 0,
-        explanation: 'With a confirmed M8.5 offshore earthquake and a 45-minute tsunami arrival time, the most immediate and critical priority is life safety through mass evacuation of coastal zones. While other issues are important, the tsunami poses the most immediate and widespread threat to human life in this specific timeframe.',
-      },
     },
   },
 ];
@@ -2018,17 +1503,6 @@ The distinction between renewable and non-renewable is crucial for sustainabilit
 The study of Earth's resources isn't just about geology or chemistry; it's about economics, politics, ethics, and environmental science. How we discover, extract, process, use, and dispose of these resources shapes our societies, economies, and the health of our planet. For instance, the **Industrial Revolution** in the 18th and 19th centuries was largely fueled by abundant coal, transforming societies but also initiating significant environmental changes. Today, the challenge is to transition to a future where resource use is equitable, efficient, and sustainable for generations to come. This level will delve into specific resource types, their challenges, and potential solutions.`,
       keyTakeaway: 'Earth\'s resources are either renewable, replenishing naturally, or non-renewable, finite and formed over geological timescales, with human society heavily reliant on both.',
       actionItem: 'For one day, try to identify every natural resource you use, from the water in your shower to the electricity powering your devices and the materials in your clothes. Reflect on whether they are renewable or non-renewable.',
-      quiz: {
-        question: 'Which of the following is an example of a non-renewable resource?',
-        options: [
-          'Solar energy',
-          'Wind energy',
-          'Crude oil',
-          'Freshwater from rain',
-        ],
-        correct: 2,
-        explanation: 'Crude oil is a fossil fuel, formed over millions of years from organic matter. Once extracted and burned, it cannot be replenished on a human timescale, making it a non-renewable resource. Solar and wind energy are continuous, and freshwater replenishes through the hydrological cycle.',
-      },
     },
   },
   {
@@ -2058,17 +1532,6 @@ The energy density of fossil fuels is immense, which is why they revolutionized 
 As we grapple with climate change and the finite nature of these resources, the global transition away from fossil fuels towards renewable energy sources becomes increasingly urgent.`,
       keyTakeaway: 'Fossil fuels are non-renewable energy sources formed from ancient organic matter over millions of years, providing immense energy but contributing significantly to climate change.',
       actionItem: 'N/A',
-      quiz: {
-        question: 'What is the primary geological process responsible for the formation of coal?',
-        options: [
-          'Volcanic eruption and cooling of lava',
-          'Erosion and deposition of sand in deserts',
-          'Burial and compaction of ancient plant matter in oxygen-poor swamps',
-          'Sublimation of ice in polar regions',
-        ],
-        correct: 2,
-        explanation: 'Coal forms from the accumulation of dead plant matter in swampy, anoxic conditions. Over millions of years, this organic material is buried, compacted, and subjected to heat and pressure, transforming it into various grades of coal through a process called coalification.',
-      },
     },
   },
   {
@@ -2101,17 +1564,6 @@ The environmental impacts of mining are substantial. They include habitat destru
 **Key Concept**: **Ore Grade** refers to the concentration of a desired mineral within a rock. As high-grade ores are depleted, miners must process lower-grade ores, which requires more energy, water, and generates more waste, increasing the environmental footprint per unit of extracted metal.`,
       keyTakeaway: 'Mineral resources are essential for modern society, formed by diverse geological processes, but their extraction through mining carries significant environmental and economic challenges.',
       actionItem: 'N/A',
-      quiz: {
-        question: 'Which geological process is primarily responsible for the formation of placer deposits of gold?',
-        options: [
-          'Crystallization from cooling magma deep within the Earth\'s crust',
-          'Evaporation of ancient seawater in arid basins',
-          'Weathering, erosion, and concentration by water currents in rivers or beaches',
-          'Intense heat and pressure altering existing rock formations',
-        ],
-        correct: 2,
-        explanation: 'Placer deposits form when heavy, resistant minerals like gold are weathered out of their original rock, then transported and concentrated by the action of water (like rivers or ocean currents) in specific locations such as riverbeds or coastal zones.',
-      },
     },
   },
   {
@@ -2152,17 +1604,6 @@ Despite its renewal, freshwater availability is a critical global challenge. Fac
 Solutions include improving irrigation efficiency, investing in **desalination** (converting saltwater to freshwater, though energy-intensive), wastewater recycling, and implementing integrated water resource management policies. The United Nations Sustainable Development Goal 6 aims to "ensure availability and sustainable management of water and sanitation for all" by 2030, highlighting the global importance of this resource.`,
       keyTakeaway: 'Freshwater is a finite and unevenly distributed resource, constantly renewed by the hydrological cycle, but facing increasing scarcity due to population growth, pollution, and climate change.',
       actionItem: 'N/A',
-      quiz: {
-        question: 'Which component of the hydrological cycle involves water seeping into the ground to replenish underground reserves?',
-        options: [
-          'Evaporation',
-          'Precipitation',
-          'Runoff',
-          'Infiltration',
-        ],
-        correct: 3,
-        explanation: 'Infiltration is the process where water on the ground surface enters the soil and rock, moving downwards to replenish groundwater aquifers. Evaporation is water turning into vapor, precipitation is water falling from clouds, and runoff is water flowing over the land surface.',
-      },
     },
   },
   {
@@ -2203,17 +1644,6 @@ Visit an online Ecological Footprint calculator (e.g., footrpintcalculator.org o
 This exercise is not about guilt, but about awareness and identifying practical steps towards a more sustainable lifestyle. Small changes, multiplied across many individuals, can lead to significant collective impact.`,
       keyTakeaway: 'Your resource footprint measures the Earth\'s resources consumed by your lifestyle, with online tools helping to identify key areas for reduction and promoting sustainable choices.',
       actionItem: 'Use an online ecological footprint calculator (e.g., footprintcalculator.org) to estimate your personal resource consumption. Identify the top 2-3 areas that contribute most to your footprint and brainstorm specific actions you could take to reduce it.',
-      quiz: {
-        question: 'What does the term "virtual water" refer to in the context of water footprints?',
-        options: [
-          'Water stored in underground aquifers',
-          'Water used directly for drinking and sanitation',
-          'Water embedded in the production of goods and services',
-          'Water lost to evaporation from reservoirs',
-        ],
-        correct: 2,
-        explanation: 'Virtual water refers to the hidden water used throughout the production process of an item, from agriculture and manufacturing to transport. For example, the virtual water in a t-shirt includes all the water used to grow the cotton, dye the fabric, and produce the finished garment.',
-      },
     },
   },
   {
@@ -2254,17 +1684,6 @@ As the world confronts the dual challenges of climate change and resource deplet
 The global energy landscape is undergoing a rapid transformation. According to the **International Energy Agency (IEA)**, renewables are projected to become the largest source of electricity generation globally by 2025. This transition requires significant investment in infrastructure, smart grids, and energy storage technologies (like batteries) to manage the intermittency of solar and wind power. The future energy system will likely be a diverse mix, with renewables playing an increasingly dominant role, supported by technological advancements and policy frameworks.`,
       keyTakeaway: 'Renewable energy sources like solar, wind, hydro, geothermal, and biomass offer sustainable alternatives to fossil fuels, each with distinct benefits and challenges that are being addressed in the global energy transition.',
       actionItem: 'N/A',
-      quiz: {
-        question: 'What is a primary challenge associated with relying heavily on solar and wind energy for electricity generation?',
-        options: [
-          'They produce significant amounts of greenhouse gas emissions during operation.',
-          'They require large amounts of water for cooling, leading to scarcity.',
-          'They are intermittent, meaning their output fluctuates with weather conditions.',
-          'They have extremely high operating costs compared to fossil fuels.',
-        ],
-        correct: 2,
-        explanation: 'Solar and wind energy are intermittent; solar panels only produce electricity when the sun shines, and wind turbines only when the wind blows. This variability requires advanced grid management and energy storage solutions to ensure a stable power supply, which is a key challenge for widespread adoption.',
-      },
     },
   },
   {
@@ -2304,17 +1723,6 @@ The concept of **resource depletion** is not abstract. For example, the mining o
 The transition to a sustainable future is a complex undertaking, requiring innovation, collaboration, and a willingness to rethink fundamental aspects of our economic and social systems. It's a collective responsibility that extends from individual choices to international policy agreements.`,
       keyTakeaway: 'Sustainable resource management requires a paradigm shift towards conservation, renewable energy, circular economy principles, sustainable mining, and strong governance to ensure resources for future generations.',
       actionItem: 'Reflect on a product you recently purchased. How could its lifecycle be made more circular? Think about its design, materials, potential for repair, and eventual recycling or reuse. Share your ideas with a friend or family member.',
-      quiz: {
-        question: 'Which of the following best describes the core principle of a "circular economy"?',
-        options: [
-          'Maximizing the extraction of non-renewable resources to boost economic growth.',
-          'Focusing solely on recycling waste materials after single use.',
-          'Designing products for durability, reuse, and recycling to minimize waste and resource input.',
-          'Prioritizing the use of fossil fuels due to their high energy density.',
-        ],
-        correct: 2,
-        explanation: 'The circular economy is an economic system aimed at eliminating waste and the continual use of resources. It involves designing products to be durable, reusable, and recyclable, keeping materials in use for as long as possible, rather than the traditional linear "take-make-dispose" model.',
-      },
     },
   },
   {
@@ -2348,17 +1756,6 @@ Develop a strategy that integrates sustainable practices across energy, minerals
 This challenge requires you to synthesize knowledge from all lessons in this level—fossil fuels, minerals, water resources, renewable energy, resource depletion, sustainable mining, and circular economy principles. Think critically about the long-term implications of your choices. There's no single "right" answer, but a well-reasoned, integrated approach is key.`,
       keyTakeaway: 'Addressing complex resource challenges requires an integrated strategy that balances economic development, environmental protection, and social equity across energy, mineral, and water sectors.',
       actionItem: 'Outline a 5-point strategic plan for Aethelgard, addressing the energy transition, mineral stewardship, and water security. For each point, briefly explain why you chose that approach and what challenges it might face.',
-      quiz: {
-        question: 'In the Aethelgard scenario, if the government decides to heavily invest in solar energy, what is a likely challenge they would need to address regarding mineral resources?',
-        options: [
-          'A decreased demand for coal, leading to economic collapse in mining regions.',
-          'Increased demand for minerals like copper and rare earth elements for solar panel manufacturing and grid infrastructure.',
-          'A surplus of freshwater due to reduced reliance on hydropower.',
-          'The need to import more fossil fuels to support the solar energy infrastructure.',
-        ],
-        correct: 1,
-        explanation: 'Solar panels and the associated grid infrastructure (transmission lines, energy storage) require significant amounts of various minerals, including copper, silicon, and certain rare earth elements. A large-scale solar transition would therefore increase demand for these minerals, potentially impacting Aethelgard\'s mineral stewardship strategies.',
-      },
     },
   },
 ];
@@ -2394,17 +1791,6 @@ Today, environmental scientists tackle critical global issues such as climate ch
 Understanding environmental science is not just for scientists; it's crucial for every citizen to make informed decisions about consumption, policy, and lifestyle, contributing to a more sustainable future.`,
       keyTakeaway: 'Environmental science is a crucial interdisciplinary field dedicated to understanding and solving complex interactions between humans and the natural environment.',
       actionItem: 'Identify one environmental news story from the past week and consider which scientific disciplines would be involved in understanding and addressing the issue.',
-      quiz: {
-        question: 'Which of the following best describes the primary focus of environmental science?',
-        options: [
-          'Studying the interactions between human societies and the natural environment to solve problems.',
-          'Primarily focusing on the study of geological processes and Earth\'s history.',
-          'Exclusively examining the biological diversity of ecosystems.',
-          'Developing new technologies for resource extraction.',
-        ],
-        correct: 0,
-        explanation: 'Environmental science is an interdisciplinary field that specifically focuses on the complex interactions between humans and the environment, aiming to identify and solve environmental problems, integrating various scientific disciplines.',
-      },
     },
   },
   {
@@ -2440,17 +1826,6 @@ The primary drivers of this rapid decline are:
 The loss of biodiversity is not merely an aesthetic concern; it destabilizes ecosystems, reduces their resilience to change, and ultimately jeopardizes the very support systems that sustain human life. Addressing this crisis requires concerted global efforts in conservation, sustainable resource management, and climate action.`,
       keyTakeaway: 'Biodiversity is essential for healthy ecosystems and human well-being, but it is rapidly declining due to human activities, posing a significant global crisis.',
       actionItem: 'Research one endangered species in your region or country. Learn about its habitat, threats, and current conservation efforts. Share what you learned with a friend or family member.',
-      quiz: {
-        question: 'According to the IPBES 2019 report, approximately how many species are threatened with extinction?',
-        options: [
-          'Around 1 million species',
-          'Around 100,000 species',
-          'Around 10,000 species',
-          'Around 10 million species',
-        ],
-        correct: 0,
-        explanation: 'The 2019 IPBES Global Assessment Report on Biodiversity and Ecosystem Services stated that around 1 million animal and plant species are now threatened with extinction, many within decades.',
-      },
     },
   },
   {
@@ -2494,17 +1869,6 @@ Many indigenous communities rely directly on forests for their livelihoods, cult
 Addressing deforestation requires a combination of strong environmental policies, sustainable agricultural practices, responsible consumption, and international cooperation to protect these invaluable ecosystems.`,
       keyTakeaway: 'Deforestation, driven largely by agricultural expansion, has severe consequences for global climate, biodiversity, soil health, and human communities.',
       actionItem: 'Identify three common products you use (e.g., chocolate, coffee, paper, furniture). Research if their production is linked to deforestation and look for certified sustainable alternatives.',
-      quiz: {
-        question: 'What is considered the single largest driver of global deforestation?',
-        options: [
-          'Large-scale commercial agriculture',
-          'Illegal logging for timber',
-          'Mining operations',
-          'Urbanization and infrastructure development',
-        ],
-        correct: 0,
-        explanation: 'Large-scale commercial agriculture, particularly for commodities like palm oil, soy, and cattle, is by far the leading cause, accounting for approximately 80% of global deforestation.',
-      },
     },
   },
   {
@@ -2545,17 +1909,6 @@ Soil pollution involves the presence of toxic chemicals, salts, or radioactive m
 Addressing pollution requires a multi-pronged approach, including stricter regulations, technological advancements for cleaner production, waste reduction and proper disposal, and individual behavioral changes towards more sustainable consumption patterns.`,
       keyTakeaway: 'Pollution of air, water, and soil by various human activities leads to widespread environmental degradation and serious health problems, requiring comprehensive regulatory and technological solutions.',
       actionItem: 'Research the air quality index (AQI) for your local area today. Identify the primary pollutants contributing to the index and their potential sources.',
-      quiz: {
-        question: 'Which international agreement successfully phased out chlorofluorocarbons (CFCs) to protect the ozone layer?',
-        options: [
-          'The Montreal Protocol',
-          'The Kyoto Protocol',
-          'The Paris Agreement',
-          'The Convention on Biological Diversity',
-        ],
-        correct: 0,
-        explanation: 'The Montreal Protocol on Substances that Deplete the Ozone Layer, signed in 1987, is widely considered one of the most successful international environmental treaties, as it led to the global phase-out of CFCs and other ozone-depleting substances.',
-      },
     },
   },
   {
@@ -2602,17 +1955,6 @@ Addressing the plastic crisis requires a systemic shift towards a **circular eco
 This challenge demands global cooperation, government action, industry innovation, and individual responsibility. Every choice, from refusing a plastic straw to supporting companies committed to sustainability, contributes to the solution.`,
       keyTakeaway: 'The pervasive plastic crisis demands a multi-faceted approach, from reducing consumption and improving waste management to innovating new materials and implementing robust environmental policies.',
       actionItem: 'Conduct a "plastic audit" for one day. Keep track of every piece of plastic you use or discard. At the end of the day, identify which items could have been avoided or replaced with reusable alternatives.',
-      quiz: {
-        question: 'What percentage of global plastic waste is estimated to be recycled annually?',
-        options: [
-          'Approximately 9%',
-          'Approximately 25%',
-          'Approximately 50%',
-          'Approximately 75%',
-        ],
-        correct: 0,
-        explanation: 'Globally, only about 9% of plastic waste is recycled. The vast majority ends up in landfills, incinerators, or leaks into the environment.',
-      },
     },
   },
   {
@@ -2654,17 +1996,6 @@ Key strategies and approaches in conservation biology include:
 Both environmental policy and conservation biology are vital for navigating the complex challenges of environmental degradation. They represent a blend of scientific understanding, ethical responsibility, and collective action necessary to build a sustainable future.`,
       keyTakeaway: 'Effective environmental protection relies on a combination of robust environmental policies and the scientific strategies of conservation biology, guided by ethical considerations for nature and future generations.',
       actionItem: 'Research a national park or protected area in your country. Identify the key species it protects and the main policies or conservation strategies in place.',
-      quiz: {
-        question: 'Which of the following is an example of an "ex situ" conservation strategy?',
-        options: [
-          'Maintaining a species in a zoo or botanical garden.',
-          'Establishing a new national park for habitat protection.',
-          'Implementing a ban on logging in old-growth forests.',
-          'Creating wildlife corridors between fragmented habitats.',
-        ],
-        correct: 0,
-        explanation: 'Ex situ conservation refers to the conservation of species outside their natural habitats, such as in zoos, botanical gardens, or seed banks. In situ conservation involves protecting species within their natural environments.',
-      },
     },
   },
   {
@@ -2697,17 +2028,6 @@ Addressing these multifaceted challenges demands:
 Our planet's health, and by extension, humanity's future, depends on our ability to understand these intricate connections and act decisively to foster a more sustainable and resilient world.`,
       keyTakeaway: 'Environmental challenges are deeply interconnected and require a holistic, systemic approach involving interdisciplinary collaboration and a shift towards sustainable practices.',
       actionItem: 'Choose two environmental issues discussed in this level (e.g., deforestation and climate change). Write a short paragraph explaining how they are interconnected and how addressing one might positively impact the other.',
-      quiz: {
-        question: 'What concept emphasizes identifying nine Earth system processes critical for human stability and warns against crossing their thresholds?',
-        options: [
-          'Planetary Boundaries',
-          'Ecosystem Services',
-          'The Gaia Hypothesis',
-          'The Tragedy of the Commons',
-        ],
-        correct: 0,
-        explanation: 'The concept of Planetary Boundaries, developed by Johan Rockström and colleagues, identifies nine Earth system processes that have limits, beyond which there is a risk of irreversible environmental change. It highlights the interconnectedness of global environmental issues.',
-      },
     },
   },
   {
@@ -2750,17 +2070,6 @@ Your challenge is to propose an **integrated, multi-stakeholder action plan** fo
 Think critically about how different solutions might interact and how to create a resilient, sustainable future for Port Verde. There's no single 'right' answer, but a well-reasoned, comprehensive plan that considers the interconnectedness of the issues will be most effective.`,
       keyTakeaway: 'Addressing complex environmental challenges requires an integrated, multi-stakeholder approach that combines scientific understanding, effective policy, and community action to foster sustainable solutions.',
       actionItem: 'Outline a brief action plan (3-5 bullet points) for Port Verde, focusing on one specific environmental issue and proposing an integrated solution that considers at least two other interconnected issues.',
-      quiz: {
-        question: 'In the Port Verde eco-challenge scenario, which proposed solution would best address both coastal erosion and biodiversity loss simultaneously?',
-        options: [
-          'Restoring and protecting coastal mangrove forests.',
-          'Implementing stricter limits on offshore fishing.',
-          'Building a large concrete seawall along the entire coastline.',
-          'Introducing new species to replace those lost from overfishing.',
-        ],
-        correct: 0,
-        explanation: 'Restoring and protecting mangrove forests provides a natural barrier against coastal erosion and storm surges, while also serving as critical habitats for numerous marine species, thus addressing both issues simultaneously and enhancing biodiversity.',
-      },
     },
   },
 ];
@@ -2794,17 +2103,6 @@ Beyond climate, life itself has faced numerous existential threats. The fossil r
 Studying these past events isn't just about understanding history; it provides critical context for our present and future. By analyzing geological records like **ice cores** and the **fossil record**, scientists reconstruct past climates and evolutionary pathways. This knowledge helps us comprehend natural climate variability, the impacts of large-scale environmental disturbances, and the potential long-term consequences of human activities, particularly in the context of the proposed **Anthropocene** epoch. This level will delve into these pivotal moments, exploring the mechanisms behind them and their lasting legacy on Earth.`,
       keyTakeaway: 'Earth\'s history is marked by extreme climate shifts like ice ages and catastrophic mass extinctions, which have profoundly influenced the evolution of life and continue to inform our understanding of planetary change.',
       actionItem: 'Reflect on how the concept of "deep time" challenges your perspective on human history. Research one major geological event (e.g., the formation of the Himalayas, the opening of the Atlantic) and its timescale.',
-      quiz: {
-        question: 'Which of the following is NOT typically considered a primary trigger for mass extinction events in Earth\'s history?',
-        options: [
-          'Massive volcanic eruptions',
-          'Asteroid or comet impacts',
-          'Periods of rapid continental drift',
-          'Sudden and significant climate change',
-        ],
-        correct: 2,
-        explanation: 'While continental drift can lead to gradual climate shifts and habitat changes, rapid continental drift itself is not typically a direct, immediate trigger for the catastrophic, widespread species loss seen in mass extinction events. Volcanic eruptions, impacts, and rapid climate changes are far more commonly cited as direct causes.',
-      },
     },
   },
   {
@@ -2828,17 +2126,6 @@ How did Earth escape this frozen prison? The prevailing theory points to a massi
 **Cap carbonates**, distinctive layers of carbonate rock found directly above glacial deposits, provide crucial evidence for this escape. These rocks are thought to have formed rapidly as the massive influx of meltwater, rich in dissolved CO2 and minerals, reacted with the atmosphere and ocean. The Snowball Earth events were followed by the **Cambrian explosion**, a period of rapid diversification of complex life, suggesting that these extreme environmental pressures might have paradoxically spurred evolutionary innovation.`,
       keyTakeaway: 'The Snowball Earth hypothesis describes periods in the Neoproterozoic when Earth was almost entirely ice-covered, driven by runaway ice-albedo feedback, with escape facilitated by volcanic CO2 buildup, profoundly impacting early life\'s evolution.',
       actionItem: 'Research the concept of "albedo feedback" in climate science. How does it contribute to both warming and cooling cycles on Earth? Consider other examples besides ice sheets.',
-      quiz: {
-        question: 'What geological evidence strongly supports the idea that glaciers extended into tropical latitudes during the Snowball Earth events?',
-        options: [
-          'Abundant fossilized tropical plants found in polar regions',
-          'Presence of vast coal deposits in equatorial areas',
-          'Glacial tillites and striated bedrock found in paleomagnetically low-latitude rocks',
-          'Extensive desert sand dunes covering ancient continental interiors',
-        ],
-        correct: 2,
-        explanation: 'Glacial tillites (deposits) and striated bedrock (scratches from moving ice) are direct evidence of glaciation. When found in rocks that paleomagnetic data indicate were formed at low, tropical latitudes, it strongly supports the idea of widespread, near-equatorial glaciation during Snowball Earth.',
-      },
     },
   },
   {
@@ -2871,17 +2158,6 @@ The "Big Five" mass extinctions are:
 While catastrophic, mass extinctions also create opportunities. By removing dominant species, they open up ecological niches, allowing surviving groups to diversify rapidly through **adaptive radiation**. For example, the K-Pg extinction paved the way for the age of mammals, demonstrating how life, despite immense setbacks, continually adapts and evolves. Studying these events helps us understand the resilience of life and the potential consequences of current environmental changes.`,
       keyTakeaway: 'Mass extinctions are periods of rapid and widespread species loss, driven by diverse factors like volcanism, asteroid impacts, and rapid climate change, which repeatedly reset Earth\'s ecosystems and allow for new evolutionary pathways.',
       actionItem: 'Choose one of "The Big Five" mass extinctions (excluding the Permian-Triassic and K-Pg) and research its specific causes and the types of life forms most affected. Create a short summary of your findings.',
-      quiz: {
-        question: 'Which of the following is a key characteristic that distinguishes a mass extinction from background extinction rates?',
-        options: [
-          'The gradual disappearance of species over millions of years due to natural competition.',
-          'A rapid and widespread decrease in the diversity and abundance of life across multiple ecosystems.',
-          'The extinction of a single, highly specialized species due to habitat loss.',
-          'A localized event causing species loss only in a small geographical region.',
-        ],
-        correct: 1,
-        explanation: 'Mass extinctions are defined by their rapidity and global scale, affecting a significant portion of Earth\'s biodiversity across various ecosystems in a relatively short geological timeframe, unlike the slower, more localized process of background extinction.',
-      },
     },
   },
   {
@@ -2909,17 +2185,6 @@ The consequences were catastrophic and interconnected:
 The recovery from the P-Tr extinction was slow and protracted, lasting for many millions of years into the Triassic period. It took roughly 10 million years for biodiversity to return to pre-extinction levels. This event highlights the immense power of geological processes to fundamentally alter Earth's climate and biosphere, serving as a stark reminder of the interconnectedness of Earth's systems and the fragility of life in the face of extreme environmental change.`,
       keyTakeaway: 'The Permian-Triassic extinction, "The Great Dying," was Earth\'s most severe mass extinction, driven primarily by massive volcanic eruptions from the Siberian Traps, leading to extreme global warming, ocean acidification, and widespread anoxia, causing the loss of 96% of marine species.',
       actionItem: 'Research the concept of "Large Igneous Provinces (LIPs)." Besides the Siberian Traps, identify another major LIP and its associated geological or climatic impact. How do scientists identify and study these ancient volcanic events?',
-      quiz: {
-        question: 'What is considered the primary geological event responsible for triggering the Permian-Triassic extinction?',
-        options: [
-          'A massive asteroid impact in the Pacific Ocean',
-          'A rapid decrease in global temperatures leading to an ice age',
-          'Widespread volcanic eruptions from the Siberian Traps',
-          'The sudden formation of a supercontinent blocking ocean currents',
-        ],
-        correct: 2,
-        explanation: 'Scientific consensus points to the massive volcanic eruptions of the Siberian Traps as the primary driver of the Permian-Triassic extinction. These eruptions released enormous amounts of greenhouse gases and other harmful substances, leading to a cascade of environmental crises including global warming, ocean acidification, and anoxia.',
-      },
     },
   },
   {
@@ -2947,17 +2212,6 @@ What can we learn from ice cores?
 The data from ice cores has been instrumental in confirming the link between greenhouse gas concentrations and global temperature changes. They show a clear correlation between CO2 levels and temperature over hundreds of thousands of years, demonstrating natural climate cycles. However, they also starkly reveal that current atmospheric CO2 levels, largely due to human activity, are unprecedented in at least the last 800,000 years, rising much faster and to much higher concentrations than any natural fluctuation. This makes ice cores a cornerstone of modern climate science.`,
       keyTakeaway: 'Ice cores are invaluable natural archives that preserve ancient atmospheric gases and isotopic data, allowing scientists to reconstruct Earth\'s past climate, CO2 levels, and volcanic activity over hundreds of thousands of years, providing crucial context for current climate change.',
       actionItem: 'Explore online resources (e.g., NOAA, NASA, British Antarctic Survey) that feature data visualizations from ice cores. Pay close attention to graphs showing CO2 and temperature correlations over the last 800,000 years and how current levels compare.',
-      quiz: {
-        question: 'What crucial information can scientists directly extract from air bubbles trapped within ice cores?',
-        options: [
-          'The exact species of ancient plants and animals present in the environment.',
-          'Direct measurements of past atmospheric greenhouse gas concentrations like CO2.',
-          'The precise timing and magnitude of ancient asteroid impacts.',
-          'Evidence of past tectonic plate movements and continental drift.',
-        ],
-        correct: 1,
-        explanation: 'Air bubbles trapped in the ice cores are literally samples of ancient air. Analyzing these bubbles allows scientists to directly measure the concentrations of gases like CO2 and methane from hundreds of thousands of years ago, providing invaluable data for climate reconstruction.',
-      },
     },
   },
   {
@@ -2986,17 +2240,6 @@ While the asteroid impact is the leading cause, some scientists suggest that pro
 The K-Pg extinction dramatically cleared ecological niches. With the dominant non-avian dinosaurs gone, small, shrew-like **mammals** that had lived in their shadow for millions of years were suddenly presented with an unprecedented opportunity. Over the next few million years, mammals underwent a spectacular **adaptive radiation**, diversifying into a vast array of forms, eventually leading to the evolution of primates and, ultimately, humans. This event underscores how sudden, catastrophic changes can fundamentally alter the trajectory of evolution and pave the way for new dominant life forms.`,
       keyTakeaway: 'The K-Pg extinction, famous for ending the reign of non-avian dinosaurs, was primarily caused by a massive asteroid impact (Chicxulub crater) that triggered global environmental collapse, creating the ecological vacuum that allowed mammals to rapidly diversify and rise to prominence.',
       actionItem: 'Research the evidence for the K-Pg extinction beyond iridium and the Chicxulub crater. Look into "shocked quartz" or "microtektites" and explain how they provide further proof of a massive impact.',
-      quiz: {
-        question: 'What is the primary evidence that led scientists to propose an asteroid impact as the cause of the K-Pg extinction?',
-        options: [
-          'The discovery of large dinosaur fossils with impact-related injuries.',
-          'A global layer of unusually high iridium concentrations at the K-Pg boundary.',
-          'Ancient texts describing a large "star" falling from the sky.',
-          'Widespread evidence of a sudden, massive increase in global volcanic activity.',
-        ],
-        correct: 1,
-        explanation: 'The discovery of a global layer of iridium, an element rare in Earth\'s crust but abundant in asteroids, at the K-Pg boundary was the initial key evidence. This, combined with other impact indicators and the eventual discovery of the Chicxulub crater, solidified the asteroid impact hypothesis.',
-      },
     },
   },
   {
@@ -3030,17 +2273,6 @@ Evidence for the Anthropocene's geological distinctiveness includes:
 Recognizing the Anthropocene is not merely an academic exercise; it's a profound statement about humanity's role as a geological force. It compels us to consider the long-term, irreversible consequences of our actions and the need for sustainable practices to mitigate our impact on Earth's interconnected systems.`,
       keyTakeaway: 'The Anthropocene is a proposed new geological epoch marked by humanity\'s profound and lasting impact on Earth\'s geology, atmosphere, and ecosystems, with the mid-20th century "Great Acceleration" being a leading candidate for its formal start.',
       actionItem: 'Consider the "golden spike" concept. If you were on the committee to formally define the Anthropocene, which proposed marker (e.g., Orbis Spike, Industrial Revolution, Great Acceleration) would you argue for and why? What makes it the most unambiguous and globally synchronous marker?',
-      quiz: {
-        question: 'What event is currently the most favored candidate for the "golden spike" marking the start of the Anthropocene epoch?',
-        options: [
-          'The invention of agriculture about 10,000 years ago.',
-          'The Industrial Revolution in the late 18th century.',
-          'The "Great Acceleration" of human impacts beginning around the mid-20th century.',
-          'The first human migration out of Africa.',
-        ],
-        correct: 2,
-        explanation: 'The "Great Acceleration," starting around the mid-20th century, is currently the most favored candidate. This period saw a dramatic surge in human population, industrialization, and global impacts, leaving a clear and globally synchronous geological signature, including radionuclide fallout from nuclear tests.',
-      },
     },
   },
   {
@@ -3066,17 +2298,6 @@ This journey highlights several key themes:
 The challenge now is to integrate these concepts. How do the lessons from past ice ages inform our understanding of future climate change? What can the recovery patterns after mass extinctions tell us about biodiversity loss today? And how does the recognition of the Anthropocene fundamentally shift our responsibility towards the planet? By linking these disparate but related phenomena, we gain a more holistic and nuanced appreciation of Earth as a complex, evolving system, and our crucial role within it.`,
       keyTakeaway: 'Earth\'s history is a story of dynamic change, interconnected systems, and life\'s resilience, with past ice ages and mass extinctions offering critical context for understanding present-day environmental challenges and humanity\'s role in the proposed Anthropocene.',
       actionItem: 'Imagine you are a geological consultant advising a future civilization. Based on the lessons from Earth\'s deep time (Snowball Earth, mass extinctions, ice cores), what are the top three most critical warnings or pieces of advice you would offer regarding planetary stability and the long-term survival of complex life?',
-      quiz: {
-        question: 'Which statement best summarizes the overarching lesson learned from studying Earth\'s deep history, including ice ages and mass extinctions?',
-        options: [
-          'Earth\'s climate and ecosystems have remained relatively stable over geological timescales, with only minor fluctuations.',
-          'Life on Earth has always progressed linearly towards greater complexity without significant setbacks.',
-          'Earth is a dynamic planet with interconnected systems, where extreme environmental changes have repeatedly reshaped life and climate, providing crucial context for present-day challenges.',
-          'Humanity\'s impact on Earth is negligible compared to natural geological processes, so there is no need for concern.',
-        ],
-        correct: 2,
-        explanation: 'The study of Earth\'s deep history reveals a planet constantly undergoing dramatic transformations, driven by interconnected geological, climatic, and biological processes. Understanding these past events, including their causes and consequences, is essential for interpreting current environmental changes and appreciating the planet\'s dynamic nature.',
-      },
     },
   },
 ];
@@ -3114,17 +2335,6 @@ Beyond these grand narratives, we'll also examine specific threats and opportuni
 This level aims to equip you with the knowledge to critically evaluate projections, understand proposed solutions, and appreciate the profound timescales over which our planet evolves. Let's explore what lies ahead.`,
       keyTakeaway: 'The future of Earth involves a spectrum of changes driven by both human actions and natural forces, demanding scientific insight and proactive stewardship.',
       actionItem: 'Consider a major environmental change or technological advancement you\'ve witnessed in your lifetime. How might it shape the next 50 years?',
-      quiz: {
-        question: 'Which of the following best describes the scope of "Earth\'s Future" as discussed in this introduction?',
-        options: [
-          'It primarily focuses on the next 100 years and human-induced climate change.',
-          'It exclusively deals with geological processes over millions of years.',
-          'It encompasses both short-term human impacts and long-term natural/astronomical transformations.',
-          'It is limited to the study of potential asteroid impacts and supervolcanoes.',
-        ],
-        correct: 2,
-        explanation: 'The introduction highlights that Earth\'s future involves both immediate human-induced changes, like climate change, and vast long-term natural processes, such as plate tectonics and the Sun\'s evolution, covering a wide range of timescales.',
-      },
     },
   },
   {
@@ -3150,17 +2360,6 @@ Beyond temperature and sea level, climate change is projected to intensify **ext
 **Key Takeaway**: Climate change projections indicate significant global warming, substantial sea-level rise, and intensified extreme weather events, with the severity largely dependent on future greenhouse gas emissions.`,
       keyTakeaway: 'Climate change projections show substantial global warming, sea-level rise, and intensified extreme weather, with the extent determined by future emissions pathways.',
       actionItem: 'Research the IPCC\'s latest assessment report (AR6) and identify two specific regional impacts projected for your continent.',
-      quiz: {
-        question: 'According to IPCC projections, what are the primary drivers of global mean sea-level rise?',
-        options: [
-          'Increased volcanic activity and tectonic plate movements.',
-          'Thermal expansion of ocean water and melting of glaciers/ice sheets.',
-          'Changes in Earth\'s orbital parameters and solar radiation.',
-          'Increased groundwater extraction and reservoir construction.',
-        ],
-        correct: 1,
-        explanation: 'The primary drivers of global mean sea-level rise are the thermal expansion of ocean water as it warms and the melting of glaciers and ice sheets, which add water to the oceans. Volcanic activity, orbital changes, and groundwater extraction have negligible or localized effects on global mean sea level.',
-      },
     },
   },
   {
@@ -3186,17 +2385,6 @@ The debate around geoengineering is intense. Proponents argue that it might be a
 **Key Takeaway**: Geoengineering offers potential methods to mitigate climate change through Solar Radiation Management or Carbon Dioxide Removal, but both approaches involve substantial scientific, ethical, and governance challenges.`,
       keyTakeaway: 'Geoengineering techniques like SRM and CDR could address climate change, but they pose significant scientific, ethical, and governance challenges.',
       actionItem: 'Research a specific geoengineering project (e.g., SCoPEx, a DAC company) and identify its main benefits and potential drawbacks.',
-      quiz: {
-        question: 'Which geoengineering approach primarily aims to reflect sunlight back into space?',
-        options: [
-          'Direct Air Capture (DAC)',
-          'Stratospheric Aerosol Injection (SAI)',
-          'Bioenergy with Carbon Capture and Storage (BECCS)',
-          'Afforestation and reforestation',
-        ],
-        correct: 1,
-        explanation: 'Stratospheric Aerosol Injection (SAI) is a Solar Radiation Management (SRM) technique designed to inject reflective particles into the atmosphere to reflect sunlight. DAC, BECCS, and afforestation are all Carbon Dioxide Removal (CDR) methods that aim to remove CO2 from the atmosphere.',
-      },
     },
   },
   {
@@ -3226,17 +2414,6 @@ Despite these hurdles, the momentum for renewable energy is undeniable. It repre
 **Key Takeaway**: The global renewable energy transition, led by solar and wind power, is vital for mitigating climate change, but requires overcoming challenges in energy storage, grid integration, and sustainable resource extraction.`,
       keyTakeaway: 'The global shift to renewable energy, primarily solar and wind, is crucial for climate mitigation but faces challenges in storage, grid integration, and sustainable resource sourcing.',
       actionItem: 'Identify a major renewable energy project in your country or region. What are its benefits and any challenges it faces?',
-      quiz: {
-        question: 'Which of the following is considered a primary challenge for widespread adoption of solar and wind energy?',
-        options: [
-          'High fuel costs for operation.',
-          'Limited geographical availability of sunlight and wind.',
-          'Intermittency and the need for effective energy storage solutions.',
-          'The inability to connect to existing electrical grids.',
-        ],
-        correct: 2,
-        explanation: 'The intermittency of solar (day/night, cloudy weather) and wind (variable wind speeds) is a major challenge, requiring robust energy storage solutions and smart grid management to ensure a stable power supply. Fuel costs are minimal or non-existent, and they are widely available and connectable to grids.',
-      },
     },
   },
   {
@@ -3270,17 +2447,6 @@ How would you categorize each threat? For example, a supervolcano might be (Very
 **Key Takeaway**: Systematically assessing the likelihood and impact of planetary threats allows for informed decision-making regarding preparedness, mitigation, and resource allocation.`,
       keyTakeaway: 'Risk analysis, by evaluating likelihood and impact, provides a framework for understanding and preparing for diverse planetary threats like supervolcanoes, asteroid impacts, and space weather.',
       actionItem: 'Create a simple risk matrix for three additional hypothetical future Earth scenarios (e.g., global pandemic, AI gone rogue, widespread resource wars).',
-      quiz: {
-        question: 'What was the primary purpose of NASA\'s DART mission in 2022?',
-        options: [
-          'To collect samples from a comet\'s tail.',
-          'To study the composition of Mars\'s atmosphere.',
-          'To test technology for deflecting potentially hazardous asteroids.',
-          'To observe a supervolcano eruption from space.',
-        ],
-        correct: 2,
-        explanation: 'The DART (Double Asteroid Redirection Test) mission was a demonstration of kinetic impact technology, designed to test if a spacecraft could successfully alter the trajectory of an asteroid, thereby providing a potential defense strategy against future Earth-bound asteroids.',
-      },
     },
   },
   {
@@ -3310,17 +2476,6 @@ Finally, the Sun will shed its outer layers, forming a beautiful **planetary neb
 **Key Takeaway**: Earth's deep future involves continued continental drift leading to new supercontinents, followed by a dramatic loss of oceans and habitability as the Sun evolves into a red giant and eventually a white dwarf.`,
       keyTakeaway: 'Earth\'s deep future entails continuous continental drift and, ultimately, the loss of its oceans and habitability due to the Sun\'s evolution into a red giant and then a white dwarf.',
       actionItem: 'Imagine Earth 500 million years from now. Sketch or describe a hypothetical continent and its associated climate, considering plate tectonics and a brighter Sun.',
-      quiz: {
-        question: 'What is the primary reason Earth will become uninhabitable in approximately 1 billion years?',
-        options: [
-          'A catastrophic asteroid impact.',
-          'The Sun\'s expansion into a red giant, causing extreme heat and ocean loss.',
-          'A runaway greenhouse effect due to increased solar luminosity, leading to ocean evaporation.',
-          'The cessation of plate tectonics, leading to a geologically dead planet.',
-        ],
-        correct: 2,
-        explanation: 'In about 1 billion years, the Sun\'s luminosity will have increased enough to cause a runaway greenhouse effect on Earth, leading to the evaporation of its oceans and rendering the planet uninhabitable long before the Sun actually expands into a red giant (which occurs much later, around 5-7 billion years).',
-      },
     },
   },
   {
@@ -3351,17 +2506,6 @@ Ultimately, planetary stewardship is about making conscious choices – as indiv
 **Key Takeaway**: Planetary stewardship is humanity\'s ethical responsibility to protect Earth\'s natural systems for all life and future generations, requiring scientific understanding, sustainable practices, and collective action.`,
       keyTakeaway: 'Humanity\'s ethical responsibility as planetary stewards requires scientific literacy, sustainable development, ethical choices, and collective action to protect Earth\'s systems.',
       actionItem: 'Identify one personal action and one collective action (e.g., supporting a policy, joining a community group) you can take to contribute to planetary stewardship.',
-      quiz: {
-        question: 'Which concept best describes the proposed geological epoch characterized by significant human impact on Earth\'s systems?',
-        options: [
-          'The Holocene',
-          'The Pleistocene',
-          'The Anthropocene',
-          'The Mesozoic',
-        ],
-        correct: 2,
-        explanation: 'The Anthropocene is a proposed geological epoch that acknowledges the profound and lasting impact of human activities on Earth\'s geology and ecosystems. The Holocene is the current geological epoch, and the Pleistocene and Mesozoic are much older epochs.',
-      },
     },
   },
   {
@@ -3393,17 +2537,6 @@ This exercise encourages you to think holistically, recognizing that the future 
 **Key Takeaway**: Designing a sustainable future requires integrating diverse scientific knowledge, technological solutions, and societal commitment to address environmental challenges and foster long-term planetary stewardship.`,
       keyTakeaway: 'Creating a sustainable and resilient future for communities demands an integrated approach, combining renewable energy, climate adaptation, resource management, and planetary stewardship principles.',
       actionItem: 'Develop a short (200-300 word) proposal for your "Future City," focusing on one of the five areas (e.g., Energy System or Climate Adaptation) and outlining specific solutions.',
-      quiz: {
-        question: 'In the context of designing a "Future City" for sustainability, which approach best addresses the challenge of intermittent renewable energy sources like solar and wind?',
-        options: [
-          'Solely relying on fossil fuel backup plants during periods of low output.',
-          'Investing heavily in large-scale energy storage solutions and smart grid technologies.',
-          'Limiting energy consumption only to daylight hours and windy days.',
-          'Building more nuclear power plants to supplement renewable sources.',
-        ],
-        correct: 1,
-        explanation: 'To address the intermittency of solar and wind power, a sustainable "Future City" would primarily invest in advanced energy storage solutions (like batteries or pumped hydro) and implement smart grid technologies to balance supply and demand efficiently. While nuclear power is low-carbon, it introduces other challenges, and relying on fossil fuels defeats the purpose of renewable transition.',
-      },
     },
   },
 ];

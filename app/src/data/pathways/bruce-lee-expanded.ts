@@ -95,18 +95,7 @@ The water philosophy applies beyond martial arts:
 **The Paradox of Form**
 
 Being formless doesn't mean having no skill or structure. Water still has properties—it's still water. Similarly, mastery requires deep skill that becomes so natural it appears formless. The goal is transcending rigid form, not avoiding form entirely.`,
-          keyTakeaway: 'True adaptability means maintaining your essential nature while adjusting to any situation—like water taking the shape of its container without ceasing to be water.',
-          quiz: {
-            question: 'According to Bruce Lee\'s water philosophy, what is the relationship between softness and power?',
-            options: [
-              'Softness contains the potential for immense power, like water wearing away stone',
-              'Softness is weakness and should be avoided',
-              'Power and softness are completely separate qualities',
-              'Softness is only useful in defense, not offense'
-            ],
-            correct: 0,
-            explanation: 'Lee taught that water appears soft but can destroy mountains over time. True power often manifests through apparent softness and adaptability rather than rigid force.'
-          }
+          keyTakeaway: 'True adaptability means maintaining your essential nature while adjusting to any situation—like water taking the shape of its container without ceasing to be water.'
         }
       },
       {
@@ -149,18 +138,7 @@ Emptying your cup isn't about becoming ignorant—it's about approaching each mo
 **Constant Emptying**
 
 This isn't a one-time act. Lee noted: "Absorb what is useful, discard what is useless." This requires continuously emptying and refilling—a dynamic process rather than a static state.`,
-          keyTakeaway: 'Genuine learning requires releasing what you think you know—your preconceptions, pride, and fixed beliefs—to make room for new understanding.',
-          quiz: {
-            question: 'What does "emptying your cup" primarily require according to Bruce Lee?',
-            options: [
-              'Forgetting everything you\'ve learned',
-              'Releasing preconceptions and approaching situations with fresh curiosity',
-              'Avoiding all formal education',
-              'Becoming passive and accepting everything without question'
-            ],
-            correct: 1,
-            explanation: 'Emptying your cup means releasing preconceptions and fixed beliefs to approach learning with genuine openness—not forgetting knowledge, but not letting it limit new understanding.'
-          }
+          keyTakeaway: 'Genuine learning requires releasing what you think you know—your preconceptions, pride, and fixed beliefs—to make room for new understanding.'
         }
       },
       {
@@ -196,18 +174,7 @@ Lee experienced this personally. He had to let his identity as a traditional mar
 **Living Fully**
 
 Paradoxically, accepting death leads to fuller living. Lee wrote: "The key to immortality is first living a life worth remembering." When we stop running from death, we start truly living.`,
-          keyTakeaway: 'Accepting mortality dissolves the fears and attachments that prevent authentic living—death awareness is the ultimate teacher of how to truly live.',
-          quiz: {
-            question: 'How did Bruce Lee believe death contemplation affects daily living?',
-            options: [
-              'It creates depression and hopelessness',
-              'It frees us from lesser fears and enables authentic action',
-              'It has no practical value for everyday life',
-              'It should be avoided as it leads to recklessness'
-            ],
-            correct: 1,
-            explanation: 'Lee believed that accepting mortality dissolves attachment to patterns, fear, and ego concerns. This freedom enables authentic living because we\'re no longer paralyzed by lesser fears.'
-          }
+          keyTakeaway: 'Accepting mortality dissolves the fears and attachments that prevent authentic living—death awareness is the ultimate teacher of how to truly live.'
         }
       },
       {
@@ -247,18 +214,7 @@ This separates Lee's approach from mere eclecticism. He wasn't just mixing style
 This isn't done once. Lee emphasized: "To me, the extraordinary aspect of martial arts lies in its simplicity. The easy way is also the right way."
 
 What's useful today may be useless tomorrow. What you add now may need discarding later. The formula is a process, not a destination.`,
-          keyTakeaway: 'True learning requires actively filtering experiences through practical testing—absorbing what works, discarding what doesn\'t, and contributing your unique expression.',
-          quiz: {
-            question: 'What is the third component of Lee\'s learning formula, and why is it essential?',
-            options: [
-              'Practice daily—it ensures skill development',
-              'Add what is specifically your own—it transforms learning into personal expression',
-              'Teach others—it solidifies understanding',
-              'Compare with masters—it ensures quality'
-            ],
-            correct: 1,
-            explanation: 'Adding what is specifically your own transforms learning from mere accumulation or imitation into genuine personal expression. This makes the knowledge truly yours.'
-          }
+          keyTakeaway: 'True learning requires actively filtering experiences through practical testing—absorbing what works, discarding what doesn\'t, and contributing your unique expression.'
         }
       },
       {
@@ -298,18 +254,7 @@ Lee faced a paradox: teaching JKD might turn it into another rigid system. He wa
 **Personal Liberation**
 
 JKD's ultimate purpose isn't combat effectiveness—it's self-knowledge. Lee wrote: "The art of JKD is simply to simplify." By stripping away accumulated techniques and beliefs, practitioners discover their authentic selves.`,
-          keyTakeaway: 'Jeet Kune Do emerged not as a new style but as a process of liberation—stripping away rigid patterns to reveal authentic, efficient self-expression.',
-          quiz: {
-            question: 'Why did Bruce Lee resist calling Jeet Kune Do a "style"?',
-            options: [
-              'He hadn\'t developed it fully enough',
-              'He feared it would become another rigid system people followed blindly',
-              'He wanted to avoid legal complications',
-              'Traditional masters pressured him not to'
-            ],
-            correct: 1,
-            explanation: 'Lee created JKD to free people from rigid patterns, not create new ones. He feared calling it a style would lead followers to cling to its forms rather than pursuing their own self-expression.'
-          }
+          keyTakeaway: 'Jeet Kune Do emerged not as a new style but as a process of liberation—stripping away rigid patterns to reveal authentic, efficient self-expression.'
         }
       },
     ],
@@ -372,17 +317,6 @@ The only limit is the one you accept. Remove mental barriers:
 - Relationships: Adapt to each person
 - Problems: No single solution fits all`,
           keyTakeaway: 'True mastery comes from creating your own path by absorbing, discarding, and adding.',
-          quiz: {
-            question: 'What does "Using No Way As Way" mean?',
-            options: [
-              'Having no method at all',
-              'Being lazy about technique',
-              'Not being limited by any single fixed method',
-              'Avoiding all martial arts training',
-            ],
-            correct: 2,
-            explanation: 'It means staying adaptable and not being trapped by any rigid system or style.',
-          },
         },
       },
       {
@@ -426,18 +360,7 @@ Why abandon fixed methods? Lee observed: "Set patterns, incapable of adaptabilit
 **The Practice Paradox**
 
 Achieving "no way" requires intensive practice. Lee trained constantly. The goal: practice until methods dissolve into pure responsiveness. "True refinement seeks simplicity," he wrote.`,
-          keyTakeaway: 'Having no fixed method means training so deeply that technique becomes invisible, allowing authentic response to each unique moment without predetermined formulas.',
-          quiz: {
-            question: 'What does "using no way as way" require according to Bruce Lee?',
-            options: [
-              'Avoiding all training and practice',
-              'Randomly choosing different techniques',
-              'Intensive practice until methods dissolve into natural responsiveness',
-              'Studying many different martial arts styles simultaneously'
-            ],
-            correct: 2,
-            explanation: 'Lee emphasized that "no way" requires deep practice—training until techniques become so internalized they\'re invisible, enabling authentic response without conscious method-selection.'
-          }
+          keyTakeaway: 'Having no fixed method means training so deeply that technique becomes invisible, allowing authentic response to each unique moment without predetermined formulas.'
         }
       },
       {
@@ -477,18 +400,7 @@ When you hit a plateau:
 **The Infinite Game**
 
 Making limitlessness your only limit creates an infinite game. There's always further to go, deeper to understand, more to express. Lee wrote: "A martial artist who drills exclusively to a set pattern of combat is losing his freedom."`,
-          keyTakeaway: 'Most limitations are self-imposed mental barriers—making limitlessness your only limit means continuously questioning and transcending assumed boundaries.',
-          quiz: {
-            question: 'How did Bruce Lee distinguish plateaus from limitations?',
-            options: [
-              'Plateaus are physical, limitations are mental',
-              'Plateaus are temporary pauses; limitations are accepted endpoints',
-              'There is no difference between them',
-              'Plateaus are good, limitations are always bad'
-            ],
-            correct: 1,
-            explanation: 'Lee saw plateaus as temporary places where progress pauses, while limitations are endpoints we accept as permanent. The key is recognizing that most "limitations" are actually just plateaus we\'ve mistaken for walls.'
-          }
+          keyTakeaway: 'Most limitations are self-imposed mental barriers—making limitlessness your only limit means continuously questioning and transcending assumed boundaries.'
         }
       },
       {
@@ -538,18 +450,7 @@ Lee's simplicity principle applies universally:
 - **Design**: Remove everything unnecessary
 - **Goals**: Focus on what truly matters
 - **Relationships**: Be honest rather than strategic`,
-          keyTakeaway: 'True simplicity is not primitive ignorance but the achievement of mastery—removing everything unnecessary to reveal the essential truth.',
-          quiz: {
-            question: 'What is the third stage of cultivation in Lee\'s model?',
-            options: [
-              'Complete complexity with maximum techniques',
-              'Return to simplicity that contains all learning',
-              'Teaching others what you\'ve learned',
-              'Abandoning all martial arts training'
-            ],
-            correct: 1,
-            explanation: 'The third stage is returning to simplicity—a punch becomes just a punch again, but this simplicity now contains everything learned. It\'s sophistication that appears simple.'
-          }
+          keyTakeaway: 'True simplicity is not primitive ignorance but the achievement of mastery—removing everything unnecessary to reveal the essential truth.'
         }
       },
       {
@@ -594,18 +495,7 @@ This principle extends beyond martial arts:
 - In relationships: speak your truth kindly
 - In creativity: create what moves you, not what's popular
 - In choices: decide based on your values, not others' expectations`,
-          keyTakeaway: 'Martial arts and life are fundamentally about honestly expressing yourself—not performing, imitating, or seeking approval, but discovering and sharing your authentic nature.',
-          quiz: {
-            question: 'According to Lee, what is the primary obstacle to honest self-expression?',
-            options: [
-              'Lack of technical skill',
-              'Physical limitations',
-              'Fear, imitation, and self-deception',
-              'Insufficient training time'
-            ],
-            correct: 2,
-            explanation: 'Lee identified psychological obstacles—fear of judgment, imitation of others, seeking approval, and self-deception—as what prevents honest self-expression, not technical or physical limitations.'
-          }
+          keyTakeaway: 'Martial arts and life are fundamentally about honestly expressing yourself—not performing, imitating, or seeking approval, but discovering and sharing your authentic nature.'
         }
       },
       {
@@ -650,18 +540,7 @@ This mirrors his three stages: primitive simplicity, sophisticated complexity, t
 Lee saw the uncarved block as creative potential. In *Striking Thoughts*: "Art is the expression of the self. The more complicated and restricted the method, the less the opportunity for expression of one's original sense of freedom."
 
 Preserving contact with our uncarved nature keeps creative possibilities alive.`,
-          keyTakeaway: 'The uncarved block represents our original nature before conditioning—the goal is not avoiding learning but returning to natural simplicity after acquiring skill.',
-          quiz: {
-            question: 'What is the relationship between the uncarved block and learning?',
-            options: [
-              'We should remain uncarved and avoid all learning',
-              'Learning destroys the uncarved block permanently',
-              'After learning, we should return to the simplicity of the uncarved block',
-              'The uncarved block is irrelevant to adult life'
-            ],
-            correct: 2,
-            explanation: 'Lee didn\'t advocate avoiding learning. Instead, after acquiring skills and knowledge, we should return to original simplicity—sophisticated learning that manifests as natural, unforced action.'
-          }
+          keyTakeaway: 'The uncarved block represents our original nature before conditioning—the goal is not avoiding learning but returning to natural simplicity after acquiring skill.'
         }
       },
     ],
@@ -768,18 +647,7 @@ Lee recommended:
 - Train both consistently
 - Rest and recover both body and mind
 - Study your reactions under stress`,
-          keyTakeaway: 'Body and mind are not separate—true mastery requires training both simultaneously, recognizing that wisdom lives in physical sensation as much as thought.',
-          quiz: {
-            question: 'Why did Bruce Lee reject the separation of body and mind in training?',
-            options: [
-              'Western philosophy convinced him',
-              'Physical and mental states deeply influence each other; neither can be trained in isolation',
-              'It was traditional in Chinese martial arts',
-              'Mental training is unnecessary for fighters'
-            ],
-            correct: 1,
-            explanation: 'Lee observed that mental obstacles undermine physical ability while physical weakness affects mental clarity. True mastery requires training body and mind together as an integrated whole.'
-          }
+          keyTakeaway: 'Body and mind are not separate—true mastery requires training both simultaneously, recognizing that wisdom lives in physical sensation as much as thought.'
         }
       },
       {
@@ -827,18 +695,7 @@ Lee's approach to learning was intensely active: "Research your own experience. 
 **Living Philosophy**
 
 "I cannot teach you; I can only help you to explore yourself," Lee told students. Philosophy must be lived to have meaning.`,
-          keyTakeaway: 'Knowledge without action is self-deception—true understanding only comes through direct experience, and philosophy must be lived to have meaning.',
-          quiz: {
-            question: 'According to Lee, what is the relationship between knowledge and action?',
-            options: [
-              'Knowledge should always precede action',
-              'Action is more important than knowledge',
-              'Knowledge without action is incomplete; understanding requires doing',
-              'They are completely separate domains'
-            ],
-            correct: 2,
-            explanation: 'Lee insisted that knowing must lead to doing. Knowledge without action creates false confidence and separates us from direct experience. True understanding emerges through action.'
-          }
+          keyTakeaway: 'Knowledge without action is self-deception—true understanding only comes through direct experience, and philosophy must be lived to have meaning.'
         }
       },
       {
@@ -891,18 +748,7 @@ This principle extends beyond martial arts:
 - **Work**: Excellence in core competencies over mediocrity in many
 - **Possessions**: Quality items used well over accumulated clutter
 - **Time**: Focused hours over scattered days`,
-          keyTakeaway: 'Mastery of few essentials serves better than superficial knowledge of many—depth creates genuine capability while accumulation often creates only the illusion of skill.',
-          quiz: {
-            question: 'Why did Lee say he feared the man who practiced one kick 10,000 times?',
-            options: [
-              'That person would be exhausted and easy to defeat',
-              'Repetition creates deep mastery that scattered practice cannot match',
-              'One technique is easier to defend against',
-              'It demonstrates stubbornness, not skill'
-            ],
-            correct: 1,
-            explanation: 'Practicing one technique 10,000 times creates deep mastery—the ability to execute perfectly under pressure. Practicing 10,000 techniques once creates only superficial familiarity.'
-          }
+          keyTakeaway: 'Mastery of few essentials serves better than superficial knowledge of many—depth creates genuine capability while accumulation often creates only the illusion of skill.'
         }
       },
       {
@@ -957,18 +803,7 @@ Goals and process form a complete picture:
 - Continue regardless of results
 
 Lee concluded: "Be happy, but never satisfied." Happiness comes from the journey; dissatisfaction ensures continuous growth.`,
-          keyTakeaway: 'Goals provide direction but the real value lies in the process—fulfillment comes from daily practice and growth, not just achieving destinations.',
-          quiz: {
-            question: 'What did Bruce Lee mean by "A goal is not always meant to be reached"?',
-            options: [
-              'Setting goals is pointless',
-              'We should set low, achievable goals',
-              'Goals serve as direction for effort; the process matters more than the outcome',
-              'Only unrealistic goals are valuable'
-            ],
-            correct: 2,
-            explanation: 'Lee valued goals for the direction they provide, but emphasized that fulfillment comes from the journey, not just the destination. The process of growth is the real reward.'
-          }
+          keyTakeaway: 'Goals provide direction but the real value lies in the process—fulfillment comes from daily practice and growth, not just achieving destinations.'
         }
       },
       {
@@ -1016,18 +851,7 @@ This isn't indifference—Lee was intensely engaged. But he didn't cling to outc
 **Continuous Renewal**
 
 Walking on enables continuous renewal: "Running water never grows stale." By continuously moving forward, we stay fresh, responsive, alive.`,
-          keyTakeaway: 'Walking on means continuous forward movement without attachment to success, failure, or any fixed position—staying fluid and responsive rather than stuck.',
-          quiz: {
-            question: 'Why did Lee emphasize "walking on" after both success and failure?',
-            options: [
-              'To avoid all emotions',
-              'Because dwelling on either creates stagnation; continuous movement maintains growth',
-              'To appear indifferent to results',
-              'Because both success and failure are illusions'
-            ],
-            correct: 1,
-            explanation: 'Lee recognized that dwelling on success or failure creates stagnation. Walking on—extracting lessons and continuing forward—maintains the flow necessary for continuous growth and responsiveness.'
-          }
+          keyTakeaway: 'Walking on means continuous forward movement without attachment to success, failure, or any fixed position—staying fluid and responsive rather than stuck.'
         }
       },
     ],
@@ -1087,18 +911,7 @@ Lee offered guidance:
 **The Continuous Journey**
 
 Lee saw self-actualization as ongoing: "There is no limit to what one can achieve." The actualized person isn't finished—they're fully engaged in becoming.`,
-          keyTakeaway: 'Self-actualization means sincerely developing your full potential—expressing your unique nature, integrating all aspects of yourself, and contributing to others.',
-          quiz: {
-            question: 'What did Bruce Lee identify as a major obstacle to self-actualization?',
-            options: [
-              'Lack of physical talent',
-              'Conformity and fixed self-concept that suppress unique expression',
-              'Insufficient education',
-              'Living in the wrong location'
-            ],
-            correct: 1,
-            explanation: 'Lee saw conformity to social expectations and rigid self-concepts as major barriers. These prevent the honest self-expression and continuous growth that self-actualization requires.'
-          }
+          keyTakeaway: 'Self-actualization means sincerely developing your full potential—expressing your unique nature, integrating all aspects of yourself, and contributing to others.'
         }
       },
       {
@@ -1159,18 +972,7 @@ Transform fear by:
 **Practical Courage**
 
 Lee advised: Face one fear daily. Start small. Build capacity. Recognize that fear rarely reflects actual danger.`,
-          keyTakeaway: 'Courage is not the absence of fear but action despite fear—fear becomes a teacher pointing toward growth opportunities when faced directly.',
-          quiz: {
-            question: 'How did Bruce Lee suggest we develop courage?',
-            options: [
-              'Eliminate all fear through meditation',
-              'Avoid situations that cause fear',
-              'Face fears repeatedly, starting small and using fear energy for action',
-              'Pretend fear doesn\'t exist'
-            ],
-            correct: 2,
-            explanation: 'Lee understood courage develops through action, not avoidance. By facing fears repeatedly—starting with small ones—and using fear\'s energy for action, we build genuine courage.'
-          }
+          keyTakeaway: 'Courage is not the absence of fear but action despite fear—fear becomes a teacher pointing toward growth opportunities when faced directly.'
         }
       },
       {
@@ -1228,18 +1030,7 @@ Lee's approach:
 3. Focus completely on what does
 4. Accept that saying yes to one thing means saying no to others
 5. Review regularly whether actions match priorities`,
-          keyTakeaway: 'Time is the substance of life itself—loving life means using time wisely by prioritizing ruthlessly, eliminating waste, and staying fully present.',
-          quiz: {
-            question: 'What did Lee identify as a major form of time waste?',
-            options: [
-              'Physical training',
-              'Excessive deliberation and thinking without action',
-              'Philosophical study',
-              'Spending time with family'
-            ],
-            correct: 1,
-            explanation: 'Lee warned: "If you spend too much time thinking about a thing, you\'ll never get it done." Excessive deliberation substitutes thought for action and wastes precious time.'
-          }
+          keyTakeaway: 'Time is the substance of life itself—loving life means using time wisely by prioritizing ruthlessly, eliminating waste, and staying fully present.'
         }
       },
       {
@@ -1289,18 +1080,7 @@ Lee's persistence was intelligent, not blind. He adapted approaches while mainta
 Persistence manifests daily: "I fear not the man who has practiced 10,000 kicks once, but I fear the man who has practiced one kick 10,000 times."
 
 Daily practice compounds. Sporadic intensity doesn't. Lee trained constantly, studying constantly, improving constantly.`,
-          keyTakeaway: 'True persistence is intelligent, continuous effort through difficulty—adapting methods while maintaining direction, and distinguishing what deserves sustained effort.',
-          quiz: {
-            question: 'How did Lee distinguish intelligent persistence from blind stubbornness?',
-            options: [
-              'He didn\'t—all persistence is the same',
-              'By adapting approaches while maintaining direction, using obstacles as feedback',
-              'By never changing anything regardless of results',
-              'By giving up quickly when things got difficult'
-            ],
-            correct: 1,
-            explanation: 'Lee practiced intelligent persistence—maintaining direction while adapting methods based on feedback. He changed approaches that didn\'t work while persisting toward goals that mattered.'
-          }
+          keyTakeaway: 'True persistence is intelligent, continuous effort through difficulty—adapting methods while maintaining direction, and distinguishing what deserves sustained effort.'
         }
       },
       {
@@ -1350,18 +1130,7 @@ Beyond combat, adaptability determines success:
 Adaptability doesn't mean becoming whatever circumstances demand. Lee maintained core values while adapting expression: "Always be yourself, express yourself, have faith in yourself."
 
 Water adapts to every container but remains water.`,
-          keyTakeaway: 'True adaptability means transforming response based on circumstances while maintaining core identity—like water taking the shape of any container while remaining water.',
-          quiz: {
-            question: 'What is the relationship between adaptability and identity in Lee\'s philosophy?',
-            options: [
-              'Adaptability requires giving up all identity',
-              'Identity prevents adaptability',
-              'Core identity remains while expression adapts, like water remaining water in any container',
-              'They are completely unrelated concepts'
-            ],
-            correct: 2,
-            explanation: 'Lee taught that true adaptability maintains core identity while adjusting expression—just as water takes any shape while remaining water. We adapt how we express ourselves, not who we are.'
-          }
+          keyTakeaway: 'True adaptability means transforming response based on circumstances while maintaining core identity—like water taking the shape of any container while remaining water.'
         }
       },
     ],
@@ -1430,18 +1199,7 @@ Free people must:
 - Take responsibility for choices
 - Face uncertainty without the comfort of rules
 - Continuously renew freedom through action`,
-          keyTakeaway: 'Personal liberation requires freeing ourselves from both external constraints and internal prisons—self-limiting beliefs, fear, and attachment—to express our authentic nature.',
-          quiz: {
-            question: 'According to Lee, what are the deeper prisons we must escape?',
-            options: [
-              'External circumstances like poverty or location',
-              'Physical limitations',
-              'Internal constraints like self-limiting beliefs, fear, and attachment',
-              'The opinions of critics'
-            ],
-            correct: 2,
-            explanation: 'While Lee fought external constraints, he knew the deeper prisons are internal—self-limiting beliefs, fear of expression, attachment to identity, and conditioned responses. These require inner work to escape.'
-          }
+          keyTakeaway: 'Personal liberation requires freeing ourselves from both external constraints and internal prisons—self-limiting beliefs, fear, and attachment—to express our authentic nature.'
         }
       },
       {
@@ -1489,18 +1247,7 @@ The goal isn't avoiding all systems but transcending them. Lee advised:
 Lee concluded: "Always be yourself, express yourself, have faith in yourself, do not go out and look for a successful personality and duplicate it."
 
 Your path will be unique. Systems are maps; the territory is your life.`,
-          keyTakeaway: 'All systems capture only partial truth and can become prisons—use them as tools without being defined by them, always prioritizing direct experience over any framework.',
-          quiz: {
-            question: 'How should we relate to systems according to Lee?',
-            options: [
-              'Avoid all systems completely',
-              'Follow one system strictly',
-              'Use systems as tools without being defined by them, extracting what\'s useful',
-              'Create our own rigid system'
-            ],
-            correct: 2,
-            explanation: 'Lee advised using systems helpfully while transcending them—extracting what\'s useful, discarding what isn\'t, and never confusing the map for the territory. Systems are tools, not prisons.'
-          }
+          keyTakeaway: 'All systems capture only partial truth and can become prisons—use them as tools without being defined by them, always prioritizing direct experience over any framework.'
         }
       },
       {
@@ -1549,18 +1296,7 @@ Lee's approach:
 **The Internal Battle**
 
 Real combat happens within: "Knowledge will give you power, but character respect." Developing character means defeating inner enemies repeatedly.`,
-          keyTakeaway: 'Our true opponents are internal—ego, fear, self-deception, attachment, and complacency. Defeating these inner enemies is the essential battle.',
-          quiz: {
-            question: 'What did Lee identify as "the enemy of development"?',
-            options: [
-              'External critics and opponents',
-              'Lack of natural talent',
-              'Pain phobia—the unwillingness to suffer even slightly',
-              'Insufficient resources'
-            ],
-            correct: 2,
-            explanation: 'Lee identified "pain phobia"—our unwillingness to experience discomfort—as development\'s enemy. Growth requires facing the pain of honest self-examination, rigorous training, and confronting fears.'
-          }
+          keyTakeaway: 'Our true opponents are internal—ego, fear, self-deception, attachment, and complacency. Defeating these inner enemies is the essential battle.'
         }
       },
       {
@@ -1613,18 +1349,7 @@ Full living requires:
 Lee challenged: "Always be yourself, express yourself, have faith in yourself, do not go out and look for a successful personality and duplicate it."
 
 Full living is unique to each person. What does your full life look like?`,
-          keyTakeaway: 'Living fully means complete engagement with each moment—full presence, authentic expression, maximum development of potential, and contribution to others.',
-          quiz: {
-            question: 'What did Lee identify as a major obstacle to living fully?',
-            options: [
-              'Lack of opportunity',
-              'Self-consciousness that prevents complete engagement',
-              'Physical limitations',
-              'Living too long'
-            ],
-            correct: 1,
-            explanation: 'Lee saw self-consciousness—watching ourselves rather than losing ourselves in action—as a major obstacle. Full living requires complete presence, which self-consciousness prevents.'
-          }
+          keyTakeaway: 'Living fully means complete engagement with each moment—full presence, authentic expression, maximum development of potential, and contribution to others.'
         }
       },
       {
@@ -1679,18 +1404,7 @@ Lee's final teaching: "Walk on." Keep moving. Keep growing. Keep expressing. Kee
 The journey continues—not in studying Bruce Lee, but in becoming more fully yourself.
 
 Be water, my friend.`,
-          keyTakeaway: 'Bruce Lee\'s legacy is not a system to follow but principles to embody—adaptability, honest self-expression, continuous growth, and the freedom to find your own path.',
-          quiz: {
-            question: 'What is the best way to honor Bruce Lee\'s legacy?',
-            options: [
-              'Memorize all his quotes',
-              'Copy his martial arts style exactly',
-              'Embody his principles while finding your own unique path of expression',
-              'Build a shrine to his memory'
-            ],
-            correct: 2,
-            explanation: 'Lee wanted free people, not followers. The best way to honor his legacy is to embody principles like adaptability and honest self-expression while finding your own unique path—just as he did.'
-          }
+          keyTakeaway: 'Bruce Lee\'s legacy is not a system to follow but principles to embody—adaptability, honest self-expression, continuous growth, and the freedom to find your own path.'
         }
       },
     ],

@@ -128,17 +128,6 @@ The puzzle is hard to solve but easy to verify. This prevents cheating.
 - Built on top of base chains
 - Scale without sacrificing security`,
           keyTakeaway: 'Cryptocurrency creates digital scarcity and enables trustless transfer of value.',
-          quiz: {
-            question: 'What problem did Bitcoin solve that previous digital currencies couldn\'t?',
-            options: [
-              'Making transactions faster',
-              'The double-spend problem',
-              'Making currency anonymous',
-              'Replacing banks entirely',
-            ],
-            correct: 1,
-            explanation: 'Bitcoin solved how to prevent someone from spending the same digital money twice without a central authority.',
-          },
         },
       },
       {

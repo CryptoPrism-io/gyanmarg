@@ -47,12 +47,6 @@ This pathway will teach you the systematic frameworks used by successful founder
 Entrepreneurship isn't a personality trait you're born with. It's a skill set you can learn.`,
       keyTakeaway: 'Entrepreneurship is systematic problem-solving and resourcefulness, not reckless risk-taking or genius ideas.',
       actionItem: 'Write down three problems you\'ve personally experienced this week that frustrated you.',
-      quiz: {
-        question: 'According to the Kauffman Foundation study, what is the average age of a successful startup founder?',
-        options: ['25 years old', '32 years old', '42 years old', '55 years old'],
-        correct: 2,
-        explanation: 'The average age is 42, debunking the myth that successful entrepreneurs are always young dropouts. Experience and domain knowledge matter significantly.',
-      },
     },
   },
   {
@@ -92,12 +86,6 @@ Replace "I can't" with "I can't yet." Replace "I failed" with "I learned." Repla
 Brian Chesky (Airbnb) failed to get into investor meetings early on. Instead of giving up, he learned design thinking, improved his storytelling, and created custom cereal boxes to fund the company during the 2008 recession. Growth mindset in action.`,
       keyTakeaway: 'Entrepreneurial ability is not fixed—it grows through deliberate practice, feedback, and persistence.',
       actionItem: 'Identify one recent "failure" and reframe it as a learning opportunity. What did you discover?',
-      quiz: {
-        question: 'According to Martin Obschonka\'s 15-year study, what was the strongest predictor of entrepreneurial success?',
-        options: ['Prior work experience', 'Initial funding amount', 'IQ level', 'Growth mindset'],
-        correct: 3,
-        explanation: 'Growth mindset was the strongest predictor, outweighing IQ, experience, and capital. The belief that skills can be developed matters more than existing capabilities.',
-      },
     },
   },
   {
@@ -145,12 +133,6 @@ Ben Horowitz writes in *The Hard Thing About Hard Things*: "The only thing that 
 The difference is reversibility and learning velocity.`,
       keyTakeaway: 'Great entrepreneurs minimize downside risk while preserving upside optionality through small, reversible experiments.',
       actionItem: 'Think of a decision you\'re facing. Apply the upside-downside matrix. Can you reduce downside while maintaining upside?',
-      quiz: {
-        question: 'In Amar Bhidé\'s study of 100 Inc. 500 founders, what percentage described themselves as risk-averse?',
-        options: ['23%', '47%', '68%', '93%'],
-        correct: 3,
-        explanation: '93% were risk-averse, demolishing the myth of the reckless entrepreneur. They managed risk carefully rather than taking big gambles.',
-      },
     },
   },
   {
@@ -200,12 +182,6 @@ Astro Teller, head of Google's X (moonshot factory), gives bonuses to teams that
 The entrepreneurial superpower isn't avoiding failure—it's extracting maximum learning per dollar and hour invested. Speed of iteration beats perfection.`,
       keyTakeaway: 'Failure becomes valuable when it generates insights that inform better decisions faster and cheaper.',
       actionItem: 'Start a "lessons learned" journal. Document one failed experiment from your past and extract three actionable insights.',
-      quiz: {
-        question: 'What caused Dropbox beta signups to jump from 5,000 to 75,000 overnight?',
-        options: ['Adding new features', 'Lowering the price', 'Creating a demo video', 'Hiring a sales team'],
-        correct: 2,
-        explanation: 'Drew Houston created a simple 4-minute demo video after struggling to explain Dropbox verbally. This experiment taught him that showing beats telling.',
-      },
     },
   },
   {
@@ -261,12 +237,6 @@ Jessica Livingston (Y Combinator partner) advises: "Find someone you've worked w
 You need partners for capability gaps and resilience, but not so many that decision-making becomes paralyzed. The sweet spot is 2-3 co-founders with complementary skills and shared values.`,
       keyTakeaway: 'Founding teams with complementary skills and strong relationships outperform solo founders, but only if built deliberately.',
       actionItem: 'Map your three biggest skill gaps as a founder. Who in your network could complement these weaknesses?',
-      quiz: {
-        question: 'According to Noam Wasserman\'s study of 10,000 startups, what percentage of startup failures stem from co-founder conflict?',
-        options: ['25%', '45%', '65%', '85%'],
-        correct: 2,
-        explanation: '65% of failures trace to co-founder issues, making partner selection one of the most critical early decisions. A bad co-founder is worse than no co-founder.',
-      },
     },
   },
   {
@@ -322,12 +292,6 @@ Marc Andreessen: "The difference between successful people and really successful
 Entrepreneurship is a marathon run at sprint pace. You can't pour from an empty cup.`,
       keyTakeaway: 'Founder mental health isn\'t a luxury—it\'s the foundation for sustainable performance and better decision-making.',
       actionItem: 'Schedule three non-negotiables for next week: sleep goal (7+ hours), exercise session (30+ min), connection with one founder peer.',
-      quiz: {
-        question: 'According to Michael Freeman\'s UCSF research, what percentage of entrepreneurs reported mental health concerns?',
-        options: ['32%', '48%', '62%', '72%'],
-        correct: 3,
-        explanation: '72% of entrepreneurs vs. 48% of non-entrepreneurs reported mental health concerns. The entrepreneurial path has real psychological costs that must be managed.',
-      },
     },
   },
   {
@@ -466,12 +430,6 @@ Write one paragraph answering: "Based on this framework, what's my next smallest
 This isn't about committing to start a company—it's about applying systematic thinking to opportunity evaluation.`,
       keyTakeaway: 'The entrepreneurial mindset is a systematic framework for opportunity evaluation, not a personality trait.',
       actionItem: 'Complete the six-part mindset audit for one real problem or idea. Share your "next smallest step" conclusion with one trusted person.',
-      quiz: {
-        question: 'According to Reid Hoffman, when should you be embarrassed by your first product version?',
-        options: ['Never—it should be perfect', 'Always—you should have launched earlier', 'Only if competitors launch first', 'Only if customers complain'],
-        correct: 1,
-        explanation: 'Hoffman says "If you\'re not embarrassed by the first version, you\'ve launched too late." Speed of learning beats polish in early stages.',
-      },
     },
   },
 ];
@@ -538,12 +496,6 @@ Look for:
 If yes to 3-4, you've found a real problem.`,
       keyTakeaway: 'Start with painful, frequent problems people already have—not with solutions you think are clever.',
       actionItem: 'Observe yourself for 48 hours. When do you get frustrated? When do you use annoying workarounds? List three recurring pain points.',
-      quiz: {
-        question: 'According to David Cancel\'s "hair on fire" test, which type of problem should you solve first?',
-        options: ['Problems that affect everyone', 'Problems that are urgent and painful', 'Problems that have the biggest market', 'Problems that are technically interesting'],
-        correct: 1,
-        explanation: 'Urgent, painful problems create immediate demand. Users will adopt mediocre solutions immediately if their "hair is on fire."',
-      },
     },
   },
   {
@@ -611,12 +563,6 @@ Andrew Chen (a16z) reads 100+ startup pitches weekly and notices: "Great founder
 Practice compressing problems to one sentence. If you can't, you don't understand it yet.`,
       keyTakeaway: 'Opportunities emerge from technology shifts, unmet jobs-to-be-done, personal pain points, and contrarian but correct beliefs.',
       actionItem: 'Choose one framework. Apply it to an industry you know well. What opportunity do you notice that others might miss?',
-      quiz: {
-        question: 'According to Clayton Christensen\'s Jobs-to-be-Done framework, what were McDonald\'s milkshakes really competing with for morning commuters?',
-        options: ['Other milkshake brands', 'Coffee and donuts', 'Bagels, bananas, and boredom', 'Smoothies and energy drinks'],
-        correct: 2,
-        explanation: 'The real "job" was making the commute interesting and staying full until lunch. Competitors weren\'t other drinks but anything that solved that job.',
-      },
     },
   },
   {
@@ -688,12 +634,6 @@ Sara Blakely (Spanx) cut the feet off her pantyhose to solve her own problem. Be
 Scratching your own itch gives you an unfair advantage in problem understanding and motivation, but only if the itch is shared by a viable market.`,
       keyTakeaway: 'Solving your own problems works when the problem is painful, frequent, and shared by a market you can reach.',
       actionItem: 'List three problems you currently face. For each, identify: (1) How often does this happen? (2) What do I currently pay to solve it? (3) Who else has this problem?',
-      quiz: {
-        question: 'Why did Drew Houston build Dropbox?',
-        options: ['Market research showed demand', 'He kept forgetting his USB drive', 'Investors suggested the idea', 'He saw competitors succeeding'],
-        correct: 1,
-        explanation: 'Houston built Dropbox to solve his personal problem of forgetting USB drives. This personal pain gave him deep insight into the problem.',
-      },
     },
   },
   {
@@ -780,12 +720,6 @@ Pursuing a market where even if you win completely, you build a $10M company whe
 Do the math early.`,
       keyTakeaway: 'TAM shows long-term potential, SAM shows realistic viability, SOM shows near-term achievability—you need all three to be sufficiently large.',
       actionItem: 'For one business idea, calculate TAM, SAM, and SOM using bottom-up assumptions. Is it big enough to justify pursuit?',
-      quiz: {
-        question: 'According to Bill Gurley, what is the difference between top-down and bottom-up market sizing?',
-        options: ['Top-down is more accurate', 'Bottom-up is math, top-down is astrology', 'They produce the same results', 'Top-down is preferred by investors'],
-        correct: 1,
-        explanation: 'Gurley argues that bottom-up sizing based on unit economics is defensible math, while top-down percentages are essentially guessing.',
-      },
     },
   },
   {
@@ -869,12 +803,6 @@ Challenge yourself: Can you validate your core assumption with $100 and one week
 If you can't validate cheaply and quickly, you don't understand the problem well enough yet.`,
       keyTakeaway: 'Evidence of demand follows a hierarchy: conversations → email signups → pre-sales → manual delivery. Climb it before building.',
       actionItem: 'Choose one idea. Design a $100, 1-week validation experiment. What\'s the cheapest way to test if people want this?',
-      quiz: {
-        question: 'According to Rob Fitzpatrick\'s "Mom Test," what should you ask potential customers?',
-        options: ['Would you use my product?', 'Do you like my idea?', 'About their past behavior with the problem', 'If they would pay for a solution'],
-        correct: 2,
-        explanation: 'The Mom Test teaches that you should ask about past behavior, not hypothetical futures. People are bad at predicting their own future actions.',
-      },
     },
   },
   {
@@ -969,12 +897,6 @@ After interviews, send:
 Build your early user base from interview subjects.`,
       keyTakeaway: 'Great validation interviews focus on past behavior, current pain, and commitment tests—not hypothetical futures or compliments.',
       actionItem: 'Schedule three validation interviews this week. Use the framework. After each, document: (1) Specific problem stories (2) Current solutions (3) Commitment level.',
-      quiz: {
-        question: 'According to Teresa Torres, which of these is a STRONG signal from a validation interview?',
-        options: ['"Yeah, that sounds cool"', 'Specific stories about recent problem experiences', '"I might use that someday"', 'General compliments about your idea'],
-        correct: 1,
-        explanation: 'Specific, recent stories about real behavior are strong signals. Vague hypotheticals and compliments are weak signals to ignore.',
-      },
     },
   },
   {
@@ -1062,12 +984,6 @@ Check: G2, Capterra, Product Hunt, Reddit
 Ask: What do users complain about? That's your opportunity.`,
       keyTakeaway: 'Competitors validate demand—the goal is to find gaps in their solutions, not to have zero competition.',
       actionItem: 'Find three competitors for your idea. Read 20+ recent reviews. What do customers consistently complain about? That\'s your wedge.',
-      quiz: {
-        question: 'Why did Superhuman succeed at $30/month in the crowded email app market?',
-        options: ['They had better spam filters', 'They targeted power users who needed speed', 'They offered more features than Gmail', 'They had celebrity endorsements'],
-        correct: 1,
-        explanation: 'Superhuman found a gap: power users (VCs, founders) who valued speed over price. They built for a specific underserved segment in a crowded market.',
-      },
     },
   },
   {
@@ -1176,12 +1092,6 @@ A 2-page document covering Steps 1-6.
 This isn't theoretical—it's how real founders validate ideas.`,
       keyTakeaway: 'Systematic validation combines problem clarity, opportunity timing, market sizing, competitive gaps, and real-world experiments.',
       actionItem: 'Block 4 hours this week. Execute Steps 1-5 for one idea. Schedule Step 6 (the experiment) to run over the next 7 days. Document everything.',
-      quiz: {
-        question: 'In the validation hierarchy, what is the STRONGEST form of validation?',
-        options: ['Customer interviews', 'Landing page signups', 'Pre-sales payments', 'Social media interest'],
-        correct: 2,
-        explanation: 'Pre-sales (people paying before the product exists) is the strongest validation. Money is proof of real demand, not just interest.',
-      },
     },
   },
 ];
@@ -1221,12 +1131,6 @@ Eric Ries found that 67% of founders ask leading questions like "Would you use a
 The goal isn't to hear "yes"—it's to discover whether you're solving a real, painful problem that people will actually pay to solve.`,
       keyTakeaway: 'Customer discovery is about learning truth through past behavior, not validating ideas through hypothetical questions.',
       actionItem: 'Write down your 3 biggest assumptions about your customer and their problem. Which one is riskiest?',
-      quiz: {
-        question: 'According to CB Insights research, what percentage of startups fail because they build something nobody wants?',
-        options: ['22%', '35%', '42%', '58%'],
-        correct: 2,
-        explanation: 'CB Insights found that 42% of startups fail due to no market need—making customer discovery the most critical early-stage activity.',
-      },
     },
   },
   {
@@ -1269,12 +1173,6 @@ Fitzpatrick recommends the 80/20 rule: the customer should talk 80% of the time.
 Y Combinator founder Paul Graham tells founders to do at least 50 customer interviews. Stripe's Patrick Collison did over 200 before launching. They weren't pitching—they were learning.`,
       keyTakeaway: 'The Mom Test: talk about their life, ask about the past, and listen 80% of the time.',
       actionItem: 'Rewrite your top 3 customer interview questions using Mom Test principles.',
-      quiz: {
-        question: 'According to The Mom Test, what percentage of the time should the customer be talking in a discovery interview?',
-        options: ['50%', '60%', '70%', '80%'],
-        correct: 3,
-        explanation: 'Rob Fitzpatrick recommends the 80/20 rule: the customer should talk 80% of the time while you listen and ask follow-up questions.',
-      },
     },
   },
   {
@@ -1319,17 +1217,6 @@ Instead of asking "Would you use this?" ask:
 Intercom famously used JTBD to discover customers weren't hiring them for "live chat"—they were hiring them to "reduce support email volume." That insight reshaped their entire product.`,
       keyTakeaway: 'Customers hire products to make progress in their lives—focus on the job, not the product features.',
       actionItem: 'Write the job statement: "When [situation], I want to [progress], so I can [outcome]" for your customer.',
-      quiz: {
-        question: 'In Clayton Christensen\'s milkshake study, what was the primary job morning commuters were hiring the milkshake to do?',
-        options: [
-          'Taste delicious and satisfy a craving',
-          'Make a boring commute interesting while preventing hunger',
-          'Provide nutritious calories for breakfast',
-          'Be a cheaper alternative to coffee',
-        ],
-        correct: 1,
-        explanation: 'Morning commuters hired milkshakes to make their drive more interesting while keeping them full until lunch—not for taste or nutrition. Understanding the job led to 7x sales growth.',
-      },
     },
   },
   {
@@ -1385,17 +1272,6 @@ Steve Blank teaches that the question "How are you solving this today?" is worth
 Y Combinator recommends: always ask permission to record (80%+ say yes). If you can't record, bring a co-founder to take notes while you focus on listening and follow-ups.`,
       keyTakeaway: 'Great interviews have structure: build rapport, explore past behavior with follow-ups, and end with magic wand questions.',
       actionItem: 'Schedule 3 customer interviews this week using the three-act structure. Record or bring a note-taker.',
-      quiz: {
-        question: 'According to Steve Blank, what is the most valuable question in customer discovery?',
-        options: [
-          'Would you pay for this solution?',
-          'How are you solving this today?',
-          'What features would you want?',
-          'How much would you pay?',
-        ],
-        correct: 1,
-        explanation: 'Blank teaches that "How are you solving this today?" reveals whether the problem is real (if they have no solution, it may not be painful) and validates willingness to invest time/money.',
-      },
     },
   },
   {
@@ -1439,12 +1315,6 @@ Dave McClure (500 Startups) uses a vivid metaphor: if your customer's hair is on
 3. **Find the builders**: People who've created spreadsheets, Zapier workflows, or hired VAs are early adopters`,
       keyTakeaway: 'Target early adopters whose "hair is on fire"—they have the problem now, are actively seeking solutions, and have already invested in workarounds.',
       actionItem: 'Define your early adopter profile: What specific pain drives them to act? What workarounds prove urgency?',
-      quiz: {
-        question: 'According to Geoffrey Moore, what percentage of the market do Early Adopters represent?',
-        options: ['2.5%', '13.5%', '34%', '50%'],
-        correct: 1,
-        explanation: 'Early Adopters are 13.5% of the market—visionaries willing to bet on incomplete solutions to gain competitive advantage. They\'re your MVP target.',
-      },
     },
   },
   {
@@ -1494,12 +1364,6 @@ Y Combinator's Michael Seibel says the ultimate validation is getting customers 
 Rob Walling (*The SaaS Playbook*) teaches: "If you can't get 10 people to pre-pay $100, you definitely can't get 10,000 to pay after you build it."`,
       keyTakeaway: 'Validate demand in stages: problem interviews, solution demos, and pre-sales—before building the full product.',
       actionItem: 'Create a simple validation test: What\'s the cheapest way to test if customers will pay? (Landing page? Pre-order? Letter of intent?)',
-      quiz: {
-        question: 'What percentage of people who visited Buffer\'s pricing page clicked through, validating willingness to pay?',
-        options: ['5%', '12%', '18%', '31%'],
-        correct: 2,
-        explanation: 'Joel Gascoigne\'s two-page test showed 18% of visitors clicked through to see pricing—strong validation of willingness to pay before writing any code.',
-      },
     },
   },
   {
@@ -1557,12 +1421,6 @@ Gusto built a $10B company solving a quarterly problem (payroll) that's extremel
 Synthesis should produce: "We believe [customer segment] experiences [problem] when [situation], causing [consequence]. We will know we're right when we see [validation metric]."`,
       keyTakeaway: 'Synthesize interviews using affinity mapping to find patterns, then prioritize by frequency AND intensity, not just frequency.',
       actionItem: 'After your next 5 interviews, run an affinity mapping session. What patterns emerge in the top-right quadrant?',
-      quiz: {
-        question: 'According to the Ebbinghaus forgetting curve, how much detail do you lose if you wait 24 hours to write up interview notes?',
-        options: ['15%', '25%', '40%', '60%'],
-        correct: 2,
-        explanation: 'Research shows memory degrades by roughly 40% after 24 hours—which is why Stripe requires founders to capture insights within 1 hour of each interview.',
-      },
     },
   },
   {
@@ -1666,12 +1524,6 @@ Clayton Christensen (*The Innovator's Solution*) found that business model innov
 Dollar Shave Club didn't invent razors—they innovated the business model (subscription vs retail). Warby Parker didn't invent glasses—they innovated distribution (direct-to-consumer vs retail markup).`,
       keyTakeaway: 'Business models—how you create, deliver, and capture value—matter more than product features and are harder to copy.',
       actionItem: 'Write one sentence each: What value do you create? How do you deliver it? How do you capture revenue?',
-      quiz: {
-        question: 'According to Steve Blank\'s research, what percentage of startups fail due to business model failure rather than product failure?',
-        options: ['23%', '37%', '53%', '68%'],
-        correct: 2,
-        explanation: 'Blank found that 53% of failures are business model failures—wrong pricing, wrong channels, wrong customers—not product quality issues.',
-      },
     },
   },
   {
@@ -1741,12 +1593,6 @@ Strategyzer (Osterwalder's company) recommends:
 Don't aim for perfection—aim for testable hypotheses.`,
       keyTakeaway: 'The Business Model Canvas breaks strategy into 9 testable building blocks—iterate based on evidence, not assumptions.',
       actionItem: 'Fill out a one-page Business Model Canvas for your startup. Which 2 blocks have the most assumptions?',
-      quiz: {
-        question: 'In the Business Model Canvas, how many building blocks are there?',
-        options: ['6', '9', '12', '15'],
-        correct: 1,
-        explanation: 'The Business Model Canvas has 9 building blocks organized around value creation (right), value delivery (left), and economics (bottom).',
-      },
     },
   },
   {
@@ -1814,12 +1660,6 @@ Bill Gurley (Benchmark): "Marketplaces are winner-take-most—network effects cr
 Ben Thompson (Stratechery): "Ad models only work at scale. You need to be Top 3 in your category or you'll get commoditized CPMs."`,
       keyTakeaway: 'Choose revenue models based on value frequency (continuous = subscription, one-time = transaction) and user scale (niche = high-touch, mass = self-serve).',
       actionItem: 'List 3 competitors or adjacent products. What revenue models do they use? Why does each model fit their value prop?',
-      quiz: {
-        question: 'According to ProfitWell\'s analysis of 12,000 SaaS companies, pricing strategy impacts growth how many times more than acquisition or retention?',
-        options: ['2x', '4x', '6x', '10x'],
-        correct: 1,
-        explanation: 'Patrick Campbell found that pricing strategy (revenue model, packaging, willingness to pay) impacts growth 4x more than customer acquisition or retention improvements.',
-      },
     },
   },
   {
@@ -1895,17 +1735,6 @@ SpaceX cornered Elon Musk's vision + rocket expertise + willingness to burn capi
 Most startups START with counter-positioning (do what incumbents can't), then build network effects or scale economies. Branding and switching costs come later.`,
       keyTakeaway: 'Sustainable competitive advantages come from 7 Powers: scale, network effects, counter-positioning, switching costs, branding, cornered resources, or process excellence.',
       actionItem: 'Which of the 7 Powers can you realistically build in your first 3 years? Write your moat-building strategy.',
-      quiz: {
-        question: 'According to Hamilton Helmer, which Power is considered the strongest (winner-take-most)?',
-        options: [
-          'Scale Economies',
-          'Network Effects',
-          'Branding',
-          'Switching Costs',
-        ],
-        correct: 1,
-        explanation: 'Network Effects create winner-take-most markets because value compounds with users—Facebook, WhatsApp, and marketplaces dominate because new users make existing users better off.',
-      },
     },
   },
   {
@@ -1971,17 +1800,6 @@ Thiel's decision matrix:
 Find contrarian truths: "Remote work is more productive" (Gitlab, pre-2020), "People will pay for ad-free content" (Spotify, Netflix), "Developers will pay for API simplicity" (Stripe, Twilio).`,
       keyTakeaway: 'Create monopolies in new markets (Zero to One) rather than competing in existing ones (One to N)—start small, dominate, then expand.',
       actionItem: 'Answer Thiel\'s question: What important truth about your market do very few people agree with you on?',
-      quiz: {
-        question: 'According to Peter Thiel, what is the problem with perfect competition?',
-        options: [
-          'It leads to monopolies',
-          'It drives profit margins to zero, leaving nothing for innovation',
-          'It\'s illegal in most countries',
-          'It only works for large companies',
-        ],
-        correct: 1,
-        explanation: 'Thiel argues that perfect competition drives margins to zero, leaving no capital for R&D and innovation. Monopolies, despite bad reputation, fund moonshots like Google\'s self-driving cars.',
-      },
     },
   },
   {
@@ -2053,12 +1871,6 @@ ProfitWell recommends surveying 30+ customers quarterly:
 Superhuman famously uses 40%+ "very disappointed" as their threshold for product-market fit AND pricing validation.`,
       keyTakeaway: 'Price based on value delivered, not cost incurred—and use psychology (anchoring, decoys, endings in 9) to frame choices.',
       actionItem: 'Survey 10 potential customers with Van Westendorp questions. What price range emerges as optimal?',
-      quiz: {
-        question: 'According to ProfitWell research, a 1% improvement in pricing increases profit by what percentage?',
-        options: ['3.3%', '6.7%', '11.1%', '18.5%'],
-        correct: 2,
-        explanation: 'Patrick Campbell found that 1% pricing improvement yields 11.1% profit increase—3x more impactful than acquisition improvements and nearly 2x more than retention.',
-      },
     },
   },
   {
@@ -2153,12 +1965,6 @@ They lost $91.20 on every customer. More growth = more losses.
 Slack's CAC is $60 via organic/virality. Salesforce's CAC is $15,000 via enterprise sales. Both work because their LTV:CAC ratios are 5:1+.`,
       keyTakeaway: 'Sustainable business models require LTV ≥ 3x CAC with 6-12 month payback—you can\'t scale your way out of broken unit economics.',
       actionItem: 'Calculate your LTV and CAC using the formulas above. What\'s your ratio? If <3:1, which levers will you pull first?',
-      quiz: {
-        question: 'What is the minimum LTV:CAC ratio recommended for a sustainable, scalable business model?',
-        options: ['1.5:1', '2:1', '3:1', '5:1'],
-        correct: 2,
-        explanation: 'David Skok teaches that LTV must be at least 3x CAC to leave room for operating expenses, R&D, and market changes. Best-in-class companies achieve 5:1 or higher.',
-      },
     },
   },
   {
@@ -2299,12 +2105,6 @@ The MVP is not your product. It's a learning tool. Build the smallest thing that
 Airbnb's MVP: the founders photographed their own apartment, created a basic webpage, and hosted 3 guests during a design conference. Total build time: 2 weeks. They validated demand for "stay in someone's home" before building marketplace features.`,
       keyTakeaway: 'MVP = maximum learning with minimum effort. It\'s an experiment to test assumptions, not a feature-complete product.',
       actionItem: 'Write your riskiest assumption. What\'s the smallest MVP that could test it in 2 weeks?',
-      quiz: {
-        question: 'How many beta signups did Dropbox\'s demo video MVP generate overnight?',
-        options: ['5,000', '15,000', '75,000', '200,000'],
-        correct: 2,
-        explanation: 'Dropbox\'s 3-minute demo video posted to Hacker News generated 75,000 signups in one night—validating massive demand before building the product.',
-      },
     },
   },
   {
@@ -2380,17 +2180,6 @@ Why? We don't prioritize learning over building
 The discipline is: always be learning. If you're not running experiments, you're just guessing.`,
       keyTakeaway: 'Run Build-Measure-Learn loops in weeks, not months—start with what you need to learn, then determine minimum build.',
       actionItem: 'Design your next Build-Measure-Learn loop: What will you learn? What will you measure? What\'s the minimum build?',
-      quiz: {
-        question: 'According to Eric Ries, what should you start with when designing a Build-Measure-Learn loop?',
-        options: [
-          'Build: Create the MVP',
-          'Measure: Set up analytics',
-          'Learn: Define what you need to learn',
-          'Test: Run user interviews',
-        ],
-        correct: 2,
-        explanation: 'Ries teaches to run the loop backwards: start with what you need to Learn, then determine what to Measure, then build the minimum to get that measurement.',
-      },
     },
   },
   {
@@ -2467,17 +2256,6 @@ Top-left quadrant (high value, low effort) = MVP
 Bottom-right (low value, high effort) = never build`,
       keyTakeaway: 'MVP design is about ruthless cutting—find the ONE core feature that delivers value, cut everything else, even if it means manual work.',
       actionItem: 'List every feature you think your MVP needs. Cross out 70% of them. What\'s the ONE thing that must work?',
-      quiz: {
-        question: 'How did Zappos validate demand for online shoe sales before holding inventory?',
-        options: [
-          'Built a full e-commerce site with supplier partnerships',
-          'Photographed shoes at local stores, bought and shipped when ordered',
-          'Created a crowdfunding campaign',
-          'Surveyed 1000 customers about buying shoes online',
-        ],
-        correct: 1,
-        explanation: 'Zappos\' MVP was a concierge model: photograph local store inventory, post online, buy and ship when ordered—validating demand before investing in inventory.',
-      },
     },
   },
   {
@@ -2563,17 +2341,6 @@ Graduate to code when:
 Jason Fried (Basecamp): "Start with less, then add. Never start with more."`,
       keyTakeaway: 'No-code tools let you build and launch MVPs in days—use them to validate demand before hiring engineers or learning to code.',
       actionItem: 'Choose your no-code stack: Pick 1 landing page tool, 1 automation tool, and 1 payment tool. Build a test workflow today.',
-      quiz: {
-        question: 'According to Pieter Levels\' 48-hour MVP challenge, when should you integrate payment functionality?',
-        options: [
-          'Hour 1-4 (immediately)',
-          'Hour 13-24 (after first users)',
-          'Hour 25-36 (after concierge testing)',
-          'Hour 48+ (after launch)',
-        ],
-        correct: 2,
-        explanation: 'Levels recommends adding payments (Stripe link) in hours 25-36, after you\'ve manually served 10 users and validated they\'ll pay—not before.',
-      },
     },
   },
   {
@@ -2657,17 +2424,6 @@ Week 2 cohort: 150 signups → 75 active Week 2 (50% retention)
 This shows product improvements (Week 2 cohort has better retention). Total active users could be flat or declining—but cohort analysis reveals improvement.`,
       keyTakeaway: 'Track actionable metrics (DAU, retention, NRR) that drive decisions, not vanity metrics (total users, pageviews) that feel good but mislead.',
       actionItem: 'Define your One Metric That Matters for this month. What number, if it increased 50%, would change everything?',
-      quiz: {
-        question: 'According to research on Slack, what is their "aha moment" that predicts 93% retention?',
-        options: [
-          'Add 10 team members',
-          'Send 100 messages',
-          'Team sends 2,000 messages',
-          'Use for 7 consecutive days',
-        ],
-        correct: 2,
-        explanation: 'Slack discovered teams that send 2,000 messages have 93% retention—this became their north star activation metric and shaped their entire onboarding.',
-      },
     },
   },
   {
@@ -2876,17 +2632,6 @@ Need 4/5 YES to pivot. Otherwise, persevere and iterate.
 All kept core assets (Slack kept communication platform, Instagram kept filters) while changing customer/problem.`,
       keyTakeaway: 'Pivot when hypotheses are invalidated after thorough testing—preserve validated learning and reusable assets while changing direction.',
       actionItem: 'Complete the Pivot Scorecard for your current direction. If 4/5 YES, define which of the 10 pivot types fits your situation.',
-      quiz: {
-        question: 'What type of pivot did Instagram execute when going from Burbn to Instagram?',
-        options: [
-          'Customer Segment Pivot',
-          'Zoom-In Pivot',
-          'Platform Pivot',
-          'Channel Pivot',
-        ],
-        correct: 1,
-        explanation: 'Instagram executed a Zoom-In Pivot: they took one feature of Burbn (photo filters) and made it the entire product, cutting location check-ins and other features.',
-      },
     },
   },
   {
@@ -3000,12 +2745,6 @@ The final challenge: create your 90-day MVP execution plan answering:
 Remember: "The only way to win is to learn faster than anyone else." - Eric Ries`,
       keyTakeaway: 'PMF requires 40%+ "very disappointed" users, flattening retention curves, and organic growth—achieved through rapid learning, not feature accumulation.',
       actionItem: 'Create your 90-day MVP roadmap: Week 1 (build), Week 2-4 (launch to 20 users), Month 2 (iterate to 100 users), Month 3 (scale or pivot).',
-      quiz: {
-        question: 'According to the Superhuman method, what percentage of users saying they\'d be "very disappointed" without your product indicates PMF?',
-        options: ['20%+', '30%+', '40%+', '50%+'],
-        correct: 2,
-        explanation: 'Rahul Vohra found that 40%+ users answering "very disappointed" is the threshold for product-market fit—below that, you\'re still searching for PMF.',
-      },
     },
   },
 ];
@@ -3049,18 +2788,7 @@ Start by listing every possible deliverable, bonus, guarantee, and support mecha
 
 The Grand Slam Offer isn't about manipulation—it's about packaging your solution to remove all rational objections while creating irrational desire.`,
       keyTakeaway: 'A truly great offer makes price irrelevant by stacking so much value that saying no feels like a mistake.',
-      actionItem: 'List 20 potential elements you could add to your core offer (bonuses, guarantees, support, tools, community access).',
-      quiz: {
-        question: 'According to Hormozi\'s value equation, which combination creates the HIGHEST perceived value?',
-        options: [
-          'High dream outcome + Low perceived likelihood + Fast results + Low effort',
-          'Medium dream outcome + High perceived likelihood + Medium speed + Medium effort',
-          'High dream outcome + High perceived likelihood + Fast results + Low effort',
-          'Low dream outcome + High perceived likelihood + Slow results + High effort'
-        ],
-        correct: 2,
-        explanation: 'The value equation is (Dream Outcome × Perceived Likelihood) / (Time Delay × Effort). Maximizing the numerator (dream outcome and likelihood) while minimizing the denominator (time and effort) creates exponentially higher value.'
-      }
+      actionItem: 'List 20 potential elements you could add to your core offer (bonuses, guarantees, support, tools, community access).'
     }
   },
   {
@@ -3101,18 +2829,7 @@ Ending prices in 9 ($297 vs $300) isn't about saving $3. Research shows the left
 
 However, premium brands avoid 9s entirely. Luxury products use round numbers ($2,000) to signal quality over bargain-hunting. Know your market positioning.`,
       keyTakeaway: 'The first price customers see becomes their reference point for everything else—always anchor high and frame strategically.',
-      actionItem: 'Rewrite your current pricing using three different frames (daily cost, comparison, ROI) and test which converts best.',
-      quiz: {
-        question: 'What is the primary function of a "decoy" price in a three-tier pricing structure?',
-        options: [
-          'To maximize revenue from price-insensitive customers',
-          'To make the middle tier appear more valuable by comparison',
-          'To test customer price sensitivity',
-          'To appear more professional with multiple options'
-        ],
-        correct: 1,
-        explanation: 'Decoy pricing (popularized by Dan Ariely\'s research) strategically positions an unattractive option to make the target option seem like obviously better value. The decoy itself rarely sells—it exists to influence the decision between the other two options.'
-      }
+      actionItem: 'Rewrite your current pricing using three different frames (daily cost, comparison, ROI) and test which converts best.'
     }
   },
   {
@@ -3155,18 +2872,7 @@ Each bonus addresses a specific buying barrier. If they think "But I don't have 
 
 Limited bonuses create FOMO. "The first 50 buyers get a 1-on-1 strategy call" drives immediate action. Frank Kern made millions using "one-time-offer" bonus stacks available only during a 72-hour launch window.`,
       keyTakeaway: 'Strategic bonuses multiply perceived value far beyond their creation cost—each bonus should eliminate a specific buying objection.',
-      actionItem: 'Create five bonuses for your offer: one that speeds up results, one that reduces effort, one that increases success likelihood, one that adds community, and one surprise bonus.',
-      quiz: {
-        question: 'Why do digital bonuses often have higher perceived value than their actual cost to produce?',
-        options: [
-          'Customers don\'t understand technology costs',
-          'Perceived value is based on what it would cost the customer to create, not what it costs you to deliver',
-          'Digital products are naturally more valuable than physical products',
-          'People overestimate the value of things they don\'t understand'
-        ],
-        correct: 1,
-        explanation: 'The key insight is that customers value bonuses based on what it would cost them (in time, money, or effort) to get that result independently—not your cost to deliver it. A template that took you 5 hours to create might save the customer 50 hours, making it worth thousands to them.'
-      }
+      actionItem: 'Create five bonuses for your offer: one that speeds up results, one that reduces effort, one that increases success likelihood, one that adds community, and one surprise bonus.'
     }
   },
   {
@@ -3213,18 +2919,7 @@ Marketing researcher Maneesh Sethi tested identical offers with different guaran
 
 Jay Abraham teaches that if your refund rate is under 10%, your guarantee isn't strong enough.`,
       keyTakeaway: 'A strong, specific guarantee increases conversions more than it increases refunds—it attracts committed buyers and signals quality.',
-      actionItem: 'Design a conditional guarantee for your offer that requires customers to take specific actions before qualifying for a refund.',
-      quiz: {
-        question: 'According to Hormozi\'s research, what is the primary benefit of a CONDITIONAL guarantee (refund if you do X, Y, Z and don\'t get results)?',
-        options: [
-          'It completely eliminates refunds by making requirements impossible',
-          'It filters for committed customers and increases their follow-through on the program',
-          'It makes the guarantee sound more credible to skeptical buyers',
-          'It protects you legally from frivolous refund requests'
-        ],
-        correct: 1,
-        explanation: 'Conditional guarantees serve a dual purpose: they attract serious, committed buyers (not tire-kickers) and increase accountability. When customers commit to specific actions, they\'re more likely to actually do the work and get results, which decreases refunds while increasing success rates.'
-      }
+      actionItem: 'Design a conditional guarantee for your offer that requires customers to take specific actions before qualifying for a refund.'
     }
   },
   {
@@ -3285,18 +2980,7 @@ Layer bonuses in ascending value order:
 
 People need a logical reason for the deal. "I'm doing this as a beta test for my new AI tracking app" or "I'm building case studies to get speaking gigs." The reason why makes the offer credible instead of suspicious.`,
       keyTakeaway: 'A complete offer stack combines core value + bonuses + guarantees + scarcity with clear stated values that dwarf the asking price.',
-      actionItem: 'Build your complete offer stack using this template. Calculate total stated value (should be 5-10x your price) and write your "reason why" for the pricing.',
-      quiz: {
-        question: 'In the offer stack formula, why is it critical to state a specific dollar value for each component and bonus?',
-        options: [
-          'To justify your pricing legally',
-          'To create anchors that make the total value obviously exceed the price',
-          'To make your sales page look more professional',
-          'To track which bonuses have the highest ROI'
-        ],
-        correct: 1,
-        explanation: 'Stating specific values for each component creates multiple price anchors in the customer\'s mind. When they see "$3,700 in training + $1,200 in bonuses = $4,900 total value for just $2,997," the deal feels like a no-brainer. Each stated value is an anchor that makes your price seem small by comparison.'
-      }
+      actionItem: 'Build your complete offer stack using this template. Calculate total stated value (should be 5-10x your price) and write your "reason why" for the pricing.'
     }
   },
   {
@@ -3347,18 +3031,7 @@ Don't charge premium prices if:
 
 Kennedy's rule: "If you can't explain why you're 3x more expensive in one sentence, you're not ready for premium pricing."`,
       keyTakeaway: 'Premium pricing works when you can clearly demonstrate that you deliver fundamentally different (not just better) results than lower-priced alternatives.',
-      actionItem: 'Identify three "premium multipliers" you could add to your service (specialization, speed, guarantee, access, or proof) that would justify charging 3x your current price.',
-      quiz: {
-        question: 'According to Dan Kennedy\'s research, in which scenario does raising prices MOST reliably increase sales?',
-        options: [
-          'When selling commodity products where customers can easily compare features',
-          'When selling expertise, advice, or services where quality is hard to assess before purchase',
-          'When targeting price-conscious consumers looking for the best deal',
-          'When competing primarily on price in a crowded market'
-        ],
-        correct: 1,
-        explanation: 'When customers can\'t easily assess quality before buying (coaching, consulting, creative services, complex B2B solutions), price becomes a quality signal. Higher prices suggest greater expertise, lower risk, and better results. This doesn\'t work for commodities where features are comparable and price is the main differentiator.'
-      }
+      actionItem: 'Identify three "premium multipliers" you could add to your service (specialization, speed, guarantee, access, or proof) that would justify charging 3x your current price.'
     }
   },
   {
@@ -3417,18 +3090,7 @@ Don't reinvent the wheel. Study what's working:
 
 Adapt their proven frameworks, don't copy them exactly. If everyone in your space uses 30-day guarantees, test a 90-day guarantee and see if it becomes your edge.`,
       keyTakeaway: 'Test your offer structure before obsessing over copy—a great offer with mediocre marketing outperforms a weak offer with brilliant marketing.',
-      actionItem: 'Run a voice-of-customer survey asking your last 10 buyers "What almost stopped you from purchasing?" and use the recurring answer to improve your offer.',
-      quiz: {
-        question: 'According to Hormozi\'s testing hierarchy, what should you optimize FIRST when trying to improve sales?',
-        options: [
-          'Ad creative and targeting to reach more qualified leads',
-          'Sales page copy and testimonial placement',
-          'The core offer structure (price, guarantee, included components)',
-          'Email nurture sequence and follow-up campaigns'
-        ],
-        correct: 2,
-        explanation: 'The offer itself has 10x more impact than copy, and 5x more impact than targeting. You can have perfect ads sending perfect customers to a mediocre offer and still lose. Start by making the offer so good that people want to buy despite mediocre marketing, then optimize everything else.'
-      }
+      actionItem: 'Run a voice-of-customer survey asking your last 10 buyers "What almost stopped you from purchasing?" and use the recurring answer to improve your offer.'
     }
   },
   {
@@ -3548,18 +3210,7 @@ Before scaling marketing, ask customers: "How would you feel if you could no lon
 
 Most startups waste millions on marketing before passing this test.`,
       keyTakeaway: 'Modern growth comes from being remarkable enough that customers do your marketing for you—advertising accelerates what\'s already working organically.',
-      actionItem: 'Run Sean Ellis\'s "Must-Have" test with your current customers. If <40% say they\'d be very disappointed to lose your product, fix the product before scaling marketing.',
-      quiz: {
-        question: 'According to Andrew Chen\'s "Cold Start Problem," what should you focus on BEFORE attempting to scale growth?',
-        options: [
-          'Building a large advertising budget',
-          'Hiring a full marketing team',
-          'Solving the initial traction problem and creating network effects',
-          'Developing multiple product features'
-        ],
-        correct: 2,
-        explanation: 'Chen argues that most products fail because they try to scale before solving the "cold start problem"—getting enough initial users to make the product valuable. Focus on manual traction first, then network effects, then viral loops, and only then paid scaling.'
-      }
+      actionItem: 'Run Sean Ellis\'s "Must-Have" test with your current customers. If <40% say they\'d be very disappointed to lose your product, fix the product before scaling marketing.'
     }
   },
   {
@@ -3614,18 +3265,7 @@ Nathan Barry (ConvertKit) published content consistently for 5 years before it b
 
 The math: 1 article/week × 52 weeks × 5 years = 260 articles. If each drives 200 visits/month, that's 52,000 organic visitors monthly—for free.`,
       keyTakeaway: 'Content marketing is a long-term asset that compounds—each piece continues driving traffic and leads for years with zero ongoing cost.',
-      actionItem: 'Identify 10 questions your ideal customer asks before buying. Create one in-depth article answering each question (2,000+ words with examples, data, and actionable steps).',
-      quiz: {
-        question: 'What is "topical authority" in modern SEO, and why does it matter more than individual keyword optimization?',
-        options: [
-          'Writing more frequently than competitors on any topics',
-          'Creating comprehensive, interconnected content about a specific niche that establishes you as the go-to resource',
-          'Getting backlinks from high-authority domains',
-          'Using more keywords per article than competitors'
-        ],
-        correct: 1,
-        explanation: 'Topical authority means Google recognizes you as a comprehensive, trustworthy resource on a specific topic because you\'ve published in-depth, interconnected content covering all aspects of that niche. 50 great articles about "B2B SaaS marketing" will outrank scattered articles about "marketing" in general.'
-      }
+      actionItem: 'Identify 10 questions your ideal customer asks before buying. Create one in-depth article answering each question (2,000+ words with examples, data, and actionable steps).'
     }
   },
   {
@@ -3684,18 +3324,7 @@ Expect to spend 2-3x your target CAC during the learning phase. If you can profi
 
 Russell Brunson's rule: "Profitable ads are bought, not created." You iterate until you hit profitability, then scale.`,
       keyTakeaway: 'Paid ads amplify what already works organically—test offers and messaging with free channels before spending on ads.',
-      actionItem: 'Calculate your maximum allowable customer acquisition cost (CAC): If LTV is $2,000 and you want 3x ROI, your CAC ceiling is $666. Know this number before running any ads.',
-      quiz: {
-        question: 'Why is it critical to wait until you have 50+ conversions per week before scaling a Facebook ad campaign?',
-        options: [
-          'Facebook charges higher CPMs for campaigns with low conversion volume',
-          'The algorithm needs sufficient conversion data to optimize targeting and show ads to the right people',
-          'You need that many conversions to get approved for higher spending limits',
-          'Campaigns with fewer conversions get lower placement priority'
-        ],
-        correct: 1,
-        explanation: 'Facebook\'s algorithm learns who to show your ads to based on conversion data. With <50 conversions/week, it doesn\'t have enough signal to optimize, so performance remains unpredictable. Either increase budget, shorten the conversion window (email signup instead of purchase), or improve conversion rate before scaling.'
-      }
+      actionItem: 'Calculate your maximum allowable customer acquisition cost (CAC): If LTV is $2,000 and you want 3x ROI, your CAC ceiling is $666. Know this number before running any ads.'
     }
   },
   {
@@ -3760,18 +3389,7 @@ In 1999, PayPal paid $10 for sign-ups and $10 for referrals. Cost: $60M. Result:
 
 The lesson: Aggressive upfront incentives can be profitable if LTV is high and viral coefficient >1.`,
       keyTakeaway: 'The best referral programs give both parties immediate value and are built into the product experience, not bolted on as an afterthought.',
-      actionItem: 'Design a referral program for your business. Calculate: if 20% of customers refer 1 friend with 30% conversion, what\'s your new blended CAC?',
-      quiz: {
-        question: 'What is the primary difference between "inherent virality" and "incentivized virality"?',
-        options: [
-          'Inherent virality works better for consumer products; incentivized works better for B2B',
-          'Inherent virality is built into the core product experience; incentivized virality rewards users for sharing',
-          'Inherent virality is free; incentivized virality costs money',
-          'Inherent virality spreads on social media; incentivized spreads through email'
-        ],
-        correct: 1,
-        explanation: 'Inherent virality means the product can\'t be fully used without inviting others (Slack, Zoom, PayPal). Incentivized virality adds rewards for sharing an otherwise single-player product (Dropbox storage, Uber credits). Inherent virality is generally stronger and more sustainable.'
-      }
+      actionItem: 'Design a referral program for your business. Calculate: if 20% of customers refer 1 friend with 30% conversion, what\'s your new blended CAC?'
     }
   },
   {
@@ -3848,18 +3466,7 @@ Beauty brand Glossier built a $1B+ company on community-first strategy:
 
 Founder Emily Weiss: "We're not a beauty brand with a community. We're a community that happens to sell beauty products."`,
       keyTakeaway: 'Strong communities reduce CAC, increase LTV, and create a moat that competitors can\'t copy—relationships are stickier than features.',
-      actionItem: 'Start a community for your customers (Slack, Discord, Circle, or Facebook). Invite your 20 best customers personally and host a weekly live call for the first month.',
-      quiz: {
-        question: 'According to David Spinks, what is the PRIMARY reason community-led companies have dramatically higher retention?',
-        options: [
-          'Community members get better customer support from peers',
-          'Leaving the product means leaving relationships and accumulated social capital',
-          'Communities create more content, which improves SEO',
-          'Community feedback helps improve the product faster'
-        ],
-        correct: 1,
-        explanation: 'While peer support and feedback are benefits, the primary retention driver is switching costs. When users build relationships, earn status, and create content within a community, leaving means losing all of that social capital. This makes churn dramatically more painful than switching between feature-equivalent products.'
-      }
+      actionItem: 'Start a community for your customers (Slack, Discord, Circle, or Facebook). Invite your 20 best customers personally and host a weekly live call for the first month.'
     }
   },
   {
@@ -3942,18 +3549,7 @@ Sustainable growth comes from loops, not funnels:
 
 Build multiple loops. When one slows down, others keep you growing.`,
       keyTakeaway: 'Growth hacking is systematic experimentation to find and optimize the specific actions that drive sustainable, compounding growth.',
-      actionItem: 'Identify your "aha moment" by analyzing your top 20 customers. What specific action did they all take in their first week? Redesign onboarding to push new users toward that action.',
-      quiz: {
-        question: 'In Sean Ellis\'s growth hacking framework, what is an "aha moment"?',
-        options: [
-          'When a potential customer first hears about your product',
-          'The specific user action that correlates most strongly with long-term retention',
-          'When you discover a growth tactic that works',
-          'The moment a user makes their first purchase'
-        ],
-        correct: 1,
-        explanation: 'The "aha moment" is the specific behavior or milestone that indicates a user has experienced core product value and is likely to become a long-term customer. It\'s different for every product (Facebook: 7 friends in 10 days; Slack: 2,000 messages sent). Identifying and optimizing for this moment is the foundation of growth hacking.'
-      }
+      actionItem: 'Identify your "aha moment" by analyzing your top 20 customers. What specific action did they all take in their first week? Redesign onboarding to push new users toward that action.'
     }
   },
   {
@@ -4035,18 +3631,7 @@ Before scaling, know these numbers cold:
 
 If your CAC is $300, LTV is $500, and customers pay $50/month, your payback period is 6 months. Can you afford to wait 6 months to break even on each customer? If not, increase LTV or decrease CAC before scaling.`,
       keyTakeaway: 'Measure the metrics that directly reflect value delivered to customers—vanity metrics feel good but don\'t predict sustainable growth.',
-      actionItem: 'Calculate your current CAC, LTV, and LTV:CAC ratio. If LTV:CAC is <3:1, focus on improving retention or reducing acquisition costs before scaling spend.',
-      quiz: {
-        question: 'Why is cohort analysis more valuable than overall retention rates for understanding product health?',
-        options: [
-          'It\'s easier to calculate and requires less data',
-          'It shows whether you\'re improving retention over time by comparing users who joined in different periods',
-          'It predicts future revenue more accurately',
-          'It helps identify your best marketing channels'
-        ],
-        correct: 1,
-        explanation: 'Cohort analysis groups customers by when they signed up and tracks each cohort\'s retention separately. This reveals if newer cohorts are sticking around better than older ones (indicating product improvements) or worse (indicating degrading experience). Overall retention can hide these trends by averaging across all time periods.'
-      }
+      actionItem: 'Calculate your current CAC, LTV, and LTV:CAC ratio. If LTV:CAC is <3:1, focus on improving retention or reducing acquisition costs before scaling spend.'
     }
   },
   {
@@ -4218,18 +3803,7 @@ Gino Wickman's "Traction" (EOS) provides a framework:
 
 Thousands of companies use EOS to scale predictably.`,
       keyTakeaway: 'Building systems isn\'t bureaucracy—it\'s freedom. Systems let you scale without chaos and eventually exit without collapsing the business.',
-      actionItem: 'List the 5 processes you personally do most often in your business. Pick one and document it step-by-step as if training someone who\'s never done it before.',
-      quiz: {
-        question: 'According to Michael Gerber\'s E-Myth, what is the fundamental difference between working IN your business vs. working ON your business?',
-        options: [
-          'Working IN means doing technical work; working ON means strategic planning',
-          'Working IN means you\'re busy; working ON means you\'re productive',
-          'Working IN means doing tasks yourself; working ON means building systems so others can do the tasks',
-          'Working IN is short-term; working ON is long-term'
-        ],
-        correct: 2,
-        explanation: 'The critical distinction is: IN the business = personally doing the work (which doesn\'t scale). ON the business = creating systems, processes, and training so the work can be done without you (which scales infinitely). Many founders stay trapped IN because they\'re the best at the technical work, but that prevents growth.'
-      }
+      actionItem: 'List the 5 processes you personally do most often in your business. Pick one and document it step-by-step as if training someone who\'s never done it before.'
     }
   },
   {
@@ -4317,18 +3891,7 @@ Update the SOP immediately. Version it ("Onboarding SOP v2.3 - Updated April 202
 
 Start with the processes you do most often or that cause the most mistakes.`,
       keyTakeaway: 'SOPs aren\'t about micromanagement—they\'re about creating consistency so your team can deliver quality results without guessing.',
-      actionItem: 'Record a 10-minute Loom video of yourself doing one common task (like responding to a customer inquiry). Create a companion checklist with 7-10 steps.',
-      quiz: {
-        question: 'In Sam Carpenter\'s process documentation framework, why is defining "Scope" (when the process starts and ends) critical?',
-        options: [
-          'It helps calculate how long the process should take',
-          'It clarifies ownership by defining exactly when someone\'s responsibility begins and ends',
-          'It makes the SOP look more professional',
-          'It\'s required for ISO certification'
-        ],
-        correct: 1,
-        explanation: 'Defining scope prevents the "that\'s not my job" problem. When you specify "This process starts when X happens and ends when Y is complete," everyone knows who\'s responsible for what. Without scope, tasks fall through the cracks because it\'s unclear who owns each phase.'
-      }
+      actionItem: 'Record a 10-minute Loom video of yourself doing one common task (like responding to a customer inquiry). Create a companion checklist with 7-10 steps.'
     }
   },
   {
@@ -4419,18 +3982,7 @@ Interview questions to assess culture fit:
 
 If they don't embody your values, they'll erode your culture—no matter how skilled they are.`,
       keyTakeaway: 'Hiring A-players requires defining exactly what success looks like, sourcing proactively, and using structured interviews to assess past performance.',
-      actionItem: 'Create a scorecard for your next hire: define 3-5 measurable outcomes they must achieve in their first year, and list 3-5 required competencies.',
-      quiz: {
-        question: 'In Geoff Smart\'s "Who" method, why is the chronological career interview 3 hours long?',
-        options: [
-          'To exhaust candidates and see how they handle stress',
-          'To uncover patterns in behavior, decision-making, and performance across multiple roles',
-          'To justify the time spent recruiting',
-          'To intimidate weak candidates into withdrawing'
-        ],
-        correct: 1,
-        explanation: 'By walking through their ENTIRE career (every job, what they were hired to do, accomplishments, failures, why they left), you see patterns. Do they leave when things get hard? Do they take accountability? Have they consistently delivered results? One job could be luck; a pattern across 5 jobs is predictive.'
-      }
+      actionItem: 'Create a scorecard for your next hire: define 3-5 measurable outcomes they must achieve in their first year, and list 3-5 required competencies.'
     }
   },
   {
@@ -4521,18 +4073,7 @@ Tim Ferriss built a supplement business where he worked 4 hours/week by:
 
 He didn't work less because he was lazy—he systematized ruthlessly so the business ran without him.`,
       keyTakeaway: 'Your job as a founder is to work yourself out of operational tasks so you can focus exclusively on strategy and growth.',
-      actionItem: 'Track your time for one week. Categorize every task as $10/hr, $100/hr, $1k/hr, or $10k/hr work. Identify the top 3 tasks under $100/hr to delegate or automate this month.',
-      quiz: {
-        question: 'According to Dan Sullivan\'s "Who Not How," when should you delegate a task even if you could do it better yourself?',
-        options: [
-          'Never—if you can do it better, you should keep doing it',
-          'When someone can do it 80% as well as you, because the time you free up has higher-value uses',
-          'Only when the task is completely beneath your skill level',
-          'When you can no longer physically handle the workload'
-        ],
-        correct: 1,
-        explanation: 'Sullivan argues that perfectionism kills growth. If someone can do it 80% as well as you, delegate it. Over time, they\'ll improve to 90-95%. Meanwhile, you spend your freed-up time on activities that ONLY you can do (strategy, key relationships, vision). Holding onto tasks because "I do it better" is the trap that keeps businesses small.'
-      }
+      actionItem: 'Track your time for one week. Categorize every task as $10/hr, $100/hr, $1k/hr, or $10k/hr work. Identify the top 3 tasks under $100/hr to delegate or automate this month.'
     }
   },
   {
@@ -4638,18 +4179,7 @@ Many founders ignore taxes until April. Then they owe $50k they don't have.
 
 Work with a CPA to optimize (S-Corp election, write-offs, retirement accounts), but ALWAYS set aside the cash.`,
       keyTakeaway: 'Financial literacy isn\'t optional for founders—running out of cash kills more businesses than bad products or weak markets.',
-      actionItem: 'Calculate your current cash runway. If it\'s <6 months, make a plan to cut 20% of expenses or increase revenue by 20% within 30 days.',
-      quiz: {
-        question: 'What is the key difference between being "profitable on paper" and having positive cash flow?',
-        options: [
-          'Profitability measures revenue minus expenses; cash flow measures when money actually moves in and out of your bank account',
-          'Profitability is before taxes; cash flow is after taxes',
-          'Profitability includes depreciation; cash flow doesn\'t',
-          'They\'re the same thing—it\'s just different accounting terms'
-        ],
-        correct: 0,
-        explanation: 'You can be profitable but have negative cash flow if customers pay you in 90 days but you pay vendors in 30 days. On paper, you made money. In reality, you\'re running out of cash. Many profitable businesses go bankrupt because they don\'t manage cash timing. This is why the Cash Flow Statement is critical.'
-      }
+      actionItem: 'Calculate your current cash runway. If it\'s <6 months, make a plan to cut 20% of expenses or increase revenue by 20% within 30 days.'
     }
   },
   {
@@ -4796,18 +4326,7 @@ Create a simple document or slide deck with all 6 parts:
 
 This becomes your operating manual.`,
       keyTakeaway: 'A business operating system turns chaos into clarity—everyone knows where you\'re going, who does what, and how to solve problems systematically.',
-      actionItem: 'Complete all six parts of your operating system. Schedule a weekly 90-minute meeting with your team (even if it\'s just you and one other person) to review scorecard and solve issues.',
-      quiz: {
-        question: 'In the EOS framework, what is a "Rock" and why is it limited to 90 days?',
-        options: [
-          'A Rock is a major goal; 90 days creates urgency without burnout',
-          'A Rock is your #1 priority; you can only focus on one thing per quarter',
-          'A Rock is a quarterly priority (3-7 per person/company); 90 days provides focus, accountability, and measurability without being overwhelming',
-          'A Rock is an annual goal broken into quarters for easier tracking'
-        ],
-        correct: 2,
-        explanation: 'Rocks are your 90-day priorities—the 3-7 most important things to accomplish this quarter. Why 90 days? Long enough to accomplish something meaningful, short enough to maintain focus and accountability. Annual goals feel distant; weekly goals are too tactical. Rocks balance strategic execution with tangible progress.'
-      }
+      actionItem: 'Complete all six parts of your operating system. Schedule a weekly 90-minute meeting with your team (even if it\'s just you and one other person) to review scorecard and solve issues.'
     }
   },
   {
@@ -4924,18 +4443,7 @@ As you scale, your role changes:
 
 If you're still doing $100k tasks at $5M revenue, you're the bottleneck.`,
       keyTakeaway: 'Scaling successfully means systematically removing yourself from operations while preserving the culture and quality that made you successful.',
-      actionItem: 'Identify your current revenue phase. List 3 tasks you\'re still doing that someone at the next revenue phase shouldn\'t be doing. Make a plan to delegate them within 60 days.',
-      quiz: {
-        question: 'According to the Startup Genome Project, what is the #1 reason startups fail when attempting to scale?',
-        options: [
-          'Running out of cash due to poor financial management',
-          'Premature scaling—adding costs before revenue justifies it',
-          'Losing focus and chasing too many opportunities',
-          'Hiring the wrong people too quickly'
-        ],
-        correct: 1,
-        explanation: 'Premature scaling (74% of failures) means hiring a big team, renting office space, and building infrastructure before you have proven, repeatable revenue to support those costs. The right sequence: prove product-market fit → document processes → achieve profitability → THEN scale. Reversing this order burns cash and leads to collapse.'
-      }
+      actionItem: 'Identify your current revenue phase. List 3 tasks you\'re still doing that someone at the next revenue phase shouldn\'t be doing. Make a plan to delegate them within 60 days.'
     }
   },
   {
@@ -5120,18 +4628,7 @@ Consider Atlassian: they bootstrapped for eight years before raising their first
 
 Many successful companies use a "capital-efficient" model: bootstrap to validation, raise a small seed round to accelerate, then scale on revenue. This preserves optionality and maximizes founder ownership.`,
       keyTakeaway: 'The funding decision should align with your market dynamics and personal goals—bootstrapping preserves ownership and control, while VC enables speed in winner-take-all markets.',
-      actionItem: 'Map your business to the funding spectrum: Can you reach $10M ARR on revenue alone? Is your market growing fast enough that speed matters more than ownership? Write your funding strategy.',
-      quiz: {
-        question: 'According to Brad Feld in "Venture Deals," what return multiple do VCs typically need to justify an investment?',
-        options: [
-          '3x return to cover their risk',
-          '5x return to beat public markets',
-          '10x return to make fund economics work',
-          '20x return to satisfy limited partners'
-        ],
-        correct: 2,
-        explanation: 'VCs need approximately 10x returns because most investments fail, and the winners need to return the entire fund. This requirement drives their preference for billion-dollar outcomes over sustainable mid-size businesses.'
-      }
+      actionItem: 'Map your business to the funding spectrum: Can you reach $10M ARR on revenue alone? Is your market growing fast enough that speed matters more than ownership? Write your funding strategy.'
     }
   },
   {
@@ -5172,18 +4669,7 @@ Guy Kawasaki, former Apple Chief Evangelist and legendary VC, created the 10/20/
 
 Sequoia's template adds "Company Purpose" (your mission in one sentence) and "Proof Points" (independent validation). Study pitch decks from Airbnb, LinkedIn, and Uber—all publicly available—to see these principles in action.`,
       keyTakeaway: 'A world-class pitch deck tells a compelling story in 10 slides, focusing on the problem\'s magnitude, your unique insight, and evidence of traction—VCs fund momentum, not just ideas.',
-      actionItem: 'Create your 10-slide pitch deck following the Kawasaki framework. For the traction slide, identify your 3 strongest proof points—even if pre-revenue, show user growth, engagement metrics, or LOIs.',
-      quiz: {
-        question: 'According to DocSend\'s analysis of 200+ pitch decks, which slide do investors spend the most time reviewing?',
-        options: [
-          'Problem slide (24% of time)',
-          'Team slide (24% of time)',
-          'Traction slide (24% of time)',
-          'Financial projections (24% of time)'
-        ],
-        correct: 2,
-        explanation: 'The traction slide receives 24% of investor attention because it provides objective evidence that the business is working. Traction reduces perceived risk and validates that customers actually want what you\'re building.'
-      }
+      actionItem: 'Create your 10-slide pitch deck following the Kawasaki framework. For the traction slide, identify your 3 strongest proof points—even if pre-revenue, show user growth, engagement metrics, or LOIs.'
     }
   },
   {
@@ -5240,18 +4726,7 @@ YC's simple safe note revolutionized seed funding by delaying the valuation conv
 
 When Facebook acquired Instagram for $1B in 2012, Kevin Systrom owned approximately 40%—unusually high for a VC-backed company. How? They raised only $57.5M total across seed and Series A, maintaining discipline on dilution. Mark Zuckerberg later said he valued Systrom's large ownership stake as proof of founder commitment.`,
       keyTakeaway: 'Ownership percentage matters less than ownership of a valuable company—but understand the dilution mechanics, negotiate post-money option pools, and avoid toxic terms like participating liquidation preferences.',
-      actionItem: 'Build a simple cap table spreadsheet modeling three funding rounds at realistic valuations for your industry. Calculate your ownership percentage after each round and the implied value of your stake.',
-      quiz: {
-        question: 'In a $2M seed round at $8M post-money valuation, what percentage of the company do investors receive?',
-        options: [
-          '20% ($2M ÷ $10M)',
-          '25% ($2M ÷ $8M)',
-          '33% ($2M ÷ $6M)',
-          '40% ($2M ÷ $5M)'
-        ],
-        correct: 1,
-        explanation: 'Post-money valuation means the company is worth $8M *after* the investment. $2M ÷ $8M = 25% to investors. This is different from pre-money valuation ($6M) where $2M would represent 33% ($2M ÷ $6M).'
-      }
+      actionItem: 'Build a simple cap table spreadsheet modeling three funding rounds at realistic valuations for your industry. Calculate your ownership percentage after each round and the implied value of your stake.'
     }
   },
   {
@@ -5323,18 +4798,7 @@ WeWork claimed "unit economics" were positive, but their math was creative accou
 
 Contrast this with Dropbox: in their S-1, they showed clear LTV:CAC of 4.5:1 with CAC payback under 12 months, proving sustainable economics at scale.`,
       keyTakeaway: 'Unit economics determine whether you have a real business or a money-burning machine—aim for 3:1+ LTV:CAC ratio, sub-12-month payback, and understand your path to profitability before scaling.',
-      actionItem: 'Calculate your unit economics: CAC (fully-loaded), LTV, LTV:CAC ratio, and CAC payback period. If below 3:1, identify 3 specific experiments to improve the ratio before scaling marketing spend.',
-      quiz: {
-        question: 'According to David Skok\'s SaaS Metrics framework, what is the minimum acceptable LTV:CAC ratio for a sustainable business?',
-        options: [
-          '1:1 (break even on customers)',
-          '2:1 (double your acquisition cost)',
-          '3:1 (triple your acquisition cost)',
-          '5:1 (5x your acquisition cost)'
-        ],
-        correct: 2,
-        explanation: 'A 3:1 LTV:CAC ratio is the minimum for sustainable SaaS economics. This provides enough margin to cover operating expenses, R&D, and generate profit. Below 3:1, you may be building an unsustainable business model.'
-      }
+      actionItem: 'Calculate your unit economics: CAC (fully-loaded), LTV, LTV:CAC ratio, and CAC payback period. If below 3:1, identify 3 specific experiments to improve the ratio before scaling marketing spend.'
     }
   },
   {
@@ -5411,18 +4875,7 @@ Eric Yuan raised $146M total before IPO across 4 rounds (2013-2017). He maintain
 
 Result: Massive IPO in 2019 with Yuan retaining significant ownership and control.`,
       keyTakeaway: 'Successful fundraising requires preparation, process discipline, and leverage—create competition among investors, understand terms deeply, and never raise out of desperation.',
-      actionItem: 'Build your investor target list of 50 VCs/angels using Crunchbase. Segment by stage, sector, geography, and check size. Identify 10 people in your network who could make warm introductions to your top 10 targets.',
-      quiz: {
-        question: 'According to Brad Feld in "Venture Deals," what is the typical timeline from first investor conversation to closed funding round?',
-        options: [
-          '2-4 weeks (if you have traction)',
-          '1-2 months (for experienced fundraisers)',
-          '3-6 months (standard process)',
-          '6-12 months (for complex deals)'
-        ],
-        correct: 2,
-        explanation: 'The typical fundraising process takes 3-6 months from initial conversations to closed round. This includes preparation, first meetings, partner meetings, due diligence, term sheet negotiation, and legal documentation. Founders often underestimate this timeline.'
-      }
+      actionItem: 'Build your investor target list of 50 VCs/angels using Crunchbase. Segment by stage, sector, geography, and check size. Identify 10 people in your network who could make warm introductions to your top 10 targets.'
     }
   },
   {
@@ -5499,18 +4952,7 @@ Fred Wilson (Union Square Ventures) argues that priced rounds are cleaner: "SAFE
 
 Cruise raised $3M in convertible notes in 2014 at a $20M cap. When GM acquired them in 2016 for $1B, those notes converted at the $20M cap, giving early investors a 50x return. The cap protection was critical—without it, conversion at the $1B acquisition price would have drastically reduced their ownership.`,
       keyTakeaway: 'Post-money SAFEs are the standard for angel/seed rounds under $2M due to simplicity and speed, while priced equity rounds provide clarity for larger institutional rounds—understand cap table implications of each.',
-      actionItem: 'Download Y Combinator\'s post-money SAFE template and convertible note template. Compare the two documents side-by-side, identifying the 5 key differences in investor protections and conversion mechanics.',
-      quiz: {
-        question: 'What is the key advantage of a post-money SAFE over a pre-money SAFE?',
-        options: [
-          'Lower legal costs and faster closing',
-          'Investors know exactly what % ownership they receive',
-          'No valuation cap required for investor protection',
-          'Can be used in both equity and debt financing'
-        ],
-        correct: 1,
-        explanation: 'A post-money SAFE gives investors certainty about their ownership percentage ($2M on $10M cap = exactly 20%), regardless of other SAFEs or notes. Pre-money SAFEs create dilution uncertainty when multiple instruments stack.'
-      }
+      actionItem: 'Download Y Combinator\'s post-money SAFE template and convertible note template. Compare the two documents side-by-side, identifying the 5 key differences in investor protections and conversion mechanics.'
     }
   },
   {
@@ -5582,18 +5024,7 @@ Stewart Butterfield sent monthly investor updates even when Slack was growing 10
 
 This transparency built investor confidence, making the Series D ($200M at $3.8B valuation) a pre-emptive round led by existing investors who understood the business deeply.`,
       keyTakeaway: 'Investor relations is a discipline requiring monthly updates, strategic board management, and transparent communication—treat investors as partners who need context to provide value.',
-      actionItem: 'Draft your first monthly investor update using the 7-section format: TL;DR, metrics, goal progress, wins, challenges, asks, and upcoming milestones. Practice radical transparency in the "challenges" section.',
-      quiz: {
-        question: 'According to Fred Wilson, what is the best governance tool a CEO has?',
-        options: [
-          'Quarterly board meetings with formal presentations',
-          'The monthly investor update email',
-          'Annual shareholder meetings and voting',
-          'Weekly one-on-one calls with each board member'
-        ],
-        correct: 1,
-        explanation: 'Fred Wilson considers the monthly investor update the best governance tool because it creates regular accountability, surfaces problems early, and keeps all stakeholders aligned—without the overhead of constant meetings.'
-      }
+      actionItem: 'Draft your first monthly investor update using the 7-section format: TL;DR, metrics, goal progress, wins, challenges, asks, and upcoming milestones. Practice radical transparency in the "challenges" section.'
     }
   },
   {
@@ -5667,18 +5098,7 @@ His Slack investment (2014): $5M at a $250M valuation became worth $375M when Sa
 
 **The lesson**: Founder-investors with domain expertise can access deals and add value that financial-only investors cannot.`,
       keyTakeaway: 'Angel investing builds wealth through power law returns, develops business judgment, and creates a flywheel of network effects—approach it as a 10-year portfolio strategy, not individual bets.',
-      actionItem: 'If you have investable capital, write your angel investing thesis: What sectors do you understand deeply? What network advantages do you have? Set a budget (e.g., $50K/year for 5 years) and target ownership/check size.',
-      quiz: {
-        question: 'According to AngelList data, what return do top-quartile angel investors achieve over 10 years?',
-        options: [
-          '1.5x (beats inflation)',
-          '2.5x (beats public markets)',
-          '5x (venture-scale returns)',
-          '10x (outlier performance)'
-        ],
-        correct: 1,
-        explanation: 'Top-quartile angel investors return approximately 2.5x over 10 years, outperforming public markets. However, power law dynamics mean a few outlier investors achieve 50-100x returns through early investments in companies like Uber, Airbnb, and Stripe.'
-      }
+      actionItem: 'If you have investable capital, write your angel investing thesis: What sectors do you understand deeply? What network advantages do you have? Set a budget (e.g., $50K/year for 5 years) and target ownership/check size.'
     }
   }
 ];
@@ -5750,18 +5170,7 @@ Each stage requires different management: family is scrappy, nation is structure
 
 Ask: Are you in a winner-take-all market? Do you have capital to burn? Can you maintain culture through chaos? If not, optimize for efficiency over speed.`,
       keyTakeaway: 'Blitzscaling is the right strategy for massive, winner-take-all markets with network effects—but requires exceptional execution, capital access, and tolerance for chaos that destroys most companies.',
-      actionItem: 'Evaluate whether your business should blitzscale: Is your market $1B+? Do you have network effects or economies of scale? Can you achieve 60%+ gross margins at scale? If no to any, focus on efficient growth.',
-      quiz: {
-        question: 'According to Reid Hoffman\'s "Blitzscaling," what is the defining characteristic of blitzscaling strategy?',
-        options: [
-          'Achieving profitability as quickly as possible',
-          'Prioritizing speed over efficiency in the face of uncertainty',
-          'Building the best product before scaling distribution',
-          'Focusing on organic growth and word-of-mouth'
-        ],
-        correct: 1,
-        explanation: 'Blitzscaling prioritizes speed over efficiency, accepting negative unit economics and operational chaos to capture winner-take-all markets before competitors. This is the opposite of traditional startup wisdom to optimize efficiency first.'
-      }
+      actionItem: 'Evaluate whether your business should blitzscale: Is your market $1B+? Do you have network effects or economies of scale? Can you achieve 60%+ gross margins at scale? If no to any, focus on efficient growth.'
     }
   },
   {
@@ -5840,18 +5249,7 @@ Uber 2013-2017: Travis Kalanick's "Always Be Hustlin'" culture enabled sexism, r
 
 **The lesson**: Culture isn't neutral. It amplifies founder values—good or bad. If your culture rewards "winning at all costs," don't be surprised when people cut ethical corners.`,
       keyTakeaway: 'Culture must be deliberately designed, explicitly stated, and operationalized through hiring, rituals, and systems—it\'s not what you say, it\'s what you reward and tolerate.',
-      actionItem: 'Define your company\'s 3-5 core values using Horowitz\'s framework: Make them specific, actionable, and surprising. For each, identify a ritual or policy that reinforces it (e.g., "customer obsession" → every new hire does support for 2 weeks).',
-      quiz: {
-        question: 'According to Reed Hastings\' Netflix Culture Deck, what is the "Keeper Test" for managers?',
-        options: [
-          'Would you promote this person within 6 months?',
-          'Would you fight to keep this person if they told you they\'re leaving?',
-          'Would you recommend this person for your network?',
-          'Would you give this person equity or cash compensation?'
-        ],
-        correct: 1,
-        explanation: 'The Keeper Test asks: "Would you fight to keep this person if they told you they\'re leaving?" If the answer is no, Netflix believes you should give them a generous severance now rather than tolerate mediocrity.'
-      }
+      actionItem: 'Define your company\'s 3-5 core values using Horowitz\'s framework: Make them specific, actionable, and surprising. For each, identify a ritual or policy that reinforces it (e.g., "customer obsession" → every new hire does support for 2 weeks).'
     }
   },
   {
@@ -5943,18 +5341,7 @@ Google's Eric Schmidt credits Campbell with teaching him to:
 
 Many top CEOs now work with executive coaches (Jerry Colonna, Khalid Halim, Reboot.io community) to develop leadership skills that don't come naturally to technical founders.`,
       keyTakeaway: 'The CEO role transforms from maker to manager to leader as you scale—success requires letting go of control, hiring executives better than you in key functions, and developing new skills at each phase.',
-      actionItem: 'Audit your current time allocation across: product/execution, people/recruiting, strategy, external (fundraising/partnerships). Compare to the ideal allocation for your company size. Identify 3 activities to delegate or eliminate.',
-      quiz: {
-        question: 'According to Andy Grove\'s framework, how should a CEO at 50-500 employees allocate their time?',
-        options: [
-          '70% product, 20% recruiting, 10% fundraising',
-          '50% people, 30% strategy, 20% external',
-          '40% external, 30% strategy, 30% org design',
-          '60% execution, 20% hiring, 20% investors'
-        ],
-        correct: 1,
-        explanation: 'At 50-500 employees (manager-CEO phase), the optimal allocation is 50% people (1-on-1s, recruiting, coaching), 30% strategy, and 20% external (fundraising, partnerships). The CEO has transitioned from doer to manager of managers.'
-      }
+      actionItem: 'Audit your current time allocation across: product/execution, people/recruiting, strategy, external (fundraising/partnerships). Compare to the ideal allocation for your company size. Identify 3 activities to delegate or eliminate.'
     }
   },
   {
@@ -6038,18 +5425,7 @@ Result: Pixar's creative process revitalized Disney Animation (Frozen, Moana, En
 
 **The lesson**: Great acquisitions require giving acquired teams autonomy and respect, not imposing corporate processes.`,
       keyTakeaway: 'Successful M&A requires clear strategic rationale (talent, technology, or market), realistic integration planning, and cultural sensitivity—paying a premium is easy, capturing synergies is where most deals fail.',
-      actionItem: 'Identify 3-5 potential acquisition targets in your space. For each, write the strategic rationale: What capability do they have that you lack? What would the combined entity enable that neither can do alone?',
-      quiz: {
-        question: 'According to Harvard Business Review research, what percentage of acquisitions fail to create value?',
-        options: [
-          '30-40% (less than half)',
-          '50-60% (about half)',
-          '70-90% (vast majority)',
-          '95%+ (almost all fail)'
-        ],
-        correct: 2,
-        explanation: 'Research shows 70-90% of acquisitions fail to create value, primarily due to culture clashes, talent exodus, and integration challenges. This is why companies like Facebook and Disney focus heavily on autonomy and retention in their acquisition playbooks.'
-      }
+      actionItem: 'Identify 3-5 potential acquisition targets in your space. For each, write the strategic rationale: What capability do they have that you lack? What would the combined entity enable that neither can do alone?'
     }
   },
   {
@@ -6154,18 +5530,7 @@ Smart companies run parallel processes: prepare for IPO while entertaining acqui
 
 Square (now Block) filed S-1 for IPO in 2015 while reportedly fielding $6B+ acquisition offers from Google and others. Going public at $2.9B (below private valuation) looked bad initially but enabled Jack Dorsey to build a $30B+ company by 2023.`,
       keyTakeaway: 'Your exit path should align with market conditions, growth trajectory, and founder goals—IPOs reward growth and independence, acquisitions provide certainty and resources, staying private maximizes control.',
-      actionItem: 'Write your personal exit thesis: In 5-10 years, do you want to run a public company, transition leadership to an acquirer, or build a long-term private business? Identify which metrics (revenue scale, profitability, growth rate) determine your path.',
-      quiz: {
-        question: 'What was Kevin Systrom\'s primary condition when selling Instagram to Facebook for $1B in 2012?',
-        options: [
-          'Cash-only payment with no earnout provisions',
-          'Board seat on Facebook to influence product decisions',
-          'Stay as CEO and maintain Instagram as a separate brand',
-          'Guaranteed IPO for Instagram within 3 years'
-        ],
-        correct: 2,
-        explanation: 'Systrom negotiated to stay as CEO and keep Instagram as a separate brand, which allowed the app to maintain its identity and culture while accessing Facebook\'s infrastructure. This autonomy was key to Instagram\'s success, though Facebook eventually exerted more control, leading to Systrom\'s departure in 2018.'
-      }
+      actionItem: 'Write your personal exit thesis: In 5-10 years, do you want to run a public company, transition leadership to an acquirer, or build a long-term private business? Identify which metrics (revenue scale, profitability, growth rate) determine your path.'
     }
   },
   {
@@ -6243,18 +5608,7 @@ Lavingia: "Sharing my failure was the best business decision I made. It attracte
 
 **Tools**: Twitter threads, personal blog, Indie Hackers community, YouTube vlogs, podcasts.`,
       keyTakeaway: 'Building in public leverages transparency to create authentic connections with customers, talent, and community—but requires balancing openness with strategic privacy and managing copycat risk.',
-      actionItem: 'Commit to sharing one monthly update about your business: revenue, key metric, recent win, or challenge. Choose your platform (Twitter, blog, LinkedIn) and write your first update today.',
-      quiz: {
-        question: 'What was the result of Sahil Lavingia\'s brutally honest post "Reflecting on My Failure to Build a Billion-Dollar Company"?',
-        options: [
-          'Investor backlash and loss of funding opportunities',
-          'Viral post that rebuilt trust and attracted ideal customers',
-          'Privacy lawsuits from employees mentioned in the post',
-          'Acquisition offer from a competitor who read the post'
-        ],
-        correct: 1,
-        explanation: 'Lavingia\'s honest reflection went viral (500K+ views), rebuilt trust with creators, and positioned Gumroad as the sustainable, creator-friendly alternative. This transparency attracted the right customers and helped grow revenue from $3M to $11M while achieving a $1B+ valuation.'
-      }
+      actionItem: 'Commit to sharing one monthly update about your business: revenue, key metric, recent win, or challenge. Choose your platform (Twitter, blog, LinkedIn) and write your first update today.'
     }
   },
   {
@@ -6334,18 +5688,7 @@ Jason Fried and David Heinemeier Hansson (DHH) rejected VC funding for Basecamp,
 
 **Their measure of success**: Building a sustainable business that treats employees humanely and proves venture capital isn't the only path.`,
       keyTakeaway: 'Legacy is measured by customer impact, employee well-being, industry advancement, and societal contribution—define what success looks like 20 years from now, beyond valuations and exits.',
-      actionItem: 'Write your legacy statement: In 20 years, what do you want customers, employees, and your industry to say about your company? What problem will you have solved? What values will you have demonstrated?',
-      quiz: {
-        question: 'Why did Elon Musk open-source all of Tesla\'s patents in 2014?',
-        options: [
-          'To reduce legal costs and patent litigation risks',
-          'To accelerate EV adoption industry-wide and address climate change',
-          'To comply with government regulations for subsidies',
-          'To attract talent who value open-source philosophy'
-        ],
-        correct: 1,
-        explanation: 'Musk open-sourced Tesla\'s patents to accelerate electric vehicle adoption across the entire automotive industry. He recognized that Tesla succeeding alone wouldn\'t solve climate change—this "abundance mindset" prioritized mission over maintaining a monopoly on innovation.'
-      }
+      actionItem: 'Write your legacy statement: In 20 years, what do you want customers, employees, and your industry to say about your company? What problem will you have solved? What values will you have demonstrated?'
     }
   },
   {
@@ -6475,18 +5818,7 @@ Write a comprehensive 5-year entrepreneurial roadmap:
 
 Congratulations on completing Entrepreneurship 101. You now have the frameworks, mental models, and playbooks used by the world's most successful founders. The only thing left is execution.`,
       keyTakeaway: 'Mastering entrepreneurship requires integrating pattern recognition, execution speed, people magnetism, capital efficiency, and strategic vision into a personal operating system—then iterating across multiple ventures over decades.',
-      actionItem: 'Write your comprehensive 5-year entrepreneurial roadmap covering vision, customer, product, business model, go-to-market, team, funding, milestones, and legacy. Share with 3 mentors for feedback. Commit to quarterly revisions as you execute and learn.',
-      quiz: {
-        question: 'According to Peter Thiel\'s "Zero to One," what is the fundamental difference between 0→1 innovation and 1→n innovation?',
-        options: [
-          '0→1 is incremental improvement; 1→n is disruptive innovation',
-          '0→1 is creating something entirely new; 1→n is copying what exists',
-          '0→1 is bootstrapped growth; 1→n is venture-funded scaling',
-          '0→1 is local market entry; 1→n is global expansion'
-        ],
-        correct: 1,
-        explanation: 'Thiel defines 0→1 as creating something entirely new that didn\'t exist before (vertical progress), while 1→n is copying or scaling what already works (horizontal progress). True innovation is 0→1—going from nothing to something, not from 1 to many.'
-      }
+      actionItem: 'Write your comprehensive 5-year entrepreneurial roadmap covering vision, customer, product, business model, go-to-market, team, funding, milestones, and legacy. Share with 3 mentors for feedback. Commit to quarterly revisions as you execute and learn.'
     }
   }
 ];

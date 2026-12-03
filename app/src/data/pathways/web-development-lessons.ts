@@ -187,35 +187,6 @@ Here's industry wisdom: companies pay designers six figures to choose the right 
     },
   },
   {
-    id: "webdev-005",
-    title: "CSS Mastery Quiz",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of CSS fundamentals.",
-      mainContent: `## CSS Knowledge Check
-
-CSS is the bridge between structure and beauty. These questions test whether you understand how to wield that power.
-
-Understanding CSS selectors, the box model, and property syntax is fundamental. Every professional web developer uses these concepts hundreds of times per day.
-
-Remember: the best way to truly learn CSS is to experiment. Change values, break things, see what happens. CSS is forgiving -- it won't crash your computer, it'll just look weird. That's the perfect learning environment.`,
-      keyTakeaway: "CSS mastery comes from understanding selectors, properties, and the box model.",
-      quiz: {
-        question: "What does the CSS property 'margin' control?",
-        options: [
-          "Space outside an element's border",
-          "Space inside an element's border",
-          "The element's text color",
-          "The element's border thickness"
-        ],
-        correct: 0,
-        explanation: "Margin controls the space outside an element's border, pushing other elements away. Padding controls the space inside the border. This is part of the CSS box model: content → padding → border → margin."
-      },
-    },
-  },
-  {
     id: "webdev-006",
     title: "Responsive Design: One Site, Every Screen",
     type: "concept",
@@ -343,37 +314,6 @@ Netflix, Facebook, Gmail -- all powered by JavaScript. It's not just for website
       actionItem: "Open your browser console (F12), type 'console.log('Hello')' and press Enter to run JavaScript.",
     },
   },
-  {
-    id: "webdev-008",
-    title: "Web Development Foundations Quiz",
-    type: "quiz",
-    duration: 10,
-    xpReward: 120,
-    content: {
-      overview: "Test your mastery of HTML, CSS, JavaScript, and responsive design.",
-      mainContent: `## Level 1 Mastery Check
-
-You've learned the trinity of web development: HTML for structure, CSS for style, JavaScript for behavior. You understand responsive design and why it matters.
-
-These concepts form the foundation of every website ever built. Master them, and you can build anything on the web.
-
-The web development journey is infinite. There's always more to learn -- new frameworks, new techniques, new best practices. But these fundamentals never change. HTML, CSS, and JavaScript have been the core technologies for 30 years and will be for 30 more.
-
-Keep building. Every expert was once a beginner who didn't quit.`,
-      keyTakeaway: "HTML, CSS, and JavaScript working together create the entire web -- master these fundamentals before moving to frameworks.",
-      quiz: {
-        question: "What is the primary purpose of JavaScript in web development?",
-        options: [
-          "To add interactivity and dynamic behavior to web pages",
-          "To define the structure and content of web pages",
-          "To style and layout web pages",
-          "To store data in databases"
-        ],
-        correct: 0,
-        explanation: "JavaScript's primary purpose is to add interactivity and dynamic behavior to web pages. HTML defines structure, CSS handles styling, and databases store data. JavaScript brings pages to life by responding to user actions and manipulating content in real-time."
-      },
-    },
-  },
 ];
 
 // ============================================
@@ -413,17 +353,6 @@ Beyond just arranging elements, a crucial aspect of modern web development is **
 In this level, we'll also explore other advanced CSS features like **CSS variables** for maintaining consistent styles and enabling dynamic themes, **pseudo-elements** for adding extra styling power, and **animations & transitions** to bring your interfaces to life with smooth, engaging movements. By mastering these tools, you'll be equipped to build professional-grade, adaptive, and interactive web experiences.`,
       keyTakeaway: 'Modern CSS leverages Flexbox and CSS Grid for powerful layouts, with responsive design and media queries ensuring adaptability across all devices.',
       actionItem: 'Open your browser\'s developer tools and inspect a complex website. Try to identify areas that might be using Flexbox or CSS Grid for their layout.',
-      quiz: {
-        question: 'What is the primary difference between Flexbox and CSS Grid?',
-        options: [
-          'Flexbox is for one-dimensional layouts (row or column), while CSS Grid is for two-dimensional layouts (rows and columns simultaneously).',
-          'Flexbox is older and less powerful than CSS Grid.',
-          'CSS Grid is only for mobile layouts, while Flexbox is for desktop.',
-          'Flexbox requires JavaScript to function, whereas CSS Grid is pure CSS.',
-        ],
-        correct: 0,
-        explanation: 'Flexbox excels at distributing items along a single axis (either horizontally or vertically), making it perfect for component-level alignment. CSS Grid, conversely, allows for precise placement of items in both rows and columns, making it ideal for overall page layout structures.',
-      },
     },
   },
   {
@@ -488,17 +417,6 @@ Individual flex items can also have properties applied to them:
 **Key Concept**: The main axis is determined by \`flex-direction\`, and the cross axis is perpendicular to it. Understanding this distinction is crucial for correctly using \`justify-content\` and \`align-items\`. Flexbox is incredibly powerful for building component-level layouts like navigation bars, image galleries, and form elements where items need to dynamically adjust to content and screen size. Its widespread adoption began around 2015-2016, making it a cornerstone of modern web development.`,
       keyTakeaway: 'Flexbox is a one-dimensional layout system for aligning and distributing space among items along a single axis using properties on both the container and individual items.',
       actionItem: 'Create a simple HTML page with a parent div and three child divs. Apply `display: flex;` to the parent and experiment with `flex-direction`, `justify-content`, and `align-items` to see how items arrange.',
-      quiz: {
-        question: 'Which Flexbox property is used to align items along the *main axis*?',
-        options: [
-          'justify-content',
-          'align-items',
-          'flex-direction',
-          'align-self',
-        ],
-        correct: 0,
-        explanation: '`justify-content` controls the alignment and distribution of flex items along the main axis of the flex container. `align-items` handles alignment along the cross axis, while `flex-direction` defines the main axis itself.',
-      },
     },
   },
   {
@@ -555,17 +473,6 @@ Grid items can be explicitly placed within the grid using lines or areas:
 **Key Concept**: CSS Grid provides a holistic approach to layout, allowing developers to define an entire page structure or complex component layout from the parent container. This declarative way of defining layout makes designs incredibly robust and easier to manage, especially when combined with media queries for responsiveness. Its ability to create explicit rows and columns, along with flexible sizing with the \`fr\` unit, makes it unmatched for complex two-dimensional arrangements.`,
       keyTakeaway: 'CSS Grid is a two-dimensional layout system that defines rows and columns on a container, allowing precise placement of items using line numbers, spans, or named areas.',
       actionItem: 'Create a simple HTML structure with a `div.grid-container` and 6-9 `div.grid-item` children. Apply `display: grid;` and experiment with `grid-template-columns` and `grid-gap` to build a basic image gallery-like layout.',
-      quiz: {
-        question: 'Which CSS Grid property is used to define the number and width of columns in a grid?',
-        options: [
-          'grid-template-columns',
-          'grid-columns',
-          'grid-width',
-          'column-gap',
-        ],
-        correct: 0,
-        explanation: '`grid-template-columns` is the specific property for defining the structure of columns in a CSS Grid, including their number and individual widths using units like `px`, `%`, `em`, or the fractional unit `fr`.',
-      },
     },
   },
   {
@@ -638,17 +545,6 @@ There are two main strategies for implementing media queries:
 **Key Concept**: Responsive design, driven by the viewport meta tag and CSS media queries, is essential for creating web experiences that seamlessly adapt to any device. The mobile-first approach is generally preferred for its performance and user experience benefits. By intelligently combining flexible layouts (Flexbox, Grid) with media queries, developers can build truly universal web applications.`,
       keyTakeaway: 'Responsive design uses the viewport meta tag and CSS media queries (especially `min-width` and `max-width`) to adapt layouts and styles for various screen sizes and devices, with a mobile-first approach being generally recommended.',
       actionItem: 'Visit a responsive website (like a major news site). Resize your browser window and observe how the layout changes. Use developer tools to identify the media queries being used for different breakpoints.',
-      quiz: {
-        question: 'What is the primary purpose of the `meta name="viewport"` tag in HTML for responsive design?',
-        options: [
-          'To tell the browser to set the viewport width to the device\'s actual width and control initial zoom.',
-          'To define the default font size for mobile devices.',
-          'To load specific stylesheets only for mobile browsers.',
-          'To prevent users from zooming in on a web page.',
-        ],
-        correct: 0,
-        explanation: 'The `meta name="viewport"` tag, specifically `width=device-width, initial-scale=1.0`, instructs the browser to use the device\'s actual screen width as the viewport and sets the initial zoom level, which is critical for responsive layouts to render correctly on mobile devices.',
-      },
     },
   },
   {
@@ -776,17 +672,6 @@ Now, we'll add a media query to adjust the layout for larger screens (e.g., tabl
 **Key Takeaway**: By combining Flexbox to manage item distribution and alignment, and media queries to switch between mobile and desktop presentations, we can build a robust and user-friendly navigation bar. The mobile-first approach ensures that the core experience is solid on smaller devices, and then enhanced for larger screens. This pattern can be extended to many other components on your website.`,
       keyTakeaway: 'A responsive navigation bar can be built by setting mobile-first styles using Flexbox for stacking, then using `min-width` media queries to switch to a horizontal Flexbox layout and hide the mobile toggle on larger screens.',
       actionItem: 'Implement the responsive navigation bar code in an HTML file. Add a small JavaScript snippet to toggle the `.active` class on the `.nav-list` when the `.nav-toggle` button is clicked. Test it by resizing your browser window.',
-      quiz: {
-        question: 'When building a responsive navigation bar using a mobile-first approach, what is typically done for desktop screens within a media query?',
-        options: [
-          'The `nav-toggle` button is hidden, and the navigation list items are displayed horizontally using `flex-direction: row`.',
-          'The entire navigation bar is replaced with an image.',
-          'JavaScript is used to completely redraw the navigation structure.',
-          'The `nav-list` is given `position: absolute` to hide it by default.',
-        ],
-        correct: 0,
-        explanation: 'In a mobile-first approach, desktop styles inside a `min-width` media query override the mobile styles. This typically means hiding the mobile-specific toggle button (`display: none`) and changing the `flex-direction` of the navigation list to `row` to lay out items horizontally, among other style adjustments.',
-      },
     },
   },
   {
@@ -868,17 +753,6 @@ p::selection {
 **Key Concept**: Pseudo-elements provide a way to inject or target specific, non-structural parts of an element's content or styling purely through CSS, reducing HTML clutter and enhancing design flexibility. They are particularly useful for decorative flourishes, custom bullet points, or visual indicators. Modern browsers have supported pseudo-elements for a long time, making them a reliable tool for designers.`,
       keyTakeaway: 'CSS variables (`--var`) provide reusable, dynamic values for improved maintainability and theming, while pseudo-elements (`::before`, `::after`) allow for styling specific parts of an element or inserting content without modifying HTML.',
       actionItem: 'Create a simple styled button. Define a `--button-color` variable on `:root` and use it for the button\'s background. Then, add a `::before` pseudo-element to the button to insert a small icon or decorative shape.',
-      quiz: {
-        question: 'Which of the following is a primary benefit of using CSS Custom Properties (variables)?',
-        options: [
-          'They improve maintainability and allow for dynamic theming by changing values in one place.',
-          'They allow direct manipulation of HTML structure without JavaScript.',
-          'They automatically animate elements without additional CSS properties.',
-          'They are exclusive to specific CSS preprocessors like Sass or Less.',
-        ],
-        correct: 0,
-        explanation: 'CSS Custom Properties (variables) greatly enhance the maintainability of stylesheets by centralizing common values. Changing a variable\'s definition updates all instances, making global style changes or theme switching much simpler and more efficient.',
-      },
     },
   },
   {
@@ -908,17 +782,6 @@ This level has focused on native CSS features. It's also worth noting that the C
 As you continue your web development journey, remember that CSS is not just about making things look pretty; it's about creating intuitive, performant, and accessible interfaces. The techniques you've learned here are foundational for building professional-grade websites and applications. Keep experimenting, keep exploring new properties, and always strive to write clean, semantic, and efficient CSS. The future of web design is exciting, and with these skills, you're well-prepared to be a part of it.`,
       keyTakeaway: 'Modern CSS has revolutionized web development with powerful layout tools and features, making continuous learning essential for staying current and building maintainable, performant, and accessible web experiences.',
       actionItem: 'Research a new or upcoming CSS feature (e.g., `container queries`, `accent-color`, `aspect-ratio`). Read a few articles or watch a short tutorial to understand its purpose and potential impact.',
-      quiz: {
-        question: 'Why is continuous learning important for CSS developers today?',
-        options: [
-          'The CSS language is constantly evolving with new features and best practices that improve efficiency and design capabilities.',
-          'Older CSS properties are frequently deprecated and become unusable.',
-          'Browser support for all CSS features changes daily, requiring constant updates.',
-          'CSS is becoming obsolete and will soon be replaced by JavaScript for all styling.',
-        ],
-        correct: 0,
-        explanation: 'The CSS Working Group regularly introduces new specifications and features (like Flexbox, Grid, Container Queries) that fundamentally change how we build for the web. Staying updated ensures developers use the most efficient, powerful, and accessible methods available.',
-      },
     },
   },
   {
@@ -984,17 +847,6 @@ Your product card should include:
 This challenge is designed to reinforce your understanding of how these powerful CSS features work together to build a common UI component. Good luck!`,
       keyTakeaway: 'The product card challenge integrates Flexbox/Grid for layout, media queries for responsiveness, CSS variables for maintainability, and pseudo-elements for decorative details into a single, practical component.',
       actionItem: 'Create an HTML file and a CSS file. Implement the product card challenge, focusing on using all the specified CSS techniques. Pay attention to how the card looks and behaves on both large and small screens.',
-      quiz: {
-        question: 'In the product card challenge, if you want to make the "New" badge appear as a small, rotated element in the top-right corner of the product image, which CSS feature would be most appropriate?',
-        options: [
-          'A `::after` pseudo-element on the image container, with `position: absolute` and `transform: rotate()`.',
-          'Using a JavaScript library to dynamically inject a new `div` for the badge.',
-          'Setting the `background-image` of the product image to include the word "New".',
-          'Applying `display: grid` to the image itself and placing the text in a grid cell.',
-        ],
-        correct: 0,
-        explanation: 'A `::after` pseudo-element on the `product-image-container` (which should have `position: relative`) is ideal. You can set its `content`, `position: absolute`, and then use `top`, `right`, and `transform: rotate()` to place and orient the badge without adding extra HTML elements.',
-      },
     },
   },
 ];
@@ -1028,17 +880,6 @@ Modern web development is inherently asynchronous. We'll tackle this head-on by 
 Finally, we'll explore practical applications like **DOM manipulation** for creating highly interactive user interfaces, robust **error handling** strategies to build resilient applications, and the benefits of **JavaScript Modules** for organizing large codebases. We'll also cover essential **modern ES6+ features** that have dramatically improved developer experience and code readability since 2015. By the end of this level, you'll be equipped with the knowledge to tackle complex JavaScript challenges and build sophisticated web experiences.`,
       keyTakeaway: 'Level 3 focuses on advanced JavaScript concepts like scope, prototypes, async programming, and modern features to build robust, interactive web applications.',
       actionItem: 'Take a moment to review any JavaScript concepts you found challenging in previous levels. What are you most excited to learn in this deep dive?',
-      quiz: {
-        question: 'Which of the following is NOT a primary focus of advanced JavaScript concepts typically covered in a "deep dive" level?',
-        options: [
-          'Understanding prototype-based inheritance and ES6 classes',
-          'Mastering asynchronous programming with Promises and async/await',
-          'In-depth exploration of CSS Grid and Flexbox layouts',
-          'Grasping the Event Loop and closures for execution control',
-        ],
-        correct: 2,
-        explanation: 'While CSS Grid and Flexbox are crucial for web development, they are styling concepts (CSS), not advanced JavaScript. The other options directly relate to core JavaScript deep dive topics.',
-      },
     },
   },
   {
@@ -1095,17 +936,6 @@ In this example, the inner anonymous function (the closure) maintains access to 
 Understanding closures is a hallmark of truly grasping JavaScript's functional capabilities and is essential for writing cleaner, more modular, and bug-resistant code.`,
       keyTakeaway: 'Closures enable a function to retain access to its outer (lexical) scope\'s variables even after the outer function has completed execution, facilitating data privacy and advanced functional patterns.',
       actionItem: 'Open your browser\'s developer console. Define a function that returns another function, similar to the `createCounter` example, and experiment with accessing the outer function\'s variables from the inner (returned) function.',
-      quiz: {
-        question: 'What is the primary characteristic of a JavaScript closure?',
-        options: [
-          'It\'s a function that always runs synchronously, blocking other code execution.',
-          'It\'s a function that can access variables from its outer (lexical) scope even after the outer function has finished executing.',
-          'It\'s a special type of function used exclusively for asynchronous operations.',
-          'It\'s a function that can only access globally declared variables.',
-        ],
-        correct: 1,
-        explanation: 'A closure\'s defining characteristic is its ability to "remember" and access variables from its parent\'s lexical environment, even when executed outside that parent scope. This enables powerful patterns like data encapsulation.',
-      },
     },
   },
   {
@@ -1166,17 +996,6 @@ The \`this\` keyword in JavaScript is notoriously tricky because its value is de
 Understanding these rules is critical for writing correct and predictable object-oriented JavaScript.`,
       keyTakeaway: 'JavaScript uses prototype-based inheritance, with ES6 classes providing a syntactic abstraction over this model, while the `this` keyword\'s value is dynamically determined by how a function is called.',
       actionItem: 'Create a simple ES6 class with a constructor and a method. Then, create an instance of this class and call the method. Experiment with binding the method to a different context using `.bind()` and observe the change in `this`.',
-      quiz: {
-        question: 'What is the fundamental difference between JavaScript\'s ES6 `class` syntax and its underlying prototype-based inheritance?',
-        options: [
-          'ES6 `class` introduces classical inheritance, completely replacing prototype-based inheritance.',
-          'ES6 `class` is purely syntactic sugar, providing a cleaner syntax for working with the existing prototype-based inheritance model.',
-          'ES6 `class` objects do not have a prototype chain, making them more performant.',
-          'ES6 `class` enforces strict type checking at compile time, unlike prototype-based objects.',
-        ],
-        correct: 1,
-        explanation: 'ES6 `class` syntax is primarily syntactic sugar. It offers a more familiar, structured way to define constructors and methods, but under the hood, JavaScript still uses its prototype-based inheritance mechanism. It does not introduce classical inheritance or replace the prototype chain.',
-      },
     },
   },
   {
@@ -1250,17 +1069,6 @@ fetchData();
 \`async/await\` drastically reduces the mental overhead of dealing with asynchronous operations, making complex sequences of async tasks much easier to reason about. It's the preferred method for handling asynchronous code in modern JavaScript.`,
       keyTakeaway: 'Promises provide a structured way to handle asynchronous operations, while `async/await` offers a more synchronous-looking and readable syntax built upon Promises, making complex async logic easier to manage.',
       actionItem: 'Use the `fetch` API (which returns a Promise) in your browser\'s console or a simple HTML file. First, try to fetch data using `.then().catch()`. Then, rewrite the same fetch operation using an `async` function and `await` with a `try...catch` block.',
-      quiz: {
-        question: 'What is the primary benefit of using `async/await` over traditional `.then().catch()` chains for handling Promises?',
-        options: [
-          '`async/await` executes asynchronous code synchronously, blocking the main thread.',
-          '`async/await` automatically retries failed Promises without explicit code.',
-          '`async/await` makes asynchronous code look and behave more like synchronous code, improving readability and error handling with `try...catch`.',
-          '`async/await` allows for parallel execution of all Promises without waiting for individual results.',
-        ],
-        correct: 2,
-        explanation: 'The main advantage of `async/await` is that it dramatically improves the readability and maintainability of asynchronous code by allowing it to be written in a more linear, synchronous-like fashion. It also integrates seamlessly with `try...catch` for error handling, which is often cleaner than `.catch()` chains.',
-      },
     },
   },
   {
@@ -1332,17 +1140,6 @@ For this exercise, you'll create a simple interactive image gallery.
 This exercise will give you hands-on experience with selecting elements, creating and appending new elements, modifying attributes, and handling user events – all core aspects of dynamic DOM manipulation.`,
       keyTakeaway: 'DOM manipulation involves selecting, creating, modifying, and listening to elements on a web page to create dynamic and interactive user interfaces.',
       actionItem: 'Complete the "Interactive Image Gallery" challenge. Focus on using `document.querySelector`, `createElement`, `setAttribute`, and `addEventListener` effectively.',
-      quiz: {
-        question: 'Which JavaScript method is generally preferred for attaching event handlers to DOM elements, especially when multiple handlers might be needed for the same event?',
-        options: [
-          '`element.onclick = myHandler;`',
-          '`element.setAttribute("onclick", "myHandler()");`',
-          '`element.addEventListener("click", myHandler);`',
-          '`element.attachEvent("onclick", myHandler);`',
-        ],
-        correct: 2,
-        explanation: '`element.addEventListener()` is the modern and preferred method. It allows multiple event handlers for the same event on a single element without overwriting previous ones, and it provides more control over event bubbling and capturing. `attachEvent` is an older IE-specific method, and `onclick` properties can only hold one handler.',
-      },
     },
   },
   {
@@ -1429,17 +1226,6 @@ Error handling in asynchronous code requires specific approaches:
 By understanding the Event Loop and implementing robust error handling, you can write more stable and predictable JavaScript applications.`,
       keyTakeaway: 'The Event Loop enables JavaScript\'s non-blocking asynchronous behavior by managing the Call Stack, Microtask Queue, and Callback Queue, while `try...catch` and Promise `.catch()` are fundamental for robust error handling.',
       actionItem: 'Write a small script that uses `setTimeout(0)`, `Promise.resolve().then()`, and `console.log()` statements. Predict the order of output, then run the code to verify your understanding of the Event Loop\'s priority for microtasks vs. macrotasks.',
-      quiz: {
-        question: 'Given the following code, what is the most likely order of console outputs due to the Event Loop?',
-        options: [
-          'A, B, C, D',
-          'A, C, B, D',
-          'A, D, C, B',
-          'A, D, B, C',
-        ],
-        correct: 2,
-        explanation: 'Synchronous code runs first (A). Then, all microtasks (like Promise callbacks) are processed before macrotasks (like `setTimeout`). So, D (Promise) runs next. Finally, macrotasks execute in the order they were queued, so B (setTimeout 0) then C (setTimeout 100).',
-      },
     },
   },
   {
@@ -1498,17 +1284,6 @@ Modules promote a clean architecture, where each file has a single responsibilit
 Reflecting on these advancements, it's clear that modern JavaScript is a profoundly different and more powerful language than its early iterations. Embracing these features is key to staying relevant and productive in web development.`,
       keyTakeaway: 'Modern JavaScript (ES6+) features like `let`/`const`, arrow functions, destructuring, and `async/await` significantly improve code quality, while native JavaScript Modules (`import`/`export`) are crucial for organizing and scaling applications.',
       actionItem: 'Take a small JavaScript function or block of code you\'ve written previously (perhaps from a past level). Refactor it using as many modern ES6+ features (e.g., arrow functions, template literals, destructuring) as applicable to make it more concise and readable.',
-      quiz: {
-        question: 'Which ES6 feature is primarily designed to prevent global variable pollution and improve code organization by allowing explicit import and export of functionalities?',
-        options: [
-          'Arrow Functions',
-          'Template Literals',
-          'JavaScript Modules (`import`/`export`)',
-          'The `const` keyword',
-        ],
-        correct: 2,
-        explanation: 'JavaScript Modules (`import`/`export`) are specifically designed to enable modular programming. They encapsulate variables and functions within their own scope, preventing global pollution and requiring explicit export for external access, thus improving code organization and reusability.',
-      },
     },
   },
   {
@@ -1562,17 +1337,6 @@ Your task is to build a "Quote Generator" web page that fetches random quotes fr
 This challenge will solidify your understanding of how these advanced JavaScript concepts work together in a real-world scenario. Good luck!`,
       keyTakeaway: 'Building a dynamic web application requires integrating advanced JavaScript concepts such as asynchronous programming, DOM manipulation, event handling, and modern ES6+ features for a robust and interactive user experience.',
       actionItem: 'Implement the "Dynamic Quote Generator" challenge. Focus on structuring your code clearly, handling errors gracefully, and making the user interface responsive.',
-      quiz: {
-        question: 'In the Quote Generator challenge, if the `fetch` call to the API fails due to a network error, what is the most appropriate way to handle this and inform the user?',
-        options: [
-          'Allow the error to crash the entire application, as it\'s a critical failure.',
-          'Use a `.then()` block to check `response.ok` and then a `.catch()` block or `try...catch` with `async/await` to display a user-friendly message on the page.',
-          'Simply log the error to the console and do nothing else, assuming the user won\'t notice.',
-          'Set a `setTimeout` to retry the fetch indefinitely until it succeeds, without informing the user.',
-        ],
-        correct: 1,
-        explanation: 'For robust error handling in `async/await`, you should wrap your `await` calls in a `try...catch` block. Within the `try` block, check `response.ok` to catch HTTP errors. If an error occurs (either network or HTTP), the `catch` block will execute, allowing you to display a user-friendly message on the page and log the error for debugging, ensuring a graceful user experience.',
-      },
     },
   },
 ];
@@ -1610,17 +1374,6 @@ React addresses this by introducing a lightweight copy of the real DOM in memory
 React's declarative nature, combined with the Virtual DOM and component-based structure, provides a powerful and efficient way to build modern, dynamic user interfaces, from single-page applications to complex enterprise systems. Its influence has been profound, inspiring other frameworks and libraries to adopt similar philosophies.`,
       keyTakeaway: 'React simplifies UI development by promoting a component-based architecture and optimizing updates through its efficient Virtual DOM.',
       actionItem: 'Reflect on a complex website you frequently use. Try to mentally break down its interface into potential independent components (e.g., a navigation bar, a search input, a user profile card).',
-      quiz: {
-        question: 'What is the primary benefit of React\'s Virtual DOM?',
-        options: [
-          'It directly manipulates the browser\'s DOM for faster rendering.',
-          'It allows developers to write HTML directly within JavaScript files.',
-          'It efficiently calculates minimal changes and updates the real DOM, optimizing performance.',
-          'It enables server-side rendering exclusively, improving SEO.',
-        ],
-        correct: 2,
-        explanation: 'The Virtual DOM is a lightweight copy of the real DOM. React uses it to compare changes and apply only the necessary updates to the real DOM, which significantly optimizes rendering performance by reducing costly direct DOM manipulations.',
-      },
     },
   },
   {
@@ -1659,17 +1412,6 @@ This simple function \`WelcomeMessage\` is a React component. When React renders
 By combining JSX's expressive power with the modularity of functional components, React empowers developers to build complex user interfaces in a highly organized and intuitive manner. This approach significantly streamlines the development process and enhances the readability and maintainability of codebases, a stark contrast to the imperative DOM manipulation prevalent in earlier web development eras.`,
       keyTakeaway: 'JSX is a JavaScript syntax extension that allows developers to write HTML-like structures directly in their code, which functional components use to declaratively describe UI.',
       actionItem: 'Create a new React functional component that displays a greeting message. Experiment with passing different names as props and embedding a JavaScript expression (e.g., the current year) within the JSX.',
-      quiz: {
-        question: 'Which of the following is a correct rule for writing JSX?',
-        options: [
-          'All HTML attributes must be written in lowercase.',
-          'JSX directly runs in the browser without any compilation.',
-          'A JSX expression can return multiple top-level elements without a wrapper.',
-          'JavaScript expressions can be embedded within JSX using curly braces `{}`.',
-        ],
-        correct: 3,
-        explanation: 'JSX requires JavaScript expressions to be wrapped in curly braces. It also requires a single root element (or Fragment), uses camelCase for HTML attributes, and must be compiled by tools like Babel before browsers can understand it.',
-      },
     },
   },
   {
@@ -1728,17 +1470,6 @@ function Counter() {
 By mastering \`useState\`, you unlock the ability to build truly interactive and dynamic user interfaces, allowing your components to respond to user input and application data changes effectively. This hook is fundamental to building any non-trivial React application.`,
       keyTakeaway: 'The `useState` hook enables functional components to manage dynamic data, returning the current state value and a function to update it, always treating state updates as immutable.',
       actionItem: 'Build a simple component that displays a text input field and a paragraph. As the user types in the input, the paragraph should update in real-time to reflect the input\'s value, using `useState` to manage the input\'s state.',
-      quiz: {
-        question: 'What is the correct way to update an array in React state, ensuring immutability?',
-        options: [
-          'Directly modify the array using `myArray.push(newItem)` and then call `setMyArray(myArray)`.',
-          'Create a new array using the spread operator and pass it to the setter function: `setMyArray([...prevArray, newItem])`.',
-          'Use `myArray.splice(index, 0, newItem)` and then call `setMyArray(myArray)`.',
-          'React automatically handles array updates, so no special action is needed after modification.',
-        ],
-        correct: 1,
-        explanation: 'To maintain immutability, you should never directly modify state arrays or objects. Instead, create a new array (e.g., using the spread operator `...`) that includes the new item, and then pass this new array to the state setter function.',
-      },
     },
   },
   {
@@ -1828,17 +1559,6 @@ function App() {
 Understanding props and unidirectional data flow is crucial for building robust and scalable React applications. It establishes clear communication channels and predictable behavior across your component tree. While effective, passing props through many layers (known as "prop drilling") can become cumbersome in very deep component trees; this is a problem that more advanced state management techniques like the Context API or Redux aim to solve.`,
       keyTakeaway: 'Props facilitate unidirectional data flow from parent to child components, serving as immutable properties that customize child component behavior and content.',
       actionItem: 'Create two components: a `ProductCard` (child) and a `ProductList` (parent). The `ProductList` should render several `ProductCard` instances, passing different product details (name, price, image URL) as props to each card.',
-      quiz: {
-        question: 'Which statement accurately describes how child components should interact with props received from a parent?',
-        options: [
-          'Child components can directly modify props to update the parent\'s state.',
-          'Child components can modify props, but only if they declare them as mutable.',
-          'Child components should treat props as read-only and never modify them directly.',
-          'Child components can modify props, but changes only affect their own local state.',
-        ],
-        correct: 2,
-        explanation: 'In React, props are designed for unidirectional data flow and are considered read-only by child components. A child component should never directly modify the props it receives. If a child needs to communicate changes back to the parent, it should invoke a callback function passed down as a prop.',
-      },
     },
   },
   {
@@ -1889,17 +1609,6 @@ Before coding, let's break down the To-Do List UI into logical components:
 By following these steps, you'll have a fully functional To-Do List, demonstrating a practical application of React's core principles.`,
       keyTakeaway: 'Building a To-Do List application effectively demonstrates the integration of JSX, functional components, `useState`, and props to create interactive UIs.',
       actionItem: 'Implement a feature to filter the To-Do items based on their completion status (e.g., "All", "Active", "Completed"). This will require adding a new state variable for the current filter and modifying how you map over the `todos` array in the `App` component.',
-      quiz: {
-        question: 'When rendering a list of `TodoItem` components from an array in React, what is the purpose of the `key` prop?',
-        options: [
-          'It specifies the unique identifier for styling the `TodoItem`.',
-          'It helps React identify which items have changed, been added, or been removed, optimizing list rendering.',
-          'It is used by the browser to determine the display order of the list items.',
-          'It allows direct manipulation of the DOM elements within the list.',
-        ],
-        correct: 1,
-        explanation: 'The `key` prop is a special string attribute you need to include when creating lists of elements. It helps React identify which items have changed, are added, or are removed, allowing React to efficiently update the DOM by reusing existing elements rather than re-rendering the entire list.',
-      },
     },
   },
   {
@@ -1978,17 +1687,6 @@ The callback function passed to \`useEffect\` can optionally return another func
 The \`useEffect\` hook is a powerful tool for managing the complex interplay between your React components and the external world, allowing you to encapsulate and control side effects effectively within your functional components. Its flexibility and clear separation of concerns make it a cornerstone of modern React development.`,
       keyTakeaway: 'The `useEffect` hook allows functional components to perform side effects after rendering, with its optional dependency array controlling when the effect re-runs and its return function handling cleanup.',
       actionItem: 'Create a component that uses `useEffect` to fetch a random quote from a public API (e.g., `https://api.quotable.io/random`) when the component mounts. Display the quote and its author. Add a button that, when clicked, fetches a new quote, demonstrating the effect re-running.',
-      quiz: {
-        question: 'If you want a `useEffect` hook to run only once after the initial component render (like `componentDidMount`), what should its dependency array be?',
-        options: [
-          'No dependency array (omit the second argument).',
-          'An empty array `[]`.',
-          'An array containing `this.props` and `this.state`.',
-          'An array containing all variables used inside the effect function.',
-        ],
-        correct: 1,
-        explanation: 'Passing an empty array `[]` as the second argument to `useEffect` tells React that the effect does not depend on any values from props or state. Therefore, it will only run once after the initial render and its cleanup function will run only when the component unmounts, mimicking `componentDidMount` and `componentWillUnmount`.',
-      },
     },
   },
   {
@@ -2019,17 +1717,6 @@ Historically, web development often involved designing entire pages and then add
 This "component thinking" extends beyond code. It encourages designers and developers to collaborate on **design systems**, where UI elements are cataloged and standardized as reusable components, fostering consistency across an entire product ecosystem. From a small button to a complex data table, every piece of the UI becomes a modular, independent entity, defined by its props and managing its own internal state. This paradigm empowers developers to build complex, interactive, and maintainable user interfaces with unprecedented efficiency and clarity.`,
       keyTakeaway: 'Component-based architecture fosters reusability, maintainability, and scalability by breaking down UIs into isolated, self-contained units, fundamentally changing how web applications are developed.',
       actionItem: 'Choose a website you frequently visit (e.g., a news site, e-commerce platform, or social media feed). Spend 5-10 minutes sketching out how you would break down one of its main pages into individual React components, identifying potential props and states for each.',
-      quiz: {
-        question: 'Which of the following is NOT a primary benefit of a component-based architecture in web development?',
-        options: [
-          'Enhanced code reusability across different parts of an application.',
-          'Simplified debugging and maintenance due to isolated units of code.',
-          'Elimination of the need for JavaScript entirely, relying solely on HTML and CSS.',
-          'Improved collaboration among development teams working on large projects.',
-        ],
-        correct: 2,
-        explanation: 'Component-based architecture heavily relies on JavaScript (and often JSX) to define component logic and rendering. While it offers many benefits like reusability and maintainability, it does not eliminate the need for JavaScript; rather, it provides a structured way to use it for UI development.',
-      },
     },
   },
   {
@@ -2080,17 +1767,6 @@ This challenge brings together everything you've learned in this level: JSX for 
 This challenge will test your ability to integrate multiple React concepts into a cohesive, interactive application. Good luck!`,
       keyTakeaway: 'Successfully building the dynamic profile card challenge demonstrates proficiency in integrating JSX, functional components, state, props, and the `useEffect` hook to create interactive UIs.',
       actionItem: 'After completing the basic challenge, enhance the profile card by adding input validation for the name and bio fields. For example, ensure the name is not empty and the bio is within a certain character limit before allowing the update. Display error messages if validation fails.',
-      quiz: {
-        question: 'To make the profile card\'s "Follow" button toggle between \'Follow\' and \'Following\' text and appearance, which React hook would be most appropriate for managing its state?',
-        options: [
-          '`useContext`',
-          '`useReducer`',
-          '`useState`',
-          '`useEffect`',
-        ],
-        correct: 2,
-        explanation: 'The `useState` hook is specifically designed for managing simple, local component state, such as a boolean flag for whether a user is "followed" or a string for the button\'s text. `useEffect` is for side effects, and `useContext`/`useReducer` are for more complex or global state management.',
-      },
     },
   },
 ];
@@ -2132,17 +1808,6 @@ Understanding backend development is crucial for any aspiring full-stack develop
 Mastering these concepts will enable you to build dynamic web applications that can interact with databases, manage user sessions, and provide data to various clients, from web browsers to mobile apps. It's where the real magic of data handling and business logic happens.`,
       keyTakeaway: 'Backend development manages server-side logic, databases, and APIs, enabling dynamic web applications and powering the client-side experience.',
       actionItem: 'Research a popular backend framework other than Node.js (e.g., Django, Ruby on Rails, Spring Boot) and identify its core features and use cases.',
-      quiz: {
-        question: 'Which of the following best describes the primary role of backend development?',
-        options: [
-          'To manage server-side logic, databases, and API communication for web applications.',
-          'To design and implement the user interface and user experience of a website.',
-          'To optimize the performance and speed of client-side JavaScript execution.',
-          'To ensure cross-browser compatibility and responsive design for web pages.',
-        ],
-        correct: 0,
-        explanation: 'Backend development focuses on the server, handling data storage, application logic, and providing data through APIs, distinct from frontend\'s UI/UX focus or client-side performance optimization.',
-      },
     },
   },
   {
@@ -2193,17 +1858,6 @@ This code snippet demonstrates how to use the built-in \`http\` module to create
 The ability to write scalable, high-performance network applications using a single language paradigm (JavaScript) across the entire stack has made Node.js an indispensable tool for modern web development, adopted by companies like Netflix, LinkedIn, and Uber for their backend services.`,
       keyTakeaway: 'Node.js utilizes a non-blocking, event-driven architecture on the V8 engine, enabling scalable server-side JavaScript applications and boasting a vast package ecosystem via npm.',
       actionItem: 'Set up a new Node.js project, create a file named `app.js`, and write the "Hello, Node.js Server!" example. Run it from your terminal and access it in your browser.',
-      quiz: {
-        question: 'What is the primary advantage of Node.js\'s non-blocking, event-driven I/O model?',
-        options: [
-          'It allows Node.js to handle many concurrent connections efficiently without waiting for I/O operations to complete.',
-          'It enables Node.js to execute JavaScript directly in the browser without needing a server.',
-          'It ensures that all server-side operations are strictly synchronous, simplifying debugging.',
-          'It provides automatic memory management, eliminating the need for manual garbage collection.',
-        ],
-        correct: 0,
-        explanation: 'Node.js\'s non-blocking I/O model, powered by the event loop, allows it to initiate multiple I/O operations and process other tasks while waiting for them to complete, significantly improving efficiency for concurrent requests.',
-      },
     },
   },
   {
@@ -2291,17 +1945,6 @@ This demonstrates how middleware enhances Express by adding functionality to the
 Many companies, from startups to large enterprises, rely on Express.js for their backend services due to its performance, flexibility, and vast ecosystem of compatible packages. It's an indispensable tool in a full-stack developer's arsenal.`,
       keyTakeaway: 'Express.js is a flexible Node.js framework that simplifies web application development with powerful routing, middleware, and HTTP utilities.',
       actionItem: 'Install Express.js in a new Node.js project, create an `app.js` file, and implement a server with at least two different routes (e.g., `/` and `/about`) that return different text responses.',
-      quiz: {
-        question: 'What is the primary purpose of middleware in an Express.js application?',
-        options: [
-          'To execute functions during the request-response cycle, performing tasks like logging, authentication, or parsing request bodies.',
-          'To define the visual layout and styling of the web application\'s user interface.',
-          'To directly interact with the database to store and retrieve information.',
-          'To manage frontend package dependencies and compile client-side JavaScript.',
-        ],
-        correct: 0,
-        explanation: 'Middleware functions in Express.js intercept requests and responses, allowing developers to execute code for various purposes such as logging, authentication, or modifying request/response objects before they reach the final route handler.',
-      },
     },
   },
   {
@@ -2355,17 +1998,6 @@ Using noun-based URLs (e.g., \`/users\`, \`/products\`) and appropriate HTTP ver
 By following these principles, developers can create robust, scalable, and maintainable APIs that are easily consumed by various clients, from web browsers to mobile applications.`,
       keyTakeaway: 'RESTful API design uses standard HTTP methods and resource-based URLs, adhering to principles like statelessness and a uniform interface, to create scalable and maintainable web services.',
       actionItem: 'Imagine you are building an API for a blog. Design the RESTful endpoints (URLs and HTTP methods) for managing posts and comments. For example: `GET /posts`, `POST /posts`, `GET /posts/:id/comments`, etc.',
-      quiz: {
-        question: 'Which REST principle states that each request from a client to a server must contain all the information needed to understand the request, and the server should not store client context between requests?',
-        options: [
-          'Stateless',
-          'Client-Server',
-          'Cacheable',
-          'Uniform Interface',
-        ],
-        correct: 0,
-        explanation: 'The Stateless principle in REST means that the server holds no client session data between requests. Each request must be independent and self-contained, which enhances scalability and reliability.',
-      },
     },
   },
   {
@@ -2495,17 +2127,6 @@ When you visit \`http://localhost:3000/error\`, you should see a JSON error resp
 Mastering middleware is essential for building scalable, maintainable, and robust Express applications, as it promotes modularity and separation of concerns.`,
       keyTakeaway: 'Middleware functions are crucial for Express.js, enabling modular execution of code during the request-response cycle for tasks like logging, authentication, and error handling.',
       actionItem: 'Implement the error-handling middleware demonstrated above in your Express application. Test it by creating a route that deliberately throws an error and observe the JSON error response.',
-      quiz: {
-        question: 'What happens if an Express middleware function does NOT call `next()` and also does NOT send a response?',
-        options: [
-          'The request will hang indefinitely, and the client will not receive a response.',
-          'The request will automatically proceed to the next middleware or route handler.',
-          'Express.js will automatically send a default "200 OK" response.',
-          'An unhandled promise rejection error will be thrown by Node.js.',
-        ],
-        correct: 0,
-        explanation: 'If a middleware function neither calls `next()` nor sends a response, the request-response cycle is effectively halted. The client will wait for a response that never comes, leading to a timeout or a hanging request.',
-      },
     },
   },
   {
@@ -2595,17 +2216,6 @@ Here, \`authenticate\` would be a middleware to verify the user's identity, and 
 Implementing robust authentication and authorization is critical for protecting user data and maintaining the integrity of your application. Always prioritize security best practices.`,
       keyTakeaway: 'Authentication confirms user identity, while authorization grants permissions, both being crucial for backend security, utilizing methods like session or JWT tokens and secure password hashing.',
       actionItem: 'Research the differences between symmetric and asymmetric encryption in the context of JWTs. Consider why JWTs are often signed with a secret (symmetric) rather than encrypted (asymmetric) for typical use cases.',
-      quiz: {
-        question: 'What is the primary difference between authentication and authorization?',
-        options: [
-          'Authentication verifies the user\'s identity, while authorization determines what the authenticated user is allowed to do.',
-          'Authentication encrypts data for secure transmission, while authorization decrypts it upon reception.',
-          'Authentication is handled by the client-side, while authorization is solely a server-side process.',
-          'Authentication is for public users, while authorization is exclusively for administrators.',
-        ],
-        correct: 0,
-        explanation: 'Authentication establishes *who* a user is (e.g., verifying credentials), whereas authorization determines *what* that identified user is permitted to do within the system based on their roles or permissions.',
-      },
     },
   },
   {
@@ -2642,17 +2252,6 @@ Reflecting on these topics, it becomes clear that backend development is not jus
 **Key Takeaway**: Backend development is the unseen foundation of modern web applications, encompassing server-side logic, database management, API design, and critical security measures, constantly evolving to meet demands for scalability and maintainability.`,
       keyTakeaway: 'Backend development is the critical, evolving foundation for web applications, demanding strong skills in API design, data management, and security to build scalable and maintainable systems.',
       actionItem: 'Consider a real-world application you use daily (e.g., a social media platform, an e-commerce site). Identify at least three distinct backend services or functionalities it likely relies on (e.g., user profiles, content feed, payment processing, notification system).',
-      quiz: {
-        question: 'Which of the following is NOT a primary concern or principle in backend development?',
-        options: [
-          'Designing intuitive user interfaces and optimizing client-side rendering performance.',
-          'Ensuring data security and implementing robust authentication/authorization.',
-          'Managing server-side application logic and interacting with databases.',
-          'Designing scalable APIs and handling concurrent requests efficiently.',
-        ],
-        correct: 0,
-        explanation: 'Designing intuitive user interfaces and optimizing client-side rendering are primary concerns of frontend development. Backend development focuses on server-side logic, data, APIs, and security.',
-      },
     },
   },
   {
@@ -2712,17 +2311,6 @@ How would you structure your backend? Would you start with a monolith and transi
 **Key Concept**: Backend architecture patterns (monolith, microservices, serverless) dictate how applications are structured and scaled, while API versioning strategies (URI, query, header, media type) are crucial for managing backward-incompatible changes and ensuring API evolution without breaking existing clients.`,
       keyTakeaway: 'Effective backend architecture (monolith, microservices, serverless) and API versioning strategies are essential for building scalable, maintainable, and evolving web applications that gracefully handle change.',
       actionItem: 'For the social media platform challenge, propose a specific backend architecture (e.g., microservices), suggest appropriate database types for at least two different data needs (e.g., relational for user data, NoSQL for posts), and pick an API versioning strategy with a brief justification.',
-      quiz: {
-        question: 'What is a significant advantage of using a Microservices Architecture over a Monolithic Architecture for a large, complex application?',
-        options: [
-          'It allows individual services to be developed, deployed, and scaled independently, offering greater flexibility and resilience.',
-          'It simplifies initial development and deployment as all components are tightly coupled in a single codebase.',
-          'It eliminates the need for any form of API versioning due to its modular nature.',
-          'It guarantees a single, centralized database for all application data, simplifying data management.',
-        ],
-        correct: 0,
-        explanation: 'Microservices architecture enables independent development, deployment, and scaling of individual services, which is a key advantage for large, complex applications, unlike monoliths where everything is tightly coupled.',
-      },
     },
   },
 ];
@@ -2764,17 +2352,6 @@ Understanding both paradigms is key to making informed decisions about your appl
 This level will equip you with the knowledge to navigate both SQL and NoSQL worlds, design efficient databases, and integrate them seamlessly into your web projects.`,
       keyTakeaway: 'The data layer connects your web application to its persistent storage, using either structured SQL or flexible NoSQL databases to manage data.',
       actionItem: 'Think about a web application you use daily. What kind of data do you think it stores, and what type of database (SQL or NoSQL) might be best suited for that data?',
-      quiz: {
-        question: 'What is the primary purpose of the data layer in a web application?',
-        options: [
-          'To handle user interface rendering and styling.',
-          'To manage persistent data storage, retrieval, and manipulation.',
-          'To process server-side business logic and algorithms.',
-          'To secure network communications between client and server.',
-        ],
-        correct: 1,
-        explanation: 'The data layer\'s core responsibility is to interact with the database, ensuring that data is stored, accessed, and managed effectively for the application\'s needs. UI rendering, business logic, and network security are handled by other layers of the application.',
-      },
     },
   },
   {
@@ -2847,17 +2424,6 @@ These fundamental commands form the backbone of any application interacting with
 **Key Takeaway**: SQL is the standard language for interacting with relational databases, allowing you to define schemas, insert, retrieve, update, and delete data using powerful, declarative commands.`,
       keyTakeaway: 'Dive into the fundamentals of SQL and the relational database model, learning how to structure, query, and manipulate data.',
       actionItem: 'Set up a local PostgreSQL or SQLite database and practice creating a simple table (e.g., `Products` with `id`, `name`, `price`), inserting a few records, and then querying and updating them using SQL.',
-      quiz: {
-        question: 'Which SQL command is used to retrieve data from one or more tables in a relational database?',
-        options: [
-          'INSERT INTO',
-          'UPDATE',
-          'SELECT',
-          'DELETE FROM',
-        ],
-        correct: 2,
-        explanation: 'The `SELECT` command is specifically designed for querying and retrieving data from tables. `INSERT INTO` adds new data, `UPDATE` modifies existing data, and `DELETE FROM` removes data.',
-      },
     },
   },
   {
@@ -2906,17 +2472,6 @@ This creates an index on the \`email\` column of the \`Users\` table, making que
 **Key Takeaway**: PostgreSQL offers robust data integrity through ACID properties and enables powerful data retrieval via SQL joins, with indexing being a critical tool for optimizing query performance.`,
       keyTakeaway: 'PostgreSQL offers robust data integrity through ACID properties and powerful data retrieval via SQL joins, with indexing being critical for optimizing query performance.',
       actionItem: 'Experiment with different types of SQL JOINs. Create two related tables (e.g., Authors and Books) and practice writing queries that use INNER, LEFT, and RIGHT JOINs to retrieve combined data.',
-      quiz: {
-        question: 'Which of the following ACID properties ensures that concurrent transactions appear to execute sequentially, preventing interference?',
-        options: [
-          'Atomicity',
-          'Consistency',
-          'Isolation',
-          'Durability',
-        ],
-        correct: 2,
-        explanation: 'Isolation ensures that multiple transactions running concurrently do not interfere with each other\'s execution. Atomicity guarantees all-or-nothing, Consistency maintains data rules, and Durability ensures committed changes are permanent.',
-      },
     },
   },
   {
@@ -2970,17 +2525,6 @@ However, NoSQL databases typically trade some of the strong consistency guarante
 **Key Takeaway**: MongoDB, a popular NoSQL document database, offers a flexible, schemaless data model and excellent horizontal scalability, making it ideal for rapidly evolving applications with large, semi-structured datasets, though it may trade some strong consistency for flexibility and availability.`,
       keyTakeaway: 'MongoDB offers a flexible, schemaless data model and excellent horizontal scalability, ideal for rapidly evolving applications with semi-structured datasets.',
       actionItem: 'Install MongoDB Community Server locally or set up a free tier account on MongoDB Atlas. Practice creating a database, inserting a few documents into a collection, and then querying them using the MongoDB Shell or a GUI tool like MongoDB Compass.',
-      quiz: {
-        question: 'What is a primary advantage of MongoDB\'s document-oriented model compared to a traditional relational database?',
-        options: [
-          'Strict enforcement of a predefined schema across all documents.',
-          'Guaranteed ACID compliance for all distributed transactions by default.',
-          'Flexible schema, allowing for varied document structures within the same collection.',
-          'Optimized for complex analytical queries requiring multi-table joins.',
-        ],
-        correct: 2,
-        explanation: 'MongoDB\'s document model provides a flexible schema, meaning documents within the same collection can have different structures. This flexibility is a key advantage for rapidly evolving applications, contrasting with the strict schema enforcement of relational databases. While MongoDB offers strong consistency for single-document operations, distributed transactions can be more complex, and it\'s not primarily optimized for complex joins.',
-      },
     },
   },
   {
@@ -3094,17 +2638,6 @@ This exercise demonstrates how ORMs abstract away raw SQL, allowing you to work 
 **Key Takeaway**: ORMs and query builders streamline database interactions in web applications by providing an abstraction layer over SQL, enhancing productivity, maintainability, and security.`,
       keyTakeaway: 'Understanding these concepts is essential for mastery.',
       actionItem: 'Choose a Node.js ORM (e.g., Prisma, Sequelize) or a query builder (e.g., Knex.js). Follow its documentation to connect to a local PostgreSQL or SQLite database, define a simple model (like `User` or `Product`), and perform basic CRUD operations (create, read, update, delete) programmatically.',
-      quiz: {
-        question: 'What is the primary benefit of using an Object-Relational Mapper (ORM) in a web application?',
-        options: [
-          'It completely eliminates the need for a database, storing data in memory instead.',
-          'It provides a direct, low-level interface for writing highly optimized, raw SQL queries.',
-          'It allows developers to interact with database tables using programming language objects, abstracting away raw SQL.',
-          'It primarily handles front-end UI rendering and client-side data validation.',
-        ],
-        correct: 2,
-        explanation: 'ORMs abstract away the complexities of raw SQL, enabling developers to interact with database entities using object-oriented paradigms within their chosen programming language. This enhances productivity and maintainability, but it does not eliminate the database or provide a low-level SQL interface.',
-      },
     },
   },
   {
@@ -3154,17 +2687,6 @@ Beyond proper design and indexing, **query optimization** is vital. Database man
 **Key Takeaway**: Effective database design, guided by normalization principles, combined with strategic indexing and careful query optimization, is essential for building high-performance and scalable web applications.`,
       keyTakeaway: 'Learn the principles of effective database design, including normalization, indexing strategies, and query optimization techniques for high performance.',
       actionItem: 'Analyze a simple database schema (e.g., a blog with `Users`, `Posts`, `Comments`). Identify potential areas for normalization or denormalization, and determine which columns would benefit most from indexing. Explain your reasoning for each choice.',
-      quiz: {
-        question: 'Which of the following is generally considered a good practice for improving database read performance, but comes with the trade-off of increased write overhead?',
-        options: [
-          'Full normalization to 3NF for all tables.',
-          'Avoiding the use of primary and foreign keys.',
-          'Strategically adding indexes to frequently queried columns.',
-          'Performing full table scans for every data retrieval operation.',
-        ],
-        correct: 2,
-        explanation: 'Strategically adding indexes significantly speeds up read operations by allowing the database to quickly locate data without scanning the entire table. However, every write operation (insert, update, delete) also requires updating the index, which adds overhead. Full normalization aims for data integrity and reduces redundancy, but might require more joins. Avoiding keys is poor design, and full table scans are detrimental to performance.',
-      },
     },
   },
   {
@@ -3202,17 +2724,6 @@ Effective migration strategies are vital for continuous deployment and ensuring 
 **Key Takeaway**: Robust web applications rely on strong data integrity, a scalable database architecture, and a systematic approach to schema changes through database migrations to ensure reliability and adaptability over time.`,
       keyTakeaway: 'Learn the principles of effective database design, including normalization, indexing strategies, and query optimization techniques for high performance.',
       actionItem: 'Consider a real-world scenario (e.g., building a social media app). Outline how you would ensure data integrity for user posts, how you would plan for scaling the database as users grow, and what types of schema changes you might anticipate and manage with migrations.',
-      quiz: {
-        question: 'What is the primary benefit of implementing database migrations in a web development project?',
-        options: [
-          'To replace the need for a database entirely by storing all data in application memory.',
-          'To automatically generate user interface components based on database schema.',
-          'To provide a structured, version-controlled way to manage and apply changes to the database schema.',
-          'To optimize individual SQL queries for maximum performance without affecting the schema.',
-        ],
-        correct: 2,
-        explanation: 'Database migrations are essential for managing schema evolution in a controlled and repeatable manner. They allow developers to track, apply, and revert changes to the database structure, which is crucial for collaborative development and continuous deployment. They do not replace the database, generate UI, or solely optimize queries.',
-      },
     },
   },
   {
@@ -3270,17 +2781,6 @@ This exercise is about making informed architectural decisions, understanding th
 **Key Takeaway**: Designing a robust data layer for a complex application involves strategically choosing database types, carefully modeling data, leveraging ORMs, and planning for scalability and schema evolution.`,
       keyTakeaway: 'Reflect on the crucial aspects of data management: ensuring integrity, planning for scalability, and managing database schema changes over time.',
       actionItem: 'Outline your architectural choices for the e-commerce platform scenario. Document your decisions for database types, conceptual schemas, interaction methods, and initial thoughts on scalability and migrations for each component (users, products, orders, reviews, analytics, recommendations).',
-      quiz: {
-        question: 'For an e-commerce platform, which component would most likely benefit from a NoSQL document database like MongoDB due to its flexible schema and potential for varied product attributes?',
-        options: [
-          'User accounts and authentication data.',
-          'Financial transaction records for orders.',
-          'The product catalog, where products have diverse and evolving specifications.',
-          'Shipping and delivery status updates requiring strong consistency.',
-        ],
-        correct: 2,
-        explanation: 'The product catalog often contains items with highly varied attributes (e.g., a phone vs. a t-shirt). A NoSQL document database like MongoDB excels here because its flexible schema allows products to have different fields without complex relational table structures or extensive nulls, making it highly adaptable to evolving product lines. User accounts, financial transactions, and shipping status typically require strong consistency and well-defined relationships, making relational databases a more traditional choice.',
-      },
     },
   },
 ];
@@ -3316,17 +2816,6 @@ Beyond TypeScript, code quality encompasses a broader set of practices: consiste
 By embracing TypeScript and a disciplined approach to code quality, you're not just writing better code; you're building a more resilient and sustainable development process.`,
       keyTakeaway: 'TypeScript brings static typing to JavaScript, fundamentally improving code quality by catching errors early, while broader code quality practices ensure maintainability and reliability.',
       actionItem: 'Install TypeScript globally using `npm install -g typescript` and create a simple `hello.ts` file, then compile it with `tsc hello.ts`.',
-      quiz: {
-        question: 'What is the primary benefit of using TypeScript in a web development project?',
-        options: [
-          'It adds static typing to JavaScript, catching errors before runtime.',
-          'It automatically optimizes JavaScript code for faster execution in browsers.',
-          'It completely replaces JavaScript, making code run directly in the browser without compilation.',
-          'It provides a new syntax for styling web components more efficiently.',
-        ],
-        correct: 0,
-        explanation: 'TypeScript\'s main advantage is its static type system, which allows developers to define types for variables, function parameters, and return values. The TypeScript compiler then uses these types to check for errors at development time, significantly reducing the likelihood of runtime bugs and improving code reliability.',
-      },
     },
   },
   {
@@ -3374,17 +2863,6 @@ Interfaces are central to TypeScript's **structural type system**. This means th
 Mastering these fundamentals is the first step towards writing robust, self-documenting, and error-resistant TypeScript code.`,
       keyTakeaway: 'TypeScript\'s static types and type inference enhance code safety, while interfaces provide a powerful mechanism to define and enforce consistent object structures.',
       actionItem: 'Create an interface for a blog post (title, content, author, tags, optional publicationDate) and then create an object that correctly implements this interface.',
-      quiz: {
-        question: 'What is the primary purpose of a TypeScript `interface`?',
-        options: [
-          'To define a blueprint for a class that must be implemented.',
-          'To declare a contract for the shape of an object, specifying its properties and their types.',
-          'To create a new instance of a complex data structure at runtime.',
-          'To allow a variable to hold values of any type without strict checking.',
-        ],
-        correct: 1,
-        explanation: 'An interface in TypeScript serves as a powerful tool to define the expected structure of an object. It acts as a contract, ensuring that any object adhering to this interface will have the specified properties with their corresponding types, thereby improving code readability, maintainability, and compile-time error checking.',
-      },
     },
   },
   {
@@ -3446,17 +2924,6 @@ Beyond single types, TypeScript offers powerful ways to combine existing types:
 By mastering generics and type combinations, you gain the ability to write highly flexible, robust, and expressive TypeScript code that adapts to various data structures and requirements while maintaining strict type safety.`,
       keyTakeaway: 'Generics enable writing reusable components that work with any type while preserving type safety, while union and intersection types provide powerful ways to combine and define flexible type relationships.',
       actionItem: 'Create a generic `Container` interface or class that holds a value of any type `T`, and then define a function that accepts an argument of type `string | number` and uses type narrowing to perform different operations based on its type.',
-      quiz: {
-        question: 'What is the primary benefit of using generics in TypeScript?',
-        options: [
-          'To allow a function or class to work with multiple data types while maintaining type safety.',
-          'To explicitly define the exact type a variable must hold, preventing any type inference.',
-          'To combine multiple interfaces into a single, comprehensive type definition.',
-          'To ensure that all properties of an object are optional, making it more flexible.',
-        ],
-        correct: 0,
-        explanation: 'Generics provide a way to create reusable components that can operate on a variety of types, rather than a single one. By parameterizing types, generics allow you to write code that is both flexible and type-safe, preventing the need for `any` and ensuring that operations are valid for the specific types used at compile time.',
-      },
     },
   },
   {
@@ -3503,17 +2970,6 @@ Let's break down some of the key strict mode flags enabled by \`"strict": true\`
 Enabling strict mode in your \`tsconfig.json\` is a crucial step towards building highly reliable and maintainable TypeScript applications. While it might introduce more initial compiler errors, resolving them upfront saves significant debugging time later.`,
       keyTakeaway: 'TypeScript\'s strict mode, configured via `tsconfig.json`, enables a suite of rigorous type checks that significantly enhance code reliability and prevent common errors like null references.',
       actionItem: 'Create a new TypeScript project, initialize `tsconfig.json` with `tsc --init`, and then explicitly set `"strict": true` in `compilerOptions`. Experiment by writing code that would fail strict null checks (e.g., trying to access a property on a potentially `null` object).',
-      quiz: {
-        question: 'Which `tsconfig.json` compiler option is considered a "meta-flag" that enables a suite of stricter type-checking options?',
-        options: [
-          '\'target\'',
-          '\'module\'',
-          '\'strict\'',
-          '\'outDir\'',
-        ],
-        correct: 2,
-        explanation: 'The `strict` compiler option in `tsconfig.json` is a meta-flag that enables several important strict type-checking options, such as `noImplicitAny`, `strictNullChecks`, and `strictFunctionTypes`. Activating `strict: true` is highly recommended for all new TypeScript projects to maximize type safety and catch errors early in the development cycle.',
-      },
     },
   },
   {
@@ -3599,17 +3055,6 @@ Writing code that "works" is a good start, but writing code that is *provably co
 By integrating Jest with TypeScript, you combine the benefits of static typing with the assurance of automated testing, leading to a much higher standard of software quality.`,
       keyTakeaway: 'Unit testing with Jest for TypeScript code ensures that individual components function correctly, preventing bugs and providing confidence in your application\'s reliability.',
       actionItem: 'Set up Jest with `ts-jest` in a new project. Write a TypeScript function that calculates the factorial of a number, and then write at least three unit tests for it using Jest, covering positive numbers, zero, and potentially invalid input.',
-      quiz: {
-        question: 'What is the primary benefit of writing unit tests for your TypeScript code?',
-        options: [
-          'To automatically generate documentation from your code comments.',
-          'To verify that individual functions or components behave as expected and prevent regressions.',
-          'To improve the aesthetic formatting of your code automatically.',
-          'To deploy your application to a production server without manual intervention.',
-        ],
-        correct: 1,
-        explanation: 'Unit tests are designed to isolate and test small, individual units of code, such as functions or methods. Their primary benefit is to ensure that these units perform their intended logic correctly, catch bugs early in the development cycle, and provide a safety net that prevents existing functionality from breaking when new changes are introduced (regressions).',
-      },
     },
   },
   {
@@ -3670,17 +3115,6 @@ Studies, such as those by Microsoft Research on the effectiveness of code review
 By embracing these tools and practices, your team can produce not just functional code, but truly high-quality, maintainable, and collaborative software.`,
       keyTakeaway: 'ESLint and Prettier automate code quality and formatting, while code reviews provide essential human oversight and knowledge sharing, together creating a robust system for high-quality software development.',
       actionItem: 'In an existing or new TypeScript project, install and configure ESLint with `@typescript-eslint/parser` and `eslint-plugin`, and then integrate Prettier. Run both tools and observe how they suggest or apply changes to your code.',
-      quiz: {
-        question: 'What is the primary difference in purpose between ESLint and Prettier?',
-        options: [
-          'ESLint focuses on type checking, while Prettier handles runtime error logging.',
-          'ESLint identifies potential code errors and stylistic issues, while Prettier enforces consistent code formatting automatically.',
-          'ESLint compiles TypeScript to JavaScript, while Prettier minifies the output for production.',
-          'ESLint is for unit testing, while Prettier is for end-to-end testing.',
-        ],
-        correct: 1,
-        explanation: 'ESLint is a linter that analyzes code for programmatic errors, potential bugs, and stylistic issues according to defined rules. Prettier, on the other hand, is an opinionated code formatter that automatically rewrites code to a consistent style, primarily focusing on whitespace, line wrapping, and other aesthetic aspects, thereby eliminating style debates within a team.',
-      },
     },
   },
   {
@@ -3709,17 +3143,6 @@ The initial overhead of setting up these tools and adhering to these practices m
 **Key Takeaway**: Adopting a comprehensive approach to code quality with TypeScript, testing, linting, and code reviews creates a virtuous cycle that enhances developer productivity, fosters maintainable code, and leads to more robust software.`,
       keyTakeaway: 'A holistic approach to code quality, integrating TypeScript, testing, linting, and code reviews, significantly boosts developer productivity and ensures the long-term maintainability and reliability of software.',
       actionItem: 'Reflect on a recent bug you encountered or a piece of code you found hard to understand. Consider how TypeScript, unit tests, linting, or a code review might have prevented the bug or improved the code\'s clarity.',
-      quiz: {
-        question: 'How do comprehensive code quality practices, including TypeScript, testing, and linting, impact developer productivity in the long run?',
-        options: [
-          'They initially slow down development due to strict rules and do not offer significant long-term benefits.',
-          'They lead to increased debugging time as developers navigate complex type errors and test failures.',
-          'They significantly increase productivity by reducing bugs, enabling safer refactoring, and improving code readability and maintainability.',
-          'They primarily benefit only very large teams and are unnecessary for small projects.',
-        ],
-        correct: 2,
-        explanation: 'While there might be an initial setup cost, comprehensive code quality practices like using TypeScript, writing tests, and applying linting tools drastically improve long-term developer productivity. They reduce the time spent on debugging, make refactoring safer, ensure consistent code styles, and improve overall code readability, allowing developers to focus more on building new features and less on fixing preventable issues.',
-      },
     },
   },
   {
@@ -3791,17 +3214,6 @@ console.log('Invalid user check:', validateData(invalidUser, userSchema));  // E
 This challenge will push you to apply your knowledge in a practical scenario, demonstrating your ability to build high-quality, maintainable, and robust TypeScript code. Good luck!`,
       keyTakeaway: 'Successfully building a type-safe, generic data validator with comprehensive tests and linting demonstrates mastery of TypeScript\'s advanced features and essential code quality practices.',
       actionItem: 'Implement the `validateData` function and `ValidationSchema` interface as described, ensuring strict TypeScript compliance, writing unit tests with Jest, and verifying against ESLint and Prettier rules.',
-      quiz: {
-        question: 'When implementing the `validateData` challenge, which TypeScript feature is most crucial for ensuring the `ValidationSchema` correctly aligns with the `data` object\'s type?',
-        options: [
-          'Union types (`|`) to allow flexible data input.',
-          'Type assertions (`as any`) to bypass strict type checking temporarily.',
-          'Generics (`<T>`) to link the schema definition to the specific type of data being validated.',
-          'The `never` type to indicate unreachable code paths.',
-        ],
-        correct: 2,
-        explanation: 'Generics (`<T>`) are essential for this challenge. By defining `ValidationSchema<T>` and `validateData<T>`, you create a type variable `T` that links the `schema` to the `data` object. This ensures that the validation functions within the schema are correctly typed for the properties of `T`, providing strong type safety and preventing mismatches between the schema and the data being validated.',
-      },
     },
   },
 ];
@@ -3846,17 +3258,6 @@ This level will introduce you to the core components of a modern DevOps pipeline
 Embracing DevOps principles empowers developers to deliver value more effectively, ensuring that the fantastic applications you build can reach and serve your users without unnecessary friction.`,
       keyTakeaway: 'DevOps is a critical methodology that integrates development and operations to streamline the software delivery lifecycle, improving speed, reliability, and collaboration.',
       actionItem: 'Research a company that is known for its strong adoption of DevOps practices (e.g., Netflix, Amazon) and identify one specific benefit they attribute to it.',
-      quiz: {
-        question: 'What is the primary goal of adopting DevOps principles in software development?',
-        options: [
-          'To shorten the software delivery lifecycle and provide continuous delivery with high quality.',
-          'To strictly separate development and operations teams to specialize roles.',
-          'To eliminate the need for manual testing by automating all code reviews.',
-          'To focus solely on writing code faster, without concern for deployment.',
-        ],
-        correct: 0,
-        explanation: 'The primary goal of DevOps is to break down silos between development and operations, fostering collaboration and automation to accelerate the delivery of high-quality software. It emphasizes continuous integration, delivery, and feedback.',
-      },
     },
   },
   {
@@ -3913,17 +3314,6 @@ When integrating changes from one branch into another, you typically have two op
 Choosing the right workflow depends on your team's size, project complexity, and release cadence. Understanding these options allows you to make informed decisions that streamline your development process.`,
       keyTakeaway: 'Different Git workflows like Feature Branching, Gitflow, and Trunk-Based Development offer structured approaches to version control, each suited for specific team sizes and project requirements.',
       actionItem: 'Discuss with a peer or colleague which Git workflow they use in their current project and why they chose it over others.',
-      quiz: {
-        question: 'Which Git workflow emphasizes merging small, frequent commits directly into a single shared main branch, often daily?',
-        options: [
-          'Trunk-Based Development',
-          'Gitflow Workflow',
-          'Feature Branching Workflow',
-          'Forking Workflow',
-        ],
-        correct: 0,
-        explanation: 'Trunk-Based Development (TBD) is characterized by developers committing small, frequent changes directly to the main trunk branch. This approach promotes continuous integration and reduces the likelihood of complex merge conflicts, making it ideal for rapid delivery.',
-      },
     },
   },
   {
@@ -3986,17 +3376,6 @@ A typical CI/CD pipeline involves several stages:
 By implementing CI/CD, development teams can deliver software more frequently, reliably, and with higher quality, making it a cornerstone of modern web development.`,
       keyTakeaway: 'CI/CD pipelines automate the software delivery process through continuous integration, testing, and either continuous delivery (manual deployment) or continuous deployment (automatic deployment), significantly speeding up releases and improving reliability.',
       actionItem: 'Think about a web project you\'ve worked on. Identify at least two steps in its current deployment process that could be automated by a CI/CD pipeline.',
-      quiz: {
-        question: 'What is the primary purpose of Continuous Integration (CI) in a CI/CD pipeline?',
-        options: [
-          'To frequently merge code changes into a central repository and verify them with automated builds and tests.',
-          'To automatically deploy every code change directly to the production environment.',
-          'To manually review all code changes before they are merged into the main branch.',
-          'To manage server infrastructure and operating systems in the production environment.',
-        ],
-        correct: 0,
-        explanation: 'Continuous Integration (CI) focuses on regularly integrating code changes from multiple developers into a shared repository. Each integration is automatically built and tested to detect and fix integration issues early, preventing larger problems down the line.',
-      },
     },
   },
   {
@@ -4053,17 +3432,6 @@ Docker was first released in 2013 by Solomon Hykes and has since revolutionized 
 By using Docker, web developers can eliminate environmental discrepancies, streamline their development workflows, and prepare their applications for efficient deployment and scaling in the cloud.`,
       keyTakeaway: 'Docker uses containerization to package applications and their dependencies into lightweight, isolated containers, ensuring consistent environments from development to production and simplifying deployment.',
       actionItem: 'Install Docker Desktop on your machine and try running a simple "hello-world" Docker image to experience containerization firsthand.',
-      quiz: {
-        question: 'What problem does Docker primarily solve for developers and operations teams?',
-        options: [
-          'Ensuring consistent application environments across development, testing, and production.',
-          'Automating the writing of application code and database queries.',
-          'Providing a new programming language for web development.',
-          'Managing complex project timelines and team assignments.',
-        ],
-        correct: 0,
-        explanation: 'Docker\'s main benefit is providing environment consistency. By packaging an application and all its dependencies into a container, it ensures that the application behaves identically regardless of where it\'s run, eliminating "it works on my machine" issues.',
-      },
     },
   },
   {
@@ -4118,17 +3486,6 @@ Let's imagine you have a simple Node.js web application. Here's a conceptual flo
 PaaS allows web developers to focus on writing great code, leaving the complexities of server management and deployment infrastructure to the cloud provider. This abstraction significantly lowers the barrier to entry for cloud-native development.`,
       keyTakeaway: 'PaaS platforms streamline cloud deployment by abstracting infrastructure management, allowing developers to easily deploy web applications directly from their Git repositories with automated builds and scaling.',
       actionItem: 'Choose a simple static website or a small Node.js/Python API you\'ve built. Sign up for a free tier PaaS (like Vercel, Netlify, or Heroku) and attempt to deploy your project following their documentation.',
-      quiz: {
-        question: 'What is a key characteristic of a Platform as a Service (PaaS) offering?',
-        options: [
-          'It provides a complete development and deployment environment, abstracting the underlying infrastructure.',
-          'It only offers raw computing power (virtual machines) that users must fully configure.',
-          'It exclusively manages database services without any application hosting.',
-          'It requires users to manually install and maintain all operating systems and servers.',
-        ],
-        correct: 0,
-        explanation: 'PaaS provides a fully managed environment, including the operating system, runtime, and middleware, allowing developers to focus solely on their application code. The cloud provider handles all the underlying infrastructure management, simplifying deployment and scaling.',
-      },
     },
   },
   {
@@ -4195,17 +3552,6 @@ Managing different **environments** (development, staging/testing, production) i
 By meticulously implementing these practices, web developers and operations teams can maintain robust, high-performing, and secure applications, ensuring a positive user experience and minimizing costly downtime.`,
       keyTakeaway: 'Effective monitoring, comprehensive logging, and careful environment management are essential DevOps practices for ensuring the performance, stability, and security of deployed web applications.',
       actionItem: 'For a past project, list at least three key metrics you would want to monitor (e.g., request latency, error rate) and two types of events you would log (e.g., user login, database transaction error).',
-      quiz: {
-        question: 'Why is environment management, particularly the use of environment variables, crucial in web development?',
-        options: [
-          'To securely manage configuration settings like API keys and database credentials, and tailor settings for different deployment stages.',
-          'To automatically generate new code for different features without developer intervention.',
-          'To monitor user behavior on the website for marketing purposes.',
-          'To ensure all developers use the exact same operating system on their local machines.',
-        ],
-        correct: 0,
-        explanation: 'Environment management, often leveraging environment variables, is vital for separating sensitive configuration data (like API keys) from the codebase and for adapting application settings to specific environments (development, staging, production) without altering the code itself. This enhances security and flexibility.',
-      },
     },
   },
   {
@@ -4255,17 +3601,6 @@ By understanding the principles and practices of DevOps, you are not just learni
 Reflecting on DevOps reveals that its true power lies in its ability to unite teams and processes, moving beyond technical implementations to create a more efficient, reliable, and innovative software development culture.`,
       keyTakeaway: 'DevOps is a cultural movement emphasizing collaboration, automation, and shared responsibility between development and operations, leading to faster, more reliable software delivery and a more holistic approach to web engineering.',
       actionItem: 'Consider a time you experienced friction between development and operations (or different teams) on a project. How might a DevOps approach have mitigated that friction?',
-      quiz: {
-        question: 'How does DevOps primarily impact team collaboration within a software development organization?',
-        options: [
-          'It fosters shared responsibility and communication between development and operations teams, breaking down traditional silos.',
-          'It encourages teams to work in complete isolation to maximize individual productivity.',
-          'It mandates strict hierarchical structures, with operations dictating development priorities.',
-          'It eliminates the need for any communication by fully automating all processes.',
-        ],
-        correct: 0,
-        explanation: 'DevOps fundamentally aims to improve collaboration by breaking down the traditional barriers between development and operations. It promotes shared goals, open communication, and collective ownership of the software delivery process, leading to a more unified and efficient team.',
-      },
     },
   },
   {
@@ -4363,17 +3698,6 @@ This challenge encourages you to synthesize your understanding of the entire Dev
 By designing such a pipeline, you demonstrate an understanding of how modern web applications are built, shipped, and operated, connecting the dots between individual DevOps components.`,
       keyTakeaway: 'Designing a CI/CD pipeline for a containerized application requires integrating Git workflows, Docker images, automated build/test steps, strategic cloud deployment, and robust monitoring for a seamless and reliable software delivery process.',
       actionItem: 'On paper or in a document, fully outline your conceptual CI/CD pipeline for the e-commerce API and frontend, detailing the specific tools and steps for each stage from code commit to production deployment.',
-      quiz: {
-        question: 'Which sequence best represents a typical CI/CD pipeline for a containerized application using a Trunk-Based Development workflow?',
-        options: [
-          'Code Push -> CI Build & Test -> Docker Image Build & Push -> Staging Deployment -> Automated E2E Tests -> Production Deployment.',
-          'Code Push -> Manual Code Review -> Staging Deployment -> Docker Image Build -> Production Deployment.',
-          'Docker Image Build -> CI Tests -> Code Push -> Manual Production Deployment.',
-          'Frontend Deployment -> Backend Deployment -> Docker Image Build -> CI Tests.',
-        ],
-        correct: 0,
-        explanation: 'A standard CI/CD pipeline starts with a code push, triggering automated builds and tests (CI). If successful, Docker images are built and pushed to a registry. These images are then deployed to staging for further automated testing, and finally to production, either manually or automatically (CD).',
-      },
     },
   },
 ];
@@ -4407,17 +3731,6 @@ In this level, we'll dive into several critical advanced patterns that address t
 Real-time communication, a cornerstone of modern interactive experiences, will be covered through **WebSockets**. Finally, we'll address essential considerations often overlooked but critical for successful applications: **accessibility**, **internationalization**, and advanced **performance profiling** techniques to ensure your applications are inclusive, globally ready, and lightning-fast. Mastering these patterns will equip you to build the next generation of sophisticated web experiences.`,
       keyTakeaway: 'Advanced frontend patterns are essential for managing complexity, ensuring scalability, and delivering high-performance, inclusive, and real-time user experiences in modern web applications.',
       actionItem: 'Reflect on a complex web application you use daily (e.g., a social media platform, an online editor). Consider what advanced frontend patterns might be at play to make it work so smoothly.',
-      quiz: {
-        question: 'Which of the following is NOT a primary reason for adopting advanced frontend patterns?',
-        options: [
-          'To manage increasing application complexity and scale.',
-          'To enable real-time communication and offline capabilities.',
-          'To completely eliminate the need for backend development.',
-          'To improve performance, accessibility, and internationalization.',
-        ],
-        correct: 2,
-        explanation: 'Advanced frontend patterns aim to improve the frontend\'s capabilities and efficiency, but they do not eliminate the need for backend development. Backends are still crucial for data storage, business logic, and security.',
-      },
     },
   },
   {
@@ -4448,17 +3761,6 @@ When an action is dispatched, it travels to the reducer, which takes the current
 While Redux provides powerful tools, its boilerplate can sometimes feel excessive for smaller applications. This led to the rise of alternatives. React's built-in **Context API** offers a simpler way to share state across components without prop drilling, suitable for less complex global state. Libraries like **Zustand** and **Jotai** provide more minimalistic and developer-friendly APIs while still offering robust state management capabilities, often leveraging React Hooks for a more integrated feel. These newer libraries often aim to reduce boilerplate and improve developer experience while maintaining the core benefits of centralized, predictable state. Choosing the right library depends on project scale, team familiarity, and specific requirements.`,
       keyTakeaway: 'State management libraries like Redux provide a predictable, centralized way to manage application-wide state, solving the problem of prop drilling and making complex applications easier to maintain and debug.',
       actionItem: 'For a small React application (or similar framework), try refactoring some shared state from prop drilling to use the Context API or a lightweight library like Zustand. Observe the difference in code clarity.',
-      quiz: {
-        question: 'What is the primary benefit of using a state management library like Redux in a large frontend application?',
-        options: [
-          'It automatically generates UI components based on the state.',
-          'It eliminates the need for any local component state.',
-          'It provides a predictable and centralized way to manage application-wide state.',
-          'It only allows state changes through direct manipulation of the store object.',
-        ],
-        correct: 2,
-        explanation: 'State management libraries like Redux establish a single source of truth and a predictable data flow, making it easier to manage complex application state, debug, and ensure consistency across components. They don\'t eliminate local component state entirely, nor do they allow direct, unpredictable manipulation of the store.',
-      },
     },
   },
   {
@@ -4492,17 +3794,6 @@ However, micro-frontends also introduce **challenges**:
 Techniques for implementing micro-frontends include using Web Components, iframes (though less common for this purpose now), or more advanced solutions like Webpack's **Module Federation**, introduced in Webpack 5. Module Federation allows different builds (applications) to share code and modules at runtime, making it highly suitable for micro-frontend architectures by enabling applications to dynamically load code from other applications. This pattern gained significant traction around 2019-2020 as large enterprises sought to scale their frontend development efforts.`,
       keyTakeaway: 'Micro-frontends decompose large frontend applications into smaller, independently deployable units, offering benefits like technology diversity and team autonomy but requiring careful management of complexity and communication.',
       actionItem: 'Imagine you\'re building a large social media platform. Sketch out how you might divide it into logical micro-frontends (e.g., user profile, news feed, messaging, notifications).',
-      quiz: {
-        question: 'Which of the following is a key advantage of adopting a micro-frontend architecture?',
-        options: [
-          'It eliminates the need for any JavaScript in the frontend.',
-          'It forces all teams to use the same frontend framework.',
-          'It allows for independent deployment and technology diversity across different parts of the application.',
-          'It guarantees faster initial page load times without any additional optimization.',
-        ],
-        correct: 2,
-        explanation: 'Micro-frontends enable teams to develop and deploy parts of a large application independently, even allowing them to choose different technologies. While it can improve scalability, it doesn\'t automatically guarantee faster load times without careful optimization.',
-      },
     },
   },
   {
@@ -4539,17 +3830,6 @@ When you create a Web Worker, you pass it a script file. This script runs in a s
 It's important to remember that Web Workers do **not** have direct access to the DOM. They operate in a separate environment, preventing them from directly manipulating the page's UI. This isolation is what allows them to run without blocking the main thread. They were standardized as part of HTML5 around 2009-2010, significantly enhancing the capabilities of client-side web applications.`,
       keyTakeaway: 'Web Workers enable background script execution in separate threads, preventing the main thread from blocking during heavy computations and ensuring a responsive user interface.',
       actionItem: 'Imagine you\'re building a photo editing web application. Identify a specific feature (e.g., applying a complex filter, generating a thumbnail for a large image) that would be an ideal candidate for a Web Worker.',
-      quiz: {
-        question: 'What is the primary benefit of using a Web Worker?',
-        options: [
-          'It provides direct access to the DOM from a background thread.',
-          'It allows JavaScript to run on multiple CPU cores simultaneously without any communication overhead.',
-          'It prevents computationally intensive tasks from blocking the main thread, keeping the UI responsive.',
-          'It automatically optimizes all network requests for faster loading.',
-        ],
-        correct: 2,
-        explanation: 'Web Workers allow heavy computations to run in a separate background thread, ensuring that the main thread remains free to handle UI updates and user interactions, thus preventing the application from freezing. They do not have direct DOM access and communication has overhead.',
-      },
     },
   },
   {
@@ -4586,17 +3866,6 @@ A PWA typically consists of:
 The concept of PWAs was popularized by Google in 2015, building on years of work in web standards for offline capabilities and app-like features. They represent a significant step towards blurring the lines between web and native applications, offering users the best of both worlds: discoverability of the web with the rich features of native apps.`,
       keyTakeaway: 'Service Workers enable powerful offline capabilities and network control, forming the backbone of Progressive Web Apps (PWAs) which offer reliable, fast, and engaging app-like experiences on the web.',
       actionItem: 'Create a simple HTML page with some text and an image. Implement a basic Service Worker that caches these assets during installation, allowing the page to load offline. Test it by going offline in your browser\'s developer tools.',
-      quiz: {
-        question: 'Which component is essential for a Progressive Web App (PWA) to provide offline functionality?',
-        options: [
-          'A dedicated Web Worker for complex calculations.',
-          'A Service Worker to intercept network requests and cache resources.',
-          'The Web App Manifest for defining app metadata.',
-          'A WebSocket connection for real-time updates.',
-        ],
-        correct: 1,
-        explanation: 'The Service Worker is the core component that enables offline functionality in a PWA by acting as a programmable network proxy, caching assets, and serving them even when the network is unavailable. The Web App Manifest is for installation metadata, and Web Workers/WebSockets serve other purposes.',
-      },
     },
   },
   {
@@ -4633,17 +3902,6 @@ The process begins with an HTTP handshake, typically on port 80 or 443. The clie
 While WebSockets are powerful, they require a server-side component capable of handling WebSocket connections (e.g., Node.js with \`ws\` or \`Socket.IO\`, Python with \`websockets\`, Go with \`gorilla/websocket\`). For simpler, one-way real-time updates from the server to the client, **Server-Sent Events (SSE)** can be a lighter-weight alternative, but they don't offer the bi-directional communication of WebSockets. WebSockets became a W3C standard in 2011, marking a significant milestone for real-time web applications.`,
       keyTakeaway: 'WebSockets provide a persistent, full-duplex communication channel, overcoming HTTP\'s limitations for real-time applications by enabling low-latency, bi-directional data exchange between client and server.',
       actionItem: 'Open your browser\'s developer tools and navigate to the "Network" tab. Visit a website with real-time features (e.g., a chat app or a stock trading platform) and try to identify any WebSocket connections. Observe the messages being sent and received.',
-      quiz: {
-        question: 'What is a key characteristic of a WebSocket connection that differentiates it from traditional HTTP?',
-        options: [
-          'It is a stateless, request-response protocol.',
-          'It is a one-time connection that closes after each message.',
-          'It provides a persistent, full-duplex communication channel.',
-          'It always encrypts data using TLS 1.3 by default, regardless of the server configuration.',
-        ],
-        correct: 2,
-        explanation: 'Unlike HTTP\'s stateless request-response model, WebSockets establish a persistent, full-duplex (bi-directional) connection. This allows both the client and server to send and receive messages at any time without repeatedly opening and closing connections, leading to lower latency and more efficient real-time communication.',
-      },
     },
   },
   {
@@ -4694,17 +3952,6 @@ Tools like **Google Lighthouse**, browser developer tools (Performance tab, Netw
 By continuously profiling and optimizing, developers can ensure their applications load quickly, respond smoothly, and provide an excellent user experience, which directly impacts user retention and business success.`,
       keyTakeaway: 'Accessibility, internationalization, and performance profiling are fundamental for building inclusive, globally-ready, and high-quality web applications that serve all users effectively.',
       actionItem: 'Use Google Lighthouse (built into Chrome DevTools) to audit one of your existing web projects or a favorite website. Analyze the Accessibility and Performance scores and identify 2-3 specific recommendations for improvement.',
-      quiz: {
-        question: 'Which of the following is NOT a core aspect of web accessibility (A11y)?',
-        options: [
-          'Ensuring proper color contrast for text and backgrounds.',
-          'Using semantic HTML elements and ARIA attributes.',
-          'Making all interactive elements operable via keyboard.',
-          'Automatically translating all content into the user\'s preferred language.',
-        ],
-        correct: 3,
-        explanation: 'Automatically translating content into a user\'s preferred language falls under internationalization (i18n), not accessibility (A11y). Accessibility focuses on ensuring that people with disabilities can perceive, understand, navigate, and interact with the web.',
-      },
     },
   },
   {
@@ -4735,17 +3982,6 @@ Think about how you would incorporate the following advanced patterns and consid
 This challenge encourages you to think holistically about frontend architecture, integrating various advanced concepts to create a robust and user-friendly application. There isn't one single "correct" answer, but rather a set of well-reasoned design choices based on the patterns you've learned.`,
       keyTakeaway: 'Designing a complex application like a real-time collaborative PWA requires synthesizing knowledge of state management, real-time communication, offline capabilities, performance, and accessibility to create a robust and inclusive user experience.',
       actionItem: 'Outline a high-level architectural design for the collaborative document editor. Focus on how each advanced pattern (state management, WebSockets, Service Workers, Web Workers, A11y, Performance) would specifically contribute to its functionality and user experience.',
-      quiz: {
-        question: 'In a real-time collaborative document editor PWA, which two technologies are MOST critical for enabling simultaneous multi-user editing and offline functionality, respectively?',
-        options: [
-          'Micro-frontends for editing and traditional HTTP for offline.',
-          'Web Workers for editing and Web App Manifest for offline.',
-          'WebSockets for real-time editing and Service Workers for offline capabilities.',
-          'Redux for editing and Server-Sent Events for offline synchronization.',
-        ],
-        correct: 2,
-        explanation: 'WebSockets are ideal for real-time, bi-directional communication needed for simultaneous multi-user editing, allowing instant synchronization of changes. Service Workers are crucial for providing offline capabilities by caching resources and intercepting network requests, enabling the PWA to function without an internet connection.',
-      },
     },
   },
 ];
@@ -4777,17 +4013,6 @@ Full-stack mastery isn't just about knowing both front-end and back-end technolo
 This level will introduce you to critical topics such as **scalability patterns** (horizontal vs. vertical scaling, load balancing), **caching strategies** to boost performance, the role of **API Gateways** in managing complex microservices, and modern approaches like **serverless architecture** and the **JAMstack**. We'll also touch upon the principles behind building successful **SaaS (Software as a Service) products** and what it takes to achieve **web development career mastery** in an ever-evolving landscape. Get ready to think like an architect!`,
       keyTakeaway: 'Full-stack mastery involves understanding system design, scalability, and modern architectural patterns to build robust, high-performance web applications.',
       actionItem: 'Reflect on a web application you use daily. What challenges might its developers face in terms of scalability or performance? Jot down a few ideas.',
-      quiz: {
-        question: 'What is a core focus of Full-Stack Mastery beyond basic CRUD operations?',
-        options: [
-          'Mastering advanced UI/UX design principles',
-          'Building resilient, scalable, and high-performance systems',
-          'Only learning new JavaScript frameworks',
-          'Optimizing database queries for small datasets',
-        ],
-        correct: 1,
-        explanation: 'Full-Stack Mastery emphasizes architecting entire systems to be resilient, scalable, and performant, moving beyond simple CRUD functionality to handle complex, high-traffic scenarios.',
-      },
     },
   },
   {
@@ -4815,17 +4040,6 @@ As your web application grows, it will inevitably face increased traffic and dat
 Implementing these patterns requires careful planning and often involves architectural changes, but they are essential for building robust applications that can withstand the pressures of success.`,
       keyTakeaway: 'Scalability is achieved through vertical (scaling up) and horizontal (scaling out) methods, with horizontal scaling often involving load balancers, stateless services, and database sharding for distributed systems.',
       actionItem: 'Consider a social media platform. How might it use load balancing to handle millions of concurrent users? Where might database sharding be applied for user data or posts?',
-      quiz: {
-        question: 'What is the primary benefit of horizontal scaling over vertical scaling?',
-        options: [
-          'It is always cheaper to implement initially.',
-          'It allows for theoretically limitless scalability and greater fault tolerance.',
-          'It simplifies database management significantly.',
-          'It eliminates the need for any form of load balancing.',
-        ],
-        correct: 1,
-        explanation: 'Horizontal scaling (scaling out by adding more servers) offers greater fault tolerance (if one server fails, others can take over) and theoretically limitless scalability, as you can continuously add more machines.',
-      },
     },
   },
   {
@@ -4861,17 +4075,6 @@ There are several layers where caching can be implemented:
 **Key Concept**: The goal of caching is to maximize the **cache hit ratio** (the percentage of requests served from the cache) while minimizing **cache invalidation issues** (serving stale data). Balancing these two aspects is critical for optimal performance.`,
       keyTakeaway: 'Effective caching across browser, CDN, application, and database layers, combined with smart invalidation strategies, is crucial for optimizing web application performance and reducing server load.',
       actionItem: 'Research a popular web application (e.g., Twitter, Amazon). Identify at least three different caching layers they likely employ and explain why each is important for their specific use case.',
-      quiz: {
-        question: 'Which caching strategy directly addresses the issue of stale data by removing items based on a set timeframe?',
-        options: [
-          'Least Recently Used (LRU)',
-          'Write-Through Caching',
-          'Time-To-Live (TTL)',
-          'Event-Driven Invalidation',
-        ],
-        correct: 2,
-        explanation: 'Time-To-Live (TTL) is a caching strategy where data is stored in the cache for a predetermined duration. Once this time expires, the cached item is considered stale and is automatically invalidated or removed, ensuring data freshness to a certain extent.',
-      },
     },
   },
   {
@@ -4900,17 +4103,6 @@ An **API Gateway** acts as a single entry point for all client requests. Instead
 Popular API Gateway solutions include Nginx (with extensions), Kong, Apigee, and cloud-native services like AWS API Gateway or Azure API Management. Choosing the right gateway depends on your specific needs, existing infrastructure, and desired feature set. Implementing an API Gateway is a crucial step in building robust and manageable microservice-based applications.`,
       keyTakeaway: 'An API Gateway serves as a single entry point for clients in a microservices architecture, centralizing concerns like routing, authentication, rate limiting, and response transformation.',
       actionItem: 'Imagine you\'re building a ride-sharing app with microservices for users, drivers, and payments. Sketch out how an API Gateway would route requests like `/api/v1/users/profile`, `/api/v1/drivers/status`, and `/api/v1/payments/charge`.',
-      quiz: {
-        question: 'What is a primary benefit of using an API Gateway in a microservices architecture?',
-        options: [
-          'It eliminates the need for any form of database.',
-          'It allows clients to directly access all individual microservices without routing.',
-          'It centralizes cross-cutting concerns like authentication and rate limiting, simplifying client interaction.',
-          'It forces all microservices to use the same programming language.',
-        ],
-        correct: 2,
-        explanation: 'An API Gateway acts as a single entry point, centralizing common functionalities such as authentication, authorization, rate limiting, and request routing, which simplifies client-side code and reduces boilerplate in individual microservices.',
-      },
     },
   },
   {
@@ -4964,17 +4156,6 @@ Imagine you're building a new online store that needs to handle millions of prod
 Take your time to think through the interactions and potential bottlenecks. This exercise is about applying the architectural patterns we've discussed.`,
       keyTakeaway: 'Designing a scalable e-commerce API requires breaking down functionality into services, defining clear API endpoints, sketching data models, and strategically applying caching, database sharding, and API gateways.',
       actionItem: 'On paper or in a document, outline your design for the e-commerce API based on the exercise prompt. Focus on the service breakdown, key endpoints, and scalability considerations.',
-      quiz: {
-        question: 'In a scalable e-commerce API, which component is most suitable for caching frequently accessed product details and listings?',
-        options: [
-          'Directly in the client\'s local storage.',
-          'A distributed in-memory cache like Redis or Memcached.',
-          'A text file on the web server\'s local disk.',
-          'The primary relational database\'s default cache.',
-        ],
-        correct: 1,
-        explanation: 'A distributed in-memory cache like Redis or Memcached is ideal for caching frequently accessed product details and listings. It provides fast access, can be shared across multiple application instances, and reduces the load on the primary database.',
-      },
     },
   },
   {
@@ -5023,17 +4204,6 @@ The landscape of web development is continuously evolving, with **serverless arc
 **Key Concept**: Both serverless and JAMstack aim to simplify deployment, improve scalability, and reduce operational costs by leveraging managed services and shifting complexity away from custom server management. They often complement each other, with serverless functions providing the API layer for JAMstack front-ends.`,
       keyTakeaway: 'Serverless architecture (FaaS) offers automatic scaling and pay-per-execution for event-driven functions, while JAMstack (JavaScript, APIs, Markup) emphasizes pre-built static sites served from CDNs for superior performance, security, and scalability.',
       actionItem: 'Research a popular static site generator (e.g., Next.js, Gatsby, Hugo). Think about how you would use it to build a blog or portfolio website, integrating with an API for dynamic content (e.g., comments, contact form handled by a serverless function).',
-      quiz: {
-        question: 'What is a key benefit of JAMstack architecture regarding performance?',
-        options: [
-          'It requires a dedicated, powerful backend server for every request.',
-          'It relies on server-side rendering for every page load to ensure freshness.',
-          'It serves pre-built static HTML files directly from a CDN, resulting in extremely fast load times.',
-          'It only works with traditional monolithic applications.',
-        ],
-        correct: 2,
-        explanation: 'JAMstack architecture emphasizes pre-building static HTML files and serving them directly from a Content Delivery Network (CDN). This approach bypasses server-side processing for most requests, leading to significantly faster page load times and improved performance.',
-      },
     },
   },
   {
@@ -5070,17 +4240,6 @@ To thrive in this environment, a modern web developer needs to be more than just
 Reflect on your journey through this module. You've moved from the basics of HTML/CSS/JS to understanding full-stack architectures, databases, APIs, and deployment strategies. This comprehensive knowledge forms the bedrock for a successful and impactful career in web development, whether you're building the next big SaaS product or contributing to critical enterprise systems.`,
       keyTakeaway: 'Mastering web development in the age of SaaS requires continuous learning, adaptability, and a deep understanding of architectural principles, problem-solving, and collaboration.',
       actionItem: 'Consider a SaaS product you admire. What core problem does it solve? What technical challenges do you imagine its development team faces in terms of scalability, performance, or security? Write down your thoughts.',
-      quiz: {
-        question: 'What is a defining characteristic of Software as a Service (SaaS) products?',
-        options: [
-          'They are typically installed and run on a user\'s local machine.',
-          'They are delivered over the internet and accessed via a web browser, often on a subscription basis.',
-          'They primarily focus on desktop application development.',
-          'They always require users to manage their own servers.',
-        ],
-        correct: 1,
-        explanation: 'SaaS products are characterized by their delivery model: they are hosted by a third-party provider and made available to users over the internet, typically accessed through a web browser and often involving a subscription fee, eliminating local installation and server management for the user.',
-      },
     },
   },
   {
@@ -5143,17 +4302,6 @@ Design a high-level architecture for TaskFlow, addressing the following points. 
 Think critically about how all these components interact to form a cohesive, scalable, and performant SaaS application. This challenge is designed to consolidate your understanding of full-stack mastery.`,
       keyTakeaway: 'Architecting a modern SaaS application requires integrating front-end strategies, microservices, API Gateways, diverse database solutions, caching, real-time capabilities, and serverless components to achieve scalability, performance, and security.',
       actionItem: 'Draft a high-level architectural diagram or detailed bullet points for the "TaskFlow" SaaS application, incorporating all the concepts discussed in this level.',
-      quiz: {
-        question: 'For a SaaS application like "TaskFlow" requiring real-time updates, which technology is most appropriate for pushing live data to connected clients?',
-        options: [
-          'Traditional HTTP GET requests polled every few minutes.',
-          'Server-Sent Events (SSE) or WebSockets.',
-          'Batch processing jobs running hourly.',
-          'Email notifications only.',
-        ],
-        correct: 1,
-        explanation: 'For real-time updates in a SaaS application, technologies like WebSockets or Server-Sent Events (SSE) are most appropriate. WebSockets provide a full-duplex persistent connection, allowing both client and server to send messages at any time, while SSE allows the server to push updates to the client over a single HTTP connection.',
-      },
     },
   },
 ];

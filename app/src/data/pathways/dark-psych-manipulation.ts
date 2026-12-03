@@ -138,17 +138,6 @@ The cycle exploits powerful psychological mechanisms:
 5. Commit to no contact during hoovering attempts`,
       keyTakeaway: 'Manipulation follows a predictable cycle: idealize, devalue, discard/control, hoover. Recognizing this pattern breaks its power over you.',
       actionItem: 'Map out a past or current relationship against these phases. Where are you or were you in the cycle?',
-      quiz: {
-        question: 'Why is the "idealization" phase of manipulation particularly dangerous?',
-        options: [
-          'It shows the manipulator\'s true personality',
-          'It creates emotional investment that makes later abuse harder to leave',
-          'It is when most physical harm occurs',
-          'It typically lasts the longest',
-        ],
-        correct: 1,
-        explanation: 'The idealization phase creates powerful emotional bonds and investment, making it psychologically difficult to leave even when the devaluation begins.',
-      },
     },
   },
   {
@@ -329,17 +318,6 @@ Love bombers use this tactic to:
 Remember: Real love has patience. Someone who truly cares about you will wait for the relationship to develop naturally. Rushed intensity is about their needs, not yours.`,
       keyTakeaway: 'Love bombing creates rapid attachment through overwhelming affection. Genuine love develops gradually and respects your pace.',
       actionItem: 'In new relationships, consciously slow down. Set a personal rule to wait 3-6 months before making major commitments.',
-      quiz: {
-        question: 'What distinguishes love bombing from genuine affection?',
-        options: [
-          'The amount of gifts given',
-          'Love bombing is intense from the start and creates pressure, while genuine love develops gradually and respects boundaries',
-          'Genuine love involves more physical affection',
-          'Love bombing only happens in romantic relationships',
-        ],
-        correct: 1,
-        explanation: 'Love bombing is characterized by overwhelming intensity from the very beginning and pressure to commit quickly, while genuine love allows relationships to develop naturally.',
-      },
     },
   },
   {
@@ -523,17 +501,6 @@ If every disagreement becomes a guilt trip, that's a manipulation pattern, not o
 In healthy relationships, people make requests, accept "no," and find compromises. They don't weaponize your conscience to get their way.`,
       keyTakeaway: 'Guilt tripping exploits your empathy and conscience to override your boundaries. Recognize manufactured guilt and refuse to let it control your decisions.',
       actionItem: 'Practice this response: "I understand you are disappointed, but my decision stands. I am not comfortable being made to feel guilty for having boundaries."',
-      quiz: {
-        question: 'What is the key difference between legitimate guilt and manufactured guilt in relationships?',
-        options: [
-          'Legitimate guilt involves money, manufactured guilt involves emotions',
-          'Legitimate guilt is proportionate to actual wrongdoing; manufactured guilt is used to override your reasonable boundaries',
-          'Manufactured guilt only happens in romantic relationships',
-          'Legitimate guilt comes from family, manufactured guilt from strangers',
-        ],
-        correct: 1,
-        explanation: 'Legitimate guilt arises from actual wrongdoing and is proportionate, while manufactured guilt is a manipulation tool used to make you abandon reasonable boundaries.',
-      },
     },
   },
   {
@@ -812,17 +779,6 @@ Unhealthy:
 - Using others to avoid direct communication`,
       keyTakeaway: 'Triangulation uses third parties to create jealousy, validate the manipulator, or attack you indirectly. Refuse to compete and address the tactic directly.',
       actionItem: 'If someone frequently mentions others to make you jealous or insecure, say: "I notice you bring up [person] when we disagree. I would prefer we address our issues directly."',
-      quiz: {
-        question: 'What is a "flying monkey" in the context of triangulation?',
-        options: [
-          'A pet used to create jealousy',
-          'A third party recruited to pressure, spy on, or attack the manipulation target',
-          'Someone who mediates between conflicting parties',
-          'A nickname for the manipulator\'s main target',
-        ],
-        correct: 1,
-        explanation: 'Flying monkeys are third parties recruited by the manipulator to do their bidding - whether spying, pressuring, or attacking the target on the manipulator\'s behalf.',
-      },
     },
   },
   {
@@ -1005,17 +961,6 @@ Healthy trust develops gradually:
 If someone seems too good to be true, they probably are. If they're perfect in the beginning, perfection is the performance. Real people have flaws they don't hide - they work on them openly.`,
       keyTakeaway: 'Manipulators reveal themselves early through how they handle no, boundaries, and people who cannot benefit them. Observe patterns before investing emotionally.',
       actionItem: 'In new relationships, consciously test boundaries early. Notice how the person responds to "no" and use this as diagnostic information.',
-      quiz: {
-        question: 'Which early warning sign is most reliable for identifying potential manipulators?',
-        options: [
-          'They are very attractive',
-          'They speak badly of all their exes and have no long-term friendships',
-          'They have a successful career',
-          'They come from a difficult background',
-        ],
-        correct: 1,
-        explanation: 'A pattern of destroyed relationships combined with blame on everyone else is a major red flag indicating the person may be the common denominator in relationship dysfunction.',
-      },
     },
   },
   {
@@ -1338,17 +1283,6 @@ It's better to have documentation you don't need than to need it and not have it
 Beyond practical uses, documentation validates your own experience. When you doubt yourself, you can read what actually happened. This alone can be lifesaving.`,
       keyTakeaway: 'Documentation creates an unalterable record that validates your experience, reveals patterns, and provides evidence when needed. Start early and be consistent.',
       actionItem: 'Begin a secure, private documentation system today. Choose a method (journal, app, notes) and commit to recording incidents as they happen.',
-      quiz: {
-        question: 'Why is documenting positive periods important when tracking manipulation?',
-        options: [
-          'To prove the relationship was good sometimes',
-          'To help identify the idealization-devaluation cycle and counter "it\'s not that bad" minimization',
-          'Because courts only accept positive evidence',
-          'To remind yourself to stay in the relationship',
-        ],
-        correct: 1,
-        explanation: 'Documenting positive periods helps identify the manipulation cycle, shows the intermittent reinforcement pattern, and prevents minimization of the harmful periods.',
-      },
     },
   },
   {

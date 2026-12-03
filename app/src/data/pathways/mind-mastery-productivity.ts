@@ -52,17 +52,6 @@ When your brain trusts that nothing will fall through the cracks, it stops the b
 Allen calls this "mind like water" - a state where you respond appropriately to whatever comes, then return to calm.`,
       keyTakeaway: 'Your mind is for having ideas, not holding them. Capture every open loop externally to free cognitive bandwidth and eliminate the anxiety of forgotten commitments.',
       actionItem: 'Set up your capture system today. Choose one physical inbox (a tray or notebook) and one digital inbox (notes app on your phone). For the next 48 hours, capture EVERY thought about something you need to do or remember.',
-      quiz: {
-        question: 'According to GTD, why should you capture everything externally?',
-        options: [
-          'To impress others with your organization',
-          'Because your brain is designed for processing, not storage, and uncaptured items create cognitive load',
-          'To avoid using technology',
-          'Because paper systems are more reliable than memory',
-        ],
-        correct: 1,
-        explanation: 'GTD is based on the principle that your mind is for having ideas, not holding them. Uncaptured open loops create background anxiety and use mental bandwidth that could be used for creative thinking.',
-      },
     },
   },
   {
@@ -125,17 +114,6 @@ This is why people report feeling lighter and more confident after a proper Week
 One Weekly Review won't transform your life. But 52 of them? That's a year of consistent clarity, control, and perspective. That compounds.`,
       keyTakeaway: 'The Weekly Review is when you step back from doing and ensure your system reflects reality. Without it, GTD fails. With it, you maintain control over all your commitments.',
       actionItem: 'Schedule your first Weekly Review right now. Block 90 minutes at the same time each week. Start this week, even if your system is incomplete.',
-      quiz: {
-        question: 'What are the three phases of the GTD Weekly Review?',
-        options: [
-          'Plan, Execute, Reflect',
-          'Get Clear, Get Current, Get Creative',
-          'Capture, Organize, Do',
-          'Review, Process, Complete',
-        ],
-        correct: 1,
-        explanation: 'The Weekly Review has three phases: Get Clear (empty inboxes), Get Current (update all lists), and Get Creative (think bigger about what matters).',
-      },
     },
   },
   {
@@ -206,17 +184,6 @@ Quadrant 2 activities never scream for attention. They never feel urgent. So the
 "What is important is seldom urgent and what is urgent is seldom important."`,
       keyTakeaway: 'Urgent and important are not the same thing. Most people react to urgency while neglecting importance. The leverage is in Quadrant 2 - important but not urgent activities that prevent crises.',
       actionItem: 'Draw the Eisenhower Matrix and sort your current to-do list into the four quadrants. Identify one Q2 activity you keep postponing and schedule it this week.',
-      quiz: {
-        question: 'Which quadrant contains the highest-leverage activities according to the Eisenhower Matrix?',
-        options: [
-          'Quadrant 1: Urgent and Important',
-          'Quadrant 2: Important but Not Urgent',
-          'Quadrant 3: Urgent but Not Important',
-          'Quadrant 4: Neither Urgent nor Important',
-        ],
-        correct: 1,
-        explanation: 'Quadrant 2 (Important but Not Urgent) contains the highest-leverage activities because these are the proactive investments that prevent crises and create long-term value. Most people neglect Q2 because it never feels urgent.',
-      },
     },
   },
   {
@@ -274,17 +241,6 @@ That's your frog.
 One eaten frog per day = 365 major tasks completed per year. That's transformational progress on what matters most.`,
       keyTakeaway: 'Your most important task deserves your best energy. Do it first, before willpower depletes and before lesser tasks crowd it out. One frog a day compounds into remarkable progress.',
       actionItem: 'Tonight, identify tomorrow\'s frog. Write it on a sticky note and place it where you\'ll see it first thing in the morning. Do it before checking email or any other task.',
-      quiz: {
-        question: 'Why does "Eat the Frog" recommend doing your hardest task first thing in the morning?',
-        options: [
-          'Because mornings are when you have the most time',
-          'Because willpower is highest in the morning and completing hard tasks first creates momentum',
-          'Because other people are not awake yet to interrupt you',
-          'Because it is a good warm-up for easier tasks',
-        ],
-        correct: 1,
-        explanation: 'Willpower depletes throughout the day, so tackling your hardest task first uses peak willpower on peak priorities. Additionally, completing it creates psychological momentum for the rest of the day.',
-      },
     },
   },
   {
@@ -360,17 +316,6 @@ Most people don't take real breaks. They switch from work to email to social med
 - When motivation is low`,
       keyTakeaway: 'The Pomodoro Technique works by making the commitment small (25 minutes), creating artificial urgency (the timer), forcing recovery (mandatory breaks), and providing measurable progress (pomodoro count).',
       actionItem: 'Try 3 pomodoros today. Use a simple timer app or physical timer. Work with complete focus for 25 minutes, break for 5. Notice how your focus changes when the timer is running.',
-      quiz: {
-        question: 'What is the standard Pomodoro cycle?',
-        options: [
-          '50 minutes work, 10 minutes break',
-          '25 minutes work, 5 minutes break, with a longer break after 4 cycles',
-          '45 minutes work, 15 minutes break',
-          '30 minutes work, 30 minutes break',
-        ],
-        correct: 1,
-        explanation: 'The standard Pomodoro is 25 minutes of focused work followed by a 5-minute break. After completing 4 pomodoros, you take a longer break of 15-30 minutes.',
-      },
     },
   },
   {
@@ -451,17 +396,6 @@ Stop asking: "How can I get more done in less time?"
 Start asking: "How can I bring full energy to what matters most?"`,
       keyTakeaway: 'Time is finite, but energy is renewable. Managing energy across physical, emotional, mental, and spiritual dimensions enables sustained high performance better than time management alone.',
       actionItem: 'For the next week, track your energy levels alongside your schedule. Note when you feel high-energy vs. low-energy. Then redesign your schedule to match task difficulty to energy availability.',
-      quiz: {
-        question: 'According to the energy management model, what are the four dimensions of energy?',
-        options: [
-          'Morning, Afternoon, Evening, Night',
-          'Physical, Emotional, Mental, Spiritual',
-          'Work, Rest, Play, Sleep',
-          'Focus, Flow, Fun, Freedom',
-        ],
-        correct: 1,
-        explanation: 'The four dimensions of energy are Physical (foundation), Emotional (engagement), Mental (focus), and Spiritual (purpose). Managing all four dimensions enables sustainable high performance.',
-      },
     },
   },
   {
@@ -534,17 +468,6 @@ Most people work against their biology - checking email during peak hours, attem
 - Not experimenting long enough to find true patterns`,
       keyTakeaway: 'Your Biological Prime Time is when your body and mind naturally perform best. Identifying and protecting these hours for your most important work is one of the highest-leverage productivity changes you can make.',
       actionItem: 'Start tracking your energy and focus levels every hour for the next week. Use a simple 1-10 scale. At the end of the week, identify your personal Biological Prime Time and restructure one day to protect it.',
-      quiz: {
-        question: 'What is Biological Prime Time (BPT)?',
-        options: [
-          'The first hour after waking up when cortisol is highest',
-          'The 2-4 hour window when your energy, focus, and motivation are naturally at peak levels',
-          'The time right before bed when the brain consolidates memories',
-          'The afternoon period when most people feel sleepy',
-        ],
-        correct: 1,
-        explanation: 'Biological Prime Time is your personal 2-4 hour window of peak energy, focus, and motivation. It varies by chronotype and identifying it allows you to schedule your most important work during natural peak performance.',
-      },
     },
   },
   {
@@ -629,17 +552,6 @@ Checking email 3 times/day = 3 context switches
 Same emails processed. 17 fewer switches. Hours reclaimed.`,
       keyTakeaway: 'Context-switching is expensive. By grouping similar tasks into batches, you reduce setup time, achieve cognitive flow, and reclaim hours lost to mental transitions.',
       actionItem: 'Identify your three most frequent task types that cause context switching. Create a batching schedule for this week where each type gets designated time blocks instead of scattered attention.',
-      quiz: {
-        question: 'What is the main benefit of task batching?',
-        options: [
-          'It makes you look more organized to colleagues',
-          'It reduces context-switching costs and allows for cognitive flow on similar tasks',
-          'It helps you work longer hours without noticing',
-          'It ensures you never forget any task',
-        ],
-        correct: 1,
-        explanation: 'Task batching reduces the cognitive cost of switching between different types of work. When similar tasks are grouped together, you maintain flow, reduce setup time, and avoid the attention residue that comes from constant switching.',
-      },
     },
   },
   {
@@ -722,17 +634,6 @@ Completing many small tasks creates momentum. You feel productive. Your inbox em
 - Letting "quick" tasks interrupt focused work`,
       keyTakeaway: 'If a task takes less than two minutes, do it immediately during processing - tracking it costs more than doing it. This prevents small tasks from accumulating and keeps your system clean.',
       actionItem: 'During your next inbox processing session, strictly apply the two-minute rule. Time yourself on small tasks. Notice how many you can complete immediately and how much lighter your list becomes.',
-      quiz: {
-        question: 'When should the GTD two-minute rule be applied?',
-        options: [
-          'All the time, whenever any task comes to mind',
-          'Only during inbox processing time, not during focused execution',
-          'Only for email, not other types of tasks',
-          'Only in the morning before starting real work',
-        ],
-        correct: 1,
-        explanation: 'The two-minute rule is specifically for inbox processing time. Applying it constantly would lead to endless interruptions. During execution time, stay focused on your chosen task.',
-      },
     },
   },
   {
@@ -826,17 +727,6 @@ The standard contexts may not fit your life. Create your own:
 Weekly, review all contexts. Monthly, evaluate if your contexts still match your life.`,
       keyTakeaway: 'Organizing tasks by context (the tool, location, or situation required) instead of by project allows you to quickly identify what you can do RIGHT NOW, wherever you are.',
       actionItem: 'Create your first set of context lists. Start with @Computer, @Phone, @Errands, and @Waiting For. Move your existing tasks into the appropriate contexts and notice how much easier task selection becomes.',
-      quiz: {
-        question: 'What is the main advantage of context-based task lists over project-based lists?',
-        options: [
-          'They look more organized to others',
-          'They allow instant identification of actionable tasks based on your current situation',
-          'They require less total tasks to be tracked',
-          'They work better with paper than digital systems',
-        ],
-        correct: 1,
-        explanation: 'Context-based lists allow you to quickly see what you can do RIGHT NOW based on your current location, available tools, or energy level, without scanning through multiple project lists.',
-      },
     },
   },
   {
@@ -931,17 +821,6 @@ Projects have deadlines. Areas don't.
 This distinction prevents vague "projects" from lingering forever.`,
       keyTakeaway: 'PARA organizes all digital information into four categories based on actionability: Projects (active, with deadlines), Areas (ongoing, with standards), Resources (reference material), and Archive (inactive). This simple structure works across every app.',
       actionItem: 'Create the PARA structure in your primary notes app right now. Start by listing your current Projects (remember: they must have a deadline). Then identify your Areas of responsibility.',
-      quiz: {
-        question: 'In PARA, what is the key difference between Projects and Areas?',
-        options: [
-          'Projects are work-related while Areas are personal',
-          'Projects have deadlines while Areas are ongoing with standards to maintain',
-          'Projects are small tasks while Areas are large goals',
-          'Projects are shared with others while Areas are private',
-        ],
-        correct: 1,
-        explanation: 'The defining characteristic of a Project is having a deadline - it has a clear end point. Areas are ongoing spheres of activity with standards to maintain but no completion date.',
-      },
     },
   },
   {
@@ -1028,17 +907,6 @@ When your inbox is processed:
 - Perfect folder organization`,
       keyTakeaway: 'Inbox Zero is about minimizing the time and mental energy spent in your inbox, not obsessively maintaining zero emails. Process completely at set times, make decisions on each email, then move on.',
       actionItem: 'Block 30 minutes right now to process your inbox to zero using the 5 actions: Delete, Delegate, Respond, Defer, Do. Notice how you feel when every email has been processed.',
-      quiz: {
-        question: 'What is the true meaning of Inbox Zero?',
-        options: [
-          'Always having exactly zero emails in your inbox',
-          'Responding to every email within minutes',
-          'Minimizing the time and mental energy your brain spends in your inbox',
-          'Having a complex folder system to organize all emails',
-        ],
-        correct: 2,
-        explanation: 'Inbox Zero is about processing efficiency, not email count. The goal is to minimize the mental load of email by processing completely at set times rather than constantly checking and worrying.',
-      },
     },
   },
   {
@@ -1123,17 +991,6 @@ The average person makes 35,000 decisions daily. If you can default 100 of those
 - Better quality on decisions that matter`,
       keyTakeaway: 'Every decision depletes mental energy. By creating defaults - pre-made decisions for routine situations - you preserve willpower for the decisions that truly matter.',
       actionItem: 'Identify three recurring decisions that drain your energy (what to wear, what to eat, whether to work out). Create a default for each and commit to following it for one week.',
-      quiz: {
-        question: 'How do defaults help combat decision fatigue?',
-        options: [
-          'They eliminate the need for any decisions ever',
-          'They pre-make routine decisions, conserving mental energy for important choices',
-          'They make decisions faster but with lower quality',
-          'They delegate all decisions to other people',
-        ],
-        correct: 1,
-        explanation: 'Defaults are pre-made decisions for routine situations. By not having to decide recurring low-stakes matters, you preserve mental energy for the high-stakes decisions that truly need your full cognitive capacity.',
-      },
     },
   },
   {
@@ -1222,17 +1079,6 @@ Not all constraints are productive. Constraints should challenge you without mak
 The goal is the "Goldilocks zone" - constrained enough to focus, free enough to succeed.`,
       keyTakeaway: 'Constraints are not obstacles to productivity - they are enablers. By limiting time, resources, scope, or options, you force focus, prioritization, and creativity that unlimited freedom would never produce.',
       actionItem: 'Choose your most open-ended task. Apply one constraint to it: a tight deadline, a word limit, a restricted tool set, or a focused scope. Notice how the constraint changes your approach.',
-      quiz: {
-        question: 'According to the paradox of choice, what happens when people have unlimited options?',
-        options: [
-          'They make better decisions because they have more information',
-          'They feel more satisfied with their eventual choice',
-          'They often take longer, make worse choices, and feel less satisfied',
-          'They complete tasks faster because they have more freedom',
-        ],
-        correct: 2,
-        explanation: 'The paradox of choice reveals that unlimited options often lead to decision paralysis, worse choices, and less satisfaction. Constraints actually improve decision-making by forcing focus and prioritization.',
-      },
     },
   },
   {
@@ -1327,17 +1173,6 @@ In a world of fragmented attention, the ability to single-task deeply is rare an
 As Cal Newport writes: "The ability to perform deep work is becoming increasingly rare at exactly the same time it is becoming increasingly valuable."`,
       keyTakeaway: 'Multitasking is a myth - your brain is rapidly switching between tasks and paying a heavy cost each time. Deliberate single-tasking produces higher quality work faster and is a competitive advantage in a distracted world.',
       actionItem: 'Choose your next work session to be a single-tasking experiment. Close all tabs except what you need. Silence all notifications. Work on one task only for 45 minutes. Notice the difference in both quality and experience.',
-      quiz: {
-        question: 'What happens in your brain when you think you are multitasking?',
-        options: [
-          'Your brain processes both tasks simultaneously in parallel',
-          'Your brain rapidly switches between tasks, paying a cognitive cost each time',
-          'Your brain creates a third mental process to manage the other two',
-          'Your brain works at double speed to handle both tasks',
-        ],
-        correct: 1,
-        explanation: 'The brain cannot truly multitask on cognitive work. What feels like multitasking is actually rapid task-switching, and each switch costs time, energy, and accuracy. Both tasks suffer.',
-      },
     },
   },
 ];

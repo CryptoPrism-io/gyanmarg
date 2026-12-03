@@ -152,18 +152,7 @@ Every mantra is built from these vowels. When you know them precisely:
 
 In Lesson 3, you\'ll practice producing these sounds. For now, understand: vowels are the energetic foundation of Sanskrit. Master them, and everything else follows.`,
       keyTakeaway: 'Sanskrit\'s 16 vowels are a scientifically organized sound system that trains auditory perception and creates specific physiological resonances in your body.',
-      actionItem: 'Practice the simple vowel sequence slowly: a, ā, i, ī, u, ū. Feel where each sound resonates in your body. Notice the progression from low (a) to high (ī) and back down (u, ū).',
-      quiz: {
-        question: 'Why does Sanskrit have more vowels (16) than English (5-6)?',
-        options: [
-          'Sanskrit systematically maps the full range of human vocal possibilities for precision',
-          'Ancient Indians spoke differently than modern humans',
-          'It\'s just coincidence from language evolution',
-          'More vowels make the language sound more beautiful'
-        ],
-        correct: 0,
-        explanation: 'Sanskrit was deliberately engineered to cover all distinct vowel sounds humans can produce, creating a complete and precise phonetic system. This precision enables specific neurological and physiological effects.'
-      }
+      actionItem: 'Practice the simple vowel sequence slowly: a, ā, i, ī, u, ū. Feel where each sound resonates in your body. Notice the progression from low (a) to high (ī) and back down (u, ū).'
     }
   },
   {
@@ -360,24 +349,13 @@ You don\'t need to memorize the entire consonant matrix (though you can). What m
 **Understanding that Sanskrit sounds are precisely engineered.** When you learn a mantra, you\'re not reciting words -- you\'re running a program designed to produce specific physiological and neurological effects.
 
 The ancient rishis spent lifetimes perfecting these sound formulas. You get to benefit from millennia of empirical research.`,
-      keyTakeaway: 'Sanskrit consonants are organized by anatomical position, creating a logical system that enhances phonological awareness and enables precise control over sound production.',
-      quiz: {
-        question: 'What makes Sanskrit\'s consonant organization superior to English alphabetical order?',
-        options: [
-          'Sanskrit consonants are arranged by where in the mouth they\'re produced (anatomical logic)',
-          'Sanskrit has more consonants than English',
-          'Sanskrit sounds are older and more sacred',
-          'Sanskrit consonants are easier to pronounce'
-        ],
-        correct: 0,
-        explanation: 'Sanskrit organizes consonants by articulatory position (throat, palate, roof, teeth, lips), making it an anatomically logical system rather than an arbitrary alphabetical sequence. This systematic organization enhances learning and vocal control.'
-      }
+      keyTakeaway: 'Sanskrit consonants are organized by anatomical position, creating a logical system that enhances phonological awareness and enables precise control over sound production.'
     }
   },
   {
     id: 'sans-005',
     title: 'Sandhi: The Physics of Sound Combination',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -484,18 +462,7 @@ This approach -- observe nature, codify patterns, engineer tools -- is the same 
 
 The ancient Sanskrit grammarians were the first computational linguists. You\'re learning from the original source code.`,
       keyTakeaway: 'Sandhi rules create smooth sound transitions in Sanskrit, optimizing mantra flow and shifting brain processing from analytical to holistic modes.',
-      actionItem: 'Listen to a recorded Sanskrit mantra (try "Om Namah Shivaya" on YouTube). Can you hear the sandhi -- where sounds blend together? Notice how it creates continuous flow.',
-      quiz: {
-        question: 'What is the primary purpose of sandhi in Sanskrit?',
-        options: [
-          'To create smooth phonetic transitions and optimize sound flow for chanting',
-          'To make Sanskrit harder to learn',
-          'To add extra syllables to words',
-          'To distinguish Sanskrit from other Indian languages'
-        ],
-        correct: 0,
-        explanation: 'Sandhi rules create natural, smooth transitions between sounds, making chanting more efficient and acoustically optimized. This continuous flow also helps shift consciousness from analytical word-processing to holistic sound experience.'
-      }
+      actionItem: 'Listen to a recorded Sanskrit mantra (try "Om Namah Shivaya" on YouTube). Can you hear the sandhi -- where sounds blend together? Notice how it creates continuous flow.'
     }
   },
   {
@@ -1199,18 +1166,7 @@ When you chant "Oṃ Namaḥ Śivāya," you now experience three layers:
 
 This is **depth of practice**. Most people chant at layer 1. You\'re accessing all three.`,
       keyTakeaway: 'Sanskrit\'s eight-case system uses endings to mark grammatical relationships, enabling flexible word order and precise meaning -- training your brain in relational thinking and pattern recognition.',
-      actionItem: 'Take a mantra you know (or "Om Namah Shivaya"). Identify which words are subjects (nominative), objects (accusative), or recipients (dative). See if you can find the case endings.',
-      quiz: {
-        question: 'In the mantra "Om Namah Shivaya," the word "Shivaya" is in which case, and what does this tell us?',
-        options: [
-          'Dative case (to/for whom), indicating Shiva is the recipient of the salutation',
-          'Nominative case, indicating Shiva is the subject performing the action',
-          'Accusative case, indicating Shiva is the direct object',
-          'Genitive case, indicating possession'
-        ],
-        correct: 0,
-        explanation: 'The -aya ending indicates dative case (4th vibhakti), showing that Shiva is the indirect object -- the one to whom the salutation (namah) is directed. This precision is why Sanskrit case endings are so powerful for clarifying meaning.'
-      }
+      actionItem: 'Take a mantra you know (or "Om Namah Shivaya"). Identify which words are subjects (nominative), objects (accusative), or recipients (dative). See if you can find the case endings.'
     }
   },
   {
@@ -1564,24 +1520,13 @@ Take these common Sanskrit words and decompose them:
 
 Notice how decomposition reveals **conceptual DNA**. You\'re not just learning definitions -- you\'re seeing how concepts were originally constructed.`,
       keyTakeaway: 'Sanskrit compounds (samasa) combine simple words into complex concepts efficiently -- understanding six compound types unlocks deity names, mantra titles, and philosophical terms.',
-      actionItem: 'Pick three Sanskrit words you know (yoga, mantra, a deity name). Decompose them into their component parts. Does understanding their structure change how you relate to them?',
-      quiz: {
-        question: 'The name "Ganapati" is what type of compound, and what does it literally mean?',
-        options: [
-          'Bahuvrīhi compound meaning "one who is lord of hosts/groups"',
-          'Tatpuruṣa compound meaning "lord\'s group"',
-          'Dvandva compound meaning "Gana and Pati"',
-          'Karmadhāraya compound meaning "great host"'
-        ],
-        correct: 0,
-        explanation: 'Ganapati (Gana + Pati) is a Bahuvrīhi (possessive) compound. Instead of meaning "lord of hosts" directly, it describes someone as "having the quality of being lord of hosts" -- which is why it functions as a name/title for the deity Ganesha.'
-      }
+      actionItem: 'Pick three Sanskrit words you know (yoga, mantra, a deity name). Decompose them into their component parts. Does understanding their structure change how you relate to them?'
     }
   },
   {
     id: 'sans-013',
     title: 'Advanced Sandhi in Action',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -1765,18 +1710,7 @@ Sandhi mastery transforms you from someone who "says mantras" to someone who und
 
 And that understanding deepens practice -- because you\'re not just making sounds, you\'re participating in a linguistic system refined over three millennia.`,
       keyTakeaway: 'Advanced sandhi rules -- vowel merging, consonant assimilation, visarga transformations -- create the seamless flow essential for proper mantra chanting and correct parsing.',
-      actionItem: 'Listen to a recorded Sanskrit chant. Try to identify where sandhi is occurring. Can you hear where individual words blend? Can you guess the original words before combination?',
-      quiz: {
-        question: 'When "sat" (truth) combines with "guru" (teacher) to form "sadguru," what sandhi rule is applied?',
-        options: [
-          'Voicing assimilation -- the unvoiced "t" becomes voiced "d" before the voiced "g"',
-          'Retroflexion -- t becomes retroflex ṭ',
-          'Visarga transformation -- t becomes ḥ',
-          'Vowel sandhi -- vowels merge into diphthong'
-        ],
-        correct: 0,
-        explanation: 'This is consonant voicing assimilation. The unvoiced dental "t" becomes its voiced counterpart "d" when immediately followed by a voiced consonant "g". This natural phonetic adjustment creates smoother, easier pronunciation.'
-      }
+      actionItem: 'Listen to a recorded Sanskrit chant. Try to identify where sandhi is occurring. Can you hear where individual words blend? Can you guess the original words before combination?'
     }
   },
   {
@@ -2463,18 +2397,7 @@ This has practical implications. When mantras are chanted with incorrect intonat
 The three-tone system also serves as error correction. If a word is pronounced incorrectly, the svara pattern immediately signals the error. This is why Vedic texts include svara marks -- they're not optional decorations but essential data. Modern students learning Sanskrit often ignore svara, then wonder why their practice feels "flat." The power isn't just in the words but in their acoustic structure.
 
 Interestingly, other ancient traditions developed similar systems. Ancient Greek had pitch accent, and Quranic recitation uses specific melodic modes (maqamat). All independently discovered that precise pitch control amplifies cognitive and emotional effects. The Vedic system is simply the most detailed surviving example of this universal principle.`,
-      keyTakeaway: 'The three-tone svara system in Vedic chanting creates specific neurological effects through harmonic ratios that activate different brain hemispheres, making correct intonation essential for intended results.',
-      quiz: {
-        question: 'What is the primary function of the three-tone (svara) system in Vedic chanting?',
-        options: [
-          'To make the chanting sound more musical and pleasant',
-          'To create specific neurological effects through precise acoustic patterns',
-          'To help chanters remember which words to emphasize',
-          'To distinguish between different types of Vedic texts'
-        ],
-        correct: 1,
-        explanation: 'The svara system creates specific neurological effects through harmonic ratios that activate different brain hemispheres and serve as acoustic error correction, not merely for musicality or memory aids.'
-      }
+      keyTakeaway: 'The three-tone svara system in Vedic chanting creates specific neurological effects through harmonic ratios that activate different brain hemispheres, making correct intonation essential for intended results.'
     }
   },
   {
@@ -2531,24 +2454,13 @@ Ghana-patha (bell recitation) adds another layer: "word1-word2, word2-word1, wor
 These techniques have direct applications beyond Sanskrit. Students using similar overlapping-pattern methods for language learning show 40% better retention than those using standard repetition. Medical students using pattern-based memorization for anatomy score higher on long-term recall tests.
 
 The key insight: the brain remembers patterns better than isolated facts. By encoding information as interconnected patterns, you leverage your brain's natural strengths. This is why traditional Vedic students could memorize entire texts that modern scholars struggle to read once.`,
-      keyTakeaway: 'Vedic memory techniques work by creating multiple neural pathways for the same information through pattern-based learning, leveraging procedural memory which is more durable than semantic memory.',
-      quiz: {
-        question: 'Why is the krama-patha (sequence learning) method more effective than simple repetition for memorization?',
-        options: [
-          'It makes the learning process more interesting and engaging',
-          'It takes less time to learn the same amount of material',
-          'It creates multiple overlapping memory traces distributed across different brain regions',
-          'It focuses on understanding the meaning rather than just memorizing sounds'
-        ],
-        correct: 2,
-        explanation: 'Krama-patha creates redundant memory traces by learning information through overlapping patterns, distributing memories across multiple brain regions, which dramatically increases recall reliability.'
-      }
+      keyTakeaway: 'Vedic memory techniques work by creating multiple neural pathways for the same information through pattern-based learning, leveraging procedural memory which is more durable than semantic memory.'
     }
   },
   {
     id: 'sans-021',
     title: 'The Concept of Akshara (Imperishable Sound)',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -2564,18 +2476,7 @@ The Vedic tradition distinguishes between shabda (ordinary sound) and nada (stru
 Consider the practical implications. A mantra is like a chemical formula. Change one element, and you get a different compound with different properties. This isn't mysticism -- it's acoustic engineering. The "imperishable" quality means the formula works the same way every time, for anyone, anywhere, if executed correctly.
 
 Modern research on sound therapy validates this principle. Specific frequency combinations produce measurable biological effects. The Vedic tradition simply developed this understanding 3000 years earlier, encoding it in a sophisticated practice system.`,
-      keyTakeaway: 'Akshara (imperishable syllable) represents the concept that precisely preserved sound patterns have inherent structural effects independent of semantic meaning, like chemical formulas in acoustic form.',
-      quiz: {
-        question: 'What is the core meaning of treating sound as "akshara" (imperishable) in Sanskrit philosophy?',
-        options: [
-          'Sound vibrations continue forever in the universe',
-          'Sound patterns have inherent structural effects that remain consistent when perfectly preserved',
-          'The meaning of mantras never changes across time',
-          'Sanskrit words are more powerful than words in other languages'
-        ],
-        correct: 1,
-        explanation: 'Akshara means that precisely preserved sound patterns have inherent structural and biological effects independent of meaning, functioning like reproducible formulas rather than mere symbols.'
-      }
+      keyTakeaway: 'Akshara (imperishable syllable) represents the concept that precisely preserved sound patterns have inherent structural effects independent of semantic meaning, like chemical formulas in acoustic form.'
     }
   },
   {
@@ -2634,18 +2535,7 @@ Traditional Vedic chanting often used specific geometric arrangements. Students 
 There's a practical consideration. Group chanting provides external pacing, helping beginners maintain rhythm and breath control. Solo practice requires self-regulation, which demands more cognitive resources. Groups reduce this load, allowing deeper states with less effort.
 
 However, group practice has limitations. Individual variations in pronunciation get smoothed over. If the group collectively develops incorrect patterns, everyone reinforces the same errors. This is why traditional teachers emphasized both individual study (for precision) and group practice (for amplification).`,
-      keyTakeaway: 'Group chanting creates neural and physiological synchronization across participants through brain wave alignment, acoustic reinforcement, and heart rate variability coherence, amplifying individual practice benefits.',
-      quiz: {
-        question: 'What is the primary neurological mechanism that makes group chanting more powerful than individual practice?',
-        options: [
-          'Social pressure to perform better in front of others',
-          'The louder volume creates stronger sound vibrations',
-          'Neural oscillations synchronize across individuals, creating collective flow states',
-          'Competition between chanters improves everyone\'s technique'
-        ],
-        correct: 2,
-        explanation: 'Group chanting causes brain wave synchronization across participants through phase-locked neural oscillations, creating collective flow states and physiological coherence impossible to achieve alone.'
-      }
+      keyTakeaway: 'Group chanting creates neural and physiological synchronization across participants through brain wave alignment, acoustic reinforcement, and heart rate variability coherence, amplifying individual practice benefits.'
     }
   },
   {
@@ -2743,18 +2633,7 @@ The power of bija mantras lies in their simplicity. You can practice a single bi
 Modern sound therapy has rediscovered these principles. Vibroacoustic therapy uses specific frequencies to treat chronic pain and anxiety. The bija mantras are simply human-generated versions of the same principle -- using voice to create therapeutic vibration.
 
 Practice technique matters enormously. A weak, uncertain "RAM" does nothing. A forceful, sustained "RAM" with proper breath support creates palpable vibration. This is why traditional teaching emphasizes voice development alongside mantra practice.`,
-      keyTakeaway: 'Bija mantras work through acoustic resonance in specific body regions, creating measurable physical vibration that affects tissue and mental states, requiring proper technique for therapeutic effects.',
-      quiz: {
-        question: 'What is the primary mechanism by which bija mantras create their effects?',
-        options: [
-          'The psychological meaning and symbolism of each seed sound',
-          'The spiritual energy transmitted by enlightened teachers who give initiations',
-          'Acoustic resonance creating physical vibration in specific body regions',
-          'The concentration and mental focus required to chant single syllables'
-        ],
-        correct: 2,
-        explanation: 'Bija mantras work through acoustic resonance -- specific sound structures that create measurable physical vibration in particular body regions, as demonstrated by accelerometer studies.'
-      }
+      keyTakeaway: 'Bija mantras work through acoustic resonance in specific body regions, creating measurable physical vibration that affects tissue and mental states, requiring proper technique for therapeutic effects.'
     }
   },
   {
@@ -2841,24 +2720,13 @@ Traditional practitioners use the Mrityunjaya for any healing purpose -- physica
 The mantra is complex rhythmically. Unlike the simple meter of the Gayatri, the Mrityunjaya uses an irregular pattern requiring sustained attention. This complexity is intentional -- it demands full cognitive engagement, leaving no space for rumination on fears or problems.
 
 Pronunciation requires careful practice. The rolled "R" in "urvarukamiva" and "mrityor" must be executed correctly for proper resonance. The "tryambakam" opening requires specific breath support. Sloppy pronunciation reduces effectiveness -- the acoustic structure matters.`,
-      keyTakeaway: 'The Maha Mrityunjaya Mantra addresses all forms of premature decline through rhythmic patterns that create physiological healing states and psychological resilience, supported by clinical research on stress and immune function.',
-      quiz: {
-        question: 'According to modern research, what is the primary physiological mechanism by which the Maha Mrityunjaya Mantra supports healing?',
-        options: [
-          'The mantra\'s meaning reduces fear and improves patient outlook',
-          'Rhythmic chanting creates heart rate variability coherence and activates parasympathetic recovery',
-          'The vibrations directly destroy diseased cells in the body',
-          'Spiritual energy from ancient practitioners still affects those who chant'
-        ],
-        correct: 1,
-        explanation: 'Research shows the mantra\'s specific rhythm creates heart rate variability coherence, activating parasympathetic "rest and repair" mode that facilitates healing and immune function.'
-      }
+      keyTakeaway: 'The Maha Mrityunjaya Mantra addresses all forms of premature decline through rhythmic patterns that create physiological healing states and psychological resilience, supported by clinical research on stress and immune function.'
     }
   },
   {
     id: 'sans-029',
     title: 'Understanding Mantra Deities and Psychology',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -2878,18 +2746,7 @@ The genius of the system is that it works whether you believe in the deities lit
 Modern approaches often strip this framework away, presenting "pure" sound. This can work, but it discards useful technology. The archetypal associations provide cognitive scaffolding that helps focus practice and organize experience. You don't need to believe Saraswati exists as an entity, but imagining her presence helps activate cognitive states associated with learning and creativity.
 
 The key is informed choice. If deity symbolism helps your practice, use it. If it feels false, focus on acoustic effects alone. Both approaches access the same underlying mechanisms.`,
-      keyTakeaway: 'Mantra deities function as archetypal psychology rather than religious requirements, providing cognitive frameworks that help activate specific mental states through symbolic associations.',
-      quiz: {
-        question: 'What is the primary function of "deity" associations in mantra practice from a psychological perspective?',
-        options: [
-          'To show respect to ancient Hindu religious traditions',
-          'To activate specific psychological states through archetypal symbolism',
-          'To test the faith and devotion of the practitioner',
-          'To make the practice more culturally authentic'
-        ],
-        correct: 1,
-        explanation: 'Deities function as archetypal symbols that help activate specific psychological states, working equally well whether understood literally or as cognitive frameworks, as Jung\'s research on archetypes validates.'
-      }
+      keyTakeaway: 'Mantra deities function as archetypal psychology rather than religious requirements, providing cognitive frameworks that help activate specific mental states through symbolic associations.'
     }
   },
   {
@@ -2967,18 +2824,7 @@ Traditional teaching sequences these methods: begin with vocal practice until pr
 Many students try to jump to mental or ajapa practice prematurely. Without the foundation of correct vocal practice, mental repetition reinforces incorrect patterns. The progression is developmental -- each stage prepares for the next.
 
 Advanced practitioners may alternate methods strategically: vocal practice when energy is low (the physical activity energizes), mental practice when in public or during other activities, ajapa practice as the default background state.`,
-      keyTakeaway: 'Advanced mantra practice evolves from vocal repetition to mental refinement and finally spontaneous automatic practice, each stage requiring mastery of previous stages for effective progression.',
-      quiz: {
-        question: 'What is the primary neurological mechanism that makes ajapa japa (spontaneous repetition) possible?',
-        options: [
-          'Spiritual advancement allows mantras to repeat on their own',
-          'Procedural learning moves the practice from conscious to automatic brain processing',
-          'The breath naturally carries the mantra without any effort',
-          'Deep meditation states cause spontaneous mantra experience'
-        ],
-        correct: 1,
-        explanation: 'Ajapa japa works through procedural learning -- with sufficient repetition, the mantra moves from conscious prefrontal cortex processing to automatic basal ganglia processing, like driving or reading.'
-      }
+      keyTakeaway: 'Advanced mantra practice evolves from vocal repetition to mental refinement and finally spontaneous automatic practice, each stage requiring mastery of previous stages for effective progression.'
     }
   },
   {
@@ -3110,18 +2956,7 @@ The text also demonstrates "spaced repetition" principles. Certain root names re
 Physiologically, the extended practice creates sustained parasympathetic activation. Twenty minutes of rhythmic breathing during recitation produces measurable heart rate variability coherence. This is essentially a 20-minute coherence breathing session disguised as devotional practice.
 
 The psychological dimension matters too. Contemplating 1000 different attributes of a single concept (the divine, in this case) creates what cognitive scientists call "conceptual flexibility" -- the ability to view the same thing from multiple perspectives. This flexibility transfers to general cognitive function.`,
-      keyTakeaway: 'The Vishnu Sahasranama uses extended sequential recitation of varied names to shift consciousness from semantic to procedural processing, training attention and memory while creating sustained physiological coherence.',
-      quiz: {
-        question: 'What is the primary cognitive mechanism that makes reciting 1000 names more effective for meditation than simple repetition of a single name?',
-        options: [
-          'The variety of names provides more comprehensive spiritual understanding',
-          'Cognitive overload forces a shift from semantic to procedural processing, enabling deeper absorption',
-          'Longer practice sessions provide more physical exercise for the vocal system',
-          'The devotional content creates stronger emotional engagement'
-        ],
-        correct: 1,
-        explanation: 'The quantity and variety create cognitive overload that forces the shift from semantic processing to procedural/pattern-based processing, the key mechanism for meditative absorption and attention training.'
-      }
+      keyTakeaway: 'The Vishnu Sahasranama uses extended sequential recitation of varied names to shift consciousness from semantic to procedural processing, training attention and memory while creating sustained physiological coherence.'
     }
   },
   {
@@ -3211,24 +3046,13 @@ The melodic structure matters too. The Chalisa has several traditional tunes, al
 Physiologically, the practice creates a predictable 10-15 minute session of controlled breathing and rhythmic vocalization. This is long enough to activate coherence but short enough to maintain attention. Many practitioners report using the Chalisa as a reset tool during stressful days -- a reliable way to shift state in a defined timeframe.
 
 The text's accessibility is key to its power. Unlike Vedic Sanskrit requiring years of training, the Chalisa uses simple Hindi (with Sanskrit elements) that's easy to learn. This democratizes access to the practice's benefits.`,
-      keyTakeaway: 'The Hanuman Chalisa works through repeated archetypal engagement combined with melodic structure and devotional framing to build psychological strength and resilience without ego inflation.',
-      quiz: {
-        question: 'How does the devotional approach in stotras like the Hanuman Chalisa differ psychologically from direct self-affirmation practices?',
-        options: [
-          'Devotion is more effective because of spiritual energy from the deity',
-          'Praising external archetypal qualities avoids cognitive dissonance while creating association through repeated exposure',
-          'Self-affirmation is actually more effective but less culturally traditional',
-          'Devotional practices work only for religious believers'
-        ],
-        correct: 1,
-        explanation: 'Praising external archetypal qualities (like Hanuman\'s strength) feels genuine and avoids the cognitive dissonance of claiming qualities you don\'t yet have, while still creating psychological association through repeated exposure.'
-      }
+      keyTakeaway: 'The Hanuman Chalisa works through repeated archetypal engagement combined with melodic structure and devotional framing to build psychological strength and resilience without ego inflation.'
     }
   },
   {
     id: 'sans-037',
     title: 'Stotras and Psychological States',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -3250,18 +3074,7 @@ This targeted approach means effective practice requires matching the stotra to 
 Modern psychology validates this approach. Emotion regulation research shows that different strategies work for different emotional states. Activation strategies help with sadness; calming strategies help with anxiety. The stotra tradition encoded these distinctions in its classification system.
 
 The practice also teaches emotional granularity -- the ability to distinguish between different negative states (anxiety vs. grief, frustration vs. depression). Choosing an appropriate stotra requires first identifying your current state accurately, developing the emotional awareness that itself improves mental health.`,
-      keyTakeaway: 'Different stotras target specific psychological states through optimized acoustic patterns, imagery, and philosophical content, requiring matching practice to current needs for maximum effectiveness.',
-      quiz: {
-        question: 'According to the lesson, why do stotras for fear and anxiety typically use stronger consonants and martial imagery?',
-        options: [
-          'To scare away negative spirits causing the fear',
-          'Because warrior deities are traditionally associated with protection',
-          'To prime the nervous system for mobilized action rather than freeze response',
-          'To make the practice more energetically intense'
-        ],
-        correct: 2,
-        explanation: 'Aggressive sounds and martial imagery prime the nervous system for action rather than freeze, shifting anxiety\'s immobilization into mobilized courage -- a deliberate psychological technique encoded in the acoustic structure.'
-      }
+      keyTakeaway: 'Different stotras target specific psychological states through optimized acoustic patterns, imagery, and philosophical content, requiring matching practice to current needs for maximum effectiveness.'
     }
   },
   {
@@ -3358,18 +3171,7 @@ Several studies link regular meditation and chanting practices to improved immun
 These effects require sustained practice. A single 30-minute session won't transform your physiology. But 30 minutes daily for months creates measurable, lasting changes. The traditional emphasis on daily practice (nityam) reflects empirical discovery of these cumulative effects.
 
 The dose-response relationship matters. Twenty minutes daily shows benefits; 40 minutes shows stronger benefits; multiple sessions daily (as in traditional practice) shows even more. But any regular practice beats sporadic intensive practice.`,
-      keyTakeaway: 'Extended stotra practice creates measurable physiological changes including improved vagal tone, respiratory capacity, neurological integration, healthier cortisol rhythms, and enhanced immune function through sustained system activation.',
-      quiz: {
-        question: 'What is the primary mechanism by which extended stotra practice improves heart rate variability?',
-        options: [
-          'The spiritual devotion creates positive emotions that affect heart function',
-          'Sustained vagal nerve activation through controlled exhalation, rhythm, and vocal vibration',
-          'The Sanskrit sounds have specific frequencies that resonate with heart tissue',
-          'Reduced stress from focusing on the practice instead of daily worries'
-        ],
-        correct: 1,
-        explanation: 'Extended stotra practice activates the vagus nerve through the combination of controlled exhalation, rhythmic patterns, and vocal vibration, directly improving heart rate variability and autonomic nervous system function.'
-      }
+      keyTakeaway: 'Extended stotra practice creates measurable physiological changes including improved vagal tone, respiratory capacity, neurological integration, healthier cortisol rhythms, and enhanced immune function through sustained system activation.'
     }
   },
   {
@@ -3622,18 +3424,7 @@ fMRI studies of Nada Yoga practitioners show:
 
 You\'re literally rewiring your brain to perceive reality more subtly.`,
       keyTakeaway: 'Nada Yoga trains you to perceive the subtle internal sounds generated by your nervous system. This isn\'t mysticism -- it\'s advanced auditory neuroscience. By focusing on inner sound, you develop profound concentration and interoceptive awareness.',
-      actionItem: 'Sit in silence for 10 minutes. Close your ears with your thumbs. Listen for the highest-pitched ringing or buzzing. Don\'t try to stop it or analyze it -- just observe. This is your nervous system\'s baseline activity.',
-      quiz: {
-        question: 'What is the primary physiological mechanism behind the perception of \'anahata nada\' or unstruck sound?',
-        options: [
-          'Spontaneous neural oscillations in the auditory cortex and otoacoustic emissions from cochlear hair cells',
-          'Vibrations from the heart transmitted through bone conduction',
-          'External sounds too quiet for conscious perception',
-          'Spiritual energy moving through the chakras'
-        ],
-        correct: 0,
-        explanation: 'Anahata nada is the perception of your nervous system\'s own activity -- spontaneous firing of auditory neurons, cochlear hair cell emissions, and blood flow sounds. Modern science confirms what yogis discovered: you can learn to hear the electromagnetic symphony of your own brain.'
-      }
+      actionItem: 'Sit in silence for 10 minutes. Close your ears with your thumbs. Listen for the highest-pitched ringing or buzzing. Don\'t try to stop it or analyze it -- just observe. This is your nervous system\'s baseline activity.'
     }
   },
   {
@@ -3839,24 +3630,13 @@ Want to:
 
 This is **precision neurostimulation** using sound.`,
       keyTakeaway: 'Different mantras activate different brain networks and modulate specific neurotransmitters. Mantra practice is a form of non-invasive neurostimulation -- you\'re using acoustic frequencies to tune your brain\'s electromagnetic field and biochemical state.',
-      actionItem: 'Choose one mantra based on your current need (anxiety, focus, insight). Chant it for 108 repetitions (about 10 minutes). Notice the shift in your mental state. You\'ve just conducted targeted neuromodulation.',
-      quiz: {
-        question: 'How does mantra chanting reduce anxiety and rumination at the neural level?',
-        options: [
-          'It deactivates the default mode network (particularly posterior cingulate cortex) while activating attention control regions',
-          'It increases dopamine production in the reward centers',
-          'It stimulates the hippocampus to form new memories',
-          'It blocks stress hormones from reaching the brain'
-        ],
-        correct: 0,
-        explanation: 'The default mode network (DMN) is overactive in anxiety and depression. Mantra chanting deactivates the DMN -- especially the posterior cingulate cortex -- while activating the anterior cingulate (attention control). This is why mantra stops rumination: it literally shuts down the brain\'s self-referential loop.'
-      }
+      actionItem: 'Choose one mantra based on your current need (anxiety, focus, insight). Chant it for 108 repetitions (about 10 minutes). Notice the shift in your mental state. You\'ve just conducted targeted neuromodulation.'
     }
   },
   {
     id: 'sans-045',
     title: 'Resonance Therapy: Healing with Sound',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -3965,18 +3745,7 @@ Researchers are developing:
 
 We\'re rediscovering what ancient civilizations knew: **sound is medicine**.`,
       keyTakeaway: 'Resonance is the principle that systems vibrating at similar frequencies synchronize. Mantras use this to entrain brain waves, stimulate organs, and create coherent physiological states. Modern medicine validates this with ultrasound, binaural beats, and acoustic therapies.',
-      actionItem: 'Try this resonance experiment: chant a deep "AH" sound while placing your hand on your heart. Feel the vibration. Then try "OM" with your hand on your forehead. Different areas resonate with different sounds. Your body is a tunable instrument.',
-      quiz: {
-        question: 'What is the primary mechanism by which binaural beats and mantra chanting both achieve brainwave entrainment?',
-        options: [
-          'The brain synchronizes its neural oscillations to match the frequency of the repetitive auditory input',
-          'They increase blood flow to the prefrontal cortex',
-          'They stimulate the production of melatonin',
-          'They activate mirror neurons through imitation'
-        ],
-        correct: 0,
-        explanation: 'Both binaural beats and rhythmic mantra chanting work through frequency-following response (FFR) -- the brain\'s tendency to synchronize its neural oscillations to match external rhythmic stimuli. When you hear or produce repetitive sounds, thalamic and cortical networks entrain to that frequency, literally tuning your brain.'
-      }
+      actionItem: 'Try this resonance experiment: chant a deep "AH" sound while placing your hand on your heart. Feel the vibration. Then try "OM" with your hand on your forehead. Different areas resonate with different sounds. Your body is a tunable instrument.'
     }
   },
   {
@@ -4406,18 +4175,7 @@ That\'s transferable to any domain -- fitness, creativity, relationships, career
 
 That\'s the real magic.`,
       keyTakeaway: 'A 40-day mantra sadhana is the gold standard for experiencing neuroplastic transformation. It\'s long enough for measurable changes in brain structure, emotional regulation, and daily behavior. The challenge isn\'t supernatural -- it\'s committedly natural.',
-      actionItem: 'Decide: Will you take the 40-day challenge? If yes, choose your mantra NOW. Mark day 1 on your calendar. Prepare your space. Tell one person (accountability). Then begin tomorrow. If no, schedule a date within the next month to start. This is your invitation to mastery.',
-      quiz: {
-        question: 'Why is 40 days the traditional duration for mantra sadhana from both neuroscience and physiological perspectives?',
-        options: [
-          'It\'s the average time for habit consolidation and significant cellular turnover, creating measurable structural and functional changes in the brain and body',
-          'It\'s the exact time required for complete neural rewiring to occur',
-          'It aligns with lunar cycles which affect brain chemistry',
-          'It\'s simply a culturally significant number with no biological basis'
-        ],
-        correct: 0,
-        explanation: 'Habit formation typically takes 21-66 days (average ~66), meaning by day 40 you\'re well into consolidation. Additionally, significant cellular turnover occurs in multiple systems within this timeframe (neural synapses: 1-2 weeks, skin: 2-4 weeks), literally making you a different person at the cellular level. This convergence of psychological habit formation and physiological renewal makes 40 days ideal for lasting transformation.'
-      }
+      actionItem: 'Decide: Will you take the 40-day challenge? If yes, choose your mantra NOW. Mark day 1 on your calendar. Prepare your space. Tell one person (accountability). Then begin tomorrow. If no, schedule a date within the next month to start. This is your invitation to mastery.'
     }
   }
 ];
@@ -4643,18 +4401,7 @@ Translation:
 
 It\'s not a poem to rush through. It\'s a poem to inhabit.`,
       keyTakeaway: 'Meghaduta is a masterpiece of viraha (separation) poetry, using a cloud as messenger to explore longing, memory, and the power of imagination. Kalidasa\'s psychological insight and sensory richness make this 1,600-year-old poem feel startlingly modern.',
-      actionItem: 'Read the first 10 verses of Meghaduta today (find a translation online -- Project Gutenberg has several). As you read, notice one natural phenomenon -- clouds, wind, birds -- and imagine sending a message through it to someone you miss.',
-      quiz: {
-        question: 'What makes Meghaduta a foundational text in Sanskrit literature beyond its romantic content?',
-        options: [
-          'It created the entire "messenger poetry" genre and demonstrated how constraints (addressing a cloud) can produce limitless creativity and psychological depth',
-          'It was the first poem written in Sanskrit using rhyme',
-          'It provided accurate geographical information for trade routes',
-          'It introduced the concept of romantic love to Indian literature'
-        ],
-        correct: 0,
-        explanation: 'Meghaduta invented the sandeshakaavya (messenger poem) genre that dozens of later poets imitated. More importantly, it showed how a seemingly restrictive form -- a yaksha talking to a cloud -- can contain vast emotional, geographical, and philosophical content. The constraint became the vehicle for extraordinary creativity.'
-      }
+      actionItem: 'Read the first 10 verses of Meghaduta today (find a translation online -- Project Gutenberg has several). As you read, notice one natural phenomenon -- clouds, wind, birds -- and imagine sending a message through it to someone you miss.'
     }
   },
   {
@@ -4909,24 +4656,13 @@ Some critics argue the Panchatantra is **ethically troubling**:
 
 **For anyone**: Recognize the archetypes -- the greedy, the naïve, the clever, the patient. You\'ll see them everywhere.`,
       keyTakeaway: 'The Panchatantra is a masterclass in niti (pragmatic wisdom), teaching statecraft, strategy, and human nature through animal fables. It\'s amoral but effective -- describing how the world works, not how it should. These 2,000-year-old stories remain relevant because human psychology hasn\'t changed.',
-      actionItem: 'Read three Panchatantra stories today (easily found online). After each, ask: "Where have I seen this pattern in my own life?" Identify the real-world equivalents of the animals. This is applied mythology.',
-      quiz: {
-        question: 'What distinguishes the Panchatantra\'s philosophical approach from traditional dharma-based texts?',
-        options: [
-          'It prioritizes niti (practical pragmatism) over dharma (moral righteousness), teaching what works rather than what\'s ethically ideal',
-          'It completely rejects all moral principles in favor of pure self-interest',
-          'It was written for children rather than adults',
-          'It focuses exclusively on military strategy'
-        ],
-        correct: 0,
-        explanation: 'The Panchatantra is fundamentally a niti-shastra (science of pragmatic conduct) rather than a dharma-shastra (science of righteousness). It teaches effective statecraft, negotiation, and self-preservation -- sometimes at the expense of traditional moral ideals. This is descriptive ethics ("how things work") versus prescriptive ethics ("how things should be").'
-      }
+      actionItem: 'Read three Panchatantra stories today (easily found online). After each, ask: "Where have I seen this pattern in my own life?" Identify the real-world equivalents of the animals. This is applied mythology.'
     }
   },
   {
     id: 'sans-053',
     title: 'Hitopadesh: Friendship, Wisdom, and Practical Ethics',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -5046,18 +4782,7 @@ Translation: "Success comes through effort, not through wishful thinking."
 
 **Team culture**: Share a subhashita in meetings. Build a shared language of wisdom.`,
       keyTakeaway: 'Hitopadesh is an accessible, ethically-focused adaptation of Panchatantra wisdom. Through animal stories and subhashitas (wise sayings), it teaches practical ethics for daily life: friendship, identity, authenticity, and right action. These lessons are as relevant today as 800 years ago.',
-      actionItem: 'Memorize one subhashita today. Write it on a sticky note, place it where you\'ll see it daily. Let it function as a moral compass for the week. This is how oral cultures maintained ethical coherence -- through repeated, internalized maxims.',
-      quiz: {
-        question: 'What is the primary function of subhashitas (wise sayings) in texts like Hitopadesh?',
-        options: [
-          'They serve as portable, memorable ethical heuristics that can be quickly recalled and applied in real-life situations',
-          'They are purely decorative poetic elements to make the text more beautiful',
-          'They are secret codes used by scholars to communicate hidden knowledge',
-          'They are prayers meant to be recited for spiritual benefit'
-        ],
-        correct: 0,
-        explanation: 'Subhashitas are condensed wisdom verses designed for memorization and practical application. In a pre-literate or semi-literate society, having internalized ethical guidelines that could be quickly recalled ("What would the wise say in this situation?") was essential for decision-making. They function like mental algorithms for navigating moral dilemmas.'
-      }
+      actionItem: 'Memorize one subhashita today. Write it on a sticky note, place it where you\'ll see it daily. Let it function as a moral compass for the week. This is how oral cultures maintained ethical coherence -- through repeated, internalized maxims.'
     }
   },
   {
@@ -5353,18 +5078,7 @@ After 365 chapters, Yudhishthira asks: "What is the highest dharma?"
 
 **This is the ethics of a complex world**: Simplistic rules fail. Wisdom requires seeing the whole.`,
       keyTakeaway: 'Shanti Parva is the Mahabharata\'s guide to governance, ethics in crisis, and liberation while engaged in the world. It teaches that dharma is context-dependent, wisdom requires balancing ideals and consequences, and true freedom lies in acting without attachment to outcomes.',
-      actionItem: 'Identify one current ethical dilemma in your life or society. Apply Shanti Parva\'s framework: What are the consequences of each choice? What are your intentions? What precedent does this set? Don\'t rush to judgment -- sit with the complexity.',
-      quiz: {
-        question: 'What is the core principle of apaddharma (ethics in crisis) as taught in Shanti Parva?',
-        options: [
-          'Dharma is context-dependent; when normal rules cause greater harm, one must weigh consequences, intentions, and long-term effects to determine right action',
-          'All rules must be followed rigidly regardless of circumstances',
-          'In a crisis, anything goes and ethics no longer apply',
-          'Only religious authorities can determine what is right in extraordinary situations'
-        ],
-        correct: 0,
-        explanation: 'Apaddharma recognizes that absolute rules can lead to worse outcomes in extraordinary circumstances. Instead of blind rule-following or moral relativism, it teaches sophisticated ethical discernment: considering consequences (utilitarian element), intentions (deontological element), and systemic effects (virtue ethics element). This is situational ethics at its most refined.'
-      }
+      actionItem: 'Identify one current ethical dilemma in your life or society. Apply Shanti Parva\'s framework: What are the consequences of each choice? What are your intentions? What precedent does this set? Don\'t rush to judgment -- sit with the complexity.'
     }
   },
   {
@@ -5852,18 +5566,7 @@ Don\'t force alankaras. They arise naturally when you:
 
 **Modern writers can learn**: Study the 68 alankaras. Expand your toolkit.`,
       keyTakeaway: 'Alankaras are the 68+ poetic devices that create density, beauty, and multiple layers of meaning in Sanskrit poetry. From simile (upama) to double meaning (shlesa) to hyperbole (atiśayokti), these ornaments transform language into art. Mastery lies in using them naturally, not forcedly.',
-      actionItem: 'Take a simple sentence: "She was sad." Rewrite it using three different alankaras (upama, rupaka, atiśayokti). Example: "Her sorrow was like a monsoon cloud" (upama), "Her heart was a desert" (rupaka), "Her tears could fill the ocean" (atiśayokti). Feel the difference each creates.',
-      quiz: {
-        question: 'What distinguishes shlesa (double meaning) from other alankaras and why was it particularly prized in Sanskrit poetry?',
-        options: [
-          'One phrase yields multiple valid interpretations simultaneously, maximizing meaning density and rewarding educated readers with intellectual delight',
-          'It uses the loudest and most dramatic language to capture attention',
-          'It always involves religious or spiritual themes',
-          'It can only be understood by Sanskrit scholars'
-        ],
-        correct: 0,
-        explanation: 'Shlesa is the art of crafting phrases that work on multiple semantic levels at once -- often requiring knowledge of Sanskrit grammar, mythology, or context to catch all meanings. This density rewards the sahridaya (cultured reader) with the pleasure of discovery, making the text richer with each reading. It\'s the apex of linguistic efficiency and cleverness.'
-      }
+      actionItem: 'Take a simple sentence: "She was sad." Rewrite it using three different alankaras (upama, rupaka, atiśayokti). Example: "Her sorrow was like a monsoon cloud" (upama), "Her heart was a desert" (rupaka), "Her tears could fill the ocean" (atiśayokti). Feel the difference each creates.'
     }
   },
   {
@@ -6240,24 +5943,13 @@ Example:
 
 **Anandavardhana\'s test**: If removing the suggestion weakens the verse, it\'s true dhvani. If the verse works fine without it, it\'s just coincidental implication.`,
       keyTakeaway: 'Dhvani is the art of suggestion -- meaning communicated not by direct statement but by implication and resonance. The best poetry operates on multiple levels: literal, metaphorical, and suggested. What\'s unsaid is often most powerful, engaging the reader as co-creator of meaning.',
-      actionItem: 'Revise a piece of your own writing (or a journal entry) today. Find three emotional statements ("I felt X"). Rewrite each using concrete details that suggest the emotion without naming it. Feel how suggestion creates depth and invites the reader into the experience.',
-      quiz: {
-        question: 'What makes dhvani (suggestion) more powerful than abhidha (direct statement) in creating aesthetic experience?',
-        options: [
-          'It engages readers as co-creators of meaning, generating pleasure through discovery and allowing multiple valid interpretations that resonate with different readers',
-          'It is easier to write and requires less skill',
-          'It allows poets to hide controversial messages from authorities',
-          'It makes poetry shorter and faster to read'
-        ],
-        correct: 0,
-        explanation: 'Dhvani works because of cognitive and emotional psychology: when readers discover implied meaning themselves, they experience the pleasure of insight (aha! moment), feel ownership of the interpretation, and engage more deeply with the text. This transforms reading from passive consumption to active participation. Additionally, suggestion evokes emotion more subtly and powerfully than direct statement, creating rasa.'
-      }
+      actionItem: 'Revise a piece of your own writing (or a journal entry) today. Find three emotional statements ("I felt X"). Rewrite each using concrete details that suggest the emotion without naming it. Feel how suggestion creates depth and invites the reader into the experience.'
     }
   },
   {
     id: 'sans-061',
     title: 'Vakrokti: The Aesthetics of Indirect Expression',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -6439,18 +6131,7 @@ That\'s not decorative. That\'s essential.
 
 **As Kuntaka says**: *"Without vakrokti, language is a corpse. With it, it dances."*`,
       keyTakeaway: 'Vakrokti is the art of deviation -- making language striking through unexpected sound, word formation, syntax, or structure. It defamiliarizes the familiar, forcing fresh perception. Poetry, in Kuntaka\'s view, is defined by this "crookedness" -- not defect but essential aesthetic feature.',
-      actionItem: 'Take a cliché ("time flies," "broken heart," "bright future") and rewrite it using vakrokti -- unusual syntax, fresh metaphor, or sound play. Example: "Time flies" → "Hours are birds I cannot cage." Feel how deviation creates freshness.',
-      quiz: {
-        question: 'How does vakrokti differ from dhvani as a defining feature of poetry?',
-        options: [
-          'Vakrokti focuses on how language deviates from ordinary expression (form), while dhvani focuses on suggested meanings beyond literal statement (content)',
-          'Vakrokti is used only in religious poetry, dhvani in secular',
-          'Vakrokti is easier to achieve than dhvani',
-          'Vakrokti and dhvani are actually the same concept with different names'
-        ],
-        correct: 0,
-        explanation: 'The dhvani and vakrokti schools represent two complementary perspectives: dhvani emphasizes what is communicated (layers of meaning, suggestion, vyanjana), while vakrokti emphasizes how it\'s communicated (deviant expression, fresh language, defamiliarization). The best poetry synthesizes both -- saying surprising things in surprising ways.'
-      }
+      actionItem: 'Take a cliché ("time flies," "broken heart," "bright future") and rewrite it using vakrokti -- unusual syntax, fresh metaphor, or sound play. Example: "Time flies" → "Hours are birds I cannot cage." Feel how deviation creates freshness.'
     }
   },
   {
@@ -7127,18 +6808,7 @@ Nyaya's framework is perfect for debugging arguments, evaluating evidence, and c
 
 In today's misinformation-rich environment, Nyaya's epistemology is more relevant than ever. Before believing or sharing information, run it through the pramana filter.
 `,
-      keyTakeaway: 'Nyaya provides a systematic method for evaluating knowledge claims through four sources -- direct perception, inference, analogy, and testimony -- ranked by reliability.',
-      quiz: {
-        question: 'According to Nyaya, which pramana (source of knowledge) is considered most reliable?',
-        options: [
-          'Pratyaksha (direct perception)',
-          'Anumana (inference)',
-          'Upamana (analogy)',
-          'Shabda (testimony)'
-        ],
-        correct: 0,
-        explanation: 'Pratyaksha (direct perception) is the most reliable pramana in Nyaya because it provides immediate, firsthand experience of reality without intermediate steps or potential for distortion through reasoning or testimony.'
-      }
+      keyTakeaway: 'Nyaya provides a systematic method for evaluating knowledge claims through four sources -- direct perception, inference, analogy, and testimony -- ranked by reliability.'
     }
   },
 
@@ -7239,7 +6909,7 @@ Whether you're debugging code, analyzing a business model, or understanding an e
   {
     id: 'sans-069',
     title: 'Samkhya & Yoga: Consciousness and Practice',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -7281,18 +6951,7 @@ Yoga provides the practices to stabilize in purusha-awareness: ethical living gr
 
 This isn't mysticism -- it's a psychology and methodology that predates Western psychology by millennia and remains remarkably effective.
 `,
-      keyTakeaway: 'Samkhya distinguishes consciousness (purusha) from matter/mind (prakriti), while Yoga provides the eight-limbed path to realize this distinction experientially.',
-      quiz: {
-        question: 'In Samkhya philosophy, which guna represents clarity, lightness, and harmony?',
-        options: [
-          'Sattva',
-          'Rajas',
-          'Tamas',
-          'Purusha'
-        ],
-        correct: 0,
-        explanation: 'Sattva is the guna of clarity, lightness, and harmony. Rajas represents energy and activity, Tamas represents inertia and heaviness, and Purusha is not a guna but rather pure consciousness itself, separate from the three gunas which are qualities of Prakriti (matter/nature).'
-      }
+      keyTakeaway: 'Samkhya distinguishes consciousness (purusha) from matter/mind (prakriti), while Yoga provides the eight-limbed path to realize this distinction experientially.'
     }
   },
 
@@ -7561,18 +7220,7 @@ Here's your practical mantra toolkit for 21st-century situations. These work thr
 
 Choose 2-3 mantras that match your current life challenges. Write them on index cards with the situation, phonetic pronunciation, and meaning. Practice daily for one week until they become automatic responses.
 `,
-      keyTakeaway: 'Specific Sanskrit mantras and phrases can be deployed for modern challenges -- from anxiety to creativity to conflict -- leveraging both phonetic resonance and psychological reframing.',
-      quiz: {
-        question: 'Which mantra is traditionally used for removing obstacles and is recommended before high-stakes performances?',
-        options: [
-          'Om Gam Ganapataye Namaha',
-          'Aham Brahmasmi',
-          'Tat Tvam Asi',
-          'So Hum'
-        ],
-        correct: 0,
-        explanation: 'Om Gam Ganapataye Namaha honors Ganesha, the remover of obstacles, and is ideal for performance situations. The "Gam" seed sound creates groundedness while invoking the obstacle-remover archetype primes your psyche for overcoming difficulty.'
-      }
+      keyTakeaway: 'Specific Sanskrit mantras and phrases can be deployed for modern challenges -- from anxiety to creativity to conflict -- leveraging both phonetic resonance and psychological reframing.'
     }
   },
 
@@ -7753,7 +7401,7 @@ Example: "I'm doing my sadhana" feels different than "I'm doing my routine." "Th
   {
     id: 'sans-077',
     title: 'The Science Behind Sanskrit Phonetics',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -7802,18 +7450,7 @@ Understanding the science doesn't diminish the practice -- it validates it. You'
 
 Sanskrit is a technology, not a belief system.
 `,
-      keyTakeaway: 'Sanskrit mantras work through measurable neurological and physiological mechanisms -- from vagus nerve activation to bilateral brain engagement to embodied cognition effects.',
-      quiz: {
-        question: 'According to neuroscience research, what is one primary mechanism by which Sanskrit mantras affect the nervous system?',
-        options: [
-          'Vagus nerve stimulation through specific frequencies and prolonged vowel sounds',
-          'Chemical release of serotonin through tongue positioning',
-          'Electromagnetic field generation from skull vibrations',
-          'Pheromone activation through nasal breathing patterns'
-        ],
-        correct: 0,
-        explanation: 'Sanskrit mantras, especially sounds like "Om," vibrate at frequencies that activate the vagus nerve, triggering parasympathetic nervous system responses measurable through heart rate variability. This is a well-documented physiological mechanism, unlike the other options which are not supported by scientific research.'
-      }
+      keyTakeaway: 'Sanskrit mantras work through measurable neurological and physiological mechanisms -- from vagus nerve activation to bilateral brain engagement to embodied cognition effects.'
     }
   },
 

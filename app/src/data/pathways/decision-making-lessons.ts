@@ -162,31 +162,6 @@ You can't eliminate biases, but you can design processes that counteract them.`,
     }
   },
   {
-    id: "decide-004",
-    title: "Quiz: Probability and Bias",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of probabilistic thinking and cognitive biases.",
-      mainContent: `## Check Your Decision Foundations
-
-Probabilistic thinking and bias awareness are fundamental to good decision-making.`,
-      keyTakeaway: "Understanding probability and biases prevents systematic decision errors.",
-      quiz: {
-        question: "You've invested $50K in a failing project. Continuing requires another $30K with 20% success chance ($200K return) and 80% failure chance (lose the $30K). Using rational decision-making, what should you do?",
-        options: [
-          "Continue—you've already invested $50K, quitting would waste that investment",
-          "Quit—you should never throw good money after bad",
-          "Calculate expected value of continuing: (0.2 × $200K) + (0.8 × -$30K) = $16K expected value, which is positive, so continue IF this exceeds your next-best opportunity",
-          "Continue only if you can get the $50K back"
-        ],
-        correct: 2,
-        explanation: "The $50K is a sunk cost—it's gone regardless of what you do next. Option A falls for the sunk cost fallacy. Rational decision: ignore sunk costs, calculate expected value of continuing ($16K positive), then compare to alternative uses of $30K. If continuing has the highest expected value, do it—not because of the $50K already spent, but because the forward-looking calculation justifies it. Option B is too simplistic (sometimes you should continue). Option D is impossible (sunk costs can't be recovered)."
-      }
-    }
-  },
-  {
     id: "decide-005",
     title: "Decision Frameworks: Structure for Better Choices",
     type: "concept",
@@ -243,31 +218,6 @@ Uncertain outcomes → Expected Value, Probabilistic Thinking
 The meta-framework: **Match decision process to decision type.** Don't over-analyze trivial choices or under-analyze crucial ones.`,
       keyTakeaway: "Decision frameworks provide structure that matches process to decision type, improving both speed and quality.",
       actionItem: "Categorize your current decisions: Which are Type 1 (one-way doors) vs. Type 2 (reversible)? Are you spending appropriate time on each?"
-    }
-  },
-  {
-    id: "decide-006",
-    title: "Quiz: Decision Frameworks",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your ability to apply decision frameworks correctly.",
-      mainContent: `## Check Your Framework Application
-
-The right framework depends on decision characteristics—reversibility, stakes, uncertainty.`,
-      keyTakeaway: "Matching the right framework to the decision type improves outcomes.",
-      quiz: {
-        question: "You're considering whether to pivot your startup's core product. Which decision framework is MOST appropriate?",
-        options: [
-          "Hell Yeah or No—if you're not excited about the pivot, don't do it",
-          "Type 2 decision—just try it quickly and reverse if it doesn't work",
-          "Pre-mortem + WRAP framework—this is high-stakes and hard to reverse, requiring deep analysis of risks and alternatives",
-          "10/10/10 rule—consider how you'll feel in 10 minutes, months, and years"
-        ],
-        correct: 2,
-        explanation: "Product pivots are Type 1 decisions (one-way doors)—they're expensive to reverse, require significant resources, and have high stakes. This demands rigorous analysis: Pre-mortem (what could go catastrophically wrong?), WRAP (widen options, reality-test assumptions, attain distance, prepare for failure). Option A (Hell Yeah) is for low-stakes yes/no choices. Option B misclassifies this as Type 2 (it's not easily reversible). Option D (10/10/10) helps with emotional decisions but doesn't provide the analytical depth needed."
-      }
     }
   },
   {
@@ -428,17 +378,6 @@ Ignoring biases is like sailing without a compass in a storm – you're at the m
 **Key Concept**: Cognitive biases are systematic errors in thinking that occur when people are processing and interpreting information in the world around them and affect the decisions and judgments that they make. They are often a result of our brain's attempt to simplify information processing.`,
       keyTakeaway: 'Cognitive biases are inherent mental shortcuts that can lead to systematic errors in judgment, and recognizing them is the first step toward improving decision-making.',
       actionItem: 'For the next 24 hours, try to observe a decision you make, big or small. After making it, reflect on whether any quick, intuitive thoughts influenced your final choice. You don\'t need to name a bias yet, just notice the pattern.',
-      quiz: {
-        question: 'What is the primary purpose of studying cognitive biases in decision-making?',
-        options: [
-          'To understand and mitigate systematic errors in judgment.',
-          'To prove that humans are inherently irrational.',
-          'To develop faster, more intuitive decision-making processes.',
-          'To solely focus on the emotional aspects of choices.',
-        ],
-        correct: 0,
-        explanation: 'Studying cognitive biases helps us recognize the predictable ways our minds can deviate from rationality, allowing us to implement strategies to make more accurate and effective decisions. It\'s about improvement, not just critique.',
-      },
     },
   },
   {
@@ -466,17 +405,6 @@ Recognizing anchoring bias is crucial in situations like negotiations, financial
 **Key Concept**: Anchoring bias describes our tendency to rely heavily on the first piece of information encountered (the "anchor") when making decisions, leading to subsequent judgments being skewed towards that initial reference point.`,
       keyTakeaway: 'Anchoring bias causes our judgments to be disproportionately influenced by initial information, making it essential to be aware of and actively question early figures or impressions.',
       actionItem: 'Before your next significant purchase or negotiation, research independent valuations or typical prices. Set your own mental anchor based on this research *before* you hear any initial offers or prices.',
-      quiz: {
-        question: 'Which of the following best describes anchoring bias?',
-        options: [
-          'Over-relying on the first piece of information encountered when making a decision.',
-          'The tendency to remember vivid or emotionally charged events more easily.',
-          'Seeking out information that confirms existing beliefs.',
-          'The preference for the current state of affairs over change.',
-        ],
-        correct: 0,
-        explanation: 'Anchoring bias specifically refers to the human tendency to depend too heavily on an initial piece of information (the "anchor") when making subsequent judgments, often leading to insufficient adjustment away from that anchor.',
-      },
     },
   },
   {
@@ -507,17 +435,6 @@ Overcoming confirmation bias requires conscious effort. It means actively seekin
 **Key Concept**: Confirmation bias is the tendency to seek, interpret, favor, and recall information that confirms one's pre-existing beliefs, while giving disproportionately less consideration to alternative possibilities.`,
       keyTakeaway: 'Confirmation bias leads us to selectively process information that affirms our existing beliefs, making it crucial to actively seek out disconfirming evidence and diverse perspectives to make balanced decisions.',
       actionItem: 'Choose a strongly held opinion you have. Spend 15 minutes actively searching for arguments or evidence that contradict your view. Try to genuinely understand the opposing perspective without immediately dismissing it.',
-      quiz: {
-        question: 'Which scenario best illustrates confirmation bias?',
-        options: [
-          'A doctor only focuses on symptoms that support their initial diagnosis, ignoring others.',
-          'A shopper buys an item because it\'s on sale, even if they don\'t really need it.',
-          'An investor sells stocks immediately after a small dip, fearing a larger crash.',
-          'A student remembers the first few items on a list better than the middle ones.',
-        ],
-        correct: 0,
-        explanation: 'The doctor\'s behavior exemplifies confirmation bias because they are selectively interpreting information (symptoms) to confirm their pre-existing belief (initial diagnosis), rather than considering all available evidence objectively.',
-      },
     },
   },
   {
@@ -545,17 +462,6 @@ To combat the sunk cost fallacy, it's crucial to adopt a forward-looking perspec
 **Key Concept**: The sunk cost fallacy is the irrational tendency to continue investing in an endeavor due to resources already spent, rather than making decisions based solely on future costs and benefits.`,
       keyTakeaway: 'The sunk cost fallacy causes us to irrationally persist in failing ventures due to prior investments; overcoming it requires focusing on future prospects and being willing to abandon past commitments.',
       actionItem: 'Think about a project, subscription, or relationship you\'re currently involved in. Ask yourself: "If I were starting this today, knowing what I know now, would I still commit to it?" If the answer is no, consider what steps you might take.',
-      quiz: {
-        question: 'Which situation is an example of the sunk cost fallacy?',
-        options: [
-          'Continuing to eat an unappetizing meal because you already paid for it.',
-          'Choosing a cheaper brand of coffee to save money.',
-          'Investing in a new technology after careful market research.',
-          'Selling a stock that has increased significantly in value.',
-        ],
-        correct: 0,
-        explanation: 'Continuing to eat an unappetizing meal solely because you paid for it exemplifies the sunk cost fallacy. The money is already spent (a sunk cost), and continuing to eat provides no future benefit and may even cause discomfort, yet people persist to avoid feeling wasteful.',
-      },
     },
   },
   {
@@ -589,17 +495,6 @@ Both availability bias and overconfidence bias highlight how our subjective expe
 **Key Concept**: The availability heuristic causes us to overestimate the likelihood of events that are easily recalled, while overconfidence bias leads us to overestimate our abilities, knowledge, or the accuracy of our judgments.`,
       keyTakeaway: 'Availability bias makes us overestimate the frequency of easily remembered events, and overconfidence bias leads us to an inflated sense of our own abilities, both distorting our perception of risk and reality.',
       actionItem: 'For a week, keep a "bias journal." Whenever you make a judgment about a probability (e.g., "How likely is X to happen?") or your own skill, note it down. Later, reflect on whether easily recalled vivid examples (availability) or an inflated sense of your own capability (overconfidence) might have played a role.',
-      quiz: {
-        question: 'A person believes that plane crashes are much more common than car crashes after seeing a dramatic news report about a plane accident. This is primarily an example of:',
-        options: [
-          'Availability bias',
-          'Sunk cost fallacy',
-          'Confirmation bias',
-          'Overconfidence bias',
-        ],
-        correct: 0,
-        explanation: 'This is a classic example of availability bias. The dramatic, easily recalled news report about the plane crash makes that event more "available" in memory, leading the person to overestimate its frequency compared to car crashes, which are statistically more common but often less sensationalized.',
-      },
     },
   },
   {
@@ -637,17 +532,6 @@ Understanding both hindsight bias and framing effects empowers us to be more cri
 **Key Concept**: Hindsight bias creates the illusion that past events were more predictable than they actually were, while framing effects demonstrate how the presentation of information, rather than its objective content, profoundly influences our choices.`,
       keyTakeaway: 'Hindsight bias makes past events seem predictable, while framing effects show how the presentation of information, whether positive or negative, significantly sways our choices, regardless of objective facts.',
       actionItem: 'Next time you encounter a news report about a past event (e.g., a political outcome, a sports result), consciously challenge any "obvious" explanations. For a decision you face, try to re-frame the options in both positive and negative terms to see if your preference changes.',
-      quiz: {
-        question: 'A company presents two versions of a new product: "Option X has a 75% success rate" and "Option Y has a 25% failure rate." People overwhelmingly choose Option X. This is an example of:',
-        options: [
-          'Framing effects',
-          'Hindsight bias',
-          'Availability bias',
-          'Sunk cost fallacy',
-        ],
-        correct: 0,
-        explanation: 'This scenario perfectly illustrates framing effects. Both options describe the same objective outcome (75% success / 25% failure), but the positive framing ("success rate") makes Option X more appealing than the negative framing ("failure rate") for Option Y.',
-      },
     },
   },
   {
@@ -681,17 +565,6 @@ Reflecting on status quo bias is crucial for personal growth and effective decis
 **Key Concept**: Status quo bias is the strong preference for maintaining the current state of affairs, driven by factors like loss aversion, cognitive effort, and regret aversion, often leading to resistance to beneficial change.`,
       keyTakeaway: 'Status quo bias makes us prefer existing conditions, often due to loss aversion and cognitive effort, highlighting the need to actively evaluate whether inertia is preventing us from making optimal choices.',
       actionItem: 'Identify one area in your life (e.g., a subscription, a routine, a product you use) where you\'ve been sticking to the status quo for a long time. Spend 10 minutes researching potential alternatives or asking "why am I still doing this?" Be open to the possibility that change might be beneficial.',
-      quiz: {
-        question: 'A company automatically enrolls its employees in a moderately risky retirement plan, but allows them to opt out. Most employees stick with the default plan. This is primarily an example of:',
-        options: [
-          'Status quo bias',
-          'Hindsight bias',
-          'Overconfidence bias',
-          'Availability bias',
-        ],
-        correct: 0,
-        explanation: 'This scenario demonstrates status quo bias. Employees prefer to stick with the default option (the current state) even if they might have chosen differently if they had to actively opt-in. The inertia and aversion to change associated with the status quo are powerful influences.',
-      },
     },
   },
   {
@@ -720,17 +593,6 @@ This challenge requires you to think critically about how biases interact and ho
 **Key Concept**: Complex decisions often involve multiple interacting cognitive biases, requiring a multi-faceted approach to mitigation that includes active questioning, seeking diverse data, and designing processes to counteract inherent mental shortcuts.`,
       keyTakeaway: 'Navigating complex decisions requires identifying the multiple cognitive biases influencing various stakeholders and implementing targeted strategies to mitigate their effects for a more rational outcome.',
       actionItem: 'Write down your answers to the challenge questions (identifying biases and proposing mitigation strategies). Then, think about a current complex decision you are facing in your own life or work. Apply the same challenge framework to it, identifying biases and planning mitigation steps.',
-      quiz: {
-        question: 'In the "ConnectSphere" scenario, the board\'s hesitation to abandon the project due to their $5 million investment is a clear example of which bias?',
-        options: [
-          'Sunk cost fallacy',
-          'Anchoring bias',
-          'Overconfidence bias',
-          'Hindsight bias',
-        ],
-        correct: 0,
-        explanation: 'The board\'s reluctance to abandon the ConnectSphere project primarily due to the $5 million already invested, despite new negative data, is a classic example of the sunk cost fallacy. They are continuing an endeavor based on past unrecoverable costs rather than future prospects.',
-      },
     },
   },
 ];
@@ -766,17 +628,6 @@ The ability to think probabilistically is not just for statisticians or data sci
 **Key Concept**: Probabilistic thinking is the art and science of quantifying uncertainty and evaluating the likelihood of different outcomes to make more informed decisions.`,
       keyTakeaway: 'Probabilistic thinking helps quantify uncertainty, evaluate risks, and make more informed decisions by moving beyond simple binaries to a spectrum of possibilities.',
       actionItem: 'Reflect on a recent decision you made under uncertainty. How might thinking about the probabilities of different outcomes have changed your approach?',
-      quiz: {
-        question: 'What is the primary goal of probabilistic thinking in decision-making?',
-        options: [
-          'To quantify uncertainty and evaluate the likelihood of different outcomes.',
-          'To predict future events with absolute certainty.',
-          'To eliminate all risk from decision-making processes.',
-          'To rely solely on intuition for complex decisions.',
-        ],
-        correct: 0,
-        explanation: 'Probabilistic thinking aims to quantify uncertainty and evaluate the likelihood of various outcomes, not to predict with certainty or eliminate all risk. It provides a framework to make informed choices despite incomplete information.',
-      },
     },
   },
   {
@@ -802,17 +653,6 @@ Understanding and actively seeking out base rates helps anchor our judgments in 
 **Key Concept**: Base rates are the prior probabilities or background frequencies of an event in a general population, providing essential context that should not be ignored when evaluating specific evidence.`,
       keyTakeaway: 'Base rates are fundamental prior probabilities that must be considered to avoid the base rate fallacy and make accurate probabilistic judgments.',
       actionItem: 'Next time you encounter a statistic or a specific piece of evidence, pause and ask yourself: "What is the base rate or general frequency of this phenomenon?"',
-      quiz: {
-        question: 'What is the "base rate fallacy"?',
-        options: [
-          'The tendency to ignore base-rate information in favor of specific, but less reliable, evidence.',
-          'The error of overestimating the base rate of a rare event.',
-          'The belief that all events have an equal base rate.',
-          'The correct application of base rates in complex probabilistic problems.',
-        ],
-        correct: 0,
-        explanation: 'The base rate fallacy describes the common cognitive error where people neglect the general frequency (base rate) of an event, instead focusing too heavily on specific, sometimes misleading, individual case information. This can lead to significant misjudgments.',
-      },
     },
   },
   {
@@ -850,17 +690,6 @@ Bayes' Theorem is not just for medical tests; it's a foundational concept in fie
 **Key Concept**: Bayes' Theorem provides a mathematical framework to update our prior beliefs (base rates) about an event by systematically incorporating new conditional evidence, yielding a more accurate posterior probability.`,
       keyTakeaway: 'Bayes\' Theorem enables us to formally update our beliefs about an event\'s probability by combining prior knowledge with new conditional evidence.',
       actionItem: 'Think of a situation where new information changed your initial assessment of a situation. How does this relate to updating a prior probability with conditional evidence?',
-      quiz: {
-        question: 'Which component of Bayes\' Theorem represents the initial probability of an event before new evidence is considered?',
-        options: [
-          'P(A), the prior probability',
-          'P(A|B), the posterior probability',
-          'P(B|A), the likelihood',
-          'P(B), the evidence probability',
-        ],
-        correct: 0,
-        explanation: 'P(A) represents the prior probability, which is the initial belief or base rate of event A occurring before any new evidence (B) is taken into account. Bayes\' Theorem then updates this prior to a posterior probability.',
-      },
     },
   },
   {
@@ -900,17 +729,6 @@ However, for repeated decisions or decisions involving large sums where small pr
 **Key Concept**: Expected value is the weighted average of all possible outcomes of a decision, where each outcome's value is weighted by its probability, providing a quantitative measure for comparing choices under uncertainty.`,
       keyTakeaway: 'Expected value helps assess decisions with uncertain outcomes by calculating the average result you would expect over many repetitions, considering both probabilities and values.',
       actionItem: 'Think of a decision you need to make (e.g., taking a shortcut with a small risk of delay, trying a new restaurant with uncertain quality). List the possible outcomes, assign probabilities and values, and calculate the expected value for each option.',
-      quiz: {
-        question: 'What does a negative expected value for a decision imply?',
-        options: [
-          'That, on average, you expect to lose money or value over many repetitions of the decision.',
-          'That you are guaranteed to lose money or value in a single instance.',
-          'That the decision has no risk associated with it.',
-          'That the decision will always result in a positive outcome.',
-        ],
-        correct: 0,
-        explanation: 'A negative expected value means that if you were to repeat the decision many times, on average, you would expect to lose money or value. It does not guarantee a loss in a single instance, but it indicates a statistically unfavorable long-term outcome.',
-      },
     },
   },
   {
@@ -945,17 +763,6 @@ Improving calibration is an ongoing process of self-correction. It requires humi
 **Key Concept**: Probability calibration is the alignment between your stated probabilities and the actual frequencies of events, indicating how accurate your confidence levels are.`,
       keyTakeaway: 'Practicing probability calibration helps you align your stated confidence levels with actual outcomes, leading to more accurate and reliable probabilistic judgments over time.',
       actionItem: 'For the next week, make at least 10 probabilistic predictions (e.g., "75% chance my commute will be under 30 minutes," "20% chance this meeting will run over time," "90% chance I\'ll finish this task by EOD"). Record them and track the actual outcomes to assess your calibration.',
-      quiz: {
-        question: 'What does it mean for a person\'s probability judgments to be "well-calibrated"?',
-        options: [
-          'Their stated probabilities accurately reflect the actual frequencies of the events they predict.',
-          'They always predict events with 100% certainty, and they are always correct.',
-          'They never make predictions about uncertain events.',
-          'They consistently overestimate the probability of positive outcomes.',
-        ],
-        correct: 0,
-        explanation: 'Well-calibrated probability judgments mean that if you state an event has a 70% chance of occurring, it actually occurs 70% of the time across all instances where you made that prediction. It\'s about the accuracy of your confidence levels, not absolute certainty.',
-      },
     },
   },
   {
@@ -987,17 +794,6 @@ Confidence intervals are crucial for interpreting statistical results and making
 **Key Concept**: Monte Carlo simulations use repeated random sampling to model complex systems and understand the distribution of possible outcomes, while confidence intervals quantify the reliability of an estimate by providing a range within which the true population parameter is likely to fall.`,
       keyTakeaway: 'Monte Carlo simulations model complex uncertainties through repeated random trials, while confidence intervals provide a probabilistic range for estimates, both crucial for understanding the spectrum and reliability of outcomes.',
       actionItem: 'Consider a complex decision or forecast you need to make (e.g., the total cost of a home renovation, the time it will take to learn a new skill). How could you conceptually apply Monte Carlo thinking to understand the range of possible outcomes, rather than just a single estimate?',
-      quiz: {
-        question: 'What is the primary purpose of a Monte Carlo simulation?',
-        options: [
-          'To model complex systems and estimate the distribution of possible outcomes through repeated random sampling.',
-          'To calculate the exact outcome of a deterministic system.',
-          'To prove the certainty of a single prediction.',
-          'To replace the need for any probabilistic thinking in decision-making.',
-        ],
-        correct: 0,
-        explanation: 'Monte Carlo simulations are used to model complex systems with many uncertain variables. By running thousands of random trials, they generate a distribution of possible outcomes, providing a richer understanding of uncertainty than a single point estimate.',
-      },
     },
   },
   {
@@ -1045,17 +841,6 @@ While they seem distinct, both approaches are invaluable. Many real-world proble
 **Key Concept**: Frequentist probability defines likelihood as long-run frequency from repeatable experiments, while Bayesian probability defines it as a degree of belief updated with evidence.`,
       keyTakeaway: 'Frequentist probability focuses on objective, long-run frequencies from repeatable experiments, whereas Bayesian probability emphasizes subjective degrees of belief updated with new evidence, both offering unique insights for decision-making.',
       actionItem: 'Reflect on a recent news report or scientific study that presented statistical results (e.g., a poll, a drug trial outcome). Consider how a frequentist might interpret the results versus how a Bayesian might, particularly regarding the role of prior information.',
-      quiz: {
-        question: 'Which statement best describes the Bayesian interpretation of probability?',
-        options: [
-          'Probability is a degree of belief that is updated with new evidence.',
-          'Probability is the long-run relative frequency of an event in repeatable experiments.',
-          'Probability is an objective, inherent property of the physical world.',
-          'Probability can only be applied to events that have occurred in the past.',
-        ],
-        correct: 0,
-        explanation: 'The Bayesian interpretation views probability as a subjective degree of belief or certainty. This belief is then formally updated using Bayes\' Theorem as new evidence becomes available, contrasting with the frequentist view of probability as a long-run frequency.',
-      },
     },
   },
   {
@@ -1107,17 +892,6 @@ This scenario demonstrates that probabilistic thinking is not a one-shot calcula
 **Key Concept**: Complex decisions benefit from an integrated approach to probabilistic thinking, combining base rates, Bayesian updating, expected value, and calibration to navigate multifaceted uncertainties.`,
       keyTakeaway: 'Mastering probabilistic thinking involves integrating base rates, conditional probabilities, expected value, and calibration to systematically analyze complex, uncertain decisions and improve outcomes.',
       actionItem: 'Take a real-world decision you are currently facing that involves significant uncertainty (e.g., career change, major purchase, project launch). Systematically apply the concepts from this level: identify relevant base rates, consider how new evidence could update your beliefs, calculate expected values for different paths, and reflect on your confidence in your estimates.',
-      quiz: {
-        question: 'In the "Startup Investment Dilemma" challenge, what is the initial piece of probabilistic information that should serve as the prior?',
-        options: [
-          'The historical success rate of AI startups (1 in 10).',
-          'The consultant\'s track record of identifying successful startups.',
-          'The potential profit if QuantumLeap AI succeeds.',
-          'Your personal uncertainty about the consultant\'s accuracy.',
-        ],
-        correct: 0,
-        explanation: 'The historical success rate of AI startups (1 in 10) serves as the base rate or prior probability. This is the initial, general probability of success before considering any specific evidence about QuantumLeap AI or the consultant\'s recommendation.',
-      },
     },
   },
 ];
@@ -1153,17 +927,6 @@ This level will introduce you to several powerful frameworks, including decision
 **Key Concept**: Decision frameworks are structured tools that provide a systematic, bias-mitigating approach to evaluating options and making more rational, confident choices in complex situations. They are essential for moving beyond intuitive, often flawed, judgment.`,
       keyTakeaway: 'Decision frameworks are structured tools that help overcome cognitive biases and complexity, leading to more rational and confident choices.',
       actionItem: 'Reflect on a recent significant decision you made. Without judgment, consider if a structured approach might have changed your perspective or outcome.',
-      quiz: {
-        question: 'Why are decision frameworks particularly important in today\'s complex world?',
-        options: [
-          'They help mitigate cognitive biases and provide a structured approach to overwhelming choices.',
-          'They allow for faster, purely intuitive decision-making without much thought.',
-          'They are primarily used to delegate difficult decisions to others.',
-          'They eliminate the need for any personal judgment or critical thinking.',
-        ],
-        correct: 0,
-        explanation: 'Decision frameworks are crucial because they provide a structured method to navigate complex choices, helping to reduce the impact of cognitive biases and information overload that can lead to suboptimal outcomes.',
-      },
     },
   },
   {
@@ -1202,17 +965,6 @@ In this simplified example, Laptop B emerges as the top choice.
 **Key Takeaway**: Decision matrices provide a quantitative framework to compare multiple options against weighted criteria, promoting objective and transparent decision-making by revealing which option best aligns with your priorities.`,
       keyTakeaway: 'Decision matrices help objectively compare options by weighting criteria and scoring each option, leading to a calculated "best" choice.',
       actionItem: 'Choose a personal decision you\'re currently facing (e.g., where to eat, which movie to watch, a small purchase). Create a simple decision matrix with 3-4 options and 3-4 weighted criteria, then calculate the best choice.',
-      quiz: {
-        question: 'What is the primary purpose of assigning weights to criteria in a decision matrix?',
-        options: [
-          'To reflect the relative importance of each criterion to the decision-maker.',
-          'To artificially inflate the scores of preferred options.',
-          'To simplify the matrix by reducing the number of criteria.',
-          'To ensure all options receive an equal overall score.',
-        ],
-        correct: 0,
-        explanation: 'Assigning weights to criteria allows the decision-maker to quantify which factors are most important to them, ensuring that the final score accurately reflects their priorities and values in the decision.',
-      },
     },
   },
   {
@@ -1249,17 +1001,6 @@ By actively thinking about 'fixes,' you transform potential deal-breakers into s
 **Key Takeaway**: The Pros-Cons-Fixes framework enhances traditional decision-making by adding a proactive 'Fixes' step, encouraging mitigation strategies for negatives and fostering a problem-solving mindset.`,
       keyTakeaway: 'The Pros-Cons-Fixes framework adds a crucial step to traditional pros and cons lists by proactively identifying solutions for each disadvantage.',
       actionItem: 'Take a decision you\'ve been contemplating and apply the Pros-Cons-Fixes framework. Pay special attention to brainstorming creative and practical "fixes" for each con.',
-      quiz: {
-        question: 'What is the primary benefit of adding the "Fixes" component to a traditional Pros and Cons list?',
-        options: [
-          'It encourages proactive problem-solving and mitigation of potential negatives.',
-          'It makes the list longer and more visually appealing.',
-          'It eliminates the need to consider any cons at all.',
-          'It ensures that all decisions have a perfectly positive outcome.',
-        ],
-        correct: 0,
-        explanation: 'The "Fixes" component allows decision-makers to actively brainstorm solutions or strategies to address the identified disadvantages, transforming potential obstacles into manageable challenges and fostering a proactive mindset.',
-      },
     },
   },
   {
@@ -1297,17 +1038,6 @@ The genius of the Eisenhower Matrix lies in its ability to force clarity. By cat
 **Key Takeaway**: The Eisenhower Matrix provides a clear framework for prioritizing tasks and decisions by categorizing them into four quadrants based on their urgency and importance, encouraging focus on what truly matters.`,
       keyTakeaway: 'The Eisenhower Matrix helps prioritize tasks and decisions by classifying them as Urgent/Important, guiding you to "Do," "Decide/Schedule," "Delegate," or "Delete" them.',
       actionItem: 'List 5-7 tasks or decisions currently on your plate. Categorize each one into the four quadrants of the Eisenhower Matrix and identify at least one item you can "Delete" or "Delegate."',
-      quiz: {
-        question: 'According to the Eisenhower Matrix, which quadrant should you ideally spend most of your time in to foster long-term success and prevent crises?',
-        options: [
-          'Quadrant 2: Important but Not Urgent (Decide/Schedule)',
-          'Quadrant 1: Urgent & Important (Do)',
-          'Quadrant 3: Urgent but Not Important (Delegate)',
-          'Quadrant 4: Not Urgent & Not Important (Delete)',
-        ],
-        correct: 0,
-        explanation: 'Quadrant 2 focuses on proactive planning, relationship building, and preventative measures. By investing time here, you can prevent many tasks from becoming urgent crises in Quadrant 1, leading to greater long-term success and reduced stress.',
-      },
     },
   },
   {
@@ -1360,17 +1090,6 @@ Even with the best preparation, decisions can go awry. The "P" involves anticipa
 By systematically working through these four steps, the WRAP framework helps you navigate complex decisions with greater confidence, reducing the likelihood of regret and increasing your chances of success. It's an investment in your decision-making process that pays dividends.`,
       keyTakeaway: 'The WRAP framework helps make confident decisions by widening options, reality-testing assumptions, attaining emotional distance, and preparing for potential failures.',
       actionItem: 'Choose a significant decision you are currently facing. Apply each step of the WRAP framework (Widen, Reality-Test, Attain Distance, Prepare) to analyze your options and potential outcomes. Document your thoughts for each step.',
-      quiz: {
-        question: 'Which component of the WRAP framework encourages you to explicitly look for evidence that contradicts your initial assumptions?',
-        options: [
-          'R - Reality-Test Your Assumptions',
-          'W - Widen Your Options',
-          'A - Attain Distance Before Deciding',
-          'P - Prepare to Be Wrong',
-        ],
-        correct: 0,
-        explanation: 'The "Reality-Test Your Assumptions" step specifically advises seeking out disconfirming evidence and conducting small experiments to challenge your beliefs, rather than just confirming what you already suspect.',
-      },
     },
   },
   {
@@ -1404,17 +1123,6 @@ The crucial insight here is that **most decisions are Type 2**. Many organizatio
 **Key Takeaway**: Apply the Regret Minimization Framework for big life choices, and distinguish between Type 1 (irreversible) and Type 2 (reversible) decisions to match your deliberation process to the stakes involved.`,
       keyTakeaway: 'The Regret Minimization Framework helps align choices with long-term values, while distinguishing between reversible (Type 2) and irreversible (Type 1) decisions guides appropriate deliberation levels.',
       actionItem: 'Identify one significant life decision you might face in the next 5-10 years (e.g., career change, major move). Apply the Regret Minimization Framework to it. Then, categorize a recent small decision you made as Type 1 or Type 2 and reflect on whether you spent the appropriate amount of time deliberating.',
-      quiz: {
-        question: 'According to Jeff Bezos\'s framework, what is the key characteristic of a "Type 2" decision?',
-        options: [
-          'It is easily reversible and should be made quickly.',
-          'It is irreversible and requires extensive deliberation.',
-          'It involves high financial stakes and potential regret.',
-          'It is typically delegated to a team rather than made individually.',
-        ],
-        correct: 0,
-        explanation: 'Type 2 decisions are characterized by being easily reversible, meaning that if the choice proves suboptimal, it can be changed without significant cost or consequence. Therefore, these decisions should be made quickly to maintain momentum.',
-      },
     },
   },
   {
@@ -1448,17 +1156,6 @@ This shift from purely intuitive decision-making to a more structured, framework
 **Key Takeaway**: Effective decision-making involves understanding various frameworks and skillfully applying the most appropriate one (or combination) to the specific context and nature of the decision at hand.`,
       keyTakeaway: 'Mastering decision frameworks involves understanding their individual strengths and skillfully applying the most suitable one, or a combination, to any given decision context.',
       actionItem: 'Consider a decision you anticipate making in the near future (e.g., a holiday destination, a home improvement project, a new hobby). Write down which specific decision framework(s) you would use for this decision and briefly explain why each would be suitable.',
-      quiz: {
-        question: 'What is the primary factor in determining which decision framework is "best" for a particular situation?',
-        options: [
-          'The specific nature of the decision, its context, and the time available.',
-          'The framework that is most popular among peers or colleagues.',
-          'The framework that yields the fastest conclusion, regardless of accuracy.',
-          'The framework that requires the least amount of effort and thought.',
-        ],
-        correct: 0,
-        explanation: 'The most effective decision-maker understands that different frameworks are suited for different situations. The "best" choice depends on factors like the complexity of the decision, the number of options, the stakes involved, and the time constraints.',
-      },
     },
   },
   {
@@ -1504,17 +1201,6 @@ You've always dreamed of making a bigger impact, but also value financial securi
 This challenge is designed to push you to synthesize your learning and apply a multi-faceted approach to a complex, ambiguous decision.`,
       keyTakeaway: 'Complex decisions require integrating multiple frameworks, including the 10-10-10 rule for long-term perspective and opportunity cost analysis for evaluating foregone alternatives.',
       actionItem: 'For a current major decision in your life, apply the 10-10-10 rule to each of your top options. Then, explicitly identify the opportunity cost of choosing one option over the others. Write down your reflections.',
-      quiz: {
-        question: 'Considering the "Ultimate Decision Challenge" scenario (Job A, Job B, Job C), which of the following best represents a comprehensive application of the frameworks learned?',
-        options: [
-          'Using a decision matrix to weigh salary, growth, and impact, applying the 10-10-10 rule to gauge long-term satisfaction, and considering the opportunity cost of foregone values/benefits for each option.',
-          'Choosing Job B immediately because it offers the highest salary, without considering any other factors or frameworks.',
-          'Selecting Job C based purely on emotional appeal, ignoring potential financial drawbacks or future career limitations.',
-          'Delaying the decision indefinitely due to the complexity, hoping a clearer option will emerge without active analysis.',
-        ],
-        correct: 0,
-        explanation: 'A comprehensive approach involves using multiple frameworks. A decision matrix helps quantify criteria, the 10-10-10 rule provides long-term perspective, and opportunity cost highlights the trade-offs, all contributing to a well-rounded and structured decision.',
-      },
     },
   },
 ];
@@ -1550,17 +1236,6 @@ Understanding these twin forces — the potential for collective brilliance and 
 This journey into group decision making will provide practical tools to transform potentially chaotic discussions into structured, productive processes that lead to better choices for all involved.`,
       keyTakeaway: 'Group decision making presents both opportunities for enhanced outcomes through diverse perspectives and significant risks like groupthink, requiring specific strategies to navigate effectively.',
       actionItem: 'Reflect on a recent group decision you were part of. Did it feel productive? Were all voices heard? What were the positive and negative aspects?',
-      quiz: {
-        question: 'Which of the following best describes the core tension in group decision making?',
-        options: [
-          'Balancing the wisdom of crowds with the risk of groupthink.',
-          'Ensuring all members agree versus making quick decisions.',
-          'Prioritizing individual expertise over collective experience.',
-          'Focusing on creativity instead of practical implementation.',
-        ],
-        correct: 0,
-        explanation: 'The core tension in group decision making lies in harnessing the benefits of diverse perspectives and collective intelligence (wisdom of crowds) while actively preventing the negative effects of social conformity and premature consensus (groupthink).',
-      },
     },
   },
   {
@@ -1591,17 +1266,6 @@ However, violating these conditions can lead to disastrous results. If a group l
 Understanding these conditions is crucial for designing effective group processes. By consciously fostering diversity, ensuring independence of thought, leveraging decentralized knowledge, and implementing robust aggregation methods, organizations can unlock significant collective intelligence.`,
       keyTakeaway: 'The wisdom of crowds relies on diversity, independence, decentralization, and an effective aggregation mechanism to produce accurate collective judgments.',
       actionItem: 'Think of a decision your team needs to make. How could you apply the principles of diversity, independence, and decentralization to gather input? What aggregation method would you use?',
-      quiz: {
-        question: 'According to James Surowiecki, which of the following is NOT a necessary condition for a crowd to be "wise"?',
-        options: [
-          'Strong charismatic leadership to guide discussions.',
-          'Diversity of opinion among individuals.',
-          'Independence of individuals\' judgments.',
-          'A mechanism to aggregate individual opinions.',
-        ],
-        correct: 0,
-        explanation: 'Strong charismatic leadership can actually hinder the wisdom of crowds by influencing individual opinions and reducing independence, potentially leading to groupthink. The other options are all crucial conditions for a crowd to be wise.',
-      },
     },
   },
   {
@@ -1639,17 +1303,6 @@ While the wisdom of crowds highlights the potential for collective intelligence,
 By implementing these strategies, groups can transform from echo chambers into vibrant forums for robust debate, leading to more informed and resilient decisions.`,
       keyTakeaway: 'Preventing groupthink requires active leadership to encourage critical evaluation, foster impartial discussions, and legitimize dissenting opinions through structured roles like the devil\'s advocate.',
       actionItem: 'In your next group meeting, try to identify any potential symptoms of groupthink. If you notice any, consider how you might subtly introduce one of the prevention strategies discussed, such as asking a challenging question or suggesting a brief independent thought period.',
-      quiz: {
-        question: 'Which of the following is a symptom of groupthink?',
-        options: [
-          'Members actively seek out and discuss dissenting opinions.',
-          'There is a robust debate and critical evaluation of all alternatives.',
-          'Members engage in self-censorship to avoid disrupting group harmony.',
-          'Leaders openly state their preferences early to guide the discussion.',
-        ],
-        correct: 2,
-        explanation: 'Self-censorship is a key symptom of groupthink, where individuals withhold their doubts or disagreements to maintain group harmony, even if they believe the group\'s decision is flawed. The other options describe behaviors that prevent or are absent in groupthink.',
-      },
     },
   },
   {
@@ -1689,17 +1342,6 @@ The benefits are significant: it forces groups to critically examine their reaso
 By deliberately injecting critical analysis into group discussions, we move beyond superficial agreement to achieve genuine understanding and superior decision-making.`,
       keyTakeaway: 'Structured debate methods like Dialectical Inquiry and the Devil\'s Advocate role are essential for fostering critical thinking, challenging assumptions, and improving the quality of group decisions by legitimizing dissent.',
       actionItem: 'In your next team discussion about a new project or significant decision, volunteer to play the "devil\'s advocate" for a few minutes. Prepare by thinking of potential downsides, unstated assumptions, or alternative approaches, and present them constructively.',
-      quiz: {
-        question: 'What is the primary benefit of assigning a "devil\'s advocate" role in group decision making?',
-        options: [
-          'To ensure that one person is always responsible for questioning the leader\'s ideas.',
-          'To formally introduce constructive dissent and challenge assumptions, improving decision robustness.',
-          'To speed up the decision-making process by quickly identifying flaws.',
-          'To allow a specific individual to express personal grievances without consequence.',
-        ],
-        correct: 1,
-        explanation: 'The primary benefit of a devil\'s advocate is to formally introduce constructive dissent. This role legitimizes challenging the prevailing opinion, forcing the group to critically examine assumptions and potential flaws, which ultimately leads to more robust and well-vetted decisions.',
-      },
     },
   },
   {
@@ -1745,17 +1387,6 @@ The anonymity in Delphi reduces the influence of dominant personalities and allo
 Both NGT and Delphi provide powerful frameworks for leveraging collective intelligence in a systematic and fair manner, leading to more robust and widely accepted decisions.`,
       keyTakeaway: 'NGT combines silent idea generation, round-robin sharing, and individual ranking to foster broad participation in small groups, while the Delphi Method uses anonymous, iterative questionnaires with experts to achieve consensus without face-to-face meetings.',
       actionItem: 'Imagine you need to decide on the top 3 features for a new product. Gather 3-4 friends or colleagues and conduct a mini-NGT session. Follow the steps: silent idea generation, round-robin sharing, brief clarification, and individual ranking. Observe how different the outcome is from a free-form discussion.',
-      quiz: {
-        question: 'What is a key difference between the Nominal Group Technique (NGT) and the Delphi Method?',
-        options: [
-          'NGT requires face-to-face interaction, while Delphi typically uses anonymous, iterative questionnaires.',
-          'Delphi prioritizes silent idea generation, whereas NGT focuses on open group debate.',
-          'NGT is primarily for forecasting, while Delphi is for immediate decision-making.',
-          'Delphi ensures anonymity throughout, while NGT reveals individual votes publicly.',
-        ],
-        correct: 0,
-        explanation: 'NGT involves direct, structured interaction within a small group, progressing from silent generation to round-robin sharing and individual ranking. The Delphi Method, in contrast, is characterized by anonymity and iterative feedback through questionnaires, with participants typically not meeting in person, making it suitable for geographically dispersed experts.',
-      },
     },
   },
   {
@@ -1805,17 +1436,6 @@ Sociocracy and Holacracy, organizational governance systems, often utilize conse
 By consciously choosing the right approach for each decision, groups can optimize for speed, commitment, and overall effectiveness.`,
       keyTakeaway: 'Establishing clear decision rights and understanding the distinction between consensus (full agreement) and consent (no reasoned objection) are crucial for efficient and effective group decision making.',
       actionItem: 'For a decision your team needs to make soon, clarify the decision rights: Who is accountable? Who needs to be consulted? Then, discuss whether consensus or consent is the more appropriate level of agreement for this specific decision and why.',
-      quiz: {
-        question: 'What is the primary difference between "consensus" and "consent" in group decision making?',
-        options: [
-          'Consensus means everyone fully agrees and supports the decision, while consent means no one has a significant, reasoned objection.',
-          'Consent is a faster process than consensus, but results in less commitment.',
-          'Consensus is suitable for minor decisions, while consent is for major strategic choices.',
-          'Consent requires a majority vote, whereas consensus requires unanimous approval.',
-        ],
-        correct: 0,
-        explanation: 'Consensus implies that everyone in the group genuinely agrees with and supports the decision. Consent, on the other hand, means that while individuals might not view it as the absolute best option, they have no significant, reasoned objections and are willing to let the decision proceed. This distinction is vital for choosing the appropriate decision-making approach.',
-      },
     },
   },
   {
@@ -1844,17 +1464,6 @@ Your ability to influence and improve group decisions doesn't require you to be 
 The insights from this level empower you to not just participate in group decisions, but to actively shape them for the better.`,
       keyTakeaway: 'Reflecting on group dynamics, applying structured techniques, and fostering an environment of critical thinking are crucial steps for improving personal effectiveness in group decision making.',
       actionItem: 'Identify one recent group decision you were involved in that you believe could have been handled better. Write down which specific concept (e.g., groupthink prevention, NGT, decision rights) could have been applied and how it might have changed the outcome.',
-      quiz: {
-        question: 'What is a key personal takeaway from understanding concepts like groupthink and the wisdom of crowds?',
-        options: [
-          'That individual opinions are always superior to group decisions.',
-          'That group decisions are inherently flawed and should be avoided.',
-          'That conscious effort and structured approaches are needed to leverage group strengths and mitigate weaknesses.',
-          'That leaders are solely responsible for all successes and failures in group decisions.',
-        ],
-        correct: 2,
-        explanation: 'Understanding group dynamics like groupthink and the wisdom of crowds highlights that group decisions are neither inherently good nor bad. Instead, their quality depends on how well the group is managed and structured. Conscious effort and the application of learned techniques are essential for leveraging collective strengths and avoiding pitfalls.',
-      },
     },
   },
   {
@@ -1892,17 +1501,6 @@ Your process should aim to maximize the "wisdom of the crowd" while minimizing t
 This challenge will test your ability to synthesize and apply the entire toolkit of group decision-making strategies.`,
       keyTakeaway: 'Designing an effective group decision process for complex scenarios requires integrating clear decision rights, structured information gathering, bias mitigation techniques, and choosing an appropriate agreement level.',
       actionItem: 'Write a detailed outline (200-300 words) of your proposed decision-making process for the InnovateTech scenario, addressing all five points in the task. Justify your choices of techniques and approaches.',
-      quiz: {
-        question: 'In the InnovateTech scenario, if the steering committee wants to ensure a broad range of unbiased technical input from engineers across all three product lines without direct confrontation, which technique would be most suitable for gathering this specific input?',
-        options: [
-          'A traditional face-to-face brainstorming session with all VPs present.',
-          'Assigning one VP to be the "devil\'s advocate" for the re-architecture option.',
-          'Implementing a multi-round Delphi Method with anonymous submissions from key engineers.',
-          'Using the Nominal Group Technique (NGT) in a single meeting with all 500 employees.',
-        ],
-        correct: 2,
-        explanation: 'The Delphi Method is ideal for gathering unbiased technical input from a dispersed group of experts (engineers) without direct confrontation. Its anonymity and iterative feedback rounds help to reduce social pressures and biases, allowing for more objective and diverse contributions from each product line. Traditional brainstorming might be dominated by VPs, a single devil\'s advocate addresses groupthink in the committee, and NGT with 500 employees is impractical and not designed for anonymous, iterative expert input.',
-      },
     },
   },
 ];
@@ -1938,17 +1536,6 @@ Traditional decision-making tools, heavily reliant on probabilistic models, ofte
 **Key Concept**: Uncertainty differs from risk because it involves situations where outcomes or their probabilities are unknown or unknowable, especially in the case of 'unknown unknowns'.`,
       keyTakeaway: 'Decisions under uncertainty require different approaches than decisions under risk because the outcomes or their probabilities are unknown, particularly with "unknown unknowns."',
       actionItem: 'Think about a recent significant decision you made. Was it primarily under risk (known probabilities) or uncertainty (unknown probabilities/outcomes)? How did that distinction affect your approach?',
-      quiz: {
-        question: 'What is the primary difference between "risk" and "uncertainty" in decision theory?',
-        options: [
-          'Risk involves known outcomes with estimable probabilities, while uncertainty involves unknown outcomes or probabilities.',
-          'Risk refers to negative outcomes, while uncertainty refers to any unpredictable outcome.',
-          'Uncertainty is a subset of risk, dealing with less severe potential losses.',
-          'Risk is quantifiable, whereas uncertainty is always qualitative and subjective.',
-        ],
-        correct: 0,
-        explanation: 'According to Frank Knight\'s distinction, risk deals with situations where probabilities can be assigned to known outcomes, making them measurable. Uncertainty, however, involves situations where either the outcomes themselves are unknown, or their probabilities cannot be reliably estimated, making it unmeasurable.',
-      },
     },
   },
   {
@@ -1978,17 +1565,6 @@ Research in organizational psychology, such as by Stanley Budner in 1962, highli
 **Key Concept**: Ambiguity tolerance is the ability to accept and function effectively with incomplete, conflicting, or unclear information, reducing susceptibility to biases like the ambiguity effect.`,
       keyTakeaway: 'Ambiguity tolerance is a critical skill for decision-making under uncertainty, allowing individuals to operate effectively with incomplete information and avoid biases like the ambiguity effect.',
       actionItem: 'The next time you face a situation with incomplete information, try to pause and observe your immediate emotional reaction. Can you consciously reframe it as an opportunity for exploration rather than a threat?',
-      quiz: {
-        question: 'What is "ambiguity tolerance" in the context of decision-making?',
-        options: [
-          'The ability to comfortably make decisions with incomplete, conflicting, or vague information.',
-          'The tendency to avoid situations where outcomes are unclear.',
-          'A cognitive bias that causes people to overestimate known probabilities.',
-          'The skill of quickly finding definitive answers in complex situations.',
-        ],
-        correct: 0,
-        explanation: 'Ambiguity tolerance is the capacity to accept and function effectively in situations where information is incomplete or unclear. Individuals with high ambiguity tolerance are less perturbed by uncertainty and can navigate complex, novel situations more effectively, rather than avoiding them or seeking premature closure.',
-      },
     },
   },
   {
@@ -2018,17 +1594,6 @@ RDM helps decision-makers avoid the trap of "predict and provide," moving toward
 **Key Concept**: Robust Decision Making (RDM) focuses on identifying strategies that perform acceptably across a wide range of plausible future scenarios, rather than optimizing for a single, uncertainly predicted future.`,
       keyTakeaway: 'Robust Decision Making prioritizes strategies that are resilient and perform acceptably across many possible futures, rather than aiming for optimal performance in a single predicted future.',
       actionItem: 'Think about a long-term decision you need to make (e.g., career path, major purchase). List 2-3 very different plausible futures for the next 5-10 years. How would your initial decision perform in each of those futures? Can you modify it to be more robust?',
-      quiz: {
-        question: 'What is the primary goal of Robust Decision Making (RDM)?',
-        options: [
-          'To identify strategies that perform acceptably across a wide range of plausible future scenarios.',
-          'To predict the single most likely future with high accuracy and optimize for it.',
-          'To minimize the immediate costs of a decision, regardless of future outcomes.',
-          'To find the strategy that yields the highest possible return in the best-case scenario.',
-        ],
-        correct: 0,
-        explanation: 'RDM aims to find "robust" strategies that are resilient and perform "well enough" across a broad spectrum of plausible futures. It explicitly avoids relying on a single prediction of the future, recognizing the inherent uncertainty in complex systems and long-term planning.',
-      },
     },
   },
   {
@@ -2060,17 +1625,6 @@ By explicitly valuing these options, decision-makers can make better strategic c
 **Key Concept**: Real Options Thinking values the flexibility inherent in strategic decisions, allowing managers the right, but not the obligation, to take future actions based on evolving information and market conditions.`,
       keyTakeaway: 'Real options thinking values flexibility and the ability to adapt or defer irreversible decisions, recognizing that future choices themselves hold significant value, especially under uncertainty.',
       actionItem: 'Identify a current investment or project you are considering. Can you break it down into stages, where each stage buys you an "option" to proceed, defer, or abandon? How does framing it this way change your perspective on its value?',
-      quiz: {
-        question: 'What does "Real Options Thinking" primarily value in decision-making under uncertainty?',
-        options: [
-          'The flexibility to adapt future decisions based on new information or changing conditions.',
-          'The certainty of immediate returns from an investment.',
-          'The ability to accurately predict future market trends.',
-          'The lowest possible initial investment cost for a project.',
-        ],
-        correct: 0,
-        explanation: 'Real Options Thinking values the inherent flexibility in strategic decisions. It recognizes that the ability to expand, defer, abandon, or switch courses of action in response to evolving information adds significant value, especially when the future is uncertain. This contrasts with static analyses that assume a fixed path.',
-      },
     },
   },
   {
@@ -2115,17 +1669,6 @@ This iterative process helps you develop mental flexibility and create plans tha
 **Key Concept**: Scenario planning is a structured process to explore multiple plausible futures, helping decision-makers identify robust strategies and prepare for a range of eventualities rather than relying on a single prediction.`,
       keyTakeaway: 'Scenario-based decision making helps you prepare for a range of plausible futures by developing strategies that are robust across different potential environments, rather than trying to predict a single future.',
       actionItem: 'Choose a significant personal or professional decision you are currently facing. Apply steps 1-4 of scenario planning: identify the focal issue, key driving forces, select two critical uncertainties, and sketch out four plausible scenarios based on these uncertainties.',
-      quiz: {
-        question: 'What is the main purpose of using scenario planning in decision-making under uncertainty?',
-        options: [
-          'To explore a range of plausible future environments and identify strategies that are robust across them.',
-          'To accurately predict the single most likely future outcome for a given decision.',
-          'To reduce the number of variables considered in a complex decision.',
-          'To optimize a strategy for a predetermined, best-case future scenario.',
-        ],
-        correct: 0,
-        explanation: 'Scenario planning is designed not to predict one future, but to explore multiple plausible futures. By understanding how different strategies might perform in a variety of potential environments, decision-makers can identify strategies that are robust and resilient, preparing them for a wider range of eventualities.',
-      },
     },
   },
   {
@@ -2162,17 +1705,6 @@ Understanding Black Swans shifts our focus from forecasting to preparing for the
 **Key Concept**: Black Swan events are rare, high-impact, and unpredictable occurrences that are only explainable in hindsight, requiring strategies focused on building antifragility and resilience rather than prediction.`,
       keyTakeaway: 'Black Swan events are unpredictable, high-impact occurrences that defy traditional risk assessment, necessitating a shift from prediction to building resilience and antifragility through flexible and robust strategies.',
       actionItem: 'Consider a system or plan in your life (e.g., financial savings, career plan, project). How might a Black Swan event impact it? What small, low-cost actions could you take to increase its resilience or antifragility against such an event?',
-      quiz: {
-        question: 'Which of the following is NOT a characteristic of a "Black Swan" event as defined by Nassim Nicholas Taleb?',
-        options: [
-          'It is highly predictable given enough historical data.',
-          'It is an outlier, falling outside regular expectations.',
-          'It carries an extreme impact.',
-          'It is explainable and seemingly predictable only in hindsight.',
-        ],
-        correct: 0,
-        explanation: 'A defining characteristic of a Black Swan event is its unpredictability; it falls outside the realm of regular expectations and cannot be accurately predicted from historical data. It is only in hindsight that people often construct narratives to make it seem predictable, a phenomenon Taleb calls the "narrative fallacy."',
-      },
     },
   },
   {
@@ -2203,17 +1735,6 @@ In a rapidly changing world, the ability to make decisions not just despite unce
 **Key Takeaway**: Effective decision-making under uncertainty involves acknowledging the limits of our knowledge, embracing ambiguity, and building adaptive, resilient strategies that perform well across a range of plausible futures.`,
       keyTakeaway: 'Effective decision-making under uncertainty involves acknowledging the limits of our knowledge, embracing ambiguity, and building adaptive, resilient strategies that perform well across a range of plausible futures.',
       actionItem: 'Reflect on how your understanding of "uncertainty" has evolved throughout this level. How might you apply the concept of "informed ignorance" in your daily decision-making processes?',
-      quiz: {
-        question: 'What is meant by "informed ignorance" in the context of decision-making under uncertainty?',
-        options: [
-          'Consciously acknowledging the limits of our knowledge while still making adaptive and resilient decisions.',
-          'Making decisions based solely on intuition, ignoring available data.',
-          'The act of purposely withholding information to create uncertainty for others.',
-          'Believing that all future events are entirely random and uncontrollable.',
-        ],
-        correct: 0,
-        explanation: '"Informed ignorance" refers to the deliberate recognition of what we don\'t know, especially when facing deep uncertainty. It emphasizes that while complete knowledge is impossible, we can still make better decisions by designing strategies that are robust, flexible, and adaptive, rather than pretending to have perfect foresight.',
-      },
     },
   },
   {
@@ -2251,17 +1772,6 @@ This exercise is designed to help you synthesize the tools and mindsets we've di
 **Key Takeaway**: Integrating multiple frameworks like ambiguity tolerance, robust decision making, real options, and scenario planning is essential for developing adaptive and resilient strategies in highly uncertain environments.`,
       keyTakeaway: 'This challenge demonstrates that integrating multiple decision-making frameworks is crucial for developing adaptive and resilient strategies in complex, highly uncertain environments.',
       actionItem: 'Write down a brief strategic outline (200-300 words) for EcoTech Innovations, explicitly mentioning how you would apply at least three concepts from this level (e.g., Real Options, Scenario Planning, Robust Decision Making) to navigate the described uncertainties.',
-      quiz: {
-        question: 'In the EcoTech Innovations challenge, which approach best demonstrates an integrated strategy for navigating deep uncertainty?',
-        options: [
-          'Developing a product roadmap that includes staged investments (real options), stress-testing it against diverse market scenarios (scenario planning), and building supply chain redundancies (robust decision making).',
-          'Focusing all resources on predicting the competitor\'s breakthrough and investing heavily in a counter-technology as soon as possible.',
-          'Lobbying heavily for favorable government regulations and assuming market stability for the next five years.',
-          'Minimizing all R&D spending until all market uncertainties are resolved, even if it means losing market share.',
-        ],
-        correct: 0,
-        explanation: 'The best approach integrates multiple concepts: staged investments (real options) provide flexibility; stress-testing against scenarios helps understand performance across futures; and supply chain redundancies (robustness/antifragility) protect against shocks. This holistic strategy acknowledges uncertainty and builds adaptive capacity, rather than relying on prediction or avoidance.',
-      },
     },
   },
 ];
@@ -2305,17 +1815,6 @@ This level will delve into how emotions serve as information, the pitfalls of ig
 **Key Concept**: Emotional intelligence is not about being emotionless, but about understanding and skillfully managing emotions to enhance, rather than hinder, rational decision-making.`,
       keyTakeaway: 'Emotional intelligence is crucial for decision-making, enabling us to understand and manage our own emotions and those of others to make more effective choices.',
       actionItem: 'Reflect on a recent decision you made. Can you identify any emotions you were feeling at the time and how they might have influenced your choice?',
-      quiz: {
-        question: 'According to the lesson, what is a primary reason emotions were traditionally seen as detrimental to decision-making?',
-        options: [
-          'They were believed to introduce irrationality and bias.',
-          'They were too difficult to measure and quantify.',
-          'They slowed down the decision-making process significantly.',
-          'They always led to negative outcomes.',
-        ],
-        correct: 0,
-        explanation: 'Historically, emotions were often viewed as a source of irrationality that clouded judgment and led to biased decisions, leading to the belief that they should be suppressed for optimal choice-making.',
-      },
     },
   },
   {
@@ -2352,17 +1851,6 @@ Emotions provide information in several ways:
 Understanding emotions as information doesn't mean blindly following every feeling. Instead, it means acknowledging their presence, interpreting their signals, and integrating them with rational analysis. Ignoring them can lead to "rational" decisions that feel wrong or overlook crucial non-quantifiable factors. By listening to your emotional signals, you add a rich layer of data to your decision-making toolkit.`,
       keyTakeaway: 'Emotions serve as "somatic markers," providing rapid, subconscious information and gut feelings that guide our choices by signaling potential outcomes based on past experiences.',
       actionItem: 'Before making your next moderately important decision, pause and notice any physical sensations or "gut feelings" that arise. Consider what information these feelings might be trying to convey.',
-      quiz: {
-        question: 'Which concept, proposed by Antonio Damasio, describes the physical sensations or "gut feelings" that guide our decisions by associating past experiences with predicted outcomes?',
-        options: [
-          'Somatic markers',
-          'Cognitive biases',
-          'Emotional intelligence',
-          'Heuristic shortcuts',
-        ],
-        correct: 0,
-        explanation: 'Antonio Damasio\'s Somatic Marker Hypothesis describes how "somatic markers" – physical sensations or gut feelings – provide rapid, subconscious information that influences our decision-making by linking past experiences to potential future outcomes.',
-      },
     },
   },
   {
@@ -2408,17 +1896,6 @@ Recognizing the hot-cold empathy gap is the first step. Strategies to mitigate i
 By understanding this bias, you can make more robust decisions that account for the powerful, often unpredictable, influence of your emotional and physiological states.`,
       keyTakeaway: 'The hot-cold empathy gap causes us to misjudge the powerful influence of visceral states (like hunger or anger) on decisions when we are in a different emotional state, leading to poor predictions and choices.',
       actionItem: 'Before making a decision that involves potential future emotional or visceral states (e.g., committing to a diet, making a promise under pressure), pause and try to imagine yourself vividly in that "hot" state. How might your decision change?',
-      quiz: {
-        question: 'What does the hot-cold empathy gap primarily describe?',
-        options: [
-          'The tendency to underestimate the influence of visceral states on behavior when in a different emotional state.',
-          'The inability to feel empathy for others who are experiencing distress.',
-          'The difference in body temperature between two people during an argument.',
-          'The gap in understanding between logical and emotional thinkers.',
-        ],
-        correct: 0,
-        explanation: 'The hot-cold empathy gap refers to our systematic tendency to underestimate how much visceral drives (like hunger, anger, or arousal) influence our own and others\' attitudes and behaviors when we are not currently experiencing those drives.',
-      },
     },
   },
   {
@@ -2474,17 +1951,6 @@ Recognizing the detrimental effects of stress is the first step. Strategies incl
 By consciously managing stress, you can protect your cognitive resources and ensure that your decisions are based on clear thinking, not just the pressure of the moment.`,
       keyTakeaway: 'High levels of stress impair crucial cognitive functions like working memory, attention, and risk assessment, leading to poorer decision quality, emphasizing the need for stress management in decision-making.',
       actionItem: 'Identify one common source of stress in your life. For your next decision influenced by this stressor, try a brief mindfulness exercise (e.g., 2 minutes of deep breathing) before making your choice, and observe if it changes your approach.',
-      quiz: {
-        question: 'According to the Yerkes-Dodson Law, what is the relationship between stress/arousal and performance?',
-        options: [
-          'Performance increases with arousal up to an optimal point, then decreases.',
-          'Performance always decreases as arousal increases.',
-          'Performance always increases with arousal, without limit.',
-          'Arousal has no significant effect on performance.',
-        ],
-        correct: 0,
-        explanation: 'The Yerkes-Dodson Law states that performance improves with increased arousal (stress) up to a certain point, after which further increases in arousal lead to a decline in performance. There\'s an optimal level of stress for peak performance.',
-      },
     },
   },
   {
@@ -2535,17 +2001,6 @@ Psychologists have identified several effective strategies for regulating emotio
 Emotional regulation is a skill, not an innate trait. It requires consistent practice. Just like building a muscle, the more you consciously apply these strategies, the more adept you become at navigating your emotional landscape and making decisions that are aligned with your long-term goals and values. By mastering your inner state, you become a more deliberate, thoughtful, and ultimately, more effective decision-maker.`,
       keyTakeaway: 'Emotional regulation involves using strategies like cognitive reappraisal, mindfulness, and delay tactics to manage emotional responses, allowing for more deliberate and effective decision-making.',
       actionItem: 'Choose one emotional regulation technique (e.g., cognitive reappraisal or a "cooling off" period). The next time you feel a strong emotion influencing a decision, actively try to apply this technique and observe its effect on your thoughts and choices.',
-      quiz: {
-        question: 'Which emotional regulation strategy involves changing the way you think about a situation to alter its emotional impact?',
-        options: [
-          'Cognitive reappraisal',
-          'Expressive suppression',
-          'Emotional avoidance',
-          'Impulse acting',
-        ],
-        correct: 0,
-        explanation: 'Cognitive reappraisal is an emotional regulation strategy where you reframe or reinterpret a situation in a different light, thereby changing your emotional response to it. This allows for a more balanced perspective during decision-making.',
-      },
     },
   },
   {
@@ -2602,17 +2057,6 @@ The art of emotionally intelligent decision-making lies in knowing when to lean 
 The most effective decisions often involve a dynamic interplay: starting with intuition to quickly narrow down possibilities, then using analysis to critically evaluate the most promising options, and finally checking back with your refined intuition (informed by analysis) for a holistic assessment. Ignoring either system leaves you vulnerable – either to impulsive errors or to analysis paralysis.`,
       keyTakeaway: 'Effective decision-making balances fast, intuitive System 1 thinking, informed by somatic markers, with slow, analytical System 2 thinking, knowing when to trust each system based on experience, complexity, and stakes.',
       actionItem: 'For a decision you need to make soon, first jot down your initial "gut feeling" (System 1). Then, perform a brief analytical pros and cons list (System 2). Finally, compare your initial intuition with your analytical findings. Did they align, or did the analysis shift your perspective?',
-      quiz: {
-        question: 'How do somatic markers primarily function in the interplay between System 1 (intuitive) and System 2 (analytical) thinking, according to Antonio Damasio?',
-        options: [
-          'They act as a bridge, providing rapid emotional signals that guide System 2\'s analytical focus.',
-          'They replace System 2 analysis entirely, allowing for purely intuitive decisions.',
-          'They are only relevant for System 2, providing raw data for logical processing.',
-          'They are a form of cognitive bias that System 1 must overcome.',
-        ],
-        correct: 0,
-        explanation: 'Somatic markers, or gut feelings, serve as a bridge between System 1 and System 2. They provide rapid, emotional appraisals that act as warning or encouragement signals, guiding System 2\'s analytical attention towards or away from certain options, thus making the analytical process more efficient.',
-      },
     },
   },
   {
@@ -2662,17 +2106,6 @@ Mindful decision-making involves:
 Mindful decision-making is about bringing your full self – your rational mind, your emotional intelligence, and your present awareness – to the choices you make. It's a proactive approach that helps you cut through the noise, manage your mental resources, and make decisions that truly serve you and your objectives.`,
       keyTakeaway: 'Decision fatigue impairs judgment, leading to impulsive or avoidant choices; mindful decision-making, which involves pausing, observing emotions, and aligning choices with values, helps counteract fatigue and fosters better decisions.',
       actionItem: 'For the next week, identify 2-3 small, recurring decisions you make daily (e.g., what to wear, what to eat for lunch). Try to automate or batch these decisions to free up mental energy. Reflect on how this impacts your ability to tackle more important decisions later in the day.',
-      quiz: {
-        question: 'According to the lesson, which of the following is a common symptom of decision fatigue?',
-        options: [
-          'Increased impulsivity and tendency to stick with default options.',
-          'Enhanced creativity and problem-solving abilities.',
-          'Improved ability to consider all available options thoroughly.',
-          'A heightened sense of emotional clarity.',
-        ],
-        correct: 0,
-        explanation: 'Decision fatigue, as described by Roy Baumeister, leads to a depletion of mental energy, resulting in increased impulsivity, a tendency to avoid making decisions, or sticking with the easiest default options rather than making well-thought-out choices.',
-      },
     },
   },
   {
@@ -2715,17 +2148,6 @@ For each decision, apply the principles of emotional intelligence you've learned
 This challenge requires you to move beyond purely rational analysis and weave in the powerful insights from your emotional landscape. The goal is not just to make *a* decision, but to make a *well-considered, emotionally intelligent* decision.`,
       keyTakeaway: 'Applying emotional intelligence to complex decisions requires recognizing emotions as information, managing stress, regulating emotional responses, balancing intuition and analysis, and practicing mindful decision-making.',
       actionItem: 'Take the "Startup Dilemma" challenge. Write down your thought process and the specific emotional intelligence principles you would apply to each of the two decisions. Consider the potential outcomes of emotionally intelligent vs. purely reactive approaches.',
-      quiz: {
-        question: 'In the "Startup Dilemma" challenge, if you were to prioritize managing your emotional response to Dr. Sharma\'s departure before making a decision, which emotional intelligence principle would you be primarily applying?',
-        options: [
-          'Emotional regulation',
-          'Somatic marker hypothesis',
-          'Hot-cold empathy gap',
-          'Decision fatigue management',
-        ],
-        correct: 0,
-        explanation: 'Emotional regulation is the ability to influence which emotions you have, when you have them, and how you experience and express them. In this scenario, managing feelings of betrayal and panic before responding to Dr. Sharma is a direct application of emotional regulation to ensure a more thoughtful decision.',
-      },
     },
   },
 ];
@@ -2759,17 +2181,6 @@ In these scenarios, standard decision-making heuristics can fall short or even b
 Effective high-stakes decision-making requires a blend of analytical rigor, emotional intelligence, and robust frameworks. It's about moving beyond gut feelings and employing structured thinking to navigate ambiguity, assess risks, and commit to a course of action with conviction, even when perfect information is unattainable. This level will equip you with the tools to approach crises, negotiations, ethical dilemmas, and major strategic choices with greater clarity and confidence.`,
       keyTakeaway: 'High-stakes decisions are characterized by irreversibility, significant consequences, and high uncertainty, demanding structured frameworks and acute bias awareness beyond everyday choices.',
       actionItem: 'Reflect on a high-stakes decision you or someone you know recently faced. What made it high-stakes? What were the key factors and pressures involved?',
-      quiz: {
-        question: 'What is a defining characteristic of a high-stakes decision?',
-        options: [
-          'It involves significant, often irreversible, consequences and high uncertainty.',
-          'It can always be easily reversed if the outcome is negative.',
-          'It primarily relies on quick, intuitive judgments without much analysis.',
-          'It affects only a single individual with no broader impact.',
-        ],
-        correct: 0,
-        explanation: 'High-stakes decisions are defined by their significant, often irreversible, consequences and the inherent uncertainty surrounding their outcomes. They rarely allow for easy reversals and demand careful analysis.',
-      },
     },
   },
   {
@@ -2799,17 +2210,6 @@ While crises are inherently unpredictable, preparation is key. **Pre-mortem anal
 Another critical strategy is building **redundancy and resilience** into systems and teams. This means not relying on single points of failure, cross-training staff, and establishing clear communication protocols. During a crisis, clear leadership, decisive communication, and the ability to adapt as new information emerges are paramount. The goal is not perfection, but effective action that mitigates harm and sets the stage for recovery.`,
       keyTakeaway: 'Crisis decision-making requires rapid iteration through frameworks like the OODA Loop and proactive preparation like pre-mortem analysis to navigate high-stress, information-scarce environments.',
       actionItem: 'Consider a potential crisis in your personal or professional life. Conduct a mini pre-mortem: imagine it failed, and list three reasons why it might have failed. What preventative steps could you take?',
-      quiz: {
-        question: 'Which stage of the OODA Loop is considered the most critical by its creator, John Boyd, for shaping how one perceives and reacts to a situation?',
-        options: [
-          'Orient',
-          'Observe',
-          'Decide',
-          'Act',
-        ],
-        correct: 0,
-        explanation: 'John Boyd emphasized that the "Orient" stage is the most critical. It\'s where an individual\'s mental models, cultural traditions, and past experiences profoundly shape how they perceive and interpret the observed data, directly influencing subsequent decisions and actions.',
-      },
     },
   },
   {
@@ -2835,17 +2235,6 @@ A cornerstone of modern negotiation theory comes from the Harvard Negotiation Pr
 Effective negotiation also involves active listening, understanding the other party's underlying interests (not just their stated positions), and creatively brainstorming solutions that can expand the pie rather than just dividing it. The decision to make an offer, accept a counter, or walk away is a high-stakes one, demanding careful consideration of these principles.`,
       keyTakeaway: 'Successful negotiation decisions rely on understanding your BATNA, identifying the ZOPA, leveraging or mitigating anchoring bias, and focusing on mutual gain rather than just positions.',
       actionItem: 'Think about a recent negotiation you were involved in (e.g., buying something, discussing a project). How would understanding BATNA, ZOPA, and anchoring have changed your approach or outcome?',
-      quiz: {
-        question: 'What does a strong BATNA (Best Alternative to a Negotiated Agreement) primarily provide in a negotiation?',
-        options: [
-          'It gives you power by setting your walk-away point and minimum acceptable outcome.',
-          'It guarantees that you will reach an agreement with the other party.',
-          'It forces the other party to accept your initial offer without contention.',
-          'It eliminates all cognitive biases from the negotiation process.',
-        ],
-        correct: 0,
-        explanation: 'A strong BATNA provides power in a negotiation because it defines what you will do if an agreement is not reached. It sets your lowest acceptable terms, giving you the confidence to walk away from unfavorable deals.',
-      },
     },
   },
   {
@@ -2876,17 +2265,6 @@ Understanding different ethical frameworks can provide a structured way to analy
 In high-stakes scenarios, these frameworks often clash. A utilitarian choice might seem cold or unjust to an individual, while a deontological stance might lead to outcomes that harm many. The decision to recall a faulty product, for instance, might involve a utilitarian calculation of preventing widespread injury versus the financial cost, alongside a deontological duty to ensure product safety, and a virtue ethics perspective on what a responsible company would do. Ethical decision-making is rarely simple, requiring careful deliberation, empathy, and often, courage.`,
       keyTakeaway: 'Ethical dilemmas in high-stakes decisions can be analyzed using frameworks like utilitarianism (greatest good), deontology (duty-based rules), and virtue ethics (character-based), though their application often involves complex trade-offs.',
       actionItem: 'Consider a real-world ethical dilemma you\'ve encountered or read about. How would a utilitarian, deontological, and virtue ethics approach each advise a different course of action?',
-      quiz: {
-        question: 'Which ethical framework primarily focuses on the consequences of an action, aiming to produce the greatest good for the greatest number?',
-        options: [
-          'Utilitarianism',
-          'Deontology',
-          'Virtue Ethics',
-          'Existentialism',
-        ],
-        correct: 0,
-        explanation: 'Utilitarianism, championed by philosophers like Jeremy Bentham and John Stuart Mill, is a consequentialist ethical framework. It judges the morality of an action based on its outcome, specifically whether it maximizes overall happiness or welfare for the majority.',
-      },
     },
   },
   {
@@ -2940,17 +2318,6 @@ Imagine deciding between two investment opportunities:
 Based on Expected Value, Investment X appears to be the better long-term choice, despite its higher potential loss. These frameworks don't eliminate uncertainty, but they provide a rational structure to compare complex options.`,
       keyTakeaway: 'Structured frameworks like the decision matrix for career choices and Expected Value for investments provide a rational basis for personal high-stakes decisions by systematically evaluating options against weighted criteria and probabilistic outcomes.',
       actionItem: 'Use the decision matrix framework to evaluate a current personal high-stakes decision (e.g., buying a car, choosing a course of study, making a significant purchase). List at least 4 criteria and 3 options, then assign weights and scores.',
-      quiz: {
-        question: 'When using an Expected Value (EV) calculation for an investment, what does the EV represent?',
-        options: [
-          'The statistically probable average outcome of the investment over many trials.',
-          'The guaranteed profit or loss from a single investment.',
-          'The maximum potential gain achievable from the investment.',
-          'The minimum acceptable return that an investor would consider.',
-        ],
-        correct: 0,
-        explanation: 'Expected Value represents the long-term average outcome of a decision if it were repeated many times. It\'s a statistical prediction, not a guarantee for a single instance, helping to assess which option is better on average.',
-      },
     },
   },
   {
@@ -2992,17 +2359,6 @@ Effective bet sizing requires:
 Leaders must learn to make "big bets" when the expected value is high and the downside is manageable, while also knowing when to make smaller, more conservative bets or even fold. This requires a deep understanding of probabilistic thinking and a willingness to take calculated risks.`,
       keyTakeaway: 'Leadership decisions, particularly in hiring and resource allocation (bet sizing), are high-stakes due to their cascading organizational impact, requiring strategic frameworks that consider long-term value, risk, and potential for growth.',
       actionItem: 'Consider a significant resource allocation decision (time, money, or effort) you\'ve recently made or need to make. How did you "size your bet"? What factors influenced how much you committed, and how might a more structured approach to bet sizing improve future decisions?',
-      quiz: {
-        question: 'In the context of leadership and resource allocation, what does "bet sizing" primarily refer to?',
-        options: [
-          'Deciding how much resource (money, time, people) to commit to a specific course of action under uncertainty.',
-          'The practice of making small, incremental decisions to avoid large risks.',
-          'A strategy to bluff competitors into making unfavorable investments.',
-          'The process of evaluating past decisions to determine if they were successful.',
-        ],
-        correct: 0,
-        explanation: 'Bet sizing refers to the strategic decision of how much resource to allocate to a particular project or initiative, considering the potential upside, downside, and probability of success. It\'s about making calculated commitments under uncertainty.',
-      },
     },
   },
   {
@@ -3038,17 +2394,6 @@ Effective learning from high-stakes decisions requires a culture of **psychologi
 Leaders play a pivotal role in fostering this environment. By openly acknowledging their own mistakes and encouraging candid feedback, they create space for collective learning. The goal is to transform failures into valuable data points, not reasons for shame. This adaptive mindset allows individuals and organizations to continuously refine their decision-making processes, building resilience and improving future high-stakes outcomes.`,
       keyTakeaway: 'Learning from high-stakes decisions, whether successful or failed, is critical and best achieved through structured post-mortems and fostering a culture of psychological safety that encourages open feedback and adaptation.',
       actionItem: 'Choose a significant decision you made in the past year, regardless of its outcome. Conduct a mini-post-mortem: what was the goal, what happened, what did you learn, and what would you do differently next time?',
-      quiz: {
-        question: 'What is the primary purpose of conducting a post-mortem analysis after a high-stakes decision?',
-        options: [
-          'To identify what went well and what went wrong to improve future decision-making, without assigning blame.',
-          'To publicly assign blame for failures and reward individuals for successes.',
-          'To justify the initial decision to stakeholders and external parties.',
-          'To quickly forget about the decision and move on to new projects.',
-        ],
-        correct: 0,
-        explanation: 'A post-mortem analysis is a structured review aimed at learning from past decisions. Its primary purpose is to objectively identify contributing factors to success or failure, extract lessons learned, and improve processes for future decisions, focusing on learning rather than blame.',
-      },
     },
   },
   {
@@ -3081,17 +2426,6 @@ You are Alex Chen, CEO of "MediHealth Solutions," a leading BioPharma company de
 This scenario demands rapid assessment (OODA Loop), ethical reasoning (Utilitarianism vs. Deontology), negotiation strategy (even if it's with criminals, how do you manage the "offer"?), and leadership in the face of extreme uncertainty. There's no single "right" answer, but a structured approach will lead to a more defensible and effective outcome. You must act decisively, understanding the long-term ramifications of each choice.`,
       keyTakeaway: 'Navigating a complex crisis like a cyberattack requires integrating frameworks for crisis response, ethical decision-making, strategic communication, and resource allocation to manage extreme pressure and multifaceted consequences.',
       actionItem: 'Outline your immediate action plan as CEO Alex Chen. For each of the four immediate decisions (Crisis Response, Ethical Dilemma, Communication, Resource Allocation), describe your chosen action and briefly justify it using concepts learned in this level.',
-      quiz: {
-        question: 'In the "BioPharma Breach" challenge, if Alex Chen decides to pay the ransom to protect patient lives and the company\'s future, which ethical framework would primarily justify this decision?',
-        options: [
-          'Utilitarianism',
-          'Deontology',
-          'Virtue Ethics',
-          'Egoism',
-        ],
-        correct: 0,
-        explanation: 'Utilitarianism focuses on producing the greatest good for the greatest number. Paying the ransom, if it successfully restores critical data and prevents patient harm and massive company failure, could be justified from a utilitarian perspective as it minimizes overall suffering and maximizes positive outcomes for the largest group (patients, employees, company stakeholders).',
-      },
     },
   },
 ];
@@ -3131,17 +2465,6 @@ A **decision system** is a structured framework that guides how decisions are ma
 In this level, we'll delve into various components of robust decision systems. We'll learn about **decision journals** for tracking and reflection, **premortem analysis** for proactive risk identification, and **postmortem reviews** for learning from results. We'll also examine the utility of **checklists**, the power of **decision rituals**, and how organizations implement **structured decision processes** to achieve continuous improvement. The goal is to equip you with practical tools to move beyond reactive decision-making to a more deliberate, effective, and continuously improving practice. By externalizing and formalizing aspects of your decision process, you create a feedback loop that allows for consistent learning and adaptation.`,
       keyTakeaway: 'Implementing structured decision systems helps mitigate cognitive biases and emotional interference, leading to more consistent and effective choices over time.',
       actionItem: 'Reflect on a recent significant decision you made. Did you follow any particular process, or was it purely intuitive? What were the immediate outcomes?',
-      quiz: {
-        question: 'According to modern research, what is a primary benefit of approaching decision-making as a science with structured systems?',
-        options: [
-          'It helps mitigate cognitive biases and emotional interference.',
-          'It eliminates the need for intuition and experience.',
-          'It guarantees perfect outcomes for all decisions.',
-          'It significantly speeds up the decision-making process in all scenarios.',
-        ],
-        correct: 0,
-        explanation: 'Structured decision systems are designed to provide a framework that helps minimize the impact of cognitive biases and emotional interference, which are known to distort intuitive judgments, thereby improving decision quality and consistency. They don\'t eliminate intuition but rather complement it.',
-      },
     },
   },
   {
@@ -3184,17 +2507,6 @@ Keeping a decision journal offers several profound benefits:
 **Key Concept**: The value of a decision journal lies in creating a **feedback loop** that allows for the systematic comparison of predicted outcomes against actual outcomes, thereby improving the calibration of future judgments. It helps differentiate between a good decision (based on available information and sound reasoning) and a good outcome (which can be influenced by luck).`,
       keyTakeaway: 'A decision journal systematically logs choices, predictions, and outcomes, providing a crucial feedback loop to identify biases, improve forecasting, and learn from the decision-making process itself.',
       actionItem: 'Start a decision journal today. Pick one important decision you need to make in the next week and log it following the steps outlined, including your predictions and expected review date.',
-      quiz: {
-        question: 'What is the primary benefit of regularly reviewing your decision journal entries?',
-        options: [
-          'To identify recurring cognitive biases and improve the calibration of your predictions.',
-          'To prove that your initial decisions were always correct.',
-          'To solely focus on the outcomes rather than the decision process.',
-          'To avoid making any future decisions based on intuition.',
-        ],
-        correct: 0,
-        explanation: 'Regularly reviewing a decision journal allows you to identify patterns in your reasoning, spot recurring cognitive biases, and compare your predicted outcomes with actual results. This helps you to calibrate your judgment and improve your decision-making process over time, rather than just focusing on the outcomes.',
-      },
     },
   },
   {
@@ -3233,17 +2545,6 @@ A typical premortem exercise involves these steps:
 **Key Concept**: The **premortem** is a form of **prospective hindsight** that uses imaginative storytelling to bypass cognitive biases and proactively identify potential failure points in a plan or decision, leading to more robust strategies and better outcomes. It effectively 'stress-tests' a decision before implementation.`,
       keyTakeaway: 'Premortem analysis is a proactive technique where teams imagine a project\'s failure to identify potential risks and develop mitigation strategies before implementation, leveraging prospective hindsight to overcome optimism bias.',
       actionItem: 'For an upcoming personal or professional decision, try a mini-premortem. Imagine the worst-case scenario and list 3-5 distinct reasons why it failed. Then, brainstorm actions to prevent each of those reasons.',
-      quiz: {
-        question: 'What is the primary psychological mechanism a premortem analysis leverages to improve decision-making?',
-        options: [
-          'Prospective hindsight, by imagining future failure to identify present risks.',
-          'Retrospective analysis, by reviewing past successes to replicate them.',
-          'Confirmation bias, by reinforcing existing positive beliefs about a project.',
-          'Anchoring, by setting an initial positive expectation for the outcome.',
-        ],
-        correct: 0,
-        explanation: 'A premortem leverages prospective hindsight. By asking participants to imagine a future failure and work backward, it helps them identify potential risks and vulnerabilities that might be overlooked due to optimism bias or groupthink in a traditional planning session.',
-      },
     },
   },
   {
@@ -3284,17 +2585,6 @@ Decision auditing involves:
 **Key Concept**: While **postmortem reviews** offer retrospective learning from specific completed projects or decisions, **decision auditing** provides a broader, systematic evaluation of the ongoing quality of decision processes, fostering continuous improvement and organizational learning. Both are vital for building a robust decision system.`,
       keyTakeaway: 'Postmortem reviews facilitate learning from specific past decisions and projects, while decision auditing offers a continuous, systematic evaluation of decision-making processes to ensure ongoing quality and improvement.',
       actionItem: 'After your next significant personal or professional task is completed, conduct a mini-postmortem. List 3 things that went well and 3 things that could be improved, along with actionable steps for future similar tasks.',
-      quiz: {
-        question: 'What is the key difference between a postmortem review and decision auditing?',
-        options: [
-          'A postmortem reviews a specific completed project or decision, while decision auditing systematically evaluates the overall decision-making process over time.',
-          'A postmortem focuses on assigning blame, while decision auditing focuses on celebrating success.',
-          'A postmortem is conducted before a project starts, while decision auditing occurs after.',
-          'A postmortem only considers financial outcomes, while decision auditing considers all outcomes.',
-        ],
-        correct: 0,
-        explanation: 'A postmortem is a retrospective analysis of a specific completed project or decision to learn what went well and what went wrong. Decision auditing, on the other hand, is a broader, ongoing process of systematically evaluating the quality and effectiveness of an organization\'s or individual\'s decision-making processes over a period of time, aiming for continuous improvement.',
-      },
     },
   },
   {
@@ -3346,17 +2636,6 @@ A good checklist is concise, practical, and focuses on the "killer items" – th
 **Key Concept**: Checklists provide a simple yet powerful cognitive aid that standardizes decision processes, prevents critical oversights, and reinforces disciplined thinking, ultimately leading to more reliable and effective outcomes, especially in complex or high-stakes situations.`,
       keyTakeaway: 'Checklists are powerful tools for standardizing decision processes, preventing critical errors, and mitigating biases by ensuring all essential steps and considerations are consistently addressed.',
       actionItem: 'Create a decision checklist for a recurring, moderately complex decision you face (e.g., project approval, significant purchase, hiring). Focus on 5-9 essential, actionable items.',
-      quiz: {
-        question: 'According to Dr. Atul Gawande\'s work, what is the primary benefit of using checklists in complex situations?',
-        options: [
-          'They prevent failures due to memory lapses and oversights, even by experts under pressure.',
-          'They replace the need for expert knowledge and intuition entirely.',
-          'They significantly speed up decision-making by forcing quick choices.',
-          'They guarantee perfect outcomes for every decision made.',
-        ],
-        correct: 0,
-        explanation: 'Dr. Gawande\'s research emphasizes that checklists are not about replacing expertise but about preventing human errors caused by memory lapses, distractions, and oversights, especially in complex or high-stakes environments. They serve as cognitive aids to ensure critical steps are consistently followed.',
-      },
     },
   },
   {
@@ -3401,17 +2680,6 @@ At an organizational level, structured decision processes are vital for efficien
 **Key Concept**: Both personal decision-making rituals and formal organizational decision processes provide structure and consistency. Rituals help individuals manage cognitive and emotional states for better focus, while organizational processes ensure clarity, accountability, and efficiency in collective decision-making, leading to more robust and adaptable outcomes.`,
       keyTakeaway: 'Personal decision rituals enhance individual focus and clarity, while structured organizational processes ensure consistency, accountability, and efficiency in collective decision-making, both crucial for better outcomes.',
       actionItem: 'Identify one personal decision-making ritual you could adopt (e.g., 5 minutes of quiet reflection before a big decision, always listing pros/cons in a specific format). Try it for your next important choice.',
-      quiz: {
-        question: 'What is a primary benefit of establishing an organizational decision-making process like a RACI matrix?',
-        options: [
-          'It clarifies roles and responsibilities, preventing confusion and ensuring accountability in decision-making.',
-          'It eliminates the need for any individual to make a decision, relying solely on automation.',
-          'It ensures all decisions are made by a single, high-level authority.',
-          'It guarantees immediate consensus on all complex issues without discussion.',
-        ],
-        correct: 0,
-        explanation: 'An organizational decision-making process like a RACI matrix (Responsible, Accountable, Consulted, Informed) is designed to clarify who is responsible for what action, who is accountable for the outcome, who needs to be consulted before a decision, and who needs to be informed afterward. This structure prevents confusion, ensures accountability, and streamlines collective decision-making.',
-      },
     },
   },
   {
@@ -3442,17 +2710,6 @@ No single tool is a magic bullet. The real power comes from integrating these co
 Ultimately, mastering decision-making is a journey, not a destination. It involves humility, a willingness to confront your own biases, and a commitment to structured learning. By consciously building and refining your decision system, you move beyond reactive choices to become a more deliberate, effective, and resilient decision-maker. This impacts not only your personal success but also the success of any team or organization you are a part of.`,
       keyTakeaway: 'Building an effective decision system involves intentionally integrating tools like journals, premortems, and checklists, embracing feedback, prioritizing clarity, adapting to context, and committing to continuous improvement.',
       actionItem: 'Review the tools discussed in this level (decision journals, premortems, postmortems, checklists, rituals). Which 2-3 resonate most with you, and how could you realistically start integrating them into your personal decision system?',
-      quiz: {
-        question: 'What is the primary purpose of integrating various tools like decision journals and premortems into a personalized decision system?',
-        options: [
-          'To create a coherent framework for continuous learning and improvement in decision-making.',
-          'To eliminate the need for any personal judgment or intuition in decision-making.',
-          'To guarantee perfect outcomes for all future decisions, regardless of external factors.',
-          'To simplify decision-making to the point where no effort or reflection is required.',
-        ],
-        correct: 0,
-        explanation: 'The primary purpose of integrating various decision tools into a system is to establish a coherent framework that supports continuous learning. This system allows for the systematic application of different techniques to gather data, reflect on choices, anticipate risks, and learn from outcomes, leading to ongoing improvement in decision quality.',
-      },
     },
   },
   {
@@ -3497,17 +2754,6 @@ Your design should include:
 This challenge is about creating a practical, actionable framework that you can start using immediately. It's your blueprint for becoming a more deliberate and effective decision-maker. Remember, the best system is the one you actually use and continuously improve.`,
       keyTakeaway: 'The challenge is to design a personalized decision-making system by integrating at least three tools from this level, outlining its process for specific decision types, and planning for its continuous refinement.',
       actionItem: 'Complete the challenge: Design your personal decision-making system, outlining your target decisions, selected tools, step-by-step process, anticipated benefits, and plan for iteration.',
-      quiz: {
-        question: 'When designing a personal decision-making system, what is the most crucial consideration for its long-term effectiveness?',
-        options: [
-          'Selecting tools that are most impactful for your specific needs and decision challenges, and committing to continuous refinement.',
-          'Incorporating every single tool learned in the module, regardless of relevance.',
-          'Ensuring the system is extremely complex to cover all theoretical possibilities.',
-          'Designing a system that requires no effort or review once established.',
-        ],
-        correct: 0,
-        explanation: 'The most crucial consideration for a personal decision-making system\'s long-term effectiveness is its relevance to your specific needs and challenges, along with a commitment to continuous refinement. An overly complex or irrelevant system will likely be abandoned, while a tailored and adaptable one will foster ongoing improvement.',
-      },
     },
   },
 ];
@@ -3543,17 +2789,6 @@ Furthermore, we'll examine the powerful concept of compound decision effects, wh
 By the end of this level, you won't just be making better decisions; you'll be deciding *better*, with a deeper understanding of yourself and the profound impact of your choices.`,
       keyTakeaway: 'Decision Mastery is about integrating all learned principles, developing a personal decision philosophy, and continuously refining one\'s approach for lifelong excellence in making choices.',
       actionItem: 'Reflect on a significant decision you made in the past year. What factors influenced it, and how might your current knowledge have changed your approach?',
-      quiz: {
-        question: 'What is a primary focus of Decision Mastery & Integration?',
-        options: [
-          'Developing a personal decision philosophy and integrating all prior knowledge.',
-          'Learning entirely new, advanced statistical models for decision-making.',
-          'Focusing exclusively on eliminating all cognitive biases through intensive training.',
-          'Memorizing a comprehensive list of all possible decision frameworks.',
-        ],
-        correct: 0,
-        explanation: 'Decision Mastery & Integration emphasizes synthesizing previous knowledge, refining intuition, and developing a personal decision philosophy that aligns with one\'s values and goals. It\'s about a holistic, integrated approach rather than just new tools or singular focus areas.',
-      },
     },
   },
   {
@@ -3579,17 +2814,6 @@ Malcolm Gladwell, in his book *Blink*, popularized the concept of "thin-slicing"
 Cultivating decision intuition involves deliberate practice, seeking diverse experiences, actively reflecting on outcomes, and being open to feedback. It's a continuous process of learning and refining your internal models, allowing you to make quicker, more effective decisions when the situation demands it, while still knowing when to pause and engage System 2.`,
       keyTakeaway: 'Expert intuition is a developed skill based on pattern recognition from extensive experience and feedback in predictable environments, serving as a valuable complement to deliberate analytical thinking.',
       actionItem: 'Identify a domain where you have significant experience. Recall a time you made a quick, intuitive decision that turned out well. What patterns or cues did you likely recognize subconsciously?',
-      quiz: {
-        question: 'According to Kahneman and Tversky, what is expert intuition primarily a function of?',
-        options: [
-          'System 1 thinking, developed through extensive experience and clear feedback.',
-          'Purely System 2 analytical processing, sped up over time.',
-          'Innate, untrainable psychic abilities.',
-          'Random chance and lucky guesses.',
-        ],
-        correct: 0,
-        explanation: 'Expert intuition is primarily a function of System 1 thinking, which, in experts, becomes highly refined through extensive experience and consistent, clear feedback in a regular environment. It\'s not random or purely analytical, but a trained skill.',
-      },
     },
   },
   {
@@ -3617,17 +2841,6 @@ Determining the appropriate balance requires assessing several factors: the stak
 By consciously evaluating these trade-offs, you can avoid both impulsive mistakes and debilitating indecision, making choices that are not only sound but also timely.`,
       keyTakeaway: 'Mastering the speed vs. quality trade-off means assessing the unique context of each decision, weighing the costs of delay against the costs of error to determine the appropriate level of analytical rigor.',
       actionItem: 'Think of a recent decision you made. Did you prioritize speed or quality? In hindsight, was that the right prioritization given the stakes and context? Why or why not?',
-      quiz: {
-        question: 'In which scenario would prioritizing decision speed likely be more critical than exhaustive quality?',
-        options: [
-          'An emergency room doctor diagnosing a critical patient.',
-          'A company planning its five-year strategic market entry into a new country.',
-          'An individual deciding on a retirement investment portfolio.',
-          'A government committee drafting a new constitutional amendment.',
-        ],
-        correct: 0,
-        explanation: 'In an emergency room, the cost of delay (e.g., patient\'s life) is often extremely high, making rapid, "good enough" decisions critical. The other scenarios involve high stakes but also allow for, and often demand, more thorough, quality-focused analysis due to the lower cost of delay.',
-      },
     },
   },
   {
@@ -3659,17 +2872,6 @@ Developing this philosophy requires deep self-awareness. It involves understandi
 Your personal decision philosophy isn't static; it evolves with experience and reflection. Regularly revisiting and refining it ensures that your decision-making remains aligned with who you are and who you aspire to be, fostering greater consistency, integrity, and effectiveness in your choices.`,
       keyTakeaway: 'Developing a personal decision philosophy, through meta-decision making, establishes a foundational set of values and principles that guide consistent, self-aware, and ethically aligned choices.',
       actionItem: 'Draft 3-5 core principles that you believe should guide your most important decisions. Consider your values, ethical stance, and desired long-term outcomes.',
-      quiz: {
-        question: 'What does "meta-decision making" primarily involve?',
-        options: [
-          'Deciding *how* to make decisions, often leading to a personal decision philosophy.',
-          'Making decisions about which meta-analysis to use for research.',
-          'Only making decisions that affect other decision-making processes.',
-          'Delegating all decision-making responsibilities to a higher authority.',
-        ],
-        correct: 0,
-        explanation: 'Meta-decision making is the act of deciding *how* one will go about making decisions. This often culminates in the development of a personal decision philosophy, which outlines the principles, values, and approaches one will use when faced with choices.',
-      },
     },
   },
   {
@@ -3699,17 +2901,6 @@ Effective teaching of decision skills involves breaking down complex ideas into 
 By practicing these techniques, you not only empower others but also deepen your own understanding of the underlying principles. Articulating complex ideas forces you to clarify your own thoughts, reinforcing your mastery.`,
       keyTakeaway: 'Teaching decision skills effectively involves simplifying concepts, using concrete examples, and engaging learners through interactive methods to overcome the "curse of knowledge" and foster genuine understanding.',
       actionItem: 'Choose one decision-making framework (e.g., decision matrix, pros/cons list, expected value). Explain it to a friend, family member, or colleague using a real-world example they can relate to. Pay attention to their understanding and questions.',
-      quiz: {
-        question: 'What is the "curse of knowledge" in the context of teaching decision skills?',
-        options: [
-          'Difficulty for a knowledgeable person to explain concepts from a beginner\'s perspective.',
-          'The inability of less knowledgeable people to grasp complex ideas.',
-          'The tendency to overestimate one\'s own decision-making abilities.',
-          'A psychological bias where people prefer familiar decision methods.',
-        ],
-        correct: 0,
-        explanation: 'The "curse of knowledge" refers to the difficulty experienced by a knowledgeable person in understanding problems or explaining concepts from the perspective of someone less knowledgeable. It\'s a common barrier to effective teaching, as the expert forgets what it\'s like not to know the information.',
-      },
     },
   },
   {
@@ -3737,17 +2928,6 @@ Understanding compound decision effects encourages a shift in perspective from v
 By recognizing the compounding nature of your choices, you can become more intentional about the small decisions you make daily, understanding that they are not just isolated incidents but building blocks for your future. This awareness empowers you to proactively steer your life and work towards desired long-term goals.`,
       keyTakeaway: 'Small, consistent decisions compound over time, leading to significant long-term outcomes and shaping future paths, underscoring the importance of intentionality even in seemingly minor choices.',
       actionItem: 'Identify one small daily decision you make (e.g., what to eat for breakfast, how to start your workday). Reflect on how this decision, if consistently applied over a year, could compound into a significant positive or negative outcome.',
-      quiz: {
-        question: 'What is the core idea behind compound decision effects?',
-        options: [
-          'Small, consistent decisions accumulate over time to create significant long-term outcomes.',
-          'Major decisions always have a larger impact than minor ones.',
-          'Decisions always become easier to make as time progresses.',
-          'Only financial decisions exhibit compounding effects.',
-        ],
-        correct: 0,
-        explanation: 'Compound decision effects refer to how seemingly insignificant, repeated choices build upon each other over time, leading to substantial and often unforeseen long-term results, similar to how compound interest works.',
-      },
     },
   },
   {
@@ -3780,17 +2960,6 @@ Cultivating wisdom is a continuous journey, not a destination. It involves consi
 This reflection encourages you to consider not just *what* you decide, but *how* you decide, and *who* you become through your choices.`,
       keyTakeaway: 'Wise judgment transcends mere intelligence by integrating experience, empathy, humility, and an ethical framework to make context-sensitive decisions that serve the greater good, embodying practical wisdom (*phronesis*).',
       actionItem: 'Think of someone you consider wise. What qualities do they possess that contribute to their wise judgment? How do these qualities manifest in their decision-making process?',
-      quiz: {
-        question: 'According to Aristotle, what does *phronesis* (practical wisdom) primarily involve?',
-        options: [
-          'The ability to deliberate well about what is good and advantageous for living a good life, integrating context and moral implications.',
-          'Mastering logical deduction and abstract mathematical reasoning.',
-          'Possessing an encyclopedic knowledge of all facts and figures.',
-          'Making decisions based purely on emotional responses and gut feelings.',
-        ],
-        correct: 0,
-        explanation: 'Aristotle\'s *phronesis* refers to practical wisdom, which is the ability to deliberate well about what is good and advantageous for living a good life, integrating context-specific knowledge, ethical considerations, and a nuanced understanding of human affairs. It\'s more than just logic or raw knowledge.',
-      },
     },
   },
   {
@@ -3823,17 +2992,6 @@ Your path to decision excellence is uniquely yours. It's a blend of analytical r
 The challenge now is to take these integrated insights and apply them consistently. Your journey as a masterful decider has just begun.`,
       keyTakeaway: 'Achieving lifelong decision excellence requires a continuous commitment to learning, reflection, adaptability, and ethical grounding, embracing uncertainty and integrating all decision-making skills into a personal, evolving practice.',
       actionItem: 'Develop a personal "Decision Excellence Plan." Outline 2-3 specific practices (e.g., weekly decision journal, seeking feedback on major choices, regularly reviewing your decision philosophy) you will commit to implementing over the next month to foster continuous improvement.',
-      quiz: {
-        question: 'What is a key characteristic of "lifelong decision excellence"?',
-        options: [
-          'It is a continuous process of learning, adapting, and refining one\'s decision-making approach.',
-          'It involves reaching a point where no further improvement in decision-making is possible.',
-          'It focuses solely on analytical models, disregarding intuition and emotion.',
-          'It requires avoiding all uncertain situations to ensure perfect outcomes.',
-        ],
-        correct: 0,
-        explanation: 'Lifelong decision excellence is not a static achievement but an ongoing commitment to continuous learning, reflection, adaptability, and refinement. It embraces uncertainty and integrates all facets of decision-making, rather than seeking an endpoint or avoiding complex situations.',
-      },
     },
   },
 ];

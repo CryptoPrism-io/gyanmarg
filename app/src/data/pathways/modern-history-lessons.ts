@@ -211,33 +211,6 @@ Understanding how democracies collapsed in the 1930s isn't just history—it's a
     },
   },
   {
-    id: "modhist-004",
-    title: "Interwar Period Understanding",
-    type: "quiz",
-    duration: 8,
-    xpReward: 150,
-    content: {
-      overview: "Test your grasp of how WWI's aftermath created conditions for WWII and totalitarian rise.",
-      mainContent: `## Knowledge Check: Between the Wars
-
-The period 1918-1939 determined the 20th century's trajectory. Understanding how peace failed, democracies collapsed, and extremism triumphed reveals critical lessons about institutional fragility and social psychology.
-
-These aren't distant historical curiosities—they're case studies in how civilized societies can descend into barbarism when economic crisis meets political dysfunction.`,
-      keyTakeaway: "The interwar period demonstrates that democracy's survival requires not just institutions but economic stability, political competence, and vigilance against extremism.",
-      quiz: {
-        question: "What was the fundamental strategic flaw in the Treaty of Versailles according to Marshal Foch and later historians?",
-        options: [
-          "It humiliated Germany enough to create resentment but didn't eliminate its capacity for resurgence",
-          "It was too lenient on Germany, allowing immediate military rebuilding",
-          "It failed to establish any mechanism for enforcing its terms",
-          "It divided Germany into too many separate states weakening European stability",
-        ],
-        correct: 0,
-        explanation: "The Versailles Treaty's fatal flaw was being simultaneously too harsh and too lenient. It imposed humiliating terms (war guilt, reparations, territory loss) that created intense German resentment and nationalism, but it didn't genuinely prevent German recovery. Unlike post-WWII total occupation and reconstruction, Versailles left Germany's industrial base, population, and eventual capability intact. This combination of resentment plus capacity guaranteed revisionism—exactly what Hitler exploited.",
-      },
-    },
-  },
-  {
     id: "modhist-005",
     title: "World War II: Total War",
     type: "concept",
@@ -367,33 +340,6 @@ These early years established Cold War's structure: ideological competition, nuc
     },
   },
   {
-    id: "modhist-007",
-    title: "Cold War and Modern Conflict",
-    type: "quiz",
-    duration: 8,
-    xpReward: 150,
-    content: {
-      overview: "Test your understanding of WWII's transformation into Cold War and its lasting implications.",
-      mainContent: `## Knowledge Check: Global Conflict Evolution
-
-World War II and the Cold War established the international order we still inhabit—nuclear deterrence, alliance systems, ideological competition, and proxy warfare all emerged from this period.
-
-Understanding these conflicts' dynamics reveals enduring patterns in how great powers compete while avoiding direct confrontation.`,
-      keyTakeaway: "WWII and Cold War dynamics—total war, nuclear deterrence, proxy conflict, ideological competition—continue shaping international relations today.",
-      quiz: {
-        question: "Why did the U.S. implement the Marshall Plan, providing massive economic aid to rebuild Western Europe including former enemy Germany?",
-        options: [
-          "Economic recovery would prevent communist electoral victories and Soviet expansion in Western Europe",
-          "Moral obligation to help rebuild nations damaged by the war",
-          "Creating future trading partners to benefit American businesses",
-          "Terms of the peace treaties required substantial reconstruction assistance",
-        ],
-        correct: 0,
-        explanation: "The Marshall Plan was strategic containment, not charity. War-devastated economies created conditions for communist parties to win democratic elections in France, Italy, and elsewhere. By rebuilding prosperity, the U.S. removed economic desperation that might drive voters toward communism. The $13 billion investment prevented Soviet expansion more effectively than military force could. Former enemy Germany received aid precisely because its recovery was essential to containing the new adversary—the Soviet Union.",
-      },
-    },
-  },
-  {
     id: "modhist-008",
     title: "Decolonization and the New World Order",
     type: "concept",
@@ -490,17 +436,6 @@ The roots of the conflict can be traced back to the unresolved issues of World W
 **Key Concept**: World War II was a **total war** fought on an unprecedented global scale, driven by aggressive expansionist ideologies and resulting in catastrophic human and material costs, fundamentally reshaping the 20th century.`,
       keyTakeaway: 'World War II was the most devastating conflict in human history, characterized by its global reach, total mobilization, and profound impact on international relations and human society.',
       actionItem: 'Reflect on a historical event you already know about WWII. How does its scale compare to other major conflicts you\'ve studied?',
-      quiz: {
-        question: 'Which of the following best describes the global reach and impact of World War II?',
-        options: [
-          'It was a localized European conflict with minor colonial involvement.',
-          'It was primarily a naval war between Great Britain and Germany.',
-          'It was a total war involving over 100 million people across multiple continents, resulting in 70-85 million deaths.',
-          'It was a series of unrelated regional conflicts that coincidentally occurred at the same time.',
-        ],
-        correct: 2,
-        explanation: 'World War II was an unparalleled global conflict, mobilizing vast populations and resources across nearly every continent, and leading to an immense loss of life far beyond any previous war. It was far from localized or solely naval, impacting global demographics and politics for decades.',
-      },
     },
   },
   {
@@ -526,17 +461,6 @@ The final catalyst for war was Hitler's demand for the Polish Corridor and the f
 **Key Concept**: The rise of Nazi Germany, fueled by post-WWI grievances, economic crisis, Hitler's totalitarian ideology, and the failure of international appeasement, directly led to the invasion of Poland and the outbreak of World War II.`,
       keyTakeaway: 'The aggressive expansionist policies of Nazi Germany, driven by Hitler\'s totalitarian ideology and enabled by international appeasement, were the primary cause of World War II\'s outbreak in Europe.',
       actionItem: 'Research the concept of "appeasement" in international relations. Do you think it was a reasonable strategy at the time, or an inevitable failure? Justify your answer.',
-      quiz: {
-        question: 'Which event is generally considered the immediate trigger for Great Britain and France declaring war on Germany, officially starting World War II in Europe?',
-        options: [
-          'The annexation of Austria (Anschluss) in March 1938.',
-          'The Munich Agreement, ceding the Sudetenland to Germany in September 1938.',
-          'The signing of the Molotov-Ribbentrop Pact with the Soviet Union in August 1939.',
-          'The German invasion of Poland on September 1, 1939.',
-        ],
-        correct: 3,
-        explanation: 'While earlier aggressive acts by Hitler went unchecked, the invasion of Poland on September 1, 1939, crossed a clear line. Great Britain and France had guaranteed Poland\'s independence, and this act of aggression directly led to their declarations of war two days later.',
-      },
     },
   },
   {
@@ -566,17 +490,6 @@ Key turning points included the **Battle of Midway** (June 1942), where the U.S.
 **Key Concept**: The Eastern Front was characterized by massive, brutal land warfare driven by ideological extermination, while the Pacific War was dominated by naval power, air superiority, and the strategic "island hopping" campaign against a fiercely resistant Japanese Empire.`,
       keyTakeaway: 'The Eastern Front and the Pacific War represented two fundamentally different theaters of WWII, with the former being an unprecedented land war of annihilation and the latter a vast naval and island-hopping campaign.',
       actionItem: 'Compare the strategic objectives of Germany on the Eastern Front with Japan\'s objectives in the Pacific. How did these objectives shape the nature of combat in each theater?',
-      quiz: {
-        question: 'What was a key strategic difference between the Eastern Front and the Pacific War?',
-        options: [
-          'The Eastern Front was primarily a naval conflict, while the Pacific War was focused on tank battles.',
-          'The Eastern Front involved mostly trench warfare, while the Pacific War utilized Blitzkrieg tactics.',
-          'The Eastern Front was a vast land war of attrition, while the Pacific War was dominated by naval power and island-hopping.',
-          'The Eastern Front saw limited combat due to harsh conditions, unlike the continuous fighting in the Pacific.',
-        ],
-        correct: 2,
-        explanation: 'The Eastern Front was characterized by massive land armies, brutal attrition, and vast territorial gains/losses. The Pacific War, in contrast, was defined by the immense distances of the ocean, the crucial role of aircraft carriers, and the "island hopping" strategy to secure strategic locations.',
-      },
     },
   },
   {
@@ -602,17 +515,6 @@ The breakout from Normandy was achieved in late July with **Operation Cobra**, l
 **Key Concept**: D-Day, the Allied invasion of Normandy on June 6, 1944, was the largest amphibious assault in history, creating a crucial Western Front that led to the liberation of France and significantly hastened the defeat of Nazi Germany.`,
       keyTakeaway: 'D-Day was a monumental and strategically vital operation that opened the Western Front, forcing Nazi Germany into a two-front war and setting the stage for the liberation of Western Europe.',
       actionItem: 'Imagine you are an Allied military planner preparing for D-Day. What were the three most critical factors you would need to ensure for the operation\'s success?',
-      quiz: {
-        question: 'What was the primary strategic objective of D-Day (Operation Overlord)?',
-        options: [
-          'To capture Berlin directly from the English Channel.',
-          'To establish a secure beachhead in France to begin the liberation of Western Europe and open a second front.',
-          'To divert German forces from the Eastern Front without launching a full invasion.',
-          'To destroy the German Navy in a decisive naval battle.',
-        ],
-        correct: 1,
-        explanation: 'D-Day\'s main goal was to establish a large and secure foothold on the Normandy coast. This beachhead was essential for the massive influx of troops and supplies needed to push inland, liberate France, and ultimately advance into Germany, thereby opening a crucial second front against the Nazi regime.',
-      },
     },
   },
   {
@@ -638,17 +540,6 @@ This "Final Solution" was formalized at the **Wannsee Conference** in January 19
 **Key Concept**: The Holocaust was the Nazi regime's systematic, state-sponsored genocide of six million Jews and millions of other victims, driven by an extreme racist ideology and executed through discriminatory laws, ghettos, mobile killing squads, and industrial-scale extermination camps.`,
       keyTakeaway: 'The Holocaust was a meticulously planned and executed genocide by the Nazi regime, demonstrating the horrific consequences of unchecked hatred and the failure of humanity to intervene.',
       actionItem: 'Research the story of one Holocaust survivor, such as Elie Wiesel or Anne Frank. Reflect on their experiences and write a short paragraph about the lessons you draw from their testimony.',
-      quiz: {
-        question: 'Which event marked a significant escalation in the Nazi regime\'s persecution of Jews, moving towards systematic extermination?',
-        options: [
-          'The signing of the Treaty of Versailles in 1919.',
-          'The invasion of Poland in September 1939.',
-          'The Wannsee Conference in January 1942, where the "Final Solution" was formalized.',
-          'The establishment of the Weimar Republic in 1919.',
-        ],
-        correct: 2,
-        explanation: 'While persecution began earlier, the Wannsee Conference in January 1942 was a pivotal moment where Nazi officials coordinated and formalized plans for the systematic extermination of European Jews, marking the transition to the industrial-scale genocide known as the "Final Solution."',
-      },
     },
   },
   {
@@ -676,17 +567,6 @@ The use of the atomic bombs remains one of the most controversial decisions in h
 **Key Concept**: The development of the atomic bomb through the Manhattan Project and President Truman's decision to deploy it on Hiroshima and Nagasaki were pivotal in forcing Japan's surrender, ending World War II, and fundamentally altering global geopolitics by initiating the nuclear age.`,
       keyTakeaway: 'The atomic bombings of Hiroshima and Nagasaki, while controversial, brought a swift end to World War II and irrevocably changed warfare and international relations by introducing nuclear weapons.',
       actionItem: 'Research the arguments for and against the use of the atomic bombs. Formulate your own informed opinion, considering the historical context and ethical implications.',
-      quiz: {
-        question: 'What was a primary reason cited by President Truman for his decision to use the atomic bombs on Japan?',
-        options: [
-          'To test the destructive power of the new weapon in a real combat scenario.',
-          'To prevent the Soviet Union from gaining more territory in Asia.',
-          'To avoid a costly and prolonged land invasion of Japan, potentially saving millions of lives.',
-          'To retaliate for the attack on Pearl Harbor and demonstrate overwhelming power.',
-        ],
-        correct: 2,
-        explanation: 'President Truman and his advisors largely justified the use of the atomic bombs as a means to force Japan\'s unconditional surrender without a full-scale invasion, which was projected to result in massive casualties for both Allied forces and Japanese civilians and military personnel.',
-      },
     },
   },
   {
@@ -714,17 +594,6 @@ Ultimately, World War II shifted global power dynamics, ushering in an era domin
 **Key Concept**: World War II caused unprecedented economic devastation but also led to the rise of the United States as a global economic superpower, the establishment of new international economic and political institutions (IMF, World Bank, UN), and the implementation of massive reconstruction efforts like the Marshall Plan, which fundamentally reshaped the post-war global order and initiated the Cold War.`,
       keyTakeaway: 'World War II profoundly reshaped the global economic and political landscape, leading to the rise of the US as a superpower, the creation of key international institutions, and the division of the world into Cold War blocs.',
       actionItem: 'Consider how the economic recovery programs after WWII, like the Marshall Plan, influenced the geopolitical landscape. How might Europe have developed differently without such aid?',
-      quiz: {
-        question: 'Which of the following international institutions was created after World War II to stabilize global currencies and facilitate international trade?',
-        options: [
-          'The League of Nations.',
-          'The Warsaw Pact.',
-          'The International Monetary Fund (IMF).',
-          'The European Union (EU).',
-        ],
-        correct: 2,
-        explanation: 'The International Monetary Fund (IMF) and the World Bank (originally the IBRD) were established at the Bretton Woods Conference in 1944, before the war\'s end, specifically to manage the international monetary system and provide financial assistance for reconstruction and development in the post-war era.',
-      },
     },
   },
   {
@@ -756,17 +625,6 @@ The Nuremberg Trials sent a clear message that certain acts are so heinous that 
 **Key Concept**: The Nuremberg Trials were a landmark event that established the principles of individual accountability for war crimes, crimes against peace, and crimes against humanity, profoundly influencing the development of modern international criminal law and human rights.`,
       keyTakeaway: 'The Nuremberg Trials created an enduring legacy for international law by holding individuals accountable for atrocities committed during wartime, setting precedents for human rights and justice that continue to shape global governance.',
       actionItem: 'Research a modern case of international justice (e.g., a case at the ICC or ICTY). How do the principles established at Nuremberg apply to this contemporary situation?',
-      quiz: {
-        question: 'What revolutionary legal principle was established by the Nuremberg Trials regarding individual responsibility?',
-        options: [
-          'That only heads of state can be held accountable for war crimes.',
-          'That individuals cannot be prosecuted for actions committed during wartime.',
-          'That individuals are responsible for their actions, even if they claim to be "following orders" from a state or superior.',
-          'That crimes against humanity are only punishable if committed against foreign nationals.',
-        ],
-        correct: 2,
-        explanation: 'The Nuremberg Trials famously rejected the "Nuremberg Defense" (following orders), establishing the principle that individuals, regardless of their position or claims of obedience, are morally and legally responsible for their actions, especially when those actions constitute war crimes or crimes against humanity.',
-      },
     },
   },
 ];
@@ -800,17 +658,6 @@ The Cold War was a struggle for global influence, played out across every contin
 **Key Concept**: The Cold War was an ideological and geopolitical rivalry between the US (capitalism/democracy) and the USSR (communism/authoritarianism) that avoided direct military conflict between the superpowers but involved proxy wars and an arms race.`,
       keyTakeaway: 'The Cold War was an era of profound global tension and ideological conflict between the capitalist West and the communist East, shaping international politics without direct military confrontation between the superpowers.',
       actionItem: 'Research one of the key figures from the early Cold War era, such as Harry S. Truman, Joseph Stalin, or Winston Churchill, and identify their primary goals and fears regarding the post-war world.',
-      quiz: {
-        question: 'Which of the following best describes the fundamental nature of the Cold War?',
-        options: [
-          'A direct military conflict between the United States and the Soviet Union.',
-          'An ideological and geopolitical rivalry without direct large-scale military engagement between the superpowers.',
-          'A series of economic trade wars between capitalist nations.',
-          'A cultural exchange program aimed at promoting global understanding.',
-        ],
-        correct: 1,
-        explanation: 'The Cold War was primarily an ideological and geopolitical struggle between the US and USSR, characterized by proxy conflicts, arms races, and espionage, but crucially, it avoided direct large-scale military confrontation between the two main adversaries.',
-      },
     },
   },
   {
@@ -838,17 +685,6 @@ The Iron Curtain symbolized not just a geographical division, but a profound ide
 **Key Concept**: The Iron Curtain was a symbolic and physical barrier dividing Europe into Western (capitalist, democratic) and Eastern (communist, Soviet-aligned) blocs, formalized by alliances like NATO and the Warsaw Pact.`,
       keyTakeaway: 'The Iron Curtain symbolized the severe ideological and physical division of Europe during the Cold War, leading to the formation of opposing military alliances like NATO and the Warsaw Pact.',
       actionItem: 'Using a map, identify the countries that were part of NATO and the Warsaw Pact at the height of the Cold War and reflect on the geographical implications of this division.',
-      quiz: {
-        question: 'What did Winston Churchill\'s "Iron Curtain" speech primarily symbolize?',
-        options: [
-          'A new trade agreement between Western and Eastern Europe.',
-          'The physical barrier of the Berlin Wall.',
-          'The ideological and political division between Soviet-controlled Eastern Europe and the West.',
-          'A military alliance formed against the Soviet Union.',
-        ],
-        correct: 2,
-        explanation: 'Churchill\'s "Iron Curtain" speech symbolized the deep ideological and political division that had emerged between Soviet-controlled Eastern European states and the democratic capitalist nations of Western Europe, marking the beginning of the Cold War\'s stark polarization.',
-      },
     },
   },
   {
@@ -874,17 +710,6 @@ The war was characterized by brutal guerrilla warfare, extensive aerial bombing,
 **Key Concept**: Proxy wars like Korea and Vietnam were indirect battlegrounds where the US and USSR supported opposing factions, demonstrating the global reach and destructive potential of Cold War ideological conflict.`,
       keyTakeaway: 'The Korean and Vietnam Wars were devastating proxy conflicts where the superpowers supported opposing sides, highlighting the human cost and geopolitical impact of the Cold War\'s ideological struggle.',
       actionItem: 'Compare the motivations for US involvement in the Korean War and the Vietnam War. How were they similar, and how did they differ?',
-      quiz: {
-        question: 'What was a primary characteristic of both the Korean and Vietnam Wars in the context of the Cold War?',
-        options: [
-          'They were direct military confrontations between the US and the USSR.',
-          'They were primarily civil wars without external superpower involvement.',
-          'They were proxy wars where superpowers supported opposing sides without direct military engagement between themselves.',
-          'They were conflicts solely driven by religious differences.',
-        ],
-        correct: 2,
-        explanation: 'Both the Korean and Vietnam Wars were classic examples of Cold War proxy conflicts. The United States and the Soviet Union (along with China) supported opposing factions in these regional wars, using them as arenas to advance their respective ideologies without engaging in direct military conflict with each other.',
-      },
     },
   },
   {
@@ -910,17 +735,6 @@ The constant threat of nuclear war permeated every aspect of Cold War life, from
 **Key Concept**: The nuclear arms race led to the development of vast arsenals of weapons of mass destruction, creating a balance of terror known as Mutually Assured Destruction (MAD), which, by guaranteeing mutual annihilation, deterred direct superpower conflict.`,
       keyTakeaway: 'The nuclear arms race between the US and USSR resulted in the doctrine of Mutually Assured Destruction (MAD), where the catastrophic consequences of nuclear war paradoxically prevented direct superpower conflict.',
       actionItem: 'Research the concept of "first strike capability" versus "second strike capability" and explain how the development of each influenced the stability of MAD.',
-      quiz: {
-        question: 'What does the acronym "MAD" in the context of the nuclear arms race stand for?',
-        options: [
-          'Massive Atomic Deterrence',
-          'Mutually Assured Destruction',
-          'Military Armament Development',
-          'Modern Anti-Defense Systems',
-        ],
-        correct: 1,
-        explanation: 'MAD stands for Mutually Assured Destruction. It describes a situation where a full-scale nuclear attack by one superpower would inevitably lead to a devastating counterattack by the other, resulting in the annihilation of both, thus serving as a deterrent against initiating nuclear war.',
-      },
     },
   },
   {
@@ -952,17 +766,6 @@ The Cuban Missile Crisis underscored the extreme dangers of the nuclear age and 
 **Key Concept**: The Cuban Missile Crisis was the most perilous confrontation of the Cold War, bringing the world to the brink of nuclear war, and demonstrating the critical need for careful diplomacy and de-escalation between nuclear powers.`,
       keyTakeaway: 'The Cuban Missile Crisis was a critical 13-day standoff that nearly led to nuclear war, highlighting the extreme dangers of the Cold War and the vital role of diplomacy in averting catastrophe.',
       actionItem: 'Imagine you are a member of ExComm during the Cuban Missile Crisis. Draft a short argument (1-2 paragraphs) for why you would support either the naval blockade or a direct air strike, considering the potential consequences of each.',
-      quiz: {
-        question: 'Which action did President Kennedy ultimately choose to address the Soviet missiles in Cuba?',
-        options: [
-          'A full-scale invasion of Cuba.',
-          'A direct air strike on the missile sites.',
-          'A naval quarantine (blockade) around Cuba.',
-          'Immediate nuclear retaliation against the Soviet Union.',
-        ],
-        correct: 2,
-        explanation: 'President Kennedy chose to implement a naval quarantine, or blockade, around Cuba. This allowed time for diplomatic negotiations and avoided an immediate military escalation, which could have led to nuclear war. The blockade was a measured response that put pressure on the Soviets without initiating direct conflict.',
-      },
     },
   },
   {
@@ -995,17 +798,6 @@ While the Space Race was driven by Cold War competition, it also yielded immense
 **Key Concept**: The Space Race was a crucial Cold War competition showcasing technological and ideological superiority, leading to unprecedented scientific advancements and defining milestones in human exploration, from Sputnik to the Moon landing.`,
       keyTakeaway: 'The Space Race was a Cold War competition that pushed the boundaries of human achievement, resulting in landmark scientific and technological advancements like the first satellite, first human in space, and the Moon landing, while serving as a powerful symbol of ideological rivalry.',
       actionItem: 'Research how a specific technology developed during the Space Race (e.g., satellite communication, rocket propulsion, miniature electronics) has impacted modern daily life.',
-      quiz: {
-        question: 'Which event marked the beginning of the Space Race and caused significant alarm in the United States?',
-        options: [
-          'Yuri Gagarin becoming the first man in space.',
-          'The launch of the Apollo 11 mission to the Moon.',
-          'The Soviet Union\'s launch of Sputnik 1.',
-          'The establishment of NASA by the United States.',
-        ],
-        correct: 2,
-        explanation: 'The launch of Sputnik 1 by the Soviet Union on October 4, 1957, was the first artificial satellite to orbit Earth and is widely considered the start of the Space Race. It demonstrated Soviet technological prowess and sparked fears in the US about a potential "missile gap" and falling behind in science and technology.',
-      },
     },
   },
   {
@@ -1038,17 +830,6 @@ Détente, however, was not without its critics or its limits. Hardliners in both
 **Key Concept**: Détente was a period of reduced Cold War tensions in the 1970s, characterized by increased diplomacy, arms control treaties (SALT), and efforts to build trust and cooperation between the US and USSR, despite ongoing ideological differences.`,
       keyTakeaway: 'Détente was a crucial phase of the Cold War where the US and USSR actively pursued diplomacy and arms control, demonstrating that even ideological adversaries could manage tensions and prevent global catastrophe.',
       actionItem: 'Reflect on how the concept of "détente" might be applied to current international relations between nations with significant ideological or geopolitical differences. What lessons can be learned from the 1970s?',
-      quiz: {
-        question: 'What was the primary goal of "détente" during the Cold War?',
-        options: [
-          'To achieve a decisive military victory for either the US or the USSR.',
-          'To completely dismantle all nuclear weapons arsenals.',
-          'To ease strained relations and reduce the risk of nuclear war through diplomacy and arms control.',
-          'To accelerate the Space Race and technological competition.',
-        ],
-        correct: 2,
-        explanation: 'Détente was a period aimed at easing strained relations and reducing tensions between the United States and the Soviet Union. Its primary goals were to prevent nuclear war and foster more stable, predictable relations through diplomatic efforts, arms control treaties like SALT, and increased communication.',
-      },
     },
   },
   {
@@ -1080,17 +861,6 @@ Today, understanding the Cold War is essential for interpreting current geopolit
 **Key Concept**: The Cold War left an enduring legacy on global geopolitics, technological innovation, economic structures, and ideological debates, continuing to influence international relations and our understanding of power dynamics today.`,
       keyTakeaway: 'The Cold War\'s legacy profoundly shaped global geopolitics, spurred technological innovation, and influenced ideological debates, continuing to impact international relations and our understanding of the modern world.',
       actionItem: 'Write a short essay (200-300 words) arguing which single event or aspect of the Cold War (e.g., nuclear arms race, proxy wars, Space Race, détente) had the most significant and lasting impact on the world we live in today. Justify your choice with specific examples.',
-      quiz: {
-        question: 'Which of the following is NOT considered a direct or indirect legacy of the Cold War?',
-        options: [
-          'The formation and continued relevance of military alliances like NATO.',
-          'Significant advancements in space exploration and computer technology.',
-          'The widespread adoption of the gold standard for global currencies.',
-          'The division of certain nations and ongoing regional conflicts influenced by superpower interventions.',
-        ],
-        correct: 2,
-        explanation: 'While the Cold War profoundly impacted geopolitics, technology, and national divisions, it did not directly lead to the widespread adoption of the gold standard for global currencies. The gold standard was largely abandoned in the early 20th century, well before the Cold War began, and was not a central issue in the superpower rivalry.',
-      },
     },
   },
 ];
@@ -1126,17 +896,6 @@ The rise of the United States and the Soviet Union as superpowers, both ideologi
 Decolonization was not a uniform process. It varied greatly in its timing, methods, and outcomes, leading to diverse post-independence trajectories. This level will delve into these varied experiences, examining the struggles, triumphs, and enduring challenges faced by newly independent nations.`,
       keyTakeaway: 'Decolonization was a complex, global process driven by weakened colonial powers, rising nationalism, and changing international norms after World War II, leading to the independence of many nations.',
       actionItem: 'Reflect on a map of the world from 1900 and then one from 2000. Note how many new independent countries emerged and how borders changed, particularly in Africa and Asia.',
-      quiz: {
-        question: 'Which of the following was a significant factor contributing to the acceleration of decolonization after World War II?',
-        options: [
-          'The economic and military weakening of European colonial powers',
-          'The explicit endorsement of colonialism by the United Nations',
-          'A sudden global decline in nationalist sentiment',
-          'The complete withdrawal of the United States from international affairs',
-        ],
-        correct: 0,
-        explanation: 'World War II severely depleted the resources and manpower of European colonial powers, making it difficult for them to maintain control over their vast empires. This weakening, coupled with rising nationalist movements and international pressure, significantly accelerated the process of decolonization.',
-      },
     },
   },
   {
@@ -1164,17 +923,6 @@ On August 15, 1947, India gained independence, but it came at a devastating cost
 The Indian experience highlights the complex interplay of nationalist aspirations, religious identity, and colonial withdrawal, demonstrating that independence, while celebrated, often came with profound and lasting challenges.`,
       keyTakeaway: 'India\'s independence in 1947 was achieved through mass non-violent movements but was tragically marred by the Partition, leading to the creation of Pakistan and immense communal violence and displacement.',
       actionItem: 'Research the Radcliffe Line and its impact. Try to find maps showing the proposed and actual divisions and consider the geographical challenges it created for the newly formed nations.',
-      quiz: {
-        question: 'Which leader was primarily associated with the demand for a separate Muslim state (Pakistan) during India\'s independence movement?',
-        options: [
-          'Mahatma Gandhi',
-          'Jawaharlal Nehru',
-          'Muhammad Ali Jinnah',
-          'Subhas Chandra Bose',
-        ],
-        correct: 2,
-        explanation: 'Muhammad Ali Jinnah, leader of the All-India Muslim League, was the principal advocate for the creation of Pakistan, arguing for a separate homeland for Muslims in British India due to concerns about their status in a Hindu-majority independent India.',
-      },
     },
   },
   {
@@ -1202,17 +950,6 @@ Southern Africa presented unique challenges. In **Angola** and **Mozambique**, P
 The decolonization of Africa was a monumental achievement, but it also left a legacy of arbitrary borders, ethnic tensions, economic dependencies, and political instability that many nations continue to grapple with today.`,
       keyTakeaway: 'African decolonization saw diverse paths to independence, from Ghana\'s peaceful transition under Kwame Nkrumah to Algeria\'s violent struggle against France, all underpinned by rising nationalism and Pan-Africanist ideals.',
       actionItem: 'Choose one African country that gained independence between 1950 and 1970 (e.g., Congo, Nigeria, Tanzania). Research its primary liberation movement, key leaders, and the main challenges it faced immediately after independence.',
-      quiz: {
-        question: 'Which African nation, led by Kwame Nkrumah, was one of the first to achieve independence from British rule in 1957?',
-        options: [
-          'Algeria',
-          'Kenya',
-          'Ghana',
-          'South Africa',
-        ],
-        correct: 2,
-        explanation: 'Ghana, formerly the British Gold Coast, led by Kwame Nkrumah, achieved independence in 1957. It became a significant symbol and inspiration for other African nations fighting for self-rule, advocating for Pan-African unity and liberation.',
-      },
     },
   },
   {
@@ -1240,17 +977,6 @@ Other nations in Southeast Asia, such as **Malaysia** and **Singapore**, achieve
 Both regions illustrate that decolonization was not merely the withdrawal of a colonial power but a complex process of nation-building, often involving internal conflicts, external interference, and the difficult task of establishing stable political and economic systems on the remnants of colonial structures.`,
       keyTakeaway: 'Decolonization in the Middle East was shaped by post-Ottoman mandates, oil interests, and the creation of Israel, while Southeast Asia saw armed struggles against French and Dutch rule in Vietnam and Indonesia, alongside more peaceful transitions elsewhere.',
       actionItem: 'Compare the reasons for French reluctance to grant independence to Algeria versus Vietnam. How did the nature of colonial settlement and strategic interests differ in these two cases, and what were the consequences?',
-      quiz: {
-        question: 'Which nation fought a protracted and violent war against Dutch rule to gain its independence in Southeast Asia?',
-        options: [
-          'Malaysia',
-          'Vietnam',
-          'Indonesia',
-          'Philippines',
-        ],
-        correct: 2,
-        explanation: 'Indonesia, under the leadership of Sukarno, declared independence in 1945 and subsequently fought a four-year armed struggle against the returning Dutch colonial forces, finally achieving international recognition of its sovereignty in 1949.',
-      },
     },
   },
   {
@@ -1280,17 +1006,6 @@ Finally, some nations benefited from **external factors**, such as the weakening
 Analyzing these diverse strategies helps us understand why certain countries followed particular paths and what the long-term implications of those choices were for their post-independence development.`,
       keyTakeaway: 'Decolonization movements employed diverse strategies, including non-violent civil disobedience (India, Ghana), armed struggle (Algeria, Vietnam), and negotiated settlements, often influenced by the colonial power\'s resistance and international context.',
       actionItem: 'Select two countries that achieved independence (e.g., India and Algeria). Research their primary decolonization strategies, identify key events or figures associated with those strategies, and compare their effectiveness and human cost.',
-      quiz: {
-        question: 'Which decolonization strategy was famously employed by Mahatma Gandhi in India, involving mass protests and boycotts without the use of violence?',
-        options: [
-          'Guerrilla warfare',
-          'Armed insurgency',
-          'Non-violent civil disobedience',
-          'Colonial annexation',
-        ],
-        correct: 2,
-        explanation: 'Mahatma Gandhi championed non-violent civil disobedience, or Satyagraha, as the primary strategy for Indian independence. This method involved mass non-cooperation, protests, and boycotts, aiming to expose the injustice of colonial rule and pressure the British through moral force.',
-      },
     },
   },
   {
@@ -1321,17 +1036,6 @@ While the NAM sought to counter this, many non-aligned nations still found thems
 The Non-Aligned Movement and the concept of neo-colonialism highlight that the process of decolonization extended far beyond the moment of flag independence, encompassing ongoing struggles for economic justice, political autonomy, and cultural self-assertion in a complex global order.`,
       keyTakeaway: 'The Non-Aligned Movement emerged as newly independent nations sought neutrality during the Cold War, while neo-colonialism describes the continued economic, political, and cultural influence exerted by former colonial powers or new global powers over these nations.',
       actionItem: 'Research a contemporary example of a country that faces challenges often attributed to neo-colonialism (e.g., resource exploitation by foreign companies, debt dependency). Analyze how these challenges manifest and their impact on the country\'s development.',
-      quiz: {
-        question: 'Which concept describes the continued economic and political influence exerted by former colonial powers or new global powers over newly independent nations, even without direct military control?',
-        options: [
-          'Colonialism',
-          'Imperialism',
-          'Neo-colonialism',
-          'Self-determination',
-        ],
-        correct: 2,
-        explanation: 'Neo-colonialism refers to the indirect control or influence exerted by powerful nations over newly independent ones, primarily through economic, political, or cultural means, rather than direct military or political occupation. This concept highlights the persistent challenges to true sovereignty after formal independence.',
-      },
     },
   },
   {
@@ -1361,17 +1065,6 @@ The legacy of **authoritarianism** was also a challenge. Many colonial administr
 In essence, decolonization was not an endpoint but a beginning. The challenges of overcoming the structural, economic, political, and social legacies of colonialism continue to be a defining feature of the modern world, making the post-colonial era an ongoing story of struggle, resilience, and adaptation.`,
       keyTakeaway: 'Post-colonial nations faced profound challenges including nation-building amidst arbitrary borders and ethnic divisions, economic underdevelopment due to colonial exploitation, and political instability often exacerbated by Cold War interference and inherited authoritarian structures.',
       actionItem: 'Consider a current event or ongoing conflict in a post-colonial nation. Reflect on how historical legacies of colonialism (e.g., border disputes, resource exploitation, ethnic divisions) might be contributing to the present situation.',
-      quiz: {
-        question: 'Which of the following was a common post-colonial challenge stemming directly from colonial practices?',
-        options: [
-          'The immediate and universal establishment of stable democratic institutions',
-          'Economies diversified and self-sufficient from the outset',
-          'Arbitrarily drawn borders leading to ethnic conflicts and nation-building difficulties',
-          'Complete absence of external political interference',
-        ],
-        correct: 2,
-        explanation: 'Colonial powers often drew borders without regard for existing ethnic or cultural groupings, leading to the division of communities or the forced cohabitation of antagonistic groups. This created significant challenges for nation-building and frequently fueled ethnic and regional conflicts in the post-colonial era.',
-      },
     },
   },
   {
@@ -1401,17 +1094,6 @@ Perhaps the most enduring legacy of decolonization is its contribution to our un
 In challenging the very notion of empire, decolonization forced the world to confront issues of race, exploitation, and power on an unprecedented scale. It was a messy, often violent, but ultimately transformative process that continues to shape our contemporary world, reminding us that history is not a static past but a living force that influences present realities and future possibilities.`,
       keyTakeaway: 'Decolonization profoundly reshaped the global landscape by creating new independent states, leading to the rise of new international actors, fostering cultural assertion, and highlighting the enduring challenges of economic dependency and the complex legacies of colonial rule.',
       actionItem: 'Imagine you are a diplomat from a newly independent nation in 1965. Draft a short speech (1-2 paragraphs) for the UN General Assembly outlining your nation\'s priorities, challenges, and its stance on global issues like the Cold War and economic development.',
-      quiz: {
-        question: 'Which of the following best describes the long-term impact of decolonization on the global political landscape?',
-        options: [
-          'It led to the immediate and complete disappearance of all forms of external influence over newly independent nations.',
-          'It resulted in a permanent return to a purely multipolar world with no dominant powers.',
-          'It significantly increased the number of sovereign nation-states and transformed international organizations like the UN.',
-          'It caused a universal rejection of all Western cultural and economic practices by newly independent countries.',
-        ],
-        correct: 2,
-        explanation: 'Decolonization dramatically increased the number of independent states, particularly from Asia and Africa, which in turn transformed the composition and influence of international bodies like the United Nations, making them more representative of the global population and contributing to a more diverse international political discourse.',
-      },
     },
   },
 ];
@@ -1447,17 +1129,6 @@ Unlike political revolutions, social revolutions often involve sustained, grassr
 These movements collectively challenged the status quo, broadening the definition of human rights and pushing societies towards more inclusive and equitable futures. Their impact continues to resonate, informing contemporary struggles for justice and equality around the world.`,
       keyTakeaway: 'Social revolutions are profound, often long-term transformations of societal norms and power structures, driven by collective action to achieve greater equality and recognition for marginalized groups.',
       actionItem: 'Reflect on a contemporary social issue you feel strongly about. What are the underlying social structures it challenges?',
-      quiz: {
-        question: 'Which of the following best distinguishes a social revolution from a political revolution?',
-        options: [
-          'A social revolution primarily seeks to change societal norms and power dynamics, while a political revolution focuses on changing government leadership or structure.',
-          'A social revolution is always non-violent, whereas a political revolution is always violent.',
-          'A social revolution is typically short-lived, while a political revolution spans decades.',
-          'A social revolution exclusively targets economic systems, while a political revolution targets social systems.',
-        ],
-        correct: 0,
-        explanation: 'Social revolutions aim for deep-seated changes in culture, values, and social hierarchies. Political revolutions, while they can lead to social changes, primarily focus on altering who holds state power or the form of government itself.',
-      },
     },
   },
   {
@@ -1483,17 +1154,6 @@ The movement's persistent efforts culminated in crucial legislative victories. T
 **Key Takeaway**: The American Civil Rights Movement, driven by non-violent direct action and legal challenges, successfully dismantled legal segregation and secured voting rights for African Americans, fundamentally reshaping American society and inspiring other social justice movements globally.`,
       keyTakeaway: 'The American Civil Rights Movement, through non-violent direct action and legal challenges, dismantled legal segregation and secured voting rights, profoundly impacting American society and inspiring global justice movements.',
       actionItem: 'Research the impact of the Voting Rights Act of 1965 on voter registration rates in the Southern United States. What changes occurred in the decades following its passage?',
-      quiz: {
-        question: 'Which landmark Supreme Court case declared state-sponsored segregation in public schools unconstitutional, serving as a catalyst for the Civil Rights Movement?',
-        options: [
-          'Brown v. Board of Education',
-          'Plessy v. Ferguson',
-          'Miranda v. Arizona',
-          'Dred Scott v. Sandford',
-        ],
-        correct: 0,
-        explanation: 'Brown v. Board of Education (1954) overturned the "separate but equal" doctrine established by Plessy v. Ferguson, providing the legal foundation for the desegregation of schools and empowering the burgeoning Civil Rights Movement.',
-      },
     },
   },
   {
@@ -1519,17 +1179,6 @@ The **Third Wave of Feminism** began in the early 1990s, partly as a response to
 **Key Concept**: The 'waves' of feminism represent distinct historical periods of activism, each with primary goals that expanded from basic legal rights (First Wave) to broader social and economic equality (Second Wave) and then to intersectional critiques and diverse identities (Third Wave).`,
       keyTakeaway: 'Feminism has evolved through distinct "waves," moving from securing basic legal rights in the First Wave to addressing broader social and economic inequalities in the Second Wave, and later emphasizing intersectionality and diverse identities in the Third Wave.',
       actionItem: 'Consider a current debate or policy related to gender. Which "wave" of feminism\'s concerns does it most closely align with, and how might an intersectional perspective apply?',
-      quiz: {
-        question: 'Which of the following was the primary focus of the First Wave of Feminism?',
-        options: [
-          'Securing women\'s right to vote (suffrage).',
-          'Achieving reproductive rights and equal pay.',
-          'Challenging gender stereotypes in media and culture.',
-          'Advocating for LGBTQ+ rights and gender identity recognition.',
-        ],
-        correct: 0,
-        explanation: 'The First Wave of Feminism, active in the late 19th and early 20th centuries, predominantly focused on securing basic legal rights for women, with the right to vote (suffrage) being its central and most successful campaign.',
-      },
     },
   },
   {
@@ -1555,17 +1204,6 @@ The impact of the counterculture was far-reaching. While some of its more radica
 **Key Concept**: The 1960s counterculture was a youth-led social movement that rejected mainstream values and conformity, advocating for personal liberation and social change, and was closely linked to powerful anti-war movements, particularly against the Vietnam War.`,
       keyTakeaway: 'The 1960s counterculture, driven by youth, challenged societal norms and authority, promoting personal liberation and diverse lifestyles, and was intrinsically linked to widespread global anti-war movements, especially against the Vietnam War.',
       actionItem: 'Research a specific counterculture figure or event (e.g., The Diggers, Haight-Ashbury, specific protest). How did their actions embody the movement\'s ideals?',
-      quiz: {
-        question: 'Which major global event was a primary catalyst for the widespread anti-war sentiment and youth rebellion associated with the 1960s counterculture?',
-        options: [
-          'The Vietnam War',
-          'The Korean War',
-          'World War II',
-          'The Cuban Missile Crisis',
-        ],
-        correct: 0,
-        explanation: 'The Vietnam War was a crucial catalyst, fueling widespread anti-war protests and fostering a deep distrust of government among young people, which became a defining characteristic of the 1960s counterculture.',
-      },
     },
   },
   {
@@ -1593,17 +1231,6 @@ Another critical approach involves **legal challenges and legislative advocacy**
 **Key Takeaway**: Effective social movements utilize a combination of tactics, including non-violent direct action, legal and legislative advocacy, grassroots organizing, and strategic media engagement, to achieve their goals and catalyze societal change.`,
       keyTakeaway: 'Effective social movements employ a range of tactics, including non-violent direct action, legal and legislative advocacy, grassroots organizing, and strategic media use, to achieve their goals and drive societal change.',
       actionItem: 'Choose a historical social movement (e.g., anti-apartheid, women\'s suffrage, environmental). Identify at least three distinct tactics they employed and analyze how each contributed to their overall success or challenges.',
-      quiz: {
-        question: 'Which tactic was most famously employed by Martin Luther King Jr. and the American Civil Rights Movement to challenge segregation and injustice?',
-        options: [
-          'Non-violent direct action and civil disobedience',
-          'Armed rebellion and guerrilla warfare',
-          'Exclusive reliance on electoral politics',
-          'Economic espionage and corporate sabotage',
-        ],
-        correct: 0,
-        explanation: 'Martin Luther King Jr. was a staunch advocate for non-violent direct action, including boycotts, sit-ins, and peaceful marches, as a moral and effective strategy to expose injustice and pressure for legislative change, famously articulated in his "Letter from Birmingham Jail."',
-      },
     },
   },
   {
@@ -1629,17 +1256,6 @@ The 1970s and 80s saw the establishment of numerous LGBTQ+ organizations and the
 **Key Takeaway**: The modern environmental movement gained momentum from Rachel Carson's 'Silent Spring' and the first Earth Day, leading to significant legislation, while the LGBTQ+ rights movement was fundamentally transformed by the Stonewall Riots, evolving into a powerful force for recognition and equality.`,
       keyTakeaway: 'The modern environmental movement began with \'Silent Spring\' and Earth Day, leading to legislation, while the LGBTQ+ rights movement was ignited by the Stonewall Riots, leading to significant strides in recognition and equality.',
       actionItem: 'Research a specific piece of environmental legislation (e.g., Clean Air Act, Endangered Species Act) or a major LGBTQ+ rights case (e.g., Lawrence v. Texas). What were its key provisions and long-term impact?',
-      quiz: {
-        question: 'Which book is widely credited with catalyzing the modern environmental movement by exposing the dangers of pesticides?',
-        options: [
-          'Silent Spring by Rachel Carson',
-          'The Grapes of Wrath by John Steinbeck',
-          'On the Road by Jack Kerouac',
-          'The Population Bomb by Paul Ehrlich',
-        ],
-        correct: 0,
-        explanation: 'Rachel Carson\'s "Silent Spring" (1962) was a groundbreaking work that brought widespread attention to the environmental damage caused by pesticides, specifically DDT, and is considered a foundational text for the modern environmental movement.',
-      },
     },
   },
   {
@@ -1667,17 +1283,6 @@ Ultimately, these social revolutions collectively broadened the scope of who is 
 **Key Takeaway**: Social movements are deeply interconnected, sharing common demands for human rights, borrowing effective tactics, and often overlapping in membership, demonstrating that struggles for justice are rarely isolated but rather part of a larger, evolving pursuit of equality.`,
       keyTakeaway: 'Social movements are interconnected through shared demands for human rights, borrowed tactics, and overlapping memberships, highlighting that struggles for justice are part of a larger, evolving pursuit of equality.',
       actionItem: 'Consider a contemporary social issue (e.g., climate justice, indigenous rights). How do its goals and tactics intersect with those of other historical social movements you\'ve studied?',
-      quiz: {
-        question: 'What concept describes how various social and political identities combine to create unique experiences of discrimination and privilege, highlighting the overlapping nature of social struggles?',
-        options: [
-          'Intersectionality',
-          'Assimilation',
-          'Segregation',
-          'Individualism',
-        ],
-        correct: 0,
-        explanation: 'Intersectionality, a term coined by Kimberlé Crenshaw, refers to the interconnected nature of social categorizations such as race, class, and gender, as they apply to a given individual or group, creating overlapping and interdependent systems of discrimination or disadvantage. It highlights how different movements cannot be viewed in isolation.',
-      },
     },
   },
   {
@@ -1705,17 +1310,6 @@ Consider a contemporary issue like affordable housing, digital privacy, mental h
 **Key Takeaway**: Designing an effective modern advocacy campaign requires synthesizing historical lessons on clear goal setting, diverse tactical deployment, strong leadership, public engagement, coalition building, and adaptability to achieve lasting social change.`,
       keyTakeaway: 'Designing an effective modern advocacy campaign requires synthesizing historical lessons on clear goals, diverse tactics, strong leadership, public engagement, coalition building, and adaptability for lasting social change.',
       actionItem: 'Select a contemporary social issue that resonates with you. Outline a hypothetical advocacy campaign, detailing its main goal, three specific tactics you would employ, and how you would build public support, drawing on lessons from historical social movements.',
-      quiz: {
-        question: 'When designing a modern advocacy campaign, which of the following elements, learned from historical social movements, is most crucial for achieving long-term success?',
-        options: [
-          'A combination of clear goals, diverse tactics, strong leadership, and effective public engagement.',
-          'Exclusive reliance on social media for all communication and mobilization.',
-          'Focusing solely on legal challenges without any grassroots organizing.',
-          'Ensuring the campaign is entirely spontaneous and lacks any formal structure.',
-        ],
-        correct: 0,
-        explanation: 'Historical social movements consistently demonstrate that long-term success stems from a multifaceted approach. This includes having well-defined objectives, employing a variety of methods (from protests to legal action), having organized leadership, and actively engaging the public to build widespread support and legitimacy.',
-      },
     },
   },
 ];
@@ -1751,17 +1345,6 @@ The late 20th and early 21st centuries saw an acceleration of **globalization**,
 This level will delve into these pivotal moments, examining their causes, consequences, and lasting legacies on the modern economic landscape.`,
       keyTakeaway: 'The period from the mid-20th century to the present is defined by a series of profound economic transformations, from post-war reconstruction to globalization and financial crises, each reshaping global power dynamics and societal structures.',
       actionItem: 'Reflect on a recent news article about the global economy. Can you identify any underlying themes or historical parallels to the transformations discussed in this introduction?',
-      quiz: {
-        question: 'Which of the following was NOT a major economic transformation topic introduced in this lesson?',
-        options: [
-          'The establishment of the Bretton Woods system.',
-          'The rise of the Asian Tigers.',
-          'The invention of the steam engine.',
-          'The 2008 global financial crisis.',
-        ],
-        correct: 2,
-        explanation: 'The invention of the steam engine was a pivotal event of the First Industrial Revolution in the 18th century, preceding the mid-20th century focus of this level\'s economic transformations. The other options are all key topics for this level.',
-      },
     },
   },
   {
@@ -1795,17 +1378,6 @@ By the late 1960s, the amount of dollars held by foreign central banks far excee
 The collapse of Bretton Woods marked a significant shift, moving the world into a more flexible but also potentially more volatile global financial landscape. Its legacy, however, remains profoundly influential, as the IMF and World Bank continue to play central roles in global economic governance.`,
       keyTakeaway: 'The Bretton Woods system, established in 1944, created a fixed exchange rate regime pegged to the U.S. dollar and gold, along with the IMF and World Bank, to foster post-war economic stability and growth, ultimately collapsing in 1971 due to inherent inflexibilities and U.S. economic pressures.',
       actionItem: 'Research how the IMF or World Bank operates today. How have their roles evolved since the end of the Bretton Woods system?',
-      quiz: {
-        question: 'What was the primary role of the U.S. dollar within the Bretton Woods system?',
-        options: [
-          'It was the only currency allowed for international trade.',
-          'It was convertible to gold at a fixed rate, making it the world\'s primary reserve currency.',
-          'It floated freely against other currencies, setting market rates.',
-          'It was used exclusively for domestic transactions within the United States.',
-        ],
-        correct: 1,
-        explanation: 'Under Bretton Woods, the U.S. dollar was pegged to gold at $35 per ounce, and other currencies were pegged to the dollar. This made the dollar the cornerstone of the international monetary system and the primary reserve currency for central banks.',
-      },
     },
   },
   {
@@ -1838,17 +1410,6 @@ The oil shocks had far-reaching consequences:
 The 1970s oil shocks demonstrated the fragility of the global economy to external supply disruptions and underscored the critical role of energy in modern industrial societies. They fundamentally altered global economic policies and spurred a long-term shift towards greater energy security and diversification.`,
       keyTakeaway: 'The 1970s oil shocks, triggered by geopolitical events and OPEC\'s assertion of power, caused a dramatic increase in oil prices, leading to widespread stagflation, a redistribution of global wealth, and a fundamental rethinking of economic policies and energy strategies.',
       actionItem: 'Consider how current geopolitical events might impact global energy markets today. How does the world\'s response differ from the 1970s?',
-      quiz: {
-        question: 'What economic phenomenon characterized by high inflation and stagnant economic growth was largely triggered by the 1970s oil shocks?',
-        options: [
-          'Deflation',
-          'Hyperinflation',
-          'Stagflation',
-          'Economic boom',
-        ],
-        correct: 2,
-        explanation: 'Stagflation, a portmanteau of "stagnation" and "inflation," accurately describes the economic conditions of the 1970s, where rising prices coincided with high unemployment and slow economic growth, a situation largely exacerbated by the oil price surges.',
-      },
     },
   },
   {
@@ -1885,17 +1446,6 @@ However, these policies also generated significant debate and criticism:
 Reaganomics and Thatcherism represented a fundamental ideological shift, moving away from the post-war consensus towards a greater reliance on free markets and individual responsibility. Their legacies continue to be debated, but their impact on economic policy, social structures, and the political landscape of the late 20th and early 21st centuries is undeniable.`,
       keyTakeaway: 'Reaganomics and Thatcherism were neoliberal economic policies of the 1980s that emphasized tax cuts, deregulation, privatization, and reduced union power to combat stagflation, leading to economic recovery but also increased inequality and long-term debates about government\'s role in the economy.',
       actionItem: 'Identify a current economic policy debate in your country (e.g., tax rates, regulation, social spending). Can you trace its roots or arguments back to the principles of Reaganomics or Thatcherism?',
-      quiz: {
-        question: 'Which of the following was a central tenet of both Reaganomics and Thatcherism?',
-        options: [
-          'Increased government spending on social welfare programs.',
-          'Nationalization of key industries.',
-          'Significant tax increases for corporations and high-income earners.',
-          'Deregulation and privatization of state-owned enterprises.',
-        ],
-        correct: 3,
-        explanation: 'Both Ronald Reagan and Margaret Thatcher advocated for extensive deregulation of industries and the privatization of state-owned enterprises, believing these measures would stimulate economic growth and efficiency by reducing government intervention and promoting market competition.',
-      },
     },
   },
   {
@@ -1932,17 +1482,6 @@ The success of the Asian Tigers was not without its critics or challenges. Some 
 The lessons from the Asian Tigers continue to influence development strategies in other emerging economies, particularly in Southeast Asia and Africa, demonstrating that economic transformation requires a nuanced approach balancing state guidance with market dynamism.`,
       keyTakeaway: 'The Asian Tigers achieved rapid economic growth through export-oriented industrialization, strong government intervention in strategic sectors, high investment in education and infrastructure, and the fostering of high domestic savings rates.',
       actionItem: 'Choose one of the Asian Tigers (South Korea, Taiwan, Hong Kong, or Singapore). Research a specific government policy or initiative implemented between 1960 and 1990 that contributed to its economic growth. Write a short paragraph explaining its impact.',
-      quiz: {
-        question: 'Which of the following was a key characteristic of the Asian Tigers\' economic development strategy?',
-        options: [
-          'Exclusive reliance on import substitution industrialization.',
-          'Minimal government intervention in the economy.',
-          'Strong emphasis on export-oriented industrialization and human capital development.',
-          'High dependence on foreign aid and loans for capital investment.',
-        ],
-        correct: 2,
-        explanation: 'The Asian Tigers successfully pursued an export-oriented industrialization strategy, focusing on producing goods for global markets. Critically, their governments also heavily invested in education and skill development (human capital) to support this industrial growth, unlike the other options which describe different or opposing approaches.',
-      },
     },
   },
   {
@@ -1985,17 +1524,6 @@ The consequences of accelerated globalization are vast and multifaceted. It has 
 Both European integration and broader globalization represent the modern world's complex endeavor to manage interdependence, harness economic opportunities, and navigate the challenges of a shrinking planet.`,
       keyTakeaway: 'European integration evolved from economic cooperation to a full political and monetary union (the EU and Euro), while globalization accelerated due to technological advances, trade liberalization, and multinational corporations, leading to unprecedented global interconnectedness with both benefits and significant challenges.',
       actionItem: 'Identify a product you own (e.g., a smartphone, a pair of shoes). Research its supply chain to see how many different countries were involved in its production, illustrating the extent of globalization.',
-      quiz: {
-        question: 'Which of the following was a key factor in the acceleration of globalization in the late 20th century?',
-        options: [
-          'Increased protectionism and trade barriers.',
-          'The widespread adoption of the gold standard for currency exchange.',
-          'Technological advancements like the internet and containerization, alongside trade liberalization.',
-          'The exclusive focus on national self-sufficiency and isolationist policies.',
-        ],
-        correct: 2,
-        explanation: 'Technological advancements, particularly the internet and containerization, drastically reduced communication and transportation costs, while trade liberalization through agreements like GATT and the WTO lowered trade barriers, all of which were crucial drivers of accelerated globalization.',
-      },
     },
   },
   {
@@ -2035,17 +1563,6 @@ In the aftermath of the crisis, public anger simmered over the fact that "Main S
 The 2008 financial crisis profoundly shaped the global economic landscape, ushering in an era of slow recovery, austerity measures in some regions, and a persistent focus on financial regulation and the challenge of economic inequality. It forced a critical re-evaluation of the benefits and risks of unchecked financial markets and the social contract within capitalist societies.`,
       keyTakeaway: 'The 2008 financial crisis, caused by subprime mortgages, complex financial products, and deregulation, led to a global recession and intensified the debate on economic inequality, highlighting the systemic risks of interconnected financial markets and the societal impact of wealth concentration.',
       actionItem: 'Reflect on how the 2008 financial crisis personally affected your family or community, or how it continues to be discussed in current economic news. Consider one concrete policy change that was implemented in response to the crisis.',
-      quiz: {
-        question: 'Which of the following was a primary cause of the 2008 financial crisis?',
-        options: [
-          'A sudden global shortage of oil leading to energy price spikes.',
-          'An oversupply of manufacturing goods from China flooding Western markets.',
-          'Widespread subprime mortgage lending and the securitization of these risky loans.',
-          'Hyperinflation caused by excessive government spending on social programs.',
-        ],
-        correct: 2,
-        explanation: 'The crisis was fundamentally rooted in the U.S. housing market, specifically the proliferation of subprime mortgages given to borrowers with poor credit. These risky loans were then packaged into complex financial instruments (MBS, CDOs) and widely distributed, creating systemic risk when the housing bubble burst and defaults soared.',
-      },
     },
   },
   {
@@ -2079,17 +1596,6 @@ This challenge encourages you to think critically about these connections. How d
 Understanding these complex interrelationships is essential for making sense of the modern world and its ongoing economic challenges.`,
       keyTakeaway: 'Modern economic history is a narrative of interconnected transformations, where post-war institutions, energy crises, ideological shifts, regional integration, and global financial events continuously influence each other, shaping the global economy and driving ongoing debates about prosperity and equity.',
       actionItem: 'Imagine you are advising a world leader today. Based on the economic transformations studied, what single most important lesson would you highlight about managing a globalized economy, and why?',
-      quiz: {
-        question: 'Which sequence of events best represents a logical progression of cause and effect in the economic transformations discussed?',
-        options: [
-          'Bretton Woods established -> Oil shocks -> Reaganomics/Thatcherism -> 2008 Financial Crisis.',
-          'Asian Tigers rise -> Bretton Woods collapse -> European integration -> Oil shocks.',
-          '2008 Financial Crisis -> Bretton Woods established -> Globalization acceleration -> Reaganomics/Thatcherism.',
-          'Reaganomics/Thatcherism -> Oil shocks -> Asian Tigers rise -> Bretton Woods collapse.',
-        ],
-        correct: 0,
-        explanation: 'The Bretton Woods system was established post-WWII, followed by the oil shocks of the 1970s which challenged existing economic models. This led to the rise of neoliberal policies like Reaganomics/Thatcherism in response to stagflation, and deregulation under these policies contributed to the conditions that eventually led to the 2008 Financial Crisis.',
-      },
     },
   },
 ];
@@ -2125,17 +1631,6 @@ This level will examine several key technological revolutions. We'll start with 
 Understanding these intertwined histories is crucial for navigating our present and shaping our future. Each invention, discovery, and innovation carries a story of human ingenuity, ambition, and often, unintended consequences.`,
       keyTakeaway: 'Modern technology has driven unprecedented societal change, presenting both immense opportunities and complex challenges across various domains from warfare to daily life.',
       actionItem: 'Reflect on a single piece of technology you use daily. How has it changed your life compared to how people lived 50 years ago?',
-      quiz: {
-        question: 'Which of the following best describes the overall impact of technology on modern society?',
-        options: [
-          'It has only brought about positive advancements and increased global harmony.',
-          'It has primarily led to increased social isolation and economic inequality.',
-          'It has fundamentally reshaped human existence, bringing both immense progress and complex challenges.',
-          'Its impact has been negligible, with most changes driven by political ideologies.',
-        ],
-        correct: 2,
-        explanation: 'Technology has profoundly transformed nearly every aspect of modern life, offering solutions to old problems while simultaneously creating new ethical dilemmas, societal shifts, and geopolitical complexities.',
-      },
     },
   },
   {
@@ -2161,17 +1656,6 @@ Beyond warfare, nuclear technology also offered the promise of **nuclear energy*
 **Key Concept**: Dual-Use Technology. Nuclear technology exemplifies a dual-use technology, capable of serving both beneficial (energy, medicine) and destructive (weapons) purposes, presenting ongoing ethical and political challenges.`,
       keyTakeaway: 'The nuclear age began with the atomic bomb, ushering in an era of unprecedented destructive potential, geopolitical tension (Cold War, MAD), and the complex development of nuclear energy.',
       actionItem: 'N/A',
-      quiz: {
-        question: 'What was the primary doctrine that characterized the nuclear standoff between the US and USSR during the Cold War?',
-        options: [
-          'Limited Defensive Strikes (LDS)',
-          'Mutually Assured Destruction (MAD)',
-          'First Strike Capability (FSC)',
-          'Non-Aggression Pact (NAP)',
-        ],
-        correct: 1,
-        explanation: 'Mutually Assured Destruction (MAD) was the theory that a full-scale nuclear attack by one side would inevitably lead to the destruction of both attacker and defender, thereby deterring either side from launching an attack.',
-      },
     },
   },
   {
@@ -2199,17 +1683,6 @@ Beyond the competitive aspect, the Space Race spurred incredible advancements in
 **Key Concept**: "Spin-off" Technologies. Many technologies developed for the Space Race, initially for specific space applications, found widespread use in everyday life, demonstrating the broader societal benefits of ambitious scientific endeavors.`,
       keyTakeaway: 'The Space Race, a Cold War competition between the US and USSR, led to monumental achievements like Sputnik and the Moon landing, driving significant technological advancements and inspiring global scientific pursuits.',
       actionItem: 'N/A',
-      quiz: {
-        question: 'Who was the first human to journey into outer space?',
-        options: [
-          'Neil Armstrong',
-          'Buzz Aldrin',
-          'Yuri Gagarin',
-          'Alan Shepard',
-        ],
-        correct: 2,
-        explanation: 'Yuri Gagarin, a Soviet cosmonaut, made history on April 12, 1961, by becoming the first human to orbit the Earth aboard the Vostok 1 spacecraft.',
-      },
     },
   },
   {
@@ -2235,17 +1708,6 @@ Initially, the Internet was a tool for academics and military personnel, primari
 **Key Concept**: Decentralization. Both the architecture of the early internet (ARPANET) and the philosophy behind the World Wide Web emphasized decentralized communication and information sharing, making them robust and adaptable.`,
       keyTakeaway: 'The digital revolution began with mainframe computers, evolved through personal computers, and culminated in the internet\'s creation, with ARPANET and TCP/IP as its foundation, eventually becoming globally accessible through the World Wide Web.',
       actionItem: 'N/A',
-      quiz: {
-        question: 'What was ARPANET primarily designed to do?',
-        options: [
-          'Launch satellites into orbit for military surveillance.',
-          'Develop the first personal computers for home use.',
-          'Create a robust, decentralized communication network for researchers and military.',
-          'Store and process large amounts of financial data for banks.',
-        ],
-        correct: 2,
-        explanation: 'ARPANET was developed by the U.S. Department of Defense to create a resilient communication network that could share resources among researchers and potentially withstand disruptions, characteristic of the Cold War era.',
-      },
     },
   },
   {
@@ -2284,17 +1746,6 @@ Consider the smartphone as an example:
 By systematically applying this framework, you can move beyond superficial observations to a deeper, more nuanced understanding of technology's profound and complex role in shaping modern history and society.`,
       keyTakeaway: 'Analyzing technological impact requires evaluating both intended and unintended consequences, as well as direct and indirect effects, across social, economic, and ethical dimensions.',
       actionItem: 'Choose one of the following technologies: social media platforms, CRISPR gene editing, or autonomous vehicles. Apply the provided framework to analyze its intended purpose, direct/indirect impacts (positive and negative), and ethical considerations. Write down your findings in bullet points.',
-      quiz: {
-        question: 'When analyzing the societal impact of a new technology, why is it crucial to consider unintended consequences?',
-        options: [
-          'Because unintended consequences are always positive and beneficial to society.',
-          'Because they are usually easy to predict and prevent during the design phase.',
-          'Because they often lead to the most profound and unforeseen changes, both positive and negative, that shape society.',
-          'Because they only affect a small portion of the population and are therefore less important.',
-        ],
-        correct: 2,
-        explanation: 'Unintended consequences are vital because they can lead to significant, often unexpected, shifts in social behavior, economic structures, or ethical norms, making a comprehensive understanding of technology\'s impact impossible without considering them.',
-      },
     },
   },
   {
@@ -2324,17 +1775,6 @@ Advances in **biotechnology** are revolutionizing medicine, agriculture, and our
 **Key Concept**: Exponential Growth. Many of these technologies, particularly AI and biotechnology, are experiencing exponential growth in capabilities, meaning their impact and ethical challenges are accelerating at an unprecedented rate, demanding proactive societal and regulatory responses.`,
       keyTakeaway: 'The 21st century is marked by the transformative and complex impacts of social media on human interaction, biotechnology on life itself, and artificial intelligence on various sectors, each presenting significant opportunities and ethical dilemmas.',
       actionItem: 'N/A',
-      quiz: {
-        question: 'Which biotechnology has revolutionized gene editing and offers potential cures for genetic diseases?',
-        options: [
-          'The Human Genome Project',
-          'CRISPR-Cas9',
-          'In vitro fertilization (IVF)',
-          'Penicillin synthesis',
-        ],
-        correct: 1,
-        explanation: 'CRISPR-Cas9 is a revolutionary gene-editing tool that allows scientists to make precise changes to DNA, offering unprecedented potential for treating genetic diseases and altering biological traits.',
-      },
     },
   },
   {
@@ -2360,17 +1800,6 @@ This duality demands a continuous ethical dialogue. It's not enough to simply in
 Ultimately, technology is a reflection of humanity itself – our inventiveness, our ambition, our capacity for both great good and great harm. The challenge of the modern world is to consciously choose how we wield these powerful tools, ensuring that progress serves the collective well-being rather than succumbing to its potential for peril.`,
       keyTakeaway: 'Modern technology consistently presents a double-edged sword, offering immense potential for progress while simultaneously introducing significant risks and complex ethical dilemmas that demand careful consideration and responsible governance.',
       actionItem: 'Reflect on a technology you use (e.g., social media, AI assistant, GPS). Write a short paragraph (3-5 sentences) discussing one significant positive impact and one significant negative impact it has had on your life or society, demonstrating its "double-edged" nature.',
-      quiz: {
-        question: 'Which statement best encapsulates the "double-edged sword" nature of modern technology?',
-        options: [
-          'Technology always creates more problems than it solves, leading to a net negative impact on society.',
-          'Technology consistently offers both significant benefits and serious risks, requiring careful ethical consideration.',
-          'The impact of technology is entirely determined by the intentions of its creators, making its effects predictable.',
-          'Only military technologies have a dual nature; civilian technologies are inherently benign.',
-        ],
-        correct: 1,
-        explanation: 'The "double-edged sword" concept highlights that nearly all powerful technologies bring both immense potential for positive change and significant risks or negative consequences, necessitating continuous ethical evaluation and responsible management.',
-      },
     },
   },
   {
@@ -2398,17 +1827,6 @@ The challenge for humanity is not just to innovate, but to govern these innovati
 As you consider the challenge below, draw upon your knowledge of historical technological impacts, ethical considerations, and the interconnectedness of global systems.`,
       keyTakeaway: 'Future societal challenges, especially in warfare, will be shaped by the convergence of advanced technologies like AI, cyber warfare, and biotechnology, demanding proactive ethical and policy responses for global stability.',
       actionItem: 'Imagine you are advising a global peace organization. Propose one specific technological solution or policy initiative to mitigate the risks posed by autonomous weapons systems or the militarization of space. Explain your idea in 3-5 sentences, referencing ethical considerations.',
-      quiz: {
-        question: 'Which of the following represents a significant emerging challenge at the intersection of technology and warfare?',
-        options: [
-          'The exclusive reliance on conventional firearms in all modern conflicts.',
-          'The decreasing importance of cyber security in national defense strategies.',
-          'The development of autonomous weapons systems and the militarization of space.',
-          'The complete international ban on all forms of military technology development.',
-        ],
-        correct: 2,
-        explanation: 'Autonomous weapons systems (killer robots) raise profound ethical and accountability questions, while the increasing militarization of space opens new frontiers for conflict, both representing significant emerging challenges in modern warfare.',
-      },
     },
   },
 ];
@@ -2448,17 +1866,6 @@ The post-Cold War era brought forth a range of interconnected phenomena:
 This level will explore these pivotal shifts, examining how the promise of a peaceful new world order transitioned into an age defined by both unprecedented cooperation and unforeseen challenges.`,
       keyTakeaway: 'The end of the Cold War ushered in a complex global landscape, replacing bipolar confrontation with new forms of conflict, cooperation, and emergent global challenges.',
       actionItem: 'Consider how the end of the Cold War might have impacted your own country or region. What specific changes can you identify?',
-      quiz: {
-        question: 'Which concept initially suggested that liberal democracy had triumphed as the final form of human government after the Cold War?',
-        options: [
-          'The End of History?',
-          'Clash of Civilizations',
-          'New World Order',
-          'Global Village',
-        ],
-        correct: 0,
-        explanation: 'Francis Fukuyama\'s "The End of History?" essay in 1989 argued that the collapse of communism signified the triumph of Western liberal democracy. While influential, subsequent events showed the world\'s path was far more complex.',
-      },
     },
   },
   {
@@ -2488,17 +1895,6 @@ Following the failed coup, the republics rapidly declared full independence. On 
 On December 25, 1991, Mikhail Gorbachev resigned as President of the Soviet Union, declaring the office extinct. The Soviet flag was lowered from the Kremlin for the last time. The dissolution of the USSR was a monumental event, ending a seventy-four-year experiment in communism and reshaping the global geopolitical map. It left behind a legacy of new independent states, unresolved ethnic tensions, and a dramatic shift in the balance of power.`,
       keyTakeaway: 'A combination of internal economic and political failures, coupled with resurgent nationalism and a failed coup attempt, led to the surprisingly rapid and largely peaceful collapse of the Soviet Union.',
       actionItem: 'Research one of the newly independent states that emerged from the USSR (e.g., Ukraine, Kazakhstan, Georgia) and identify one major challenge it faced in its first decade of independence.',
-      quiz: {
-        question: 'Which two policies were central to Mikhail Gorbachev\'s reform efforts in the Soviet Union?',
-        options: [
-          'Glasnost and Perestroika',
-          'Collectivization and Industrialization',
-          'Détente and Containment',
-          'Solidarity and Self-determination',
-        ],
-        correct: 0,
-        explanation: 'Glasnost (openness) and Perestroika (restructuring) were Gorbachev\'s signature reforms. While intended to revitalize the Soviet system, they inadvertently unleashed forces that ultimately led to its dissolution.',
-      },
     },
   },
   {
@@ -2528,17 +1924,6 @@ While the military objectives were achieved—Kuwait was liberated and Iraq's mi
 The First Gulf War showcased the potential for collective international action in the post-Cold War world but also left unresolved issues that would contribute to future conflicts. The failure to remove Saddam Hussein and the enduring instability in the region would have long-lasting consequences, setting the stage for future interventions and the eventual Iraq War of 2003.`,
       keyTakeaway: 'The First Gulf War demonstrated a new capacity for international cooperation under UN auspices to counter aggression, yet it also highlighted the complexities of post-Cold War interventions and left unresolved issues in the Middle East.',
       actionItem: 'Reflect on the role of the United Nations in the First Gulf War. How did its actions compare to its perceived effectiveness during the Cold War?',
-      quiz: {
-        question: 'What was the primary reason for the international coalition\'s intervention in the First Gulf War?',
-        options: [
-          'To liberate Kuwait from Iraqi occupation',
-          'To remove Saddam Hussein from power',
-          'To secure global oil supplies for the United States',
-          'To prevent Iraq from developing nuclear weapons',
-        ],
-        correct: 0,
-        explanation: 'The primary goal of the international coalition, authorized by the UN Security Council, was to liberate Kuwait after Iraq\'s illegal invasion. While other concerns existed, the stated and achieved objective was Kuwait\'s freedom.',
-      },
     },
   },
   {
@@ -2566,17 +1951,6 @@ Over approximately 100 days, an estimated **800,000 people were slaughtered**, p
 Both Yugoslavia and Rwanda exposed the profound challenges of post-Cold War humanitarian intervention. They highlighted the difficulty of defining national interest in internal conflicts, the complexities of peacekeeping in hostile environments, and the devastating human cost of international indecision. These events significantly shaped the debate around the concept of the 'Responsibility to Protect' (R2P), which posits that states have a responsibility to protect their populations from mass atrocities, and if they fail, the international community has a responsibility to intervene.`,
       keyTakeaway: 'The conflicts in Yugoslavia and Rwanda exposed the international community\'s struggle to respond effectively to intra-state ethnic violence and genocide, leading to profound re-evaluations of humanitarian intervention and the concept of "Responsibility to Protect."',
       actionItem: 'Compare and contrast the international responses to the Bosnian War and the Rwandan Genocide. What were the key differences in action and outcome?',
-      quiz: {
-        question: 'Which event in the former Yugoslavia involved the systematic killing of over 8,000 Bosniak men and boys by Bosnian Serb forces in July 1995?',
-        options: [
-          'The Srebrenica genocide',
-          'The siege of Sarajevo',
-          'The Battle of Vukovar',
-          'The Kosovo War',
-        ],
-        correct: 0,
-        explanation: 'The Srebrenica genocide was a horrific act of ethnic cleansing during the Bosnian War, recognized as a genocide by international courts. It stands as a dark chapter in the post-Cold War era, highlighting the failure to protect civilians.',
-      },
     },
   },
   {
@@ -2620,17 +1994,6 @@ Consider the following questions in your analysis:
 This exercise will help you understand the profound complexities and difficult choices involved in international responses to humanitarian crises.`,
       keyTakeaway: 'Post-Cold War humanitarian interventions, while driven by moral imperatives, have been marked by varied success and significant challenges, raising critical questions about sovereignty, international responsibility, and the efficacy of military force in resolving complex internal conflicts.',
       actionItem: 'Choose one humanitarian intervention from the post-Cold War era (e.g., Somalia, Kosovo, Libya) and write a short paragraph outlining its primary goal and its most significant unintended consequence.',
-      quiz: {
-        question: 'What is the primary tension that often arises when considering humanitarian intervention?',
-        options: [
-          'Sovereignty versus human rights',
-          'Economic development versus environmental protection',
-          'Technological advancement versus cultural preservation',
-          'National defense versus international trade',
-        ],
-        correct: 0,
-        explanation: 'The fundamental tension in humanitarian intervention lies between the principle of state sovereignty, which grants nations exclusive authority within their borders, and the universal obligation to protect human rights, which can sometimes necessitate external action.',
-      },
     },
   },
   {
@@ -2667,17 +2030,6 @@ The outcomes of the Arab Spring were varied:
 The Arab Spring demonstrated the power of popular mobilization but also the fragility of democratic transitions in regions with deep sectarian divisions and entrenched authoritarian structures. These events collectively redefined the security landscape of the 21st century, highlighting the interconnectedness of global terrorism, regional instability, and the complex aspirations for political change.`,
       keyTakeaway: 'The early 21st century saw global security redefined by non-state terrorism (9/11 and the War on Terror) and popular uprisings (Arab Spring), leading to prolonged conflicts, complex political transformations, and significant humanitarian crises.',
       actionItem: 'Research the long-term impact of the War on Terror on a specific country, such as Afghanistan or Pakistan. How did it change their internal politics or international relations?',
-      quiz: {
-        question: 'Which event is widely considered to have triggered the "War on Terror" and fundamentally reshaped global security priorities?',
-        options: [
-          'The September 11, 2001 attacks',
-          'The invasion of Kuwait by Iraq in 1990',
-          'The collapse of the Soviet Union in 1991',
-          'The Rwandan genocide in 1994',
-        ],
-        correct: 0,
-        explanation: 'The September 11, 2001 attacks by Al-Qaeda on the United States directly led to President George W. Bush\'s declaration of the "War on Terror," shifting international focus to combating non-state terrorist organizations.',
-      },
     },
   },
   {
@@ -2712,17 +2064,6 @@ Beyond political shifts, the post-Cold War world has increasingly grappled with 
 These challenges highlight that the post-Cold War era is not just about political ideologies or military power, but about humanity's collective capacity to address complex, interconnected problems that affect everyone. The rise of populism, however, often complicates these efforts by promoting nationalistic solutions over multilateral cooperation.`,
       keyTakeaway: 'The post-Cold War promise of liberal democracy and globalization has been challenged by the widespread rise of populism, fueled by economic inequality and cultural anxieties, further complicating efforts to address interconnected global issues like climate change and pandemics.',
       actionItem: 'Reflect on how local or national political discourse in your region has been influenced by global populist trends. Can you identify specific issues or rhetoric that resonate with populist themes?',
-      quiz: {
-        question: 'Which of the following is considered a significant factor contributing to the global rise of populism in the post-Cold War era?',
-        options: [
-          'Increasing economic inequality and distrust in elites',
-          'The triumph of liberal democracy worldwide',
-          'The decline of nationalism and emphasis on global unity',
-          'A decrease in the influence of social media on political discourse',
-        ],
-        correct: 0,
-        explanation: 'Growing economic inequality, a sense of being "left behind" by globalization, and a pervasive distrust in established political and economic elites are key drivers behind the global rise of populist movements, which often capitalize on these grievances.',
-      },
     },
   },
   {
@@ -2754,17 +2095,6 @@ Imagine you are a geopolitical analyst tasked with preparing a briefing for a ne
 This exercise will test your ability to synthesize information, identify historical causality, and articulate the enduring relevance of this pivotal historical period.`,
       keyTakeaway: 'The post-Cold War era is not merely a historical period but a foundational epoch whose interconnected events and trends continue to shape contemporary international relations, security challenges, and domestic politics.',
       actionItem: 'Write a short essay (150-200 words) discussing whether the post-Cold War world ultimately delivered on the promise of a more peaceful and democratic international order, citing specific examples from the lessons.',
-      quiz: {
-        question: 'Which of the following best describes the interconnected nature of the post-Cold War world?',
-        options: [
-          'Events from the early 1990s, like the Soviet collapse, directly influenced later developments such as the rise of populism and the War on Terror.',
-          'Each major event, such as the Gulf War or the Arab Spring, occurred in isolation with no significant impact on subsequent global trends.',
-          'The Cold War\'s end resolved all major geopolitical tensions, leading to a period of consistent peace and stability.',
-          'Economic globalization was the sole driving force of change, overshadowing political and social developments.',
-        ],
-        correct: 0,
-        explanation: 'The post-Cold War world is characterized by deep interconnectedness. The end of superpower rivalry, the rise of new threats, and the complexities of globalization created a dynamic environment where early events profoundly influenced later political, social, and security trends, such as the War on Terror and the rise of populism.',
-      },
     },
   },
 ];
@@ -2800,17 +2130,6 @@ This level will delve into specific areas such as China's remarkable transformat
 Prepare to critically analyze the forces that are shaping our present and will define our future. This journey will require you to synthesize historical knowledge with current events, fostering a deeper understanding of the world you inhabit.`,
       keyTakeaway: 'The 21st century is characterized by interconnected global challenges that demand a nuanced understanding of their historical roots and contemporary manifestations.',
       actionItem: 'Spend 5 minutes reflecting on a recent news headline. Can you identify at least two contemporary challenges (e.g., climate change, economic inequality, political instability) that might be contributing to the situation described?',
-      quiz: {
-        question: 'Which of the following best describes the nature of contemporary global challenges?',
-        options: [
-          'They are largely isolated incidents with minimal impact on each other.',
-          'They are primarily economic in nature, with social and political issues being secondary.',
-          'They are often interconnected, with one challenge exacerbating or influencing others.',
-          'They are entirely new phenomena, unrelated to historical trends or past events.',
-        ],
-        correct: 2,
-        explanation: 'Contemporary global challenges are highly interconnected. For instance, climate change can drive migration crises, and economic inequality can fuel democratic backsliding, demonstrating how these issues rarely exist in isolation.',
-      },
     },
   },
   {
@@ -2836,17 +2155,6 @@ The implications of China's rise are profound. Economically, it has become a cen
 Understanding China's complex trajectory is essential for grasping the contemporary challenges to international stability, economic order, and ideological frameworks. Its internal dynamics, from demographic shifts to environmental concerns, also hold global consequences.`,
       keyTakeaway: 'China\'s rapid economic growth and ambitious Belt and Road Initiative have fundamentally altered global economic and geopolitical landscapes, challenging existing power structures and offering an alternative model of development.',
       actionItem: 'Research one specific infrastructure project under China\'s Belt and Road Initiative in a country outside of China. Identify the project type, the country involved, and any reported economic or political impacts.',
-      quiz: {
-        question: 'What is the primary objective of China\'s Belt and Road Initiative (BRI)?',
-        options: [
-          'To establish a global military alliance against Western powers.',
-          'To promote internal economic development within China\'s western provinces.',
-          'To connect Asia, Europe, and Africa through a vast network of infrastructure projects for trade and cooperation.',
-          'To exclusively fund humanitarian aid projects in developing nations.',
-        ],
-        correct: 2,
-        explanation: 'The Belt and Road Initiative (BRI) is China\'s ambitious strategy to build infrastructure connecting Asia, Europe, and Africa, primarily to facilitate trade, economic cooperation, and expand its global influence.',
-      },
     },
   },
   {
@@ -2872,17 +2180,6 @@ International efforts to address the crisis have been slow but are gaining momen
 Beyond mitigation (reducing emissions), adaptation (adjusting to current and future climate impacts) is also critical. This includes developing climate-resilient infrastructure, early warning systems for extreme weather, and sustainable agricultural practices. The climate crisis is not just an environmental issue; it is a development challenge, a humanitarian concern, and a significant factor in geopolitical stability, often exacerbating existing inequalities and conflicts.`,
       keyTakeaway: 'The climate crisis, driven by human-induced greenhouse gas emissions, presents an urgent global threat with far-reaching environmental, economic, and social impacts, necessitating aggressive mitigation and adaptation strategies.',
       actionItem: 'Identify one significant climate-related event (e.g., heatwave, flood, wildfire) that occurred in your region or a region you follow in the news during the past year. Briefly research its connection to broader climate change trends.',
-      quiz: {
-        question: 'What is the primary goal of the Paris Agreement?',
-        options: [
-          'To establish a global carbon tax on all industrial emissions.',
-          'To limit global warming to well below 2 degrees Celsius, preferably to 1.5 degrees Celsius, above pre-industrial levels.',
-          'To fund the development of new fossil fuel technologies for cleaner energy.',
-          'To relocate all coastal populations threatened by rising sea levels.',
-        ],
-        correct: 1,
-        explanation: 'The Paris Agreement aims to significantly reduce global greenhouse gas emissions and limit the global temperature increase in this century to well below 2 degrees Celsius above pre-industrial levels, while pursuing efforts to limit the increase to 1.5 degrees Celsius.',
-      },
     },
   },
   {
@@ -2908,17 +2205,6 @@ The scientific community's response was extraordinary, with vaccines developed a
 Looking forward, the COVID-19 experience has prompted renewed calls for strengthening global health security frameworks, investing in pandemic preparedness, improving surveillance systems, and reforming international health governance. It serves as a potent reminder that in a globalized world, a threat anywhere can quickly become a threat everywhere.`,
       keyTakeaway: 'The COVID-19 pandemic exposed critical vulnerabilities in global health security, highlighting the need for robust international cooperation, equitable resource distribution, and enhanced preparedness to face future health crises.',
       actionItem: 'Consider how your local community or country adapted to the COVID-19 pandemic. What measures were most effective? What challenges remain unaddressed for future health crises?',
-      quiz: {
-        question: 'Which of the following was a significant challenge highlighted by the COVID-19 pandemic regarding global health security?',
-        options: [
-          'The complete absence of any effective vaccine technology.',
-          'The inability of the virus to spread beyond its initial region of origin.',
-          'Stark inequalities in healthcare access and outcomes both within and between nations.',
-          'A universal, seamless global response without any nationalistic tendencies.',
-        ],
-        correct: 2,
-        explanation: 'The COVID-19 pandemic starkly exposed significant inequalities in healthcare access, testing, and vaccine distribution, both within countries and between wealthier and developing nations, undermining a truly equitable global response.',
-      },
     },
   },
   {
@@ -2946,17 +2232,6 @@ These crises pose immense challenges: humanitarian aid, integration into host so
 This exercise challenges you to consider the multi-faceted nature of these crises and the ethical dilemmas they present to the international community.`,
       keyTakeaway: 'Contemporary migration crises are complex humanitarian challenges driven by a combination of conflict, persecution, economic hardship, and climate change, demanding comprehensive and cooperative international responses.',
       actionItem: 'Choose one ongoing migration crisis (e.g., from Venezuela, Afghanistan, Ukraine, or the Sahel region). Research its primary push factors and identify at least two countries that have been major hosts for the displaced population. Consider the challenges these host countries face.',
-      quiz: {
-        question: 'Which of the following is considered a primary "push factor" for forced migration?',
-        options: [
-          'Strong economic opportunities in a neighboring country.',
-          'Established diaspora communities offering support in a new land.',
-          'Armed conflict and political persecution in one\'s home country.',
-          'Lenient immigration policies in destination countries.',
-        ],
-        correct: 2,
-        explanation: 'Armed conflict and political persecution are classic "push factors" that compel people to leave their homes, often against their will, in search of safety and security elsewhere.',
-      },
     },
   },
   {
@@ -2982,17 +2257,6 @@ Compounding this challenge is the pervasive threat of **information warfare** an
 The combination of democratic backsliding and information warfare poses a profound challenge to the stability and legitimacy of democratic governance worldwide. It demands robust responses, including media literacy education, stronger regulatory frameworks for digital platforms, and renewed commitment to defending democratic norms and institutions.`,
       keyTakeaway: 'Democratic backsliding and the rise of information warfare are interconnected threats, eroding trust in institutions and objective reality through populist rhetoric and the deliberate spread of disinformation, challenging the stability of global democracies.',
       actionItem: 'Find a recent news article that discusses an instance of alleged disinformation or "fake news." Analyze how the information was presented and consider how it might influence public opinion or political discourse.',
-      quiz: {
-        question: 'What is a primary characteristic of "democratic backsliding"?',
-        options: [
-          'A rapid transition from authoritarian rule to a fully consolidated democracy.',
-          'A gradual decline in the quality of democracy, often involving weakening institutions and civil liberties.',
-          'The complete overthrow of a democratic government by military force.',
-          'An increase in international cooperation and trust among democratic nations.',
-        ],
-        correct: 1,
-        explanation: 'Democratic backsliding refers to the subtle, incremental erosion of democratic norms, institutions, and civil liberties, rather than a sudden collapse, often driven by elected leaders themselves.',
-      },
     },
   },
   {
@@ -3018,17 +2282,6 @@ This persistent inequality places significant **stress on the multilateral inter
 Reflecting on these trends, it becomes clear that effectively addressing global inequality is not only a moral imperative but also crucial for strengthening the multilateral order and fostering a more stable and equitable world. Without inclusive governance and equitable distribution of resources, the ability to tackle other global challenges diminishes significantly.`,
       keyTakeaway: 'Persistent global inequality fuels social unrest and strains the multilateral international order, challenging the effectiveness and legitimacy of institutions designed for global cooperation and highlighting the need for more inclusive governance.',
       actionItem: 'Reflect on how global inequality might connect to one other contemporary challenge discussed in this level (e.g., climate change, migration, democratic backsliding). Write down one sentence explaining this connection.',
-      quiz: {
-        question: 'How does global inequality typically impact the multilateral international order?',
-        options: [
-          'It strengthens multilateral institutions by providing more resources for their operations.',
-          'It has no significant impact, as multilateral institutions are designed to be independent of economic factors.',
-          'It strains the order by fueling resentment, challenging legitimacy, and hindering consensus on global issues.',
-          'It primarily leads to increased unilateral actions by developing nations.',
-        ],
-        correct: 2,
-        explanation: 'Global inequality can significantly stress the multilateral order by creating grievances, undermining the perceived legitimacy of institutions, and making it harder for nations with vastly different economic capacities and needs to reach consensus on global challenges.',
-      },
     },
   },
   {
@@ -3057,17 +2310,6 @@ International cooperation is strained. Major global powers are divided: some adv
 This exercise is designed to test your ability to synthesize knowledge from across the level and apply it to a realistic, complex global situation. There isn't one single 'right' answer, but rather a demonstration of critical thinking and comprehensive understanding.`,
       keyTakeaway: 'Contemporary global challenges are deeply interconnected, and effective solutions require a holistic understanding of their interactions and a commitment to multilateral cooperation despite geopolitical complexities.',
       actionItem: 'Outline your response to the scenario by listing the four challenges, explaining their interconnections, and drafting your proposed UN strategy. Focus on demonstrating how each element influences the others.',
-      quiz: {
-        question: 'In the provided scenario, which two contemporary challenges are most directly linked to the initial drought and its consequences?',
-        options: [
-          'Information warfare and democratic backsliding.',
-          'China\'s transformation and global inequality.',
-          'Climate crisis and migration crises.',
-          'Pandemic response and multilateral order stress.',
-        ],
-        correct: 2,
-        explanation: 'The severe drought is a direct manifestation of the climate crisis, and its consequence of mass internal displacement and migration towards neighboring countries directly links to migration crises. These are the most immediate and direct connections in the scenario\'s initial trigger.',
-      },
     },
   },
 ];
@@ -3110,17 +2352,6 @@ By delving into these patterns, we aim to move beyond memorizing dates and names
 This journey through the lessons of modern history will equip you with a powerful framework for critical thinking, allowing you to connect past events with present challenges and future opportunities.`,
       keyTakeaway: 'Understanding recurring patterns in modern history is crucial for informed decision-making and anticipating future developments.',
       actionItem: 'Reflect on a current global event or conflict. Can you identify any historical parallels or recurring themes that might help explain its dynamics?',
-      quiz: {
-        question: 'According to George Santayana, what is the consequence for "those who cannot remember the past"?',
-        options: [
-          'They are condemned to repeat it.',
-          'They are destined to forge a new future.',
-          'They are free from its burdens.',
-          'They are unable to learn new things.',
-        ],
-        correct: 0,
-        explanation: 'George Santayana\'s famous quote highlights the importance of historical memory. Failing to learn from past mistakes or successes can lead societies to repeat similar outcomes, often with negative consequences.',
-      },
     },
   },
   {
@@ -3150,17 +2381,6 @@ Finally, **nationalism and ethnic identity** have been powerful engines of confl
 Recognizing these recurring patterns helps us analyze current global challenges, from geopolitical rivalries to regional humanitarian crises, with a more informed and nuanced perspective.`,
       keyTakeaway: 'Modern conflicts frequently stem from recurring patterns such as ideological clashes, resource competition, power vacuums, the security dilemma, and nationalism.',
       actionItem: 'Research a current international conflict. Identify at least two of the conflict patterns discussed (e.g., ideology, resources, power vacuum) that appear to be contributing factors.',
-      quiz: {
-        question: 'Which of the following is NOT typically considered a recurring pattern or underlying cause of conflict in modern history?',
-        options: [
-          'Technological stagnation',
-          'Clash of ideologies',
-          'Resource competition',
-          'Power vacuums',
-        ],
-        correct: 0,
-        explanation: 'Technological stagnation is not typically a direct cause of conflict; rather, technological advancements often change the *nature* of conflict. Ideological clashes, resource competition, and power vacuums are all well-documented recurring causes of conflict throughout modern history.',
-      },
     },
   },
   {
@@ -3194,17 +2414,6 @@ The **outcomes** of revolutions are varied. While some lead to more democratic o
 By studying these dynamics, we gain a more nuanced understanding of why and how societies undergo such profound transformations, and the often-unintended consequences that can arise.`,
       keyTakeaway: 'Revolutions typically follow a pattern of deep discontent, a catalytic event, and phases ranging from moderate reform to radical change and eventual consolidation, with diverse outcomes.',
       actionItem: 'Compare the initial causes and early phases of the French Revolution with those of the Russian Revolution. What similarities and differences can you identify in their "triggers" and "moderate phases"?',
-      quiz: {
-        question: 'According to common historical models, which phase typically follows the initial moderate phase in a revolution, often characterized by increased violence and extreme measures?',
-        options: [
-          'The radical phase',
-          'The Thermidorian reaction',
-          'The pre-revolutionary calm',
-          'The phase of international intervention',
-        ],
-        correct: 0,
-        explanation: 'After an initial moderate phase where reforms are attempted, revolutions often enter a radical phase. This stage is characterized by more extreme factions gaining power, leading to heightened violence, purges, and a push for more sweeping changes, as seen in the French Reign of Terror or the Bolshevik consolidation.',
-      },
     },
   },
   {
@@ -3234,17 +2443,6 @@ In the late 20th and early 21st centuries, the rise of the internet and social m
 Understanding the historical evolution and techniques of propaganda is not just about recognizing past deceptions; it's about developing the critical faculties needed to analyze contemporary media and distinguish verifiable facts from manipulative narratives in an increasingly complex information environment.`,
       keyTakeaway: 'Propaganda has consistently shaped public opinion in modern history, evolving from traditional media to digital platforms, posing an ongoing challenge to discerning truth and requiring critical media literacy.',
       actionItem: 'Choose a significant historical event (e.g., a major war, a political campaign). Research how propaganda was used by different sides and identify specific techniques (e.g., demonization, appeals to patriotism, censorship) that were employed.',
-      quiz: {
-        question: 'Who was a prominent figure known for his role as Hitler\'s Minister of Propaganda during Nazi Germany?',
-        options: [
-          'Joseph Goebbels',
-          'Edward Bernays',
-          'Winston Churchill',
-          'Vladimir Lenin',
-        ],
-        correct: 0,
-        explanation: 'Joseph Goebbels was the highly influential Minister of Propaganda for Nazi Germany, orchestrating elaborate campaigns using radio, film, and mass rallies to control public opinion and promote the Nazi ideology. Edward Bernays was a pioneer in American public relations.',
-      },
     },
   },
   {
@@ -3277,17 +2475,6 @@ Conversely, history also offers examples of institutional failure. The collapse 
 Understanding institutional resilience helps us analyze why some societies weather crises better than others and what measures might strengthen our own contemporary institutions against future shocks.`,
       keyTakeaway: 'Institutional resilience is the capacity of organizations and systems to adapt and endure through crises, often determined by their adaptability, legitimacy, inclusivity, and leadership.',
       actionItem: 'Select a contemporary institution (e.g., a national government, a major international organization like the WHO, or a significant economic body). Analyze its recent performance during a crisis (e.g., the pandemic, an economic downturn). What factors contributed to its resilience or lack thereof? What changes were made?',
-      quiz: {
-        question: 'Which international organization was formed after World War II, demonstrating an attempt to build a more resilient system for global cooperation than its predecessor?',
-        options: [
-          'The United Nations',
-          'The League of Nations',
-          'The European Union',
-          'The World Trade Organization',
-        ],
-        correct: 0,
-        explanation: 'The United Nations was established in 1945, learning from the failures of the League of Nations, which had been created after World War I. The UN was designed with a more robust structure and broader mandate to promote international peace and cooperation.',
-      },
     },
   },
   {
@@ -3317,17 +2504,6 @@ A common pattern with disruptive technologies is that their initial impact is of
 By studying these historical patterns, we can develop a more critical perspective on emerging technologies, anticipating their potential societal impacts and fostering proactive approaches to guide their development and integration in ways that benefit humanity.`,
       keyTakeaway: 'Throughout modern history, technologies like industrial machinery, mass communication, and digital platforms have consistently disrupted societies, economies, and warfare, following patterns of initial underestimation and profound, often unforeseen, long-term consequences.',
       actionItem: 'Consider a current emerging technology (e.g., AI, gene editing, renewable energy). Based on historical patterns, what are some potential social, economic, or ethical disruptions it might cause in the next 10-20 years? Who might be the "winners" and "losers"?',
-      quiz: {
-        question: 'Which of the following technological advancements is most associated with the profound societal shifts of the First Industrial Revolution?',
-        options: [
-          'The steam engine',
-          'The internet',
-          'Nuclear power',
-          'Satellite communication',
-        ],
-        correct: 0,
-        explanation: 'The steam engine was a pivotal invention of the First Industrial Revolution, revolutionizing manufacturing, transportation, and driving the transition from agrarian to industrial societies. The other options represent later technological advancements.',
-      },
     },
   },
   {
@@ -3357,17 +2533,6 @@ However, this progress is rarely smooth. Backlashes, periods of regression, and 
 Reflecting on these patterns encourages us to critically assess the nature of progress, understand the historical roots of contemporary inequalities, and recognize our own roles in shaping a more equitable and just future.`,
       keyTakeaway: 'Social progress in modern history, particularly regarding suffrage, civil rights, and human rights, follows a complex, often contested pattern, demonstrating a long-term arc towards justice despite frequent setbacks and ongoing challenges.',
       actionItem: 'Consider a contemporary social justice movement (e.g., climate justice, LGBTQ+ rights, disability rights). How do its goals and methods align with or diverge from historical patterns of social progress movements? What historical lessons might be relevant to its success?',
-      quiz: {
-        question: 'Which international document, adopted in 1948 by the United Nations, established a global framework for human rights following World War II?',
-        options: [
-          'The Universal Declaration of Human Rights',
-          'The Geneva Conventions',
-          'The Treaty of Versailles',
-          'The Magna Carta',
-        ],
-        correct: 0,
-        explanation: 'The Universal Declaration of Human Rights (UDHR) was adopted by the UN General Assembly in 1948. It is a landmark document in the history of human rights, setting out fundamental human rights to be universally protected. The Geneva Conventions relate to the conduct of war, and the others are earlier historical documents.',
-      },
     },
   },
   {
@@ -3400,17 +2565,6 @@ Applying these historical lenses allows us to move beyond superficial analyses. 
 The challenge is to develop a historian's mindset – one that is critical, analytical, and context-aware. By doing so, we become better equipped to understand the world around us, engage in informed debate, and contribute to shaping a future that learns from, rather than repeats, the past.`,
       keyTakeaway: 'By synthesizing historical patterns in conflict, revolution, institutions, propaganda, technology, and social progress, we can better analyze contemporary global challenges and anticipate future scenarios, informing our decisions and actions.',
       actionItem: 'Choose one of the global challenges mentioned in the lesson (e.g., climate change, rising inequality, spread of authoritarianism). Write a short analytical paragraph (150-200 words) explaining how at least three distinct historical patterns discussed in this level help you understand the challenge more deeply. Conclude with one potential historical lesson that could guide future action.',
-      quiz: {
-        question: 'When applying historical lessons to contemporary challenges, what is the primary goal?',
-        options: [
-          'To understand underlying forces and anticipate potential outcomes, not to predict the future with certainty.',
-          'To predict the future with 100% accuracy based on past events.',
-          'To identify exact repetitions of historical events.',
-          'To dismiss the relevance of history because every situation is unique.',
-        ],
-        correct: 0,
-        explanation: 'The primary goal of applying historical lessons is to understand the recurring forces and dynamics that shape events, allowing us to anticipate potential outcomes and inform our responses. It is not about predicting the future with certainty, as history does not repeat itself identically, but rather in patterns and echoes.',
-      },
     },
   },
 ];

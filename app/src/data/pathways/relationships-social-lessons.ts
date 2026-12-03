@@ -230,48 +230,6 @@ Connection Self-Assessment provides essential insights for mastering relationshi
       actionItem: 'Apply connection self-assessment concepts to your real-world situation.',
     }
   },
-  {
-    id: 'rel-008',
-    title: 'Connection Foundations Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master connection foundations quiz through clear explanations and practical examples.',
-      mainContent: `# Connection Foundations Quiz
-
-## Introduction
-
-This lesson explores connection foundations quiz and its significance in relationships & social.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding connection foundations quiz requires both knowledge and practice.
-
-## Summary
-
-Connection Foundations Quiz provides essential insights for mastering relationships & social.`,
-      keyTakeaway: 'Understanding connection foundations quiz is crucial for success in relationships & social.',
-      quiz: {
-        question: 'What is the most important concept in connection foundations quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing facts',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
-    }
-  },
 ];
 
 export const relLessonsLevel2: PathwayLesson[] = [
@@ -497,48 +455,6 @@ Understanding attachment style exercise requires both knowledge and practice.
 Attachment Style Exercise provides essential insights for mastering relationships & social.`,
       keyTakeaway: 'Understanding attachment style exercise is crucial for success in relationships & social.',
       actionItem: 'Apply attachment style exercise concepts to your real-world situation.',
-    }
-  },
-  {
-    id: 'rel-016',
-    title: 'Attachment Theory Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master attachment theory quiz through clear explanations and practical examples.',
-      mainContent: `# Attachment Theory Quiz
-
-## Introduction
-
-This lesson explores attachment theory quiz and its significance in relationships & social.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding attachment theory quiz requires both knowledge and practice.
-
-## Summary
-
-Attachment Theory Quiz provides essential insights for mastering relationships & social.`,
-      keyTakeaway: 'Understanding attachment theory quiz is crucial for success in relationships & social.',
-      quiz: {
-        question: 'What is the most important concept in attachment theory quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing facts',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
     }
   },
 ];
@@ -768,48 +684,6 @@ Communication Practice provides essential insights for mastering relationships &
       actionItem: 'Apply communication practice concepts to your real-world situation.',
     }
   },
-  {
-    id: 'rel-024',
-    title: 'Communication Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master communication quiz through clear explanations and practical examples.',
-      mainContent: `# Communication Quiz
-
-## Introduction
-
-This lesson explores communication quiz and its significance in relationships & social.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding communication quiz requires both knowledge and practice.
-
-## Summary
-
-Communication Quiz provides essential insights for mastering relationships & social.`,
-      keyTakeaway: 'Understanding communication quiz is crucial for success in relationships & social.',
-      quiz: {
-        question: 'What is the most important concept in communication quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing facts',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
-    }
-  },
 ];
 
 export const relLessonsLevel4: PathwayLesson[] = [
@@ -1035,48 +909,6 @@ Understanding eq practice exercise requires both knowledge and practice.
 EQ Practice Exercise provides essential insights for mastering relationships & social.`,
       keyTakeaway: 'Understanding eq practice exercise is crucial for success in relationships & social.',
       actionItem: 'Apply eq practice exercise concepts to your real-world situation.',
-    }
-  },
-  {
-    id: 'rel-032',
-    title: 'Emotional Intelligence Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master emotional intelligence quiz through clear explanations and practical examples.',
-      mainContent: `# Emotional Intelligence Quiz
-
-## Introduction
-
-This lesson explores emotional intelligence quiz and its significance in relationships & social.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding emotional intelligence quiz requires both knowledge and practice.
-
-## Summary
-
-Emotional Intelligence Quiz provides essential insights for mastering relationships & social.`,
-      keyTakeaway: 'Understanding emotional intelligence quiz is crucial for success in relationships & social.',
-      quiz: {
-        question: 'What is the most important concept in emotional intelligence quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing facts',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
     }
   },
 ];
@@ -1306,48 +1138,6 @@ Conflict Resolution Exercise provides essential insights for mastering relations
       actionItem: 'Apply conflict resolution exercise concepts to your real-world situation.',
     }
   },
-  {
-    id: 'rel-040',
-    title: 'Conflict & Repair Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master conflict & repair quiz through clear explanations and practical examples.',
-      mainContent: `# Conflict & Repair Quiz
-
-## Introduction
-
-This lesson explores conflict & repair quiz and its significance in relationships & social.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding conflict & repair quiz requires both knowledge and practice.
-
-## Summary
-
-Conflict & Repair Quiz provides essential insights for mastering relationships & social.`,
-      keyTakeaway: 'Understanding conflict & repair quiz is crucial for success in relationships & social.',
-      quiz: {
-        question: 'What is the most important concept in conflict & repair quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing facts',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
-    }
-  },
 ];
 
 export const relLessonsLevel6: PathwayLesson[] = [
@@ -1573,48 +1363,6 @@ Understanding friendship audit exercise requires both knowledge and practice.
 Friendship Audit Exercise provides essential insights for mastering relationships & social.`,
       keyTakeaway: 'Understanding friendship audit exercise is crucial for success in relationships & social.',
       actionItem: 'Apply friendship audit exercise concepts to your real-world situation.',
-    }
-  },
-  {
-    id: 'rel-048',
-    title: 'Friendships Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master friendships quiz through clear explanations and practical examples.',
-      mainContent: `# Friendships Quiz
-
-## Introduction
-
-This lesson explores friendships quiz and its significance in relationships & social.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding friendships quiz requires both knowledge and practice.
-
-## Summary
-
-Friendships Quiz provides essential insights for mastering relationships & social.`,
-      keyTakeaway: 'Understanding friendships quiz is crucial for success in relationships & social.',
-      quiz: {
-        question: 'What is the most important concept in friendships quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing facts',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
     }
   },
 ];
@@ -1844,48 +1592,6 @@ Relationship Vision Exercise provides essential insights for mastering relations
       actionItem: 'Apply relationship vision exercise concepts to your real-world situation.',
     }
   },
-  {
-    id: 'rel-056',
-    title: 'Romantic Relationships Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master romantic relationships quiz through clear explanations and practical examples.',
-      mainContent: `# Romantic Relationships Quiz
-
-## Introduction
-
-This lesson explores romantic relationships quiz and its significance in relationships & social.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding romantic relationships quiz requires both knowledge and practice.
-
-## Summary
-
-Romantic Relationships Quiz provides essential insights for mastering relationships & social.`,
-      keyTakeaway: 'Understanding romantic relationships quiz is crucial for success in relationships & social.',
-      quiz: {
-        question: 'What is the most important concept in romantic relationships quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing facts',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
-    }
-  },
 ];
 
 export const relLessonsLevel8: PathwayLesson[] = [
@@ -2078,48 +1784,6 @@ Understanding giving and receiving support requires both knowledge and practice.
 
 Giving and Receiving Support provides essential insights for mastering relationships & social.`,
       keyTakeaway: 'Understanding giving and receiving support is crucial for success in relationships & social.',
-    }
-  },
-  {
-    id: 'rel-063',
-    title: 'Social Mastery Quiz',
-    type: 'quiz',
-    duration: 15,
-    xpReward: 120,
-    content: {
-      overview: 'Master social mastery quiz through clear explanations and practical examples.',
-      mainContent: `# Social Mastery Quiz
-
-## Introduction
-
-This lesson explores social mastery quiz and its significance in relationships & social.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding social mastery quiz requires both knowledge and practice.
-
-## Summary
-
-Social Mastery Quiz provides essential insights for mastering relationships & social.`,
-      keyTakeaway: 'Understanding social mastery quiz is crucial for success in relationships & social.',
-      quiz: {
-        question: 'What is the most important concept in social mastery quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing facts',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
     }
   },
   {

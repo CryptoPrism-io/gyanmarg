@@ -230,48 +230,6 @@ Founder Psychology Exercise provides essential insights for mastering startups &
       actionItem: 'Apply founder psychology exercise concepts to your real-world situation.',
     }
   },
-  {
-    id: 'startup-008',
-    title: 'Startup Mindset Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master startup mindset quiz through clear explanations and practical examples.',
-      mainContent: `# Startup Mindset Quiz
-
-## Introduction
-
-This lesson explores startup mindset quiz and its significance in startups & innovation.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding startup mindset quiz requires both knowledge and practice.
-
-## Summary
-
-Startup Mindset Quiz provides essential insights for mastering startups & innovation.`,
-      keyTakeaway: 'Understanding startup mindset quiz is crucial for success in startups & innovation.',
-      quiz: {
-        question: 'What is the most important concept in startup mindset quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing facts',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
-    }
-  },
 ];
 
 export const startupLessonsLevel2: PathwayLesson[] = [
@@ -497,48 +455,6 @@ Understanding customer interview exercise requires both knowledge and practice.
 Customer Interview Exercise provides essential insights for mastering startups & innovation.`,
       keyTakeaway: 'Understanding customer interview exercise is crucial for success in startups & innovation.',
       actionItem: 'Apply customer interview exercise concepts to your real-world situation.',
-    }
-  },
-  {
-    id: 'startup-016',
-    title: 'Validation Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master validation quiz through clear explanations and practical examples.',
-      mainContent: `# Validation Quiz
-
-## Introduction
-
-This lesson explores validation quiz and its significance in startups & innovation.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding validation quiz requires both knowledge and practice.
-
-## Summary
-
-Validation Quiz provides essential insights for mastering startups & innovation.`,
-      keyTakeaway: 'Understanding validation quiz is crucial for success in startups & innovation.',
-      quiz: {
-        question: 'What is the most important concept in validation quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing facts',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
     }
   },
 ];
@@ -768,48 +684,6 @@ MVP Design Exercise provides essential insights for mastering startups & innovat
       actionItem: 'Apply mvp design exercise concepts to your real-world situation.',
     }
   },
-  {
-    id: 'startup-024',
-    title: 'Lean Methodology Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master lean methodology quiz through clear explanations and practical examples.',
-      mainContent: `# Lean Methodology Quiz
-
-## Introduction
-
-This lesson explores lean methodology quiz and its significance in startups & innovation.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding lean methodology quiz requires both knowledge and practice.
-
-## Summary
-
-Lean Methodology Quiz provides essential insights for mastering startups & innovation.`,
-      keyTakeaway: 'Understanding lean methodology quiz is crucial for success in startups & innovation.',
-      quiz: {
-        question: 'What is the most important concept in lean methodology quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing facts',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
-    }
-  },
 ];
 
 export const startupLessonsLevel4: PathwayLesson[] = [
@@ -1035,48 +909,6 @@ Understanding pmf metrics exercise requires both knowledge and practice.
 PMF Metrics Exercise provides essential insights for mastering startups & innovation.`,
       keyTakeaway: 'Understanding pmf metrics exercise is crucial for success in startups & innovation.',
       actionItem: 'Apply pmf metrics exercise concepts to your real-world situation.',
-    }
-  },
-  {
-    id: 'startup-032',
-    title: 'Product-Market Fit Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master product-market fit quiz through clear explanations and practical examples.',
-      mainContent: `# Product-Market Fit Quiz
-
-## Introduction
-
-This lesson explores product-market fit quiz and its significance in startups & innovation.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding product-market fit quiz requires both knowledge and practice.
-
-## Summary
-
-Product-Market Fit Quiz provides essential insights for mastering startups & innovation.`,
-      keyTakeaway: 'Understanding product-market fit quiz is crucial for success in startups & innovation.',
-      quiz: {
-        question: 'What is the most important concept in product-market fit quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing facts',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
     }
   },
 ];
@@ -1306,48 +1138,6 @@ Team Building Exercise provides essential insights for mastering startups & inno
       actionItem: 'Apply team building exercise concepts to your real-world situation.',
     }
   },
-  {
-    id: 'startup-040',
-    title: 'Team & Culture Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master team & culture quiz through clear explanations and practical examples.',
-      mainContent: `# Team & Culture Quiz
-
-## Introduction
-
-This lesson explores team & culture quiz and its significance in startups & innovation.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding team & culture quiz requires both knowledge and practice.
-
-## Summary
-
-Team & Culture Quiz provides essential insights for mastering startups & innovation.`,
-      keyTakeaway: 'Understanding team & culture quiz is crucial for success in startups & innovation.',
-      quiz: {
-        question: 'What is the most important concept in team & culture quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing facts',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
-    }
-  },
 ];
 
 export const startupLessonsLevel6: PathwayLesson[] = [
@@ -1573,48 +1363,6 @@ Understanding pitch deck exercise requires both knowledge and practice.
 Pitch Deck Exercise provides essential insights for mastering startups & innovation.`,
       keyTakeaway: 'Understanding pitch deck exercise is crucial for success in startups & innovation.',
       actionItem: 'Apply pitch deck exercise concepts to your real-world situation.',
-    }
-  },
-  {
-    id: 'startup-048',
-    title: 'Fundraising Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master fundraising quiz through clear explanations and practical examples.',
-      mainContent: `# Fundraising Quiz
-
-## Introduction
-
-This lesson explores fundraising quiz and its significance in startups & innovation.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding fundraising quiz requires both knowledge and practice.
-
-## Summary
-
-Fundraising Quiz provides essential insights for mastering startups & innovation.`,
-      keyTakeaway: 'Understanding fundraising quiz is crucial for success in startups & innovation.',
-      quiz: {
-        question: 'What is the most important concept in fundraising quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing facts',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
     }
   },
 ];
@@ -1844,48 +1592,6 @@ Growth Strategy Exercise provides essential insights for mastering startups & in
       actionItem: 'Apply growth strategy exercise concepts to your real-world situation.',
     }
   },
-  {
-    id: 'startup-056',
-    title: 'Growth & Scaling Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master growth & scaling quiz through clear explanations and practical examples.',
-      mainContent: `# Growth & Scaling Quiz
-
-## Introduction
-
-This lesson explores growth & scaling quiz and its significance in startups & innovation.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding growth & scaling quiz requires both knowledge and practice.
-
-## Summary
-
-Growth & Scaling Quiz provides essential insights for mastering startups & innovation.`,
-      keyTakeaway: 'Understanding growth & scaling quiz is crucial for success in startups & innovation.',
-      quiz: {
-        question: 'What is the most important concept in growth & scaling quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing facts',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
-    }
-  },
 ];
 
 export const startupLessonsLevel8: PathwayLesson[] = [
@@ -2078,48 +1784,6 @@ Understanding lessons from failed startups requires both knowledge and practice.
 Lessons from Failed Startups provides essential insights for mastering startups & innovation.`,
       keyTakeaway: 'Understanding lessons from failed startups is crucial for success in startups & innovation.',
       actionItem: 'Apply lessons from failed startups concepts to your real-world situation.',
-    }
-  },
-  {
-    id: 'startup-063',
-    title: 'Startup Mastery Quiz',
-    type: 'quiz',
-    duration: 15,
-    xpReward: 120,
-    content: {
-      overview: 'Master startup mastery quiz through clear explanations and practical examples.',
-      mainContent: `# Startup Mastery Quiz
-
-## Introduction
-
-This lesson explores startup mastery quiz and its significance in startups & innovation.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding startup mastery quiz requires both knowledge and practice.
-
-## Summary
-
-Startup Mastery Quiz provides essential insights for mastering startups & innovation.`,
-      keyTakeaway: 'Understanding startup mastery quiz is crucial for success in startups & innovation.',
-      quiz: {
-        question: 'What is the most important concept in startup mastery quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing facts',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
     }
   },
   {

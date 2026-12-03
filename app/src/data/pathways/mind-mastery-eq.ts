@@ -1,6 +1,6 @@
-import type { Lesson } from '@/types';
+import type { PathwayLesson } from '@/types';
 
-export const emotionalIntelligenceLessons: Lesson[] = [
+export const emotionalIntelligenceLessons: PathwayLesson[] = [
   {
     id: 'mm-eq-001',
     title: 'The Five Components of EQ (Goleman)',
@@ -39,23 +39,7 @@ Research consistently shows that emotional intelligence predicts success in lead
 The most encouraging aspect of Goleman's work is that unlike IQ, which remains relatively fixed throughout life, emotional intelligence can be developed and strengthened at any age. This module will guide you through developing each of these five components.`,
       keyTakeaway: 'Emotional intelligence comprises five learnable skills: self-awareness, self-regulation, motivation, empathy, and social skills. Unlike IQ, EQ can be developed throughout your lifetime.',
       actionItem: 'Rate yourself from 1-10 on each of the five EQ components. Identify your weakest area and commit to focusing on it as you progress through this module.',
-    },
-    quiz: [
-      {
-        id: 'mm-eq-001-q1',
-        question: 'According to Goleman, approximately what percentage of life success is determined by factors OTHER than IQ?',
-        options: ['20%', '50%', '80%', '95%'],
-        correctAnswer: 2,
-        explanation: 'Goleman\'s research suggests IQ accounts for only about 20% of success, meaning roughly 80% is determined by other factors, primarily emotional intelligence.'
-      },
-      {
-        id: 'mm-eq-001-q2',
-        question: 'Which component of EQ is considered the foundation upon which all others are built?',
-        options: ['Social Skills', 'Self-Awareness', 'Motivation', 'Empathy'],
-        correctAnswer: 1,
-        explanation: 'Self-awareness is the cornerstone of emotional intelligence. You cannot regulate emotions you don\'t recognize, and you cannot understand others without first understanding yourself.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-eq-002',
@@ -107,23 +91,7 @@ This simple practice dramatically increases emotional self-awareness within week
 A crucial aspect of self-awareness is observing without judging. Thinking "I shouldn't feel this way" blocks genuine awareness. All emotions are valid signals; the goal is to understand them, not to immediately change or suppress them.`,
       keyTakeaway: 'Self-awareness develops through consistent practice of noticing emotions in real-time, reading physical body signals, and expanding your emotional vocabulary without self-judgment.',
       actionItem: 'Set three alarms on your phone for today (morning, midday, evening). At each alarm, take 60 seconds to identify what emotion you\'re experiencing and where you feel it in your body. Record your observations.',
-    },
-    quiz: [
-      {
-        id: 'mm-eq-002-q1',
-        question: 'What is the highest level of emotional self-awareness?',
-        options: ['Noticing emotions after they pass', 'Recognizing emotions in real-time', 'Understanding emotional patterns and triggers', 'Suppressing negative emotions'],
-        correctAnswer: 2,
-        explanation: 'Understanding your emotional patterns and triggers represents the deepest level of self-awareness, allowing you to anticipate and prepare for emotional responses rather than just react to them.'
-      },
-      {
-        id: 'mm-eq-002-q2',
-        question: 'Why is expanding your emotional vocabulary important?',
-        options: ['It makes you sound more intelligent', 'It allows for more precise understanding and appropriate responses', 'It helps you avoid feeling emotions', 'It impresses others in conversations'],
-        correctAnswer: 1,
-        explanation: 'A rich emotional vocabulary helps you distinguish between similar but different emotions (like frustration vs. disappointment), leading to more accurate understanding and more appropriate responses.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-eq-003',
@@ -180,23 +148,7 @@ While you can't prevent the amygdala from firing, you can train it to be less re
 Understanding the amygdala hijack removes shame from reactive moments and gives you a framework for developing greater emotional control.`,
       keyTakeaway: 'The amygdala hijack is a neurological response where your emotional brain bypasses rational thought. The chemical surge lasts only 6 seconds, so a brief pause can restore executive function.',
       actionItem: 'Identify a recent moment when you were emotionally hijacked. Recognize the signs and choose one pause technique (breathing, counting, grounding) to practice this week when you feel triggered.',
-    },
-    quiz: [
-      {
-        id: 'mm-eq-003-q1',
-        question: 'During an amygdala hijack, what brain region is bypassed?',
-        options: ['The hippocampus', 'The cerebellum', 'The prefrontal cortex', 'The brain stem'],
-        correctAnswer: 2,
-        explanation: 'The amygdala hijack bypasses the prefrontal cortex, which is responsible for rational thinking and decision-making, leading to impulsive emotional reactions.'
-      },
-      {
-        id: 'mm-eq-003-q2',
-        question: 'Approximately how long does the initial chemical surge of an amygdala hijack last?',
-        options: ['30 seconds', '6 seconds', '2 minutes', '10 minutes'],
-        correctAnswer: 1,
-        explanation: 'The initial chemical surge lasts approximately 6 seconds. This is why pausing briefly before reacting can be so effective in regaining emotional control.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-eq-004',
@@ -248,16 +200,7 @@ Make emotional labeling automatic by practicing during neutral moments, not just
 The more you practice emotional labeling, the more automatic it becomes, creating a powerful buffer between stimulus and response.`,
       keyTakeaway: 'Naming your emotions precisely activates the prefrontal cortex and reduces amygdala activity by up to 50%, making emotional labeling one of the simplest and most effective regulation techniques.',
       actionItem: 'Keep an emotion log for one day. Every hour, write down the specific emotion you\'re experiencing using precise vocabulary. Notice if the act of labeling changes your relationship to the feeling.',
-    },
-    quiz: [
-      {
-        id: 'mm-eq-004-q1',
-        question: 'What happens in the brain when you label an emotion?',
-        options: ['Amygdala activity increases', 'The hippocampus shuts down', 'Prefrontal cortex activates and amygdala activity decreases', 'Nothing measurable occurs'],
-        correctAnswer: 2,
-        explanation: 'Labeling emotions activates the right ventrolateral prefrontal cortex, which has an inhibitory effect on the amygdala, reducing emotional intensity by up to 50%.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-eq-005',
@@ -333,23 +276,7 @@ When emotional impulses pull you in one direction, your values can anchor you. A
 Self-regulation doesn't mean you'll never lose your temper or feel overwhelmed. It means those instances become rarer, and recovery becomes faster.`,
       keyTakeaway: 'Self-regulation is about creating space between stimulus and response, allowing you to choose your reaction rather than being driven by impulse. It\'s a skill that strengthens with practice.',
       actionItem: 'Practice the STOP technique three times today with minor frustrations (traffic, a slow computer, a minor annoyance). Document what happens when you create space before responding.',
-    },
-    quiz: [
-      {
-        id: 'mm-eq-005-q1',
-        question: 'According to Viktor Frankl, where does our freedom lie?',
-        options: ['In avoiding all negative experiences', 'In the space between stimulus and response', 'In controlling other people', 'In suppressing emotions'],
-        correctAnswer: 1,
-        explanation: 'Frankl taught that between every stimulus and response, there is a space where we can choose our reaction. In that choice lies our growth and freedom.'
-      },
-      {
-        id: 'mm-eq-005-q2',
-        question: 'Which of the following depletes self-regulation capacity?',
-        options: ['Regular meditation', 'Adequate sleep', 'Decision fatigue', 'Physical exercise'],
-        correctAnswer: 2,
-        explanation: 'Decision fatigue depletes self-regulation capacity. Making many decisions throughout the day uses up cognitive resources needed for emotional regulation.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-eq-006',
@@ -409,16 +336,7 @@ Motivation = (Value x Expectancy) / (Delay x Impulsivity)
 To increase motivation: raise value and expectancy, decrease delay and impulsivity.`,
       keyTakeaway: 'Intrinsic motivation, driven by autonomy, competence, and relatedness, is more powerful and sustainable than external rewards. It can be cultivated through purpose, mastery, curiosity, and internal achievement.',
       actionItem: 'Choose one task you\'ve been procrastinating. Apply the intrinsic motivation pillars: Why does it matter (purpose)? What can you learn (mastery)? What\'s interesting about it (curiosity)? Notice how your motivation shifts.',
-    },
-    quiz: [
-      {
-        id: 'mm-eq-006-q1',
-        question: 'According to Self-Determination Theory, which three elements are required for intrinsic motivation?',
-        options: ['Money, status, praise', 'Autonomy, competence, relatedness', 'Fear, obligation, duty', 'Goals, deadlines, accountability'],
-        correctAnswer: 1,
-        explanation: 'Deci and Ryan\'s Self-Determination Theory identifies autonomy (feeling in control), competence (feeling capable), and relatedness (feeling connected) as the three essential elements for intrinsic motivation.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-eq-007',
@@ -482,23 +400,7 @@ You cannot truly understand another's experience, yet the attempt to understand 
 Empathy without boundaries leads to burnout. Emotional empathy especially requires balance. Learn to understand and care without taking on others' emotional burdens as your own.`,
       keyTakeaway: 'Empathy involves three distinct skills: cognitive (understanding perspective), emotional (feeling with others), and compassionate (being moved to help). True empathy requires active listening and validation without judgment.',
       actionItem: 'In your next conversation, practice full active listening. Resist the urge to offer advice or share your experience. Instead, ask: "What was that like for you?" and validate their emotional experience.',
-    },
-    quiz: [
-      {
-        id: 'mm-eq-007-q1',
-        question: 'What is compassionate empathy?',
-        options: ['Understanding without feeling', 'Feeling what others feel', 'Understanding, feeling, AND being moved to help', 'Giving advice to solve problems'],
-        correctAnswer: 2,
-        explanation: 'Compassionate empathy combines cognitive empathy (understanding), emotional empathy (feeling with), and motivation to take helpful action. It\'s empathy translated into appropriate response.'
-      },
-      {
-        id: 'mm-eq-007-q2',
-        question: 'Which of the following is a barrier to empathy?',
-        options: ['Active listening', 'Asking perspective-taking questions', 'Jumping to advice-giving', 'Validating emotions'],
-        correctAnswer: 2,
-        explanation: 'Jumping to advice-giving is a common barrier to empathy because it skips the essential step of truly understanding the other person\'s experience and feelings.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-eq-008',
@@ -580,16 +482,7 @@ Quality over quantity. Strong social skills aren't about having hundreds of conn
 Move beyond the Golden Rule (treat others as you want to be treated) to the Platinum Rule (treat others as they want to be treated). This requires knowing people well enough to understand their preferences, which brings us full circle to empathy.`,
       keyTakeaway: 'Social skills integrate all other EQ components into effective relationship management. They involve rapport building, clear communication, conflict management, influence, and collaboration, all grounded in genuine interest and reliability.',
       actionItem: 'Choose one relationship you want to strengthen. Apply the Platinum Rule: observe how this person prefers to communicate, be appreciated, and interact. Adjust your approach to match their preferences this week.',
-    },
-    quiz: [
-      {
-        id: 'mm-eq-008-q1',
-        question: 'What is the Platinum Rule?',
-        options: ['Treat others as you want to be treated', 'Treat others as they want to be treated', 'Always put others first', 'Be better than others'],
-        correctAnswer: 1,
-        explanation: 'The Platinum Rule goes beyond the Golden Rule by treating others as they want to be treated, not as you would want. This requires empathy and understanding of individual preferences.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-eq-009',
@@ -659,23 +552,7 @@ Reflect on recent moments of disproportionate reaction:
 Triggers, while uncomfortable, are invitations to growth. They reveal where healing and development are needed. Each time you manage a triggered response differently, you weaken its power over you.`,
       keyTakeaway: 'Emotional triggers connect present stimuli to past wounds, causing disproportionate reactions. Identifying your specific triggers allows you to prepare for them and respond more appropriately.',
       actionItem: 'List your top three emotional triggers. For each, write: what happens, what you feel, and what past experience might be connected. Share with a trusted person if comfortable.',
-    },
-    quiz: [
-      {
-        id: 'mm-eq-009-q1',
-        question: 'What is an emotional trigger?',
-        options: ['A current problem requiring immediate solution', 'A present stimulus that activates past emotional experiences', 'A sign of emotional weakness', 'Something others do to manipulate you'],
-        correctAnswer: 1,
-        explanation: 'Emotional triggers are present-moment stimuli that activate accumulated experiences from the past, causing reactions that are disproportionate to the current situation.'
-      },
-      {
-        id: 'mm-eq-009-q2',
-        question: 'What lies between the stimulus (what happens) and your response (how you react)?',
-        options: ['Nothing - reactions are automatic', 'Your personal history and interpretation', 'Other people\'s opinions', 'Logical analysis'],
-        correctAnswer: 1,
-        explanation: 'Your personal history shapes the interpretation you give to events, which is why the same stimulus can trigger vastly different responses in different people.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-eq-010',
@@ -743,23 +620,7 @@ Think of emotions like ocean waves. They rise, peak, and fall. If you don't resi
 Understanding that emotions are inherently temporary changes your relationship with them. You can ride out difficult feelings knowing they will pass, rather than acting impulsively to escape them.`,
       keyTakeaway: 'The physiological component of an emotion lasts approximately 90 seconds. Emotions that persist longer are being retriggered by thought patterns. Allowing emotions to naturally pass without adding thought reduces their duration.',
       actionItem: 'Next time you feel a strong negative emotion, set a 90-second timer. Simply observe the physical sensations without adding thoughts. Notice if the intensity naturally decreases when you don\'t retrigger it mentally.',
-    },
-    quiz: [
-      {
-        id: 'mm-eq-010-q1',
-        question: 'According to Dr. Jill Bolte Taylor, approximately how long does the physiological component of an emotion last?',
-        options: ['5 seconds', '90 seconds', '10 minutes', '1 hour'],
-        correctAnswer: 1,
-        explanation: 'The chemical surge that creates the physical sensations of an emotion naturally dissipates within approximately 90 seconds if not retriggered by thought.'
-      },
-      {
-        id: 'mm-eq-010-q2',
-        question: 'What causes emotions to persist beyond 90 seconds?',
-        options: ['Faulty brain chemistry', 'Retriggering through thoughts and mental replay', 'Other people\'s negative energy', 'Physical illness'],
-        correctAnswer: 1,
-        explanation: 'When emotions last longer than 90 seconds, it\'s because we retrigger them through rumination, mental replay, imagining future scenarios, or building mental arguments.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-eq-011',
@@ -838,16 +699,7 @@ Practice with minor frustrations first. Stuck in traffic? Reframe it as unexpect
 For any challenging situation, generate three different interpretations: one negative, one neutral, one positive. Notice how each frame creates a different emotional response. Choose the most accurate AND most helpful frame.`,
       keyTakeaway: 'Cognitive reappraisal changes emotions by reinterpreting situations. It is about finding accurate but less distressing interpretations, not denial or toxic positivity.',
       actionItem: 'Take a current frustration or worry. Write down three different interpretations: negative, neutral, and positive. Notice how each interpretation creates a different emotional response. Which is both accurate AND helpful?',
-    },
-    quiz: [
-      {
-        id: 'mm-eq-011-q1',
-        question: 'At which point in the emotional sequence does cognitive reappraisal intervene?',
-        options: ['After the behavior', 'At the interpretation stage', 'After the emotion has peaked', 'It doesn\'t intervene - it suppresses'],
-        correctAnswer: 1,
-        explanation: 'Cognitive reappraisal intervenes at the interpretation stage, before the emotional response fully forms, making it more effective than strategies that try to suppress emotions after they\'ve arisen.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-eq-012',
@@ -932,23 +784,7 @@ You don't owe lengthy explanations or excuses. A simple, clear no is complete.
 Research shows healthy relationships have a ratio of 5 positive interactions to every 1 negative. Assertive communication about difficult topics is more sustainable when embedded in an overall positive relationship.`,
       keyTakeaway: 'Assertive communication clearly expresses your needs while respecting others. Use the formula: When [situation], I feel [emotion] because [reason], I would like [request].',
       actionItem: 'Identify one situation where you\'ve been passive or aggressive. Write an assertive statement using the formula. Practice saying it aloud. Use it in your next relevant conversation.',
-    },
-    quiz: [
-      {
-        id: 'mm-eq-012-q1',
-        question: 'What distinguishes assertive communication from aggressive communication?',
-        options: ['Assertive communication is weaker', 'Assertive communication respects both your rights and others\' rights', 'There is no difference', 'Assertive communication avoids conflict'],
-        correctAnswer: 1,
-        explanation: 'Assertive communication expresses your needs clearly while also respecting others\' rights and dignity. Aggressive communication expresses at others\' expense.'
-      },
-      {
-        id: 'mm-eq-012-q2',
-        question: 'What is the "broken record" technique?',
-        options: ['Yelling until you get what you want', 'Calmly repeating your point without getting drawn into side arguments', 'Giving up after initial resistance', 'Criticizing the other person\'s argument'],
-        correctAnswer: 1,
-        explanation: 'The broken record technique involves calmly and persistently repeating your main point without being drawn into arguments, justifications, or side issues.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-eq-013',
@@ -1042,16 +878,7 @@ Setting boundaries often improves relationships rather than damaging them. Peopl
 - Feeling like you've lost yourself in relationships`,
       keyTakeaway: 'Emotional boundaries protect your well-being and actually improve relationships. Set them clearly, prepare for pushback, and maintain them consistently. Boundaries come from self-respect, not selfishness.',
       actionItem: 'Identify one area where you need a stronger boundary. Write out what the boundary is and how you will communicate it. Practice saying it aloud. Implement it this week.',
-    },
-    quiz: [
-      {
-        id: 'mm-eq-013-q1',
-        question: 'What is the difference between boundaries and walls?',
-        options: ['They are the same thing', 'Boundaries are flexible and allow connection; walls block everything', 'Walls are healthier than boundaries', 'Boundaries hurt relationships; walls protect them'],
-        correctAnswer: 1,
-        explanation: 'Boundaries are flexible limits that protect you while still allowing for connection with safe people. Walls are rigid barriers that block both negative and positive interactions.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-eq-014',
@@ -1134,23 +961,7 @@ Difficult people often trigger our own unresolved issues. Ask yourself: What abo
 Never sacrifice your self-respect or well-being trying to manage a difficult person. Your peace is more important than any relationship.`,
       keyTakeaway: 'Managing difficult people requires not taking behavior personally, maintaining boundaries, choosing strategic engagement or disengagement, and focusing on what you can control, your own responses.',
       actionItem: 'Think of a difficult person in your life. Identify which type they most resemble. Choose one specific strategy from this lesson and commit to applying it in your next interaction with them.',
-    },
-    quiz: [
-      {
-        id: 'mm-eq-014-q1',
-        question: 'What is the "Gray Rock" method?',
-        options: ['Throwing stones at difficult people', 'Becoming emotionally uninteresting to reduce others\' reactive behavior', 'Ignoring everyone completely', 'Responding aggressively to establish dominance'],
-        correctAnswer: 1,
-        explanation: 'The Gray Rock method involves becoming emotionally bland and uninteresting, which starves those who feed on emotional reactions and reduces conflict escalation.'
-      },
-      {
-        id: 'mm-eq-014-q2',
-        question: 'When dealing with difficult people, what should you focus on?',
-        options: ['Changing their behavior', 'Getting revenge', 'What you can control: your reactions and boundaries', 'Making them understand they\'re wrong'],
-        correctAnswer: 2,
-        explanation: 'You cannot control others\' behavior. Focus on what you can control: your own reactions, your boundaries, and your choices about how much exposure to have.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-eq-015',
@@ -1242,22 +1053,6 @@ This isn't about toxic positivity or minimizing pain. It's about the genuine tra
 Whatever you're facing, you have more strength than you know. Every challenge you've survived has prepared you for this one. Resilience isn't a fixed trait; it's a capacity that grows with practice. Your ability to recover and grow from adversity will increase with each application of the skills in this module.`,
       keyTakeaway: 'Emotional resilience is built through self-awareness, self-care, social connection, meaning-making, and adaptive coping. It is a capacity that grows with practice, and adversity can become a catalyst for growth.',
       actionItem: 'Assess your resilience pillars: Rate yourself 1-10 on self-awareness, self-care, social connection, meaning/purpose, and adaptive coping. Identify your weakest pillar and commit to one specific action to strengthen it this month.',
-    },
-    quiz: [
-      {
-        id: 'mm-eq-015-q1',
-        question: 'What is the number one predictor of emotional resilience?',
-        options: ['High intelligence', 'Wealth and resources', 'Strong social connections', 'Avoiding all stress'],
-        correctAnswer: 2,
-        explanation: 'Research consistently shows that strong relationships and social support are the number one predictor of resilience. People with solid connections weather adversity significantly better.'
-      },
-      {
-        id: 'mm-eq-015-q2',
-        question: 'What is post-traumatic growth?',
-        options: ['Physical growth after injury', 'Growing beyond your previous baseline as a result of navigating adversity', 'Pretending nothing bad happened', 'Avoiding future challenges'],
-        correctAnswer: 1,
-        explanation: 'Post-traumatic growth refers to positive psychological change that can emerge from struggling with highly challenging circumstances, leading to growth beyond one\'s previous level of functioning.'
-      }
-    ]
+    }
   }
 ];

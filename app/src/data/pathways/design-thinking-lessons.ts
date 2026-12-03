@@ -356,29 +356,6 @@ The right mindset unlocks the right behaviors.`,
     }
   },
   {
-    id: 'dt-006',
-    title: 'Design Thinking Quiz',
-    type: 'quiz',
-    duration: 5,
-    xpReward: 50,
-    content: {
-      overview: 'Test your understanding of design thinking foundations and core principles.',
-      mainContent: '',
-      keyTakeaway: '',
-      quiz: {
-        question: 'What is the primary difference between design thinking and traditional problem-solving approaches?',
-        options: [
-          'Design thinking is faster and cheaper',
-          'Design thinking focuses on human needs and iterates based on feedback',
-          'Design thinking only works for physical products, not services',
-          'Design thinking requires professional designers'
-        ],
-        correct: 1,
-        explanation: 'Design thinking is fundamentally human-centered and iterative — it starts with understanding real user needs and continuously tests and refines solutions based on feedback, rather than planning everything upfront.'
-      }
-    }
-  },
-  {
     id: 'dt-007',
     title: 'Your First Design Challenge',
     type: 'exercise',
@@ -1288,29 +1265,6 @@ Make them impossible to ignore.`,
     }
   },
   {
-    id: 'dt-014',
-    title: 'Empathy Research Quiz',
-    type: 'quiz',
-    duration: 5,
-    xpReward: 50,
-    content: {
-      overview: 'Test your understanding of empathy research methods and when to use each approach.',
-      mainContent: '',
-      keyTakeaway: '',
-      quiz: {
-        question: 'You\'re designing a new checkout process for an e-commerce site. Which research method would reveal the biggest gap between what users say they do and what they actually do?',
-        options: [
-          'A survey asking users how they prefer to check out',
-          'User interviews asking about their last purchase experience',
-          'Observational research watching users complete a purchase',
-          'A focus group discussing ideal checkout features'
-        ],
-        correct: 2,
-        explanation: 'Observational research reveals actual behavior, not reported behavior. Users might say they read product descriptions carefully (interviews/surveys), but observation would show they skim or skip them entirely. The say-do gap is best caught by watching real behavior.'
-      }
-    }
-  },
-  {
     id: 'dt-015',
     title: 'Research Practice: Coffee Shop Study',
     type: 'exercise',
@@ -2214,29 +2168,6 @@ We'll cover these in Levels 4-6.
 You'll develop this instinct with practice.`,
       keyTakeaway: 'Problem space (understanding needs) and solution space (creating answers) require different mindsets — spend enough time in problem space to ensure you\'re solving the right thing.',
       actionItem: 'Watch yourself this week: When you encounter a problem, do you immediately jump to solutions? Force yourself to stay in problem space. Ask "Why?" five times before considering any "How."'
-    }
-  },
-  {
-    id: 'dt-022',
-    title: 'Problem Definition Quiz',
-    type: 'quiz',
-    duration: 5,
-    xpReward: 50,
-    content: {
-      overview: 'Test your understanding of problem framing, POV statements, and HMW questions.',
-      mainContent: '',
-      keyTakeaway: '',
-      quiz: {
-        question: 'You\'re designing a new feature for a fitness app. Which of these is the best POV statement to guide your design?',
-        options: [
-          'Users need a calorie tracker because tracking calories helps with weight loss',
-          'Gym members need motivation because going to the gym is hard',
-          'Busy professionals need quick workouts they can do at home because they feel guilty about missing gym sessions but can\'t fit commutes into their schedule',
-          'People who want to get fit need an app because apps are convenient'
-        ],
-        correct: 2,
-        explanation: 'Option 3 is the strongest POV because it specifies the user (busy professionals), states a clear need (quick home workouts), and provides an insight that reveals deeper motivation (guilt + time constraints). The other options are too vague, restate the obvious, or prescribe solutions.'
-      }
     }
   },
   {
@@ -3650,29 +3581,6 @@ This breaks the pattern.
 Keep generating.`,
       keyTakeaway: 'Creative blocks (blank page, inner critic, group dynamics, expertise trap, slumps) can be overcome with specific tactics: constraints, separation of creation/evaluation, outsider perspectives, and strategic breaks.',
       actionItem: 'Identify which creative block you experience most often. Choose one tactic from this lesson to try next time you hit that block. What happened when you tried it?'
-    }
-  },
-  {
-    id: 'dt-030',
-    title: 'Ideation Quiz',
-    type: 'quiz',
-    duration: 5,
-    xpReward: 50,
-    content: {
-      overview: 'Test your understanding of ideation principles and techniques.',
-      mainContent: '',
-      keyTakeaway: '',
-      quiz: {
-        question: 'Your brainstorming session generated 12 ideas in 30 minutes. Several team members said "That won\'t work because..." after each suggestion. The dominant person pitched the same idea three times. What\'s the biggest problem?',
-        options: [
-          'You didn\'t generate enough ideas (aim for 50+)',
-          'You evaluated too soon instead of deferring judgment',
-          'You should have used SCAMPER method instead',
-          'You needed better HMW questions to start'
-        ],
-        correct: 1,
-        explanation: 'The biggest red flag is evaluation during generation ("That won\'t work because..."). This kills creative flow and prevents the team from building on ideas. Deferred judgment is the most critical brainstorming rule. While low volume is also a problem, it\'s often caused by premature evaluation shutting down idea flow.'
-      }
     }
   },
   {
@@ -5185,29 +5093,6 @@ If you don't have an answer, don't prototype yet. Clarify the decision first.
 **Fix**: Test rough versions constantly`,
       keyTakeaway: 'Core prototyping principles: build to think not present, answer specific questions, fail fast and cheap, iterate rapidly, match fidelity to uncertainty, and document learning over artifacts.',
       actionItem: 'Review the prototype you created earlier. Which principles did you follow? Which did you violate? How would following all 10 principles change your approach?'
-    }
-  },
-  {
-    id: 'dt-038',
-    title: 'Prototyping Quiz',
-    type: 'quiz',
-    duration: 5,
-    xpReward: 50,
-    content: {
-      overview: 'Test your understanding of prototyping methods, fidelity levels, and when to use each approach.',
-      mainContent: '',
-      keyTakeaway: '',
-      quiz: {
-        question: 'Your team wants to test whether users understand a new AI recommendation feature in your app. You have 2 days before your next user test session. What\'s the best prototyping approach?',
-        options: [
-          'Build a working AI model and code the full feature to test the real thing',
-          'Create a high-fidelity Figma prototype with beautiful animations',
-          'Use Wizard of Oz: paper screens where you (human) generate "AI" recommendations',
-          'Skip prototyping and just ask users if they would use AI recommendations'
-        ],
-        correct: 2,
-        explanation: 'Wizard of Oz prototyping (option 3) is perfect here. You can test user comprehension of AI recommendations without building the actual AI. You simulate it by manually providing recommendations based on context. This is fast (matches 2-day constraint), cheap, and answers the specific question (do users understand it?). Option 1 is too slow and expensive. Option 2 tests visual design, not comprehension. Option 4 gets hypothetical responses, not real behavior.'
-      }
     }
   },
   {
@@ -7156,29 +7041,6 @@ Each iteration is learning. The product gets better. Your understanding deepens.
 Fast iterators win.`,
       keyTakeaway: 'Iterate (improve current direction), pivot (change fundamentally), or persevere (minimal changes) based on whether users understand, value, and can use your solution.',
       actionItem: 'Think about a project you worked on. Did you iterate enough? Too much? Looking back, should you have pivoted earlier? What signals did you miss?'
-    }
-  },
-  {
-    id: 'dt-046',
-    title: 'Testing Quiz',
-    type: 'quiz',
-    duration: 5,
-    xpReward: 50,
-    content: {
-      overview: 'Test your understanding of user testing methods, facilitation, and analysis.',
-      mainContent: '',
-      keyTakeaway: '',
-      quiz: {
-        question: 'You tested a prototype with 5 users. User 1 loved it. Users 2, 3, and 4 couldn\'t complete the main task (finding the checkout button). User 5 completed it but said the flow was confusing. What should you do?',
-        options: [
-          'Iterate: 3/5 failed the task, this is a critical usability issue that needs fixing',
-          'Persevere: 2/5 completed it successfully, so the concept is validated',
-          'Pivot: Mixed feedback means the core concept isn\'t working',
-          'Test 5 more users to get more data before deciding'
-        ],
-        correct: 0,
-        explanation: 'Iterate is correct. 3 out of 5 users failed the main task — that\'s 60% failure rate on a core function. This is a critical usability issue, but the concept itself isn\'t broken (users want to check out, they just can\'t find it). The solution is to iterate on the button placement/visibility, not pivot the entire concept. User 1\'s success shows it CAN work, and User 5\'s completion confirms the concept is sound. This is a clear "fix the execution, not the idea" situation.'
-      }
     }
   },
   {
@@ -9224,29 +9086,6 @@ Turn problems into questions:
 **The magic**: Collaboration produces solutions no individual would create.`,
       keyTakeaway: 'Co-creation workshops harness collective intelligence through structured facilitation — diverging to generate diverse ideas, converging to prioritize actionable solutions, always with participants as collaborators, not subjects.',
       actionItem: 'Plan a simple 60-minute co-creation session for a real challenge you\'re facing. Who would you invite? What activities would you use? What ground rules would you set? Write a basic agenda.'
-    }
-  },
-  {
-    id: 'dt-054',
-    title: 'Advanced Methods Quiz',
-    type: 'quiz',
-    duration: 5,
-    xpReward: 50,
-    content: {
-      overview: 'Test your understanding of design sprints, service design, systems thinking, and co-creation workshops.',
-      mainContent: '',
-      keyTakeaway: '',
-      quiz: {
-        question: 'Your team has 3 weeks to design a new feature for a complex enterprise software product. Multiple departments need to provide input, and the CEO wants to be involved. What approach should you take?',
-        options: [
-          'Run a 5-day design sprint with the full team including the CEO to quickly prototype and test the solution',
-          'Start with a 2-hour co-creation workshop with key stakeholders to align on goals, then run a design sprint with a smaller core team, share prototype with CEO and departments for feedback',
-          'Map the system using causal loop diagrams with all stakeholders, identify leverage points, then prototype solutions based on that analysis',
-          'Create a service blueprint for the entire software workflow first, then build the feature based on where it fits in the blueprint'
-        ],
-        correct: 1,
-        explanation: 'With multiple stakeholders and 3 weeks, the best approach is to start with a co-creation workshop to build alignment and gather diverse input (2 hours), then run a focused design sprint with a core team (1 week), leaving time for stakeholder feedback and iteration (remaining time). A full sprint with everyone would be unwieldy, pure systems mapping wouldn\'t produce a testable prototype quickly enough, and a service blueprint is overkill for a single feature. The combined approach balances inclusivity, speed, and quality.'
-      }
     }
   },
   {
@@ -11823,29 +11662,6 @@ Research what resonates with your audience. Prototype and test. Iterate based on
 **Start today.** Pick one project. Write the story. Your portfolio is waiting.`,
       keyTakeaway: 'A strong design portfolio tells stories of problem-solving through 5-8 focused case studies, each showing the challenge, your process, the solution, and measurable impact — demonstrating how you think, not just what you made.',
       actionItem: 'Start building your portfolio now. Pick your best project from the past year. Spend 2 hours drafting a case study using the 6-part structure: Overview, Challenge, Process, Solution, Impact, Reflection. Don\'t aim for perfect — aim for done. You can refine later.'
-    }
-  },
-  {
-    id: 'dt-062',
-    title: 'Mastery Quiz',
-    type: 'quiz',
-    duration: 5,
-    xpReward: 50,
-    content: {
-      overview: 'Test your understanding of design leadership, culture building, communication, organizational change, and portfolio development.',
-      mainContent: '',
-      keyTakeaway: '',
-      quiz: {
-        question: 'You\'ve successfully run three design sprints that improved user satisfaction by 30% and reduced development rework by 40%. Now you want to embed design thinking across your 200-person product organization, but leadership says "We don\'t have budget for a big design transformation." What\'s your best approach?',
-        options: [
-          'Request budget for formal training program, design studio space, and hiring 10 more designers to scale design thinking',
-          'Train 5-10 champions from different teams using your sprint successes as curriculum, have them run pilots in their teams, measure and share results, then propose expansion based on demonstrated ROI',
-          'Write a comprehensive design thinking manifesto and process documentation, then present it to leadership and wait for approval before proceeding',
-          'Focus only on your own team\'s design practice since you can\'t change the whole organization without executive support and budget'
-        ],
-        correct: 1,
-        explanation: 'The champion network approach works because it requires minimal budget (your time training others), creates organic spread through peers (more credible than top-down mandates), generates multiple proof points across different contexts, and builds momentum through measurable results before asking for significant investment. Option A requires large upfront investment without proven ROI. Option C is documentation without action. Option D gives up on influence. The key insight: organizational change happens through small wins and peer influence, not big-bang transformations.'
-      }
     }
   },
   {

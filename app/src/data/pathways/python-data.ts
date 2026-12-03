@@ -127,17 +127,6 @@ type("hello")   # <class 'str'>
 isinstance(42, int)  # True
 \`\`\``,
           keyTakeaway: 'Choose the right data type: lists for ordered collections, dicts for lookups, sets for uniqueness.',
-          quiz: {
-            question: 'Which data structure would you use to store unique email addresses?',
-            options: [
-              'List',
-              'Tuple',
-              'Set',
-              'Dictionary',
-            ],
-            correct: 2,
-            explanation: 'Sets automatically remove duplicates, making them perfect for unique collections.',
-          },
         },
       },
       {
@@ -278,17 +267,6 @@ sns.pairplot(df)
    - Remove clutter
    - Tell a story`,
           keyTakeaway: 'Good visualizations reveal patterns that raw numbers hide. Choose chart types based on what story you want to tell.',
-          quiz: {
-            question: 'Which chart type is best for showing correlation between two variables?',
-            options: [
-              'Bar chart',
-              'Pie chart',
-              'Scatter plot',
-              'Line chart',
-            ],
-            correct: 2,
-            explanation: 'Scatter plots show the relationship between two continuous variables, revealing correlation patterns.',
-          },
         },
       },
     ],

@@ -200,17 +200,6 @@ There's no understanding, no consciousness, no intention. Just billions of numbe
 
 This doesn't make AI less impressive - it makes it MORE impressive that such simple operations can produce such complex behavior.`,
           keyTakeaway: 'Neural networks are not magic brains - they\'re math functions that learn by adjusting numbers through millions of iterations.',
-          quiz: {
-            question: 'What does "training" a neural network actually mean?',
-            options: [
-              'Teaching it with human instructions',
-              'Adjusting weights based on prediction errors',
-              'Adding more layers',
-              'Making it run faster',
-            ],
-            correct: 1,
-            explanation: 'Training means iteratively adjusting the weights to minimize prediction errors (loss). It\'s a process of trial and error at massive scale.',
-          },
         },
       },
       {
@@ -255,17 +244,6 @@ This doesn't make AI less impressive - it makes it MORE impressive that such sim
 - They're pattern matching, not understanding
 - Impressive but fundamentally limited`,
           keyTakeaway: 'We have narrow AI that\'s getting better, but true general intelligence remains elusive.',
-          quiz: {
-            question: 'What type of learning does ChatGPT primarily use?',
-            options: [
-              'Pure supervised learning',
-              'Reinforcement learning only',
-              'Supervised + Reinforcement (RLHF)',
-              'Unsupervised only',
-            ],
-            correct: 2,
-            explanation: 'LLMs like ChatGPT use supervised pre-training followed by Reinforcement Learning from Human Feedback (RLHF).',
-          },
         },
       },
     ],

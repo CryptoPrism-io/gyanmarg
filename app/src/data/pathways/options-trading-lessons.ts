@@ -205,31 +205,6 @@ The Black-Scholes model assumes constant volatility, no dividends, European exer
     }
   },
   {
-    id: "opt-004",
-    title: "Quiz: Options Fundamentals",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of option mechanics and pricing principles.",
-      mainContent: `## Knowledge Check
-
-Let's assess your grasp of calls, puts, and the factors that drive option prices. These fundamentals are the foundation for everything that follows.`,
-      keyTakeaway: "Mastering option basics prevents costly mistakes and enables sophisticated strategy deployment.",
-      quiz: {
-        question: "You own a stock trading at $180 and are worried about a potential crash in the next 30 days. Which position provides insurance against downside while maintaining unlimited upside?",
-        options: [
-          "Buy a $170 put option",
-          "Sell a $190 call option",
-          "Buy a $190 call option",
-          "Sell a $170 put option"
-        ],
-        correct: 0,
-        explanation: "Buying a put option is 'portfolio insurance' -- it gives you the right to sell at the strike price ($170), protecting against drops below that level. If the stock crashes to $140, you can still sell at $170. But if the stock rises to $220, you simply don't exercise the put and enjoy the gains. This is exactly like car insurance: you pay a premium for downside protection while keeping unlimited upside."
-      }
-    }
-  },
-  {
     id: "opt-005",
     title: "The Greeks: Risk Metrics That Matter",
     type: "concept",
@@ -385,31 +360,6 @@ Covered calls work best on:
     }
   },
   {
-    id: "opt-007",
-    title: "Quiz: The Greeks & Basic Strategies",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of the Greeks and covered call strategy.",
-      mainContent: `## Assess Your Knowledge
-
-The Greeks and covered calls are fundamental to options proficiency. Let's verify your comprehension before moving to advanced strategies.`,
-      keyTakeaway: "Mastering these concepts enables you to generate income and manage risk with precision.",
-      quiz: {
-        question: "You own 100 shares of a stock at $200 and sell a $210 covered call for $4, expiring in 30 days. The stock rises to $225 at expiration. What is your total profit?",
-        options: [
-          "$14 per share ($1,400 total)",
-          "$25 per share ($2,500 total)",
-          "$29 per share ($2,900 total)",
-          "$4 per share ($400 total)"
-        ],
-        correct: 0,
-        explanation: "Your shares are called away at $210, giving you a $10 stock gain ($200→$210). You also keep the $4 premium. Total profit: $10 + $4 = $14 per share, or $1,400. The 'opportunity cost' is the $15 you missed above $210, but your actual realized profit is $14/share. This illustrates the covered call tradeoff: capped upside in exchange for immediate income."
-      }
-    }
-  },
-  {
     id: "opt-008",
     title: "Risk Management: Position Sizing & Stop Losses",
     type: "exercise",
@@ -544,17 +494,6 @@ Think of The Greeks as your dashboard indicators in a car. Just as you monitor s
 By understanding and analyzing these Greeks, traders can gauge the risk and reward profile of their positions, make informed adjustments, and even construct complex strategies designed to profit from specific market conditions or minimize certain risks. In this level, we'll dive deep into each of these Greeks, exploring their nuances, implications, and practical applications in real-world options trading.`,
       keyTakeaway: 'Options pricing is dynamic and complex, requiring sophisticated models and "The Greeks" to understand how an option\'s value changes in response to various market factors.',
       actionItem: 'Open an options chain for a stock you follow and try to locate the columns for "Delta," "Theta," and "Implied Volatility." Notice how these values differ across various strike prices and expiration dates.',
-      quiz: {
-        question: 'What is the primary purpose of "The Greeks" in options trading?',
-        options: [
-          'To quantify an option\'s sensitivity to various market factors and manage risk.',
-          'To predict the exact future price of the underlying asset.',
-          'To determine the intrinsic value of an option at expiration.',
-          'To calculate brokerage fees and commissions for options trades.',
-        ],
-        correct: 0,
-        explanation: 'The Greeks (Delta, Gamma, Theta, Vega, Rho) are crucial risk measures that help traders understand how an option\'s price will react to changes in the underlying asset, time, volatility, and interest rates, thereby aiding in risk management.',
-      },
     },
   },
   {
@@ -603,17 +542,6 @@ Extrinsic value is influenced by several factors, primarily:
 Understanding the interplay between intrinsic and extrinsic value is fundamental. Traders often pay extrinsic value for the *potential* of future profit, but this value is constantly decaying due to time and can fluctuate significantly due to changes in implied volatility.`,
       keyTakeaway: 'The Black-Scholes model uses key inputs to estimate an option\'s price, which is composed of intrinsic value (in-the-money profit) and extrinsic value (time value, influenced by time, volatility, and interest rates).',
       actionItem: 'Pick a stock and find an in-the-money call option and an out-of-the-money put option. Calculate their intrinsic values and then determine their extrinsic values based on their current premiums.',
-      quiz: {
-        question: 'Which of the following factors is NOT a direct input into the Black-Scholes-Merton option pricing model?',
-        options: [
-          'Underlying stock price',
-          'Historical dividend yield',
-          'Time to expiration',
-          'Risk-free interest rate',
-        ],
-        correct: 1,
-        explanation: 'While dividends can influence stock prices and thus option prices, the standard Black-Scholes model does not directly use historical dividend yield as an input. It typically assumes no dividends or a continuous dividend yield. The other options are direct inputs.',
-      },
     },
   },
   {
@@ -653,17 +581,6 @@ As the underlying stock price moves, an option's Delta will also change. This ph
 Understanding Delta is crucial for managing the directional risk of your options positions and is the foundation for comprehending the other Greeks.`,
       keyTakeaway: 'Delta measures an option\'s price sensitivity to a $1 change in the underlying asset, ranging from 0 to 1 for calls and -1 to 0 for puts, and indicates directional exposure and approximate probability of expiring in-the-money.',
       actionItem: 'Choose a stock and look at its options chain. Compare the Delta values for ITM, ATM, and OTM call and put options. Note how Delta changes as you move further from the current stock price.',
-      quiz: {
-        question: 'A call option has a Delta of 0.75. If the underlying stock price increases by $2, what is the approximate expected change in the option\'s price?',
-        options: [
-          'An increase of $1.50',
-          'A decrease of $1.50',
-          'An increase of $0.75',
-          'A decrease of $0.75',
-        ],
-        correct: 0,
-        explanation: 'Delta represents the change in option price for a $1 move in the underlying. If the Delta is 0.75 and the stock moves up by $2, the option price is expected to increase by 0.75 * $2 = $1.50.',
-      },
     },
   },
   {
@@ -699,17 +616,6 @@ Gamma is particularly critical for traders who employ **delta hedging**. A delta
 Understanding Gamma helps traders anticipate how quickly their directional exposure will change and how often they might need to adjust their hedges. It's a crucial component of managing the dynamic risk of an options portfolio.`,
       keyTakeaway: 'Gamma measures the rate of change of an option\'s Delta, being highest for at-the-money options with less time to expiration, and is crucial for understanding how dynamic hedging strategies need to be adjusted.',
       actionItem: 'Imagine you own an ATM call option with a Delta of 0.50 and a Gamma of 0.15. If the underlying stock price increases by $1, what would be your new estimated Delta? If it decreases by $1, what would be your new Delta?',
-      quiz: {
-        question: 'For which type of option is Gamma typically the highest?',
-        options: [
-          'Deep in-the-money options with long expiration',
-          'At-the-money options with short expiration',
-          'Out-of-the-money options with long expiration',
-          'Options with zero intrinsic value and high implied volatility',
-        ],
-        correct: 1,
-        explanation: 'Gamma is highest for at-the-money (ATM) options because their Delta is most sensitive to changes that could push them in or out of the money. It also increases as expiration approaches, making short-expiration ATM options the most gamma-sensitive.',
-      },
     },
   },
   {
@@ -761,17 +667,6 @@ This dynamic adjustment of Delta due to Gamma is crucial for several reasons:
 By understanding how Delta and Gamma interact, you gain a much deeper insight into the true directional exposure of your options positions and the dynamic nature of their risk profile.`,
       keyTakeaway: 'Delta and Gamma interact to dynamically change an option\'s directional sensitivity; Gamma dictates how much Delta will adjust for each $1 move in the underlying, influencing risk and hedging strategies.',
       actionItem: 'Consider the previous scenario: Initial Delta = 0.50, Gamma = 0.10. If the stock price instead *decreased* by $3, calculate the estimated new Delta. Then, estimate the change in the option\'s price if its initial price was $3.00.',
-      quiz: {
-        question: 'You own a put option with a Delta of -0.40 and a Gamma of 0.08. If the underlying stock price increases by $2, what will be the approximate new Delta of your put option?',
-        options: [
-          '-0.24',
-          '-0.56',
-          '-0.48',
-          '-0.32',
-        ],
-        correct: 1,
-        explanation: 'Gamma is positive for long options. When the stock price increases by $2, the put option moves further out-of-the-money, causing its Delta to become less negative. Change in Delta = Gamma x Change in Stock Price = 0.08 x $2 = 0.16. New Delta = -0.40 + 0.16 = -0.24. The put Delta moves closer to zero as expected.',
-      },
     },
   },
   {
@@ -812,17 +707,6 @@ By understanding how Delta and Gamma interact, you gain a much deeper insight in
 Theta and Vega represent two of the most significant factors influencing option premiums beyond the underlying stock price. Mastering their understanding is essential for strategic options trading.`,
       keyTakeaway: 'Theta quantifies the daily erosion of an option\'s extrinsic value, accelerating near expiration, while Vega measures an option\'s sensitivity to changes in implied volatility, benefiting long options from rising IV and vice versa.',
       actionItem: 'Look at an options chain and compare the Theta and Vega values for an ATM option versus a deep OTM option, both with the same expiration. Observe how these values differ and consider why.',
-      quiz: {
-        question: 'An option has a Theta of -0.05 and a Vega of 0.12. If 5 days pass and implied volatility decreases by 2%, what is the approximate net change in the option\'s price, assuming only these two Greeks are active?',
-        options: [
-          'A decrease of $0.01',
-          'An increase of $0.01',
-          'A decrease of $0.49',
-          'An increase of $0.49',
-        ],
-        correct: 0,
-        explanation: 'Time decay over 5 days = 5 x -$0.05/day = -$0.25. Volatility impact: IV decreased by 2% and Vega is 0.12, so the option loses 0.12 x 2 = $0.24 in value. Total price change = -$0.25 (theta) + (-$0.24) (vega) = -$0.49. The option value decreases by $0.49.',
-      },
     },
   },
   {
@@ -864,17 +748,6 @@ Effective options traders don't just look at Delta; they consider their **Delta-
 Mastering the individual Greeks is the first step; understanding their dynamic interactions is where true options trading expertise begins.`,
       keyTakeaway: 'The Greeks (Delta, Gamma, Theta, Vega, Rho) are interconnected and dynamically influence each other, requiring a holistic understanding for effective risk management and strategic options trading.',
       actionItem: 'Describe how a sudden, significant increase in implied volatility might affect an at-the-money (ATM) call option\'s Delta, Gamma, Theta, and its overall price. Consider both the direct impact and the indirect interactions.',
-      quiz: {
-        question: 'Which of the following statements accurately describes an interaction between two or more Greeks?',
-        options: [
-          'As an option approaches expiration, its Gamma tends to increase significantly, especially for ATM options.',
-          'Higher implied volatility causes an option\'s Theta to decrease, leading to slower time decay.',
-          'Rho has the most significant impact on short-term options compared to Delta and Vega.',
-          'A call option\'s Delta becomes more negative as it moves deeper in-the-money.',
-        ],
-        correct: 0,
-        explanation: 'As an option nears expiration, its Gamma often increases, particularly for ATM options, meaning its Delta becomes more sensitive to underlying price changes. This is a key interaction between time (Theta\'s domain) and Gamma.',
-      },
     },
   },
   {
@@ -933,17 +806,6 @@ Using your understanding of the Greeks, estimate the approximate price of your c
 This exercise highlights the dynamic interplay of market forces and how the Greeks help you quantify their impact. It's a simplified model, as Greeks themselves change, but it provides a robust framework for real-world analysis.`,
       keyTakeaway: 'Analyzing real-world options scenarios requires integrating the effects of all Greeks – Delta, Gamma, Theta, and Vega – to dynamically estimate an option\'s price changes due to underlying movements, time decay, and volatility shifts.',
       actionItem: 'Perform the calculations for the "Tech Stock Rollercoaster" scenario and determine your estimated option price on Friday morning. Explain your step-by-step reasoning.',
-      quiz: {
-        question: 'Based on the "Tech Stock Rollercoaster" scenario, what is the best estimate for the option\'s price on Friday morning?',
-        options: [
-          '~$6.05',
-          '~$5.50',
-          '~$4.75',
-          '~$7.15',
-        ],
-        correct: 0,
-        explanation: 'Using the Greeks step by step: (1) Time decay over 4 days = 4 x -$0.15 = -$0.60. (2) Stock moves +$5 Monday-Wednesday: Delta impact = 0.55 x $5 = +$2.75, Gamma adjusts Delta to 0.95. (3) IV drops 5%: Vega impact = -5 x $0.10 = -$0.50. (4) Stock drops $3 Wednesday-Friday: using new Delta 0.95, impact = 0.95 x -$3 = -$2.85. Including Gamma curvature (0.5 x Gamma x dS^2), the total estimate yields approximately $6.05.',
-      },
     },
   },
 ];
@@ -977,17 +839,6 @@ Volatility trading is about predicting how market expectations of future price s
 This level will equip you with the tools to analyze, interpret, and trade volatility, moving beyond simple up or down predictions to a more sophisticated understanding of market dynamics.`,
       keyTakeaway: 'Volatility is a measure of price fluctuation that significantly impacts options premiums and can be traded as a distinct market factor.',
       actionItem: 'Observe how major news events (e.g., earnings, economic reports) cause immediate price movements and speculate on how this might affect options prices.',
-      quiz: {
-        question: 'What is the primary characteristic of volatility in the context of options trading?',
-        options: [
-          'It measures the rate and magnitude of an asset\'s price changes, directly influencing option premiums.',
-          'It predicts the future direction of a stock\'s price with high accuracy.',
-          'It refers to the trading volume of options contracts over a period.',
-          'It represents the interest rate component of the Black-Scholes model.',
-        ],
-        correct: 0,
-        explanation: 'Volatility measures the expected magnitude of price swings, making options more expensive when high, as there\'s a greater chance of reaching the strike price. It does not primarily predict direction or volume.',
-      },
     },
   },
   {
@@ -1021,17 +872,6 @@ The relationship between HV and IV is a key area of analysis for volatility trad
 Traders often look for discrepancies between HV and IV to identify potential trading opportunities. For instance, if IV is significantly higher than HV for no apparent reason, a trader might consider selling options premium, betting that IV will revert to its historical mean. Conversely, if IV is very low compared to HV, a trader might buy options, anticipating a rise in future volatility. This comparison helps traders gauge whether options are "cheap" or "expensive" from a volatility perspective.`,
       keyTakeaway: 'Historical volatility measures past price fluctuations, while implied volatility reflects the market\'s forward-looking expectation of future price movements and is a key determinant of options premiums.',
       actionItem: 'Select a frequently traded stock. Using an options chain, find the implied volatility for its near-month ATM options. Then, use a financial data source (e.g., Yahoo Finance) to find its 30-day historical volatility and compare the two values.',
-      quiz: {
-        question: 'Which statement best describes the difference between implied volatility (IV) and historical volatility (HV)?',
-        options: [
-          'IV is forward-looking and derived from options prices, while HV is backward-looking and based on past price movements.',
-          'HV is a measure of future expected price changes, while IV is a measure of past price changes.',
-          'IV is only relevant for short-term options, whereas HV is for long-term options.',
-          'HV is calculated using the Black-Scholes model, while IV is based on simple standard deviation.',
-        ],
-        correct: 0,
-        explanation: 'Implied volatility reflects the market\'s expectations of future price swings and is derived from options prices. Historical volatility, conversely, is a statistical measure of an asset\'s actual past price fluctuations.',
-      },
     },
   },
   {
@@ -1064,17 +904,6 @@ While you cannot directly buy or sell the VIX itself, you can trade instruments 
 However, VIX-related products are complex and often not suitable for novice traders. They are subject to contango and backwardation, which can significantly impact returns. Furthermore, the VIX is a measure of *expected* volatility, not a guarantee. While it's a powerful tool for gauging market sentiment, it doesn't predict market direction with certainty. It simply tells us how much the market expects to move, making it an invaluable tool for understanding the broader options landscape.`,
       keyTakeaway: 'The VIX index, known as the "fear gauge," is a real-time, forward-looking measure of the S&P 500\'s implied volatility, reflecting market sentiment and expected near-term uncertainty.',
       actionItem: 'Track the VIX index daily for a week. Note its value and compare it to the daily performance of the S&P 500. Look for major news events and observe how they correlate with VIX movements.',
-      quiz: {
-        question: 'What does a high reading on the VIX index generally indicate?',
-        options: [
-          'High market uncertainty and expected volatility for the S&P 500.',
-          'A strong bullish trend in the S&P 500, indicating investor confidence.',
-          'An increase in the trading volume of individual stock options.',
-          'A decrease in the correlation between different asset classes.',
-        ],
-        correct: 0,
-        explanation: 'A high VIX reading signals that market participants expect significant price swings and are feeling uncertain or fearful, often coinciding with market downturns. It is inversely correlated with the S&P 500\'s performance.',
-      },
     },
   },
   {
@@ -1108,17 +937,6 @@ After the 1987 stock market crash, investors began placing a higher premium on p
 Extending these concepts, the **volatility surface** is a three-dimensional plot that shows implied volatility as a function of both strike price and time to expiration. It allows traders to visualize how implied volatility changes not only across different strikes but also across different maturities. Analyzing the volatility surface provides a comprehensive view of market expectations, allowing sophisticated traders to identify mispricings and develop complex volatility trading strategies. Understanding these shapes is crucial for advanced options strategies, as they provide insights into market risk perception and potential arbitrage opportunities.`,
       keyTakeaway: 'The volatility smile and skew illustrate how implied volatility varies by strike price, reflecting the market\'s differentiated perception of tail risks and demand for specific option types.',
       actionItem: 'Using an options analysis tool (e.g., on your brokerage platform), select a major equity index ETF (like SPY) and plot the implied volatility for calls and puts across various strike prices for a single expiration date. Observe the characteristic "skew" pattern.',
-      quiz: {
-        question: 'What does a typical volatility skew in equity options indicate?',
-        options: [
-          'Out-of-the-money (OTM) put options have higher implied volatility than OTM call options or at-the-money (ATM) options.',
-          'At-the-money (ATM) options have the highest implied volatility compared to all other strikes.',
-          'Implied volatility is constant across all strike prices for a given expiration.',
-          'Out-of-the-money (OTM) call options have significantly higher implied volatility than OTM put options.',
-        ],
-        correct: 0,
-        explanation: 'The volatility skew in equities typically shows higher implied volatility for OTM puts, reflecting the market\'s demand for downside protection and fear of market crashes, which drives up their premiums.',
-      },
     },
   },
   {
@@ -1164,17 +982,6 @@ The inverse strategies, **short straddles** and **short strangles**, involve sel
 **Key Takeaway**: Long straddles and strangles are neutral strategies used to profit from significant price movements, while short straddles and strangles aim to profit from minimal price movement and volatility decay.`,
       keyTakeaway: 'Straddles and strangles are volatility-focused options strategies that allow traders to profit from the magnitude of an asset\'s price movement, regardless of direction, or from a lack of movement.',
       actionItem: 'Research a company with an upcoming earnings report. Using its current stock price and options chain, calculate the cost and break-even points for a hypothetical long straddle and a long strangle expiring shortly after the earnings date. Consider which might be more appropriate given your expectation of the post-earnings move.',
-      quiz: {
-        question: 'When would a trader typically use a long straddle strategy?',
-        options: [
-          'When they expect a significant price movement in the underlying asset but are unsure of the direction.',
-          'When they predict a strong upward trend in the stock price.',
-          'When they anticipate very little price movement and a decrease in implied volatility.',
-          'When they want to generate income from selling expensive options.',
-        ],
-        correct: 0,
-        explanation: 'A long straddle is a neutral strategy that profits from large price swings in either direction. It\'s used when high volatility is expected, but the direction of the move is uncertain, such as before an earnings announcement.',
-      },
     },
   },
   {
@@ -1210,17 +1017,6 @@ Understanding volatility crushes is critical for anyone trading options around e
 Recognizing the predictable pattern of pre-earnings IV expansion and post-earnings IV crush is fundamental to making informed trading decisions around these high-stakes events.`,
       keyTakeaway: 'Volatility crushes are sharp drops in implied volatility following known events like earnings reports, significantly impacting options prices and requiring specialized trading strategies.',
       actionItem: 'Choose a company that recently reported earnings. Look at its options chain for the expiration cycle that included the earnings date. Compare the implied volatility of its ATM options just before the report versus immediately after. Observe the magnitude of the "crush."',
-      quiz: {
-        question: 'What is the primary reason for a "volatility crush" after a company\'s earnings report?',
-        options: [
-          'The uncertainty surrounding the earnings announcement has been resolved, leading to a decrease in implied volatility.',
-          'The stock price always declines significantly after earnings, reducing option value.',
-          'Trading volume for options drops sharply, causing premiums to fall.',
-          'Interest rates typically decrease after earnings, making options less valuable.',
-        ],
-        correct: 0,
-        explanation: 'A volatility crush occurs because the market\'s uncertainty about future price movements related to the earnings event is resolved once the news is out. This resolution causes implied volatility to plummet, even if the stock moves substantially.',
-      },
     },
   },
   {
@@ -1253,17 +1049,6 @@ Volatility trading is both an art and a science. The science lies in the statist
 By mastering these concepts, you gain a powerful dimension to your options trading arsenal. You're no longer confined to merely guessing direction; you can now express sophisticated views on market uncertainty, offering a richer and potentially more rewarding approach to the markets.`,
       keyTakeaway: 'Volatility trading is a sophisticated approach that focuses on predicting the magnitude of price movements and changes in market uncertainty, requiring a distinct analytical framework and risk management strategy compared to directional trading.',
       actionItem: 'Reflect on a recent trading decision you made. Could an understanding of implied volatility, historical volatility, or the VIX have altered your perception of the risk or potential reward of that trade?',
-      quiz: {
-        question: 'What is a key difference in focus between directional options trading and volatility options trading?',
-        options: [
-          'Directional trading focuses on predicting the asset\'s price movement (up/down), while volatility trading focuses on the magnitude of expected price changes.',
-          'Directional trading uses only calls, while volatility trading uses only puts.',
-          'Volatility trading primarily involves stocks, while directional trading involves commodities.',
-          'Directional trading is always profitable, whereas volatility trading is inherently risky.',
-        ],
-        correct: 0,
-        explanation: 'Directional trading aims to profit from an asset moving in a specific direction. Volatility trading, conversely, seeks to profit from whether the asset will move a lot or a little, or how market expectations of that movement will change, irrespective of direction.',
-      },
     },
   },
   {
@@ -1302,17 +1087,6 @@ Based on the provided information, answer the following questions and justify yo
 This challenge requires you to synthesize all the concepts learned in this level. You're not just looking at individual data points; you're connecting them to form a cohesive picture of market expectations. A successful volatility trader understands that the market is always telling a story through its pricing, and it's your job to decode it. Consider the potential for a "volatility crush" after the regulatory decision, and how that might impact your chosen strategy. There might not be one single "correct" answer, but a well-reasoned and justified approach is key.`,
       keyTakeaway: 'Analyzing market data, including implied and historical volatility, the VIX, and volatility skew, enables traders to form a comprehensive view of market expectations and select appropriate volatility-based options strategies.',
       actionItem: 'Formulate your answers to the case study questions. Then, research a real-world company with an upcoming significant event (e.g., FDA approval, product launch, court case). Gather its current options data and perform a similar volatility analysis, recommending a strategy based on your findings.',
-      quiz: {
-        question: 'In the ITCH scenario, given the 30-day HV of 25% and ATM IVs of 60-62%, what is the most likely implication for options pricing?',
-        options: [
-          'ITCH options are likely expensive due to high implied volatility pricing in significant future uncertainty.',
-          'ITCH options are cheap, indicating low market expectation for future price movements.',
-          'The options market is accurately reflecting ITCH\'s historical price stability.',
-          'The VIX index is irrelevant to ITCH\'s individual option pricing.',
-        ],
-        correct: 0,
-        explanation: 'With IV (60-62%) significantly higher than HV (25%), the market is pricing in much greater future volatility than ITCH has experienced historically. This indicates that options premiums are elevated, making them "expensive" from a volatility perspective due to the upcoming regulatory decision.',
-      },
     },
   },
 ];
@@ -1357,17 +1131,6 @@ The concept of combining options to create new risk profiles dates back centurie
 Understanding vertical spreads is a crucial step for any options trader looking to move beyond basic long calls and puts. They provide a sophisticated yet controlled way to engage with market movements.`,
       keyTakeaway: 'Vertical spreads are options strategies that combine a long and a short option of the same type and expiration but different strikes, providing a defined risk and reward profile.',
       actionItem: 'Look up an option chain for a stock you follow. Identify two call options with the same expiration date but different strike prices. Imagine buying one and selling the other – this is the essence of a vertical spread.',
-      quiz: {
-        question: 'What is the primary advantage of trading vertical spreads compared to naked options?',
-        options: [
-          'They offer defined maximum profit and loss.',
-          'They always have a higher probability of profit.',
-          'They eliminate all risk from options trading.',
-          'They allow for unlimited profit potential.',
-        ],
-        correct: 0,
-        explanation: 'Vertical spreads are designed to cap both potential profit and potential loss, providing a known risk-reward profile upfront. While they can increase the probability of profit in some cases (e.g., credit spreads), this is not their primary, universal advantage, nor do they eliminate all risk or offer unlimited profit.',
-      },
     },
   },
   {
@@ -1424,17 +1187,6 @@ The risk-reward ratio here is 1:1, meaning you risk $2.50 to potentially make $2
 This strategy capitalizes on the stock moving up, but crucially, it defines your worst-case scenario, providing peace of mind and capital efficiency.`,
       keyTakeaway: 'A bull call spread involves buying a lower strike call and selling a higher strike call, resulting in a net debit and offering limited profit potential for a moderately bullish outlook.',
       actionItem: 'Given a stock trading at $50, identify two call options (e.g., $50 and $55 strikes) with the same expiration. Calculate the net debit, max profit, max loss, and break-even point for a hypothetical bull call spread using these strikes and assumed premiums.',
-      quiz: {
-        question: 'Which of the following is true about a bull call spread?',
-        options: [
-          'It is a debit spread, and profit is maximized if the stock finishes above the higher strike.',
-          'It is a credit spread, and profit is maximized if the stock finishes below the lower strike.',
-          'It has unlimited profit potential if the stock rallies significantly.',
-          'The maximum loss is always less than the maximum profit.',
-        ],
-        correct: 0,
-        explanation: 'A bull call spread is a debit spread, meaning you pay a net premium upfront. Your maximum profit is achieved if the underlying stock price is at or above the higher strike price at expiration, as both options will be in the money and the spread will be worth its maximum intrinsic value.',
-      },
     },
   },
   {
@@ -1491,17 +1243,6 @@ Similar to the bull call spread, the bear put spread offers a defined risk-rewar
 This strategy is a powerful tool for those who anticipate a downward movement but want to limit their exposure and manage their capital effectively.`,
       keyTakeaway: 'A bear put spread involves buying a higher strike put and selling a lower strike put, resulting in a net debit and offering limited profit potential for a moderately bearish outlook.',
       actionItem: 'Research a stock that you believe might experience a moderate decline. Identify two put options with the same expiration, calculate the net debit, max profit, max loss, and break-even for a hypothetical bear put spread.',
-      quiz: {
-        question: 'What is the outlook for the underlying asset when constructing a bear put spread?',
-        options: [
-          'Moderately bearish, expecting a moderate price decrease.',
-          'Extremely bullish, expecting a significant price increase.',
-          'Neutral, expecting the price to stay within a tight range.',
-          'Extremely bearish, expecting a catastrophic price collapse.',
-        ],
-        correct: 0,
-        explanation: 'A bear put spread is used when a trader expects a moderate decline in the underlying asset\'s price. It provides limited profit potential if the price falls significantly, but also limits the risk if the price moves against the bearish outlook.',
-      },
     },
   },
   {
@@ -1564,17 +1305,6 @@ Understanding the difference between debit and credit spreads is paramount for s
 Choosing between a debit and credit spread depends on your market outlook, risk tolerance, and desired probability of profit.`,
       keyTakeaway: 'Debit spreads require an upfront payment and profit from directional movement, while credit spreads involve receiving premium upfront and profit from time decay or the underlying staying within a range, each with distinct risk-reward profiles.',
       actionItem: 'For a stock, identify a current price. Then, outline the strike prices and general outlook for a hypothetical bull call spread (debit) and a hypothetical bull put spread (credit). Note down the expected premium flow for each.',
-      quiz: {
-        question: 'Which type of vertical spread involves receiving a net premium at the time of initiation and profits primarily from time decay?',
-        options: [
-          'Credit Spread',
-          'Debit Spread',
-          'Long Straddle',
-          'Iron Condor',
-        ],
-        correct: 0,
-        explanation: 'A credit spread involves selling more premium than you buy, resulting in a net credit to your account. These strategies benefit from time decay (theta), as the options you sold lose value over time, allowing you to potentially buy them back for less or let them expire worthless.',
-      },
     },
   },
   {
@@ -1627,17 +1357,6 @@ Consider a stock trading at $100.
 The choice of width is a balancing act, requiring careful consideration of your market thesis, risk appetite, and the trade's statistical probabilities.`,
       keyTakeaway: 'Spread width selection is a critical decision influenced by market outlook, risk tolerance, cost/credit, and probability of profit, directly impacting a vertical spread\'s risk-reward profile.',
       actionItem: 'Imagine a stock is trading at $150. You are moderately bullish. Design two different bull call spreads: one with a narrow width (e.g., $2.50 or $5 wide) and one with a wider width (e.g., $10 or $15 wide). For each, estimate the max profit, max loss, and break-even, and explain the trade-offs of each width.',
-      quiz: {
-        question: 'Which factor is generally associated with a wider vertical spread?',
-        options: [
-          'Higher maximum profit potential and higher maximum loss.',
-          'Lower upfront cost for debit spreads and lower maximum loss.',
-          'Increased probability of profit for credit spreads, but less credit received.',
-          'Reduced margin requirements for credit spreads.',
-        ],
-        correct: 0,
-        explanation: 'Wider vertical spreads, by definition, have a larger difference between their strike prices. This typically translates to a larger maximum profit potential (for both debit and credit spreads) but also a larger maximum potential loss. For credit spreads, this also means higher margin requirements due to the increased risk.',
-      },
     },
   },
   {
@@ -1702,17 +1421,6 @@ Successful traders learn to balance these two metrics based on their trading sty
 Always evaluate both the potential outcomes and their likelihood before entering a vertical spread.`,
       keyTakeaway: 'Thorough risk-reward analysis and understanding the probability of profit are crucial for making informed decisions and managing expectations when trading vertical spreads, as they quantify potential outcomes and their likelihood.',
       actionItem: 'Analyze a current vertical spread (either a bull call, bear put, bull put, or bear call spread) using real option prices. Calculate its maximum profit, maximum loss, and risk-reward ratio. Estimate its probability of profit using the delta of the short option (if applicable) or a broker\'s provided POP.',
-      quiz: {
-        question: 'What does a risk-reward ratio of 0.5:1 for a vertical spread imply?',
-        options: [
-          'You risk $1 to potentially make $2.',
-          'You risk $2 to potentially make $1.',
-          'The probability of profit is 50%.',
-          'The maximum loss is half of the maximum profit.',
-        ],
-        correct: 0,
-        explanation: 'A risk-reward ratio is typically calculated as Max Loss / Max Profit. So, if the ratio is 0.5:1, it means your Max Loss is half of your Max Profit. For example, if you risk $1, your potential profit is $2, which is a favorable ratio. This ratio does not directly indicate the probability of profit.',
-      },
     },
   },
   {
@@ -1761,17 +1469,6 @@ A critical consideration, particularly for credit spreads, is **assignment risk*
 Reflect on your own risk tolerance and commitment to discipline. Effective management turns a good strategy into a successful outcome.`,
       keyTakeaway: 'Effective management of vertical spreads involves proactive monitoring, setting clear profit targets and stop-loss levels, and understanding when and how to adjust or close positions to adapt to changing market conditions and mitigate risks.',
       actionItem: 'Consider a hypothetical bull call spread that you entered. The stock has moved slightly against you, and you\'re down 25% of your max loss. Reflect on what actions you would take: close the trade, roll it, or hold? Justify your decision based on risk tolerance and outlook.',
-      quiz: {
-        question: 'What is a common reason for closing a vertical spread before its expiration date?',
-        options: [
-          'To avoid assignment risk if the short option is in-the-money.',
-          'To always maximize the full potential profit of the spread.',
-          'To incur additional transaction costs unnecessarily.',
-          'To give the trade less time to work out.',
-        ],
-        correct: 0,
-        explanation: 'Closing a vertical spread before expiration, especially if the short option is in-the-money, is a common practice to avoid assignment risk. Assignment can lead to unexpected stock positions and significant capital requirements. While it might mean sacrificing a small amount of potential profit, it significantly reduces risk.',
-      },
     },
   },
   {
@@ -1838,17 +1535,6 @@ This is just a starting point. Your challenge is to build a complete and well-re
 This exercise will solidify your understanding and prepare you for real-world trading.`,
       keyTakeaway: 'Successfully trading vertical spreads requires a holistic understanding of strategy selection, risk-reward analysis, probability, and proactive management based on market conditions and a well-defined trade plan.',
       actionItem: 'Take the XYZ Corporation scenario and develop your own complete vertical spread trade plan, addressing all the outlined points. Document your choices and justifications thoroughly.',
-      quiz: {
-        question: 'In the XYZ Corporation scenario (stock at $120, neutral-to-moderately bullish outlook), which vertical spread strategy would be most appropriate if you want to profit from time decay and have a high probability of profit?',
-        options: [
-          'Bull Put Spread',
-          'Bull Call Spread',
-          'Bear Put Spread',
-          'Bear Call Spread',
-        ],
-        correct: 0,
-        explanation: 'A Bull Put Spread is a credit spread, meaning you receive premium upfront and profit from time decay. It is used when you expect the stock to stay above a certain level or move moderately higher, aligning with a neutral-to-moderately bullish outlook and often having a higher probability of profit compared to debit spreads.',
-      },
     },
   },
 ];
@@ -1886,17 +1572,6 @@ In the coming lessons, we'll explore several foundational income strategies, inc
 By mastering these strategies, you'll gain a powerful toolkit for generating income in various market conditions, adding a new dimension to your options trading prowess.`,
       keyTakeaway: 'Options can be used to generate consistent income by selling premium and profiting from time decay, offering a statistically advantageous approach to trading.',
       actionItem: 'Reflect on your current investment goals. Do you prioritize capital appreciation, income generation, or a balance of both? How might consistent income from options fit into your strategy?',
-      quiz: {
-        question: 'What is the primary advantage options sellers aim to leverage when generating income?',
-        options: [
-          'The potential for unlimited profits if the underlying stock moves significantly.',
-          'The consistent decay of an option\'s extrinsic value over time (theta decay).',
-          'The ability to predict exact market turning points with high accuracy.',
-          'The low capital requirement compared to buying shares outright.',
-        ],
-        correct: 1,
-        explanation: 'Options sellers primarily leverage theta decay, the consistent erosion of an option\'s time value as it approaches expiration. This allows them to profit if the option expires worthless or decreases in value, letting them keep the premium collected.',
-      },
     },
   },
   {
@@ -1933,17 +1608,6 @@ When you sell a call option, you receive a premium upfront. In return, you grant
 **Key Concept**: A covered call strategy involves selling a call option against 100 shares of stock you own, generating upfront premium income but capping your potential upside profit on the stock. It's a strategy often used by investors who are neutral to moderately bullish on a stock they already hold.`,
       keyTakeaway: 'Selling a covered call generates income from owned stock, providing partial downside protection but limiting potential gains if the stock price rises significantly above the strike price.',
       actionItem: undefined,
-      quiz: {
-        question: 'Which statement accurately describes a key characteristic of the covered call strategy?',
-        options: [
-          'It offers unlimited upside potential if the underlying stock price increases significantly.',
-          'It guarantees that the investor will never lose money on their stock position.',
-          'It generates income by selling a call option on 100 shares of stock already owned, capping upside gain.',
-          'It is primarily used to acquire shares of a stock at a lower price.',
-        ],
-        correct: 2,
-        explanation: 'A covered call involves selling a call option against 100 shares of stock you already own. This generates premium income but caps your potential profit from stock appreciation at the strike price of the sold call.',
-      },
     },
   },
   {
@@ -1980,17 +1644,6 @@ When you sell a put option, you receive a premium upfront. In return, you grant 
 **Key Concept**: A cash-secured put generates income by obligating you to buy 100 shares of a stock at a specific strike price if the stock falls below that price. It's a strategy for investors who are neutral to moderately bearish on a stock they wish to acquire at a lower entry point.`,
       keyTakeaway: 'Selling a cash-secured put generates income by obligating you to buy shares at a specific price if assigned, effectively allowing you to acquire stock at a discount while collecting premium.',
       actionItem: undefined,
-      quiz: {
-        question: 'What is the primary purpose of securing cash when selling a cash-secured put?',
-        options: [
-          'To ensure the investor can buy back the put option if it becomes profitable.',
-          'To cover the potential margin call if the stock price rises unexpectedly.',
-          'To have sufficient capital available to purchase the 100 shares if the put option is assigned.',
-          'To pay for the brokerage commissions associated with the trade.',
-        ],
-        correct: 2,
-        explanation: 'The "cash-secured" aspect of a cash-secured put means setting aside enough capital to purchase the 100 shares of the underlying stock at the strike price if the put option is assigned. This fulfills the investor\'s obligation to buy.',
-      },
     },
   },
   {
@@ -2037,17 +1690,6 @@ The strategy is named "The Wheel" because it ideally keeps turning, generating i
 **Key Concept**: The Wheel Strategy is a cyclical income-generating approach that starts with selling cash-secured puts to acquire shares, and then transitions to selling covered calls once shares are owned, repeatedly generating premium income.`,
       keyTakeaway: 'The Wheel Strategy combines cash-secured puts and covered calls into a continuous, cyclical process to generate income, aiming to either acquire desired stock or earn rent on owned stock.',
       actionItem: undefined,
-      quiz: {
-        question: 'What is the primary goal of Phase 1 of the Wheel Strategy (selling cash-secured puts)?',
-        options: [
-          'To limit potential losses if the stock price rises significantly.',
-          'To generate income while waiting to acquire shares at a desired, lower price.',
-          'To profit from a rapid and strong upward movement in the stock.',
-          'To immediately sell off owned shares at a higher price.',
-        ],
-        correct: 1,
-        explanation: 'In Phase 1 of the Wheel Strategy, selling cash-secured puts aims to generate income while giving the investor the opportunity to acquire shares of a desired stock at a lower strike price if the stock falls. If the stock doesn\'t fall, the put expires worthless, and the investor keeps the premium.',
-      },
     },
   },
   {
@@ -2090,17 +1732,6 @@ You've been eyeing **GreenEnergy Solutions (GES)**, currently trading at $78. Yo
 Take your time to think through these decisions. There isn't one "correct" answer, but rather a strategic choice based on your outlook and risk appetite. The goal is to develop an intuitive understanding of how these strategies align with different market conditions and personal objectives.`,
       keyTakeaway: 'Effectively applying covered calls and cash-secured puts requires careful consideration of the underlying stock\'s price, volatility, and your personal investment goals and risk tolerance.',
       actionItem: 'Choose a real stock you currently own or are interested in buying. Research its current options chain. Hypothetically, calculate the premium you\'d receive for selling an out-of-the-money (OTM) covered call or cash-secured put expiring next month. Analyze the potential outcomes.',
-      quiz: {
-        question: 'You own 100 shares of stock XYZ trading at $100. You sell a covered call with a $105 strike for $2.00 premium. If XYZ closes at $108 at expiration, what is your total profit (excluding original stock purchase price)?',
-        options: [
-          '$200 (premium only)',
-          '$700 (premium + stock appreciation to strike)',
-          '$800 (premium + full stock appreciation)',
-          '$500 (stock appreciation only)',
-        ],
-        correct: 1,
-        explanation: 'You receive $200 in premium. Your shares are called away at $105. Since you owned them at $100, you made $5 per share ($500) from stock appreciation up to the strike. Total profit is $200 (premium) + $500 (stock appreciation) = $700.',
-      },
     },
   },
   {
@@ -2166,17 +1797,6 @@ All options have the same expiration date. You collect a net credit for setting 
 These strategies, while more complex than single-leg options, offer powerful tools for sophisticated income generation, allowing traders to profit from specific market conditions with controlled risk. Financial pioneers like Sheldon Natenberg have extensively documented the complexities and nuances of multi-leg strategies, highlighting their role in advanced options trading.`,
       keyTakeaway: 'Iron Condors and credit spreads are defined-risk, multi-leg options strategies designed to generate income by collecting premium, with credit spreads having a directional bias and iron condors profiting from range-bound price action.',
       actionItem: undefined,
-      quiz: {
-        question: 'What is a key characteristic of an Iron Condor strategy?',
-        options: [
-          'It aims to profit from a strong directional move in the underlying stock.',
-          'It has unlimited upside profit potential if the stock rallies sharply.',
-          'It is a non-directional strategy designed to profit if the stock stays within a defined price range.',
-          'It requires owning 100 shares of stock for each leg of the trade.',
-        ],
-        correct: 2,
-        explanation: 'An Iron Condor is a non-directional strategy that combines a bull put spread and a bear call spread. Its primary goal is to profit from a stock remaining within a specific price range until expiration, leveraging time decay on both sides.',
-      },
     },
   },
   {
@@ -2214,17 +1834,6 @@ Building an effective options income portfolio involves more than just executing
 By adopting a disciplined premium selling philosophy and constructing a well-diversified, actively managed portfolio, you can transform options from speculative tools into powerful instruments for generating consistent income.`,
       keyTakeaway: 'The premium selling philosophy leverages theta decay for higher probability income, while effective income portfolio construction requires diversification across strategies and assets, proper position sizing, and active management.',
       actionItem: 'Review your current investment portfolio. Identify any stocks you own that might be suitable for covered calls. Also, identify any stocks you\'d like to own at a lower price for cash-secured puts. Consider how you could integrate these strategies to enhance your income.',
-      quiz: {
-        question: 'Which principle is central to the premium selling philosophy in options trading?',
-        options: [
-          'Aggressively predicting rapid, large directional movements in stocks.',
-          'Focusing on strategies with unlimited profit potential regardless of risk.',
-          'Capitalizing on the consistent time decay (theta) of options, often through higher probability trades.',
-          'Exclusively trading deep in-the-money options for maximum leverage.',
-        ],
-        correct: 2,
-        explanation: 'The premium selling philosophy centers on profiting from the consistent time decay (theta) of options. By selling options, especially out-of-the-money ones, traders aim for them to expire worthless, allowing them to keep the collected premium, often with a higher probability of success.',
-      },
     },
   },
   {
@@ -2269,17 +1878,6 @@ Design an options income portfolio using your $25,000 capital, incorporating at 
 Remember to consider your overall risk exposure and ensure your total capital allocated doesn't exceed your $25,000 limit. This exercise is about applying concepts in a practical, integrated way.`,
       keyTakeaway: 'Building an effective options income portfolio requires strategic selection and combination of various income-generating strategies, tailored to market conditions and individual risk profiles and capital constraints.',
       actionItem: 'Develop a hypothetical options income portfolio for a starting capital of $10,000. Choose 2-3 real stocks you follow and detail which income strategies (covered calls, cash-secured puts, credit spreads, iron condors) you would use for each, including specific strike prices, expirations, and your rationale.',
-      quiz: {
-        question: 'Given a neutral market outlook and a desire to profit from a stock (XYZ) staying within a defined range ($95-$105), which options income strategy would be most suitable?',
-        options: [
-          'Selling a covered call on XYZ.',
-          'Selling a cash-secured put on XYZ.',
-          'Implementing an Iron Condor strategy on XYZ.',
-          'Buying a long call option on XYZ.',
-        ],
-        correct: 2,
-        explanation: 'An Iron Condor is specifically designed to profit when an underlying stock remains within a defined price range until expiration. It involves selling both an out-of-the-money call spread and an out-of-the-money put spread, making it ideal for neutral, range-bound market outlooks.',
-      },
     },
   },
 ];
@@ -2319,17 +1917,6 @@ Over the next lessons, we'll explore specific strategies such as butterflies, ca
 **Key Concept**: Advanced multi-leg strategies provide greater precision in defining risk/reward profiles and expressing nuanced market outlooks, moving beyond the limitations of basic two-leg spreads.`,
       keyTakeaway: 'Advanced multi-leg options strategies offer sophisticated tools for precise risk management and expressing complex market views, opening up new opportunities beyond basic spreads.',
       actionItem: 'Research the general concept of an "Iron Butterfly" strategy. Try to understand its basic structure (what options are involved) and what market conditions it\'s designed for before our next lesson.',
-      quiz: {
-        question: 'What is a primary advantage of using advanced multi-leg options strategies compared to simpler two-leg spreads?',
-        options: [
-          'They always guarantee higher profits.',
-          'They offer greater precision in defining risk and reward profiles.',
-          'They are simpler to manage and require less capital.',
-          'They completely eliminate all market risk.',
-        ],
-        correct: 1,
-        explanation: 'Advanced multi-leg strategies allow traders to tailor their risk-reward profile to very specific market outlooks, offering more precision than simpler strategies. They do not guarantee higher profits, are generally more complex, and do not eliminate all market risk.',
-      },
     },
   },
   {
@@ -2370,17 +1957,6 @@ The beauty of the butterfly lies in its precision. Unlike a short strangle or st
 **Key Concept**: Butterfly spreads are neutral, defined-risk, and defined-profit strategies that thrive in low-volatility environments when the underlying asset is expected to remain stable, offering precise profit targeting.`,
       keyTakeaway: 'Butterfly spreads are neutral options strategies with defined maximum profit and loss, ideal for low-volatility conditions where the underlying asset is expected to trade within a specific range.',
       actionItem: 'Imagine a stock trading at $50. Design a long call butterfly spread using strikes $45, $50, and $55. Sketch its profit/loss diagram, marking the maximum profit point and the breakeven points.',
-      quiz: {
-        question: 'What is the primary market outlook for which a long butterfly spread is best suited?',
-        options: [
-          'Strong bullish movement with high volatility.',
-          'Strong bearish movement with high volatility.',
-          'Neutral to slightly directional movement with high volatility.',
-          'Neutral, range-bound movement with low volatility.',
-        ],
-        correct: 3,
-        explanation: 'A long butterfly spread is a neutral strategy designed to profit most when the underlying asset remains stable and closes exactly at the middle strike price at expiration. It benefits from low implied volatility and time decay.',
-      },
     },
   },
   {
@@ -2424,17 +2000,6 @@ Both calendar and diagonal spreads require careful management, especially as the
 **Key Concept**: Calendar spreads leverage differences in time decay and volatility across expirations for a neutral to slightly directional outlook, while diagonal spreads add strike price variation for greater directional bias and flexibility.`,
       keyTakeaway: 'Calendar spreads profit from time decay differences between options of the same strike but different expirations, while diagonal spreads further enhance directional bias by using different strike prices along with different expirations.',
       actionItem: 'Identify a stock you believe will trade sideways for the next month, then potentially move higher over the subsequent two months. Describe how you would construct a call diagonal spread to capitalize on this outlook, specifying approximate strikes and expirations.',
-      quiz: {
-        question: 'What is the key characteristic that differentiates a diagonal spread from a calendar spread?',
-        options: [
-          'Diagonal spreads only use put options, while calendar spreads use calls.',
-          'Diagonal spreads involve options with different strike prices and different expiration dates, while calendar spreads use the same strike but different expirations.',
-          'Calendar spreads are always credit spreads, while diagonal spreads are always debit spreads.',
-          'Diagonal spreads are purely volatility plays, whereas calendar spreads are purely directional.',
-        ],
-        correct: 1,
-        explanation: 'The defining feature of a diagonal spread is that it uses options with both different strike prices and different expiration dates, making it a hybrid. A calendar spread uses options with the same strike price but different expiration dates.',
-      },
     },
   },
   {
@@ -2480,17 +2045,6 @@ Ratio spreads are powerful tools for experienced traders who have a strong convi
 **Key Concept**: Ratio spreads involve an unequal number of options bought and sold, allowing for amplified directional bets but introducing unlimited risk on one side that demands rigorous risk management.`,
       keyTakeaway: 'Ratio spreads use an unequal number of options to create a specific directional bias, offering amplified profits within a range but carrying significant, often unlimited, risk on one side.',
       actionItem: 'Consider a stock trading at $200. You believe it will stay below $210 but won\'t drop significantly. Construct a 1x2 ratio call spread using strikes $205 and $210. Calculate the maximum profit if the stock expires at $210, assuming the spread was opened for a net credit of $0.50.',
-      quiz: {
-        question: 'What is the most significant risk associated with a typical 1x2 ratio call spread?',
-        options: [
-          'Unlimited loss if the stock falls sharply below the long call strike.',
-          'Defined maximum loss, regardless of how much the stock moves.',
-          'Unlimited loss if the stock rises sharply above the short call strikes.',
-          'The strategy is always entered for a large net debit, increasing initial capital outlay.',
-        ],
-        correct: 2,
-        explanation: 'In a 1x2 ratio call spread, you are short more calls than you are long. If the stock rises significantly above the short call strikes, the losses become unlimited because each dollar increase in the stock price beyond that point results in a net loss from the short options.',
-      },
     },
   },
   {
@@ -2541,17 +2095,6 @@ Both strategies require careful selection of strikes and expirations, along with
 **Key Concept**: Iron Butterflies are neutral, defined-risk credit spreads for stable markets, while Jade Lizards are bullish-to-neutral credit spreads offering defined downside risk with no upside risk (from the short call) at expiration.`,
       keyTakeaway: 'Iron Butterflies are neutral, defined-risk credit spreads for range-bound markets, while Jade Lizards are bullish-to-neutral credit spreads that offer defined downside risk with no upside risk at expiration.',
       actionItem: 'Using a hypothetical stock trading at $150, design an Iron Butterfly with $5 wide wings and a Jade Lizard with a $5 wide put spread and a short call $10 out of the money. Calculate the maximum profit and loss for each, assuming realistic option premiums.',
-      quiz: {
-        question: 'What is a key difference between an Iron Butterfly and a Long Butterfly constructed with calls/puts?',
-        options: [
-          'An Iron Butterfly is always a debit spread, while a Long Butterfly is always a credit spread.',
-          'An Iron Butterfly is constructed using a call credit spread and a put credit spread, while a Long Butterfly uses outright long and short calls/puts.',
-          'An Iron Butterfly has unlimited risk, whereas a Long Butterfly has defined risk.',
-          'A Long Butterfly is a purely directional strategy, while an Iron Butterfly is neutral.',
-        ],
-        correct: 1,
-        explanation: 'The Iron Butterfly is constructed by combining a call credit spread and a put credit spread centered at the same strike, resulting in a net credit. A Long Butterfly, conversely, is typically constructed with long and short calls/puts directly, resulting in a net debit. Both are neutral and have defined risk.',
-      },
     },
   },
   {
@@ -2605,17 +2148,6 @@ For example, if you are moderately bullish, expect a volatility spike, and want 
 **Key Concept**: Broken Wing Butterflies offer asymmetrical risk/reward profiles by using non-equidistant strikes, while custom spread construction involves combining individual options to create bespoke strategies tailored to specific market outlooks and risk tolerances.`,
       keyTakeaway: 'Broken Wing Butterflies are modified butterflies with non-equidistant strikes, used to fine-tune risk/reward, and custom spread construction involves combining options based on a deep understanding of Greeks to match unique market views.',
       actionItem: 'Choose a specific market scenario (e.g., "expecting a slight drop, then a strong rebound, with high volatility initially"). Outline a custom multi-leg options strategy you would construct, explaining your choice of options (calls/puts, strikes, expirations, quantities) and how it addresses the scenario.',
-      quiz: {
-        question: 'What is the primary motivation for constructing a Broken Wing Butterfly instead of a standard butterfly spread?',
-        options: [
-          'To always generate a larger maximum profit than a standard butterfly.',
-          'To ensure the strategy is always a net debit.',
-          'To create an asymmetrical risk/reward profile, often to reduce initial cost or shift the profit zone.',
-          'To trade options with different underlying assets.',
-        ],
-        correct: 2,
-        explanation: 'A Broken Wing Butterfly is designed to create an asymmetrical risk/reward profile. This often means reducing the initial debit (or even creating a credit), extending the profit zone on one side, or limiting risk in a specific direction, differing from the balanced profile of a standard butterfly.',
-      },
     },
   },
   {
@@ -2650,17 +2182,6 @@ The most successful traders are those who understand the nuances of their tools,
 **Key Takeaway**: Advanced multi-leg options strategies offer enhanced opportunities for precise market expression and risk management but demand a deeper understanding of options mechanics, careful analysis of combined Greeks, and diligent trade management due to their increased complexity.`,
       keyTakeaway: 'Delve into Broken Wing Butterflies and the principles of constructing custom options spreads to match precise market views and risk tolerances.',
       actionItem: 'Reflect on a past options trade you executed. Considering the advanced strategies learned in this level, identify how you might have structured that trade differently to achieve a more precise risk/reward profile or better align with your market outlook.',
-      quiz: {
-        question: 'What is a significant challenge introduced by the increased complexity of advanced multi-leg options strategies?',
-        options: [
-          'They always require significantly more capital to implement than single-leg options.',
-          'They eliminate the need for understanding individual option Greeks.',
-          'They demand a higher level of analytical understanding of combined Greeks and more involved trade management.',
-          'They are exclusively designed for high-volatility market environments.',
-        ],
-        correct: 2,
-        explanation: 'While offering precise control, advanced multi-leg strategies increase complexity, requiring a deeper understanding of how the individual Greeks of each leg combine and interact, as well as more diligent management throughout the trade\'s lifecycle.',
-      },
     },
   },
   {
@@ -2701,17 +2222,6 @@ This exercise is designed to simulate real-world decision-making. There might be
 **Key Takeaway**: Strategic decision-making in options trading involves carefully aligning a chosen advanced multi-leg strategy with a precise market outlook, volatility expectations, and personal risk tolerance, demanding a deep understanding of each strategy's construction and Greek profile.`,
       keyTakeaway: 'Successfully choosing an advanced multi-leg strategy requires aligning its unique characteristics, risk/reward profile, and Greek sensitivities with a specific market outlook, volatility expectations, and personal risk tolerance.',
       actionItem: 'Formulate a complete trading plan for your chosen strategy from the challenge scenario. Include specific entry criteria, potential adjustment strategies, and clear exit criteria (profit target, stop-loss).',
-      quiz: {
-        question: 'Given the scenario (expected range-bound movement with decreasing IV, then potential upside breakout), which advanced multi-leg strategy would be most suitable for the *initial* phase of the trade (next 30-45 days) while also setting up for future upside?',
-        options: [
-          'A simple long call spread.',
-          'A short ratio put spread.',
-          'A long iron butterfly combined with a longer-term diagonal call spread.',
-          'A naked short straddle.',
-        ],
-        correct: 2,
-        explanation: 'A long iron butterfly (neutral, benefits from decreasing IV and time decay) would be suitable for the initial range-bound phase. Combining this with a longer-term diagonal call spread (bullish, leverages time and different strikes) would position for the anticipated future upside breakout, while maintaining defined risk and potentially offsetting some cost.',
-      },
     },
   },
 ];
@@ -2745,17 +2255,6 @@ This level will equip you with the tools and understanding to approach options t
 **Key Concept**: Risk management in options trading is about controlling leverage, defining acceptable losses, and proactively managing market exposures to ensure long-term survival and profitability. It's a continuous process, not a one-time setup.`,
       keyTakeaway: 'Effective risk management is essential for options traders to control leverage, protect capital, and ensure long-term viability in volatile markets.',
       actionItem: 'Reflect on a past trade where risk management could have been improved. What went wrong, and what could have been done differently?',
-      quiz: {
-        question: 'Why is risk management particularly crucial in options trading compared to traditional stock investing?',
-        options: [
-          'Options offer unlimited profit potential, which requires careful management.',
-          'Options have inherent leverage, amplifying both gains and losses.',
-          'Options are always more expensive than the underlying stock, increasing capital at risk.',
-          'Options require more complex tax reporting, necessitating better record-keeping.',
-        ],
-        correct: 1,
-        explanation: 'Options derive their value from the underlying asset but involve a much smaller capital outlay, leading to significant leverage. This leverage magnifies both potential profits and losses, making robust risk management non-negotiable to protect capital.',
-      },
     },
   },
   {
@@ -2779,17 +2278,6 @@ Let's illustrate with an example. Suppose you're selling a credit spread (e.g., 
 **Key Concept**: Position sizing and max loss planning are proactive risk controls that dictate how much capital to allocate to a trade and the maximum acceptable loss, safeguarding your overall trading capital.`,
       keyTakeaway: 'Always pre-determine your position size based on a fixed percentage of your capital and define the maximum loss you are willing to accept on any options trade.',
       actionItem: 'Choose a hypothetical options strategy (e.g., a credit spread or long call). Calculate the maximum loss for one contract and determine how many contracts you could trade if you adhere to a 1.5% risk rule on a $25,000 portfolio.',
-      quiz: {
-        question: 'What is the primary purpose of applying a fixed fractional position sizing method (e.g., the 1% rule) in options trading?',
-        options: [
-          'To maximize potential profits on winning trades.',
-          'To ensure that no single losing trade can severely deplete your trading capital.',
-          'To reduce the total margin required for all open positions.',
-          'To automatically adjust stop-loss orders based on market volatility.',
-        ],
-        correct: 1,
-        explanation: 'The fixed fractional method aims to limit the financial impact of any single losing trade, preventing significant drawdowns and preserving capital for future trading opportunities. It\'s a core principle of capital preservation.',
-      },
     },
   },
   {
@@ -2813,17 +2301,6 @@ Managing portfolio Greeks involves active adjustments. If your portfolio Delta b
 **Key Concept**: Portfolio Greeks provide a comprehensive measure of your overall market exposure, allowing for strategic adjustments to manage directional risk (Delta), acceleration risk (Gamma), time decay (Theta), and volatility risk (Vega) across all your options positions.`,
       keyTakeaway: 'Actively monitor and adjust your portfolio\'s aggregate Delta, Gamma, Theta, and Vega to align with your market outlook and manage overall risk exposures.',
       actionItem: 'Imagine you have a portfolio with a net +200 Delta, -50 Gamma, +30 Theta, and -100 Vega. Describe one adjustment you could make if you anticipate a significant market downturn and a spike in volatility.',
-      quiz: {
-        question: 'A portfolio manager wants to reduce the overall directional exposure of their options portfolio to market movements. Which Greek should they primarily focus on adjusting?',
-        options: [
-          'Portfolio Gamma',
-          'Portfolio Theta',
-          'Portfolio Delta',
-          'Portfolio Vega',
-        ],
-        correct: 2,
-        explanation: 'Portfolio Delta measures the overall directional sensitivity of the portfolio to changes in the underlying asset\'s price. By adjusting Portfolio Delta, the manager can increase or decrease their exposure to upward or downward market movements.',
-      },
     },
   },
   {
@@ -2852,17 +2329,6 @@ It's crucial to understand that adjustments are tactical tools, not magic soluti
 **Key Concept**: Rolling and adjustment strategies provide tactical flexibility to manage existing options positions by changing expiration dates, strike prices, or converting strategy types, often to mitigate losses, extend time, or improve trade probabilities.`,
       keyTakeaway: 'Use rolling techniques and strategy adjustments as predefined tactical tools to manage adverse options trades, giving you more time or reducing risk, rather than as emotional reactions.',
       actionItem: 'Describe a scenario where you are short a call option and the underlying stock price starts to rise aggressively. What specific roll or adjustment strategy could you consider, and why?',
-      quiz: {
-        question: 'A trader has sold a put option that is now significantly in-the-money due to a sharp drop in the underlying stock price. To potentially mitigate the loss and give the stock more time to recover, what common adjustment might they consider?',
-        options: [
-          'Rolling the put option out and up to a higher strike price.',
-          'Rolling the put option out and down to a lower strike price.',
-          'Exercising the put option immediately to take delivery of shares.',
-          'Buying a call option on the same underlying to hedge the put.',
-        ],
-        correct: 1,
-        explanation: 'Rolling the put option "out and down" involves closing the current put and opening a new one with a later expiration and a lower strike price. This would typically be done for a credit, giving the trade more time to potentially recover and moving the breakeven point lower.',
-      },
     },
   },
   {
@@ -2894,17 +2360,6 @@ The implications of assignment can be significant. If you're assigned on a short
 **Key Concept**: Correlation risk highlights the danger of seemingly diversified assets moving together during market stress, while understanding assignment and exercise mechanics is crucial to manage obligations and avoid unexpected stock positions from short options.`,
       keyTakeaway: 'Actively identify and manage correlation risk in your portfolio and thoroughly understand the obligations and implications of option assignment and exercise.',
       actionItem: 'Research three stocks that are generally considered "diversified" (e.g., a tech company, a utility, and a consumer staple). Find their historical correlation during a major market downturn (e.g., March 2020). Also, outline the steps your broker would take if you were assigned on a short in-the-money put option.',
-      quiz: {
-        question: 'A trader holds short call options on three different technology companies: AAPL, MSFT, and NVDA. What type of risk is most prominent if a broad market downturn disproportionately affects the tech sector?',
-        options: [
-          'Theta decay risk',
-          'Vega volatility risk',
-          'Correlation risk',
-          'Assignment risk',
-        ],
-        correct: 2,
-        explanation: 'Correlation risk arises when multiple positions, even if on different underlying assets, tend to move in the same direction, especially during market stress. In this case, all three tech stocks are highly correlated and would likely fall together, negating perceived diversification.',
-      },
     },
   },
   {
@@ -2938,17 +2393,6 @@ For example, a traditional short strangle under Reg T might require margin equal
 **Key Concept**: Portfolio margin provides increased capital efficiency and leverage by calculating margin based on the aggregate risk of a portfolio rather than individual positions, but it significantly amplifies both potential gains and losses, requiring advanced risk management.`,
       keyTakeaway: 'Portfolio margin offers capital efficiency by assessing overall portfolio risk but demands expert knowledge and significantly increases leverage and the potential for rapid, substantial losses.',
       actionItem: 'Research the minimum account size and typical requirements for obtaining portfolio margin at a major brokerage. Compare the theoretical margin requirement for a simple short put spread under Reg T versus what it might be under portfolio margin (estimate based on risk assessment).',
-      quiz: {
-        question: 'What is the primary advantage of portfolio margin for experienced options traders compared to Regulation T margin?',
-        options: [
-          'It completely eliminates the risk of margin calls.',
-          'It provides significantly lower margin requirements for diversified, hedged portfolios.',
-          'It allows trading options without any collateral.',
-          'It guarantees higher returns on all options strategies.',
-        ],
-        correct: 1,
-        explanation: 'Portfolio margin calculates margin based on the net risk of the entire portfolio, taking into account offsetting positions. This often results in lower margin requirements for well-hedged portfolios, freeing up capital and increasing leverage compared to Reg T margin.',
-      },
     },
   },
   {
@@ -2978,17 +2422,6 @@ The journey of an options trader is one of continuous learning and self-improvem
 **Key Concept**: Effective risk management transcends technical knowledge; it requires profound emotional discipline, adherence to a predefined trading plan, and continuous self-reflection to overcome behavioral biases and ensure long-term trading viability.`,
       keyTakeaway: 'Consistent risk management hinges on strong emotional discipline, strict adherence to a trading plan, and continuous self-assessment to counteract psychological biases.',
       actionItem: 'Start a trading journal. For your next few trades, record not only the entry/exit points and P&L, but also your emotional state at entry, during the trade, and at exit. Note any deviations from your plan.',
-      quiz: {
-        question: 'According to behavioral economics, which cognitive bias often leads traders to violate their risk management rules by holding onto losing positions for too long?',
-        options: [
-          'Anchoring bias',
-          'Confirmation bias',
-          'Disposition effect',
-          'Recency bias',
-        ],
-        correct: 2,
-        explanation: 'The disposition effect describes the tendency of investors to sell assets that have increased in value, while holding onto assets that have decreased in value. This often results in cutting winners short and letting losers run, directly conflicting with sound risk management principles.',
-      },
     },
   },
   {
@@ -3033,17 +2466,6 @@ Remember, this isn't about finding the "perfect" trade, but demonstrating your a
 **Key Concept**: Building a resilient options portfolio involves a comprehensive integration of position sizing, diversification, active Greeks management, predefined max loss parameters, and proactive adjustment strategies to navigate market uncertainties.`,
       keyTakeaway: 'A resilient options portfolio is built by systematically integrating position sizing, diversification, active Greek management, max loss planning, and adjustment strategies across all positions.',
       actionItem: 'Outline your hypothetical options portfolio plan, detailing your chosen strategies, position sizes, max loss for each, target portfolio Greeks, and at least one adjustment strategy for a specific trade. Justify your choices.',
-      quiz: {
-        question: 'When constructing a resilient options portfolio, which of the following is the most comprehensive approach to managing overall risk?',
-        options: [
-          'Focusing solely on buying options with limited downside risk.',
-          'Diversifying underlying assets and actively managing aggregate portfolio Greeks, position sizing, and adjustment plans.',
-          'Only trading European-style options to avoid early assignment risk.',
-          'Relying exclusively on technical analysis to time all entries and exits.',
-        ],
-        correct: 1,
-        explanation: 'A comprehensive approach to risk management involves diversifying across underlying assets to reduce correlation risk, actively managing portfolio Greeks to control overall market exposure, carefully sizing positions to limit individual trade impact, and having predefined adjustment plans for adverse scenarios. This holistic strategy builds resilience.',
-      },
     },
   },
 ];
@@ -3083,17 +2505,6 @@ For options, TA helps answer critical questions like:
 We'll explore how tools like support and resistance, volume analysis, options flow, and implied move calculations provide a robust framework for making informed options trading decisions. Get ready to enhance your trading edge!`,
       keyTakeaway: 'Technical analysis is vital for options trading as it helps identify precise entry/exit points, strike price selection, and timing, mitigating the impact of time decay.',
       actionItem: 'Open a charting platform and observe how a stock\'s price has moved over the past year, noting any obvious areas where it struggled to go higher or lower.',
-      quiz: {
-        question: 'Why is technical analysis considered particularly crucial for options traders compared to stock traders?',
-        options: [
-          'Options contracts have expiration dates and are sensitive to timing and magnitude of price moves.',
-          'Technical analysis exclusively applies to options markets, not stocks.',
-          'Options traders do not care about the underlying stock\'s fundamental value.',
-          'Technical analysis makes options trading risk-free by predicting exact future prices.',
-        ],
-        correct: 0,
-        explanation: 'Options contracts are wasting assets with expiration dates, making timing and the magnitude of the underlying\'s move critical for profitability. Technical analysis helps pinpoint these elements, which is less of a concern for long-term stock investors.',
-      },
     },
   },
   {
@@ -3125,17 +2536,6 @@ Imagine a stock bouncing off a long-standing support level. This could be an opp
 Always confirm S/R breaks with volume. A break above resistance on high volume is more convincing than a break on low volume. Using these tools effectively can dramatically improve the timing and risk management of your options trades.`,
       keyTakeaway: 'Support, resistance, and trendlines are fundamental technical tools that help options traders identify optimal entry/exit points and define risk by observing price behavior at key levels.',
       actionItem: 'Using a charting platform, identify at least three stocks and draw their significant support, resistance, and any visible trendlines. Note where price has interacted with these lines.',
-      quiz: {
-        question: 'When might an options trader consider buying call options based on support and resistance analysis?',
-        options: [
-          'When the stock price breaks significantly above a strong resistance level with low volume.',
-          'When the stock price bounces off a long-standing support level, indicating potential upward momentum.',
-          'When the stock price is testing a strong downtrend line, suggesting a continued decline.',
-          'When the stock price is consolidating tightly between support and resistance, indicating no clear direction.',
-        ],
-        correct: 1,
-        explanation: 'Buying call options when the stock price bounces off a strong support level aligns with anticipating an upward move from that floor. This offers a high-probability entry with a clear risk-defined stop below support.',
-      },
     },
   },
   {
@@ -3169,17 +2569,6 @@ Beyond price, **volume** and **open interest (OI)** are two powerful metrics tha
 By analyzing volume and open interest together, you gain a more complete picture of market participation and sentiment, helping you make more informed decisions about the validity and potential longevity of price moves.`,
       keyTakeaway: 'Volume reveals the conviction behind price moves, while open interest indicates the total market participation, both crucial for assessing the strength and potential direction of options trades.',
       actionItem: 'Look up the volume and open interest for a popular stock\'s options chain. Compare the volume for in-the-money vs. out-of-the-money options and speculate on what it might suggest about market expectations.',
-      quiz: {
-        question: 'What does a scenario where a stock\'s price is rising, accompanied by increasing options volume and open interest, typically suggest?',
-        options: [
-          'A lack of conviction in the upward move, indicating a potential reversal.',
-          'Strong bearish sentiment, as traders are closing out their long positions.',
-          'Robust bullish conviction, with new money flowing into the market to support the rally.',
-          'The options market is illiquid, making it difficult to interpret price action.',
-        ],
-        correct: 2,
-        explanation: 'Rising price, volume, and open interest together indicate strong bullish conviction. New contracts are being opened (rising OI) with significant trading activity (rising volume) as the price moves up, suggesting sustained interest in the rally.',
-      },
     },
   },
   {
@@ -3216,17 +2605,6 @@ Not all options flow is created equal. We're looking for anomalies that suggest 
 While options flow analysis is a sophisticated tool, it provides another layer of insight into market sentiment and potential catalysts that can be invaluable when combined with traditional technical analysis.`,
       keyTakeaway: 'Monitoring options flow for unusual activity, such as large block trades or aggressive OTM sweeps, can signal institutional positioning and potential catalysts for the underlying stock.',
       actionItem: 'Research a platform that offers real-time options flow data (many free trials are available). Spend some time observing the types and sizes of trades that appear.',
-      quiz: {
-        question: 'Which characteristic of options flow would most strongly suggest an institutional player is making an aggressive, speculative bullish bet?',
-        options: [
-          'A large number of in-the-money call options being sold at the bid.',
-          'Numerous small trades of out-of-the-money put options.',
-          'A large block of out-of-the-money call options being bought via sweep orders, with short expiration dates.',
-          'Steady, consistent volume in at-the-money options for hedging purposes.',
-        ],
-        correct: 2,
-        explanation: 'Large, aggressive purchases (sweep orders) of out-of-the-money calls with short expiration dates indicate a strong, urgent belief in a significant, near-term upward move. This is a common characteristic of speculative institutional positioning.',
-      },
     },
   },
   {
@@ -3272,17 +2650,6 @@ A **probability cone** is a visual representation of this implied move over time
 `,
       keyTakeaway: 'The implied move quantifies the market\'s expected price range for a stock by expiration, aiding in strike selection and strategy planning, and can be visualized with probability cones.',
       actionItem: 'Choose a current stock and an options expiration date. Find its current price and the implied volatility for an at-the-money option. Calculate the implied move for that expiration and determine the expected price range.',
-      quiz: {
-        question: 'What does a high implied move for a stock, calculated from its options\' implied volatility, primarily suggest?',
-        options: [
-          'The stock is expected to remain very stable with minimal price changes.',
-          'The market anticipates a significant price movement (up or down) in the underlying stock by expiration.',
-          'The options for this stock are currently undervalued and represent a good buying opportunity.',
-          'The stock\'s fundamental value is strong, regardless of technical indicators.',
-        ],
-        correct: 1,
-        explanation: 'A high implied move indicates that the options market, through its implied volatility, is pricing in a significant expected price movement for the underlying stock by the given expiration date. This doesn\'t specify direction, only magnitude.',
-      },
     },
   },
   {
@@ -3320,17 +2687,6 @@ A crucial aspect of timing is looking at **multiple timeframes**. A daily chart 
 By systematically looking for confluence across various technical elements and timeframes, options traders can significantly refine their trade timing, leading to more precise entries and exits.`,
       keyTakeaway: 'Optimal options trade timing involves confirming signals across multiple technical indicators (S/R, volume, patterns) and timeframes to identify high-probability entry and exit points.',
       actionItem: 'Review a few of your past options trades. Identify if you had multiple technical confirmations for your entry and exit. If not, consider what additional signals you could have looked for.',
-      quiz: {
-        question: 'An options trader is considering buying call options. Which combination of technical signals would provide the strongest confirmation for a bullish entry?',
-        options: [
-          'Price breaking above resistance on low volume, with RSI in overbought territory.',
-          'Price bouncing off a long-term support level, with a bullish engulfing candlestick pattern and increasing volume.',
-          'Price struggling at a downtrend line, with MACD showing a bearish crossover.',
-          'Price consolidating sideways, with open interest decreasing for both calls and puts.',
-        ],
-        correct: 1,
-        explanation: 'Multiple bullish confirmations (bounce off support, bullish candlestick, increasing volume) align to suggest a strong, high-probability entry for call options. Low volume on a breakout or overbought RSI are cautionary signals, while consolidation or bearish signals are not conducive to a bullish entry.',
-      },
     },
   },
   {
@@ -3365,17 +2721,6 @@ This systematic approach helps to remove emotion from trading decisions, relying
 **Key Takeaway**: A successful options trading strategy integrates various technical analysis tools – S/R, volume, options flow, implied move, and precise timing – to form a comprehensive market view and execute high-probability trades.`,
       keyTakeaway: 'Integrating support/resistance, volume, options flow, implied move, and precise timing allows options traders to develop a comprehensive market view and execute high-probability trades.',
       actionItem: 'Create a simple checklist of 3-5 technical indicators/data points you would want to review before entering any new options trade, based on what you\'ve learned in this level.',
-      quiz: {
-        question: 'Which statement best describes the primary benefit of synthesizing multiple technical analysis tools for options trading?',
-        options: [
-          'It guarantees perfect prediction of future stock prices and eliminates all trading risk.',
-          'It allows traders to focus on a single, most reliable indicator, simplifying decision-making.',
-          'It provides a more comprehensive and robust market view, increasing the probability of successful trade timing and execution.',
-          'It primarily helps in identifying undervalued options contracts based on fundamental analysis.',
-        ],
-        correct: 2,
-        explanation: 'Synthesizing multiple technical analysis tools provides a comprehensive and robust market view, allowing for more informed decisions on timing, strike selection, and risk management, thereby increasing the probability of successful options trades.',
-      },
     },
   },
   {
@@ -3412,17 +2757,6 @@ It's Monday morning. TechGiant Inc. (TGNT) is currently trading at **$200**.
 Think through each step, justifying your decisions with the concepts you've learned. This isn't about being "right" in a real market, but about demonstrating your analytical process.`,
       keyTakeaway: 'Effectively applying technical analysis requires synthesizing multiple data points, including S/R, volume, options flow, and implied move, to formulate a well-reasoned options trading plan.',
       actionItem: 'Choose a real stock that is currently at a critical technical level. Perform a full technical analysis, including checking its options chain for volume, open interest, and implied volatility. Then, formulate a hypothetical options trade plan.',
-      quiz: {
-        question: 'Based on the TGNT scenario, if a trader decides to enter a bullish options trade, what would be the most technically confirmed entry trigger?',
-        options: [
-          'Immediately buying calls at market open, expecting the price to bounce off support without confirmation.',
-          'Waiting for the price to clearly break above $200 with increasing volume, confirming the bounce off $198 support and 50-day EMA.',
-          'Buying puts as the price approaches the $198 support, anticipating a breakdown.',
-          'Ignoring the technicals and solely relying on the large options flow for the $205 calls.',
-        ],
-        correct: 1,
-        explanation: 'A confirmed bounce off the strong $198-$199 support zone (S/R and 50-day EMA confluence), combined with increasing volume and a break above $200 (a minor psychological resistance), would provide strong technical confirmation for a bullish entry, rather than simply anticipating a bounce or ignoring technicals.',
-      },
     },
   },
 ];
@@ -3465,17 +2799,6 @@ This level will equip you with the knowledge to understand and potentially imple
 The journey into advanced volatility is challenging but immensely rewarding, offering avenues for profit that are less dependent on outright market direction.`,
       keyTakeaway: 'Advanced volatility strategies focus on trading the structure and dynamics of implied volatility (term structure, skew, dispersion) rather than just its absolute level, opening doors for sophisticated arbitrage and hedging opportunities.',
       actionItem: 'Research the current VIX futures curve to observe the volatility term structure. Is it in contango or backwardation? What might this imply about market expectations?',
-      quiz: {
-        question: 'What is the primary focus of advanced volatility strategies, distinguishing them from basic options plays?',
-        options: [
-          'Profiting from the intricate structure and mispricings of implied volatility',
-          'Making large profits from predicting market direction with high accuracy',
-          'Minimizing transaction costs on high-frequency options trades',
-          'Solely hedging against small, predictable market movements',
-        ],
-        correct: 0,
-        explanation: 'Advanced volatility strategies aim to profit from the complex structure of implied volatility, including its term structure, skew, and dispersion, rather than simply betting on directional movements or overall volatility levels. They seek out mispricings in how the market prices future uncertainty.',
-      },
     },
   },
   {
@@ -3509,17 +2832,6 @@ The concept of variance swaps has been significantly influenced by research into
 **Key Concept**: A variance swap is an OTC derivative providing pure, linear exposure to the difference between future realized variance and a predetermined strike variance, making it a direct tool for trading volatility.`,
       keyTakeaway: 'Variance swaps offer a direct and linear way to trade an asset\'s future realized volatility, providing pure volatility exposure without directional bias, and are settled based on the difference between realized and strike variance.',
       actionItem: 'Consider a hypothetical scenario: You expect a stock to experience significant price swings in the next quarter, but you\'re unsure of the direction. How would a variance swap be more suitable than a long straddle in this specific case?',
-      quiz: {
-        question: 'What is a key distinguishing feature of a variance swap compared to a traditional option?',
-        options: [
-          'It provides pure, linear exposure to realized variance, independent of the underlying\'s price direction.',
-          'It has a non-linear payoff structure and is highly sensitive to the underlying\'s price direction.',
-          'It is always cheaper to implement than an equivalent options strategy.',
-          'It is exclusively traded on regulated exchanges, unlike options.',
-        ],
-        correct: 0,
-        explanation: 'Variance swaps offer pure, linear exposure to the realized variance of an asset, meaning their payoff is directly proportional to the difference between realized and strike variance, and they are delta-neutral. Traditional options have non-linear payoffs and carry directional (delta) risk.',
-      },
     },
   },
   {
@@ -3552,17 +2864,6 @@ This strategy was popularized by quantitative hedge funds in the early 2000s. It
 **Key Concept**: Dispersion trading exploits the difference between index implied volatility and the weighted average of its constituents' implied volatilities, essentially making a bet on future correlation levels among the index components.`,
       keyTakeaway: 'Dispersion trading involves simultaneously selling index options and buying a weighted basket of options on its constituent stocks, aiming to profit from an expected widening difference between individual stock volatility and overall index volatility, effectively betting on lower correlations.',
       actionItem: 'Consider a major equity index like the S&P 500. During a period of strong, sector-specific performance (e.g., tech booming while energy lags), would you expect dispersion to widen or narrow? Why?',
-      quiz: {
-        question: 'What is the underlying market dynamic that a typical dispersion trade (long single-stock options, short index options) seeks to profit from?',
-        options: [
-          'An expected decrease in correlation among the index\'s constituent stocks.',
-          'An expected increase in the overall market\'s implied volatility.',
-          'A significant directional move in the underlying index.',
-          'An expected increase in interest rates affecting option premiums.',
-        ],
-        correct: 0,
-        explanation: 'A typical dispersion trade profits when individual stock volatilities outperform index volatility, which implies a decrease in correlation among the index constituents. The strategy is designed to be delta-neutral, removing directional bias.',
-      },
     },
   },
   {
@@ -3595,17 +2896,6 @@ Volatility arbitrageurs employ complex models to identify when the current skew 
 **Key Concept**: Volatility arbitrage seeks to profit from mispricings in implied volatility, with skew trading being a specific form that exploits the differential implied volatilities across various strike prices, often driven by market demand for downside protection.`,
       keyTakeaway: 'Volatility arbitrage capitalizes on implied volatility mispricings, and skew trading specifically targets the different implied volatilities across strike prices, often driven by "crashophobia" and demand for downside protection, using strategies like put ratio spreads to bet on changes in the skew\'s shape.',
       actionItem: 'Examine the implied volatility curve for a large-cap stock or an index. Observe how the implied volatility changes as you move from in-the-money calls, through at-the-money, to out-of-the-money puts. Sketch its shape. What does it tell you about market expectations?',
-      quiz: {
-        question: 'What is the primary reason for the typical "skew" observed in equity implied volatility, where OTM puts have higher implied volatility than ATM options?',
-        options: [
-          'Increased investor demand for downside protection (crashophobia).',
-          'The Black-Scholes model explicitly predicts this phenomenon.',
-          'Higher liquidity in OTM call options compared to OTM puts.',
-          'Arbitrageurs actively selling OTM puts to flatten the skew.',
-        ],
-        correct: 0,
-        explanation: 'The equity volatility skew, with OTM puts having higher implied volatility, is primarily driven by "crashophobia" – investors\' strong demand for downside protection, which increases the price and thus implied volatility of OTM put options.',
-      },
     },
   },
   {
@@ -3638,17 +2928,6 @@ Monitoring the volatility term structure is essential for any advanced options t
 **Key Concept**: The volatility term structure illustrates how implied volatility changes across different expiration dates, reflecting market expectations of future volatility and influencing strategies like calendar spreads.`,
       keyTakeaway: 'The volatility term structure, showing implied volatility across expirations, reveals market sentiment about future uncertainty (contango for normal, backwardation for stress) and is crucial for designing multi-expiration strategies like calendar spreads.',
       actionItem: 'Find a financial data provider that shows implied volatility curves for an index (like SPX or NDX) or a major stock. Compare the term structure today to what it was a week ago. Has it steepened or flattened? What might have caused this change?',
-      quiz: {
-        question: 'What does a "backwardation" in the volatility term structure typically indicate?',
-        options: [
-          'Higher implied volatility for shorter-dated options compared to longer-dated options, signaling near-term market stress.',
-          'Lower implied volatility for shorter-dated options compared to longer-dated options, indicating market complacency.',
-          'An expectation that interest rates will rise significantly in the near future.',
-          'A decrease in the correlation between an index and its components.',
-        ],
-        correct: 0,
-        explanation: 'Backwardation in the volatility term structure means that implied volatility for shorter-dated options is higher than for longer-dated options. This is typically a sign of heightened near-term market anxiety or an expectation of significant immediate price action.',
-      },
     },
   },
   {
@@ -3685,17 +2964,6 @@ The concept of tail risk gained significant prominence after events like the 198
 **Key Concept**: Tail risk hedging uses options, primarily OTM puts and LEAPS, to protect against extreme, low-probability market events, leveraging their asymmetric payoff and convexity, while strategies like put spreads or collars can help manage the inherent cost.`,
       keyTakeaway: 'Out-of-the-money (OTM) put options and Long-term Equity Anticipation Securities (LEAPS) are powerful tools for tail risk hedging, offering asymmetric protection against extreme market downturns, with strategies like put spreads or collars used to manage their inherent cost.',
       actionItem: 'Imagine you hold a diversified equity portfolio. If you wanted to hedge against a 20% market drop over the next year, would you consider buying 3-month OTM puts or 1-year OTM LEAPS puts? Explain your choice based on cost, time decay, and duration of protection.',
-      quiz: {
-        question: 'What is a primary advantage of using LEAPS (Long-term Equity Anticipation Securities) for tail risk hedging compared to short-dated options?',
-        options: [
-          'LEAPS have significantly less daily time decay (theta) and provide longer-term protection.',
-          'LEAPS are always cheaper to purchase than short-dated options for the same strike.',
-          'LEAPS are delta-neutral by design, offering pure volatility exposure.',
-          'LEAPS are only available for indexes, not individual stocks.',
-        ],
-        correct: 0,
-        explanation: 'LEAPS are long-dated options that expire far into the future (up to 2-3 years). This extended time horizon means they experience significantly less daily time decay (theta) compared to short-dated options, making them more cost-effective for long-term tail risk hedging.',
-      },
     },
   },
   {
@@ -3739,17 +3007,6 @@ Understanding synthetics allows you to see options not just as individual contra
 **Key Concept**: Synthetic positions use combinations of options and/or the underlying asset to replicate the payoff profile of another financial instrument, offering flexibility, potential for arbitrage, and precise risk management.`,
       keyTakeaway: 'Synthetic positions leverage the fundamental relationships between options and their underlying to replicate the payoff of other instruments (like stock or futures), providing flexibility, arbitrage opportunities, and refined risk management capabilities for advanced traders.',
       actionItem: 'Think about how you could create a synthetic short stock position using only options. What options would you buy and sell, and at what strike/expiration?',
-      quiz: {
-        question: 'What combination of options and/or underlying asset is typically used to create a synthetic long stock position?',
-        options: [
-          'Long Call + Short Put (at the same strike and expiration).',
-          'Short Call + Long Put (at the same strike and expiration).',
-          'Long Call only, without any other instruments.',
-          'Short Put only, without any other instruments.',
-        ],
-        correct: 0,
-        explanation: 'A synthetic long stock position can be created by simultaneously buying a call option and selling a put option with the same strike price and expiration date. This combination effectively replicates the payoff profile of being long the underlying stock.',
-      },
     },
   },
   {
@@ -3785,17 +3042,6 @@ This exercise challenges you to synthesize all the advanced concepts learned in 
 **Key Concept**: Volatility arbitrage involves synthesizing insights from term structure, skew, and dispersion analysis to construct multi-leg options strategies that profit from perceived mispricings in implied volatility while maintaining a delta-neutral or hedged position.`,
       keyTakeaway: 'Designing a volatility arbitrage strategy requires integrating insights from volatility term structure, skew, and dispersion, combining multiple options positions (e.g., calendar spreads, put ratio spreads) to profit from perceived mispricings while dynamically managing overall portfolio risk.',
       actionItem: 'Based on the scenario described, sketch out a potential options strategy using specific option types (e.g., "sell 1-month 10% OTM put, buy 3-month ATM call") and explain how each leg addresses one of the identified mispricings. How would you hedge your delta?',
-      quiz: {
-        question: 'In the given scenario for TechCo Inc., if you expect the unusually steep OTM put skew to flatten, which action would be a key component of your strategy?',
-        options: [
-          'Selling OTM put options and buying ATM put options (a short put ratio spread).',
-          'Buying OTM put options and selling ATM put options (a long put ratio spread).',
-          'Selling short-dated OTM call options and buying long-dated OTM call options.',
-          'Buying a variance swap on TechCo Inc. to bet on higher realized volatility.',
-        ],
-        correct: 0,
-        explanation: 'If you expect the OTM put skew to flatten, it means you anticipate OTM puts to become relatively cheaper (or ATM puts to become relatively more expensive). Selling OTM puts and buying ATM puts (a short put ratio spread) would profit from this relative change in implied volatility across strikes, betting on the flattening of the skew.',
-      },
     },
   },
 ];
@@ -3836,17 +3082,6 @@ Think of mastery as building a robust house. The strategies are the blueprints a
 By the end of this level, you won't just know more strategies; you'll have a framework for self-improvement, a disciplined approach to execution, and a deeper understanding of what it takes to thrive in the dynamic world of options trading. Let's begin building your mastery.`,
       keyTakeaway: 'Options trading mastery extends beyond strategy, integrating psychology, systematic planning, rigorous analysis, and continuous improvement for long-term success.',
       actionItem: 'Reflect on your biggest challenge in options trading so far. Is it strategy, risk management, or something else related to your mindset?',
-      quiz: {
-        question: 'Which of the following aspects is highlighted as crucial for options trading mastery, beyond just understanding strategies?',
-        options: [
-          'Mastering trading psychology, systematic planning, and continuous improvement.',
-          'Memorizing all options Greek formulas and their derivations.',
-          'Identifying every single options strategy by name and payoff diagram.',
-          'Predicting exact market movements with 100% accuracy.',
-        ],
-        correct: 0,
-        explanation: 'Options trading mastery encompasses psychological discipline, systematic planning through journaling and trading plans, and a commitment to continuous improvement, alongside strategic knowledge. It\'s about the holistic approach to trading.',
-      },
     },
   },
   {
@@ -3884,17 +3119,6 @@ Nobel laureates Daniel Kahneman and Amos Tversky, pioneers of behavioral economi
 Mastering the inner game is an ongoing process. By understanding these biases and actively working to counteract them, you can build a more resilient and rational trading approach.`,
       keyTakeaway: 'Trading psychology is crucial for success, requiring awareness of cognitive biases like loss aversion and confirmation bias, and implementing strategies for emotional discipline.',
       actionItem: 'Identify one cognitive bias you believe might affect your trading decisions. Research it further and brainstorm a specific strategy to mitigate its impact.',
-      quiz: {
-        question: 'According to behavioral economics, what is the "Disposition Effect" in trading?',
-        options: [
-          'The tendency to sell winning assets too early and hold losing assets too long.',
-          'The tendency to become overconfident after a series of successful trades.',
-          'The tendency to ignore information that contradicts one\'s existing beliefs.',
-          'The tendency to place too much emphasis on recent market events.',
-        ],
-        correct: 0,
-        explanation: 'The Disposition Effect, a key finding in behavioral economics, describes traders\' tendency to realize gains quickly (selling winners) while postponing the realization of losses (holding losers). This is often driven by loss aversion and the desire to feel pride from realized gains while avoiding the pain of realized losses.',
-      },
     },
   },
   {
@@ -3952,17 +3176,6 @@ A good trading journal captures both quantitative and qualitative data. Here's a
 Start with a simple spreadsheet or a dedicated journaling software. The key is consistency. Make journaling a non-negotiable part of your trading routine.`,
       keyTakeaway: 'A trading journal is an essential tool for options traders to objectively track performance, identify psychological patterns, refine strategies, and ensure continuous improvement.',
       actionItem: 'Start a basic trading journal today. For your next option trade, record the underlying, option type, strike, expiry, entry/exit prices, P&L, and your primary reason for taking the trade.',
-      quiz: {
-        question: 'Which of the following is NOT a primary benefit of maintaining a detailed trading journal?',
-        options: [
-          'Guaranteed prediction of future market movements.',
-          'Identifying recurring psychological biases and emotional triggers.',
-          'Providing objective data for strategy refinement and performance analysis.',
-          'Improving trading discipline by tracking adherence to a pre-defined plan.',
-        ],
-        correct: 0,
-        explanation: 'While a trading journal offers numerous benefits for improvement, it cannot guarantee future market predictions. Its strength lies in providing objective feedback on past performance, helping to identify patterns, psychological tendencies, and areas for strategic refinement, thereby improving discipline.',
-      },
     },
   },
   {
@@ -4023,17 +3236,6 @@ A well-defined trading plan forces you to think through critical aspects of your
 A robust trading plan is your most powerful tool for navigating the complexities of options trading with consistency and confidence. It shifts the focus from hoping for profits to executing a well-defined process.`,
       keyTakeaway: 'A comprehensive options trading plan, detailing goals, market analysis, strategy selection, risk management, and entry/exit rules, is crucial for disciplined and consistent trading.',
       actionItem: 'Outline the key sections of your personal options trading plan. Start by defining your trading goals and your maximum acceptable risk per trade.',
-      quiz: {
-        question: 'Which of the following is NOT typically considered a core component of a robust options trading plan?',
-        options: [
-          'Guaranteed daily profit targets.',
-          'Specific entry and exit rules for each strategy.',
-          'Detailed risk management parameters, including position sizing.',
-          'Defined personal trading goals and overall market outlook.',
-        ],
-        correct: 0,
-        explanation: 'A robust trading plan focuses on process, risk management, and defined rules, not guaranteed outcomes. Setting "guaranteed daily profit targets" is unrealistic and can lead to reckless trading decisions, violating the principles of sound planning.',
-      },
     },
   },
   {
@@ -4081,17 +3283,6 @@ While backtesting stock-based strategies can be straightforward, backtesting opt
 Backtesting is an iterative process. It requires patience, attention to detail, and a critical mindset. By thoroughly backtesting your options strategies, you build a data-driven conviction, refine your edge, and significantly reduce the chances of unpleasant surprises in live trading.`,
       keyTakeaway: 'Backtesting options strategies with historical data is crucial for validating an edge, identifying flaws, and optimizing parameters, while being wary of over-optimization.',
       actionItem: 'Choose a simple options strategy (e.g., selling a cash-secured put). Manually backtest it for 5-10 trades using historical data on your brokerage platform, recording entry, exit, and P&L for each.',
-      quiz: {
-        question: 'What is the primary risk associated with "over-optimization" during backtesting?',
-        options: [
-          'The strategy becomes too complex to understand and manage in live trading.',
-          'The strategy performs exceptionally well on historical data but fails in live trading due to being tailored to past noise.',
-          'The backtesting software crashes due to too many parameters being adjusted simultaneously.',
-          'The historical data used for backtesting is too expensive to acquire for all traders.',
-        ],
-        correct: 1,
-        explanation: 'Over-optimization, or "curve fitting," occurs when a strategy\'s parameters are tuned too finely to past data, making it perform perfectly in the backtest but poorly in future live trading because it has simply fit the historical "noise" rather than identifying a true, robust edge.',
-      },
     },
   },
   {
@@ -4138,17 +3329,6 @@ Modern portfolio theory, pioneered by Harry Markowitz in the 1950s, emphasizes d
 By thoughtfully incorporating options, investors can fine-tune their portfolio's risk/reward profile, generate consistent income streams, and adapt to diverse market conditions with greater precision. It's about using options as sophisticated financial instruments within a broader, strategic investment framework.`,
       keyTakeaway: 'Options can be strategically integrated into a portfolio for income generation (covered calls, credit spreads), hedging risk (protective puts, collars), and enhancing returns through tailored exposure.',
       actionItem: 'Review your current investment portfolio. Identify one stock you own and consider how you might use a covered call or protective put to either generate income or hedge against downside risk.',
-      quiz: {
-        question: 'Which options strategy involves selling a call option against shares of stock you already own, primarily for income generation?',
-        options: [
-          'Covered Call.',
-          'Protective Put.',
-          'Long Straddle.',
-          'Iron Condor.',
-        ],
-        correct: 0,
-        explanation: 'A Covered Call involves selling a call option while simultaneously owning 100 shares of the underlying stock for each contract sold. Its primary purpose is to generate income from the premium received, although it caps the upside potential of the stock.',
-      },
     },
   },
   {
@@ -4197,17 +3377,6 @@ This lesson encourages you to adopt a **growth mindset**, a concept popularized 
 The path to options trading mastery is not about reaching a point where you never make mistakes, but rather about developing the resilience, discipline, and analytical rigor to learn from every experience. It's about building a sustainable, evolving system for navigating the complexities of the market, always striving for a better version of yourself as a trader. Embrace the journey of continuous improvement, and you'll find lasting success.`,
       keyTakeaway: 'Options trading mastery is an ongoing process of continuous improvement, requiring relentless post-trade analysis, market adaptation, knowledge expansion, psychological fortitude, and disciplined scaling.',
       actionItem: 'Think about a recent trade that didn\'t go as planned. Beyond just the P&L, analyze *why* it happened. What lessons can you extract about your strategy, execution, or emotional state?',
-      quiz: {
-        question: 'According to the lesson, what is a key aspect of continuous improvement in options trading, beyond just tracking P&L?',
-        options: [
-          'Focusing on post-trade analysis to understand the "why" behind outcomes and improve the trading process.',
-          'Ignoring market changes and sticking to one strategy regardless of conditions.',
-          'Immediately doubling position sizes after every profitable trade.',
-          'Believing that once a strategy is learned, no further education is needed.',
-        ],
-        correct: 0,
-        explanation: 'Continuous improvement in trading involves a deep dive into post-trade analysis, focusing on the process and reasoning behind trades, not just the profit or loss. This allows traders to learn from experiences, refine their strategies, and adapt to evolving market conditions.',
-      },
     },
   },
   {
@@ -4263,17 +3432,6 @@ This isn't just about picking the "right" strategy; it's about demonstrating you
 This challenge requires you to integrate strategy, risk management, psychological awareness, and systematic planning. There isn't one "right" answer, but rather a well-reasoned, disciplined approach. Take your time, think critically, and apply everything you've learned.`,
       keyTakeaway: 'Mastery in options trading means integrating psychological awareness, disciplined planning, strategic selection, rigorous risk management, and continuous reflection into every trading decision.',
       actionItem: 'Write down your detailed response to the "Master\'s Challenge" scenario. Focus on the justification and process for each decision, not just the final strategy.',
-      quiz: {
-        question: 'In the "Volatility Spike and Earnings Play" challenge scenario, given elevated implied volatility for TCORP options, which strategy would typically *benefit* from a significant post-earnings price move (up or down)?',
-        options: [
-          'Long Straddle.',
-          'Short Iron Condor.',
-          'Covered Call.',
-          'Short Strangle.',
-        ],
-        correct: 0,
-        explanation: 'A Long Straddle (buying both a call and a put with the same strike and expiry) profits if the underlying stock makes a significant move in *either* direction, exceeding the combined cost of the premiums. With elevated implied volatility, the cost would be higher, but it\'s the strategy designed to benefit from large, direction-agnostic moves.',
-      },
     },
   },
 ];

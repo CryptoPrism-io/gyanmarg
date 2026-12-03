@@ -114,17 +114,6 @@ Daily entry format:
 
 After 2-3 weeks, patterns emerge that reveal your natural inclinations.`,
           keyTakeaway: 'Your energy patterns reveal what work you should pursue - follow the energy.',
-          quiz: {
-            question: 'According to the energy engagement model, what should you do with activities that drain you?',
-            options: [
-              'Push through and build tolerance',
-              'Minimize, delegate, or redesign them',
-              'Avoid work entirely',
-              'Take more breaks between them',
-            ],
-            correct: 1,
-            explanation: 'Design thinking says to minimize draining activities and maximize energizing ones, not just endure.',
-          },
         },
       },
       {
@@ -246,17 +235,6 @@ With 50% savings rate: ~17 years to FIRE
 With 70% savings rate: ~8.5 years to FIRE
 With 25% savings rate: ~32 years to FIRE`,
           keyTakeaway: 'Financial independence is math, not magic. Know your number and work toward it.',
-          quiz: {
-            question: 'Using the 4% rule, how much do you need to FIRE with $50,000 annual expenses?',
-            options: [
-              '$500,000',
-              '$1,000,000',
-              '$1,250,000',
-              '$2,000,000',
-            ],
-            correct: 2,
-            explanation: '$50,000 × 25 = $1,250,000. The 4% rule means you need 25x your annual expenses.',
-          },
         },
       },
     ],

@@ -444,18 +444,7 @@ Universe (Full creation)
 - Connection to Spanda is connection to source
       `,
       keyTakeaway: 'Spanda is the subtle vibration or pulsation of consciousness—the dynamic aspect of Shiva. It can be directly experienced in gaps between thoughts, moments of perception, and deep stillness.',
-      actionItem: 'Practice sensing Spanda: Sit quietly and notice the subtle "aliveness" or vibration in the background of experience—not the objects of perception but the perceiving itself vibrating. Just 5-10 minutes of this contemplation.',
-      quiz: {
-        question: 'What is Spanda in Kashmir Shaivism?',
-        options: [
-          'Physical sound vibration',
-          'The subtle pulsation or throb of consciousness itself',
-          'A type of meditation posture',
-          'A sacred mantra'
-        ],
-        correct: 1,
-        explanation: 'Spanda refers to the subtle vibration or pulsation of consciousness—the dynamic aspect of awareness that is the source of all creation and can be directly experienced in meditation.'
-      }
+      actionItem: 'Practice sensing Spanda: Sit quietly and notice the subtle "aliveness" or vibration in the background of experience—not the objects of perception but the perceiving itself vibrating. Just 5-10 minutes of this contemplation.'
     }
   },
   {
@@ -1020,18 +1009,7 @@ See the unity in all perception.
 Let action happen through you.
       `,
       keyTakeaway: 'The three malas—anava (incompleteness), mayiya (separation), karma (doership)—create the experience of a limited self. Recognition of our true nature as complete, unified consciousness dissolves these veils.',
-      actionItem: 'Notice which mala is strongest in you today: Do you feel incomplete (anava)? Separate from others (mayiya)? Burdened by responsibility for actions (karma)? Simply recognizing the mala operating begins to loosen its grip.',
-      quiz: {
-        question: 'Which mala creates the fundamental sense of being incomplete or lacking?',
-        options: [
-          'Mayiya Mala',
-          'Karma Mala',
-          'Anava Mala',
-          'Shakti Mala'
-        ],
-        correct: 2,
-        explanation: 'Anava Mala is the root impurity that creates the sense of being small, limited, and lacking. It\'s the foundation from which the other malas arise—we seek outside ourselves (mayiya) and act to become complete (karma) because of this root sense of deficiency.'
-      }
+      actionItem: 'Notice which mala is strongest in you today: Do you feel incomplete (anava)? Separate from others (mayiya)? Burdened by responsibility for actions (karma)? Simply recognizing the mala operating begins to loosen its grip.'
     }
   },
   {

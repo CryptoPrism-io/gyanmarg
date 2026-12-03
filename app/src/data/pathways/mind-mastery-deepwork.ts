@@ -1,6 +1,6 @@
-import type { Lesson } from '@/types';
+import type { PathwayLesson } from '@/types';
 
-export const deepWorkLessons: Lesson[] = [
+export const deepWorkLessons: PathwayLesson[] = [
   {
     id: 'mm-dw-001',
     title: 'Deep Work vs Shallow Work - The Distinction',
@@ -58,33 +58,7 @@ You cannot do deep work and shallow work simultaneously. Every time you switch t
 Newport suggests that most people can sustain only about 4 hours of truly deep work per day. Elite performers protect these hours ruthlessly.`,
       keyTakeaway: 'Deep work creates value and builds skills; shallow work is logistical noise. Success comes from maximizing deep work hours while minimizing shallow interruptions.',
       actionItem: 'Track your work activities for one full day, categorizing each task as "Deep" or "Shallow." Calculate the percentage split.',
-    },
-    quiz: [
-      {
-        id: 'mm-dw-001-q1',
-        question: 'Which of the following is an example of deep work?',
-        options: [
-          'Responding to Slack messages',
-          'Developing a complex algorithm from scratch',
-          'Attending a team standup meeting',
-          'Organizing your inbox'
-        ],
-        correctAnswer: 1,
-        explanation: 'Deep work requires distraction-free concentration on cognitively demanding tasks. Developing a complex algorithm pushes your cognitive limits and creates new value.'
-      },
-      {
-        id: 'mm-dw-001-q2',
-        question: 'According to Newport, how many hours of deep work can most people sustain daily?',
-        options: [
-          '8 hours',
-          '6 hours',
-          '4 hours',
-          '2 hours'
-        ],
-        correctAnswer: 2,
-        explanation: 'Newport suggests that about 4 hours of truly deep work per day is the maximum most people can sustain. Elite performers protect these hours ruthlessly.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-dw-002',
@@ -136,21 +110,7 @@ Newport identifies two abilities essential for success in the new economy:
 Because most people CAN'T focus anymore, those who CAN have an unfair competitive advantage. Deep work mastery is your arbitrage opportunity.`,
       keyTakeaway: 'Deep work is rare because our environment fights against it, yet more valuable than ever because complex skills require sustained focus to develop.',
       actionItem: 'Identify three ways your current work environment undermines deep work, and brainstorm one countermeasure for each.',
-    },
-    quiz: [
-      {
-        id: 'mm-dw-002-q1',
-        question: 'Why is deep work becoming MORE valuable according to Newport?',
-        options: [
-          'Because employers prefer employees who check email less',
-          'Because routine work is being automated, leaving complex tasks that require deep focus',
-          'Because offices are becoming quieter',
-          'Because social media is being banned at work'
-        ],
-        correctAnswer: 1,
-        explanation: 'As routine cognitive work gets automated, what remains are complex problems requiring creativity and deep thinking - exactly what deep work enables.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-dw-003',
@@ -243,33 +203,7 @@ For most people, the **Rhythmic Philosophy** is most effective. It:
 - Works with standard work schedules`,
       keyTakeaway: 'Choose the deep work philosophy that matches your life reality. The Rhythmic Philosophy (same time daily) works best for most people with regular schedules.',
       actionItem: 'Determine which philosophy matches your current life circumstances and schedule your first week of deep work accordingly.',
-    },
-    quiz: [
-      {
-        id: 'mm-dw-003-q1',
-        question: 'Which deep work philosophy involves scheduling deep work at the same time every single day?',
-        options: [
-          'Monastic Philosophy',
-          'Bimodal Philosophy',
-          'Rhythmic Philosophy',
-          'Journalistic Philosophy'
-        ],
-        correctAnswer: 2,
-        explanation: 'The Rhythmic Philosophy creates a daily ritual of deep work at the same time, building consistency and reducing willpower needed to start.'
-      },
-      {
-        id: 'mm-dw-003-q2',
-        question: 'Which philosophy does Newport recommend for MOST people?',
-        options: [
-          'Monastic - for maximum depth',
-          'Bimodal - for flexibility',
-          'Rhythmic - for sustainability and habit-building',
-          'Journalistic - for opportunistic sessions'
-        ],
-        correctAnswer: 2,
-        explanation: 'The Rhythmic Philosophy is most sustainable for people with regular schedules because it builds deep work into a consistent habit, reducing reliance on willpower.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-dw-004',
@@ -331,21 +265,7 @@ Instead of checking email throughout the day:
 - Create clear transition rituals between shallow and deep work`,
       keyTakeaway: 'Each task switch leaves attention residue that degrades performance for 15-23 minutes. Protect deep work blocks from ALL interruptions, including "quick" checks.',
       actionItem: 'Implement an "email batching" protocol: check email only at 2-3 designated times today and observe how this affects your focus.',
-    },
-    quiz: [
-      {
-        id: 'mm-dw-004-q1',
-        question: 'According to research, how long does it typically take to fully return to a task after an interruption?',
-        options: [
-          'About 30 seconds',
-          'About 5 minutes',
-          'About 23 minutes',
-          'About 2 hours'
-        ],
-        correctAnswer: 2,
-        explanation: 'Studies show it takes an average of 23 minutes and 15 seconds to return to the original task after an interruption, and you may never return to the same depth of focus.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-dw-005',
@@ -422,21 +342,7 @@ This approach often leads to eliminating tools that provide SOME benefit. That's
 > "A tool is just a tool. It has no power over you unless you give it power."`,
       keyTakeaway: 'Adopt tools only when their benefits to your core goals substantially outweigh their costs. The "any-benefit" approach leads to tool overload and attention fragmentation.',
       actionItem: 'List your 3 most-used digital tools. For each, honestly assess whether its benefits to your core life goals outweigh its costs.',
-    },
-    quiz: [
-      {
-        id: 'mm-dw-005-q1',
-        question: 'What is the "Any-Benefit Approach" to tool selection?',
-        options: [
-          'Only adopting tools that provide substantial benefit',
-          'Adopting a tool if it provides ANY possible benefit, regardless of costs',
-          'Carefully weighing benefits against costs before adoption',
-          'Only using free tools'
-        ],
-        correctAnswer: 1,
-        explanation: 'The Any-Benefit Approach means adopting tools based on any possible benefit, without considering the costs. Newport argues this leads to tool overload.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-dw-006',
@@ -507,21 +413,7 @@ Rewire your brain so that:
 Teddy Roosevelt was known for intense bursts of focused work. Try this: take a task, estimate the time needed, then reduce that time drastically and race to complete it. This trains intensity of focus.`,
       keyTakeaway: 'Every time you reach for your phone out of boredom, you train your brain to be unable to focus. Embracing boredom builds the mental muscles required for deep work.',
       actionItem: 'For the next 24 hours, whenever you feel the urge to check your phone out of boredom, wait 5 minutes instead. Notice what happens to the urge.',
-    },
-    quiz: [
-      {
-        id: 'mm-dw-006-q1',
-        question: 'Why is embracing boredom important for deep work?',
-        options: [
-          'Boredom makes you more creative',
-          'It trains your brain to tolerate the discomfort that accompanies sustained focus',
-          'Boredom is a sign of intelligence',
-          'It helps you sleep better'
-        ],
-        correctAnswer: 1,
-        explanation: 'When you constantly escape boredom with distraction, you train your brain that focus is optional. Tolerating boredom builds the mental muscles needed for deep work.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-dw-007',
@@ -596,21 +488,7 @@ Research by Dutch psychologist Sabine Sonnentag found that:
 5. **Commit:** No work after the phrase, no exceptions`,
       keyTakeaway: 'A deliberate shutdown ritual closes cognitive loops, signals your brain to release work, and enables the recovery essential for sustainable deep work.',
       actionItem: 'Design your own shutdown ritual with 3-5 steps and a closing phrase. Use it tonight to end your workday.',
-    },
-    quiz: [
-      {
-        id: 'mm-dw-007-q1',
-        question: 'What is the purpose of saying "Shutdown complete" at the end of the workday ritual?',
-        options: [
-          'To remind yourself to turn off your computer',
-          'To signal to colleagues that you are leaving',
-          'To provide a clear trigger that tells your brain work is done and it is safe to release work concerns',
-          'To practice positive affirmations'
-        ],
-        correctAnswer: 2,
-        explanation: 'The phrase acts as a psychological trigger that tells your brain the workday is complete, allowing it to release work-related thoughts and enable genuine recovery.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-dw-008',
@@ -691,33 +569,7 @@ Each Sunday, review:
 - What you'll do differently next week`,
       keyTakeaway: 'Time blocking transforms reactive days into intentional ones. Schedule every minute, protect deep work blocks, and revise when disrupted - the goal is intention, not perfection.',
       actionItem: 'Time block your entire next workday before it begins. At day end, note what worked and what needs adjustment.',
-    },
-    quiz: [
-      {
-        id: 'mm-dw-008-q1',
-        question: 'According to Newport, how much more productive is a time-blocked 40-hour week compared to an unstructured 60+ hour week?',
-        options: [
-          'Slightly less productive',
-          'About the same productivity',
-          'About the same productivity (40 hours = 60+ hours of output)',
-          'Twice as productive'
-        ],
-        correctAnswer: 2,
-        explanation: 'Newport estimates a structured 40-hour time-blocked week produces the same output as an unstructured 60+ hour week, due to reduced context switching and protected focus time.'
-      },
-      {
-        id: 'mm-dw-008-q2',
-        question: 'How long should deep work blocks typically be?',
-        options: [
-          '15-30 minutes',
-          'At least 90 minutes',
-          'Exactly 2 hours',
-          '4 hours or more'
-        ],
-        correctAnswer: 1,
-        explanation: 'Deep work blocks should be at least 90 minutes to allow for full immersion. Shorter blocks do not provide enough time to overcome attention residue from previous tasks.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-dw-009',
@@ -801,21 +653,7 @@ With this structure:
 - Deep work becomes real`,
       keyTakeaway: 'Use 4DX to make deep work execution-focused: set wildly important goals, track lead measures (deep work hours), maintain a visible scoreboard, and review weekly.',
       actionItem: 'Define your "Wildly Important Goal" for the next quarter and the lead measure (deep work hours/week) needed to achieve it.',
-    },
-    quiz: [
-      {
-        id: 'mm-dw-009-q1',
-        question: 'In the 4DX framework, what is the "lead measure" for deep work?',
-        options: [
-          'Number of projects completed',
-          'Hours of deep work per day/week',
-          'Revenue generated',
-          'Emails responded to'
-        ],
-        correctAnswer: 1,
-        explanation: 'Lead measures are the behaviors you control that drive results. For deep work, the lead measure is hours of deep work, which you can directly control and track.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-dw-010',
@@ -894,21 +732,7 @@ If complete elimination feels extreme:
 Social media provides the illusion of connection and productivity while delivering fragmented attention and wasted time. Deep work requires the opposite.`,
       keyTakeaway: 'Social media provides marginal benefits at massive attention costs. Apply the Craftsman Approach: unless a platform substantially serves your core goals, eliminate it.',
       actionItem: 'Calculate your actual social media usage this week using screen time tools. Compare the hours spent versus genuine value received.',
-    },
-    quiz: [
-      {
-        id: 'mm-dw-010-q1',
-        question: 'What does Newport suggest for evaluating whether to keep a social media platform?',
-        options: [
-          'Keep it if it provides any possible benefit',
-          'Keep it only if its benefits substantially outweigh its costs to your core goals',
-          'Keep all platforms because networking is essential',
-          'Only use platforms your employer recommends'
-        ],
-        correctAnswer: 1,
-        explanation: 'Newport advocates the Craftsman Approach: keep a tool only if its positive impacts on your core life goals substantially outweigh its negative impacts.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-dw-011',
@@ -990,21 +814,7 @@ This makes the trade-off explicit and often reveals that your organization value
 Shallow work will never be zero. But it can be minimized and contained, freeing time and attention for the deep work that actually matters.`,
       keyTakeaway: 'Quantify your shallow work percentage and work to reduce it below 50%. Schedule, batch, and contain shallow work so deep work can expand.',
       actionItem: 'For each task you do today, ask: "How long to train someone to do this?" Categorize and calculate your shallow work percentage.',
-    },
-    quiz: [
-      {
-        id: 'mm-dw-011-q1',
-        question: 'How does Newport suggest you identify if a task is shallow work?',
-        options: [
-          'If it takes less than an hour to complete',
-          'If it could be done by a trained college graduate in a few months',
-          'If it does not require a computer',
-          'If it is not creative work'
-        ],
-        correctAnswer: 1,
-        explanation: 'Newport suggests asking how long it would take to train a smart recent college graduate to do the task. If the answer is less than a few months, the task is likely shallow.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-dw-012',
@@ -1095,21 +905,7 @@ To: "I'll find a way to get it done by 5:30"
 This small shift transforms how you approach every workday.`,
       keyTakeaway: 'Fix your work hours first, then find ways to meet obligations within that container. Constraints force efficiency, creativity, and ruthless prioritization.',
       actionItem: 'Commit to a fixed end time for the next week. When that time arrives, stop - no matter what. Observe how this changes your work behavior.',
-    },
-    quiz: [
-      {
-        id: 'mm-dw-012-q1',
-        question: 'What is the core principle of Fixed-Schedule Productivity?',
-        options: [
-          'Work as many hours as needed until everything is done',
-          'Fix your work hours first, then fit work into that container',
-          'Schedule only deep work and ignore shallow tasks',
-          'Work in 4-hour blocks with long breaks'
-        ],
-        correctAnswer: 1,
-        explanation: 'Fixed-Schedule Productivity means setting firm work hours first, then working backwards to find strategies that allow you to meet obligations within those fixed hours.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-dw-013',
@@ -1190,21 +986,7 @@ Regular productive meditation trains a skill that transfers to all deep work: th
 - What's the next step in solving this technical problem?`,
       keyTakeaway: 'Productive meditation converts physical activity time into deep thinking time while training your concentration. Start with walking and a single well-defined problem.',
       actionItem: 'During your next walk or commute, practice productive meditation on one specific professional problem. Record insights immediately afterward.',
-    },
-    quiz: [
-      {
-        id: 'mm-dw-013-q1',
-        question: 'What is the purpose of productive meditation?',
-        options: [
-          'To reduce stress through mindfulness',
-          'To focus on a professional problem during physical activity that occupies your body but not your mind',
-          'To meditate while working at your desk',
-          'To replace all traditional meditation practices'
-        ],
-        correctAnswer: 1,
-        explanation: 'Productive meditation uses physical activities like walking to focus on a specific professional problem, converting "dead" time into deep thinking time.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-dw-014',
@@ -1273,21 +1055,7 @@ You don't need to fly to Tokyo or rent a castle. Consider:
 Your brain is constantly evaluating whether tasks are worth the effort. A grand gesture shifts that calculation dramatically, making deep focus feel not just possible but necessary.`,
       keyTakeaway: 'Grand gestures - significant environmental changes or investments dedicated to deep work - can provide the motivational boost needed to overcome resistance to challenging work.',
       actionItem: 'Plan one "grand gesture" for an important project: book a hotel room, schedule a cabin weekend, or create another significant commitment to deep work.',
-    },
-    quiz: [
-      {
-        id: 'mm-dw-014-q1',
-        question: 'Why do grand gestures boost deep work effectiveness?',
-        options: [
-          'They provide better WiFi connections',
-          'They increase perceived importance of the task, reducing procrastination',
-          'They allow for longer work hours',
-          'They make work more comfortable'
-        ],
-        correctAnswer: 1,
-        explanation: 'Grand gestures work because the significant investment (time, money, environmental change) signals to your brain that this task matters, reducing procrastination instincts.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-dw-015',
@@ -1384,33 +1152,7 @@ Truly urgent matters rarely come via email. They come via phone calls or in pers
 Email should be a tool you control, not a force that controls you. Becoming "hard to reach" doesn't mean being unresponsive - it means being intentional about where your attention goes.`,
       keyTakeaway: 'Become intentionally hard to reach: batch email processing, make senders work to engage you, set expectations, and remember that most emails do not require response.',
       actionItem: 'Implement one email strategy today: add an expectation-setting signature, schedule email batches, or practice the "process-centric" response style.',
-    },
-    quiz: [
-      {
-        id: 'mm-dw-015-q1',
-        question: 'What is a "process-centric" email response?',
-        options: [
-          'An automated response',
-          'A response that closes the loop by providing all needed information in one message',
-          'A response that delegates the task to someone else',
-          'A response that asks for more information'
-        ],
-        correctAnswer: 1,
-        explanation: 'A process-centric response provides all needed information to close the loop in one message, reducing back-and-forth email chains that drain time and attention.'
-      },
-      {
-        id: 'mm-dw-015-q2',
-        question: 'According to Newport, what should you ask before responding to an email?',
-        options: [
-          'Is this from my boss?',
-          'Is this marked as urgent?',
-          'What is the worst that happens if I do not respond?',
-          'How long will the response take to write?'
-        ],
-        correctAnswer: 2,
-        explanation: 'Newport suggests asking what happens if you do not respond. Often, the answer is nothing important, meaning many emails do not require response at all.'
-      }
-    ]
+    }
   }
 ];
 

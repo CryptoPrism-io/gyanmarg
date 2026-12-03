@@ -76,17 +76,6 @@ Perhaps the most empowering finding in EQ research is that **emotional intellige
 This module is your roadmap. Over the coming lessons, you will build the foundational skills of emotional intelligence through research-backed techniques, reflective exercises, and practical challenges.`,
       keyTakeaway: 'Emotional intelligence -- the ability to perceive, use, understand, and manage emotions -- is a learnable set of skills that predicts success in work, relationships, and health more reliably than IQ alone.',
       actionItem: 'Write down three situations from the past week where your emotions influenced a decision. For each, note: (1) what emotion you felt, (2) whether you noticed it at the time, and (3) how it affected your behavior.',
-      quiz: {
-        question: 'Who first formally defined "emotional intelligence" as an academic construct in 1990?',
-        options: [
-          'Daniel Goleman',
-          'Peter Salovey and John Mayer',
-          'Howard Gardner',
-          'Travis Bradberry'
-        ],
-        correct: 1,
-        explanation: 'Peter Salovey and John Mayer published the first formal academic model of emotional intelligence in 1990. Goleman later popularized the concept in 1995 with his bestselling book.'
-      },
     },
   },
   {
@@ -175,17 +164,6 @@ Self-Awareness --> Self-Regulation --> Motivation
 You cannot regulate what you do not notice (self-awareness precedes self-regulation). You cannot motivate yourself without understanding what drives your emotions. You cannot empathize with others without first understanding your own emotional landscape. And social skills depend on all four preceding competencies working in concert.`,
       keyTakeaway: 'Goleman\'s five EQ domains form a cascading system: self-awareness enables self-regulation, which fuels motivation, which opens the door to empathy, which culminates in social skills. Mastery flows from inside out.',
       actionItem: 'Rate yourself 1-10 on each of the five EQ components. Ask a trusted friend or colleague to rate you independently. Compare the two scores -- the gap reveals your self-awareness blind spots.',
-      quiz: {
-        question: 'In Goleman\'s EQ framework, which competency is considered the "foundation" upon which all others depend?',
-        options: [
-          'Social Skills',
-          'Empathy',
-          'Self-Awareness',
-          'Motivation'
-        ],
-        correct: 2,
-        explanation: 'Self-awareness is the foundational competency. You cannot regulate emotions you don\'t recognize, empathize with others without understanding your own feelings, or build social skills without first knowing yourself.'
-      },
     },
   },
   {
@@ -282,17 +260,6 @@ The **vagus nerve** -- the longest cranial nerve, running from brainstem to abdo
 Vagal tone can be increased through slow diaphragmatic breathing, cold exposure, and meditation -- providing yet another physical pathway for improving EQ.`,
       keyTakeaway: 'Emotions travel a fast "low road" through the amygdala and a slower "high road" through the prefrontal cortex. EQ training strengthens the high road, giving you the 6-second pause needed to respond rather than react.',
       actionItem: 'Practice the 6-Second Rule today. When you feel a strong emotion, pause, take one deep breath, and silently label the emotion ("I notice anger"). Track how many times you catch yourself before reacting.',
-      quiz: {
-        question: 'What did UCLA researcher Matthew Lieberman discover about the technique of "affect labeling" (naming your emotions)?',
-        options: [
-          'It increases amygdala activation by 25%',
-          'It has no measurable effect on brain activity',
-          'It reduces amygdala activation by up to 50%',
-          'It only works for positive emotions'
-        ],
-        correct: 2,
-        explanation: 'Lieberman\'s 2007 research showed that the simple act of naming an emotion -- "I feel angry" -- reduces amygdala activation by up to 50%. This is why emotional labeling is one of the most powerful and accessible EQ techniques.'
-      },
     },
   },
   {
@@ -370,17 +337,6 @@ The most important distinction between EQ and IQ:
 This means that investing in EQ development has a far greater expected return than trying to increase raw intelligence. Every hour you spend developing emotional intelligence produces compounding benefits across every area of your life.`,
       keyTakeaway: 'Research consistently shows EQ is a stronger predictor of success than IQ. At the highest levels of any profession, IQ differences vanish -- emotional intelligence is what separates the exceptional from the merely competent.',
       actionItem: 'Identify one area of your life -- career, relationships, or health -- where emotional reactions have held you back. Write down the specific EQ skill (self-awareness, regulation, empathy, etc.) that could make the biggest difference.',
-      quiz: {
-        question: 'According to the TalentSmart study of over one million people, what percentage of top performers score high in emotional intelligence?',
-        options: [
-          '50%',
-          '70%',
-          '90%',
-          '100%'
-        ],
-        correct: 2,
-        explanation: 'The TalentSmart study found that 90% of top performers across all job types have high emotional intelligence, while only 20% of bottom performers do -- making EQ the strongest single predictor of workplace performance.'
-      },
     },
   },
   {
@@ -501,17 +457,6 @@ From your self-assessment, identify:
 Write these down. They will guide your focus throughout this module and form the basis of your EQ Development Plan in Lesson 8.`,
       keyTakeaway: 'Measuring EQ requires honest self-assessment combined with external feedback to counteract blind spots. The EQ-i 2.0 framework provides 15 measurable subscales across five composites, giving you a detailed map of your emotional strengths and growth areas.',
       actionItem: 'Complete the 15-subscale self-assessment above. Then ask one trusted person to rate you on the same scales. Compare the results and identify your three largest gaps.',
-      quiz: {
-        question: 'Which EQ assessment tool is considered the most scientifically rigorous because it uses performance-based testing rather than self-report?',
-        options: [
-          'EQ-i 2.0 (Bar-On)',
-          'ESCI (Goleman)',
-          'MSCEIT (Salovey & Mayer)',
-          'Emotional Intelligence 2.0 Assessment (Bradberry)'
-        ],
-        correct: 2,
-        explanation: 'The MSCEIT (Mayer-Salovey-Caruso Emotional Intelligence Test) is the most scientifically rigorous because it measures EQ through performance tasks -- solving emotional problems -- rather than relying on self-report, which is vulnerable to self-perception biases.'
-      },
     },
   },
   {
@@ -616,17 +561,6 @@ Understanding **intensity levels** adds another dimension to your vocabulary:
 Practice placing your emotions on this intensity scale. Are you "annoyed" or "furious"? The distinction matters -- it changes what regulation strategy you need and how you communicate with others.`,
       keyTakeaway: 'Expanding your emotional vocabulary from a few vague terms to 50+ precise words is not just a language exercise -- it physically changes how your brain processes emotions. The more precisely you can name a feeling, the more power you have to regulate it.',
       actionItem: 'Start the Three-Word Check-In practice today. Set three phone alarms (morning, midday, evening) and at each one, identify three specific emotions you are experiencing. Avoid generic words like "good" or "stressed."',
-      quiz: {
-        question: 'What did Lisa Feldman Barrett\'s research find about people with high "emotional granularity"?',
-        options: [
-          'They experience fewer emotions overall',
-          'They are better at regulating emotions, make more nuanced decisions, and have better mental health',
-          'They are more likely to suppress their emotions',
-          'They score lower on traditional IQ tests'
-        ],
-        correct: 1,
-        explanation: 'Barrett\'s research shows that people who make fine-grained distinctions between emotions (high emotional granularity) are better at regulation, make more nuanced decisions, experience less emotional overwhelm, and have better mental health outcomes.'
-      },
     },
   },
   {
@@ -753,17 +687,6 @@ Research suggests that consistent practice for **21 days** produces measurable c
 By the end, you will have a fundamentally different relationship with your inner emotional life.`,
       keyTakeaway: 'Emotional granularity is a trainable perceptual skill. Through daily practice with emotion differentiation, body scanning, and journaling, you can move from vague emotional awareness to precise emotional literacy in as little as three weeks.',
       actionItem: 'Begin the Emotional Granularity Journal today. Set three daily reminders and commit to 21 consecutive days. Use the emotion vocabulary lists from Lesson 6 as reference.',
-      quiz: {
-        question: 'According to the Finnish body-mapping study (Nummenmaa et al., 2014), which emotion is characterized by heat concentrated in the chest, hands, and head?',
-        options: [
-          'Fear',
-          'Happiness',
-          'Anger',
-          'Sadness'
-        ],
-        correct: 2,
-        explanation: 'The cross-cultural body-mapping study found that anger is consistently felt as heat in the chest, hands, and head -- explaining the common expressions "hot-headed" and "seeing red." Fear, by contrast, is felt as tightness in the chest with cold hands.'
-      },
     },
   },
   {
@@ -900,17 +823,6 @@ Level 2 dives deep into **Self-Awareness Mastery** -- the foundational domain of
 With your baseline established and your plan in hand, you are ready to begin the real work.`,
       keyTakeaway: 'A personalized EQ development plan combines honest self-assessment, archetype identification, SMART goal-setting, and daily practice routines with accountability. Growth comes from consistent small actions, not dramatic transformations.',
       actionItem: 'Complete all six steps above and write your commitment statement. Share your top EQ goal with at least one person to create accountability. Begin your daily 15-minute EQ practice tomorrow morning.',
-      quiz: {
-        question: 'According to the American Society of Training and Development, by how much does having an accountability partner increase the success rate of behavior change?',
-        options: [
-          '25%',
-          '45%',
-          '65%',
-          '85%'
-        ],
-        correct: 2,
-        explanation: 'The ASTD research found that accountability increases success rates by 65%. This is why finding an EQ partner, maintaining a journal streak, or establishing a feedback loop is critical for sustaining your EQ development practice.'
-      },
     },
   },
 ];
@@ -1028,17 +940,6 @@ Three ways to close the feedback gap:
 3. **Real-time check-ins**: After important conversations, ask "How did I come across just now?" This builds external awareness in the moment.`,
       keyTakeaway: 'Self-awareness has two independent dimensions -- internal (knowing yourself) and external (knowing how others see you). Only 10-15% of people are truly self-aware on both dimensions, but the skill can be developed by asking "what" instead of "why" and actively seeking honest feedback.',
       actionItem: 'This week, replace every "why" question about your emotions with a "what" question. Also, ask one trusted person: "What is one thing I do that I might not be aware of?" Listen without defending.',
-      quiz: {
-        question: 'According to Tasha Eurich\'s research, what percentage of people are truly self-aware on both internal and external dimensions?',
-        options: [
-          '50-60%',
-          '30-40%',
-          '10-15%',
-          '1-5%'
-        ],
-        correct: 2,
-        explanation: 'Eurich found that while 95% of people believe they are self-aware, only 10-15% actually demonstrate high levels of both internal self-awareness (understanding their own values, patterns, and reactions) and external self-awareness (understanding how others perceive them).'
-      },
     },
   },
   {
@@ -1168,17 +1069,6 @@ Most people think A causes C directly. But it is **B** (your belief/interpretati
 > "People are not disturbed by things, but by the views they take of them." -- Epictetus (as cited by Albert Ellis)`,
       keyTakeaway: 'Emotional triggers are not random -- they cluster around seven core needs (control, competence, inclusion, fairness, trust, respect, attachment). A trigger journal reveals your patterns and creates the crucial micro-gap between stimulus and response.',
       actionItem: 'Start a trigger journal today. For the next two weeks, record every emotional reaction at intensity 6+ using the template above. After 14 days, analyze your entries for recurring categories, thoughts, and patterns.',
-      quiz: {
-        question: 'In Albert Ellis\'s A-B-C model, what is the primary determinant of your emotional response (C) to a triggering event (A)?',
-        options: [
-          'The severity of the activating event (A)',
-          'Your belief or interpretation (B)',
-          'Your personality type',
-          'The other person\'s intention'
-        ],
-        correct: 1,
-        explanation: 'Ellis\'s REBT model demonstrates that it is not the activating event (A) but your belief or interpretation (B) that determines the emotional consequence (C). Two people can experience the same trigger but have completely different emotional responses based on their interpretation of the event.'
-      },
     },
   },
   {
@@ -1261,17 +1151,6 @@ You can train interoception:
 The takeaway from Damasio's work -- and from the broader field of embodied cognition -- is profound: **emotions are not just "in your head." They are full-body events.** Developing EQ therefore requires developing body awareness. Your body is your most sensitive emotional instrument -- learn to read it.`,
       keyTakeaway: 'Antonio Damasio\'s research proves that the body communicates emotions before the conscious mind processes them. Training body awareness (interoception) through body scanning creates an emotional early-warning system that is the physical foundation of self-awareness.',
       actionItem: 'Practice the 5-Minute Body Scan once today. Before a significant meeting or conversation, do a quick 60-second body check: "What am I feeling in my chest? My stomach? My jaw?" Use the somatic marker table to translate sensations into emotions.',
-      quiz: {
-        question: 'What did Damasio\'s Iowa Gambling Task reveal about the relationship between body signals and decision-making?',
-        options: [
-          'Conscious analysis always precedes body signals',
-          'Body signals (skin conductance) detected advantageous patterns 10-15 decisions before conscious awareness',
-          'Body signals are irrelevant to decision quality',
-          'Only people with high IQ showed body-signal patterns'
-        ],
-        correct: 1,
-        explanation: 'The Iowa Gambling Task showed that participants\' bodies (measured via skin conductance) responded to the advantageous deck pattern 10-15 decisions before they could consciously explain their preference -- proving that somatic markers guide decisions before rational analysis catches up.'
-      },
     },
   },
   {
@@ -1387,17 +1266,6 @@ When you notice a strong emotion, use this four-step process from CBT:
 Most people have 2-3 "signature distortions" that they default to under stress. Review the list above and identify which ones you use most frequently. This awareness is the first step to breaking free from amplified emotional reactions.`,
       keyTakeaway: 'Cognitive distortions are systematic thinking errors that amplify emotions beyond what facts warrant. Identifying your "signature distortions" and applying the CBT challenge protocol (identify the thought, name the distortion, examine evidence, generate balanced thought) is one of the most effective ways to improve emotional accuracy.',
       actionItem: 'For the next three days, when you notice a strong negative emotion, write down the automatic thought and identify which cognitive distortion it represents. Practice generating one balanced alternative thought.',
-      quiz: {
-        question: 'Which cognitive distortion involves treating your feelings as evidence of reality ("I feel stupid, therefore I must be stupid")?',
-        options: [
-          'Personalization',
-          'Overgeneralization',
-          'Emotional Reasoning',
-          'Mental Filter'
-        ],
-        correct: 2,
-        explanation: 'Emotional reasoning is the distortion of using your feelings as evidence for truth. Just because you feel anxious doesn\'t mean a situation is dangerous; just because you feel incompetent doesn\'t mean you are. Feelings are data, not facts.'
-      },
     },
   },
   {
@@ -1512,17 +1380,6 @@ Start with the minimum effective dose:
 Consistency matters far more than duration. Ten minutes daily for 30 days will produce more change than one 60-minute session per week.`,
       keyTakeaway: 'Mindfulness is the attentional operating system of emotional intelligence. The RAIN method (Recognize, Allow, Investigate, Nurture), the 3-Minute Breathing Space, and the Emotional Weather Report are three evidence-based techniques that build real-time emotional awareness with as little as six minutes of daily practice.',
       actionItem: 'Practice the RAIN technique once today when you notice a moderate emotion (intensity 4-6). Also set two daily alarms for the 3-Minute Breathing Space. Track your consistency for the next seven days.',
-      quiz: {
-        question: 'In the RAIN mindfulness technique, what does the "A" stand for, and why is it paradoxically effective?',
-        options: [
-          'Analyze -- because detailed analysis resolves emotions faster',
-          'Avoid -- because stepping away from emotions gives them time to fade',
-          'Allow -- because emotions that are permitted to exist tend to move through more quickly than emotions that are resisted',
-          'Act -- because taking immediate action prevents emotional buildup'
-        ],
-        correct: 2,
-        explanation: 'The "A" in RAIN stands for Allow -- letting the emotion be present without trying to fix, change, or resist it. The paradox is that emotions allowed to exist fully tend to dissipate faster than emotions we fight against. Resistance actually prolongs and intensifies emotional experiences.'
-      },
     },
   },
   {
@@ -1750,23 +1607,12 @@ As meditation teacher **Shinzen Young** puts it:
 Reduce resistance through observation, and suffering decreases -- even when pain remains.`,
       keyTakeaway: 'The Observer Self is the capacity to notice your thoughts and emotions without being consumed by them. Developed through ACT\'s cognitive defusion techniques and metacognitive practice, it creates the essential gap between experiencing an emotion and being controlled by it.',
       actionItem: 'Practice the thought-labeling technique for one full day. Every time you notice a strong thought, preface it with "I notice I\'m having the thought that..." Also try the Leaves on a Stream visualization for 5 minutes before bed tonight.',
-      quiz: {
-        question: 'In ACT (Acceptance and Commitment Therapy), what is the term for the unchanging awareness within which all thoughts and emotions arise and pass?',
-        options: [
-          'Self-as-Story',
-          'Self-as-Process',
-          'Self-as-Context (Observer Self)',
-          'Self-as-Emotion'
-        ],
-        correct: 2,
-        explanation: 'Self-as-Context (the Observer Self) is ACT\'s term for the stable, unchanging awareness that holds all experiences. Unlike the Conceptualized Self (self-as-story), which is rigid and can be threatened, the Observer Self is the "sky" that remains constant while the "weather" of thoughts and emotions changes.'
-      },
     },
   },
   {
     id: 'eq-016',
     title: 'Self-Awareness Integration',
-    type: 'quiz',
+    type: 'concept',
     duration: 15,
     xpReward: 150,
     content: {
@@ -1866,17 +1712,6 @@ With self-awareness as your foundation, Level 3 will build on this by exploring 
 You now have the map. Level 3 will give you the tools to navigate the terrain.`,
       keyTakeaway: 'Self-awareness mastery integrates multiple techniques -- body scanning, emotional labeling, trigger journaling, cognitive restructuring, mindfulness, values clarification, and the Observer Self -- into a cohesive daily practice that progresses through five developmental stages from unconscious unawareness to integrated awareness.',
       actionItem: 'Commit to the Integrated Daily Practice for at least the next 30 days: Morning Anchor (7 min), Midday Reset (3 min), RAIN when triggered, Evening Integration (8 min), and Weekly Review (15 min). Track your adherence and notice which stage of the Self-Awareness Mastery Continuum you are currently at.',
-      quiz: {
-        question: 'According to the Self-Awareness Mastery Continuum, which stage is characterized by the ability to PREDICT your emotional responses before situations occur?',
-        options: [
-          'Stage 2: Retrospective Awareness',
-          'Stage 3: Real-Time Awareness',
-          'Stage 4: Anticipatory Awareness',
-          'Stage 5: Integrated Awareness'
-        ],
-        correct: 2,
-        explanation: 'Stage 4, Anticipatory Awareness, emerges after sustained trigger journaling and pattern recognition. At this stage, you can predict which situations will trigger you and prepare your response strategies in advance -- for example, knowing that a particular meeting format will activate your competence need and pre-planning a RAIN process.'
-      },
     },
   },
 ];
@@ -2056,17 +1891,6 @@ Repeated amygdala hijacks without recovery can lead to a **sensitized stress res
 > "Between stimulus and response there is a space. In that space is our freedom and our power to choose our response." -- **Viktor Frankl**`,
       keyTakeaway: 'The amygdala hijack occurs when your emotional brain overrides your rational brain, triggering fight/flight/freeze/fawn responses. The 6-second pause technique exploits the neurochemical window needed for your prefrontal cortex to reassert control, transforming reactions into chosen responses.',
       actionItem: 'Practice the 6-second pause three times today during low-stakes moments (waiting in line, receiving minor criticism, encountering an annoyance). Build the neural pathway before you need it in high-stakes situations. Note your default hijack pattern (fight/flight/freeze/fawn) in a journal.',
-      quiz: {
-        question: 'Why does the 6-second pause work as a self-regulation technique?',
-        options: [
-          'It gives you time to think of a witty comeback',
-          'It takes approximately 6 seconds for initial stress chemicals to dissipate enough for prefrontal cortex re-engagement',
-          'It allows you to suppress the emotion completely',
-          'It activates the amygdala\'s calming center'
-        ],
-        correct: 1,
-        explanation: 'The 6-second pause works because it takes roughly 6 seconds for the initial surge of cortisol and adrenaline to begin dissipating, allowing the prefrontal cortex to reassert rational control over your emotional response.'
-      },
     },
   },
   {
@@ -2161,17 +1985,6 @@ Reappraisal is powerful but not universal. It is **less effective** when:
 > "The greatest weapon against stress is our ability to choose one thought over another." -- **William James**`,
       keyTakeaway: 'Cognitive reappraisal changes your emotional experience by changing your interpretation of events. Using Gross\'s model and Ellis\'s ABC framework, you can identify the beliefs creating your suffering and generate more accurate, balanced interpretations that transform your emotional response at its source.',
       actionItem: 'Choose one emotionally charged situation from the past week. Write out the ABC analysis: (A) What happened factually? (B) What belief did you assign? (C) What emotion resulted? Then generate three alternative interpretations of the same event and notice how each changes the emotional response.',
-      quiz: {
-        question: 'In Albert Ellis\'s ABC model, what directly causes the emotional consequence (C)?',
-        options: [
-          'The activating event (A) -- what happens to you',
-          'The belief (B) -- your interpretation of the event',
-          'The combination of A and C working together',
-          'Your personality type and temperament'
-        ],
-        correct: 1,
-        explanation: 'Ellis\'s central insight is that it is not the activating event (A) itself that causes the emotional consequence (C), but rather your belief (B) -- your interpretation and meaning-making about the event. This is why the same event can produce different emotions in different people.'
-      },
     },
   },
   {
@@ -2292,17 +2105,6 @@ Complete this exercise now:
 5. Identify **one physiological early warning sign** that is unique to your anger pattern`,
       keyTakeaway: 'Anger is a secondary emotion that protects deeper feelings like hurt, fear, and powerlessness. By recognizing your anger early through physiological signals, using cool-down strategies during the 20-minute recovery window, and practicing assertive expression, you transform anger from a destructive force into constructive communication.',
       actionItem: 'Complete the Anger Audit exercise above. Then, choose one cool-down strategy (cold water, box breathing, or bilateral tapping) and practice it three times today so it becomes automatic when you need it.',
-      quiz: {
-        question: 'According to the Anger Iceberg model, anger is primarily:',
-        options: [
-          'A primary emotion that arises on its own without deeper causes',
-          'A secondary emotion that often masks deeper feelings like hurt, fear, or powerlessness',
-          'A purely physiological response with no psychological component',
-          'An emotion that should always be suppressed for social harmony'
-        ],
-        correct: 1,
-        explanation: 'The Anger Iceberg model reveals that visible anger is almost always a secondary emotion -- the tip of the iceberg. Below the surface lie deeper feelings like hurt, fear, shame, powerlessness, or grief that anger is protecting you from fully experiencing.'
-      },
     },
   },
   {
@@ -2390,17 +2192,6 @@ When caught in anxious catastrophizing, ask: "Will this matter in 10 minutes? 10
 > "Worry is a thin stream of fear trickling through the mind. If encouraged, it cuts a channel into which all other thoughts are drained." -- **Arthur Somers Roche**`,
       keyTakeaway: 'Anxiety is driven by intolerance of uncertainty and future-focused thinking. The Worry Tree helps you distinguish between real and hypothetical problems, the 5-4-3-2-1 grounding exercise returns you to present-moment sensory experience, and deliberately practicing uncertainty tolerance rewires your brain to handle the unknown with greater equanimity.',
       actionItem: 'Practice the 5-4-3-2-1 grounding exercise right now, wherever you are. Then identify one area of your life where you habitually seek certainty (checking, reassurance-seeking, over-planning) and deliberately practice sitting with the uncertainty for 24 hours without resolving it.',
-      quiz: {
-        question: 'What does the Worry Tree technique recommend for hypothetical worries (things that have not happened and may never happen)?',
-        options: [
-          'Create a detailed contingency plan for each possible outcome',
-          'Discuss the worry with as many people as possible for reassurance',
-          'Let it go and redirect attention, because you cannot solve a problem that does not exist yet',
-          'Analyze the worry in detail to determine the probability of it occurring'
-        ],
-        correct: 2,
-        explanation: 'The Worry Tree distinguishes between real problems (which need action plans) and hypothetical worries ("what if" scenarios). For hypothetical worries, the recommendation is to let them go and redirect attention, since you cannot productively solve a problem that does not yet exist.'
-      },
     },
   },
   {
@@ -2491,17 +2282,6 @@ Gottman emphasizes that self-soothing should not be reserved for crises. Buildin
 > "Flooding makes it virtually impossible to listen, think creatively, empathize, or problem-solve. Taking a break is not weakness -- it is wisdom." -- **John Gottman**`,
       keyTakeaway: 'Physiological flooding occurs when emotional overwhelm pushes your heart rate above 100 BPM, shutting down rational thought. Gottman\'s research shows that continuing to engage while flooded guarantees escalation. The 20-minute self-soothing break -- with active parasympathetic activation, not mental rehearsal -- is essential for emotional recovery and productive re-engagement.',
       actionItem: 'Establish a flooding protocol with someone close to you: agree on a signal for calling a time-out, commit to the 20-minute minimum, and choose your go-to self-soothing technique. Practice recognizing your personal flooding signals by monitoring your heart rate during your next emotionally charged conversation.',
-      quiz: {
-        question: 'According to Gottman\'s research, what is the MOST important thing to avoid during a self-soothing break after emotional flooding?',
-        options: [
-          'Eating food, because digestion diverts energy from emotional processing',
-          'Talking to other people about the conflict',
-          'Mentally rehearsing the argument and building your case',
-          'Physical movement, because it increases heart rate further'
-        ],
-        correct: 2,
-        explanation: 'Gottman found that the most common mistake during a self-soothing break is continuing to rehearse the conflict mentally -- replaying what was said, building counterarguments, and nursing grievances. This mental rehearsal maintains the physiological flooding state, defeating the purpose of the break.'
-      },
     },
   },
   {
@@ -2607,17 +2387,6 @@ Underlying all distress tolerance is the DBT concept of **radical acceptance**: 
 > "Pain is inevitable. Suffering is pain plus non-acceptance." -- **Marsha Linehan**`,
       keyTakeaway: 'Distress tolerance is not about feeling better but about surviving emotional intensity without making things worse. The TIPP skills (Temperature, Intense exercise, Paced breathing, Progressive relaxation) provide rapid physiological reset, while ACCEPTS offers purposeful distraction. Staying within your Window of Tolerance is the ultimate goal of emotional crisis management.',
       actionItem: 'Complete the Distress Tolerance Plan above. Then practice the Temperature technique today: fill a bowl with cold water and submerge your face for 30 seconds while holding your breath. Notice the immediate calming effect of the dive reflex. This is your emergency tool -- practice it when calm so it is automatic when needed.',
-      quiz: {
-        question: 'In the TIPP distress tolerance skills, what does the "T" stand for and why is it effective?',
-        options: [
-          'Thinking -- because rational thought overrides emotions',
-          'Temperature -- because cold exposure activates the mammalian dive reflex, rapidly lowering heart rate',
-          'Time -- because waiting 10 minutes allows emotions to pass naturally',
-          'Talking -- because expressing emotions verbally reduces their intensity'
-        ],
-        correct: 1,
-        explanation: 'The "T" in TIPP stands for Temperature. Applying cold water to the face (or holding ice) activates the mammalian dive reflex, which immediately slows heart rate by up to 25% and redirects blood flow to vital organs. This is the single fastest voluntary method for downregulating intense emotional states.'
-      },
     },
   },
   {
@@ -2733,17 +2502,6 @@ Write down and sign (mentally or physically) this commitment:
 > "Self-regulation is not self-control by force. It is self-mastery through understanding." -- Adapted from Daniel Goleman`,
       keyTakeaway: 'Effective self-regulation requires a multi-tiered toolkit: emergency tools for acute moments (6-second pause, TIPP), stabilization tools for active regulation (grounding, reappraisal, assertive expression), and recovery tools for processing and resilience (worry tree, expressive writing, self-soothing). Regulatory flexibility -- choosing the right tool for each situation -- is the hallmark of emotional mastery.',
       actionItem: 'Complete the Personal Kit reflection exercise above. Write your answers on a card or note in your phone that you can access instantly during an emotional challenge. Share your Tier 1 emergency tool with someone you trust and ask them to remind you to use it when they notice you becoming reactive.',
-      quiz: {
-        question: 'According to researcher George Bonanno, what is "regulatory flexibility"?',
-        options: [
-          'The ability to suppress any emotion on command',
-          'Having one powerful technique that works in all situations',
-          'The ability to recognize when regulation is needed, select the most appropriate strategy, implement it, monitor effectiveness, and switch if needed',
-          'Being able to control other people\'s emotional reactions'
-        ],
-        correct: 2,
-        explanation: 'Regulatory flexibility, as defined by George Bonanno, is the meta-skill of recognizing when regulation is needed, selecting the most context-appropriate strategy from your repertoire, implementing it effectively, monitoring whether it is working, and switching to a different strategy if it is not. This flexibility predicts better outcomes than any single technique alone.'
-      },
     },
   },
 ];
@@ -2847,17 +2605,6 @@ For any goal or activity where you struggle with motivation, diagnose which need
 > "The secret to high performance isn't rewards and punishments, but that unseen intrinsic drive -- the drive to do things for their own sake. The drive to do things because they matter." -- **Daniel Pink**, *Drive*`,
       keyTakeaway: 'Self-Determination Theory reveals that lasting motivation comes not from external rewards but from satisfying three basic psychological needs: autonomy (self-direction), competence (mastery and growth), and relatedness (connection and belonging). External rewards can actually undermine intrinsic motivation for complex, creative tasks.',
       actionItem: 'Choose one area of your life where motivation is low. Diagnose which of the three needs (autonomy, competence, relatedness) is most unmet. Design one specific change to better satisfy that need this week. For example: if competence is low, set a smaller milestone that lets you experience progress.',
-      quiz: {
-        question: 'What is the "overjustification effect" discovered by Edward Deci?',
-        options: [
-          'People become more motivated when they receive increasingly large rewards',
-          'Adding external rewards to an intrinsically enjoyable activity can decrease intrinsic motivation',
-          'People who are overly justified in their beliefs become more resistant to change',
-          'External motivation always enhances performance on creative tasks'
-        ],
-        correct: 1,
-        explanation: 'The overjustification effect occurs when adding external rewards (like payment) to an activity someone already finds intrinsically interesting actually decreases their intrinsic motivation. The external reward shifts the person\'s perceived reason for doing the activity from internal enjoyment to external compensation.'
-      },
     },
   },
   {
@@ -2965,17 +2712,6 @@ To enter flow more reliably:
 > "The best moments in our lives are not the passive, receptive, relaxing times. The best moments usually occur when a person's body or mind is stretched to its limits in a voluntary effort to accomplish something difficult and worthwhile." -- **Mihaly Csikszentmihalyi**`,
       keyTakeaway: 'Flow is the state of optimal experience where challenge slightly exceeds skill, producing complete absorption, peak performance, and intrinsic reward. By engineering flow triggers -- clear goals, immediate feedback, challenge-skill balance, and distraction elimination -- you can reliably access this state and dramatically increase both productivity and life satisfaction.',
       actionItem: 'Identify one activity where you have experienced flow before. Using the flow protocol, create the conditions for a flow session today: eliminate distractions for 90 minutes, set a clear micro-goal, and match the challenge to your skill level. After the session, note what worked and what pulled you out of flow.',
-      quiz: {
-        question: 'According to Csikszentmihalyi\'s research, flow occurs when:',
-        options: [
-          'The task is easy and requires minimal effort',
-          'The challenge is significantly beyond your current skill level',
-          'The challenge slightly exceeds your current skill level (approximately 4%)',
-          'You are in a completely relaxed state with no pressure'
-        ],
-        correct: 2,
-        explanation: 'Flow occurs in the "flow channel" where challenge slightly exceeds skill -- approximately 4% beyond your current ability. This creates productive tension that pulls you into complete absorption. Too much challenge creates anxiety; too little creates boredom.'
-      },
     },
   },
   {
@@ -3084,17 +2820,6 @@ Important nuance from researchers:
 > "Enthusiasm is common. Endurance is rare." -- **Angela Duckworth**`,
       keyTakeaway: 'Grit -- the combination of consistent passion and sustained perseverance -- predicts achievement more accurately than talent alone because effort counts twice in Duckworth\'s equation. Grit develops through four stages: interest, deliberate practice, purpose, and hope. It is cultivatable but must be applied wisely, distinguishing between productive persistence and stubborn attachment to the wrong goal.',
       actionItem: 'Take the Grit Scale at angeladuckworth.com/grit-scale and record your score. Then identify your primary growth area: is it passion (consistency of interest) or perseverance (sustained effort)? Choose one specific practice from the strategies above to strengthen your weaker dimension this month.',
-      quiz: {
-        question: 'According to Duckworth\'s equations, why does effort count twice in achievement?',
-        options: [
-          'Because effort is always more important than talent in every domain',
-          'Because effort first builds skill (Talent x Effort = Skill), then effort applies that skill to produce achievement (Skill x Effort = Achievement)',
-          'Because you need to try twice as hard as everyone else to succeed',
-          'Because Duckworth\'s research showed that people who practice twice as much always win'
-        ],
-        correct: 1,
-        explanation: 'In Duckworth\'s model, effort appears in both equations: Talent x Effort = Skill (effort builds your abilities), and Skill x Effort = Achievement (effort applies those abilities to produce results). This means effort is the double multiplier -- without sustained effort, talent remains unrealized skill, and skill remains unproductive potential.'
-      },
     },
   },
   {
@@ -3188,17 +2913,6 @@ To tip the balance toward delay:
 > "The ability to discipline yourself to delay gratification in the short term in order to enjoy greater rewards in the long term is the indispensable prerequisite for success." -- **Brian Tracy**`,
       keyTakeaway: 'Modern research shows delayed gratification depends not just on willpower but on environmental trust, executive function, and how connected you feel to your future self. Effective strategies include cognitive cooling (abstracting temptation), strategic attention deployment, if-then planning, and strengthening your future-self connection through vivid visualization.',
       actionItem: 'Try the future-self letter exercise: Write a letter FROM your 70-year-old self to your current self about the choices you are making today. What would they thank you for? What would they wish you had done differently? Then identify one area where you can apply the cognitive cooling strategy this week.',
-      quiz: {
-        question: 'What did the 2018 replication study by Tyler Watts reveal about the marshmallow test?',
-        options: [
-          'The original findings were completely wrong and delayed gratification does not matter',
-          'The predictive power was dramatically reduced when controlling for socioeconomic status and environment, suggesting context matters more than pure willpower',
-          'Children who waited actually had worse life outcomes than those who did not',
-          'The marshmallow test only works with American children and not other cultures'
-        ],
-        correct: 1,
-        explanation: 'Watts\'s 2018 replication with 900+ children showed that the marshmallow test\'s predictive power was dramatically reduced when controlling for socioeconomic status, home environment, and cognitive ability. This suggests that delayed gratification ability reflects environmental trust and resources, not just individual willpower.'
-      },
     },
   },
   {
@@ -3321,17 +3035,6 @@ The Motivation Equation reveals that procrastination is not a character flaw -- 
 > Updated: "Procrastination is a thief with a known equation. Solve it." -- **Piers Steel**`,
       keyTakeaway: 'Piers Steel\'s Motivation Equation (Motivation = Expectancy x Value / Impulsiveness x Delay) reveals that procrastination is not a character flaw but a mathematical relationship between four variables. By diagnosing which variable is causing your stuck point and applying targeted strategies, you can systematically overcome procrastination without relying on willpower alone.',
       actionItem: 'Complete the Procrastination Diagnosis exercise above for a task you are currently avoiding. Calculate your motivation score, identify your weakest variable, and implement the corresponding strategy today. Set a timer for 10 minutes and begin the task using the specific fix for your procrastination type.',
-      quiz: {
-        question: 'In the Temporal Motivation Theory equation (Motivation = Expectancy x Value / Impulsiveness x Delay), what explains why students suddenly become productive the night before a deadline?',
-        options: [
-          'Their Expectancy increases because they feel more confident under pressure',
-          'Their Value increases because the grade becomes more important',
-          'The Delay variable shrinks dramatically, reducing the denominator and increasing motivation',
-          'Their Impulsiveness decreases because they turn off all distractions'
-        ],
-        correct: 2,
-        explanation: 'When a deadline approaches, the Delay variable (distance to the reward/consequence) shrinks dramatically. Since Delay is in the denominator, a smaller number increases the overall motivation. This is why people can suddenly write papers, prepare presentations, or complete projects they have been avoiding -- the math of motivation has shifted in their favor.'
-      },
     },
   },
   {
@@ -3445,17 +3148,6 @@ To manage your motivational energy:
 > In the context of motivation: The emotion that blocks your action may be the very fuel that powers your breakthrough -- if you learn to transmute it.`,
       keyTakeaway: 'Emotions are the true engine of motivation. High-energy negative emotions like anger, frustration, fear, and envy carry enormous energy that can be alchemized into productive fuel through conscious redirection. Low-energy negative emotions (shame, helplessness, overwhelm) actively block motivation and must be addressed before motivational strategies can work.',
       actionItem: 'Conduct an Emotional Fuel Audit on a current goal: What dominant emotion do you feel about it? Classify it using the quadrant (high/low energy, positive/negative). If it is a high-energy negative emotion, practice emotional alchemy by asking "What is this emotion trying to tell me, and how can I channel this energy constructively?"',
-      quiz: {
-        question: 'According to Alison Wood Brooks\'s research at Harvard, what is the most effective way to handle pre-performance anxiety?',
-        options: [
-          'Practice deep relaxation techniques to calm down completely',
-          'Suppress the anxiety and pretend it is not there',
-          'Reinterpret the anxiety as excitement, since the physiological states are nearly identical',
-          'Avoid high-stakes situations that trigger anxiety'
-        ],
-        correct: 2,
-        explanation: 'Brooks found that reinterpreting anxiety as excitement ("I am excited" rather than "I am anxious") significantly improved performance across multiple domains. This works because anxiety and excitement share nearly identical physiological signatures -- racing heart, heightened arousal, increased energy. Only the cognitive label differs, and changing it redirects the energy productively.'
-      },
     },
   },
   {
@@ -3565,17 +3257,6 @@ Resilience is not just for major crises. It is built daily through small practic
 > "It's not that resilient people don't feel distress. It's that they don't stay stuck in it. They feel it, process it, learn from it, and move forward." -- **Martin Seligman**`,
       keyTakeaway: 'Resilience is built through learned optimism: challenging pessimistic beliefs about permanence, pervasiveness, and personalization using the ABCDE model. Beyond mere recovery, post-traumatic growth research shows that adversity can catalyze growth in life appreciation, relationships, personal strength, new possibilities, and existential depth -- when processed with support, reflection, and meaning-making.',
       actionItem: 'Complete the ABCDE exercise above with a real recent setback. Then begin the Three Good Things practice tonight: before bed, write down three things that went well today and why they went well. Commit to this practice for seven consecutive days and notice its cumulative effect on your outlook.',
-      quiz: {
-        question: 'What are the "Three P\'s" that distinguish a pessimistic explanatory style from an optimistic one, according to Seligman?',
-        options: [
-          'Patience, Persistence, and Passion',
-          'Permanence (this will last forever), Pervasiveness (this ruins everything), and Personalization (this is entirely my fault)',
-          'Performance, Perfectionism, and Procrastination',
-          'Power, Pleasure, and Purpose'
-        ],
-        correct: 1,
-        explanation: 'Seligman\'s three dimensions are: Permanence (pessimists believe setbacks are permanent vs. optimists see them as temporary), Pervasiveness (pessimists believe setbacks affect all areas of life vs. optimists contain them to the specific situation), and Personalization (pessimists blame themselves entirely vs. optimists consider multiple contributing factors).'
-      },
     },
   },
   {
@@ -3708,17 +3389,6 @@ Each cycle strengthens the others. Over time, motivation becomes less about gene
 > Your Motivation Blueprint is not a one-time exercise. It is a living system. Review it, refine it, and let it evolve as you grow.`,
       keyTakeaway: 'Your Motivation Blueprint integrates five layers -- your motivation profile, basic needs assessment, flow architecture, resilience infrastructure, and drive system -- into a self-reinforcing flywheel. Sustainable motivation is not about waiting for inspiration but about designing systems that naturally generate drive through purpose, grit, practice, competence, and flow.',
       actionItem: 'Complete all five layers of the Motivation Blueprint above in a dedicated journal or document. Set a calendar reminder for a weekly 15-minute Motivation Review and a monthly 30-minute Resilience Check. Share your Purpose Statement with one person you trust. Begin the Morning Activation Ritual tomorrow.',
-      quiz: {
-        question: 'What is the Motivation Flywheel described in the Motivation Blueprint, and why is it self-reinforcing?',
-        options: [
-          'A cycle of reward and punishment that keeps you on track through external pressure',
-          'A sequence where Purpose fuels Grit, Grit enables Practice, Practice creates Competence, Competence generates Flow, and Flow deepens Purpose -- each element strengthening the others',
-          'A daily routine of meditation, exercise, and goal-setting that must be followed in exact order',
-          'A technique for using peer pressure to maintain motivation through group accountability'
-        ],
-        correct: 1,
-        explanation: 'The Motivation Flywheel is a self-reinforcing cycle: Purpose gives direction to Grit, Grit sustains the Practice needed for improvement, Practice builds Competence and mastery, Competence enables Flow experiences, and Flow deepens your sense of Purpose. Each cycle strengthens the subsequent elements, creating compound momentum over time.'
-      },
     },
   },
 ];
@@ -3794,17 +3464,6 @@ People vary in their natural empathy profile. Some are strong in cognitive empat
 Research by Simon Baron-Cohen at Cambridge University has shown that empathy exists on a spectrum, and position on that spectrum is influenced by both genetics and experience. Crucially, **empathy can be trained** -- a finding confirmed by Tania Singer's extensive research using compassion meditation protocols.`,
       keyTakeaway: 'Empathy comprises three distinct types: cognitive (understanding perspectives), emotional (sharing feelings), and compassionate (motivation to help). The most effective empathizers deploy all three flexibly depending on the situation.',
       actionItem: 'Assess your empathy profile: rate yourself 1-10 on each type (cognitive, emotional, compassionate). Identify which is your strongest and which needs the most development. Throughout this level, pay attention to which type you default to in daily interactions.',
-      quiz: {
-        question: 'Which type of empathy, according to Tania Singer\'s research, combines emotional resonance with a motivation to take helpful action?',
-        options: [
-          'Cognitive empathy',
-          'Emotional empathy',
-          'Compassionate empathy',
-          'Mirror empathy'
-        ],
-        correct: 2,
-        explanation: 'Compassionate empathy (also called empathic concern) uniquely combines understanding and feeling with an action orientation -- the motivation to actually help. Singer\'s research showed this type activates reward circuits in the brain, making it sustainable unlike pure emotional empathy.'
-      },
     },
   },
   {
@@ -3891,17 +3550,6 @@ Cognitive empathy alone, without emotional or compassionate empathy, can become 
 The goal is not to become a mind-reader but to become a better **mind-asker** -- someone who habitually seeks to understand before seeking to be understood.`,
       keyTakeaway: 'Cognitive empathy relies on Theory of Mind -- the ability to model others\' mental states. It requires suspending your own frame, building the other\'s mental model (knowledge, values, context, history), and generating their likely reasoning. It can be systematically trained.',
       actionItem: 'Today, in one conversation where you disagree with someone, deliberately pause and generate three possible reasons for their viewpoint that assume positive intent. Write down what you discover about their perspective that you hadn\'t considered.',
-      quiz: {
-        question: 'In Simon Baron-Cohen\'s Empathizing-Systemizing theory, what does cognitive empathy specifically involve?',
-        options: [
-          'Feeling the same emotions as another person',
-          'Attributing mental states to others and understanding their thoughts and beliefs',
-          'Automatically mirroring another person\'s body language',
-          'Experiencing physical pain when seeing others in distress'
-        ],
-        correct: 1,
-        explanation: 'Cognitive empathy, rooted in Theory of Mind, is specifically about understanding others\' mental states -- their thoughts, beliefs, intentions, and reasoning. It is distinct from emotional empathy (sharing feelings) and involves the prefrontal cortex and temporoparietal junction rather than mirror neuron systems.'
-      },
     },
   },
   {
@@ -4009,17 +3657,6 @@ After periods of intense empathic engagement:
 The goal is not to eliminate emotional empathy but to develop a **regulated empathy** -- the ability to feel with others while maintaining your own emotional center. Think of it as the difference between being pulled into someone's river of emotion versus standing on the bank, reaching out your hand.`,
       keyTakeaway: 'Emotional empathy is the visceral experience of sharing others\' feelings, driven by mirror neurons, the insula, and ACC. While essential for deep connection, it requires active regulation through boundary visualization, self-other distinction, and recovery practices to prevent empathy fatigue.',
       actionItem: 'This week, practice the "self-other distinction" technique. In three emotionally charged interactions, pause to ask: "Is this my feeling or theirs?" Notice how simply making this distinction changes your experience. Journal your observations.',
-      quiz: {
-        question: 'What did Tania Singer\'s brain imaging research reveal about the anterior cingulate cortex (ACC)?',
-        options: [
-          'It is only active during personal physical pain',
-          'It activates both during personal pain and when watching a loved one in pain',
-          'It controls mirror neuron firing in emotional situations',
-          'It is responsible for suppressing emotional empathy'
-        ],
-        correct: 1,
-        explanation: 'Singer\'s landmark research showed that the ACC, normally involved in processing your own pain, also activates when you observe a loved one receiving a painful stimulus. This neural overlap between self-pain and empathic-pain circuits is why emotional empathy feels so real and can be so draining.'
-      },
     },
   },
   {
@@ -4130,17 +3767,6 @@ Research consistently shows that compassion training:
 Compassionate empathy is not weakness -- it is a **trainable strength** that makes you more effective, more resilient, and more capable of sustained engagement with others' suffering.`,
       keyTakeaway: 'Compassionate empathy differs neurologically from empathic distress: it activates reward centers rather than pain circuits, making it sustainable. Tania Singer\'s ReSource Project and Richard Davidson\'s research show that even brief compassion training (2 weeks) produces measurable brain changes and increased prosocial behavior.',
       actionItem: 'Begin a 7-day compassion meditation practice using the protocol described. Start with just 5 minutes daily, following the six-step sequence. At the end of the week, notice any shifts in how you respond to others\' difficulties.',
-      quiz: {
-        question: 'According to Tania Singer\'s research, what is the key neurological difference between empathic distress and compassion?',
-        options: [
-          'Empathic distress uses more brain energy than compassion',
-          'Compassion activates reward centers and positive affect, while empathic distress activates pain circuits and negative affect',
-          'Empathic distress requires more cognitive effort than compassion',
-          'Compassion only develops after years of meditation practice'
-        ],
-        correct: 1,
-        explanation: 'Singer\'s neuroimaging studies showed that empathic distress activates the anterior insula and cingulate cortex (pain/distress circuits), creating negative affect and withdrawal. Compassion activates the medial orbitofrontal cortex and ventral striatum (reward/affiliation circuits), creating positive affect and approach motivation. This is why compassion is sustainable while pure empathic distress leads to burnout.'
-      },
     },
   },
   {
@@ -4245,17 +3871,6 @@ For the next 48 hours, practice this in every significant conversation:
 Track how people respond differently when they feel truly heard.`,
       keyTakeaway: 'Active listening mastery requires Carl Rogers\' triad (unconditional regard, empathic understanding, authenticity), physical presence via the SOLER model, and advanced reflective techniques -- paraphrasing, reflecting feelings, reflecting meaning, summarizing, and strategic silence.',
       actionItem: 'In your next three conversations, practice the "2-second pause" rule: wait 2 full seconds after the other person finishes before responding. In at least one conversation, use a feeling reflection ("It sounds like you\'re feeling..."). Notice how the conversation shifts.',
-      quiz: {
-        question: 'In the SOLER model for active listening body language, what does the "L" stand for?',
-        options: [
-          'Look directly at the speaker without blinking',
-          'Listen without interrupting for the first 5 minutes',
-          'Lean slightly forward to show interest',
-          'Lower your voice to match the speaker\'s tone'
-        ],
-        correct: 2,
-        explanation: 'In Gerard Egan\'s SOLER model, "L" stands for Lean slightly forward, which nonverbally communicates interest and engagement. The full model is: Sit Squarely, Open posture, Lean forward, Eye contact, and Relaxed presence.'
-      },
     },
   },
   {
@@ -4465,17 +4080,6 @@ Rate each blocker from 0-10 for its current impact on your empathic capacity:
 Your highest-rated blockers are your priority targets for empathy restoration.`,
       keyTakeaway: 'Seven major factors systematically destroy empathy: chronic stress, dehumanization, in-group bias, power, digital disconnection, burnout, and moral certainty. Awareness of these blockers is the first defense, and each has specific counter-practices that can restore empathic capacity.',
       actionItem: 'Complete the Empathy Audit at the end of this lesson, honestly rating each blocker from 0-10. For your top-scoring blocker, choose one specific counter-practice from the lesson and commit to implementing it this week.',
-      quiz: {
-        question: 'What did Lasana Harris\'s fMRI research at UCL reveal about dehumanization?',
-        options: [
-          'Dehumanized individuals showed reduced brain activity themselves',
-          'The medial prefrontal cortex (social cognition region) did not activate when viewing severely dehumanized groups',
-          'Dehumanization only occurs in people with low baseline empathy',
-          'Mirror neurons become hyperactive when viewing dehumanized individuals'
-        ],
-        correct: 1,
-        explanation: 'Harris\'s research showed that when participants viewed images of severely dehumanized groups, their medial prefrontal cortex -- the brain region essential for social cognition and empathy -- simply did not activate. The brain was not processing these individuals as fully human, demonstrating how dehumanization eliminates the neurological basis for empathy.'
-      },
     },
   },
   {
@@ -4613,17 +4217,6 @@ Take a moment now to write your commitment:
 Remember: sustainable beats ambitious. A small practice done daily for 30 days will transform your empathic capacity more than an intense practice abandoned after a week.`,
       keyTakeaway: 'Building sustainable empathy requires structured daily practices: morning intention-setting, micro-practices throughout the day (10-second empathy checks, stranger stories, curiosity questions), evening reflection, and weekly reviews. Empathy maps and circle-of-concern exercises provide frameworks for systematic empathic understanding.',
       actionItem: 'Complete the "Personal Empathy Commitment" at the end of this lesson. Write down your specific morning practice, daily micro-practice, evening reflection, and weekly review day. Place it somewhere visible and begin tomorrow. After 7 days, assess what\'s working.',
-      quiz: {
-        question: 'In an empathy map, what do the "Pains" and "Gains" sections represent?',
-        options: [
-          'The person\'s past traumas and future therapy goals',
-          'Their frustrations, fears, and obstacles (pains) and what success looks like to them (gains)',
-          'Their physical health complaints and financial aspirations',
-          'The pain they cause others and the benefits they receive from relationships'
-        ],
-        correct: 1,
-        explanation: 'In an empathy map, "Pains" captures the person\'s frustrations, obstacles, fears, and risks they face, while "Gains" captures what they want to achieve and what success looks like to them. Together with the four quadrants (Think/Feel, See, Hear, Say/Do), these sections create a comprehensive picture of another person\'s inner world and external reality.'
-      },
     },
   },
 ];
@@ -4722,17 +4315,6 @@ Over the next seven lessons, you will develop competency in four essential socia
 Each builds on the empathy skills from Level 5, transforming internal understanding into external social effectiveness.`,
       keyTakeaway: 'Social intelligence combines social awareness (reading people and situations) with social facility (acting effectively on that awareness). Goleman\'s framework and Albrecht\'s SPACE model (Situational awareness, Presence, Authenticity, Clarity, Empathy) provide complementary maps for developing the full spectrum of social competencies.',
       actionItem: 'Rate yourself 1-10 on each dimension of Albrecht\'s SPACE model: Situational Awareness, Presence, Authenticity, Clarity, and Empathy. Identify your weakest dimension -- this is where focused practice will yield the biggest improvement in your social effectiveness.',
-      quiz: {
-        question: 'In Karl Albrecht\'s SPACE model of social intelligence, what does the "A" stand for?',
-        options: [
-          'Adaptability -- adjusting your behavior to different contexts',
-          'Assertiveness -- expressing your needs clearly',
-          'Authenticity -- being genuine and transparent in interactions',
-          'Awareness -- noticing nonverbal cues in others'
-        ],
-        correct: 2,
-        explanation: 'In Albrecht\'s SPACE model, "A" stands for Authenticity -- being genuine, honest, and transparent in your interactions. Albrecht emphasized that people have finely tuned "authenticity detectors" and that authentic behavior builds trust while inauthenticity destroys it, regardless of how socially skilled someone appears on the surface.'
-      },
     },
   },
   {
@@ -4852,17 +4434,6 @@ Research by Arthur Aron at Stony Brook University showed that structured mutual 
 Four minutes of intentional connection often creates more rapport than an hour of small talk.`,
       keyTakeaway: 'Rapport building operates through verbal (7%), vocal (38%), and nonverbal (55%) channels via mirroring, matching, and pacing-leading techniques. The most powerful rapport comes from genuine curiosity and finding common ground at the level of shared values and struggles, not surface similarities.',
       actionItem: 'In your next conversation with someone you don\'t know well, practice the 4-Minute Connection Protocol. Focus on genuine curiosity, find one authentic point of common ground, and ask one slightly deeper question beyond small talk. Notice how the quality of connection differs from your usual interactions.',
-      quiz: {
-        question: 'According to Uri Hasson\'s neuroscience research at Princeton, what happens in the brains of two people during high-rapport conversation?',
-        options: [
-          'Both brains show reduced activity to conserve energy',
-          'The listener\'s brain activity mirrors and even anticipates the speaker\'s brain patterns',
-          'Only the speaker\'s brain shows increased activity',
-          'The emotional centers deactivate so logical processing can dominate'
-        ],
-        correct: 1,
-        explanation: 'Hasson\'s fMRI research discovered "neural coupling" -- during high-rapport conversations, the listener\'s brain activity literally mirrors the speaker\'s brain activity. In the strongest cases, the listener\'s brain anticipates the speaker\'s patterns (predictive coupling). Greater neural coupling correlates with better comprehension and recall.'
-      },
     },
   },
   {
@@ -5001,17 +4572,6 @@ If assertiveness feels foreign, build it gradually:
 > "Assertiveness is not about winning. It's about being heard while allowing others to be heard too." -- Randy Paterson, "The Assertiveness Workbook"`,
       keyTakeaway: 'Assertive communication sits between passivity and aggression on the spectrum. The DESC framework (Describe, Express, Specify, Consequences) provides a reliable structure, supported by "I" statements, the broken record technique for persistence, and fogging for handling criticism -- all maintaining respect for both yourself and others.',
       actionItem: 'Identify one situation this week where you typically default to passivity (saying yes when you mean no, not expressing your preference, avoiding a needed conversation). Write out a DESC script for how you would handle it assertively. Then practice it -- start at whatever level of the assertiveness ladder feels challenging but achievable.',
-      quiz: {
-        question: 'What are the four steps of the DESC framework for assertive communication?',
-        options: [
-          'Demand, Explain, Suggest, Confront',
-          'Describe, Express, Specify, Consequences',
-          'Discuss, Empathize, Summarize, Conclude',
-          'Define, Evaluate, State, Compromise'
-        ],
-        correct: 1,
-        explanation: 'The DESC framework (Bower & Bower) stands for Describe the situation objectively, Express your feelings using "I" statements, Specify your clear request, and state the positive Consequences of meeting the request. This structure ensures assertive communication is clear, respectful, and solution-oriented.'
-      },
     },
   },
   {
@@ -5140,17 +4700,6 @@ When conflict has damaged a relationship, repair is essential. The repair conver
 5. **Ask** what they need from you to move forward`,
       keyTakeaway: 'The Thomas-Kilmann model identifies five conflict styles (competing, accommodating, avoiding, compromising, collaborating) -- mastery means choosing the right style for each situation. Interest-based negotiation (focus on interests, not positions) combined with de-escalation techniques transforms conflicts into opportunities for deeper understanding.',
       actionItem: 'Identify a current or recent conflict. Complete the five-step practice exercise: identify your default style, separate positions from interests for both parties, brainstorm three creative options, and identify objective criteria. If the conflict is ongoing, plan a conversation using the interest-based approach.',
-      quiz: {
-        question: 'In the Thomas-Kilmann conflict model, which style is HIGH in both assertiveness and cooperativeness?',
-        options: [
-          'Competing',
-          'Compromising',
-          'Accommodating',
-          'Collaborating'
-        ],
-        correct: 3,
-        explanation: 'Collaborating is high in both assertiveness (concern for your own needs) and cooperativeness (concern for the other\'s needs). It aims to find solutions that fully satisfy both parties, though it requires more time and trust than other styles. Competing is high assertive/low cooperative; accommodating is low assertive/high cooperative; compromising is medium on both.'
-      },
     },
   },
   {
@@ -5261,17 +4810,6 @@ Not all emotional contagion is desirable. Strategies for protection:
 This is not just motivational wisdom -- it is a statement about emotional contagion. Choose your emotional environment deliberately.`,
       keyTakeaway: 'Emotions spread between people through automatic mimicry and neural synchronization (emotional contagion), with effects rippling up to three degrees of separation in social networks. You can choose to be an emotional thermostat (setting the temperature) rather than a thermometer (reflecting it) through pre-regulation, holding your center, and leading through contagion.',
       actionItem: 'For the next three days, practice being an emotional thermostat. Before each significant interaction, take 60 seconds to set your intended emotional state. During the interaction, notice any pulls to match others\' negative emotions and consciously choose your own state. At the end of each day, note which interactions you successfully "thermostated" and which ones caught you off-guard.',
-      quiz: {
-        question: 'According to Christakis and Fowler\'s research on emotional contagion in social networks, how far can happiness spread?',
-        options: [
-          'Only to people in direct contact (1 degree)',
-          'Up to 2 degrees of separation (friend of a friend)',
-          'Up to 3 degrees of separation (friend of a friend of a friend)',
-          'Unlimited degrees of separation through social media'
-        ],
-        correct: 2,
-        explanation: 'Christakis and Fowler\'s landmark research tracking 4,739 people over 20 years showed that happiness spreads up to three degrees of separation: a direct friend\'s happiness increases your happiness probability by 25%, a friend-of-friend by 10%, and a friend-of-friend-of-friend by 6%. Beyond three degrees, the effect dissipates.'
-      },
     },
   },
   {
@@ -5391,17 +4929,6 @@ Find two willing partners and practice this 15-minute exercise:
 Debrief: What felt different about giving vs. receiving? How did SBI compare to feedforward?`,
       keyTakeaway: 'Effective feedback uses the SBI model (Situation-Behavior-Impact) to keep it specific, observable, and non-judgmental. Marshall Goldsmith\'s feedforward approach complements feedback by focusing on future improvement. Receiving feedback well requires a growth mindset and the RAIN framework: Recognize, Acknowledge, Inquire, and Navigate.',
       actionItem: 'This week, give one piece of feedback using the SBI model. Choose a low-stakes, genuine observation. Write out your SBI script before the conversation. Separately, ask one person for feedforward: "I want to improve at [specific skill]. What two suggestions do you have?" Practice receiving their input with "thank you" and no defending.',
-      quiz: {
-        question: 'In the SBI feedback model, why is it critical to describe "Behavior" as observable actions rather than character interpretations?',
-        options: [
-          'Because character interpretations are always wrong',
-          'Because observable behaviors are specific, non-judgmental, and actionable -- the person can change a behavior but not who they "are"',
-          'Because it makes the feedback shorter and more efficient',
-          'Because legal regulations require behavioral documentation'
-        ],
-        correct: 1,
-        explanation: 'Describing observable behaviors (what a camera would record) rather than character judgments keeps feedback specific, non-threatening, and actionable. Telling someone "you were dismissive" is an interpretation that triggers defensiveness. Telling them "you checked your phone three times while they were speaking" is a specific behavior they can recognize and change.'
-      },
     },
   },
   {
@@ -5536,17 +5063,6 @@ Choose a difficult conversation you need to have. Before initiating it, complete
 **My "Third Story" opening line:** _____`,
       keyTakeaway: 'Every difficult conversation contains three simultaneous conversations: "What Happened?" (facts vs. stories), Feelings (unexpressed emotions), and Identity (what this means about who I am). The Harvard framework transforms confrontations into learning conversations by opening with a neutral "third story," exploring their perspective first, and problem-solving together.',
       actionItem: 'Identify a difficult conversation you\'ve been avoiding. Complete the preparation sheet: write out your story, their likely story, your contribution, both parties\' probable feelings, and identity concerns. Draft your "third story" opening line. When you feel prepared, initiate the conversation within the next week.',
-      quiz: {
-        question: 'According to Stone, Patton, and Heen\'s Harvard framework, what are the three simultaneous conversations within every difficult conversation?',
-        options: [
-          'The logic conversation, the emotion conversation, and the solution conversation',
-          'The "What Happened?" conversation, the Feelings conversation, and the Identity conversation',
-          'The past conversation, the present conversation, and the future conversation',
-          'The content conversation, the process conversation, and the relationship conversation'
-        ],
-        correct: 1,
-        explanation: 'The Harvard framework identifies three layers: (1) The "What Happened?" conversation about facts and interpretations, (2) The Feelings conversation about unexpressed emotions, and (3) The Identity conversation about what the situation threatens in our self-image (Am I competent? Am I a good person? Am I worthy of love?). Addressing all three is essential for resolution.'
-      },
     },
   },
   {
@@ -5697,17 +5213,6 @@ The tools you've learned in this level are not rules to follow mechanically -- t
 Your social skills journey does not end here. It deepens with every interaction you approach with intention.`,
       keyTakeaway: 'Integrating social skills requires moving from knowledge to practice through a deliberate 30-day plan, using decision heuristics for real-time situations, tracking observable growth indicators, and progressing through three phases: conscious incompetence, conscious competence, and ultimately unconscious competence (3-6 months of consistent practice).',
       actionItem: 'Complete the Social Skills Inventory rating yourself honestly on all eight skills with evidence. Then write your 30-Day Social Intelligence Commitment: identify your weakest skill, the specific framework you\'ll practice, your accountability system, and your review date. Begin Week 1 of the practice plan tomorrow.',
-      quiz: {
-        question: 'What are the three phases of integrating social skills from knowledge to natural behavior?',
-        options: [
-          'Learning, practicing, and teaching',
-          'Reading, writing, and performing',
-          'Conscious incompetence, conscious competence, and unconscious competence',
-          'Awareness, application, and mastery certification'
-        ],
-        correct: 2,
-        explanation: 'The three phases are: (1) Conscious Incompetence -- you learn frameworks and become painfully aware of gaps; (2) Conscious Competence -- you can apply skills deliberately but it feels effortful; (3) Unconscious Competence -- skills become natural and automatic. The transition from Phase 2 to Phase 3 typically requires 3-6 months of consistent practice.'
-      },
     },
   },
 ];
@@ -5803,12 +5308,6 @@ Pay attention to these signals in your relationships:
 Your answers to these questions begin to reveal your attachment blueprint -- the emotional architecture that Level 7 will help you understand and reshape.`,
       keyTakeaway: 'Your attachment style -- secure, anxious, avoidant, or disorganized -- was shaped by early caregiving experiences and profoundly influences your emotional patterns in adult relationships. The crucial insight is that attachment styles can change through awareness, therapy, and secure relationships.',
       actionItem: 'Reflect on your typical emotional reactions in close relationships. Based on the four attachment styles described, identify which pattern feels most familiar. Write down three specific behaviors or emotional reactions that match this style.',
-      quiz: {
-        question: 'According to Ainsworth\'s research, what percentage of the population tends to develop a secure attachment style?',
-        options: ['30-40%', '55-65%', '75-85%', '90-95%'],
-        correct: 1,
-        explanation: 'Research consistently finds that approximately 55-65% of the population develops a secure attachment style, meaning they had caregivers who were generally responsive and attuned to their needs.',
-      },
     },
   },
   {
@@ -5904,12 +5403,6 @@ Love languages apply to all relationships -- friendships, parent-child bonds, wo
 The emotionally intelligent approach is to become **multilingual** -- learning to express care in whatever language the other person actually receives.`,
       keyTakeaway: 'People express and receive love in five distinct languages: words of affirmation, quality time, acts of service, physical touch, and receiving gifts. Most relationship frustration stems from partners speaking different emotional languages. Gottman\'s research shows that responding to emotional bids -- turning toward rather than away -- is the foundation of lasting connection.',
       actionItem: 'Identify your primary and secondary love languages. Then identify the love language of one important person in your life. This week, make three deliberate expressions of care in THEIR language, not yours.',
-      quiz: {
-        question: 'According to Gottman\'s research, what percentage of the time did happily married couples "turn toward" each other\'s emotional bids?',
-        options: ['50%', '67%', '86%', '95%'],
-        correct: 2,
-        explanation: 'Gottman\'s longitudinal research found that couples in stable, happy marriages turned toward each other\'s emotional bids approximately 86% of the time, compared to only 33% for couples who eventually divorced.',
-      },
     },
   },
   {
@@ -6015,12 +5508,6 @@ Think of every relationship as having an **emotional bank account**. Positive in
 The beauty of Gottman's research is its precision. Relationship success isn't mysterious or unpredictable -- it follows observable, measurable, and most importantly, **learnable** patterns.`,
       keyTakeaway: 'Gottman\'s research shows that lasting relationships maintain at least a 5:1 ratio of positive to negative interactions. The four horsemen -- criticism, contempt, defensiveness, and stonewalling -- are the strongest predictors of relationship failure, with contempt being the single deadliest. Each horseman has a specific antidote that can be learned and practiced.',
       actionItem: 'Over the next three days, track positive and negative interactions in your closest relationship. Count them honestly. Calculate your ratio and identify which of the four horsemen, if any, appear in your communication patterns.',
-      quiz: {
-        question: 'According to Gottman\'s research, which of the four horsemen is the single greatest predictor of divorce?',
-        options: ['Criticism', 'Contempt', 'Defensiveness', 'Stonewalling'],
-        correct: 1,
-        explanation: 'Contempt -- communicating disgust, superiority, or disrespect through eye-rolling, sneering, mocking, or name-calling -- is the single greatest predictor of divorce. It conveys "you are beneath me" and makes conflict resolution nearly impossible.',
-      },
     },
   },
   {
@@ -6134,17 +5621,6 @@ Think of a recent minor conflict with someone you care about. Using the Repair C
 - One specific change you can commit to`,
       keyTakeaway: 'Repair attempts -- any action that prevents negativity from escalating -- are the single most important predictor of relationship success. Effective apologies require specific acknowledgment, genuine responsibility, and commitment to change. Repair works best when the overall emotional climate of the relationship is positive.',
       actionItem: 'Identify one unresolved minor conflict in a current relationship. Using the five-component apology framework and the Repair Conversation Protocol, initiate a repair conversation this week. Afterward, journal about what worked and what felt difficult.',
-      quiz: {
-        question: 'Which of the following is an example of a "non-apology" that fails to take genuine responsibility?',
-        options: [
-          '"I\'m sorry for raising my voice. That was wrong of me."',
-          '"I overreacted, and I take responsibility for that."',
-          '"I\'m sorry you feel that way."',
-          '"When I said that, it was disrespectful. I\'m sorry."',
-        ],
-        correct: 2,
-        explanation: '"I\'m sorry you feel that way" is a classic non-apology because it places the problem on the other person\'s feelings rather than acknowledging the speaker\'s specific behavior. It shifts responsibility and often leaves the recipient feeling more frustrated.',
-      },
     },
   },
   {
@@ -6254,17 +5730,6 @@ A boundary without follow-through is just a suggestion. You must be willing to e
 Here's the beautiful paradox: **the clearer your boundaries, the deeper your capacity for genuine intimacy**. When you know you can protect yourself, you can afford to be vulnerable. When you're confident you'll honor your own limits, you can be more generous with your time and energy. Boundaries don't limit love -- they create the safety that makes authentic love possible.`,
       keyTakeaway: 'Emotional boundaries define where your emotional responsibility ends and another\'s begins. The spectrum runs from enmeshment (no boundaries) to detachment (rigid walls), with healthy interdependence in the middle. Boundaries are built from self-respect, not fear, and paradoxically enable deeper intimacy by creating the safety needed for genuine vulnerability.',
       actionItem: 'Identify one relationship where you regularly feel resentment, guilt, or emotional exhaustion. Using the boundary-setting framework, write out the specific boundary you need to communicate, including the behavior, your feeling, your need, and the consequence. Practice saying it aloud before the conversation.',
-      quiz: {
-        question: 'What is the key difference between emotional walls and emotional boundaries?',
-        options: [
-          'Walls are permanent while boundaries are temporary',
-          'Walls are built from fear and isolate you; boundaries are built from self-respect and enable healthy connection',
-          'Walls protect you from all emotions; boundaries only protect from negative emotions',
-          'Walls are set by others; boundaries are set by yourself',
-        ],
-        correct: 1,
-        explanation: 'Walls are rigid, fear-based defense mechanisms that keep everything out and isolate you. Boundaries are flexible, self-respect-based guidelines that define what is and isn\'t acceptable while still allowing healthy emotional exchange and connection.',
-      },
     },
   },
   {
@@ -6363,17 +5828,6 @@ Living armored -- avoiding vulnerability at all costs -- has a measurable price:
 Daring greatly -- Brown's term for living vulnerably -- doesn't guarantee you won't get hurt. But it guarantees that you'll actually be alive to your relationships and experiences. And the research is clear: those who risk vulnerability consistently report deeper connections, greater life satisfaction, and stronger resilience.`,
       keyTakeaway: 'Brene Brown\'s research shows that vulnerability is not weakness but the birthplace of connection, creativity, and courage. Trust is built through small moments and can be assessed through the BRAVING framework: Boundaries, Reliability, Accountability, Vault, Integrity, Non-judgment, and Generosity.',
       actionItem: 'Apply the BRAVING framework to your most important relationship. Rate each element from 1 to 10 for how well it is present. Identify the weakest element and have an honest conversation about how to strengthen it.',
-      quiz: {
-        question: 'In Brene Brown\'s BRAVING framework, what does the "V" (Vault) specifically refer to?',
-        options: [
-          'Keeping your emotions locked away until the right time',
-          'Being valuable and irreplaceable in the relationship',
-          'Keeping confidences and not sharing information that isn\'t yours to share',
-          'Maintaining a reserve of positive experiences to draw from during conflict',
-        ],
-        correct: 2,
-        explanation: 'The Vault in BRAVING means you keep what others share with you in confidence, AND you don\'t share with others information that isn\'t yours to share. If someone gossips about others to you, you can\'t trust they won\'t gossip about you to others.',
-      },
     },
   },
   {
@@ -6483,12 +5937,6 @@ The next time you feel jealous, instead of acting on it, perform a "jealousy aut
 This practice transforms jealousy from an automatic, reactive force into an opportunity for self-understanding and emotional growth.`,
       keyTakeaway: 'Jealousy is a composite emotion (fear, anger, sadness, shame, anxiety) that signals important information about your needs and attachment patterns. Cognitive restructuring, self-soothing practices, and building internal security are more effective than controlling external circumstances. The "jealousy autopsy" exercise transforms reactive jealousy into self-understanding.',
       actionItem: 'The next time you feel a pang of jealousy (even a minor one), pause before reacting and complete the six-step Jealousy Autopsy exercise. Write your answers down and review what you discover about the underlying need or fear.',
-      quiz: {
-        question: 'Which cognitive distortion is most common in jealousy, where a person assumes they know what their partner is thinking or feeling?',
-        options: ['Catastrophizing', 'Emotional reasoning', 'Mind reading', 'Personalization'],
-        correct: 2,
-        explanation: 'Mind reading -- assuming you know what another person is thinking or feeling without evidence -- is one of the most common cognitive distortions fueling jealousy. People assume negative intentions or secret desires in their partner based on feelings rather than facts.',
-      },
     },
   },
   {
@@ -6701,12 +6149,6 @@ An emotionally intelligent leader regularly asks:
 The journey from emotional intelligence as a personal skill to emotional intelligence as a leadership practice is the transition from managing yourself to managing the emotional climate that others live and work within. Level 8 is about making that transition intentionally.`,
       keyTakeaway: 'Goleman\'s primal leadership research shows that a leader\'s emotional state is literally contagious -- transmitted through limbic resonance. Resonant leaders create trust and high performance; dissonant leaders create fear and mediocrity. EQ competencies account for 85-90% of the difference between outstanding and average senior leaders.',
       actionItem: 'Conduct a personal leadership mood audit. For the next three days, note your dominant emotional state before entering meetings or interactions with your team. After each interaction, honestly assess: did people leave feeling more or less energized than when they arrived?',
-      quiz: {
-        question: 'According to research cited by Goleman, what percentage of career derailments at senior levels are caused by emotional competency failures?',
-        options: ['25%', '50%', '75%', '90%'],
-        correct: 2,
-        explanation: 'The Center for Creative Leadership found that approximately 75% of careers that derailed did so because of emotional competency issues -- inability to handle interpersonal problems, unsatisfactory team leadership during difficulty, and inability to adapt to change or elicit trust.',
-      },
     },
   },
   {
@@ -6841,12 +6283,6 @@ Ask your team (anonymously) to rate these statements from 1 (strongly disagree) 
 These are Edmondson's original seven items. Scores below 5 indicate safety issues that need leadership attention.`,
       keyTakeaway: 'Psychological safety -- the belief that you can take interpersonal risks without punishment -- is the single most important factor in team effectiveness, as demonstrated by both Edmondson\'s research and Google\'s Project Aristotle. It is NOT about lowering standards; the highest-performing teams combine psychological safety WITH accountability. Leaders build safety by modeling fallibility, asking questions, and responding constructively to mistakes.',
       actionItem: 'Administer Edmondson\'s seven-item psychological safety survey (anonymously) to your team, class, or group. Review the results honestly and identify one specific behavior you can change to increase safety in the lowest-scoring area.',
-      quiz: {
-        question: 'What was the single most important factor Google\'s Project Aristotle identified in high-performing teams?',
-        options: ['Having the smartest team members', 'Psychological safety', 'Clear goals and roles', 'Strong executive sponsorship'],
-        correct: 1,
-        explanation: 'Google\'s Project Aristotle, after studying 180 teams, found that psychological safety was by far the most important factor in team effectiveness -- more important than team composition, clarity, meaning, or impact. Who was on the team mattered less than how team members treated each other.',
-      },
     },
   },
   {
@@ -7005,12 +6441,6 @@ The key insight is that the pacesetting and commanding styles, which many leader
 Reflect honestly: which 1-2 styles do you default to most often? Which styles do you rarely or never use? Your growth as an emotionally intelligent leader lies in expanding your repertoire -- adding styles that feel less natural but that certain situations demand.`,
       keyTakeaway: 'Goleman identified six leadership styles -- visionary, coaching, affiliative, democratic, pacesetting, and commanding -- each requiring different EQ competencies. The best leaders use four or more styles fluidly based on the situation. The visionary and coaching styles have the most positive impact on organizational climate, while pacesetting and commanding should be used sparingly.',
       actionItem: 'Identify your two default leadership styles and your two least-used styles. This week, deliberately practice one of your underused styles in a situation where it would be appropriate. Notice how the team responds differently.',
-      quiz: {
-        question: 'According to Goleman\'s research, which leadership style has the most strongly positive impact on organizational climate?',
-        options: ['Coaching', 'Visionary (Authoritative)', 'Affiliative', 'Democratic'],
-        correct: 1,
-        explanation: 'Goleman\'s research across 3,871 executives found that the visionary (authoritative) style had the most strongly positive impact on organizational climate. It works because it connects people\'s daily work to a larger purpose while giving them freedom in how to achieve it.',
-      },
     },
   },
   {
@@ -7117,17 +6547,6 @@ Understanding emotional contagion places a significant responsibility on leaders
 This doesn't mean you must always be positive. It means you must always be **intentional** about the emotions you bring into shared spaces and honest about the impact you're having.`,
       keyTakeaway: 'Emotional contagion is an automatic, neurologically-driven process where emotions spread between people -- and leaders\' emotions spread disproportionately due to the power hierarchy. Managing your "emotional wake" through pre-meeting regulation, transition rituals, and intentional positive contagion is not optional for leaders; it is a core competency that directly affects team performance.',
       actionItem: 'For one full week, conduct the Energy Audit: track your emotional state before key interactions and observe the team\'s emotional state afterward. Identify your three most common emotional states at work and assess whether they are the states you want to be spreading.',
-      quiz: {
-        question: 'According to Sigal Barsade\'s research on emotional contagion in organizations, who is most likely to be the "sender" of emotional contagion?',
-        options: [
-          'The most extroverted person in the group',
-          'The person with the strongest emotions',
-          'The person with the most power or authority',
-          'The person who speaks first in a meeting',
-        ],
-        correct: 2,
-        explanation: 'Barsade\'s research at Wharton found that emotional contagion follows the power hierarchy -- people in positions of authority are more likely to be senders of emotional contagion, while those with less power are more likely to be receivers. This is because people pay more attention to and take more cues from leaders.',
-      },
     },
   },
   {
@@ -7240,12 +6659,6 @@ A truth many leaders forget: **you are also going through the transition**. You 
 Emotionally intelligent leaders recognize this gap and resist the urge to say, "Why aren't they on board yet?" Instead, they remember their own initial resistance and give others the time they needed themselves.`,
       keyTakeaway: 'William Bridges distinguished between change (external, situational) and transition (internal, psychological). Every transition moves through Endings, the Neutral Zone, and New Beginnings. Emotionally intelligent leaders acknowledge loss, provide structure during uncertainty, and recognize that different people move through the emotional curve at different speeds.',
       actionItem: 'Think of a change currently happening in your life or organization. Using the Change Empathy Map exercise, identify where three key people are in the transition and write one specific action you can take to support each person based on their current phase.',
-      quiz: {
-        question: 'According to William Bridges\' transition model, what is the most critical and potentially dangerous phase of any change?',
-        options: ['Endings', 'The Neutral Zone', 'New Beginnings', 'The initial announcement'],
-        correct: 1,
-        explanation: 'The Neutral Zone -- the in-between period after the old way has ended but before the new way has fully taken hold -- is the most critical phase. Productivity drops, anxiety peaks, and people are most vulnerable. However, it is also where genuine transformation happens if leaders hold the space well.',
-      },
     },
   },
   {
@@ -7377,17 +6790,6 @@ Identify one piece of feedback you've been withholding from someone. Using the R
 Remember Scott's core principle: "It's not mean, it's clear." Withholding honest feedback in the name of kindness is actually the cruelest thing you can do -- it denies the person the opportunity to grow.`,
       keyTakeaway: 'Kim Scott\'s Radical Candor combines caring personally with challenging directly. The most common feedback failure is Ruinous Empathy -- caring too much to be honest. The SBI-I model (Situation, Behavior, Impact, Intent) provides a structure for delivering specific, actionable feedback. Emotionally intelligent feedback is clear, timely, behavior-focused, and delivered in the context of genuine care.',
       actionItem: 'Identify one piece of feedback you have been withholding. Draft the conversation using the SBI-I model, verify it meets the Radical Candor criteria (high care + high challenge), and deliver it within the next five days. Afterward, journal about the experience.',
-      quiz: {
-        question: 'In Kim Scott\'s Radical Candor framework, what is "Ruinous Empathy"?',
-        options: [
-          'Being so caring that you become emotionally drained',
-          'Caring about someone but failing to challenge them directly with honest feedback',
-          'Giving brutally honest feedback without any regard for the person\'s feelings',
-          'Pretending to care about someone while secretly undermining them',
-        ],
-        correct: 1,
-        explanation: 'Ruinous Empathy occurs when you care about someone (high on the "Care Personally" axis) but fail to be honest with them (low on the "Challenge Directly" axis). It is the most common feedback failure because it feels kind in the moment but ultimately harms the person by denying them the truth they need to grow.',
-      },
     },
   },
   {
@@ -7537,17 +6939,6 @@ Rate your team on each dimension (1-10):
 Scores below 5 in any area indicate an opportunity for intentional norm-building in that dimension.`,
       keyTakeaway: 'Team emotional intelligence operates at three levels: individual member norms, group-level norms, and cross-boundary norms (Druskat and Wolff model). Research from MIT and Google confirms that communication patterns -- equal turn-taking, social sensitivity, and explicit emotional norms -- predict team performance more than talent or skill. Building team EQ requires deliberate norm-setting, regular process checks, and emotional after-action reviews.',
       actionItem: 'Using the Team EQ Assessment, rate your current team (or primary group) on each dimension. Identify the lowest-scoring area and propose one specific norm or practice to your team that could strengthen it. Bring it to your next team meeting as a discussion item.',
-      quiz: {
-        question: 'According to MIT\'s research on team communication patterns, which of the following best predicts team performance?',
-        options: [
-          'The IQ of the smartest team member',
-          'The amount of time spent planning before executing',
-          'Equal turn-taking in communication, where every member speaks roughly the same amount',
-          'Having a strong, decisive leader who gives clear direction',
-        ],
-        correct: 2,
-        explanation: 'MIT\'s Human Dynamics Laboratory found that communication patterns -- particularly equal turn-taking, social sensitivity, and face-to-face interaction -- predicted team performance more accurately than any other factor, including individual intelligence, personality, or the content of discussions.',
-      },
     },
   },
   {
@@ -7808,17 +7199,6 @@ The single most important defense against emotional manipulation is **knowledge*
 > "The best defense against manipulation is awareness. Once you see the pattern, you cannot unsee it." -- Dr. Ramani Durvasula`,
       keyTakeaway: 'Emotional manipulation operates through five core tactics: DARVO, gaslighting, love-bombing, intermittent reinforcement, and predatory targeting. Recognizing these patterns is the foundational defense against them.',
       actionItem: 'Think of a relationship (past or present) where you frequently felt confused, drained, or questioned your own perception. Without judgment, write down three specific incidents and identify which manipulation tactic (DARVO, gaslighting, love-bombing, intermittent reinforcement) may have been at play.',
-      quiz: {
-        question: 'What does the "RVO" in DARVO stand for?',
-        options: [
-          'Reject, Vilify, Overcome',
-          'Reverse Victim and Offender',
-          'Redirect, Validate, Oppose',
-          'Rationalize, Victimize, Obfuscate'
-        ],
-        correct: 1,
-        explanation: 'DARVO stands for Deny, Attack, Reverse Victim and Offender. Coined by Jennifer Freyd, it describes the pattern where manipulators deny their behavior, attack the person confronting them, and then reverse roles so they appear to be the victim.'
-      },
     },
   },
   {
@@ -7931,17 +7311,6 @@ Passive-aggression typically develops in environments where direct emotional exp
 4. **Model direct communication**: Show that it is safe to express disagreement openly`,
       keyTakeaway: 'Karpman\'s Drama Triangle reveals how toxic relationships cycle through Victim, Persecutor, and Rescuer roles. Escaping requires shifting to the Empowerment Dynamic: Creator, Challenger, and Coach.',
       actionItem: 'Over the next week, observe your interactions and notice when you fall into a Drama Triangle role (Victim, Persecutor, or Rescuer). Each time, pause and ask: "What would the Creator/Challenger/Coach version of this response look like?"',
-      quiz: {
-        question: 'In Karpman\'s Drama Triangle, what happens when a Rescuer becomes exhausted and resentful?',
-        options: [
-          'They leave the relationship entirely',
-          'They switch to the Victim role',
-          'They switch to the Persecutor role',
-          'They become an emotional vampire'
-        ],
-        correct: 2,
-        explanation: 'The key insight of the Drama Triangle is that people rotate between roles. When Rescuers become exhausted and resentful from over-helping, they typically shift into the Persecutor role, criticizing and blaming the very people they were trying to save.'
-      },
     },
   },
   {
@@ -8065,17 +7434,6 @@ Gray rock is insufficient when:
 > "The most important thing to understand about narcissistic abuse is that it is not about you. You were selected not because of your weakness, but because of your strengths -- your empathy, your loyalty, your willingness to see the best in people." -- Dr. Ramani Durvasula`,
       keyTakeaway: 'Narcissism exists on a spectrum, and pathological narcissism follows a predictable idealize-devalue-discard cycle. The gray rock technique -- becoming emotionally unresponsive and boring -- is an effective defense when full disengagement is not possible.',
       actionItem: 'If you interact with someone you suspect may be narcissistic, begin practicing gray rock in your next interaction. Prepare three neutral, boring responses in advance (e.g., "Hmm, maybe," "I\'ll look into that," "That\'s interesting"). Notice how the interaction changes when you reduce your emotional responsiveness.',
-      quiz: {
-        question: 'What is "narcissistic supply" in the context of narcissistic personality dynamics?',
-        options: [
-          'The medication used to treat Narcissistic Personality Disorder',
-          'The constant flow of attention, admiration, and emotional reactions narcissists require',
-          'The financial resources narcissists accumulate through manipulation',
-          'The circle of enablers who support the narcissist\'s behavior'
-        ],
-        correct: 1,
-        explanation: 'Narcissistic supply, a term from psychoanalyst Otto Kernberg, refers to the constant flow of attention, admiration, and emotional reactions that narcissists require to maintain their self-image. It comes in primary form (direct attention and adoration) and secondary form (status symbols and achievements).'
-      },
     },
   },
   {
@@ -8188,17 +7546,6 @@ If you recognize sustained gaslighting in your life, consider working with a the
 > "Trust yourself. You know more than you think you do." -- Benjamin Spock`,
       keyTakeaway: 'Defending against gaslighting requires three strategies: a reality testing protocol to validate your perception in the moment, a documentation practice to create an external record of events, and a daily journaling exercise to rebuild trust in your own perception.',
       actionItem: 'Begin the Documentation Strategy today. Create a secure, private note (phone app with password, or hidden notebook) and make your first entry describing a recent interaction where your reality was questioned. Include the date, what was said, and your clear perception of what happened.',
-      quiz: {
-        question: 'According to Robin Stern\'s framework, which gaslighting tactic involves saying things like "You\'re too sensitive" or "You\'re blowing this out of proportion"?',
-        options: [
-          'Countering',
-          'Diverting',
-          'Trivializing',
-          'Withholding'
-        ],
-        correct: 2,
-        explanation: 'Trivializing is the gaslighting tactic where the manipulator minimizes and dismisses your feelings and reactions, making you doubt the validity of your emotional responses. It trains victims to suppress their natural reactions and accept poor treatment.'
-      },
     },
   },
   {
@@ -8316,17 +7663,6 @@ A boundary without consequences is just a suggestion. Consequences must be:
 > "Daring to set boundaries is about having the courage to love ourselves, even when we risk disappointing others." -- Brene Brown`,
       keyTakeaway: 'The DEAR MAN technique (Describe, Express, Assert, Reinforce, Mindful, Appear confident, Negotiate) from DBT provides a structured, effective framework for setting emotional boundaries while maintaining relationship integrity.',
       actionItem: 'Identify one boundary you need to set this week. Write out a complete DEAR MAN script for the conversation. Practice it aloud three times before delivering it. Remember: the goal is clarity, not confrontation.',
-      quiz: {
-        question: 'In the DEAR MAN technique from DBT, what does the "R" stand for?',
-        options: [
-          'Reflect -- mirror the other person\'s emotions',
-          'Respect -- show respect during the conversation',
-          'Reinforce -- explain the positive outcome of respecting your boundary',
-          'Restate -- repeat your boundary if challenged'
-        ],
-        correct: 2,
-        explanation: 'The "R" in DEAR MAN stands for Reinforce. After Describing the situation, Expressing your feelings, and Asserting your need, you Reinforce by explaining the positive outcome that will result from the other person respecting your boundary. This gives them motivation to comply beyond just avoiding conflict.'
-      },
     },
   },
   {
@@ -8444,17 +7780,6 @@ When responding to emotional blackmail, use these techniques:
 > "You are not responsible for the feelings of someone who is manipulating you. Their emotions are not your emergency." -- Susan Forward`,
       keyTakeaway: 'Emotional blackmail operates through FOG -- Fear, Obligation, and Guilt. Susan Forward\'s SOS strategy (Stop, Observe, Strategize) provides a systematic method for recognizing and breaking free from these controlling dynamics.',
       actionItem: 'Identify which element of FOG (Fear, Obligation, or Guilt) you are most susceptible to. Write down three recent situations where that emotion was used to influence your behavior. For each, write what a non-compliance response would have looked like.',
-      quiz: {
-        question: 'According to Susan Forward, what type of emotional blackmailer makes statements like "If you leave me, I don\'t know what I\'ll do to myself"?',
-        options: [
-          'Punishers',
-          'Self-Punishers',
-          'Sufferers',
-          'Tantalizers'
-        ],
-        correct: 1,
-        explanation: 'Self-Punishers turn threats inward, making you feel responsible for their potential self-harm. They weaponize your care for their wellbeing, making it psychologically very difficult to set boundaries because non-compliance is framed as causing them direct harm.'
-      },
     },
   },
   {
@@ -8589,17 +7914,6 @@ Track your patterns over one week. Notice what pushes you out of your window and
 > "Trauma is not what happens to you; it is what happens inside you as a result of what happens to you." -- Gabor Mate`,
       keyTakeaway: 'Trauma responses include fight, flight, freeze, and fawn -- all are survival mechanisms, not character flaws. Recovery involves widening your window of tolerance through somatic practices, pendulation, and gradual nervous system regulation.',
       actionItem: 'Practice the Window of Tolerance check-in three times today (morning, afternoon, evening). Rate your zone (hyper/window/hypo) and the sensations you notice. If you are outside your window, try one regulating practice: exhale-focused breathing for hyperarousal, or gentle movement for hypoarousal.',
-      quiz: {
-        question: 'What is the "fawn" trauma response, as identified by Pete Walker?',
-        options: [
-          'Becoming physically frozen and unable to move during a threat',
-          'Fleeing the situation as quickly as possible',
-          'Appeasing and pleasing the threatening person to ensure safety',
-          'Becoming aggressive and confrontational toward the threat'
-        ],
-        correct: 2,
-        explanation: 'The fawn response, identified by Pete Walker in his work on Complex PTSD, involves appeasing and pleasing the threatening person as a survival strategy. It is especially common in those who experienced childhood emotional abuse, where compliance and caretaking of the abuser was the safest available strategy.'
-      },
     },
   },
   {
@@ -8718,17 +8032,6 @@ Emotional protection is not a one-time installation -- it is a daily practice. C
 > "You don't ever have to feel guilty about removing toxic people from your life. It doesn't matter whether someone is a relative, romantic interest, employer, childhood friend, or a new acquaintance. You don't have to make room for people who cause you pain or make you feel small." -- Daniell Koepke`,
       keyTakeaway: 'Your emotional armor is built from self-awareness of your vulnerabilities, clear boundary maps for different relationship circles, a red flag recognition system, and a four-step emergency response protocol (Pause, Name, Ground, Respond).',
       actionItem: 'Complete all three exercises in this lesson: (1) Rate yourself on the six target traits, (2) Draft boundary maps for your inner, middle, and outer relationship circles, and (3) Write your personal Emotional Armor Statement. Store these in a private place you can revisit when needed.',
-      quiz: {
-        question: 'What is the correct four-step Emergency Response Protocol when you recognize manipulation in real-time?',
-        options: [
-          'Fight, Flight, Freeze, Fawn',
-          'Stop, Observe, Strategize, Speak',
-          'Pause, Name, Ground, Respond',
-          'Deny, Deflect, Disengage, Document'
-        ],
-        correct: 2,
-        explanation: 'The Emergency Response Protocol is: Pause (don\'t react immediately), Name (identify the tactic internally), Ground (reconnect with your body through breathing), and Respond (choose a conscious response rather than a reactive one). This breaks the automatic compliance that manipulators rely on.'
-      },
     },
   },
 ];
@@ -8826,17 +8129,6 @@ EQ mastery is not a destination; it is an orientation. It means committing to:
 > "Knowing yourself is the beginning of all wisdom." -- Aristotle`,
       keyTakeaway: 'EQ mastery requires a growth mindset that treats emotional abilities as developable skills, not fixed traits. True emotional wisdom transcends technique, embracing paradox, timing, and the humility to recognize that mastery is a lifelong journey, not a destination.',
       actionItem: 'Write a brief EQ self-assessment reflecting on each of the six domains (self-awareness, self-regulation, motivation, empathy, social skills, dark side defense). For each, identify your greatest growth since beginning this module and your most important remaining edge for development.',
-      quiz: {
-        question: 'What is the key difference between emotional intelligence and emotional wisdom?',
-        options: [
-          'Emotional intelligence is innate while emotional wisdom is learned',
-          'Emotional intelligence is a set of measurable skills while emotional wisdom is the accumulated discernment from applying those skills over time',
-          'Emotional wisdom only applies to older adults while emotional intelligence is for all ages',
-          'Emotional intelligence is about managing your own emotions while emotional wisdom is about managing others\' emotions'
-        ],
-        correct: 1,
-        explanation: 'Emotional intelligence refers to measurable skills (perceiving, understanding, managing, using emotions), while emotional wisdom goes deeper -- it is the accumulated discernment that comes from years of applying EQ through success and failure, including knowing when NOT to intervene and accepting emotional paradox.'
-      },
     },
   },
   {
@@ -8949,17 +8241,6 @@ The key is consistency, not perfection. Missing a day is irrelevant; missing two
 > "We are what we repeatedly do. Excellence, then, is not an act, but a habit." -- Will Durant (summarizing Aristotle)`,
       keyTakeaway: 'Sustainable EQ development requires daily micro-practices, not occasional intensive effort. The EQ Daily Dozen, RAIN check-in, emotional hygiene routine, and habit stacking method provide a practical framework for lifelong emotional intelligence cultivation.',
       actionItem: 'Choose three practices from the EQ Daily Dozen and habit-stack them onto existing routines. Write down the specific "After [X], I will [Y]" formulas and commit to practicing them for the next seven days. Track your consistency.',
-      quiz: {
-        question: 'According to UCLA psychologist Matthew Lieberman\'s research, what happens when you precisely label your emotions (affect labeling)?',
-        options: [
-          'It increases emotional intensity, helping you process feelings faster',
-          'It reduces amygdala activation by up to 50%, calming the emotional brain',
-          'It shifts emotional processing from the right brain to the left brain',
-          'It triggers the release of serotonin, creating a sense of calm'
-        ],
-        correct: 1,
-        explanation: 'Matthew Lieberman\'s neuroimaging research at UCLA demonstrated that the simple act of putting a precise label on an emotion (called "affect labeling") can reduce amygdala activation by up to 50%. This is why naming emotions is one of the most powerful and accessible emotional regulation tools available.'
-      },
     },
   },
   {
@@ -9063,17 +8344,6 @@ David emphasizes that emotional agility requires courage -- the courage to feel 
 > "Between stimulus and response there is a space. In that space is our freedom and our power to choose our response. In our response lies our growth and our freedom." -- Viktor Frankl`,
       keyTakeaway: 'Emotional agility, developed by Susan David, is the meta-skill of navigating emotions flexibly through four movements: Showing Up (acknowledging emotions), Stepping Out (creating psychological distance), Walking Your Why (aligning with values), and Moving On (making values-aligned tiny tweaks).',
       actionItem: 'This week, when a difficult emotion arises, practice the full four-movement sequence: (1) Name the emotion, (2) Defuse the thought ("I\'m having the thought that..."), (3) Ask "What does my values-aligned self do here?", and (4) Take one small action aligned with that value. Journal the experience afterward.',
-      quiz: {
-        question: 'In Susan David\'s Emotional Agility framework, what are the two forms of emotional rigidity that most people default to?',
-        options: [
-          'Fight and flight',
-          'Suppression and expression',
-          'Bottling and brooding',
-          'Avoidance and confrontation'
-        ],
-        correct: 2,
-        explanation: 'Susan David identified bottling (pushing emotions aside and ignoring them) and brooding (obsessively analyzing and over-identifying with emotions) as the two primary forms of emotional rigidity. Both predict lower wellbeing and worse relationships. Emotional agility is the alternative to both.'
-      },
     },
   },
   {
@@ -9212,17 +8482,6 @@ The fact that you can now assess yourself with this level of nuance IS the growt
 > "Progress is not always about how far you have traveled, but about the clarity with which you see the road." -- Unknown`,
       keyTakeaway: 'Measuring EQ growth requires a multi-dimensional self-assessment (30 items across 5 dimensions), journal pattern analysis using the PATTERN method, and behavioral tracking of reaction time, relationship health, and resilience metrics.',
       actionItem: 'Complete the full 30-item self-assessment now, writing down your scores for each dimension. Then calculate your overall score and identify your strongest dimension and your primary growth edge. Set a calendar reminder to reassess in three months.',
-      quiz: {
-        question: 'In the PATTERN journal analysis method, what does the "A" stand for and why is it significant?',
-        options: [
-          'Achievement patterns -- tracking your emotional wins',
-          'Avoidance patterns -- what emotions or topics you rarely mention, because absence is often more informative than presence',
-          'Anxiety patterns -- tracking how anxiety manifests across situations',
-          'Attachment patterns -- analyzing your attachment style in relationships'
-        ],
-        correct: 1,
-        explanation: 'The "A" in PATTERN stands for Avoidance patterns -- the emotions you rarely mention and topics you avoid in your journal. This is significant because emotional avoidance patterns are often more revealing than the emotions you readily acknowledge. They point to areas of unconscious suppression or discomfort that represent important growth opportunities.'
-      },
     },
   },
   {
@@ -9325,17 +8584,6 @@ A critical warning: cultural dimensions describe tendencies within groups, not r
 > "The real voyage of discovery consists not in seeking new lands, but in seeing with new eyes." -- Marcel Proust`,
       keyTakeaway: 'Cultural display rules profoundly shape how emotions are expressed, interpreted, and valued across societies. Cross-cultural EQ requires understanding these differences (through frameworks like Hofstede\'s dimensions) while remembering that cultural tendencies never fully define individuals.',
       actionItem: 'Think of someone in your life from a different cultural background. Reflect on one instance where you may have misinterpreted their emotional expression due to cultural differences. Apply the CUBE method: What cultural context might explain their behavior? What universal need might underlie it?',
-      quiz: {
-        question: 'In Paul Ekman\'s 1972 study comparing American and Japanese emotional expression, what happened when an authority figure was present?',
-        options: [
-          'Both groups expressed their emotions more freely',
-          'Japanese participants masked distress with neutral expressions while Americans continued expressing freely',
-          'American participants suppressed their emotions more than Japanese participants',
-          'Both groups suppressed their emotional expressions equally'
-        ],
-        correct: 1,
-        explanation: 'Ekman\'s study demonstrated that while emotional experience may be universal (both groups showed identical expressions when alone), emotional expression is culturally regulated. Japanese participants followed cultural display rules by masking distress in the presence of an authority figure, while American participants continued to express freely.'
-      },
     },
   },
   {
@@ -9430,17 +8678,6 @@ Despite advances in AI, human emotional intelligence retains irreplaceable advan
 > "The question is not whether machines will become more emotionally intelligent, but whether humans will remain so." -- Rosalind Picard`,
       keyTakeaway: 'Affective computing is advancing rapidly, but human emotional intelligence retains irreplaceable advantages in moral reasoning, relational depth, and contextual wisdom. The future requires both digital EQ literacy and fierce protection of our capacity for genuine human emotional connection.',
       actionItem: 'Conduct a "Digital Emotion Audit" this week: (1) Notice how your mood changes after 15 minutes of social media scrolling, (2) Count how many online interactions triggered a strong emotional response, (3) Identify one digital habit that consistently lowers your emotional wellbeing and commit to modifying it.',
-      quiz: {
-        question: 'According to psychologist Sara Konrath\'s research, what happened to empathy levels among college students between 2000 and 2010?',
-        options: [
-          'Empathy increased by 20% due to global connectivity',
-          'Empathy remained stable despite technological changes',
-          'Empathy declined by approximately 40%, coinciding with the rise of social media',
-          'Empathy increased for women but decreased for men'
-        ],
-        correct: 2,
-        explanation: 'Sara Konrath\'s meta-analysis of 72 studies found a 40% decline in empathy among college students between 2000 and 2010. This significant decline coincided with the rise of social media and digital communication, which strips away the emotional cues (facial expressions, voice tone, body language) that naturally activate empathy circuits.'
-      },
     },
   },
   {
@@ -9545,17 +8782,6 @@ Write a brief statement about the emotional legacy you want to leave:
 > "The greatest good you can do for another is not just to share your riches but to reveal to them their own." -- Benjamin Disraeli`,
       keyTakeaway: 'The ultimate expression of EQ mastery is using it to elevate others. Through the SHARE method for EQ conversations, emotional safety architecture, and generational chain-breaking, you create ripple effects that can positively influence hundreds of people across your social network.',
       actionItem: 'Complete all three challenges this week: (1) Have one genuine EQ conversation using the SHARE method, (2) Take one specific action to create emotional safety in a group you belong to, and (3) Write your Legacy Statement. Report back on what you learned from each experience.',
-      quiz: {
-        question: 'According to research by Christakis and Fowler on emotional contagion in social networks, through how many degrees of social separation can happiness spread?',
-        options: [
-          'One degree (direct contacts only)',
-          'Two degrees (friends of friends)',
-          'Three degrees (friends of friends of friends)',
-          'Five degrees (most of your extended network)'
-        ],
-        correct: 2,
-        explanation: 'Research by Nicholas Christakis and James Fowler, published in the British Medical Journal, demonstrated that happiness can spread through up to three degrees of social separation. This means your emotional state affects not only your friends but their friends and even their friends\' friends -- creating a powerful ripple effect.'
-      },
     },
   },
   {
@@ -9700,17 +8926,6 @@ That person is your greatest achievement. Carry them forward with pride, with hu
 Congratulations. You have completed the Emotional Intelligence Mastery pathway. The real journey begins now.`,
       keyTakeaway: 'EQ mastery is the integration of self-awareness, self-regulation, empathy, social skills, and dark side defense into a coherent way of being. Your EQ manifesto -- what you believe, what you practice, what you will not accept, and the legacy you choose -- becomes your compass for lifelong emotional growth.',
       actionItem: 'Write your complete EQ Manifesto using the four-part framework (Beliefs, Commitments, Non-Negotiables, Legacy). Print it or store it somewhere you will see it regularly. Share it with one trusted person. Then, set up your Lifelong Practice Map with specific calendar reminders for daily, weekly, monthly, quarterly, and annual EQ practices.',
-      quiz: {
-        question: 'What is the central insight of "beginner\'s mind" as it applies to EQ mastery?',
-        options: [
-          'True mastery means knowing all the answers to emotional challenges',
-          'Beginners are actually better at emotional intelligence than experts',
-          'True mastery includes the humility to remain open, curious, and willing to be surprised by emotional experiences',
-          'You should forget everything you learned and start over periodically'
-        ],
-        correct: 2,
-        explanation: 'Beginner\'s mind (from the Zen tradition) applied to EQ mastery means that the true expert maintains openness, eagerness, and lack of preconceptions. After extensive study, the most valuable quality is the willingness to be surprised, the humility to be wrong, and the curiosity to keep exploring -- because human emotions are infinitely complex and no framework captures them completely.'
-      },
     },
   },
 ];

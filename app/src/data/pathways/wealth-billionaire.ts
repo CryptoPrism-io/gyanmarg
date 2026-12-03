@@ -84,13 +84,7 @@ Dalio views organizations as machines:
 4. **Recognize that tough love is the best kind**
 5. **Worry about achieving goals, not looking good**`,
       keyTakeaway: 'Dalio\'s systematic approach combines radical truth-seeking with structured problem-solving, where decisions are weighted by believability and everything becomes a learning opportunity.',
-      actionItem: 'Write down your top 3 goals. For each, identify the biggest obstacle. Diagnose the root cause (not symptom) of each obstacle.',
-      quiz: {
-        question: 'What does "believability-weighted decision making" mean in Dalio\'s framework?',
-        options: ['Trusting only yourself', 'Weighting opinions by track record and expertise', 'Following the majority view', 'Ignoring expert opinions'],
-        correct: 1,
-        explanation: 'Believability-weighted decisions give more weight to opinions from people with proven track records in the specific area being discussed.'
-      }
+      actionItem: 'Write down your top 3 goals. For each, identify the biggest obstacle. Diagnose the root cause (not symptom) of each obstacle.'
     }
   },
   {
@@ -162,13 +156,7 @@ Buffett looks for durable competitive advantages:
 - "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price"
 - "The stock market is a device for transferring money from the impatient to the patient"`,
       keyTakeaway: 'Buffett\'s success comes from staying within his circle of competence, demanding a margin of safety, investing for the long-term, and prioritizing quality businesses with durable moats.',
-      actionItem: 'Define your circle of competence. What industries or businesses do you truly understand? Be honest about the edges.',
-      quiz: {
-        question: 'What is an "economic moat" in Buffett\'s terminology?',
-        options: ['Physical security around factories', 'A sustainable competitive advantage that protects profits', 'Government subsidies', 'High marketing budgets'],
-        correct: 1,
-        explanation: 'An economic moat is a durable competitive advantage that protects a company\'s profits from competitors, like brand power, network effects, or cost advantages.'
-      }
+      actionItem: 'Define your circle of competence. What industries or businesses do you truly understand? Be honest about the edges.'
     }
   },
   {
@@ -252,13 +240,7 @@ Use his mood swings; don't let them use you.
 - "Mimicking the herd invites regression to the mean"
 - "It is remarkable how much long-term advantage people like us have gotten by trying to be consistently not stupid, instead of trying to be very intelligent"`,
       keyTakeaway: 'Munger\'s approach uses multiple mental models from diverse disciplines to avoid single-framework blindness, combined with inversion thinking and deep understanding of human psychology.',
-      actionItem: 'Pick one of Munger\'s mental models (inversion, second-order thinking, or opportunity cost). Apply it to a current decision you\'re facing.',
-      quiz: {
-        question: 'What is "inversion" as a mental model?',
-        options: ['Turning businesses upside down', 'Instead of asking how to succeed, ask how to fail and avoid those things', 'Reversing stock positions', 'Opposing market trends'],
-        correct: 1,
-        explanation: 'Inversion means approaching problems backwards - instead of asking "how do I succeed?", ask "how would I fail?" and then avoid those failure modes.'
-      }
+      actionItem: 'Pick one of Munger\'s mental models (inversion, second-order thinking, or opportunity cost). Apply it to a current decision you\'re facing.'
     }
   },
   {
@@ -340,13 +322,7 @@ If not, you don't understand it well enough.
 - "Never invest in any idea you can't illustrate with a crayon"
 - "In the stock market, the most important organ is the stomach, not the brain"`,
       keyTakeaway: 'Lynch\'s approach leverages everyday observation and the amateur\'s advantage, using the PEG ratio and deep understanding of what you own to find great investments.',
-      actionItem: 'Look around you today. What products, stores, or services seem to be thriving? Research one of the companies behind them.',
-      quiz: {
-        question: 'What does a PEG ratio below 1 potentially indicate?',
-        options: ['The company is overvalued', 'The company is potentially undervalued relative to its growth', 'The company has no growth', 'The company will go bankrupt'],
-        correct: 1,
-        explanation: 'PEG (P/E divided by Growth Rate) below 1 suggests the stock may be undervalued relative to its growth rate - paying less than 1x the growth rate.'
-      }
+      actionItem: 'Look around you today. What products, stores, or services seem to be thriving? Research one of the companies behind them.'
     }
   },
   {
@@ -433,13 +409,7 @@ Risk is not volatility. Risk is the probability of permanent capital loss.
 - "Skepticism calls for pessimism when optimism is excessive"
 - "The race to bottom-tick is one that will never be won"`,
       keyTakeaway: 'Marks teaches that understanding cycles and practicing second-level thinking helps investors recognize when to be aggressive and when to be defensive, avoiding the crowd\'s mistakes.',
-      actionItem: 'Assess: Where do you think we are in the current market cycle? What evidence supports your view? What does that imply for your actions?',
-      quiz: {
-        question: 'According to Howard Marks, what is the definition of risk?',
-        options: ['Volatility', 'Probability of permanent capital loss', 'Daily price movements', 'Leverage ratio'],
-        correct: 1,
-        explanation: 'Marks defines risk as the probability of permanent capital loss, not volatility. A stock can be volatile but not risky if fundamental value is secure.'
-      }
+      actionItem: 'Assess: Where do you think we are in the current market cycle? What evidence supports your view? What does that imply for your actions?'
     }
   },
   {
@@ -532,13 +502,7 @@ Use low-cost index funds/ETFs:
 - Bond-heavy during low-rate environments
 - Requires discipline when stocks surge`,
       keyTakeaway: 'The All-Weather portfolio balances risk across economic environments using risk parity, providing more consistent returns with lower drawdowns than traditional allocations.',
-      actionItem: 'Compare your current portfolio allocation to the All-Weather model. Calculate what percentage of your risk comes from stocks vs. other assets.',
-      quiz: {
-        question: 'Why does the All-Weather portfolio have a 55% bond allocation?',
-        options: ['Bonds always outperform stocks', 'To balance risk contribution (stocks are 3x more volatile)', 'It\'s a mistake', 'Bonds pay higher dividends'],
-        correct: 1,
-        explanation: 'Stocks are roughly 3x more volatile than bonds, so by dollar weighting, a 60/40 portfolio is actually 90/10 by risk. The All-Weather uses higher bond allocation to balance risk contributions.'
-      }
+      actionItem: 'Compare your current portfolio allocation to the All-Weather model. Calculate what percentage of your risk comes from stocks vs. other assets.'
     }
   },
   {
@@ -625,13 +589,7 @@ Take business risks under your own name:
 4. "Learn to sell, learn to build. If you can do both, you will be unstoppable"
 5. "Read what you love until you love to read"`,
       keyTakeaway: 'Naval\'s wealth framework focuses on building with leverage (code/media), developing specific knowledge you can\'t be trained in, and taking accountability for outcomes.',
-      actionItem: 'Identify your specific knowledge - what do you know that feels like play to you but looks like work to others? How could you leverage it?',
-      quiz: {
-        question: 'According to Naval, what is the newest and most powerful form of leverage?',
-        options: ['Labor (people working for you)', 'Capital (money working for you)', 'Products with no marginal cost (code and media)', 'Real estate'],
-        correct: 2,
-        explanation: 'Code and media can be replicated infinitely at zero marginal cost, require no permission to create, and can earn while you sleep - making them the most powerful modern leverage.'
-      }
+      actionItem: 'Identify your specific knowledge - what do you know that feels like play to you but looks like work to others? How could you leverage it?'
     }
   },
   {
@@ -724,13 +682,7 @@ For non-perishable things, life expectancy increases with age:
 - Seek asymmetric opportunities
 - Avoid path-dependent careers`,
       keyTakeaway: 'Antifragility means benefiting from volatility. Build portfolios and careers with the barbell strategy: extremely safe core plus small high-upside bets.',
-      actionItem: 'Assess your current financial structure. Is it fragile, robust, or antifragile? What one change would make it more antifragile?',
-      quiz: {
-        question: 'What is the "barbell strategy" in Taleb\'s framework?',
-        options: ['Balanced moderate-risk investments', 'Combining extremely safe assets with highly speculative bets, nothing in the middle', 'Only investing in blue-chip stocks', 'Avoiding all risk'],
-        correct: 1,
-        explanation: 'The barbell strategy combines ultra-safe assets (85-90%) with highly speculative bets (10-15%), avoiding the deceptively "moderate" middle ground that often carries hidden risks.'
-      }
+      actionItem: 'Assess your current financial structure. Is it fragile, robust, or antifragile? What one change would make it more antifragile?'
     }
   },
   {
@@ -824,13 +776,7 @@ Perception → Action → Reality Change → New Perception → New Action
 Not predicting what will happen.
 Identifying what CANNOT continue indefinitely.`,
       keyTakeaway: 'Soros\'s reflexivity shows how market perceptions can change fundamentals, creating self-reinforcing boom-bust cycles that eventually collapse when reality diverges too far.',
-      actionItem: 'Identify one current market trend that might be reflexive - where perceptions are actively shaping fundamentals. What might eventually cause reversal?',
-      quiz: {
-        question: 'What is "reflexivity" in Soros\'s theory?',
-        options: ['Markets always reflect true value', 'Participants\' perceptions and actions change the fundamentals, creating feedback loops', 'Markets cannot be predicted', 'All market participants think alike'],
-        correct: 1,
-        explanation: 'Reflexivity describes how market participants aren\'t passive observers - their biased perceptions lead to actions that actually change the fundamentals, creating self-reinforcing feedback loops.'
-      }
+      actionItem: 'Identify one current market trend that might be reflexive - where perceptions are actively shaping fundamentals. What might eventually cause reversal?'
     }
   },
   {
@@ -934,13 +880,7 @@ The billionaires we've studied share common traits:
 
 These principles matter more than specific tactics.`,
       keyTakeaway: 'Building wealth requires integrating multiple billionaire frameworks: systematic decision-making, long-term value orientation, mental models, cycle awareness, antifragility, and leverage - into your personal system.',
-      actionItem: 'Write a one-page personal investment philosophy document. Include your principles, circle of competence, time horizon, and decision-making process.',
-      quiz: {
-        question: 'What do all the billionaire investors studied in this module have in common?',
-        options: ['They all use the same strategy', 'They all got lucky', 'Long-term orientation, systematic thinking, emotional discipline, and continuous learning', 'They all invest only in stocks'],
-        correct: 2,
-        explanation: 'Despite different specific strategies, billionaire investors share: long-term thinking, systematic approaches, emotional discipline, continuous learning, independent thinking, and comfort with uncertainty.'
-      }
+      actionItem: 'Write a one-page personal investment philosophy document. Include your principles, circle of competence, time horizon, and decision-making process.'
     }
   }
 ];

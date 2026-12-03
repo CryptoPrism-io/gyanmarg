@@ -1,6 +1,6 @@
-import type { Lesson } from '@/types';
+import type { PathwayLesson } from '@/types';
 
-export const mindsetLessons: Lesson[] = [
+export const mindsetLessons: PathwayLesson[] = [
   {
     id: 'mm-mindset-001',
     title: 'Fixed vs Growth Mindset',
@@ -50,33 +50,7 @@ Your mindset isn't just a personality trait - it's a choice you make moment to m
 Dweck found that replacing "I failed" with "I haven't succeeded yet" fundamentally changes how people approach challenges. "Not yet" acknowledges the current state while leaving room for future growth.`,
       keyTakeaway: 'Your beliefs about whether abilities are fixed or developable profoundly shape your motivation, effort, and ultimate success.',
       actionItem: 'Identify one area where you\'ve had a fixed mindset. Reframe it with "I\'m not good at this yet" and list three specific actions to improve.',
-    },
-    quiz: [
-      {
-        id: 'mm-mindset-001-q1',
-        question: 'According to Carol Dweck, what is the primary difference between fixed and growth mindsets?',
-        options: [
-          'Fixed mindset people are less intelligent than growth mindset people',
-          'Fixed mindset believes abilities are unchangeable; growth mindset believes abilities can be developed',
-          'Growth mindset people never experience failure',
-          'Fixed mindset is better for simple tasks while growth mindset is better for complex ones'
-        ],
-        correctAnswer: 1,
-        explanation: 'The core distinction is the belief about whether abilities are fixed traits or can be developed through effort and learning.'
-      },
-      {
-        id: 'mm-mindset-001-q2',
-        question: 'How does a person with a growth mindset typically respond to failure?',
-        options: [
-          'They blame external circumstances',
-          'They give up and try something easier',
-          'They see it as information for learning and growth',
-          'They hide the failure from others'
-        ],
-        correctAnswer: 2,
-        explanation: 'Growth mindset individuals view failures as learning opportunities rather than as evidence of inadequacy.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-mindset-002',
@@ -125,21 +99,7 @@ Start by catching yourself when you make fixed statements. Pause. Add "yet" or r
 Each time you reframe a failure, you're not just changing that moment - you're building a mental habit. People who consistently use growth framing attempt more challenges, persist longer, and ultimately achieve more. The word "yet" is a promise to yourself that the story isn't over.`,
       keyTakeaway: 'Adding "yet" to statements of inability transforms them from verdicts into pathways, keeping the door open for growth and learning.',
       actionItem: 'For one week, keep a "Yet Journal." Each time you catch yourself thinking "I can\'t do X," write down the reframed version: "I can\'t do X yet, and here\'s my next step to learn."',
-    },
-    quiz: [
-      {
-        id: 'mm-mindset-002-q1',
-        question: 'What is the "tyranny of now" that Carol Dweck describes?',
-        options: [
-          'The pressure to complete tasks immediately',
-          'Being gripped by the feeling that current failure is permanent and defining',
-          'The modern addiction to instant gratification',
-          'Having too many tasks to complete at once'
-        ],
-        correctAnswer: 1,
-        explanation: 'The tyranny of now refers to the fixed mindset trap of viewing current inability or failure as a permanent verdict on one\'s capabilities.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-mindset-003',
@@ -198,33 +158,7 @@ This approach requires more mental energy than analogical thinking. You can't us
 The best thinkers use both methods. They use analogy for routine decisions and first principles when analogy fails or when they need breakthrough solutions.`,
       keyTakeaway: 'First principles thinking breaks problems into fundamental truths and rebuilds solutions from scratch, enabling innovations impossible through incremental improvement.',
       actionItem: 'Choose a problem you\'ve been stuck on. List all your assumptions about it. Then identify which assumptions are truly fundamental versus which are just conventions you\'ve accepted.',
-    },
-    quiz: [
-      {
-        id: 'mm-mindset-003-q1',
-        question: 'What distinguishes first principles thinking from reasoning by analogy?',
-        options: [
-          'First principles is faster and more efficient',
-          'Analogy uses fundamental truths while first principles uses patterns',
-          'First principles breaks problems into basic truths and builds up; analogy copies existing patterns',
-          'There is no real difference between the two approaches'
-        ],
-        correctAnswer: 2,
-        explanation: 'First principles reasoning identifies fundamental truths and builds solutions from scratch, while analogical reasoning follows existing patterns and makes incremental changes.'
-      },
-      {
-        id: 'mm-mindset-003-q2',
-        question: 'Why shouldn\'t you use first principles thinking for every decision?',
-        options: [
-          'It only works for business problems',
-          'It requires significantly more mental energy than analogical thinking',
-          'It always produces worse results than analogy',
-          'It can only be used by experts in philosophy'
-        ],
-        correctAnswer: 1,
-        explanation: 'First principles thinking is mentally demanding and time-consuming, making it best reserved for important problems where conventional approaches have failed.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-mindset-004',
@@ -294,21 +228,7 @@ The most robust plans come from both approaches. First, develop your forward str
 Inversion tells you what to avoid but doesn't always reveal what to do. You need both - a positive vision to move toward and a clear understanding of the pitfalls to avoid.`,
       keyTakeaway: 'Inversion flips problems around, revealing failure modes and obstacles that forward thinking often misses, leading to more robust solutions.',
       actionItem: 'Take your most important current goal. Write down ten ways you could guarantee failure. Then commit to avoiding at least the top three failure modes.',
-    },
-    quiz: [
-      {
-        id: 'mm-mindset-004-q1',
-        question: 'What is the core principle behind inversion as a mental model?',
-        options: [
-          'Always do the opposite of what others recommend',
-          'Think about how to fail at something, then avoid those paths',
-          'Reverse the order of steps in any process',
-          'Focus only on negative outcomes'
-        ],
-        correctAnswer: 1,
-        explanation: 'Inversion involves identifying what would cause failure and then deliberately avoiding those failure modes, rather than only thinking about what would cause success.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-mindset-005',
@@ -370,21 +290,7 @@ Your circle isn't fixed - you can expand it through deliberate effort. But expan
 Don't pretend your circle has expanded before it actually has.`,
       keyTakeaway: 'Knowing the boundaries of your expertise is more important than the size of that expertise; staying within your circle prevents costly mistakes.',
       actionItem: 'Map your circle of competence. List 3-5 areas where you have genuine expertise. Then identify one area where you\'ve been operating outside your circle and decide whether to stay out or invest in expanding your knowledge.',
-    },
-    quiz: [
-      {
-        id: 'mm-mindset-005-q1',
-        question: 'According to Warren Buffett, what is most important about your circle of competence?',
-        options: [
-          'Making it as large as possible',
-          'Knowing its boundaries',
-          'Never trying to expand it',
-          'Keeping it a secret from competitors'
-        ],
-        correctAnswer: 1,
-        explanation: 'Buffett emphasizes that the size of your circle isn\'t as important as knowing where its edges are - where your competence ends and incompetence begins.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-mindset-006',
@@ -449,33 +355,7 @@ Second-order effects often take time to emerge. Something that looks good in the
 Howard Marks of Oaktree Capital says: "First-level thinking is simplistic and superficial... Second-level thinking is deep, complex, and convoluted."`,
       keyTakeaway: 'Second-order thinking reveals the hidden consequences of decisions - the ripple effects that often matter more than the immediate impact.',
       actionItem: 'For your next significant decision, create a simple decision tree. Map out at least two levels of consequences for each major option before deciding.',
-    },
-    quiz: [
-      {
-        id: 'mm-mindset-006-q1',
-        question: 'What does the "Cobra Effect" illustrate about decision-making?',
-        options: [
-          'Simple problems require simple solutions',
-          'Incentives always work as intended',
-          'Solutions can make problems worse when second-order effects are ignored',
-          'Government intervention is always ineffective'
-        ],
-        correctAnswer: 2,
-        explanation: 'The Cobra Effect shows how first-order thinking (bounty = fewer cobras) missed the second-order effect (people breeding cobras), ultimately worsening the problem.'
-      },
-      {
-        id: 'mm-mindset-006-q2',
-        question: 'What question best characterizes second-order thinking?',
-        options: [
-          'What is the immediate result?',
-          'What will happen first?',
-          'And then what?',
-          'Who will be affected?'
-        ],
-        correctAnswer: 2,
-        explanation: '"And then what?" is the defining question of second-order thinking - it pushes beyond immediate effects to explore consequences of consequences.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-mindset-007',
@@ -534,21 +414,7 @@ In learning: What you "know" is a map. Stay curious about what the map might be 
 Even this concept - "the map is not the territory" - is itself a map. It's a useful model, not the complete truth about truth. Hold even your meta-models lightly.`,
       keyTakeaway: 'Our mental models, theories, and beliefs are useful simplifications of reality, not reality itself - and confusing the two leads to errors.',
       actionItem: 'Identify one belief you hold strongly. Ask yourself: "What might this map be leaving out? What evidence would show this map is incomplete?"',
-    },
-    quiz: [
-      {
-        id: 'mm-mindset-007-q1',
-        question: 'Why do maps (mental models) necessarily differ from the territory (reality)?',
-        options: [
-          'Map-makers are always biased',
-          'Maps are simplifications that must leave out details to be useful',
-          'Reality is impossible to understand',
-          'Maps are created by unreliable sources'
-        ],
-        correctAnswer: 1,
-        explanation: 'Maps must simplify to be useful - a perfectly detailed map would be as complex as reality itself. This necessary simplification means something is always left out.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-mindset-008',
@@ -603,21 +469,7 @@ Occam's Razor itself is a simple heuristic. It doesn't always apply, but it usua
 In decision making, when you're choosing between explanations or strategies, ask: "What's the simplest version that could work?" Start there. Add complexity only as the evidence demands it.`,
       keyTakeaway: 'When multiple explanations work equally well, prefer the simpler one - fewer assumptions mean fewer opportunities for error.',
       actionItem: 'Review a complex problem you\'re facing. Write down your current explanation. Then ask: "What\'s the simplest explanation that fits the facts?" Compare the two.',
-    },
-    quiz: [
-      {
-        id: 'mm-mindset-008-q1',
-        question: 'What does Occam\'s Razor actually state?',
-        options: [
-          'The simplest explanation is always correct',
-          'Complex problems require complex solutions',
-          'Among explanations with equal predictive power, prefer the simpler one',
-          'Always choose the fastest solution'
-        ],
-        correctAnswer: 2,
-        explanation: 'Occam\'s Razor is about choosing between competing explanations of equal power - prefer simplicity because it\'s more robust and testable, not because simple is always right.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-mindset-009',
@@ -672,33 +524,7 @@ Science works because it institutionalizes disconfirmation. Peer review exists t
 You can apply this method to your own thinking. Treat your beliefs as hypotheses to be tested, not truths to be defended.`,
       keyTakeaway: 'We naturally seek confirming evidence; actively seeking disconfirmation is unnatural but essential for accurate beliefs.',
       actionItem: 'Choose one strongly held belief. Spend 30 minutes actively searching for the best arguments against it. Note what you learn.',
-    },
-    quiz: [
-      {
-        id: 'mm-mindset-009-q1',
-        question: 'What is the most effective way to test a hypothesis according to the Wason Selection Task?',
-        options: [
-          'Find as many confirming examples as possible',
-          'Look for evidence that would disconfirm the hypothesis',
-          'Ask experts who agree with you',
-          'Trust your intuition about whether it\'s true'
-        ],
-        correctAnswer: 1,
-        explanation: 'The Wason task showed that trying to disconfirm a hypothesis is more logically rigorous than seeking confirmation, though people naturally prefer confirmation.'
-      },
-      {
-        id: 'mm-mindset-009-q2',
-        question: 'What does it mean to "steelman" an opposing argument?',
-        options: [
-          'Attack its weakest points',
-          'Ignore it completely',
-          'Make it as strong as possible before arguing against it',
-          'Find a steel worker to explain it'
-        ],
-        correctAnswer: 2,
-        explanation: 'Steelmanning means constructing the strongest version of an opposing argument, ensuring you engage with the best version of ideas you disagree with.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-mindset-010',
@@ -753,21 +579,7 @@ The more you learn, the more you realize how much you don't know. This can be di
 Embrace the uncertainty. Trade false confidence for calibrated doubt. You'll be more accurate, more open to learning, and ultimately more competent.`,
       keyTakeaway: 'Incompetence prevents people from recognizing their incompetence; true expertise brings awareness of vast unknowns.',
       actionItem: 'Rate your confidence in a skill from 1-10. Then take an objective assessment (test, peer review, measurable performance). Compare your rating to reality.',
-    },
-    quiz: [
-      {
-        id: 'mm-mindset-010-q1',
-        question: 'Why do people with low ability often overestimate their competence?',
-        options: [
-          'They are more confident by nature',
-          'They deliberately inflate their abilities',
-          'They lack the knowledge needed to recognize their own incompetence',
-          'Low ability people are more optimistic'
-        ],
-        correctAnswer: 2,
-        explanation: 'The Dunning-Kruger effect shows that the same skills needed to perform well are needed to recognize poor performance - incompetent people lack both.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-mindset-011',
@@ -822,33 +634,7 @@ Sometimes persistence is valuable. The skill is distinguishing between valuable 
 True grit is continuing despite difficulty when the path is right. Sunk cost fallacy is continuing despite difficulty when the path is wrong.`,
       keyTakeaway: 'Past investments cannot be recovered - only future value should guide future decisions. The courage to quit is often wisdom.',
       actionItem: 'Identify something you\'re continuing primarily because of past investment. Apply the clean slate test: would you start it today? If not, what would it take to quit?',
-    },
-    quiz: [
-      {
-        id: 'mm-mindset-011-q1',
-        question: 'What makes something a "sunk cost"?',
-        options: [
-          'It was a bad investment from the start',
-          'It cannot be recovered regardless of future decisions',
-          'It was an underwater investment',
-          'It was spent too slowly'
-        ],
-        correctAnswer: 1,
-        explanation: 'A sunk cost is any past cost that cannot be recovered no matter what you do next - which is why it should not influence future decisions.'
-      },
-      {
-        id: 'mm-mindset-011-q2',
-        question: 'What is the "clean slate test" for sunk cost decisions?',
-        options: [
-          'Start with a blank piece of paper',
-          'Ask if you would begin this project today with current knowledge',
-          'Clear your mind through meditation',
-          'Ignore all past information'
-        ],
-        correctAnswer: 1,
-        explanation: 'The clean slate test asks whether you would start the project now if you hadn\'t already invested - removing the bias of sunk costs from the decision.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-mindset-012',
@@ -899,21 +685,7 @@ Sometimes the best learning comes from studying failures directly. Instead of as
 Survivorship bias should make us humble. Much of what we call wisdom might be luck, visible only because the advisor survived to share it. Hold advice loosely, including this advice.`,
       keyTakeaway: 'We see winners who used certain strategies but not the losers who used the same strategies - making success look more achievable and predictable than it is.',
       actionItem: 'Think of a successful person whose methods you admire. Research how many others tried similar approaches and failed. Adjust your expectations accordingly.',
-    },
-    quiz: [
-      {
-        id: 'mm-mindset-012-q1',
-        question: 'In the WWII aircraft example, why did Abraham Wald recommend armoring the places WITHOUT bullet holes?',
-        options: [
-          'Those areas were weaker structurally',
-          'The planes they studied survived; bullet holes showed non-fatal hit locations',
-          'Bullet holes indicated areas that needed to be light for flight',
-          'It was a random recommendation'
-        ],
-        correctAnswer: 1,
-        explanation: 'The surviving planes showed where planes could be hit and survive. The planes that didn\'t survive (invisible data) were likely hit in the areas without holes.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-mindset-013',
@@ -978,33 +750,7 @@ Build your life so that ordinary stressors make you stronger. This means:
 - Avoiding single points of failure`,
       keyTakeaway: 'Antifragile systems actually benefit from volatility and stress - design your life and decisions to gain from disorder rather than just survive it.',
       actionItem: 'Identify one area of your life that is fragile (would break under stress). Design a modification that would make it at least robust, ideally antifragile.',
-    },
-    quiz: [
-      {
-        id: 'mm-mindset-013-q1',
-        question: 'What distinguishes antifragility from robustness?',
-        options: [
-          'Antifragile things are harder to break',
-          'Robust things get stronger from stress; antifragile things just survive',
-          'Antifragile things benefit from stress; robust things merely survive it',
-          'There is no real difference'
-        ],
-        correctAnswer: 2,
-        explanation: 'Robust systems survive stress unchanged, while antifragile systems actually improve from stress and volatility.'
-      },
-      {
-        id: 'mm-mindset-013-q2',
-        question: 'What is the "barbell strategy" for antifragility?',
-        options: [
-          'Working out at the gym regularly',
-          'Taking moderate risks consistently',
-          'Combining extreme safety with extreme risk-taking, avoiding the middle',
-          'Balancing work and life equally'
-        ],
-        correctAnswer: 2,
-        explanation: 'The barbell strategy combines ultra-safe positions with small speculative bets, avoiding the middle ground that offers neither security nor upside.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-mindset-014',
@@ -1061,21 +807,7 @@ We're biased toward addition. Studies show that people prefer to add features ra
 Overcome this bias by explicitly considering subtraction for every problem. Ask "What could I remove?" before asking "What could I add?"`,
       keyTakeaway: 'Often the best way to improve is not to add something new but to remove what is causing harm - subtraction is underrated.',
       actionItem: 'Create a "Stop Doing" list. Identify three activities, commitments, or habits that drain your energy without adding value. Eliminate at least one this week.',
-    },
-    quiz: [
-      {
-        id: 'mm-mindset-014-q1',
-        question: 'Why does via negativa often work better than adding solutions?',
-        options: [
-          'Negative thinking is more realistic',
-          'Subtraction is simpler and we understand harm better than optimal improvement',
-          'Addition is always bad',
-          'Negative emotions are more powerful'
-        ],
-        correctAnswer: 1,
-        explanation: 'Via negativa works because subtraction eliminates complexity and hidden costs, and we often know what harms us better than what the optimal positive solution would be.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-mindset-015',
@@ -1140,33 +872,7 @@ There's knowing the name of something versus knowing the thing itself. Many peop
 As Feynman said: "The first principle is that you must not fool yourself - and you are the easiest person to fool."`,
       keyTakeaway: 'If you cannot explain something simply, you do not understand it - teaching forces the deep processing that creates genuine comprehension.',
       actionItem: 'Choose a concept from this module. Explain it in writing as if teaching a smart 12-year-old. Where you struggle to explain simply, you\'ve found your learning edge.',
-    },
-    quiz: [
-      {
-        id: 'mm-mindset-015-q1',
-        question: 'What happens when you can\'t explain a concept simply during the Feynman Technique?',
-        options: [
-          'The concept is too complex to simplify',
-          'You\'ve identified a gap in your understanding that needs work',
-          'You should use more technical language',
-          'You should move on to another topic'
-        ],
-        correctAnswer: 1,
-        explanation: 'Struggling to explain simply reveals gaps in understanding - the technique uses this difficulty as a diagnostic tool to identify what needs more study.'
-      },
-      {
-        id: 'mm-mindset-015-q2',
-        question: 'Why does the Feynman Technique require explaining without jargon?',
-        options: [
-          'Jargon is always wrong',
-          'Simple words sound better',
-          'Jargon can hide confusion - simple explanation requires real understanding',
-          'Children don\'t like jargon'
-        ],
-        correctAnswer: 2,
-        explanation: 'Jargon lets you describe something without understanding it. Forcing simple language forces you to actually understand the underlying concepts and relationships.'
-      }
-    ]
+    }
   }
 ];
 

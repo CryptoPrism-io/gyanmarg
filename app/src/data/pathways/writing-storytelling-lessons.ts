@@ -75,18 +75,7 @@ This pattern works because **it reflects real psychological growth**. Every succ
 - **Personal essay**: Struggle (ordeal) → Insight (reward) → Transformation (return)
 - **Marketing campaign**: Customer pain point → Product as mentor → Better life as elixir`,
       keyTakeaway: "The Hero's Journey is a universal story structure that resonates because it mirrors the psychological pattern of growth and transformation.",
-      actionItem: "Map your own life onto the Hero's Journey. What was your 'call to adventure' in your career or passion? What's your 'ordeal'?",
-      quiz: {
-        question: "According to Joseph Campbell, what does the 'cave you fear to enter' represent?",
-        options: [
-          "The source of your greatest growth and reward",
-          "A literal dangerous place to avoid",
-          "The ordinary world before adventure begins",
-          "The final battle with the antagonist"
-        ],
-        correct: 0,
-        explanation: "Campbell taught that the thing we fear most—our greatest challenge—often holds the treasure we seek, whether that's wisdom, strength, or transformation."
-      }
+      actionItem: "Map your own life onto the Hero's Journey. What was your 'call to adventure' in your career or passion? What's your 'ordeal'?"
     }
   },
   {
@@ -182,18 +171,7 @@ Notice how each "because of that" escalates the conflict. This chain reaction cr
 
 In copywriting and business storytelling, conflict equals **the problem your audience faces**. No problem? No reason to keep reading. Make them feel the pain before you offer the cure.`,
       keyTakeaway: "Conflict is the engine of storytelling—without meaningful obstacles and escalating stakes, there is no story worth telling.",
-      actionItem: "Take a boring statement like 'She went to the store.' Add three levels of conflict to transform it into a compelling scene.",
-      quiz: {
-        question: "What did William Faulkner say was the only thing worth writing about?",
-        options: [
-          "The human heart in conflict with itself",
-          "The triumph of good over evil",
-          "The beauty of the natural world",
-          "The corruption of modern society"
-        ],
-        correct: 0,
-        explanation: "Faulkner believed the most compelling stories come from internal psychological conflict—the human heart at war with itself."
-      }
+      actionItem: "Take a boring statement like 'She went to the store.' Add three levels of conflict to transform it into a compelling scene."
     }
   },
   {
@@ -240,18 +218,7 @@ The second version lets readers **experience** Sarah's anxiety through observabl
 
 **Stephen King's Test**: If you wrote "He was afraid," find three concrete details that prove it without using the word "afraid."`,
       keyTakeaway: "Show, don't tell means revealing emotion through sensory details, body language, and action rather than stating feelings directly.",
-      actionItem: "Rewrite this sentence without the emotion word: 'Maria was excited about her first day.' Use only actions and sensory details.",
-      quiz: {
-        question: "What is Hemingway's 'Iceberg Principle' in writing?",
-        options: [
-          "Most of the story's meaning should be implied beneath the surface",
-          "Stories should be cold and emotionless like ice",
-          "Only the most important facts should be included",
-          "Writing should be as clear as crystal"
-        ],
-        correct: 0,
-        explanation: "Hemingway believed in omitting obvious emotions and letting readers infer deeper meaning from what's shown, like an iceberg with seven-eighths hidden underwater."
-      }
+      actionItem: "Rewrite this sentence without the emotion word: 'Maria was excited about her first day.' Use only actions and sensory details."
     }
   },
   {
@@ -307,18 +274,7 @@ A universal truth that promises we're about to see a uniquely unhappy family.
 
 **Your First Sentence Test**: Does it create curiosity? Does it promise something worth reading? Would you keep reading if someone else wrote it?`,
       keyTakeaway: "Your opening line must create immediate curiosity through action, mystery, compelling voice, or clear stakes—you have seconds to hook readers.",
-      actionItem: "Write five different opening sentences for the same story. Which type of hook does each use? Which is most effective?",
-      quiz: {
-        question: "What did Kurt Vonnegut advise about where to start a story?",
-        options: [
-          "Start as close to the end as possible",
-          "Start with detailed character descriptions",
-          "Start with the protagonist's childhood",
-          "Start with a dramatic weather description"
-        ],
-        correct: 0,
-        explanation: "Vonnegut advocated starting stories late in the action, cutting unnecessary setup and jumping straight to the compelling conflict."
-      }
+      actionItem: "Write five different opening sentences for the same story. Which type of hook does each use? Which is most effective?"
     }
   },
   {
@@ -386,18 +342,7 @@ The action beat conveys anger better than the adverb ever could.
 
 The rhythm and content make speakers clear without "he said" / "she said" cluttering the page.`,
       keyTakeaway: "Great dialogue sounds natural while being more focused than real speech, uses subtext and action beats instead of adverbs, and gives each character a distinct voice.",
-      actionItem: "Listen to a real conversation (or TV show) and transcribe it exactly. Then rewrite it for fiction, cutting 30% while keeping it natural.",
-      quiz: {
-        question: "According to Elmore Leonard, what dialogue tag should you almost always use?",
-        options: [
-          "'Said' without adverbs",
-          "'Exclaimed' for emphasis",
-          "'Shouted' and 'whispered' for variety",
-          "No dialogue tags at all"
-        ],
-        correct: 0,
-        explanation: "Leonard believed 'said' is invisible to readers and keeps focus on the dialogue itself, while fancier tags and adverbs distract from the words."
-      }
+      actionItem: "Listen to a real conversation (or TV show) and transcribe it exactly. Then rewrite it for fiction, cutting 30% while keeping it natural."
     }
   },
   {
@@ -458,18 +403,7 @@ The protagonist uses everything learned to face the main conflict, achieves tran
 
 **Syd Field**, the screenwriting guru, called these act breaks **plot points**—moments of no return that spin the story in a new direction.`,
       keyTakeaway: "The three-act structure provides psychological pacing that mirrors how humans process change: setup, escalating confrontation, and resolution with transformation.",
-      actionItem: "Outline a story from your life using three-act structure. What was your inciting incident? Your midpoint revelation? Your climax and resolution?",
-      quiz: {
-        question: "What should happen at the midpoint of a three-act story?",
-        options: [
-          "A major revelation, victory, or setback that raises stakes and spins the story in a new direction",
-          "The final climactic battle between protagonist and antagonist",
-          "The first time the protagonist and antagonist meet",
-          "A quiet moment of reflection before the action resumes"
-        ],
-        correct: 0,
-        explanation: "The midpoint should flip something significant—a false victory, major betrayal, or revelation—that raises stakes and prevents the middle from sagging."
-      }
+      actionItem: "Outline a story from your life using three-act structure. What was your inciting incident? Your midpoint revelation? Your climax and resolution?"
     }
   }
 ];
@@ -606,18 +540,7 @@ Resist the urge to front-load backstory. **The best time to reveal backstory is 
 - **"Self-Editing for Fiction Writers" by Browne & King** \u2014 Chapter on flashbacks and when to cut them
 - **"Bird by Bird" by Anne Lamott** \u2014 On getting to know characters through "shitty first drafts"`,
       keyTakeaway: 'Effective backstory follows the Wound-Belief-Behavior chain and is revealed gradually through behavioral clues, not info-dumps or flashbacks.',
-      actionItem: 'Create a Wound-Belief-Behavior chain for a character. Then write a scene that reveals the wound entirely through present-tense behavior\u2014no flashbacks allowed.',
-      quiz: {
-        question: 'A character flinches whenever someone raises their voice, avoids conflict at all costs, and always sits nearest the exit. A writer reveals in chapter 15 that they grew up with an abusive parent. What backstory technique is being used?',
-        options: [
-          'Behavioral clues revealed gradually, with full backstory delayed until the reader needs it',
-          'Info-dumping through internal monologue',
-          'Flashback sequences inserted at regular intervals',
-          'Having another character explain the backstory in dialogue'
-        ],
-        correct: 0,
-        explanation: 'The writer plants behavioral clues (flinching, conflict avoidance, sitting near exits) that create a question in the reader\'s mind, then reveals the full backstory only when it\'s most impactful to the plot.'
-      }
+      actionItem: 'Create a Wound-Belief-Behavior chain for a character. Then write a scene that reveals the wound entirely through present-tense behavior\u2014no flashbacks allowed.'
     }
   },
   {
@@ -702,18 +625,7 @@ If your plot and character arc are running on separate tracks, one of them is un
 - **"Write Your Novel From the Middle" by James Scott Bell** \u2014 The Mirror Moment concept
 - **"Save the Cat" by Blake Snyder** \u2014 Beat sheet method for tracking character transformation alongside plot`,
       keyTakeaway: 'Character arcs come in three types\u2014positive change, negative change, and flat\u2014and transformation must happen gradually through escalating challenges, not sudden switches.',
-      actionItem: 'Identify the character arc in a movie you watched recently. Was it positive, negative, or flat? Find the specific scene where the character makes their defining choice.',
-      quiz: {
-        question: 'Walter White starts as a sympathetic chemistry teacher and ends as a ruthless drug lord. What type of character arc does this represent?',
-        options: [
-          'Flat arc\u2014he was always a villain hiding behind a mask',
-          'Positive change arc\u2014he became more powerful and successful',
-          'Negative change arc\u2014he surrendered to a false belief under pressure',
-          'No arc\u2014the show is purely plot-driven'
-        ],
-        correct: 2,
-        explanation: 'Walter White follows a classic negative change arc (tragedy). He had legitimate grievances, but pressure and temptation led him to embrace the false belief that power and ego matter more than family and morality.'
-      }
+      actionItem: 'Identify the character arc in a movie you watched recently. Was it positive, negative, or flat? Find the specific scene where the character makes their defining choice.'
     }
   },
   {
@@ -896,18 +808,7 @@ If your character\u2019s flaw doesn\u2019t drive the plot, it\u2019s decoration,
 - **"Aspects of the Novel" by E.M. Forster** \u2014 Round characters as those capable of surprising convincingly
 - **"Creating Character Arcs" by K.M. Weiland** \u2014 The Lie the Character Believes as the source of their flaw`,
       keyTakeaway: 'Character flaws should connect to the wound, generate the plot, and coexist with contradictory qualities that create the illusion of real humanity.',
-      actionItem: 'Take a character you\u2019ve written (or plan to write). Give them one flaw that directly creates the story\u2019s central problem. Then add one contradiction that makes them surprisingly human.',
-      quiz: {
-        question: 'You\u2019re writing a protagonist who is a brilliant surgeon. Which approach creates the most compelling character complexity?',
-        options: [
-          'She saves lives at work but emotionally destroys everyone close to her because she can\u2019t stop diagnosing people\u2019s weaknesses',
-          'She is excellent at surgery and also excellent at cooking, painting, and martial arts',
-          'She has a fear of spiders that has nothing to do with the medical thriller plot',
-          'She is kind to patients and kind to her family with no internal conflicts'
-        ],
-        correct: 0,
-        explanation: 'The best flaws create contradiction (healer who harms) and drive plot (her diagnostic compulsion destroys relationships she needs). Skills without tension (option B), irrelevant fears (C), and no conflict (D) don\u2019t generate story.'
-      }
+      actionItem: 'Take a character you\u2019ve written (or plan to write). Give them one flaw that directly creates the story\u2019s central problem. Then add one contradiction that makes them surprisingly human.'
     }
   },
   {
@@ -1077,18 +978,7 @@ Keep a journal where you write **one page of stream-of-consciousness** for each 
 - **"On Writing" by Stephen King** \u2014 On finding character voice through the drafting process
 - **"Bird by Bird" by Anne Lamott** \u2014 Getting to know characters through listening to them`,
       keyTakeaway: 'Distinct character voice comes from vocabulary level, sentence structure, verbal tics, and worldview filter\u2014each character should sound unique enough that dialogue tags become optional.',
-      actionItem: 'Write the same one-paragraph scene from three different character perspectives (a child, a soldier, and a poet). Focus on what each notices first and how they describe it.',
-      quiz: {
-        question: 'Two characters in your novel are having dinner. Character A is a retired professor; Character B is a streetwise teenager. Which dialogue exchange best demonstrates distinct character voices?',
-        options: [
-          'A: "The flavor profile is remarkably nuanced\u2014reminds me of a trattoria in Umbria." B: "Dude, just say it\u2019s good. Why you gotta make everything a lecture?"',
-          'A: "This food is good." B: "Yes, I agree, this food is good too."',
-          'A: "Yum, this slaps!" B: "Indeed, the cuisine is most satisfactory."',
-          'A: "The food is adequate." B: "The food is adequate as well."'
-        ],
-        correct: 0,
-        explanation: 'Option A shows distinct voices through vocabulary (\"flavor profile\" vs. \"dude\"), sentence structure (complex vs. casual), and worldview (cultural reference vs. directness). The other options either lack distinction or reverse expected patterns without justification.'
-      }
+      actionItem: 'Write the same one-paragraph scene from three different character perspectives (a child, a soldier, and a poet). Focus on what each notices first and how they describe it.'
     }
   },
   {
@@ -1184,18 +1074,7 @@ After completing your bible, run these tests:
 - **"On Writing" by Stephen King** \u2014 On why knowing characters deeply produces better first drafts
 - **"Save the Cat" by Blake Snyder** \u2014 Beat sheet integration with character arc tracking`,
       keyTakeaway: 'A Character Bible documents the wound, want vs. need, flaw, relationships, voice, and arc map\u2014creating a living reference that keeps characters consistent and compelling.',
-      actionItem: 'Complete the full Character Bible template for your protagonist. Then test them with the Party Test, Stress Test, and Contradiction Test.',
-      quiz: {
-        question: 'You\u2019ve built a character bible for a protagonist whose wound is being abandoned by their father. Which story setup best uses this wound as a plot engine?',
-        options: [
-          'The character must trust a mentor figure who keeps disappearing without explanation\u2014forcing them to confront their abandonment pattern',
-          'The character goes on a cooking competition show to prove they\u2019re the best chef',
-          'The character solves a murder mystery that has no connection to family or trust',
-          'The character lives happily with a supportive partner and faces no relationship challenges'
-        ],
-        correct: 0,
-        explanation: 'The best plots force characters to confront their wound. A disappearing mentor directly triggers abandonment fears, creating internal conflict that drives both character arc and plot. The other options don\u2019t connect the wound to the story\u2019s central challenge.'
-      }
+      actionItem: 'Complete the full Character Bible template for your protagonist. Then test them with the Party Test, Stress Test, and Contradiction Test.'
     }
   }
 ];
@@ -1392,18 +1271,7 @@ This method works beyond fiction:
 - **"Self-Editing for Fiction Writers" by Browne & King** \u2014 Scene and chapter pacing mechanics
 - **"On Writing" by Stephen King** \u2014 On narrative momentum and the "what happens next" compulsion`,
       keyTakeaway: 'The Scene & Sequel method alternates action beats (goal-conflict-disaster) with reaction beats (reaction-dilemma-decision) to create unbreakable narrative momentum.',
-      actionItem: 'Take a chapter you\u2019ve written and label each section as Scene or Sequel. Identify any spots where the chain breaks\u2014where there\u2019s no disaster driving to a sequel, or no decision driving to a new scene.',
-      quiz: {
-        question: 'Your protagonist tries to convince her boss to fund her project (Goal), her rival undermines her in the meeting (Conflict), and the boss shelves the project entirely (Disaster). What should come next using the Scene & Sequel method?',
-        options: [
-          'A Sequel: her emotional reaction, followed by weighing her options, followed by a new decision that launches the next scene',
-          'Another Scene immediately: she storms into the rival\u2019s office for a confrontation',
-          'A flashback explaining why the project matters to her',
-          'A time skip to three months later when the project is mysteriously approved'
-        ],
-        correct: 0,
-        explanation: 'After a Scene\u2019s disaster, the Sequel provides essential emotional processing (reaction), analysis of options (dilemma), and a new choice (decision) that drives the next Scene. Skipping the Sequel makes the character feel robotic; jumping ahead breaks the narrative chain.'
-      }
+      actionItem: 'Take a chapter you\u2019ve written and label each section as Scene or Sequel. Identify any spots where the chain breaks\u2014where there\u2019s no disaster driving to a sequel, or no decision driving to a new scene.'
     }
   },
   {
@@ -1506,18 +1374,7 @@ Notice the overall upward trend, the breathing room after peaks, and the highest
 - **"Hitchcock/Truffaut" by Francois Truffaut** \u2014 Hitchcock\u2019s masterclass on suspense construction
 - **"Self-Editing for Fiction Writers" by Browne & King** \u2014 Pacing through sentence and paragraph control`,
       keyTakeaway: 'Tension comes from unresolved conflict, suspense from information asymmetry, and pacing from sentence-level control\u2014great writers manipulate all three to control the reader\u2019s experience.',
-      actionItem: 'Write the same scene twice: once as a slow-paced atmospheric moment, once as a fast-paced action sequence. Notice how sentence length, detail density, and paragraph breaks change the reader\u2019s experience.',
-      quiz: {
-        question: 'You\u2019re writing a thriller scene where the protagonist enters a house not knowing a killer is hiding inside. The reader has seen the killer enter earlier. What storytelling technique is creating the tension?',
-        options: [
-          'Dramatic irony\u2014the reader knows more than the character, making every innocent action feel dangerous',
-          'Foreshadowing\u2014the writer has hinted that something bad will happen eventually',
-          'Flashback\u2014the reader remembers a previous scene with the killer',
-          'Unreliable narration\u2014the protagonist is lying to the reader'
-        ],
-        correct: 0,
-        explanation: 'This is classic dramatic irony\u2014Hitchcock\u2019s "bomb under the table." The reader\u2019s superior knowledge transforms every mundane action (hanging up a coat, pouring water) into an agonizing moment of suspense.'
-      }
+      actionItem: 'Write the same scene twice: once as a slow-paced atmospheric moment, once as a fast-paced action sequence. Notice how sentence length, detail density, and paragraph breaks change the reader\u2019s experience.'
     }
   },
   {
@@ -1704,18 +1561,7 @@ The best openings contain the entire story in miniature. *The Great Gatsby\u2019
 - **"Save the Cat" by Blake Snyder** \u2014 The opening image as thematic thesis
 - **"Self-Editing for Fiction Writers" by Browne & King** \u2014 Chapter on resisting the urge to explain`,
       keyTakeaway: 'A great opening chapter makes five promises\u2014genre, voice, stakes, character, and question\u2014while starting in action and resisting the urge to over-explain.',
-      actionItem: 'Read the first chapter of three different novels. Identify which of the five promises each opening makes successfully. Which is the strongest hook, and why?',
-      quiz: {
-        question: 'You\u2019re writing the opening chapter of a mystery novel. Which approach best serves the genre while hooking the reader?',
-        options: [
-          'Open with the detective discovering a body in an unexpected location, raising immediate questions about who, why, and how',
-          'Begin with three pages of the detective\u2019s childhood to explain why they became a detective',
-          'Start with a detailed description of the city where the story takes place',
-          'Open with the detective waking up, making coffee, and driving to work before anything happens'
-        ],
-        correct: 0,
-        explanation: 'A mystery opening should deliver on the genre promise immediately\u2014a body, a question, a puzzle. Backstory, setting descriptions, and routine scenes can wait until the reader is already invested in the central mystery.'
-      }
+      actionItem: 'Read the first chapter of three different novels. Identify which of the five promises each opening makes successfully. Which is the strongest hook, and why?'
     }
   },
   {
@@ -1910,18 +1756,7 @@ Take a single story premise and write three different endings: resolved, open, a
 - **"On Writing" by Stephen King** \u2014 On letting endings grow organically from the story
 - **"Aspects of the Novel" by E.M. Forster** \u2014 On pattern, rhythm, and the reader\u2019s sense of completion`,
       keyTakeaway: 'Great endings force a defining character choice, carry real cost, and crystallize the story\u2019s meaning\u2014the final line should resonate with the weight of everything that came before.',
-      actionItem: 'Write the final paragraph of a story you\u2019re working on (even if the rest isn\u2019t finished). Does it echo the opening? Does it embody the theme? Does the last sentence carry accumulated weight?',
-      quiz: {
-        question: 'In Casablanca, Rick sends Ilsa away with her husband instead of keeping her. What makes this a powerful climax rather than simply a plot twist?',
-        options: [
-          'It forces Rick to sacrifice what he wants (Ilsa) to become who he needs to be (an idealist who fights for the greater good)',
-          'It surprises the audience because they expected a happy romantic ending',
-          'It sets up a potential sequel where Rick and Ilsa might reunite',
-          'It proves that Rick never really loved Ilsa in the first place'
-        ],
-        correct: 0,
-        explanation: 'The power of Casablanca\u2019s ending lies in the convergence of external sacrifice and internal transformation. Rick\u2019s choice isn\u2019t just a plot event\u2014it\u2019s the completion of his character arc from cynicism back to idealism, proving that great climaxes are about character, not surprise.'
-      }
+      actionItem: 'Write the final paragraph of a story you\u2019re working on (even if the rest isn\u2019t finished). Does it echo the opening? Does it embody the theme? Does the last sentence carry accumulated weight?'
     }
   },
   {
@@ -2021,18 +1856,7 @@ The blueprint isn\u2019t a cage. It\u2019s a map. And a map doesn\u2019t tell yo
 - **"2k to 10k" by Rachel Aaron** \u2014 Practical outlining methods for productive writing
 - **"Techniques of the Selling Writer" by Dwight Swain** \u2014 Scene-sequel chains as architectural foundation`,
       keyTakeaway: 'A complete plot architecture maps structure, scene chains, tension curves, subplot integration, and opening/closing bookends\u2014creating a blueprint that supports both planning and revision.',
-      actionItem: 'Complete the full Plot Architecture Template for an original story. Use the five tests (Domino, Escalation, Midpoint, Convergence, Bookend) to verify your structure is sound.',
-      quiz: {
-        question: 'You\u2019ve outlined a thriller where the protagonist faces three obstacles in Act 2, but beta readers say the middle feels repetitive. Applying the Plot Architecture principles, what\u2019s the most likely structural problem?',
-        options: [
-          'The obstacles are similar in type and cost\u2014they need to escalate in stakes and force different character responses',
-          'There aren\u2019t enough obstacles\u2014you need at least ten in Act 2',
-          'The obstacles are too different\u2014they should all relate to the same type of challenge',
-          'The middle needs more flashbacks to break up the repetition'
-        ],
-        correct: 0,
-        explanation: 'Repetitive middles usually result from obstacles that don\u2019t escalate in cost or type. Each obstacle should demand more from the protagonist than the last and force them to respond differently, revealing new dimensions of character while driving the transformation arc forward.'
-      }
+      actionItem: 'Complete the full Plot Architecture Template for an original story. Use the five tests (Domino, Escalation, Midpoint, Convergence, Bookend) to verify your structure is sound.'
     }
   }
 ];
@@ -2204,18 +2028,7 @@ Notice: the vernacular rhythm, the incantatory repetition of "gather," the way "
 - **"On Writing" by Stephen King** \u2014 The toolbox approach to sentence-level craft
 - **"Reading Like a Writer" by Francine Prose** \u2014 Close reading of sentence-level craft in great literature`,
       keyTakeaway: 'Prose has musicality created by varying sentence length, mixing structural patterns, and attending to sound\u2014read your work aloud to hear the rhythm your reader will feel.',
-      actionItem: 'Take a paragraph of your writing and read it aloud. Identify any sequences where sentence lengths are too uniform. Revise to create rhythmic variation that matches the emotional content.',
-      quiz: {
-        question: 'A writer uses five consecutive sentences of nearly identical length and structure. What effect does this create?',
-        options: [
-          'A droning, monotonous rhythm that loses the reader\u2019s attention\u2014variation is needed to create music',
-          'A powerful, rhythmic effect similar to poetry',
-          'A fast-paced, thriller-like reading experience',
-          'No noticeable effect\u2014readers don\u2019t perceive sentence rhythm'
-        ],
-        correct: 0,
-        explanation: 'As Gary Provost\u2019s famous passage demonstrates, several sentences of identical length create a monotonous drone. The ear demands variety. Rhythmic prose requires mixing short and long sentences, fragments and flowing phrases, to create the musicality readers feel even when reading silently.'
-      }
+      actionItem: 'Take a paragraph of your writing and read it aloud. Identify any sequences where sentence lengths are too uniform. Revise to create rhythmic variation that matches the emotional content.'
     }
   },
   {
@@ -2318,18 +2131,7 @@ On your revision pass specifically for diction:
 - **"Self-Editing for Fiction Writers" by Browne & King** \u2014 Revision techniques for tightening diction
 - **"Several Short Sentences About Writing" by Verlyn Klinkenborg** \u2014 On the radical importance of every single word`,
       keyTakeaway: 'Precision in word choice means selecting the word with the exact right meaning and connotation\u2014not the fanciest word, but the one that does the most work in the fewest syllables.',
-      actionItem: 'Take a paragraph of your writing and circle every adjective and adverb. For each one, try replacing the adjective-noun or verb-adverb pair with a single, more precise word. Count how many words you eliminate.',
-      quiz: {
-        question: 'A writer describes a character as "walking slowly through the dark, cold room." Which revision best demonstrates strong word choice?',
-        options: [
-          '"She shuffled through the room, darkness pressing against the windows, cold seeping through the floorboards"',
-          '"She ambulated in a leisurely fashion through the tenebrous, frigid chamber"',
-          '"She was walking through the room that was dark and also cold"',
-          '"She walked slowly, very slowly, through the extremely dark, incredibly cold room"'
-        ],
-        correct: 0,
-        explanation: '"Shuffled" replaces "walked slowly" with a single precise verb. "Darkness pressing" and "cold seeping" replace adjectives with active imagery. The other options either inflate vocabulary unnecessarily (B), add weak constructions (C), or pile on intensifiers (D).'
-      }
+      actionItem: 'Take a paragraph of your writing and circle every adjective and adverb. For each one, try replacing the adjective-noun or verb-adverb pair with a single, more precise word. Count how many words you eliminate.'
     }
   },
   {
@@ -2544,18 +2346,7 @@ This synesthetic approach helps you maintain tonal consistency throughout a scen
 - **"On Writing" by Stephen King** \u2014 On matching tone to genre and audience expectations
 - **"Self-Editing for Fiction Writers" by Browne & King** \u2014 On maintaining tonal consistency through revision`,
       keyTakeaway: 'Tone (the writer\u2019s attitude) and mood (the reader\u2019s feeling) are controlled through diction, sentence structure, detail selection, and pacing\u2014mastering these lets you set the emotional atmosphere of any scene.',
-      actionItem: 'Write the same brief scene (a character entering a house) three times with three different moods: joyful homecoming, ominous dread, and nostalgic melancholy. Change only tone and detail selection\u2014keep the plot identical.',
-      quiz: {
-        question: 'Two descriptions of the same kitchen: (A) "Sunlight warmed the wooden table; coffee steamed beside a sleeping cat." (B) "Sunlight glared off the table; the coffee had gone cold; the cat\u2019s food was untouched." What primarily creates the different moods?',
-        options: [
-          'Detail selection\u2014both describe the same room, but the writer chose different details to create warmth vs. unease',
-          'Sentence length\u2014the second description uses longer sentences',
-          'Figurative language\u2014the first uses more metaphors',
-          'Point of view\u2014the two descriptions are from different characters'
-        ],
-        correct: 0,
-        explanation: 'The mood shifts entirely through detail selection. "Warmed" vs. "glared," "steamed" vs. "gone cold," "sleeping cat" vs. "untouched food"\u2014the writer chose which observations to include, and each choice steered the emotional atmosphere in a specific direction.'
-      }
+      actionItem: 'Write the same brief scene (a character entering a house) three times with three different moods: joyful homecoming, ominous dread, and nostalgic melancholy. Change only tone and detail selection\u2014keep the plot identical.'
     }
   },
   {
@@ -2787,18 +2578,7 @@ The goal isn\u2019t to write like Hemingway or Morrison forever. It\u2019s to **
 - **"The Art of Fiction" by John Gardner** \u2014 Exercises in imitation and stylistic variation
 - **"Bird by Bird" by Anne Lamott** \u2014 On finding your voice by writing through imitation and beyond`,
       keyTakeaway: 'Style imitation\u2014analyzing and replicating master techniques with your own subject matter\u2014is the fastest way to expand your range and discover which approaches align with your natural voice.',
-      actionItem: 'Choose one of the five master styles above and complete the full exercise: analyze a passage, write in their style, then rewrite in your own. Notice what you borrow and what you reject.',
-      quiz: {
-        question: 'You\u2019ve imitated Hemingway\u2019s minimalist style and it felt constrictive and unnatural. You imitated Morrison\u2019s maximalist style and it felt liberating and exciting. What does this suggest about your developing voice?',
-        options: [
-          'Your natural voice likely tends toward rich, layered prose\u2014and you should explore maximalist techniques while developing discipline in editing',
-          'You should force yourself to write only in minimalist style to fix your weakness',
-          'You should abandon minimalism entirely since it doesn\u2019t suit you',
-          'Your voice is identical to Morrison\u2019s and you should copy her directly'
-        ],
-        correct: 0,
-        explanation: 'Imitation exercises reveal your natural tendencies. Finding maximalism liberating suggests your voice leans rich and layered\u2014but the best writers develop range in both directions. The goal is to expand your toolkit while leaning into your strengths, not to copy anyone or abandon useful techniques.'
-      }
+      actionItem: 'Choose one of the five master styles above and complete the full exercise: analyze a passage, write in their style, then rewrite in your own. Notice what you borrow and what you reject.'
     }
   },
   {
@@ -2906,18 +2686,7 @@ Ultimately, great writers don\u2019t think about style while writing\u2014they\u
 - **"The Elements of Style" by Strunk & White** \u2014 On clarity as the foundation of all good style
 - **"Several Short Sentences About Writing" by Verlyn Klinkenborg** \u2014 On radical attention to every sentence`,
       keyTakeaway: 'Your signature style emerges from conscious self-assessment of your natural tendencies in diction, syntax, rhythm, imagery, and tone\u2014then intentionally developing them through practice and revision.',
-      actionItem: 'Complete the Style Profile table and write your 500-word signature scene. Apply the Three-Pass Revision (rhythm, precision, voice). Then ask someone to read it and describe what your writing sounds like to them.',
-      quiz: {
-        question: 'After completing your Style Profile, you realize you default to long, flowing sentences with visual imagery and a warm tone. A thriller scene you\u2019re writing feels sluggish. What\u2019s the best approach?',
-        options: [
-          'Keep your warm voice but shift to shorter sentences, active verbs, and tactile/auditory imagery for this specific scene\u2014style should serve the moment',
-          'Completely abandon your natural style and write like Lee Child for the entire novel',
-          'Keep your natural flowing style exactly as-is since it\u2019s your voice',
-          'Avoid writing thrillers since they don\u2019t match your style'
-        ],
-        correct: 0,
-        explanation: 'A mature writer adapts technique to serve the scene while maintaining their core voice. Short sentences and sensory urgency can coexist with your warm, flowing voice\u2014the key is conscious adjustment, not wholesale abandonment of your style or rigid refusal to adapt.'
-      }
+      actionItem: 'Complete the Style Profile table and write your 500-word signature scene. Apply the Three-Pass Revision (rhythm, precision, voice). Then ask someone to read it and describe what your writing sounds like to them.'
     }
   }
 ];
@@ -3130,18 +2899,7 @@ After writing a dialogue scene, try this:
 - **Research**: Grice\u2019s Conversational Maxims (1975) \u2014 How people communicate meaning indirectly through violations of conversational rules
 - **"Steering the Craft" by Ursula K. Le Guin** \u2014 On silence, implication, and what the writer leaves out`,
       keyTakeaway: 'Subtext\u2014the gap between what characters say and what they mean\u2014is created when characters can\u2019t be direct, are hiding something, navigate power dynamics, or feel emotions that contradict their words.',
-      actionItem: 'Write a dialogue scene between two characters where one is delivering bad news without saying it directly. The receiving character should gradually understand through subtext alone\u2014no one should ever state the bad news explicitly.',
-      quiz: {
-        question: 'In a scene, a character says "I\u2019m happy for you, really" while compulsively straightening objects on a table and avoiding eye contact. What creates the subtext?',
-        options: [
-          'The contradiction between the spoken words ("happy") and the physical behavior (compulsive straightening, avoiding eye contact) reveals the character\u2019s true feelings',
-          'The word "really" is the subtext because it emphasizes the sincerity',
-          'The objects on the table are symbolic metaphors for the character\u2019s emotions',
-          'The character is lying and the reader has no way to tell'
-        ],
-        correct: 0,
-        explanation: 'Subtext emerges from the gap between words and actions. The character claims happiness, but their body\u2014compulsive behavior (anxiety), avoiding eye contact (dishonesty or pain)\u2014tells a different story. The reader reads both channels and perceives the truth beneath the surface.'
-      }
+      actionItem: 'Write a dialogue scene between two characters where one is delivering bad news without saying it directly. The receiving character should gradually understand through subtext alone\u2014no one should ever state the bad news explicitly.'
     }
   },
   {
@@ -3267,18 +3025,7 @@ The goal is for mechanics to disappear. Readers should experience dialogue as if
 - **"Steering the Craft" by Ursula K. Le Guin** \u2014 Punctuation, attribution, and dialogue conventions
 - **"The Elements of Style" by Strunk & White** \u2014 On economy and clarity in every aspect of writing`,
       keyTakeaway: 'Dialogue mechanics should be invisible\u2014use "said" for tags, action beats for characterization and speaker identification, and drop both when speakers are clear from context.',
-      actionItem: 'Take a dialogue scene you\u2019ve written and highlight every tag and action beat. Can you cut half the tags without losing clarity? Can you replace the remaining tags with action beats that reveal character?',
-      quiz: {
-        question: 'Which dialogue exchange best demonstrates effective use of action beats instead of tags?',
-        options: [
-          'Marcus drummed his fingers on the table. "We need to talk." Elena picked lint from her sleeve. "Do we?"',
-          '"We need to talk," Marcus interjected impatiently. "Do we?" Elena responded dismissively.',
-          '"We need to talk," he said. "Do we?" she said.',
-          '"We need to talk," Marcus drummed-his-fingers-said. "Do we?" Elena lint-picked-replied.'
-        ],
-        correct: 0,
-        explanation: 'Option A uses action beats (drumming fingers, picking lint) to simultaneously identify speakers, reveal character (impatience vs. dismissiveness), and create visual texture\u2014all without a single dialogue tag. The actions show what adverbs in option B would tell.'
-      }
+      actionItem: 'Take a dialogue scene you\u2019ve written and highlight every tag and action beat. Can you cut half the tags without losing clarity? Can you replace the remaining tags with action beats that reveal character?'
     }
   },
   {
@@ -3516,18 +3263,7 @@ The argument is one of the most challenging and rewarding scenes to write. Keys 
 - **"The Art of Fiction" by John Gardner** \u2014 Conflict as the engine of every dramatic exchange
 - **"Self-Editing for Fiction Writers" by Browne & King** \u2014 Identifying and fixing conflict-free dialogue`,
       keyTakeaway: 'Great dialogue is adversarial\u2014every conversation is a negotiation where characters pursue competing agendas, deploy verbal tactics, and escalate through levels of conflict.',
-      actionItem: 'Fill out the Agenda Grid for a dialogue scene: what does each character want, what are they hiding, and what strategy are they using? Then write the scene and ensure the agendas collide.',
-      quiz: {
-        question: 'A character asks "Where were you last night?" and the other responds "Why are you going through my phone?" What dialogue conflict technique is being used?',
-        options: [
-          'The Redirect\u2014answering a question with a different question to seize control of the conversation and avoid being on the defensive',
-          'The Ultimatum\u2014forcing the other character to make a choice',
-          'The Strategic Concession\u2014giving ground to gain leverage',
-          'Open Conflict\u2014both characters directly stating their opposition'
-        ],
-        correct: 0,
-        explanation: 'The Redirect (answering a question with a question) is a power move that shifts the conversation\u2019s focus and puts the original questioner on the defensive. Instead of answering where they were, the character challenges the questioner\u2019s behavior, seizing conversational control.'
-      }
+      actionItem: 'Fill out the Agenda Grid for a dialogue scene: what does each character want, what are they hiding, and what strategy are they using? Then write the scene and ensure the agendas collide.'
     }
   },
   {
@@ -3765,18 +3501,7 @@ After rewriting, read the dialogue aloud\u2014ideally with another person readin
 - **"The Art of Fiction" by John Gardner** \u2014 Dialogue as action, not conversation
 - **"Bird by Bird" by Anne Lamott** \u2014 On letting characters speak honestly through revision`,
       keyTakeaway: 'The five most common dialogue diseases are on-the-nose emotion, info-dumping, identical voices, floating/disembodied dialogue, and conflict-free exchange\u2014each has a specific cure rooted in subtext, conflict, and character distinction.',
-      actionItem: 'Apply the diagnostic checklist to a dialogue scene you\u2019ve written. Identify which disease(s) it suffers from and rewrite it with the prescribed cures. Read the original and revision aloud to feel the difference.',
-      quiz: {
-        question: 'A character says: "I\u2019m angry because you forgot my birthday and it makes me feel like you don\u2019t care." What dialogue disease is this, and what\u2019s the cure?',
-        options: [
-          'On-the-nose dialogue\u2014the character is stating emotions directly instead of expressing them through subtext, behavior, and indirect speech',
-          'Info-dumping\u2014the character is sharing too much backstory about birthdays',
-          'Floating dialogue\u2014the scene needs more action beats',
-          'Identical voices\u2014the character sounds the same as everyone else'
-        ],
-        correct: 0,
-        explanation: 'This is textbook on-the-nose dialogue\u2014the character explicitly names their emotion ("angry"), identifies the cause ("forgot my birthday"), and states the implication ("you don\u2019t care"). The cure is pushing emotion into subtext: let the anger show through clipped speech, sarcasm, or pointed references, not direct declaration.'
-      }
+      actionItem: 'Apply the diagnostic checklist to a dialogue scene you\u2019ve written. Identify which disease(s) it suffers from and rewrite it with the prescribed cures. Read the original and revision aloud to feel the difference.'
     }
   },
   {
@@ -3894,18 +3619,7 @@ If you can answer yes to all five, you\u2019ve written a scene that could hold i
 - **"The Art of Fiction" by John Gardner** \u2014 Dialogue as the most direct form of showing
 - **"Steering the Craft" by Ursula K. Le Guin** \u2014 On voice, silence, and the power of restraint in dialogue`,
       keyTakeaway: 'A pure-dialogue scene tests every dialogue skill simultaneously\u2014distinct voices, subtext, conflict, escalation, and resolution must all be achieved through spoken words alone.',
-      actionItem: 'Write your pure-dialogue scene (minimum 20 exchanges, two characters, no narration). Then apply the five-point self-assessment. Share it with someone and ask if they can tell who\u2019s speaking without tags.',
-      quiz: {
-        question: 'You\u2019ve written a pure-dialogue scene between two characters. A reader says they can\u2019t tell who\u2019s speaking by line 5. What\u2019s the most effective fix?',
-        options: [
-          'Give each character a distinct vocabulary level, sentence rhythm, and conversational strategy that makes their voice immediately recognizable',
-          'Add "he said" and "she said" tags to every line',
-          'Have one character always speak in ALL CAPS',
-          'Add narration explaining who\u2019s speaking at the start of each line'
-        ],
-        correct: 0,
-        explanation: 'In pure dialogue, speaker identification comes from voice distinction\u2014different vocabulary, sentence patterns, and conversational tactics. Tags and narration are crutches the exercise is designed to eliminate. Distinct voices solve the problem at the root level.'
-      }
+      actionItem: 'Write your pure-dialogue scene (minimum 20 exchanges, two characters, no narration). Then apply the five-point self-assessment. Share it with someone and ask if they can tell who\u2019s speaking without tags.'
     }
   }
 ];
@@ -3997,18 +3711,7 @@ Settings are not frozen. They change with time, weather, character mood, and sto
 - **"Steering the Craft" by Ursula K. Le Guin** -- Exercises in sensory prose
 - **Viktor Shklovsky's "Art as Technique"** -- The foundational essay on defamiliarization`,
       keyTakeaway: 'Immersive settings are built through layered, specific sensory details woven into action -- not dumped in blocks -- with telling details that imply whole worlds.',
-      actionItem: 'Describe a room you know well in 200 words using only smell, sound, and touch -- no visual description. Notice how vivid it feels.',
-      quiz: {
-        question: 'A writer describes a character entering a room with three paragraphs of visual detail before any action begins. What would be the most effective revision?',
-        options: [
-          'Weave sensory details into the character\'s actions throughout the scene, using telling details rather than exhaustive description',
-          'Add more visual details to make the description even more complete',
-          'Cut all description and start with dialogue instead',
-          'Move the description to the end of the scene'
-        ],
-        correct: 0,
-        explanation: 'Layering sensory details into action maintains narrative momentum while building the world. Readers absorb setting best when it arrives naturally through character experience, not in static blocks.'
-      }
+      actionItem: 'Describe a room you know well in 200 words using only smell, sound, and touch -- no visual description. Notice how vivid it feels.'
     }
   },
   {
@@ -4046,18 +3749,7 @@ Place-based writing is not a travel guide. The setting should emerge through **c
 - **"Faulkner's County" by Don Doyle** -- How Faulkner built Yoknapatawpha
 - **"One Hundred Years of Solitude" by Gabriel Garcia Marquez** -- The masterclass in fictional place creation`,
       keyTakeaway: 'Specific, deeply researched places create universal resonance -- the more precisely you render a setting, the more powerfully it connects with readers everywhere.',
-      actionItem: 'Choose a place you know intimately. Write 500 words from the perspective of someone who has lived there for 30 years.',
-      quiz: {
-        question: 'A writer wants to set their novel in a city they\'ve never visited. What approach best creates authentic sense of place?',
-        options: [
-          'Skip research and rely on imagination',
-          'Copy descriptions from travel guides',
-          'Research extensively for facts, then filter through a character\'s subjective experience',
-          'Change the setting to a city they know'
-        ],
-        correct: 2,
-        explanation: 'Combining factual research with imaginative empathy creates the lived-in quality that distinguishes fiction from travel writing.'
-      }
+      actionItem: 'Choose a place you know intimately. Write 500 words from the perspective of someone who has lived there for 30 years.'
     }
   },
   {
@@ -4102,18 +3794,7 @@ Atmosphere is the **emotional climate** that pervades your narrative. **Edgar Al
 - **"Dreyer's English" by Benjamin Dreyer** -- Sound and rhythm of prose
 - **"The Art of Fiction" by John Gardner** -- The "vivid, continuous dream"`,
       keyTakeaway: 'Atmosphere is engineered through diction, sentence rhythm, imagery selection, pacing, and prose sound -- and alternating contrasting moods amplifies emotional impact.',
-      actionItem: 'Write the same scene twice: once menacing, once warm and nostalgic. Change only setting details and word choices. Compare the emotional impact.',
-      quiz: {
-        question: 'A writer wants to create creeping dread as a character enters their childhood home. Which technique combination is most effective?',
-        options: [
-          'Long, flowing sentences with Latinate vocabulary',
-          'Writing "The house was scary and he felt afraid"',
-          'Short sentences with Anglo-Saxon diction, selective detail (stopped clock, dust on photo), and one contrasting warm memory',
-          'Exhaustive room-by-room description'
-        ],
-        correct: 2,
-        explanation: 'Effective dread combines clipped rhythm, heavy diction, carefully selected atmospheric details, and contrast. One warm memory makes present emptiness more painful.'
-      }
+      actionItem: 'Write the same scene twice: once menacing, once warm and nostalgic. Change only setting details and word choices. Compare the emotional impact.'
     }
   },
   {
@@ -4204,18 +3885,7 @@ Time as **constraint** is one of fiction's most powerful tools:
 - **"Mrs. Dalloway" by Virginia Woolf** -- The masterwork of single-day fiction
 - **"Saturday" by Ian McEwan** -- Modern single-day narrative under pressure`,
       keyTakeaway: 'Temporal setting shapes narrative as powerfully as place, determining what is possible, creating atmosphere, and generating urgency through countdowns and deadlines.',
-      actionItem: 'Take a scene you\'ve written and reset it at a different time of day. Notice how temporal setting transforms mood and meaning.',
-      quiz: {
-        question: 'A thriller writer wants to maximize tension in a deadline scene. Which temporal technique is most effective?',
-        options: [
-          'Set the scene across several weeks',
-          'Use real-time narration with a ticking clock as obstacles mount',
-          'Set the scene in a timeless, dreamlike state',
-          'Skip the journey and start after arrival'
-        ],
-        correct: 1,
-        explanation: 'Real-time narration with a ticking clock creates maximum urgency because readers experience time at the same rate as the character.'
-      }
+      actionItem: 'Take a scene you\'ve written and reset it at a different time of day. Notice how temporal setting transforms mood and meaning.'
     }
   },
   {
@@ -4267,18 +3937,7 @@ Write 500 words describing a room whose occupant has recently left. Without nami
 - **"The Art of Subtext" by Charles Baxter** -- Objective correlatives and indirect revelation
 - **"Writing Fiction" by Janet Burroway** -- Craft guide with exercises in setting`,
       keyTakeaway: 'Environmental storytelling reveals character through physical objects and spaces alone -- showing rather than telling through what is present, absent, damaged, or hidden.',
-      actionItem: 'Complete the Empty Room exercise. Share it with someone and ask them to describe the person who lived there.',
-      quiz: {
-        question: 'A writer wants to show a controlling perfectionist whose life is unraveling. Which environmental detail conveys both traits?',
-        options: [
-          'A messy room with clothes everywhere',
-          'A pristine living room with one shelf where books are arranged by color -- except the last three are jammed in sideways, spines cracked',
-          'A character thinking "I need to be more organized"',
-          'A tidy desk with a motivational poster'
-        ],
-        correct: 1,
-        explanation: 'The pristine room with one shelf in disarray shows both perfectionism (everything else controlled) and unraveling (breakdown leaking through). One image does the work of paragraphs of psychological narration.'
-      }
+      actionItem: 'Complete the Empty Room exercise. Share it with someone and ask them to describe the person who lived there.'
     }
   },
   {
@@ -4332,18 +3991,7 @@ The ultimate test: could this scene happen in a different setting? If yes, your 
 - **"Brokeback Mountain" by Annie Proulx** -- Landscape as emotional architecture
 - **"Blood Meridian" by Cormac McCarthy** -- The desert as cosmic indifference`,
       keyTakeaway: 'A truly setting-driven scene is one where removing the environment would make the story impossible -- where setting causes conflict, mirrors character, and carries thematic weight.',
-      actionItem: 'Complete the 1,000-word challenge using all six criteria. Score yourself honestly and revise until you hit 70+.',
-      quiz: {
-        question: 'You\'ve written a scene during a thunderstorm, but a beta reader says the setting feels like "wallpaper." What\'s the most likely problem?',
-        options: [
-          'The storm was described in the opening but then forgotten as characters took over',
-          'The storm wasn\'t dramatic enough',
-          'The reader doesn\'t like weather descriptions',
-          'The scene needed more dialogue'
-        ],
-        correct: 0,
-        explanation: 'The most common "wallpaper setting" problem is establishing the environment once then abandoning it. A storm mentioned in paragraph one but ignored afterward isn\'t a setting -- it\'s a label.'
-      }
+      actionItem: 'Complete the 1,000-word challenge using all six criteria. Score yourself honestly and revise until you hit 70+.'
     }
   }
 ];
@@ -4447,18 +4095,7 @@ After structural revision, verify your timeline. Common errors:
 - **"The Art of Fiction" by John Gardner** -- On structural integrity in literary fiction
 - **"Revision & Self-Editing" by James Scott Bell** -- Practical structural revision techniques`,
       keyTakeaway: 'Always start revision with structure: use reverse outlines to identify redundant scenes, missing beats, pacing problems, and dead-end subplots before polishing any prose.',
-      actionItem: 'Create a reverse outline of a story or chapter you\'ve drafted. Summarize each scene in one sentence, then evaluate: what changes, what\'s at stake, does it earn its place?',
-      quiz: {
-        question: 'A writer\'s reverse outline reveals three consecutive scenes where the protagonist reflects on their relationship problems. What\'s the best revision approach?',
-        options: [
-          'Polish all three scenes with better prose',
-          'Combine the best elements into one scene and cut the other two',
-          'Add action sequences between them to improve pacing',
-          'Move all three to the end of the story'
-        ],
-        correct: 1,
-        explanation: 'Three consecutive reflective scenes indicate structural redundancy. Combining the best elements into one scene eliminates repetition while preserving the important emotional content.'
-      }
+      actionItem: 'Create a reverse outline of a story or chapter you\'ve drafted. Summarize each scene in one sentence, then evaluate: what changes, what\'s at stake, does it earn its place?'
     }
   },
   {
@@ -4508,18 +4145,7 @@ For any word, phrase, or sentence you're unsure about: **remove it and read the 
 - **"Several Short Sentences About Writing" by Verlyn Klinkenborg** -- Radical approach to sentence-level revision
 - **"10 Rules of Writing" by Elmore Leonard** -- Practical minimalism`,
       keyTakeaway: 'Most drafts can lose 10-20% of their words without losing meaning -- cut redundant modifiers, filter words, stage directions, throat-clearing, and unnecessary dialogue tags to let every remaining word carry maximum weight.',
-      actionItem: 'Take 500 words of your own prose and cut it to 400 without losing any essential meaning. Then cut to 350. Read all three versions aloud and notice which has the most impact.',
-      quiz: {
-        question: 'Which revision of this sentence is most effective? Original: "She noticed that she felt a growing sense of unease as she looked out and saw the dark clouds gathering slowly on the distant horizon."',
-        options: [
-          'She noticed dark clouds gathering on the horizon and felt uneasy.',
-          'Dark clouds massed on the horizon.',
-          'She felt very uneasy when she noticed the slowly gathering dark storm clouds far away on the distant horizon line.',
-          'Looking out, she noticed that she was feeling a sense of growing unease about the clouds.'
-        ],
-        correct: 1,
-        explanation: '"Dark clouds massed on the horizon" cuts filter words ("noticed," "felt"), redundant modifiers ("slowly," "distant"), and stage directions ("looked out"), trusting the reader to feel the unease from the image itself.'
-      }
+      actionItem: 'Take 500 words of your own prose and cut it to 400 without losing any essential meaning. Then cut to 350. Read all three versions aloud and notice which has the most impact.'
     }
   },
   {
@@ -4578,18 +4204,7 @@ Read your prose aloud. Listen for:
 - **"Sin and Syntax" by Constance Hale** -- Modern guide to sentence craft
 - **"Dreyer's English" by Benjamin Dreyer** -- Practical line editing wisdom`,
       keyTakeaway: 'Line editing transforms prose through sentence variety, strategic emphasis positions, strong verbs replacing weak verb-adverb pairs, and conscious attention to the rhythm and cadence of language.',
-      actionItem: 'Read a page of your prose aloud. Mark every sentence that starts with the subject. Rewrite half of them to start with something else -- a prepositional phrase, a participial phrase, or a dependent clause.',
-      quiz: {
-        question: 'Which revision best demonstrates the "power position" principle of placing the most important element at the end?',
-        options: [
-          '"She was surprised to find, after all those years, that the letter was still there."',
-          '"The letter was still there, she found, surprisingly, after all those years."',
-          '"After all those years, she opened the drawer. The letter was still there."',
-          '"Surprisingly, after all those years, the letter she found was still there in the drawer."'
-        ],
-        correct: 2,
-        explanation: 'The two-sentence version places "still there" at the power position of the final sentence, after the dramatic pause of the period. The short second sentence creates emphasis through contrast with the longer first sentence.'
-      }
+      actionItem: 'Read a page of your prose aloud. Mark every sentence that starts with the subject. Rewrite half of them to start with something else -- a prepositional phrase, a participial phrase, or a dependent clause.'
     }
   },
   {
@@ -4643,18 +4258,7 @@ In writing workshops, the standard protocol: **the author stays silent** while o
 - **"Thanks, But This Isn't for Us" by Jessica Page Morrell** -- Understanding editorial feedback
 - **"The War of Art" by Steven Pressfield** -- On resistance and the creative process`,
       keyTakeaway: 'Beta readers provide the outside perspective every manuscript needs -- look for patterns in feedback, trust readers about problems but not solutions, and ask specific questions rather than "did you like it?"',
-      actionItem: 'Find two beta readers for a piece you\'ve written. Give them specific questions to answer rather than asking for general impressions. Compare their responses for patterns.',
-      quiz: {
-        question: 'Three out of four beta readers say they lost interest in the middle of your novel. One suggests adding more action scenes. What\'s the best response?',
-        options: [
-          'Add action scenes as suggested',
-          'Ignore the feedback since one reader didn\'t have the problem',
-          'Acknowledge the pacing problem (three readers agree) but diagnose the cause yourself rather than following one reader\'s suggested fix',
-          'Rewrite the entire middle section from scratch'
-        ],
-        correct: 2,
-        explanation: 'Three readers flagging the same problem confirms it\'s real. But readers diagnose problems better than they prescribe solutions. The author should analyze WHY the middle sags (stakes drop? subplot bloat?) and apply their own craft knowledge to fix it.'
-      }
+      actionItem: 'Find two beta readers for a piece you\'ve written. Give them specific questions to answer rather than asking for general impressions. Compare their responses for patterns.'
     }
   },
   {
@@ -4709,18 +4313,7 @@ Create a simple graph: tension level (1-10) for each chapter. The line should ge
 - **"Writing the Breakout Novel" by Donald Maass** -- Developmental revision strategies
 - **"The Anatomy of Story" by John Truby** -- Structural analysis of character and theme`,
       keyTakeaway: 'Developmental editing evaluates the manuscript as a system -- auditing character arcs, thematic coherence, narrative promises, and pacing patterns to ensure the story works as a unified whole.',
-      actionItem: 'Create a pacing map for a story you\'ve drafted: rate tension 1-10 for each chapter and graph it. Where does tension plateau? Where are the breathing-room valleys?',
-      quiz: {
-        question: 'In a developmental edit, you notice your protagonist\'s character arc resolves in chapter 15 of 20. The last five chapters deal with plot logistics. What\'s the problem?',
-        options: [
-          'The plot logistics are important and should stay',
-          'The character arc should resolve later, or the story should end sooner -- emotional resolution and plot resolution should align near the climax',
-          'Add a new character arc for the last five chapters',
-          'The character arc should resolve earlier to give the reader time to process'
-        ],
-        correct: 1,
-        explanation: 'When the character arc resolves before the plot, the remaining chapters feel anticlimactic. Emotional and plot resolution should converge near the climax. Either restructure so the arc resolves later, or trim the ending.'
-      }
+      actionItem: 'Create a pacing map for a story you\'ve drafted: rate tension 1-10 for each chapter and graph it. Where does tension plateau? Where are the breathing-room valleys?'
     }
   },
   {
@@ -4774,18 +4367,7 @@ Revision can become infinite. At some point, you must declare the work **done**.
 - **"Revision" by Alice LaPlante** -- Comprehensive revision methodology
 - **"On Writing Well" by William Zinsser** -- The craft of polished nonfiction (principles apply to fiction)`,
       keyTakeaway: 'The polishing pass catches what earlier revisions miss -- crutch words, rhythm problems, inconsistencies, and weak verbs -- through systematic, multi-pass reading that treats every sentence as if it\'s being published tomorrow.',
-      actionItem: 'Perform the five-pass micro-revision on one page of your prose. Time each pass and note what you discover. Which pass reveals the most problems?',
-      quiz: {
-        question: 'You\'ve revised your manuscript twelve times and find yourself changing sentences back to earlier versions. What should you do?',
-        options: [
-          'Keep revising until it\'s perfect',
-          'Recognize that you\'ve likely reached the point of diminishing returns and declare the manuscript done',
-          'Start the entire project over from scratch',
-          'Hire a professional editor to do three more revision passes'
-        ],
-        correct: 1,
-        explanation: 'Changing things back to previous versions is a clear signal of over-revision. At this point, further revision makes the prose different but not better. Declare it done and move to the next phase (querying, submission, or publication).'
-      }
+      actionItem: 'Perform the five-pass micro-revision on one page of your prose. Time each pass and note what you discover. Which pass reveals the most problems?'
     }
   },
   {
@@ -4851,18 +4433,7 @@ Compare your original draft with the revised version:
 - **"The Art of Fiction" by John Gardner** -- On the relationship between revision and artistic vision
 - **"Revision & Self-Editing" by James Scott Bell** -- Practical revision framework`,
       keyTakeaway: 'The complete revision process moves from structure to character to scene to line to polish -- each phase addressing a different level of the text, with the discipline to complete each fully before moving to the next.',
-      actionItem: 'Commit to the six-day revision challenge with a completed piece of at least 2,000 words. Document what you discover at each phase. The revision IS the writing.',
-      quiz: {
-        question: 'You start revising and immediately begin polishing sentences in chapter one. A revision coach would say you\'re making what mistake?',
-        options: [
-          'You should always start revision with structural analysis, not line editing -- you might polish sentences in scenes that need to be cut entirely',
-          'You should start with the last chapter instead',
-          'Line editing should always come first',
-          'You should only revise once, not in phases'
-        ],
-        correct: 0,
-        explanation: 'Starting with line editing before structural revision wastes effort. If structural analysis reveals that a scene should be cut or combined, all your careful line editing is lost. Always move from large-scale to small-scale revision.'
-      }
+      actionItem: 'Commit to the six-day revision challenge with a completed piece of at least 2,000 words. Document what you discover at each phase. The revision IS the writing.'
     }
   }
 ];
@@ -4971,18 +4542,7 @@ You don't have to choose a side. But you do need to know **where you sit on the 
 - **"Craft in the Real World" by Matthew Salesses** -- Challenging the literary canon's assumptions
 - **"The Writer's Notebook" by Tin House** -- Essays on craft from both literary and genre perspectives`,
       keyTakeaway: 'The literary/commercial divide is largely false -- the most successful writers blend literary prose quality with commercial pacing and accessibility, creating upmarket fiction that satisfies both craft and entertainment.',
-      actionItem: 'Read the first chapter of a literary novel and a commercial novel in the same week. List three techniques from each that you could incorporate into your own work.',
-      quiz: {
-        question: 'A writer\'s prose is beautifully crafted but beta readers say the plot moves too slowly. What\'s the best approach?',
-        options: [
-          'Abandon literary ambitions and write a pure genre novel',
-          'Ignore the feedback -- literary fiction is supposed to be slow',
-          'Study upmarket fiction to learn how to maintain literary prose quality while improving plot momentum',
-          'Cut all descriptive passages to speed up the pacing'
-        ],
-        correct: 2,
-        explanation: 'The upmarket approach blends literary quality with commercial pacing. Writers like Donna Tartt and Kazuo Ishiguro prove that beautiful prose and compelling plots are not mutually exclusive.'
-      }
+      actionItem: 'Read the first chapter of a literary novel and a commercial novel in the same week. List three techniques from each that you could incorporate into your own work.'
     }
   },
   {
@@ -5088,18 +4648,7 @@ Under 1,000 words (sometimes under 500). Flash fiction is its own form -- closer
 - **"Flash Fiction Forward" edited by James Thomas** -- Best flash fiction anthology
 - **"The Story and Its Writer" by Ann Charters** -- Major short story anthology`,
       keyTakeaway: 'Short stories and novels are fundamentally different art forms -- short fiction excels at compression, single effect, and epiphany, while novels excel at immersion, complexity, and deep character development.',
-      actionItem: 'Take a novel idea you have and ask: could this be a short story instead? What would you gain from compression? What would you lose? The answer reveals which form serves the story best.',
-      quiz: {
-        question: 'A writer has a story idea about a single moment of revelation between two characters. Which form is likely the best fit?',
-        options: [
-          'A novel, because more pages means more impact',
-          'A short story or flash fiction, because the single-moment epiphany is the form\'s greatest strength',
-          'A screenplay, because visual media handles revelation better',
-          'A series of novels to build up to the moment'
-        ],
-        correct: 1,
-        explanation: 'The single moment of revelation -- what Joyce called the "epiphany" -- is the short story\'s specialty. Expanding it to novel length would dilute the concentrated impact. Compression amplifies resonance.'
-      }
+      actionItem: 'Take a novel idea you have and ask: could this be a short story instead? What would you gain from compression? What would you lose? The answer reveals which form serves the story best.'
     }
   },
   {
@@ -5142,18 +4691,7 @@ Book one of a series must work as a **complete story** while also setting up the
 - **"Write Your Novel From the Middle" by James Scott Bell** -- Applicable to series arcs
 - **"Steering the Craft" by Ursula K. Le Guin** -- On sustained narrative across long works`,
       keyTakeaway: 'Series fiction requires continuity management, escalating stakes, micro-arcs within macro-arcs, and the discipline to make each installment satisfying as both a standalone experience and part of the larger whole.',
-      actionItem: 'If you\'re planning a series, write a one-paragraph arc summary for each planned book plus one paragraph for the overarching series arc. Verify each book has its own complete story.',
-      quiz: {
-        question: 'A writer\'s first book in a planned trilogy ends on a cliffhanger with no plot resolution. Beta readers are frustrated. What\'s the core problem?',
-        options: [
-          'Cliffhangers are always bad',
-          'The first book isn\'t functioning as a complete story -- it needs its own resolved arc even while setting up the trilogy',
-          'The writer should publish all three books simultaneously',
-          'Beta readers just need to be more patient'
-        ],
-        correct: 1,
-        explanation: 'Each book must work as a complete story. A cliffhanger ending is fine if the book\'s internal conflict has been resolved while a larger arc question remains open. Pure cliffhangers with no resolution feel like reading an incomplete novel.'
-      }
+      actionItem: 'If you\'re planning a series, write a one-paragraph arc summary for each planned book plus one paragraph for the overarching series arc. Verify each book has its own complete story.'
     }
   },
   {
@@ -5244,18 +4782,7 @@ These constraints make you a better prose writer because they reveal what's esse
 - **"Understanding Comics" by Scott McCloud** -- Visual storytelling theory
 - **"Writing for the Ear" by podcast craft resources** -- Audio narrative techniques`,
       keyTakeaway: 'Translating stories across media reveals what\'s essential in your narrative -- screenwriting externalizes emotion, audio drama relies on dialogue, and comics force visual economy, all making you a stronger prose writer.',
-      actionItem: 'Rewrite one of your prose scenes as a screenplay (1-2 pages, no internal thoughts). What did you have to externalize? What was lost? What was gained?',
-      quiz: {
-        question: 'A prose writer adapts their novel into a screenplay and realizes a key emotional revelation in chapter 5 relies entirely on internal monologue. How should they handle this?',
-        options: [
-          'Add voiceover narration to preserve the internal monologue',
-          'Find a visual or behavioral way to externalize the emotion -- a gesture, an action, a reaction shot, or a piece of dialogue that reveals the internal state',
-          'Cut the revelation entirely since film can\'t do interiority',
-          'Write the internal monologue as on-screen text'
-        ],
-        correct: 1,
-        explanation: 'Great screenwriting externalizes internal states through behavior, action, and dialogue. Finding the visual equivalent of an emotional revelation is a core adaptation skill -- and often strengthens the scene in the prose version too.'
-      }
+      actionItem: 'Rewrite one of your prose scenes as a screenplay (1-2 pages, no internal thoughts). What did you have to externalize? What was lost? What was gained?'
     }
   },
   {
@@ -5322,18 +4849,7 @@ For each version:
 - **"On Writing" by Stephen King** -- Cross-genre craft wisdom
 - **"Wonderbook" by Jeff VanderMeer** -- Creative exploration across genres`,
       keyTakeaway: 'Writing the same story across different genres reveals how conventions shape every aspect of storytelling -- pacing, detail, tone, ending, and focus -- and the genre that feels most natural reveals your instinctive storytelling voice.',
-      actionItem: 'Complete the three-version challenge. Share all three with a reader who doesn\'t know they\'re the same story. Ask which they prefer and why.',
-      quiz: {
-        question: 'After writing the same story as literary fiction, a thriller, and a romance, a writer notices their thriller version is the weakest. What does this suggest?',
-        options: [
-          'They should never write thrillers',
-          'They need to read more thrillers to internalize the genre\'s conventions, pacing, and reader expectations',
-          'Thrillers are a lesser genre that doesn\'t suit literary writers',
-          'They should combine all three versions into one story'
-        ],
-        correct: 1,
-        explanation: 'Weakness in a genre typically means insufficient familiarity with its conventions. Reading widely in the genre -- absorbing its pacing, stakes, and reader expectations -- is the most effective remedy. Every genre is a learnable craft.'
-      }
+      actionItem: 'Complete the three-version challenge. Share all three with a reader who doesn\'t know they\'re the same story. Ask which they prefer and why.'
     }
   }
 ];
@@ -5445,18 +4961,7 @@ Compare your book to **two recent titles** (published in the last 3-5 years):
 - **"How to Write a Query Letter" by Jane Friedman** -- Step-by-step guide
 - **"The Sell" by Kjartan Poskitt** -- The art of pitching creative work`,
       keyTakeaway: 'A query letter is a one-page pitch that must hook an agent in under two minutes -- lead with character and conflict, end on a dilemma, include comp titles, and match the voice of your manuscript.',
-      actionItem: 'Write a query letter for your current project following the four-paragraph formula. Then cut 20% of the words. The tighter the query, the stronger the impression.',
-      quiz: {
-        question: 'A query letter begins: "What would you do if you discovered your entire life was a lie? My novel explores themes of identity, truth, and the nature of reality." What\'s wrong with this opening?',
-        options: [
-          'It uses a rhetorical question and vague thematic language instead of specific character, conflict, and stakes',
-          'It\'s too short',
-          'It should mention the word count first',
-          'Nothing -- this is a strong opening'
-        ],
-        correct: 0,
-        explanation: 'Rhetorical questions and abstract themes are the two most common query mistakes. Agents want specific characters with specific problems. "Elena discovers her birth certificate is forged" is infinitely more compelling than "What if your life was a lie?"'
-      }
+      actionItem: 'Write a query letter for your current project following the four-paragraph formula. Then cut 20% of the words. The tighter the query, the stronger the impression.'
     }
   },
   {
@@ -5569,18 +5074,7 @@ Self-publishing income comes from **volume and consistency**:
 - **"Newsletter Ninja" by Tammi Labrecque** -- Email marketing for authors
 - **"Strangers to Superfans" by David Gaughran** -- Building reader relationships`,
       keyTakeaway: 'Successful self-publishing requires treating it as a business -- professional editing and design, consistent release schedules, strategic pricing, Amazon optimization, and email list building as the core marketing asset.',
-      actionItem: 'Research the top 20 books in your genre on Amazon. Note their covers, prices, page counts, and series status. This market research informs every self-publishing decision.',
-      quiz: {
-        question: 'A self-published author\'s first book has sold only 50 copies in three months despite good reviews. What\'s the most strategic next step?',
-        options: [
-          'Give up on self-publishing and try traditional publishing',
-          'Spend $5,000 on Facebook advertising',
-          'Write and publish the second book in the series, then use the first book as a discounted or free reader magnet to drive series sales',
-          'Rewrite the first book entirely'
-        ],
-        correct: 2,
-        explanation: 'Self-publishing income is built on series and backlist. A single book rarely generates significant sales. Writing book two and using book one as a loss leader is the proven strategy for building momentum.'
-      }
+      actionItem: 'Research the top 20 books in your genre on Amazon. Note their covers, prices, page counts, and series status. This market research informs every self-publishing decision.'
     }
   },
   {
@@ -5676,18 +5170,7 @@ Writing careers are built over **decades, not years**. Most "overnight successes
 - **"The War of Art" by Steven Pressfield** -- Professional mindset for artists
 - **Authors Guild income survey** -- Real data on writer earnings`,
       keyTakeaway: 'Writing careers are financial marathons built over decades -- most writers need multiple income streams, and sustainable creative practice requires honest financial planning alongside artistic ambition.',
-      actionItem: 'Calculate your "writing runway" -- how long could you write full-time with your current savings and writing income? This number, not inspiration, should drive career timing decisions.',
-      quiz: {
-        question: 'A debut novelist receives a $15,000 advance. Their book earns $10,000 in royalties in the first year. How much additional royalty income do they receive?',
-        options: [
-          '$10,000',
-          '$25,000',
-          '$0 -- the book hasn\'t earned out its advance yet',
-          '$5,000'
-        ],
-        correct: 2,
-        explanation: 'Advances are paid against future royalties. The author doesn\'t receive additional royalties until the book earns more than the $15,000 advance. With only $10,000 in royalties, they still have $5,000 to earn out before seeing additional payments.'
-      }
+      actionItem: 'Calculate your "writing runway" -- how long could you write full-time with your current savings and writing income? This number, not inspiration, should drive career timing decisions.'
     }
   },
   {
@@ -5757,18 +5240,7 @@ Set **process goals** (write 500 words daily) not just outcome goals (get publis
 - **"Deep Work" by Cal Newport** -- Focused creative practice
 - **"The Artist's Way" by Julia Cameron** -- Sustaining creative practice`,
       keyTakeaway: 'A writing career requires both artistic development and strategic planning -- set process goals you can control, build community and platform gradually, and think in 5-year arcs rather than single-book outcomes.',
-      actionItem: 'Write your own 5-year writing career plan using the framework above. Customize it for your situation, genre, and goals. Then identify the ONE thing you can do this week to start Year 1.',
-      quiz: {
-        question: 'A writer\'s career plan focuses entirely on "get published by a Big Five publisher within two years." What\'s the problem with this plan?',
-        options: [
-          'Two years is too short',
-          'It\'s an outcome goal dependent on factors the writer can\'t control -- a better plan focuses on process goals (completing manuscripts, building craft, making submissions) that the writer controls directly',
-          'Big Five publishers don\'t accept new authors',
-          'The plan should focus on self-publishing instead'
-        ],
-        correct: 1,
-        explanation: 'Outcome goals (publication, awards, sales) depend on external factors. Process goals (daily writing, revision passes, submissions made) are within the writer\'s control. A good plan uses process goals as milestones toward outcome aspirations.'
-      }
+      actionItem: 'Write your own 5-year writing career plan using the framework above. Customize it for your situation, genre, and goals. Then identify the ONE thing you can do this week to start Year 1.'
     }
   },
   {
@@ -5830,18 +5302,7 @@ The gap between "aspiring writer" and "published author" is not talent -- it's *
 - **Duotrope or Submittable** -- Literary magazine submission tracking
 - **"The Business of Being a Writer" by Jane Friedman** -- The complete publishing toolkit`,
       keyTakeaway: 'The gap between aspiring and published is action, not talent -- completing a query package, researching targets, and launching one platform channel moves you from learning about publishing to actually publishing.',
-      actionItem: 'Complete all three parts of the challenge this week. Start with Part 1 (query package) since it forces you to articulate what your book is about in the most compelling terms.',
-      quiz: {
-        question: 'A writer has completed their manuscript, written a query letter, and researched agents. They\'ve been "about to submit" for three months. What\'s most likely holding them back?',
-        options: [
-          'The manuscript isn\'t ready yet',
-          'Fear of rejection -- the psychological barrier of submission is real, and the only cure is action',
-          'They need to do more research first',
-          'They should wait for a better time to submit'
-        ],
-        correct: 1,
-        explanation: 'When preparation is complete but action doesn\'t follow, fear of rejection is almost always the cause. There is no "perfect time" to submit. The only way to overcome submission anxiety is to submit. The first query is the hardest; it gets easier with practice.'
-      }
+      actionItem: 'Complete all three parts of the challenge this week. Start with Part 1 (query package) since it forces you to articulate what your book is about in the most compelling terms.'
     }
   }
 ];
@@ -5942,18 +5403,7 @@ Sometimes block means the project has a structural problem you haven't conscious
 - **"The War of Art" by Steven Pressfield** -- Resistance as the enemy of creativity
 - **"Big Magic" by Elizabeth Gilbert** -- A gentler approach to creative courage`,
       keyTakeaway: 'Writer\'s block is not a single condition but five different problems (perfectionism, direction, fear, burnout, life) -- each requiring a different solution, from lowering standards to resting to re-examining the story\'s structure.',
-      actionItem: 'Identify which type of block you experience most often. Write the specific solution on a card and keep it at your writing desk for the next time it strikes.',
-      quiz: {
-        question: 'A writer has been stuck on chapter 10 for three weeks. They know the story well and have written 50,000 words already. They sit at the desk daily but can\'t make progress on this specific scene. What type of block is this most likely?',
-        options: [
-          'Burnout block -- they need to rest',
-          'Direction or structural block -- something about this scene or the story\'s path may be wrong, and their creative instinct is refusing to continue',
-          'Perfectionism block -- they need to lower their standards',
-          'Life block -- external circumstances are the problem'
-        ],
-        correct: 1,
-        explanation: 'When an experienced writer who has been productive gets stuck on a specific scene, it often signals a structural problem. The creative subconscious recognizes that something is wrong before the conscious mind does. Stepping back to re-examine the scene, the preceding scenes, or the story direction often reveals the issue.'
-      }
+      actionItem: 'Identify which type of block you experience most often. Write the specific solution on a card and keep it at your writing desk for the next time it strikes.'
     }
   },
   {
@@ -6011,18 +5461,7 @@ Creativity draws from a well of experience, reading, and observation. If you're 
 - **"Imagine" by Jonah Lehrer** -- Neuroscience of creativity (read critically)
 - **"Stealing Fire" by Steven Kotler** -- Peak performance and altered states`,
       keyTakeaway: 'Creativity follows a four-stage cycle (preparation, incubation, illumination, verification) -- optimize each stage and protect conditions for flow state to sustain creative output across a lifetime.',
-      actionItem: 'Track your creative process for one week. Note when ideas come (likely during incubation activities like walking or showering, not at the desk). Design your schedule to protect incubation time.',
-      quiz: {
-        question: 'A writer feels creatively drained and hasn\'t had a good idea in weeks. They\'re spending all their time writing and revising. What stage of the creative process are they likely neglecting?',
-        options: [
-          'Verification -- they need to revise more carefully',
-          'Preparation and incubation -- they need to read, experience, and give their subconscious time to process without constant active work',
-          'Illumination -- they need to try harder to have ideas',
-          'They\'re not neglecting any stage -- creativity just runs out'
-        ],
-        correct: 1,
-        explanation: 'Creative depletion usually means the preparation well is empty (not enough input) or incubation time is insufficient (too much active work, no mental downtime). Reading, experiencing, and resting are not procrastination -- they\'re essential stages of the creative process.'
-      }
+      actionItem: 'Track your creative process for one week. Note when ideas come (likely during incubation activities like walking or showering, not at the desk). Design your schedule to protect incubation time.'
     }
   },
   {
@@ -6137,18 +5576,7 @@ Essential books on the craft of writing:
 - **"How Fiction Works" by James Wood** -- Detailed analysis of narrative technique
 - **"The Writer's Notebook" by Tin House** -- Essays on craft and reading`,
       keyTakeaway: 'Reading with double vision -- experiencing the story while analyzing the craft -- is the most powerful form of writing education, and copywork physically teaches you techniques that analysis alone cannot.',
-      actionItem: 'Choose a page from a book you admire. Type it out word for word (the copywork technique). Then write a paragraph analyzing what you noticed about the author\'s craft that you hadn\'t seen before.',
-      quiz: {
-        question: 'A writer reads exclusively within their own genre. A mentor suggests reading more widely. Why?',
-        options: [
-          'To find new genres to write in',
-          'Each genre teaches specific craft skills -- thrillers teach pacing, literary fiction teaches prose, romance teaches emotional arcs -- and cross-genre reading creates a more versatile writer',
-          'Reading within your genre is lazy',
-          'Wide reading impresses agents'
-        ],
-        correct: 1,
-        explanation: 'Different genres excel at different craft elements. A literary fiction writer who reads thrillers learns about pacing and stakes. A thriller writer who reads literary fiction learns about prose quality and character depth. Cross-genre reading creates versatility.'
-      }
+      actionItem: 'Choose a page from a book you admire. Type it out word for word (the copywork technique). Then write a paragraph analyzing what you noticed about the author\'s craft that you hadn\'t seen before.'
     }
   },
   {
@@ -6275,18 +5703,7 @@ Your body is your creative instrument. Sustained creative work requires:
 - **"The Artist's Way" by Julia Cameron** -- Creative recovery and sustainability
 - **"Deep Work" by Cal Newport** -- Protecting cognitive resources for creative work`,
       keyTakeaway: 'A writing career is an infinite game sustained through burnout prevention, creative evolution, attention to physical health, and the understanding that different seasons of the writing life require different approaches.',
-      actionItem: 'Identify which "season" of your writing life you\'re currently in. What does this season need most -- energy, discipline, wisdom, or freedom? Adjust your practice accordingly.',
-      quiz: {
-        question: 'A mid-career writer who has published several successful books in the same genre feels increasingly bored with their work. What\'s the healthiest response?',
-        options: [
-          'Keep writing the same genre since it\'s proven successful',
-          'Quit writing entirely',
-          'Allow creative evolution -- explore new genres, forms, or themes to reignite passion, even if it means taking commercial risks',
-          'Write faster to push through the boredom'
-        ],
-        correct: 2,
-        explanation: 'Boredom in mid-career often signals the need for creative evolution. The writers with the longest, most vital careers are those who take creative risks and evolve their work, even when it means leaving a comfortable success formula.'
-      }
+      actionItem: 'Identify which "season" of your writing life you\'re currently in. What does this season need most -- energy, discipline, wisdom, or freedom? Adjust your practice accordingly.'
     }
   },
   {
@@ -6349,18 +5766,7 @@ The tools are in your hands. The craft is in your muscles. The stories are waiti
 - **"The Writing Life" by Annie Dillard** -- The daily practice of making art
 - **"Bird by Bird" by Anne Lamott** -- Permission to be imperfect and still create`,
       keyTakeaway: 'The complete writer integrates craft mastery with personal vision, sustained practice, and the courage to share their work -- writing is not a destination but a lifelong practice that deepens with every page.',
-      actionItem: 'Write your 1,000-word creative credo. Then start your next project tomorrow. The best time to begin was yesterday. The second best time is now.',
-      quiz: {
-        question: 'A writer finishes a comprehensive writing course and feels overwhelmed by all the techniques and rules they\'ve learned. What\'s the most important thing to remember?',
-        options: [
-          'Master every technique before writing anything',
-          'Forget everything you learned and just write from instinct',
-          'Craft knowledge becomes instinct through practice -- write consistently, and the techniques will integrate into your natural process over time',
-          'Focus only on the one technique that feels most natural'
-        ],
-        correct: 2,
-        explanation: 'Craft knowledge is like learning to drive -- at first, you consciously think about every action. With practice, it becomes automatic. The techniques integrate into your writing instinct through the daily practice of writing. Trust the process and keep showing up.'
-      }
+      actionItem: 'Write your 1,000-word creative credo. Then start your next project tomorrow. The best time to begin was yesterday. The second best time is now.'
     }
   }
 ];

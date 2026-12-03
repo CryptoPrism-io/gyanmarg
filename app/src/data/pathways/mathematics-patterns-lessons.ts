@@ -230,48 +230,6 @@ Mathematical Proofs Basics provides essential insights for mastering mathematics
       actionItem: 'Practice applying mathematical proofs basics concepts to real-world problems.',
     }
   },
-  {
-    id: 'math-008',
-    title: 'Foundations Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master foundations quiz through clear explanations and practical examples.',
-      mainContent: `# Foundations Quiz
-
-## Introduction
-
-This lesson explores foundations quiz and its significance in mathematics & patterns.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Problem-solving strategies
-
-## Deep Dive
-
-Understanding foundations quiz requires both theoretical knowledge and practical application.
-
-## Summary
-
-Foundations Quiz provides essential insights for mastering mathematics & patterns.`,
-      keyTakeaway: 'Understanding foundations quiz is crucial for advancing in mathematics & patterns.',
-      quiz: {
-        question: 'What is the most important concept in foundations quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing formulas',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
-    }
-  },
 ];
 
 export const mathLessonsLevel2: PathwayLesson[] = [
@@ -497,48 +455,6 @@ Understanding non-euclidean geometry requires both theoretical knowledge and pra
 Non-Euclidean Geometry provides essential insights for mastering mathematics & patterns.`,
       keyTakeaway: 'Understanding non-euclidean geometry is crucial for advancing in mathematics & patterns.',
       actionItem: 'Practice applying non-euclidean geometry concepts to real-world problems.',
-    }
-  },
-  {
-    id: 'math-016',
-    title: 'Geometry Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master geometry quiz through clear explanations and practical examples.',
-      mainContent: `# Geometry Quiz
-
-## Introduction
-
-This lesson explores geometry quiz and its significance in mathematics & patterns.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Problem-solving strategies
-
-## Deep Dive
-
-Understanding geometry quiz requires both theoretical knowledge and practical application.
-
-## Summary
-
-Geometry Quiz provides essential insights for mastering mathematics & patterns.`,
-      keyTakeaway: 'Understanding geometry quiz is crucial for advancing in mathematics & patterns.',
-      quiz: {
-        question: 'What is the most important concept in geometry quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing formulas',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
     }
   },
 ];
@@ -768,48 +684,6 @@ Chaos Theory Basics provides essential insights for mastering mathematics & patt
       actionItem: 'Practice applying chaos theory basics concepts to real-world problems.',
     }
   },
-  {
-    id: 'math-024',
-    title: 'Nature Patterns Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master nature patterns quiz through clear explanations and practical examples.',
-      mainContent: `# Nature Patterns Quiz
-
-## Introduction
-
-This lesson explores nature patterns quiz and its significance in mathematics & patterns.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Problem-solving strategies
-
-## Deep Dive
-
-Understanding nature patterns quiz requires both theoretical knowledge and practical application.
-
-## Summary
-
-Nature Patterns Quiz provides essential insights for mastering mathematics & patterns.`,
-      keyTakeaway: 'Understanding nature patterns quiz is crucial for advancing in mathematics & patterns.',
-      quiz: {
-        question: 'What is the most important concept in nature patterns quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing formulas',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
-    }
-  },
 ];
 
 export const mathLessonsLevel4: PathwayLesson[] = [
@@ -1035,48 +909,6 @@ Understanding sacred geometry exercise requires both theoretical knowledge and p
 Sacred Geometry Exercise provides essential insights for mastering mathematics & patterns.`,
       keyTakeaway: 'Understanding sacred geometry exercise is crucial for advancing in mathematics & patterns.',
       actionItem: 'Practice applying sacred geometry exercise concepts to real-world problems.',
-    }
-  },
-  {
-    id: 'math-032',
-    title: 'Sacred Geometry Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master sacred geometry quiz through clear explanations and practical examples.',
-      mainContent: `# Sacred Geometry Quiz
-
-## Introduction
-
-This lesson explores sacred geometry quiz and its significance in mathematics & patterns.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Problem-solving strategies
-
-## Deep Dive
-
-Understanding sacred geometry quiz requires both theoretical knowledge and practical application.
-
-## Summary
-
-Sacred Geometry Quiz provides essential insights for mastering mathematics & patterns.`,
-      keyTakeaway: 'Understanding sacred geometry quiz is crucial for advancing in mathematics & patterns.',
-      quiz: {
-        question: 'What is the most important concept in sacred geometry quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing formulas',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
     }
   },
 ];
@@ -1306,48 +1138,6 @@ Algebra Problem Solving provides essential insights for mastering mathematics & 
       actionItem: 'Practice applying algebra problem solving concepts to real-world problems.',
     }
   },
-  {
-    id: 'math-040',
-    title: 'Algebra Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master algebra quiz through clear explanations and practical examples.',
-      mainContent: `# Algebra Quiz
-
-## Introduction
-
-This lesson explores algebra quiz and its significance in mathematics & patterns.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Problem-solving strategies
-
-## Deep Dive
-
-Understanding algebra quiz requires both theoretical knowledge and practical application.
-
-## Summary
-
-Algebra Quiz provides essential insights for mastering mathematics & patterns.`,
-      keyTakeaway: 'Understanding algebra quiz is crucial for advancing in mathematics & patterns.',
-      quiz: {
-        question: 'What is the most important concept in algebra quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing formulas',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
-    }
-  },
 ];
 
 export const mathLessonsLevel6: PathwayLesson[] = [
@@ -1573,48 +1363,6 @@ Understanding statistics exercise requires both theoretical knowledge and practi
 Statistics Exercise provides essential insights for mastering mathematics & patterns.`,
       keyTakeaway: 'Understanding statistics exercise is crucial for advancing in mathematics & patterns.',
       actionItem: 'Practice applying statistics exercise concepts to real-world problems.',
-    }
-  },
-  {
-    id: 'math-048',
-    title: 'Probability Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master probability quiz through clear explanations and practical examples.',
-      mainContent: `# Probability Quiz
-
-## Introduction
-
-This lesson explores probability quiz and its significance in mathematics & patterns.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Problem-solving strategies
-
-## Deep Dive
-
-Understanding probability quiz requires both theoretical knowledge and practical application.
-
-## Summary
-
-Probability Quiz provides essential insights for mastering mathematics & patterns.`,
-      keyTakeaway: 'Understanding probability quiz is crucial for advancing in mathematics & patterns.',
-      quiz: {
-        question: 'What is the most important concept in probability quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing formulas',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
     }
   },
 ];
@@ -1844,48 +1592,6 @@ Calculus in Nature provides essential insights for mastering mathematics & patte
       actionItem: 'Practice applying calculus in nature concepts to real-world problems.',
     }
   },
-  {
-    id: 'math-056',
-    title: 'Calculus Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master calculus quiz through clear explanations and practical examples.',
-      mainContent: `# Calculus Quiz
-
-## Introduction
-
-This lesson explores calculus quiz and its significance in mathematics & patterns.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Problem-solving strategies
-
-## Deep Dive
-
-Understanding calculus quiz requires both theoretical knowledge and practical application.
-
-## Summary
-
-Calculus Quiz provides essential insights for mastering mathematics & patterns.`,
-      keyTakeaway: 'Understanding calculus quiz is crucial for advancing in mathematics & patterns.',
-      quiz: {
-        question: 'What is the most important concept in calculus quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing formulas',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
-    }
-  },
 ];
 
 export const mathLessonsLevel8: PathwayLesson[] = [
@@ -2079,48 +1785,6 @@ Understanding unsolved problems requires both theoretical knowledge and practica
 Unsolved Problems provides essential insights for mastering mathematics & patterns.`,
       keyTakeaway: 'Understanding unsolved problems is crucial for advancing in mathematics & patterns.',
       actionItem: 'Practice applying unsolved problems concepts to real-world problems.',
-    }
-  },
-  {
-    id: 'math-063',
-    title: 'Mathematics Mastery Quiz',
-    type: 'quiz',
-    duration: 15,
-    xpReward: 120,
-    content: {
-      overview: 'Master mathematics mastery quiz through clear explanations and practical examples.',
-      mainContent: `# Mathematics Mastery Quiz
-
-## Introduction
-
-This lesson explores mathematics mastery quiz and its significance in mathematics & patterns.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Problem-solving strategies
-
-## Deep Dive
-
-Understanding mathematics mastery quiz requires both theoretical knowledge and practical application.
-
-## Summary
-
-Mathematics Mastery Quiz provides essential insights for mastering mathematics & patterns.`,
-      keyTakeaway: 'Understanding mathematics mastery quiz is crucial for advancing in mathematics & patterns.',
-      quiz: {
-        question: 'What is the most important concept in mathematics mastery quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing formulas',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
     }
   },
   {

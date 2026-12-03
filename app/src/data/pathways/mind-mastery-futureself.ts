@@ -1,6 +1,6 @@
-import type { Lesson } from '@/types';
+import type { PathwayLesson } from '@/types';
 
-export const futureSelfLessons: Lesson[] = [
+export const futureSelfLessons: PathwayLesson[] = [
   {
     id: 'mm-fs-001',
     title: 'Your Future Self Is a Different Person',
@@ -44,8 +44,7 @@ Studies show that when people are made to feel more connected to their future se
 Right now, your future self has no voice. They cannot defend themselves against the decisions you make today. You are the only one who can speak for them, plan for them, and protect them.`,
       keyTakeaway: 'Your brain treats your future self as a stranger. Building psychological connection to who you will become is essential for making decisions that serve your long-term interests.',
       actionItem: 'Spend 10 minutes writing a detailed description of your future self in 3 years. Where do they live? What do they do? How do they feel? Make them real and specific.',
-    },
-    quiz: [{ id: 'mm-fs-001-q1', question: 'When thinking about their future selves, brain scans show people respond as if thinking about:', options: ['Themselves in the present', 'A close family member', 'A complete stranger', 'Their past self'], correctAnswer: 2, explanation: 'Neuroscience research shows the brain activates "stranger" regions when contemplating our future selves, not self-referential regions.' }]
+    }
   },
   {
     id: 'mm-fs-002',
@@ -96,8 +95,7 @@ Your personal history isn't ending. The person reading this will look back in 10
 Accept that you will change. Embrace it. Plan for it. Design the change rather than letting it happen randomly. Your future self is not a finished product waiting to emerge - they are being shaped by every decision you make today.`,
       keyTakeaway: 'We consistently underestimate how much we will change while acknowledging how much we have changed. Embracing inevitable transformation allows us to direct it intentionally.',
       actionItem: 'List 5 beliefs or preferences you held 5 years ago that have completely changed. Use this as evidence that your next 5 years will bring equally significant shifts.',
-    },
-    quiz: [{ id: 'mm-fs-002-q1', question: 'The "End of History Illusion" refers to our tendency to:', options: ['Remember the past incorrectly', 'Underestimate how much we will change in the future', 'Overestimate how much time we have left', 'Forget important historical events'], correctAnswer: 1, explanation: 'Harvard research shows people of all ages believe they have changed significantly in the past but will change little in the future - a systematic prediction error.' }]
+    }
   },
   {
     id: 'mm-fs-003',
@@ -151,8 +149,7 @@ Just because you've invested years in being a certain way doesn't mean you shoul
 - You feel guilty about wanting to become someone different`,
       keyTakeaway: 'Your past self creates psychological gravity through identity, trauma, success patterns, and social reinforcement. Freedom comes from treating the past as data for a previous version of you, not a sentence for your future.',
       actionItem: 'Identify one "I am" or "I always" statement about yourself that came from your past. Write a new statement that your future self would say instead.',
-    },
-    quiz: [{ id: 'mm-fs-003-q1', question: 'According to Hardy, which is NOT a way your past self holds you back?', options: ['Identity anchoring from old experiences', 'Genetic limitations you were born with', 'Success patterns that become limiting', 'Social reinforcement from people who knew your past self'], correctAnswer: 1, explanation: 'Hardy identifies identity anchoring, trauma loops, success traps, and social reinforcement as past-self threats - not genetic limitations, which are not addressed in this framework.' }]
+    }
   },
   {
     id: 'mm-fs-004',
@@ -212,8 +209,7 @@ Don't just visualize circumstances - feel the emotions. How does your future sel
 The more regularly you connect with your future self, the stronger the bond becomes. This isn't a one-time exercise - it's an ongoing relationship you're building with who you're becoming.`,
       keyTakeaway: 'Psychological connection to your future self predicts better long-term decision-making. Build this connection through vivid visualization, letter writing, and regular "consultation" with your future self.',
       actionItem: 'Write a one-page letter FROM your future self (3 years from now) to your present self. Include specific advice, gratitude for current actions, and warnings about pitfalls to avoid.',
-    },
-    quiz: [{ id: 'mm-fs-004-q1', question: 'According to research by Hal Hershfield, people with stronger psychological connection to their future selves:', options: ['Report higher current happiness', 'Save more money and make better long-term decisions', 'Have better relationships with their past', 'Experience less anxiety about the future'], correctAnswer: 1, explanation: 'Hershfield\'s research demonstrated that stronger future-self connection directly correlates with positive behaviors like increased savings and better health choices.' }, { id: 'mm-fs-004-q2', question: 'Why is specificity important when visualizing your future self?', options: ['Generic visions are harder to remember', 'Specific future selves feel more real and motivate action', 'It helps with goal-setting paperwork', 'Abstract thinking is neurologically harmful'], correctAnswer: 1, explanation: 'Specific, vivid visualizations make your future self feel like a real person worth protecting, rather than an abstract concept that can be ignored.' }]
+    }
   },
   {
     id: 'mm-fs-005',
@@ -281,8 +277,7 @@ Instead of asking "What do I feel like doing now?" ask "What gift can I give my 
 Just as debts compound, so do gifts. Small daily investments in health, relationships, skills, and finances create massive future wealth of all kinds.`,
       keyTakeaway: 'Every present choice sends either a gift or an invoice to your future self. The debts compound with interest. Shifting to a gift-giving mindset transforms daily decisions.',
       actionItem: 'Audit your last week. List three "invoices" you sent your future self and three "gifts." Commit to increasing the gift-to-invoice ratio this week.',
-    },
-    quiz: [{ id: 'mm-fs-005-q1', question: 'What makes future-self "debt" particularly dangerous?', options: ['It must be paid in cash', 'It compounds over time like interest', 'It cannot be forgiven', 'It only affects financial matters'], correctAnswer: 1, explanation: 'Small debts in health, finances, relationships, and skills compound over time, turning minor present shortcuts into major future burdens.' }]
+    }
   },
   {
     id: 'mm-fs-006',
@@ -347,8 +342,7 @@ A forcing function is a constraint that forces a particular outcome. Unlike comm
 The commitment device must be set up in advance, when you're in a "cold" rational state, not a "hot" emotional state. Your clear-headed present self creates constraints that protect your future self from temptation.`,
       keyTakeaway: 'Willpower is unreliable. Commitment devices and forcing functions bind your future behavior in advance, making good choices automatic and bad choices difficult or impossible.',
       actionItem: 'Identify one behavior you want your future self to maintain. Design and implement a commitment device today that removes the need for willpower.',
-    },
-    quiz: [{ id: 'mm-fs-006-q1', question: 'What is the key difference between a commitment device and relying on willpower?', options: ['Commitment devices are more expensive', 'Commitment devices restrict future options in advance', 'Willpower is more effective for long-term goals', 'Commitment devices only work for financial goals'], correctAnswer: 1, explanation: 'Commitment devices work by restricting your future options in advance, removing the need for willpower in the moment of temptation.' }, { id: 'mm-fs-006-q2', question: 'Why should commitment devices be set up in a "cold" rational state rather than a "hot" emotional state?', options: ['Cold states make you more creative', 'Your clear-headed self can protect your future self from temptation', 'Emotional states are more permanent', 'It is legally required for financial commitments'], correctAnswer: 1, explanation: 'When thinking clearly, you can anticipate moments of weakness and design constraints that will protect your future self when temptation arises.' }]
+    }
   },
   {
     id: 'mm-fs-007',
@@ -418,8 +412,7 @@ The 10/10/10 rule is essentially asking: "What would my future self want me to d
 Most good decisions feel uncomfortable at 10 minutes but excellent at 10 years. Most bad decisions feel great at 10 minutes but terrible at 10 years. This pattern is remarkably consistent.`,
       keyTakeaway: 'The 10/10/10 rule breaks present-moment bias by forcing you to consider how choices will feel in 10 minutes, 10 months, and 10 years. Most good decisions trade short-term discomfort for long-term benefit.',
       actionItem: 'Apply the 10/10/10 rule to a decision you are currently facing. Write out how you will feel about each option at each time horizon.',
-    },
-    quiz: [{ id: 'mm-fs-007-q1', question: 'What pattern do "good decisions" typically follow in the 10/10/10 framework?', options: ['Great at 10 minutes, terrible at 10 years', 'Uncomfortable at 10 minutes, excellent at 10 years', 'Neutral at all time horizons', 'Only good at 10 months'], correctAnswer: 1, explanation: 'Good decisions often involve short-term discomfort (10 minutes) but create long-term benefit (10 years). Bad decisions typically show the opposite pattern.' }]
+    }
   },
   {
     id: 'mm-fs-008',
@@ -490,8 +483,7 @@ Most people stay perpetually half-committed - one foot in the new life, one foot
 - When the risks are catastrophic and irreversible (vs. merely uncomfortable)`,
       keyTakeaway: 'Irreversible commitments accelerate transformation by eliminating the option to retreat. Strategic "boat burning" channels all your energy toward your future self rather than maintaining escape routes to your past self.',
       actionItem: 'Identify one area where you have been half-committed. What "boat" could you burn to force full commitment? Consider the risks and benefits carefully, then decide.',
-    },
-    quiz: [{ id: 'mm-fs-008-q1', question: 'According to research, how do people feel about irreversible decisions compared to reversible ones?', options: ['More anxious and regretful', 'Actually happier and more satisfied', 'Exactly the same', 'Initially happy but later regretful'], correctAnswer: 1, explanation: 'Paradoxically, research shows people are happier with irreversible decisions because they stop questioning and focus on making the choice work.' }, { id: 'mm-fs-008-q2', question: 'What is the "half-committed trap"?', options: ['Only committing to half your goals', 'Keeping one foot in both old and new paths, guaranteeing mediocrity in both', 'Waiting until halfway through before committing', 'Committing for only half the required time'], correctAnswer: 1, explanation: 'The half-committed trap is maintaining escape routes to your old life while pursuing a new one, which typically ensures failure in both domains.' }]
+    }
   },
   {
     id: 'mm-fs-009',
@@ -560,8 +552,7 @@ Reframing doesn't mean denying pain or minimizing real harm. It means:
 Think of your past experiences as raw material. The same stone can become rubble or a sculpture. The material doesn't determine the outcome - the craftsman's vision and skill do. You are the craftsman of your narrative.`,
       keyTakeaway: 'Your past is not fixed - it is a story you tell that can be reframed. Redemption narratives (suffering that led to growth) correlate with better outcomes than contamination narratives. Change your story, change your future.',
       actionItem: 'Choose one difficult past experience. Write two versions: first, how you have typically framed it; second, a redemption narrative that shows how it prepared you for your future self.',
-    },
-    quiz: [{ id: 'mm-fs-009-q1', question: 'What does research by Dan McAdams show about people who use "redemption narratives"?', options: ['They have more traumatic pasts', 'They experience better mental health and life satisfaction', 'They are in denial about their pain', 'They are less realistic about life'], correctAnswer: 1, explanation: 'Research shows that framing difficult experiences as leading to growth (redemption narratives) correlates with better mental health, higher satisfaction, and greater resilience.' }]
+    }
   },
   {
     id: 'mm-fs-010',
@@ -624,8 +615,7 @@ Don't share work before it's ready. Premature feedback on half-formed ideas can 
 Your future self doesn't emerge in moments of recognition. They are constructed in the quiet hours of unwitnessed effort. Every private session where you push through resistance is laying another brick in the foundation of who you're becoming.`,
       keyTakeaway: 'Your future self is built in private moments of preparation, not public moments of performance. Consistent, invisible work compounds into visible success over time.',
       actionItem: 'Identify the "private work" most essential to your future self. Schedule and protect specific time this week for this invisible preparation.',
-    },
-    quiz: [{ id: 'mm-fs-010-q1', question: 'According to the lesson, what is the typical ratio of private preparation to public performance for significant achievements?', options: ['1:1 - equal time', '5:1 - five times more private work', 'At least 10:1 - ten times more private work', '100:1 - a hundred times more private work'], correctAnswer: 2, explanation: 'Most significant achievements require at least 10:1 ratio of private preparation to public performance - thousands of invisible hours behind visible success.' }]
+    }
   },
   {
     id: 'mm-fs-011',
@@ -695,8 +685,7 @@ Your future self becomes your ideal - a guiding vision. But measure your progres
 If you've achieved 80% of your goal, you've succeeded. The last 20% often takes 80% of the effort. Recognize the gain of the 80%, then decide if the remaining 20% is worth the investment.`,
       keyTakeaway: 'Measuring progress against ideals (The Gap) creates chronic dissatisfaction. Measuring progress against your starting point (The Gain) builds momentum, happiness, and paradoxically better results.',
       actionItem: 'List 10 gains you have made in the past year - skills developed, habits built, relationships improved, knowledge acquired. Let yourself feel the progress.',
-    },
-    quiz: [{ id: 'mm-fs-011-q1', question: 'Why do Gap thinkers often achieve LESS than Gain thinkers despite being more focused on ideals?', options: ['They set lower goals', 'They work fewer hours', 'Their negative emotion and self-criticism drain energy and prevent sustained effort', 'They have less talent'], correctAnswer: 2, explanation: 'Gap thinking creates chronic dissatisfaction that drains energy, while Gain thinking builds positive momentum and confidence that fuels sustained achievement.' }, { id: 'mm-fs-011-q2', question: 'What is the "moving target problem" with ideals?', options: ['Ideals change based on mood', 'Ideals are impossible to define clearly', 'Ideals are horizons that move as you approach them - you can never reach them', 'Ideals are only useful for short-term goals'], correctAnswer: 2, explanation: 'Ideals function like horizons - they recede as you approach. This is their nature, not a personal failure. Measuring against them guarantees permanent dissatisfaction.' }]
+    }
   },
   {
     id: 'mm-fs-012',
@@ -775,8 +764,7 @@ This doesn't mean abandoning future goals. The system is:
 Drivers check rearview mirrors frequently - not to go backward, but to understand where they've been and maintain awareness. Your gains are the rearview mirror of your journey.`,
       keyTakeaway: 'Measure progress by looking backward at where you started, not forward at where you want to go. Keep evidence of your gains and review it regularly to maintain motivation and recognize transformation.',
       actionItem: 'Start an "Evidence Folder" - physical or digital. Add three pieces of evidence of your progress this month. Plan to review and add to it monthly.',
-    },
-    quiz: [{ id: 'mm-fs-012-q1', question: 'What is the "receding goalpost" problem with forward measurement?', options: ['Goals become easier over time', 'As you approach goals, new ones appear beyond them, putting you in perpetual pursuit', 'Goals are too far away to see clearly', 'Other people move the goalposts for you'], correctAnswer: 1, explanation: 'Forward measurement creates a receding goalpost problem because achieving goals reveals new goals beyond them, creating endless pursuit rather than satisfaction with progress.' }]
+    }
   },
   {
     id: 'mm-fs-013',
@@ -856,8 +844,7 @@ Keep a practice log documenting:
 - Incremental improvements over time`,
       keyTakeaway: 'Your future self requires skills you currently lack. Deliberate practice - focused, challenging work with feedback at the edge of your ability - is how those skills are built.',
       actionItem: 'Identify one skill your future self needs that you currently lack. Design a 30-minute deliberate practice session and schedule it for this week.',
-    },
-    quiz: [{ id: 'mm-fs-013-q1', question: 'Which of these is a characteristic of deliberate practice?', options: ['Comfortable repetition of mastered skills', 'Working at the edge of current ability with immediate feedback', 'Putting in hours without specific focus', 'Practicing only what feels natural'], correctAnswer: 1, explanation: 'Deliberate practice is specifically designed work at the edge of ability with immediate feedback - not comfortable repetition or unfocused time.' }, { id: 'mm-fs-013-q2', question: 'What is the "skill stack" concept?', options: ['Building skills one at a time in sequence', 'Combining multiple top-25% skills creates unique value even without being #1 at anything', 'Stacking practice sessions back-to-back', 'Learning complementary skills from the same field'], correctAnswer: 1, explanation: 'The skill stack concept suggests that a unique combination of above-average skills can create more value than trying to be the absolute best at a single skill.' }]
+    }
   },
   {
     id: 'mm-fs-014',
@@ -945,8 +932,7 @@ Surround yourself with information about who you're becoming. If you want to be 
 - Is my information diet building or depleting my future self?`,
       keyTakeaway: 'Environment shapes behavior more than willpower. Deliberately design your physical space, social circle, and information diet to make becoming your future self the path of least resistance.',
       actionItem: 'Audit one of your three environments (physical, social, or informational). Identify one change that would better support your future self and implement it today.',
-    },
-    quiz: [{ id: 'mm-fs-014-q1', question: 'According to the lesson, what is the relationship between willpower and environment?', options: ['Willpower is more important than environment', 'Environment and willpower are equally important', 'Environment often shapes behavior more than willpower', 'They are completely unrelated'], correctAnswer: 2, explanation: 'Research shows environment often shapes behavior more than conscious intention or willpower. Changing your environment changes your behavior with less effort.' }, { id: 'mm-fs-014-q2', question: 'What is the "immersion principle" for informational environment?', options: ['Completely cutting off from all information', 'Surrounding yourself with content about who you want to become', 'Reading only opposing viewpoints', 'Limiting information intake to one hour daily'], correctAnswer: 1, explanation: 'The immersion principle suggests surrounding yourself with information aligned with your future self. Your brain begins thinking like what you consistently feed it.' }]
+    }
   },
   {
     id: 'mm-fs-015',
@@ -1055,7 +1041,6 @@ This 30-day protocol is not the destination - it's the launch pad. Your future s
 They are not a fantasy. They are a real person who will exist in 3 years, shaped by the choices you make starting today. This protocol is your first gift to them - the gift of intention, focus, and systematic growth.`,
       keyTakeaway: 'Transformation requires consistent implementation. This 30-day protocol integrates visualization, deliberate practice, environment design, and Gain measurement into a sustainable daily system.',
       actionItem: 'Commit to beginning the 30-Day Future Self Protocol. Block time in your calendar for Days 1-7 Foundation Week activities. Tell one person about your commitment.',
-    },
-    quiz: [{ id: 'mm-fs-015-q1', question: 'What are the two "non-negotiable" daily practices throughout the 30-day protocol?', options: ['Writing 1000 words and exercising', 'Morning visualization and evening Gain review', 'Reading for one hour and meditation', 'Deliberate practice and social connection'], correctAnswer: 1, explanation: 'The morning visualization (connecting with future self) and evening Gain review (measuring progress backward) are the anchor habits that sustain motivation and direction throughout the protocol.' }, { id: 'mm-fs-015-q2', question: 'What is the relationship between this 30-day protocol and your future self?', options: ['The protocol creates your future self completely', 'The protocol is the destination of transformation', 'The protocol is a launch pad that establishes habits and systems for ongoing development', 'The protocol replaces the need for long-term commitment'], correctAnswer: 2, explanation: 'The 30-day protocol is not the destination but the launch pad. It establishes the habits, mindsets, and systems that make ongoing transformation automatic over months and years.' }]
+    }
   },
 ];

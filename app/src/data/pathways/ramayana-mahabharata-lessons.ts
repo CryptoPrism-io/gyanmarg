@@ -12,18 +12,7 @@ export const epicLessonsLevel1: PathwayLesson[] = [
       overview: 'The Ramayana and Mahabharata are not dusty relics — they are the most battle-tested leadership manuals ever written, encoding thousands of years of human wisdom about power, ethics, and decision-making.',
       mainContent: `## The Most Influential Playbooks You Have Never Read Properly\n\nHere is a staggering fact: over 1.5 billion people alive today have their moral reasoning shaped by two books — the Ramayana and the Mahabharata. These are not just stories. They are operating systems for human behavior.\n\nThe Ramayana gives you the **ideal leader archetype** — Rama, the person who does the right thing even when it destroys him personally. The Mahabharata gives you the **realistic leader archetype** — flawed people navigating impossible choices where every option has a cost.\n\n## Why This Matters for You Today\n\nEvery leadership dilemma you will ever face falls into one of two categories:\n\n1. **Rama Problems**: You know what is right, but it is incredibly painful to do it. Do you sacrifice personal happiness for institutional integrity?\n2. **Kurukshetra Problems**: There is no clean answer. Every option hurts someone. How do you act when all choices are morally gray?\n\nModern leadership science calls these Type 1 and Type 2 ethical dilemmas. The epics mapped them 3,000 years ago.\n\n## The Framework\n\nThink of the Ramayana as a **thesis** — here is the ideal. Think of the Mahabharata as the **antithesis** — here is what happens when ideals collide with reality. Your job across these 80 lessons is to build your own **synthesis** — a personal operating system for navigating complexity.\n\n## What Modern Research Says\n\nHarvard psychologist Lawrence Kohlberg's stages of moral development map almost perfectly onto the character arcs in these epics. Rama operates at Stage 6 (universal ethical principles). The Mahabharata characters oscillate between Stages 3-6, which is exactly what real humans do.\n\nNarrative psychology research shows that people who engage deeply with complex moral stories develop stronger ethical reasoning than those who study abstract rules. Stories rewire your brain for better judgment.`,
       keyTakeaway: 'The Ramayana teaches you how to lead when the right path is clear but painful. The Mahabharata teaches you how to lead when no path is clearly right. Together, they cover every leadership scenario you will ever face.',
-      actionItem: 'Write down one current dilemma in your life. Is it a "Rama Problem" (you know what is right but it is hard) or a "Kurukshetra Problem" (genuinely unclear what is right)? This classification alone will change how you approach it.',
-      quiz: {
-        question: 'What is the key difference between the leadership models presented by the Ramayana and the Mahabharata?',
-        options: [
-          'Ramayana is about war, Mahabharata is about peace',
-          'Ramayana presents ideal leadership, Mahabharata presents leadership amid moral ambiguity',
-          'Ramayana is older so it is less relevant',
-          'Mahabharata is fiction while Ramayana is historical'
-        ],
-        correct: 1,
-        explanation: 'The Ramayana presents the ideal leader archetype — doing the right thing even at personal cost. The Mahabharata presents realistic leadership where every choice involves trade-offs and moral complexity.'
-      }
+      actionItem: 'Write down one current dilemma in your life. Is it a "Rama Problem" (you know what is right but it is hard) or a "Kurukshetra Problem" (genuinely unclear what is right)? This classification alone will change how you approach it.'
     }
   },
   {
@@ -36,18 +25,7 @@ export const epicLessonsLevel1: PathwayLesson[] = [
       overview: 'King Dasharatha built Ayodhya into a prosperous, well-governed kingdom — but his personal weaknesses created a succession crisis that nearly destroyed everything. A masterclass in why personal discipline and institutional design must align.',
       mainContent: `## The CEO Who Built a Great Company but Forgot Succession Planning\n\nDasharatha is the classic founder-CEO story. He built Ayodhya into the most prosperous kingdom of its era. Strong military, thriving economy, happy citizens. By every metric, a success.\n\nBut he had three fatal blind spots:\n\n1. **Emotional decision-making in commitments**: He promised Kaikeyi anything she wanted in a moment of gratitude. In business terms, he signed blank checks during emotional highs.\n2. **No formalized succession plan**: Despite having four qualified sons, the succession was based on his personal preference, not institutional process.\n3. **Unresolved relationship dynamics**: His three marriages created competing power centers with no conflict resolution mechanism.\n\n## The Modern Parallel\n\nThis is exactly what happens in family businesses today. Research from the Family Business Institute shows that only 30% of family businesses survive to the second generation. The number one reason? Poor succession planning combined with unresolved family dynamics.\n\nDasharatha had the same problem every founder has: he confused personal loyalty with institutional design.\n\n## The Blank Check Problem\n\nDasharatha\'s promise to Kaikeyi is what behavioral economists call a "commitment device failure." He made an open-ended promise during a peak emotional state (she saved his life in battle). Daniel Kahneman would call this System 1 thinking — fast, emotional, and context-dependent — being used for System 2 decisions that require careful deliberation.\n\n**Rule**: Never make open-ended commitments during emotional peaks. Gratitude is beautiful. Blank checks are dangerous.\n\n## The Succession Lesson\n\nGood governance requires that transitions of power be institutional, not personal. When Dasharatha decided to crown Rama based on personal preference and popular opinion — without formally consulting all stakeholders — he created the exact vulnerability Kaikeyi exploited.\n\n**Modern application**: Whether you are leading a team, a company, or a family, document your succession preferences in writing, get stakeholder buy-in early, and never assume goodwill will prevent conflict.`,
       keyTakeaway: 'Building something great is not enough — you must also design systems that survive your personal weaknesses and ensure smooth transitions of power.',
-      actionItem: 'Identify one area where you have made an emotional, open-ended commitment. Can you convert it into a specific, bounded agreement? Also, if you lead anything (team, project, family), write down: who takes over if you cannot show up tomorrow?',
-      quiz: {
-        question: 'What was Dasharatha\'s core governance failure that led to the succession crisis?',
-        options: [
-          'He was a weak military leader',
-          'He made open-ended emotional commitments and lacked formalized succession processes',
-          'He had too many sons',
-          'He did not trust Rama enough'
-        ],
-        correct: 1,
-        explanation: 'Dasharatha\'s failure was making blank-check promises during emotional highs (to Kaikeyi) and not formalizing succession through institutional processes rather than personal preference.'
-      }
+      actionItem: 'Identify one area where you have made an emotional, open-ended commitment. Can you convert it into a specific, bounded agreement? Also, if you lead anything (team, project, family), write down: who takes over if you cannot show up tomorrow?'
     }
   },
   {
@@ -60,18 +38,7 @@ export const epicLessonsLevel1: PathwayLesson[] = [
       overview: 'Rama\'s training under Sage Vishwamitra was not just about archery — it was a systematic program that built combat skills, diplomatic intelligence, ethical reasoning, and emotional resilience simultaneously. A blueprint for deliberate skill development.',
       mainContent: `## The Polymath Training Program\n\nWhen Vishwamitra took young Rama and Lakshmana to his ashram, he did not just teach them to shoot arrows. He ran what we would now call an **accelerated leadership development program** with four integrated tracks:\n\n1. **Technical Excellence** (Weapons mastery): Deep skill in your core domain\n2. **Situational Awareness** (Defeating Tataka and other demons): Applying skills under real-world pressure\n3. **Ethical Reasoning** (Dharma discussions): Building a moral compass for ambiguous situations\n4. **Emotional Regulation** (Ascetic practices): Staying calm when stakes are highest\n\nThis is not random — it maps perfectly to what modern performance science calls the **Four Pillars of Elite Performance**: skill, application, judgment, and composure.\n\n## The Vishwamitra Method vs. Modern Learning\n\nVishwamitra did something brilliant that most modern education fails at: he **interleaved theory and practice**. Rama did not study archery for years, then go fight demons. He learned a technique, immediately used it in a real scenario, reflected on the ethical dimensions, and then learned the next technique.\n\nCognitive science research by Robert Bjork at UCLA shows this interleaved practice produces 43% better long-term retention compared to blocked practice (learning one thing at a time).\n\n## The Reluctance Principle\n\nNotice something crucial: Rama was initially reluctant to kill Tataka because she was female. Vishwamitra had to teach him that **dharma sometimes requires overriding your default moral intuitions** when the context demands it.\n\nThis is a critical leadership skill. Your moral intuitions are usually right, but not always. A mature leader knows when to follow gut instinct and when to override it based on situational analysis.\n\n## Building Your Own Skill Stack\n\nThe Vishwamitra model suggests you need four kinds of development simultaneously:\n- **Hard skills**: Technical mastery in your domain\n- **Pressure testing**: Real scenarios, not just simulations\n- **Ethics training**: Thinking through moral edge cases\n- **Composure practice**: Meditation, breathwork, or any practice that builds emotional stability`,
       keyTakeaway: 'World-class preparation is not about mastering one thing — it is about interleaving technical skill, real-world application, ethical reasoning, and emotional composure into a single integrated development program.',
-      actionItem: 'Audit your current self-development. Are you only building technical skills? Add one practice this week for each missing pillar: a real-world application challenge, an ethical thought experiment, or a composure practice like 10 minutes of breathwork.',
-      quiz: {
-        question: 'What learning science principle does Vishwamitra\'s training method exemplify?',
-        options: [
-          'Spaced repetition only',
-          'Memorization through repetition',
-          'Interleaved practice — mixing theory and real application',
-          'Passive observation learning'
-        ],
-        correct: 2,
-        explanation: 'Vishwamitra interleaved technical training with real-world application, ethical reasoning, and composure building — which research shows produces 43% better long-term retention than blocked practice.'
-      }
+      actionItem: 'Audit your current self-development. Are you only building technical skills? Add one practice this week for each missing pillar: a real-world application challenge, an ethical thought experiment, or a composure practice like 10 minutes of breathwork.'
     }
   },
   {
@@ -84,18 +51,7 @@ export const epicLessonsLevel1: PathwayLesson[] = [
       overview: 'Rama breaking Shiva\'s bow at Sita\'s swayamvara is the ultimate "impossible challenge" moment — and it teaches a profound lesson about why preparation plus presence beats raw force every time.',
       mainContent: `## When Preparation Meets the Impossible\n\nKing Janaka had set an impossible test: lift and string the bow of Shiva. Hundreds of kings had tried. They brought raw strength, bravado, armies. They all failed.\n\nRama walked up and did not just string it — he broke it. Not through superior force, but through what appears to be a completely different relationship with the task itself.\n\n## The Psychology of Impossible Challenges\n\nHere is what the other kings got wrong — they approached the bow as a **force problem**. Rama approached it as an **alignment problem**. The distinction matters enormously.\n\nCarol Dweck\'s research on mindset shows that people who frame challenges as tests of fixed ability (\"Am I strong enough?\") perform significantly worse than those who frame them as skill-application problems (\"How do I apply what I know here?\").\n\nThe other kings were asking: \"Am I powerful enough to lift this?\" Rama was asking: \"What does this task actually require?\"\n\n## The Swayamvara as a Selection Filter\n\nJanaka\'s contest was brilliant design. It was not actually testing for the strongest person. It was testing for the person with the right **combination** of qualities — technical skill, composure under observation, and a quality of effortless action that Vedic philosophy calls \"sahaja\" (natural ease).\n\nThis is how the best hiring processes work too. Google famously stopped asking brainteaser questions because they tested for cleverness, not capability. The best selection filters test for integrated competence, not isolated metrics.\n\n## Effortless Action Under Pressure\n\nThe bow-breaking moment illustrates what psychologist Mihaly Csikszentmihalyi calls **flow state** — that zone where challenge and skill are perfectly matched, and performance becomes effortless.\n\nRama\'s years of training (technical skill) plus Vishwamitra\'s composure training (emotional regulation) plus the genuine desire to succeed (intrinsic motivation) created the exact conditions for flow.\n\n## The Practical Lesson\n\nYou cannot force flow. You can only create the conditions for it:\n1. Deep preparation (so skill matches challenge)\n2. Emotional calm (so anxiety does not block performance)\n3. Present-moment focus (not thinking about outcomes)`,
       keyTakeaway: 'Impossible challenges are rarely about raw force — they are about alignment between skill, composure, and approach. Deep preparation plus present-moment focus creates the conditions for breakthrough performance.',
-      actionItem: 'Think of a challenge you are currently trying to "force" through. Reframe it: instead of asking "Am I capable enough?" ask "What does this task actually require, and am I approaching it with the right method?" The shift from force to alignment often unlocks breakthroughs.',
-      quiz: {
-        question: 'Why did Rama succeed where hundreds of other kings failed at lifting Shiva\'s bow?',
-        options: [
-          'He was physically the strongest person present',
-          'He used magic granted by Vishwamitra',
-          'He approached it as an alignment problem rather than a force problem, combining preparation with composure',
-          'He had prior experience with that specific bow'
-        ],
-        correct: 2,
-        explanation: 'Rama succeeded because he combined deep preparation, emotional composure, and the right approach — treating it as an alignment problem rather than a raw force challenge, creating conditions for flow state.'
-      }
+      actionItem: 'Think of a challenge you are currently trying to "force" through. Reframe it: instead of asking "Am I capable enough?" ask "What does this task actually require, and am I approaching it with the right method?" The shift from force to alignment often unlocks breakthroughs.'
     }
   },
   {
@@ -108,18 +64,7 @@ export const epicLessonsLevel1: PathwayLesson[] = [
       overview: 'Sita is often misread as a passive figure. In reality, she made deliberate, high-agency choices throughout the epic — starting with choosing Rama. Her story is a masterclass in strategic partnership selection and maintaining agency within constraints.',
       mainContent: `## The Most Misunderstood Leader in Literature\n\nSita was a princess who found a baby in a field and raised her as his own — wait, that is Janaka\'s story. Sita herself was raised as the daughter of a philosopher-king, educated in statecraft, governance, and Vedic philosophy. She was not a sheltered princess; she was a trained leader.\n\nThe swayamvara was technically her father\'s contest, but notice: Sita had veto power. She could reject any winner. The garland she placed on Rama was her **active choice**, not a passive acceptance.\n\n## Strategic Partnership Selection\n\nSita\'s choice of Rama teaches a framework for selecting partners (in business or life):\n\n1. **Values alignment over surface metrics**: She chose Rama not for his kingdom\'s size but for demonstrated character\n2. **Observed behavior over promises**: She saw how Rama handled the bow — with composure, not arrogance\n3. **Long-term compatibility over short-term attraction**: She prioritized dharmic alignment over immediate power\n\nResearch from the Gottman Institute confirms this: the strongest predictor of relationship success is not attraction or resources — it is shared values and how a partner handles pressure.\n\n## Agency Within Constraints\n\nHere is the uncomfortable truth about agency: it almost never means unlimited freedom. Sita operated within real constraints — royal protocol, family expectations, social norms. But within those constraints, she consistently made deliberate, strategic choices.\n\nThis is what psychologist Albert Bandura calls **self-efficacy within bounded rationality**. You do not need unlimited options to have agency. You need the ability to make the best choice among available options — and the wisdom to expand your option set over time.\n\n## The Partnership Principle\n\nRama and Sita\'s early relationship demonstrates what organizational psychologists call **complementary partnership**: each person brings different strengths, and the partnership is stronger than either individual.\n\nRama brought martial skill and public leadership. Sita brought diplomatic intelligence, emotional wisdom, and philosophical grounding. Together, they were a more capable unit than either alone.\n\n## Modern Application\n\nWhether you are choosing a co-founder, a life partner, or a team to join, Sita\'s framework applies:\n- Watch how they handle pressure (not just success)\n- Check values alignment before optimizing for skills\n- Look for complementary strengths, not identical ones`,
       keyTakeaway: 'True agency is not about unlimited freedom — it is about making deliberate, strategic choices within constraints. The best partnerships are built on shared values, complementary strengths, and observed behavior under pressure.',
-      actionItem: 'Apply Sita\'s partnership selection framework to one relationship in your life (business or personal). Rate it on three criteria: (1) values alignment, (2) behavior under pressure, (3) complementary strengths. Where is the gap?',
-      quiz: {
-        question: 'According to Sita\'s partnership selection model, what is the most important factor in choosing a partner?',
-        options: [
-          'Physical attractiveness and charisma',
-          'Wealth and social status',
-          'Values alignment and observed behavior under pressure',
-          'Similar personality traits'
-        ],
-        correct: 2,
-        explanation: 'Sita\'s model prioritizes values alignment and observed behavior under pressure over surface metrics — which aligns with Gottman Institute research on relationship success predictors.'
-      }
+      actionItem: 'Apply Sita\'s partnership selection framework to one relationship in your life (business or personal). Rate it on three criteria: (1) values alignment, (2) behavior under pressure, (3) complementary strengths. Where is the gap?'
     }
   },
   {
@@ -132,18 +77,7 @@ export const epicLessonsLevel1: PathwayLesson[] = [
       overview: 'Lakshmana\'s decision to follow Rama into exile — leaving his own wife and comforts behind — is the ultimate act of loyalty. But was it wise? Exploring when deep commitment is a superpower and when it becomes self-destructive.',
       mainContent: `## The Ride-or-Die Problem\n\nWhen Rama was exiled, Lakshmana did not hesitate. He abandoned his own wife Urmila, his royal comforts, and his future prospects to follow his brother into the forest for 14 years. No negotiation. No conditions. Immediate, total commitment.\n\nModern culture celebrates this kind of loyalty. We call people \"ride or die,\" we admire unconditional commitment, we praise those who sacrifice everything for someone they believe in.\n\nBut let us pressure-test this. Was Lakshmana\'s loyalty optimal?\n\n## The Loyalty Matrix\n\nCommitment exists on a spectrum. Let us map it:\n\n| Type | Description | Risk |\n|------|------------|------|\n| **Transactional** | I help if it benefits me | Too shallow — relationships break under pressure |\n| **Conditional** | I commit if certain standards are met | Healthy but can feel calculating |\n| **Deep** | I commit to you through hardship, with boundaries | Ideal — strong but sustainable |\n| **Unconditional** | I commit no matter what, no limits | Powerful but potentially self-destructive |\n\nLakshmana operated at the unconditional level. It made him an incredible ally but also created blind spots. His rage at anyone who threatened Rama (like Surpanakha) sometimes created more problems than it solved.\n\n## What Commitment Science Says\n\nOrganizational psychologist Adam Grant distinguishes between **giving** and **self-sacrificing**. Givers who maintain boundaries outperform everyone. Self-sacrificers burn out and become resentful.\n\nLakshmana never burned out, which is remarkable. But he did make Urmila bear the entire cost of his commitment — she waited 14 years alone. In modern terms, his loyalty to Rama was subsidized by his wife\'s sacrifice.\n\n## The Exercise: Your Loyalty Audit\n\nThink about your deepest commitments (to a person, organization, or cause):\n\n1. Where are you on the loyalty matrix?\n2. Who bears the hidden costs of your commitment?\n3. Is your loyalty creating blind spots that cause harm?\n4. Are you a **deep** committer (strong with boundaries) or an **unconditional** one (strong but potentially unsustainable)?\n\n## The Healthy Commitment Formula\n\nThe ideal is what researchers call **committed flexibility**: deep loyalty to a person or cause, combined with the ability to provide honest feedback, maintain personal boundaries, and course-correct when needed.`,
       keyTakeaway: 'Deep commitment is a superpower, but unconditional commitment without boundaries can become self-destructive and shift hidden costs to others. The ideal is committed flexibility — loyalty with honesty and boundaries.',
-      actionItem: 'Do a loyalty audit. Pick your top 3 commitments (people, organizations, causes). For each, identify: (1) What level of commitment are you at? (2) Who bears hidden costs? (3) Do you have the freedom to give honest feedback, or does your loyalty require silence?',
-      quiz: {
-        question: 'What is "committed flexibility" as described in the lesson?',
-        options: [
-          'Being loyal only when it is convenient',
-          'Deep loyalty combined with honest feedback, personal boundaries, and willingness to course-correct',
-          'Changing commitments frequently to optimize outcomes',
-          'Committing unconditionally with no limits'
-        ],
-        correct: 1,
-        explanation: 'Committed flexibility means deep loyalty to a person or cause while maintaining the ability to give honest feedback, hold personal boundaries, and course-correct when needed — avoiding both shallow transactionalism and self-destructive unconditional commitment.'
-      }
+      actionItem: 'Do a loyalty audit. Pick your top 3 commitments (people, organizations, causes). For each, identify: (1) What level of commitment are you at? (2) Who bears hidden costs? (3) Do you have the freedom to give honest feedback, or does your loyalty require silence?'
     }
   },
   {
@@ -156,18 +90,7 @@ export const epicLessonsLevel1: PathwayLesson[] = [
       overview: 'Kaikeyi was a brilliant warrior queen who saved Dasharatha\'s life in battle and banked that leverage for years. When she cashed it in to install her son as king, she won the battle but lost everything. A cautionary tale about transactional power.',
       mainContent: `## The Most Strategic Mind in Ayodhya\n\nLet us reframe Kaikeyi. She was not a jealous wife. She was a **trained warrior** who rode into battle alongside Dasharatha, saved his life when his chariot broke, and earned two blank-check promises as reward. Then she waited — possibly years — until the moment of maximum leverage to deploy them.\n\nThis is sophisticated strategic thinking. In game theory terms, she accumulated leverage, waited for the optimal deployment window, and executed with precision.\n\nSo why did it blow up in her face?\n\n## The Leverage Paradox\n\nHere is the paradox of transactional power: **the more leverage you use, the less influence you have.**\n\nRobert Cialdini\'s research on influence identifies six principles of persuasion. Kaikeyi\'s approach relied entirely on **commitment/consistency** (Dasharatha had to honor his promise). But she ignored **liking**, **social proof**, and **reciprocity** — she did not build broader coalitional support.\n\nResult: she got compliance but lost all social capital. Bharat, the son she was trying to crown, refused the throne and publicly denounced her. Her \"victory\" produced the exact opposite of her intended outcome.\n\n## Manthara: The Toxic Advisor Problem\n\nKaikeyi\'s plan was catalyzed by Manthara, her childhood maid, who reframed Rama\'s coronation as a threat. This is the **toxic advisor pattern** that appears in every organization:\n\n1. Someone close to you has a distorted view of reality\n2. They present it as looking out for your interests\n3. They trigger your fears (\"You and Bharata will be marginalized\")\n4. You act on emotion before verifying the facts\n\nAndy Grove, former Intel CEO, called this the \"Cassandra Problem\" — how do you distinguish genuine warnings from paranoid distortions?\n\n## The Power vs. Influence Distinction\n\n| Power (Kaikeyi\'s approach) | Influence (What she needed) |\n|---|---|\n| Forces compliance | Earns buy-in |\n| Uses leverage and threats | Uses relationships and shared vision |\n| Creates resentment | Creates alignment |\n| Short-term effective | Long-term durable |\n| People comply but resist | People genuinely support |\n\n## The Practical Lesson\n\nIf you have leverage over someone — a favor they owe you, information you could use, contractual power — think very carefully before deploying it. Transactional power destroys relational capital. Every time you force someone\'s hand, you make a withdrawal from the trust bank that may be impossible to replenish.\n\nThe better approach: convert leverage into collaborative problem-solving. \"You owe me, so do this\" becomes \"We both want good outcomes — let us find something that works for everyone.\"`,
       keyTakeaway: 'Leverage is a depreciating asset — the more you use it transactionally, the less influence you retain. Power forces compliance but destroys trust. The best leaders convert leverage into collaborative problem-solving.',
-      actionItem: 'Identify one situation where you currently hold leverage over someone (a favor owed, information advantage, contractual power). Instead of using it transactionally, convert it into a collaborative conversation: "I value our relationship. How can we find an outcome that works for both of us?"',
-      quiz: {
-        question: 'Why did Kaikeyi\'s strategically sound power play ultimately fail?',
-        options: [
-          'Dasharatha refused to honor his promise',
-          'She was not intelligent enough to plan properly',
-          'She gained compliance but destroyed all relational capital, causing her own son to reject her',
-          'Rama fought back militarily'
-        ],
-        correct: 2,
-        explanation: 'Kaikeyi\'s plan was strategically sound in game theory terms, but it relied purely on transactional power (forcing compliance via promises). This destroyed her relational capital so completely that even Bharata — the intended beneficiary — rejected her and the throne.'
-      }
+      actionItem: 'Identify one situation where you currently hold leverage over someone (a favor owed, information advantage, contractual power). Instead of using it transactionally, convert it into a collaborative conversation: "I value our relationship. How can we find an outcome that works for both of us?"'
     }
   },
   {
@@ -180,18 +103,7 @@ export const epicLessonsLevel1: PathwayLesson[] = [
       overview: 'Rama\'s response to exile was not resignation — it was a masterclass in emotional regulation and reframing. He lost a kingdom and gained something more valuable: moral authority that would outlast any throne.',
       mainContent: `## The Response That Defined a Leader\n\nPut yourself in Rama\'s position. You are hours away from being crowned king. Your father, your people, your brothers — everyone wants you on the throne. Then a political maneuver strips it all away. You are sent to the forest for 14 years.\n\nHow would you respond?\n\nMost people would fight. Rama had the military support to resist — the citizens literally offered to march against Kaikeyi. His general offered the army. His brother Lakshmana was ready for violence.\n\nRama chose none of it. He accepted the exile with calm composure. Not because he was weak. Not because he was passive. But because he understood something profound about power.\n\n## The Stoic Parallel\n\nRama\'s response maps directly to what Stoic philosophy calls the **dichotomy of control**: focus your energy on what you can control (your response, your character, your preparation) and release attachment to what you cannot (other people\'s decisions, political outcomes).\n\nMarcus Aurelius wrote: \"You have power over your mind, not outside events. Realize this, and you will find strength.\" Rama lived this 2,000 years before Marcus wrote it.\n\n## Why Letting Go Is Not Weakness\n\nHere is what most people get wrong about letting go: they confuse it with giving up. They are completely different:\n\n- **Giving up**: I do not care anymore. I lack the energy to fight.\n- **Letting go**: I deeply care, but I choose not to fight this battle because a larger principle is at stake.\n\nRama chose letting go because fighting would have meant civil war, broken promises, and institutional damage to the monarchy itself. He valued the system over his personal position within it.\n\nIn organizational terms, this is like a CEO stepping down to preserve company culture rather than fighting a board decision. It requires enormous strength.\n\n## The Reframing Skill\n\nCognitive behavioral therapy calls this **cognitive reappraisal** — the ability to reinterpret a situation to change your emotional response. Research by James Gross at Stanford shows that people who habitually use reappraisal have better emotional health, stronger relationships, and higher life satisfaction.\n\nRama reframed exile from \"I lost my kingdom\" to \"I have an opportunity to live simply, serve sages, and protect the vulnerable.\" The facts did not change. His relationship to the facts changed everything.\n\n## The Moral Authority Dividend\n\nHere is the ironic outcome: by giving up the throne gracefully, Rama accumulated more moral authority than the throne could ever have given him. When he returned after 14 years, he was not just a king — he was a legend.\n\nSometimes the most powerful move is to walk away from power.`,
       keyTakeaway: 'Letting go is not weakness — it is a strategic choice to preserve something larger than your personal position. Cognitive reappraisal (reframing) is one of the most powerful emotional regulation skills, and leaders who master it accumulate moral authority that outlasts any title.',
-      actionItem: 'Identify one thing you are currently clinging to — a position, an argument, a grievance, or an outcome you feel entitled to. Practice cognitive reappraisal: without changing the facts, can you reframe the situation so that letting go becomes a strategic choice rather than a defeat?',
-      quiz: {
-        question: 'What is the difference between "giving up" and "letting go" as described in this lesson?',
-        options: [
-          'They are the same thing expressed differently',
-          'Giving up means fighting harder; letting go means retreat',
-          'Giving up stems from exhaustion and apathy; letting go is a deliberate strategic choice to serve a larger principle',
-          'Letting go is always wrong because leaders should fight for what is theirs'
-        ],
-        correct: 2,
-        explanation: 'Giving up comes from exhaustion and lost motivation. Letting go is a deliberate, strength-based choice to not fight a particular battle because a larger principle (institutional integrity, relationships, values) is at stake.'
-      }
+      actionItem: 'Identify one thing you are currently clinging to — a position, an argument, a grievance, or an outcome you feel entitled to. Practice cognitive reappraisal: without changing the facts, can you reframe the situation so that letting go becomes a strategic choice rather than a defeat?'
     }
   },
 ];
@@ -208,18 +120,7 @@ export const epicLessonsLevel2: PathwayLesson[] = [
       overview: 'Rama, Sita, and Lakshmana went from palace luxury to forest survival overnight. Rather than breaking them, the constraints sharpened their skills, deepened their relationships, and prepared them for challenges no palace training could have.',
       mainContent: `## From Penthouse to Jungle — and Why It Was the Best Thing That Happened\n\nImagine going from a palace with servants, gourmet food, and unlimited resources to sleeping on the ground, foraging for food, and building your own shelter. Overnight.\n\nThis is what happened to Rama, Sita, and Lakshmana. And here is the counterintuitive truth: the exile made them better in every measurable way.\n\n## The Constraint Advantage\n\nResearch by Patricia Stokes at Columbia University shows that **constraints consistently drive creativity and performance**. When resources are abundant, people default to established patterns. When resources are scarce, they innovate.\n\nThe exile forced:\n- **Skill diversification**: Rama could not rely on an army. He had to develop individual combat, diplomatic negotiation with forest tribes, and survival skills.\n- **Relationship deepening**: Without palace distractions, the trio built a partnership forged in shared hardship.\n- **Network building**: They met sages, tribal leaders, and allies they never would have encountered in Ayodhya.\n\n## The Startup Parallel\n\nEvery successful founder has a \"wilderness period\" — a time of constrained resources that forced innovation. Amazon operated at a loss for years. Airbnb founders sold cereal boxes to fund their company. Steve Jobs was fired from Apple and built NeXT.\n\nThe pattern: **resource constraint + high motivation + forced creativity = accelerated growth.**\n\n## What Exile Teaches About Identity\n\nRama\'s exile stripped away every external marker of identity — title, palace, army, wealth. What remained was his character.\n\nPsychologists call this the **identity stack**. Most people\'s identity is layered: job title, social status, possessions, relationships. When external layers are removed, you discover your core identity — who you are when you have nothing but yourself.\n\nPeople who have been through voluntary or involuntary \"stripping\" experiences (job loss, divorce, relocation) often report that it was the most transformative period of their lives — precisely because it forced them to rebuild identity from the core.\n\n## The Voluntary Exile Practice\n\nYou do not have to wait for circumstance to strip your comforts. High performers deliberately practice voluntary constraint:\n- Digital detoxes (stripping information abundance)\n- Fasting (stripping food abundance)\n- Solo retreats (stripping social support)\n- Budget challenges (stripping financial comfort)\n\nEach temporary constraint builds the same resilience that Rama\'s exile built permanently.`,
       keyTakeaway: 'Constraints are not obstacles — they are catalysts. Scarcity drives creativity, deepens relationships, and reveals your core identity. The most transformative growth happens when external comforts are stripped away.',
-      actionItem: 'Design a voluntary constraint experiment for this week. It does not have to be extreme — skip one meal, take a digital-free evening, or work on a project with half your usual resources. Notice what creativity and resilience emerge from the constraint.',
-      quiz: {
-        question: 'According to research cited in this lesson, what effect do constraints typically have on creativity?',
-        options: [
-          'Constraints always reduce creative output',
-          'Constraints have no measurable effect on creativity',
-          'Constraints consistently drive creativity and performance by forcing innovation',
-          'Constraints only help creative people, not analytical ones'
-        ],
-        correct: 2,
-        explanation: 'Patricia Stokes\' research at Columbia shows that constraints consistently drive creativity and performance. When resources are abundant, people default to established patterns. Scarcity forces innovation.'
-      }
+      actionItem: 'Design a voluntary constraint experiment for this week. It does not have to be extreme — skip one meal, take a digital-free evening, or work on a project with half your usual resources. Notice what creativity and resilience emerge from the constraint.'
     }
   },
   {
@@ -232,18 +133,7 @@ export const epicLessonsLevel2: PathwayLesson[] = [
       overview: 'During exile, Rama systematically visited sages across the forest — Bharadwaja, Atri, Agastya, and others. Each gave him specific weapons, knowledge, or strategic counsel. This was not random wandering; it was a deliberate mentor accumulation strategy.',
       mainContent: `## The Strategic Mentor Tour\n\nRama\'s forest journey looks random on a map but follows a clear pattern when you analyze it: he visited sages who each specialized in something he needed.\n\n- **Bharadwaja**: Geography and political intelligence of the region\n- **Atri and Anasuya**: Relationship wisdom (Anasuya counseled Sita specifically)\n- **Agastya**: Advanced weapons and strategic positioning\n- **Sharabhanga and others**: Spiritual alignment and resolve\n\nThis is not wandering. This is what modern professionals call a **mentor portfolio** — deliberately cultivating relationships with people who have complementary expertise.\n\n## The Mentor Portfolio Model\n\nResearch by Kathy Kram at Boston University shows that no single mentor can meet all your developmental needs. You need a **constellation** of mentors, each serving a different function:\n\n| Mentor Type | Function | Rama\'s Example |\n|---|---|---|\n| **Technical** | Domain-specific skills | Agastya (weapons) |\n| **Strategic** | Big-picture positioning | Bharadwaja (geography) |\n| **Emotional** | Support and encouragement | Atri and Anasuya |\n| **Spiritual/Values** | Purpose and alignment | Sharabhanga |\n| **Challenger** | Pushes your boundaries | Vishwamitra (earlier) |\n\n## How Rama Approached Mentors\n\nNotice Rama\'s approach to each sage: he arrived with **humility, a specific ask, and an offer of service**. He did not just take wisdom — he helped clear demons from their ashrams, creating a reciprocal relationship.\n\nThis is the right way to approach mentors. The worst thing you can do is ask a busy person for \"general advice.\" The best thing: arrive with a clear question, demonstrate you have done your homework, and find a way to add value back.\n\n## The Weak Ties Advantage\n\nSociologist Mark Granovetter\'s famous \"strength of weak ties\" research shows that your most valuable career opportunities come not from close friends but from **acquaintances and extended network contacts** — exactly the kind of relationships Rama built across the forest.\n\nEach sage was a weak tie who connected Rama to resources, intelligence, and allies he could never have accessed from Ayodhya. The forest exile expanded his network more than palace life ever could have.\n\n## Building Your Sage Network\n\n1. **Map your gaps**: What do you need that no current mentor provides?\n2. **Identify sages**: Who has expertise in that specific area?\n3. **Approach with value**: What can you offer them before you ask?\n4. **Be specific**: Ask precise questions, not \"Can you be my mentor?\"`,
       keyTakeaway: 'No single mentor can meet all your needs. Build a mentor portfolio with different types — technical, strategic, emotional, values-based, and challenger mentors. Approach each with humility, a specific ask, and an offer of reciprocal value.',
-      actionItem: 'Map your current mentor portfolio using the five types (Technical, Strategic, Emotional, Values, Challenger). Identify your biggest gap. This week, reach out to one person who could fill that gap with a specific question and an offer of value.',
-      quiz: {
-        question: 'What does Kathy Kram\'s research say about mentorship?',
-        options: [
-          'One great mentor is all anyone needs',
-          'Mentors are overrated compared to self-study',
-          'No single mentor can meet all developmental needs — you need a constellation of mentors',
-          'The best mentors are always in your immediate workplace'
-        ],
-        correct: 2,
-        explanation: 'Kram\'s research shows you need a mentor portfolio — a constellation of mentors serving different functions (technical, strategic, emotional, values-based, and challenger), because no single person can meet all developmental needs.'
-      }
+      actionItem: 'Map your current mentor portfolio using the five types (Technical, Strategic, Emotional, Values, Challenger). Identify your biggest gap. This week, reach out to one person who could fill that gap with a specific question and an offer of value.'
     }
   },
   {
@@ -256,18 +146,7 @@ export const epicLessonsLevel2: PathwayLesson[] = [
       overview: 'When Surpanakha approached Rama romantically and was rejected, the situation escalated catastrophically. This episode raises hard questions about boundary-setting, proportional response, and how small conflicts can trigger massive consequences.',
       mainContent: `## When a Boundary Violation Becomes a Catastrophe\n\nSurpanakha, Ravana\'s sister, approached Rama with a romantic proposition. Rama declined politely — he was married. She persisted. He redirected her to Lakshmana. She persisted again and threatened Sita. Lakshmana, enraged, cut off her nose and ears.\n\nThis single event — a disproportionate response to a boundary violation — triggered the abduction of Sita and the entire Lanka war. Thousands died because of an escalation that could have been handled differently.\n\n## The Escalation Trap\n\nConflict researchers call this the **escalation spiral**: each party responds to the other\'s last action with slightly more force, until a minor disagreement becomes an existential conflict.\n\nThe pattern:\n1. Surpanakha makes an unwanted advance (minor boundary violation)\n2. Rama redirects rather than addressing directly (avoidance)\n3. Surpanakha escalates to threats (frustration + rejection rage)\n4. Lakshmana responds with extreme violence (disproportionate force)\n5. Surpanakha reports to Ravana (alliance activation)\n6. Ravana abducts Sita (total war)\n\nAt any point, a different response could have broken the cycle.\n\n## The Proportional Response Principle\n\nOne of the most important principles in conflict management is **proportionality**: your response should match the severity of the provocation, not exceed it.\n\nLakshmana\'s response — mutilation for persistent flirting — was wildly disproportionate. In modern leadership terms, this is like firing an employee publicly for a first offense, or a country responding to a border skirmish with a nuclear strike.\n\n## What Should Have Happened\n\nConflict resolution expert William Ury (co-author of \"Getting to Yes\") recommends a three-step process for escalating situations:\n\n1. **Name it clearly**: \"Your behavior is inappropriate and needs to stop.\" (Rama was too indirect)\n2. **Set a consequence**: \"If this continues, we will need to take protective action.\" (Clear warning before force)\n3. **Follow through proportionally**: Use the minimum force necessary if the boundary is violated again\n\n## The Bystander Accountability Problem\n\nRama bears responsibility here too. His redirection of Surpanakha to Lakshmana was avoidance, not leadership. When someone behaves inappropriately, the leader\'s job is to address it directly, not pass the problem to someone else (especially someone with less emotional control).\n\n## The Ripple Effect Principle\n\nThe deepest lesson: small moments of poor judgment can have catastrophic downstream consequences. Every conflict is a butterfly that could become a hurricane. Handle the small ones well, and you prevent the big ones from ever forming.`,
       keyTakeaway: 'Disproportionate responses to boundary violations create escalation spirals that can transform minor conflicts into catastrophes. Proportionality, direct communication, and early intervention are the keys to preventing escalation.',
-      actionItem: 'Think of a current conflict or tension in your life. Rate the proportionality of your response: is your reaction calibrated to the actual offense, or have emotions pushed it beyond what the situation warrants? Recalibrate one response this week.',
-      quiz: {
-        question: 'What conflict management principle did Lakshmana violate in the Surpanakha episode?',
-        options: [
-          'The principle of strategic withdrawal',
-          'The principle of proportional response — his reaction far exceeded the severity of the provocation',
-          'The principle of non-violence in all circumstances',
-          'The principle of ignoring all threats'
-        ],
-        correct: 1,
-        explanation: 'Lakshmana violated the proportional response principle — his extreme violence (mutilation) was wildly disproportionate to the provocation (persistent unwanted advances), triggering an escalation spiral that led to war.'
-      }
+      actionItem: 'Think of a current conflict or tension in your life. Rate the proportionality of your response: is your reaction calibrated to the actual offense, or have emotions pushed it beyond what the situation warrants? Recalibrate one response this week.'
     }
   },
   {
@@ -280,18 +159,7 @@ export const epicLessonsLevel2: PathwayLesson[] = [
       overview: 'Maricha disguised as a golden deer lured Rama away from Sita, enabling her abduction. This is the definitive lesson on how the most dangerous traps come packaged as irresistible opportunities — and how to build a "too good to be true" detector.',
       mainContent: `## The Golden Deer Framework\n\nA magical golden deer appears near your hermitage. It is dazzlingly beautiful — unlike anything you have ever seen. Your partner wants it. The logical move is to chase it.\n\nExcept: golden deer do not exist. And if something does not exist in nature, its appearance should trigger alarm, not desire.\n\nThis is the **Golden Deer Framework**: the more irresistible an opportunity appears, the more critical scrutiny it deserves.\n\n## Why We Fall for Golden Deer\n\nBehavioral economist Dan Ariely\'s research shows that humans are terrible at evaluating offers that trigger strong desire. When we want something badly, our critical faculties shut down. The brain\'s reward circuit (nucleus accumbens) activates and literally suppresses the prefrontal cortex — the region responsible for critical analysis.\n\nSita wanted the deer. That desire made rational evaluation nearly impossible. Rama, who was more suspicious, still chased it because saying \"no\" to someone he loved felt harder than investigating the anomaly.\n\n## The "Too Good to Be True" Checklist\n\nModern fraud investigators use a checklist that maps perfectly onto the golden deer scenario:\n\n1. **Anomaly detection**: Does this fit the known pattern? (Golden deer do not exist in nature — anomaly)\n2. **Urgency pressure**: Is there pressure to act before thinking? (\"It will run away!\")\n3. **Emotional override**: Is desire clouding judgment? (Sita\'s excitement, Rama\'s desire to please)\n4. **Isolation effect**: Does pursuing this separate you from your support system? (Chasing the deer took Rama far from Sita)\n5. **Who benefits?**: If this is a trap, who gains from your pursuit? (Ravana needed Rama away from Sita)\n\n## Modern Golden Deer\n\nGolden deer appear constantly in modern life:\n- The investment with \"guaranteed\" 50% returns (Ponzi scheme)\n- The job offer that seems perfect but requires an immediate decision (pressure tactic)\n- The partnership that promises everything and asks nothing (until it does)\n- The social media shortcut to overnight success (bait for your attention and money)\n\n## The Lakshmana Line Defense\n\nBefore leaving, Rama asked Lakshmana to protect Sita by drawing a protective boundary — the \"Lakshmana Rekha\" (line). This represents **pre-commitment devices**: rules you set before temptation arrives.\n\nModern examples: investment limits set before market euphoria, relationship boundaries discussed before conflict, spending limits set before entering a store. Pre-commitment works because it leverages your rational mind when it is clear to protect you when it is clouded.\n\n## The Deep Lesson\n\nEvery major disaster — personal, financial, organizational — can be traced back to someone chasing a golden deer. The 2008 financial crisis was Wall Street chasing golden mortgage instruments. Enron was investors chasing golden returns. The pattern is always the same: irresistible opportunity + suspended critical thinking = catastrophe.`,
       keyTakeaway: 'The most dangerous traps come disguised as irresistible opportunities. When something seems too good to be true, that is the moment to slow down and apply rigorous scrutiny, not speed up in pursuit. Pre-commitment devices (rules set before temptation) are your best defense.',
-      actionItem: 'Apply the "Too Good to Be True" checklist to one current opportunity in your life. Check for: (1) anomalies, (2) urgency pressure, (3) emotional override, (4) isolation from advisors, (5) who benefits if it is a trap. Also: set one pre-commitment rule for an area where you are vulnerable to golden deer.',
-      quiz: {
-        question: 'What is a "pre-commitment device" and how does it relate to the Lakshmana Rekha?',
-        options: [
-          'A magical protection spell',
-          'A rule or boundary set during rational clarity to protect yourself during moments of temptation or impaired judgment',
-          'A military strategy for defending territory',
-          'A promise made to impress others'
-        ],
-        correct: 1,
-        explanation: 'A pre-commitment device is a rule or boundary you set while thinking clearly (like the Lakshmana Rekha drawn before the crisis) that protects you during moments when temptation or emotion impairs judgment — like investment limits set before market euphoria.'
-      }
+      actionItem: 'Apply the "Too Good to Be True" checklist to one current opportunity in your life. Check for: (1) anomalies, (2) urgency pressure, (3) emotional override, (4) isolation from advisors, (5) who benefits if it is a trap. Also: set one pre-commitment rule for an area where you are vulnerable to golden deer.'
     }
   },
   {
@@ -304,18 +172,7 @@ export const epicLessonsLevel2: PathwayLesson[] = [
       overview: 'The elderly vulture Jatayu fought Ravana knowing he could not win, just to delay Sita\'s abduction and leave a trail for Rama. Sometimes the most strategic move is fighting a battle you know you will lose — to buy time, gather intelligence, or make your values visible.',
       mainContent: `## The Heroism of the Calculated Losing Battle\n\nJatayu was old. His wings were not what they once were. When he saw Ravana flying overhead with the abducted Sita, he had every rational reason to stay hidden. He could not win. He would die.\n\nHe fought anyway. Not from foolishness, but from a clear-eyed calculation: even in losing, he could accomplish three critical objectives.\n\n## Jatayu\'s Three Strategic Objectives\n\n1. **Delay**: Every minute of combat was a minute Ravana could not cover distance, giving potential rescuers more time\n2. **Intelligence**: By engaging Ravana, Jatayu could observe his fighting style, vulnerabilities, and direction of travel — information he could pass on if he survived even briefly\n3. **Signal**: His fight created evidence that Sita had been taken by force and indicated the direction — a trail for Rama to follow\n\nJatayu died, but he survived long enough to tell Rama who took Sita and which direction they went. This intelligence was the turning point of the entire search.\n\n## The Corporate Jatayu\n\nThis pattern appears everywhere in modern organizations:\n- **The whistleblower** who knows they will face retaliation but speaks up to create a record\n- **The dissenting voice** in a meeting who knows they will be overruled but ensures the risks are documented\n- **The underdog competitor** who cannot beat the market leader but can slow them down enough for the market to evolve\n\n## When to Fight a Losing Battle\n\nNot all losing battles are worth fighting. The Jatayu criteria:\n\n1. **Information value**: Will fighting reveal critical intelligence? (Yes — direction, enemy identity)\n2. **Time value**: Does delay benefit your side? (Yes — gives Rama time)\n3. **Signal value**: Does your fight communicate something important to others? (Yes — proves abduction, not elopement)\n4. **Acceptable cost**: Can you accept the personal cost? (Jatayu had lived a full life)\n\nIf none of these criteria are met, a losing battle is just waste.\n\n## The Dignified Last Stand\n\nJatayu\'s fight also illustrates what psychologists call **self-transcendence** — acting for a cause larger than personal survival. Research by Viktor Frankl and later by William Damon shows that people who have a clear sense of purpose beyond themselves consistently demonstrate greater courage, resilience, and willingness to bear personal cost for meaningful outcomes.\n\nJatayu did not fight because he thought he could win. He fought because not fighting would have meant living as someone who watched injustice and did nothing. His identity demanded action.`,
       keyTakeaway: 'Not every battle needs to be winnable to be worth fighting. The strategic value of a losing battle lies in the intelligence gathered, the time bought, the signal sent, and the values demonstrated. Fight losing battles only when they serve a larger strategic purpose.',
-      actionItem: 'Identify one situation where you have been avoiding a difficult stand because you cannot "win." Apply Jatayu\'s criteria: does fighting have information value, time value, signal value, and acceptable personal cost? If yes, it may be worth engaging even without a path to victory.',
-      quiz: {
-        question: 'What were the three strategic objectives Jatayu accomplished by fighting Ravana despite certain defeat?',
-        options: [
-          'He defeated Ravana, rescued Sita, and became a hero',
-          'He delayed Ravana, gathered intelligence about the abductor and direction, and left a trail for Rama',
-          'He called for reinforcements, built an army, and negotiated Sita\'s release',
-          'He escaped with Sita, hid her safely, and found Rama'
-        ],
-        correct: 1,
-        explanation: 'Jatayu accomplished three critical objectives in his losing battle: he delayed Ravana\'s escape, gathered intelligence (who took Sita and which direction), and survived long enough to pass that intelligence to Rama — making his sacrifice strategically decisive.'
-      }
+      actionItem: 'Identify one situation where you have been avoiding a difficult stand because you cannot "win." Apply Jatayu\'s criteria: does fighting have information value, time value, signal value, and acceptable personal cost? If yes, it may be worth engaging even without a path to victory.'
     }
   },
   {
@@ -328,18 +185,7 @@ export const epicLessonsLevel2: PathwayLesson[] = [
       overview: 'Sita spent months in Ravana\'s captivity, subjected to constant psychological pressure — threats, temptations, and isolation. Her ability to maintain psychological integrity under sustained duress offers a master-level course in mental resilience.',
       mainContent: `## The Psychology of Maintaining Self Under Siege\n\nSita was held captive in the Ashoka Vatika for months. During this time, Ravana deployed every psychological pressure tactic known:\n\n- **Threats**: \"Accept me or die\"\n- **Temptation**: \"I will make you queen of Lanka — far greater than Ayodhya\"\n- **Isolation**: Cut off from all allies and support\n- **Gaslighting**: Demonesses assigned to convince her Rama had abandoned her\n- **Time pressure**: Deadlines set for compliance\n\nSita withstood all of it. How?\n\n## The Four Pillars of Psychological Resistance\n\nPsychologists who study prisoners of war and hostage survivors identify four factors that predict who maintains psychological integrity under duress:\n\n### 1. Identity Anchoring\nSita never forgot who she was. Not \"Ravana\'s prisoner\" but \"daughter of Janaka, wife of Rama, a person of dharmic principles.\" Under pressure, people who maintain a clear identity narrative resist compliance far better than those whose identity becomes defined by their circumstances.\n\n### 2. Meaning-Making\nViktor Frankl discovered in Auschwitz that people who could find meaning in suffering survived at higher rates. Sita framed her captivity not as punishment but as a test — a crucible that would prove her character.\n\n### 3. Future Orientation\nSita maintained absolute conviction that Rama would come. This is what psychologists call **future-oriented coping** — connecting present suffering to a future positive outcome.\n\n### 4. Micro-Resistance\nSita engaged in constant small acts of defiance. She refused to enter Ravana\'s palace. She refused his gifts. She refused to look at him. Each small \"no\" reinforced her psychological autonomy.\n\n## Modern Applications\n\nYou do not need to be a prisoner for this to apply. Psychological pressure exists everywhere:\n- A toxic workplace where you are pressured to compromise your values\n- A relationship where someone uses threats or temptation to control you\n- Social pressure to conform to beliefs or behaviors that conflict with your identity\n- Financial stress that tempts you to cut ethical corners\n\n## The Micro-Resistance Toolkit\n\n1. **Refuse small compromises**: Each small concession makes the next one easier. Hold the line on seemingly minor things.\n2. **Maintain rituals**: Sita continued her prayers and practices. Routine is a powerful anchor when everything else is chaotic.\n3. **Narrate your story**: Internally maintain the narrative of who you are. \"I am someone who...\" is the most powerful psychological armor.\n4. **Connect to purpose**: Why does your resistance matter? Connect it to something larger than comfort.`,
       keyTakeaway: 'Psychological integrity under sustained pressure requires four practices: identity anchoring (knowing who you are), meaning-making (finding purpose in difficulty), future orientation (connecting suffering to positive outcomes), and micro-resistance (small consistent acts of defiance that preserve autonomy).',
-      actionItem: 'Identify one area where you are under psychological pressure to compromise. Write down your identity anchor (\"I am someone who...\"), connect your resistance to a larger purpose, and choose one micro-resistance action you will take this week — one small \"no\" that reinforces your autonomy.',
-      quiz: {
-        question: 'Which of the following is NOT one of the four pillars of psychological resistance demonstrated by Sita?',
-        options: [
-          'Identity anchoring — maintaining a clear sense of who you are',
-          'Physical combat — fighting captors directly',
-          'Future orientation — connecting present suffering to a future positive outcome',
-          'Micro-resistance — small consistent acts of defiance'
-        ],
-        correct: 1,
-        explanation: 'The four pillars are identity anchoring, meaning-making, future orientation, and micro-resistance. Physical combat was not Sita\'s resistance strategy — her resistance was psychological, maintaining mental autonomy through sustained internal practices.'
-      }
+      actionItem: 'Identify one area where you are under psychological pressure to compromise. Write down your identity anchor (\"I am someone who...\"), connect your resistance to a larger purpose, and choose one micro-resistance action you will take this week — one small \"no\" that reinforces your autonomy.'
     }
   },
   {
@@ -365,18 +211,7 @@ export const epicLessonsLevel2: PathwayLesson[] = [
       overview: 'Bharata legally inherited the throne through his mother\'s actions. No law was broken. No one would have blamed him for ruling. He refused — placing Rama\'s sandals on the throne and governing as regent. The ultimate test of integrity is what you do when taking the easy path would be perfectly justifiable.',
       mainContent: `## The Throne Was Legally His\n\nLet us be clear about Bharata\'s situation. His mother Kaikeyi used legitimate promises to secure his coronation. The law was on his side. Popular opinion, while sympathetic to Rama, would have accepted Bharata. The kingdom needed a king.\n\nBharata had every justifiable reason to accept the throne.\n\nHe refused.\n\n## The Integrity Test: What You Do When No One Would Blame You\n\nThis is the most powerful integrity test imaginable. It is easy to do the right thing when doing the wrong thing has consequences. The real test is: **what do you do when doing the wrong thing would face zero social consequences?**\n\nBharata knew that keeping the throne was wrong — not legally, but morally. It was obtained through manipulation, not merit. Accepting it would mean benefiting from injustice even if he did not cause it.\n\n## The Beneficiary Problem\n\nEthicists call this the **beneficiary problem**: are you morally responsible for benefits you receive from unjust actions you did not commit?\n\nBharata\'s answer was unequivocal: yes. Even though he did not ask Kaikeyi to exile Rama, he refused to benefit from her actions. In modern terms, this is like an executive refusing a promotion they know came because a more qualified colleague was unfairly passed over.\n\n## The Regent Model: Leading Without Taking\n\nBharata did something extraordinary: he placed Rama\'s sandals on the throne and governed as regent — managing the kingdom on Rama\'s behalf without claiming any authority for himself.\n\nThis is the **servant leadership** model in its purest form. Robert Greenleaf coined the term in 1970, but Bharata practiced it millennia earlier. The servant leader asks: \"How do I serve the institution and its rightful purpose?\" rather than \"How do I serve myself?\"\n\n## The Sandals on Your Throne\n\nEvery leader faces a version of this question: am I leading for the institution\'s benefit or my own? Am I a steward or an owner?\n\nThe best leaders — in companies, families, communities — see themselves as Bharata-style regents: temporarily entrusted with responsibility, accountable to a purpose larger than personal ambition.\n\n## The Challenge\n\nThink about something you currently benefit from that you suspect was not obtained entirely fairly — an advantage, a position, a resource. What would it look like to apply Bharata\'s standard? You do not necessarily have to give it up. But can you use it as a steward rather than an owner? Can you ensure that the benefit serves the larger purpose rather than just yourself?\n\nThis is uncomfortable territory. That is exactly why it matters.`,
       keyTakeaway: 'The ultimate integrity test is what you do when no one would blame you for taking the easy path. True servant leadership means governing as a steward of a purpose larger than yourself, even when claiming ownership would be perfectly justifiable.',
-      actionItem: 'Identify one thing you benefit from that you did not fully earn on merit — a connection, an advantage, a position. Instead of guilt or justification, apply the Bharata standard: how can you use this benefit as a steward, ensuring it serves its rightful purpose rather than just your personal gain?',
-      quiz: {
-        question: 'What is the "beneficiary problem" as demonstrated by Bharata\'s situation?',
-        options: [
-          'The problem of having too many beneficiaries in a will',
-          'The question of whether you are morally responsible for benefits received from unjust actions you did not commit',
-          'The difficulty of distributing benefits equally',
-          'The challenge of being both a beneficiary and a leader'
-        ],
-        correct: 1,
-        explanation: 'The beneficiary problem asks whether you bear moral responsibility for benefits you receive from unjust actions even if you did not commit them. Bharata answered yes — refusing the throne because it was obtained through manipulation, even though he did not cause it.'
-      }
+      actionItem: 'Identify one thing you benefit from that you did not fully earn on merit — a connection, an advantage, a position. Instead of guilt or justification, apply the Bharata standard: how can you use this benefit as a steward, ensuring it serves its rightful purpose rather than just your personal gain?'
     }
   },
 ];
@@ -393,18 +228,7 @@ export const epicLessonsLevel3: PathwayLesson[] = [
       overview: 'Rama\'s encounter with Hanuman at Rishyamukha Hill was the pivotal meeting of the entire epic. The greatest ally you will ever find probably does not look like what you expect — and the way you treat them in the first five minutes determines everything.',
       mainContent: `## The Meeting That Changed Everything\n\nRama and Lakshmana were wandering the forest, searching for Sita with no leads, no army, no resources. On Rishyamukha Hill, they met a monkey-faced being in the guise of a brahmana student.\n\nThis was Hanuman. He would become the single most important ally in Rama\'s life — the one who would find Sita, burn Lanka, carry a mountain of healing herbs, and turn an impossible war into a victory.\n\nBut at the moment of meeting, he was just a stranger asking questions.\n\n## How Rama Recognized Quality\n\nRama\'s first comment about Hanuman was about his **speech quality**. He noted that Hanuman spoke Sanskrit flawlessly, with perfect grammar, clear logic, and emotional intelligence. Rama told Lakshmana: \"One cannot speak this way without mastering the Vedas and grammar.\"\n\nRama was evaluating a potential ally not by appearance, status, or species — but by **communication quality** as a proxy for deeper capability.\n\n## The First Five Minutes Framework\n\nResearch by Nalini Ambady at Harvard on \"thin-slicing\" shows that people form accurate judgments about others within seconds. But most people thin-slice on the wrong signals — appearance, confidence, social status.\n\nRama thin-sliced on the right signals:\n1. **Verbal precision**: Does this person think clearly?\n2. **Emotional calibration**: Does their communication match the situation?\n3. **Genuine curiosity**: Are they asking real questions or performing?\n4. **Service orientation**: Are they trying to help or to impress?\n\n## The Unlikely Ally Pattern\n\nHere is the uncomfortable truth: your most valuable allies often come in packages you would normally dismiss. They might be from a different industry, a different social circle, a different species (metaphorically speaking).\n\nThe Vanaras (monkey warriors) were not Rama\'s social equals by any conventional metric. But they had capabilities no human army had — speed, agility, bridge-building, aerial reconnaissance, espionage.\n\nThe lesson: **stop looking for allies who look like you.** Start looking for allies who complement what you lack.\n\n## Building the Alliance\n\nRama\'s approach to Sugriva\'s alliance was textbook coalition-building:\n1. **Mutual need identification**: Both needed something the other had\n2. **Trust demonstration**: Rama proved his capability by killing Vali\n3. **Clear terms**: Explicit exchange — help finding Sita for help defeating Vali\n4. **Genuine respect**: Treated Vanaras as equals, not subordinates`,
       keyTakeaway: 'Your most valuable ally probably does not look like what you expect. Evaluate potential allies by communication quality, emotional intelligence, and complementary capabilities — not by appearance, status, or similarity to yourself.',
-      actionItem: 'Think of someone in your network you have been dismissing because they do not fit your typical profile — different industry, different background, different style. Apply Rama\'s thin-slicing criteria: are they verbally precise, emotionally calibrated, genuinely curious, and service-oriented? If yes, invest in that relationship.',
-      quiz: {
-        question: 'What signal did Rama use to evaluate Hanuman\'s potential as an ally?',
-        options: [
-          'His physical appearance and strength',
-          'His military rank and army size',
-          'His communication quality — verbal precision, emotional calibration, and genuine curiosity',
-          'His family connections and social status'
-        ],
-        correct: 2,
-        explanation: 'Rama evaluated Hanuman by his speech quality — verbal precision, emotional calibration, genuine curiosity, and service orientation — using communication as a proxy for deeper capability, rather than judging by appearance or status.'
-      }
+      actionItem: 'Think of someone in your network you have been dismissing because they do not fit your typical profile — different industry, different background, different style. Apply Rama\'s thin-slicing criteria: are they verbally precise, emotionally calibrated, genuinely curious, and service-oriented? If yes, invest in that relationship.'
     }
   },
   {
@@ -417,18 +241,7 @@ export const epicLessonsLevel3: PathwayLesson[] = [
       overview: 'Rama\'s alliance with Sugriva was not charity — it was a strategic coalition built on mutual need, demonstrated capability, and clear terms. Every great partnership starts with answering: "What can I offer that you cannot get elsewhere?"',
       mainContent: `## The Perfect Alliance Structure\n\nRama needed an army and intelligence network to find Sita. Sugriva needed someone to defeat his brother Vali, who had stolen his wife and kingdom. Neither could achieve their goal alone.\n\nThis is the foundation of every successful alliance: **complementary needs with non-overlapping capabilities.**\n\n## Why Most Partnerships Fail\n\nResearch by the Harvard Business Review shows that 60-70% of business alliances fail. The primary reason is not conflict — it is **misaligned incentives**. Partners want different things, or they want the same things and therefore compete.\n\nThe Rama-Sugriva alliance avoided both failure modes:\n- Their needs were complementary (army for Rama, champion for Sugriva)\n- Their capabilities did not overlap (Rama\'s martial prowess, Sugriva\'s Vanara network)\n- Success for one meant success for both (defeating Vali cleared the path for the Sita search)\n\n## The Capability Demonstration\n\nBefore Sugriva fully committed, Rama demonstrated his capability by piercing seven sala trees with a single arrow. This was not showing off — it was strategic signaling.\n\nIn alliance-building, you must **demonstrate, not claim**. Telling someone you are capable creates skepticism. Showing them creates conviction.\n\n## The Vali Problem: When Alliance Requires Difficult Action\n\nHere is where it gets morally complex. To fulfill his alliance obligation, Rama killed Vali from behind a tree — arguably the most ethically debated act in the entire Ramayana.\n\nDifferent interpretations exist, but the practical lesson is clear: **alliances have costs.** When you commit to a partnership, you may be required to do things that are uncomfortable, controversial, or outside your normal operating parameters.\n\nBefore entering any alliance, ask: \"What is the worst thing I might have to do to fulfill my commitment?\" If you cannot accept that cost, do not enter the alliance.\n\n## Coalition Maintenance\n\nNotice what happened after Vali was defeated: Sugriva became comfortable and nearly forgot his promise. Months passed without action on the Sita search until Lakshmana angrily confronted him.\n\nThis is the **alliance maintenance problem**. Once one party gets what they need, their motivation to deliver drops. Strong alliances build in accountability mechanisms — regular check-ins, milestones, and consequences for non-performance.\n\n## The Alliance Checklist\n\n1. **Mutual need**: Both parties need something\n2. **Complementary capabilities**: Each brings unique value\n3. **Demonstrated capability**: Show, do not tell\n4. **Clear terms**: Explicit expectations on both sides\n5. **Accountability structure**: How do you ensure follow-through?\n6. **Cost awareness**: Know the worst case before committing`,
       keyTakeaway: 'Strong alliances are built on complementary needs and non-overlapping capabilities, demonstrated through action rather than claims. But every alliance has costs — know them before committing, and build accountability mechanisms to ensure follow-through.',
-      actionItem: 'Map one current partnership or alliance using the six-point checklist. Where is it weakest? Most partnerships fail on accountability — is there an explicit mechanism for follow-through, or are you relying on goodwill?',
-      quiz: {
-        question: 'Why did the Rama-Sugriva alliance succeed where most partnerships fail?',
-        options: [
-          'They were friends from childhood',
-          'Rama was simply more powerful and forced Sugriva to comply',
-          'Their needs were complementary, capabilities non-overlapping, and success for one meant success for both',
-          'Sugriva had no other options'
-        ],
-        correct: 2,
-        explanation: 'The alliance succeeded because it had complementary needs, non-overlapping capabilities (martial prowess + Vanara network), and aligned incentives where success for one required and enabled success for the other.'
-      }
+      actionItem: 'Map one current partnership or alliance using the six-point checklist. Where is it weakest? Most partnerships fail on accountability — is there an explicit mechanism for follow-through, or are you relying on goodwill?'
     }
   },
   {
@@ -441,18 +254,7 @@ export const epicLessonsLevel3: PathwayLesson[] = [
       overview: 'Hanuman had forgotten his divine powers until Jambavan reminded him. The leap across the ocean was not just physical — it was the moment he remembered what he was capable of. Most of us are operating far below our actual capacity because no one has reminded us.',
       mainContent: `## The Forgotten Superpower\n\nAs a child, Hanuman had tried to catch the sun and was struck down by Indra. The trauma made him forget his powers — a curse ensured he would not remember them until someone else reminded him.\n\nWhen the Vanara army reached the ocean and could not figure out how to cross, Jambavan (the wise bear elder) turned to Hanuman and said: \"Why do you sit in silence? You do not know your own strength. Remember who you are.\"\n\nHanuman remembered. He grew to massive size and leaped across the ocean to Lanka.\n\n## The Psychology of Forgotten Capability\n\nThis is not just mythology. It maps precisely to what psychologist Martin Seligman calls **learned helplessness** — the phenomenon where past negative experiences teach you that effort is futile, causing you to stop trying even when circumstances change.\n\nHanuman had the power all along. A single childhood trauma made him forget it. How many of us are carrying similar \"curses\" — early failures, criticisms, or punishments that made us forget what we are capable of?\n\n## The Jambavan Effect\n\nJambavan did not give Hanuman new powers. He simply reminded him of powers he already had. This is the most profound form of mentorship: not teaching someone something new, but helping them **remember what they already know.**\n\nResearch on self-efficacy by Albert Bandura shows that the single biggest predictor of performance is not actual ability — it is **belief in your ability**. Jambavan shifted Hanuman\'s self-efficacy, and everything else followed.\n\n## The Ocean-Sized Challenge\n\nThe ocean was 100 yojanas wide — roughly 800 miles. No Vanara had ever crossed it. It was objectively impossible by every known metric.\n\nHanuman did not plan the crossing in detail. He did not run simulations. He expanded himself and leaped. Sometimes the only way to achieve the impossible is to **commit fully before you have a complete plan.**\n\nThis maps to what entrepreneurs call \"jumping off the cliff and building wings on the way down.\" It works when you have genuine capability but lack confidence — not when you are genuinely unprepared.\n\n## Obstacles During the Leap\n\nHanuman\'s leap was not obstacle-free. Mount Mainaka offered him rest (temptation to stop). Surasa tested him with a riddle (problem-solving under pressure). Simhika tried to pull him down (the drag of negative forces).\n\nEvery ambitious leap has these three obstacles:\n1. **Comfortable rest stops** that tempt you to settle for partial progress\n2. **Novel challenges** that require creative thinking mid-flight\n3. **Downward forces** that actively try to pull you back\n\nThe key: acknowledge each obstacle, handle it efficiently, and keep moving. Hanuman did not linger on any of them.\n\n## Your Forgotten Leap\n\nWhat ocean are you sitting in front of, convinced you cannot cross it? What would it take for a Jambavan to remind you: \"You do not know your own strength\"?`,
       keyTakeaway: 'Most people operate far below their actual capacity because past experiences created learned helplessness. The most powerful form of mentorship is not teaching new skills but reminding people of capabilities they have forgotten. Sometimes the only way to cross the ocean is to leap before you have a complete plan.',
-      actionItem: 'Identify one "ocean" you have been staring at — a challenge you have been avoiding because it seems impossible. Ask yourself honestly: is it actually beyond your capability, or have past experiences made you forget your strength? Find a Jambavan — someone who believes in you — and tell them about the challenge.',
-      quiz: {
-        question: 'What psychological concept does Hanuman\'s forgotten powers illustrate?',
-        options: [
-          'Cognitive dissonance — holding contradictory beliefs',
-          'Learned helplessness — past negative experiences causing you to underestimate your capabilities',
-          'Dunning-Kruger effect — overestimating your abilities',
-          'Confirmation bias — seeking information that confirms existing beliefs'
-        ],
-        correct: 1,
-        explanation: 'Hanuman\'s forgotten powers illustrate learned helplessness — a childhood trauma (being struck by Indra) taught him that using his full power was dangerous, causing him to operate far below his actual capacity until Jambavan reminded him of his true strength.'
-      }
+      actionItem: 'Identify one "ocean" you have been staring at — a challenge you have been avoiding because it seems impossible. Ask yourself honestly: is it actually beyond your capability, or have past experiences made you forget your strength? Find a Jambavan — someone who believes in you — and tell them about the challenge.'
     }
   },
   {
@@ -465,18 +267,7 @@ export const epicLessonsLevel3: PathwayLesson[] = [
       overview: 'After reaching Lanka, Hanuman did not immediately rescue Sita. He shrank to a small form and spent hours gathering intelligence — mapping the city, assessing defenses, evaluating enemy morale. Great execution starts with great information.',
       mainContent: `## The Spy Who Shrank Himself\n\nHanuman could have gone straight to Sita. He could have attempted a rescue immediately. He had the power.\n\nInstead, he made himself small and spent hours methodically exploring Lanka. He mapped its fortifications, counted its garrison, assessed its weapons, observed its patrol patterns, and evaluated the morale of its soldiers. He also noted the luxuries and excesses that indicated overconfidence.\n\nOnly after this thorough reconnaissance did he reveal himself to Sita.\n\n## The OODA Loop in Action\n\nMilitary strategist John Boyd developed the OODA loop: Observe, Orient, Decide, Act. Most people skip straight to Act. Hanuman dedicated substantial time to Observe and Orient before taking any action.\n\nResearch shows that organizations that invest more time in intelligence gathering before executing make faster, better decisions overall. The upfront time investment in understanding saves far more time in avoiding mistakes.\n\n## What Hanuman Collected\n\n| Intelligence Type | What He Found | Strategic Value |\n|---|---|---|\n| **Fortifications** | City layout, wall strength | Planning siege approach |\n| **Military capability** | Garrison size, weapons | Force estimation |\n| **Morale indicators** | Luxury, complacency | Vulnerability assessment |\n| **Leadership structure** | Ravana\'s court dynamics | Identifying potential defectors |\n| **Sita\'s condition** | Location, state of mind | Rescue planning |\n| **Cultural intelligence** | Lankan society, values | Understanding the enemy |\n\n## The Modern Intelligence Playbook\n\nBefore any major initiative — a new job, a business launch, entering a new market, making a big decision — apply Hanuman\'s reconnaissance approach:\n\n1. **Go small first**: Enter quietly. Observe before announcing yourself.\n2. **Map the landscape**: Who are the key players? What are the power dynamics?\n3. **Assess defenses**: What obstacles exist? How strong are they?\n4. **Check morale**: Are the current players confident or worried? (Both create different opportunities)\n5. **Find vulnerabilities**: Where are the gaps, the weaknesses, the openings?\n6. **Locate your objective**: Where exactly is what you are looking for?\n\n## The Impatience Tax\n\nThe most expensive mistake in strategy is acting before you understand. Every hour spent on intelligence saves many hours of course-correction, wasted effort, and failed attempts.\n\nHanuman could afford to spend hours in Lanka because the alternative — charging in without information — would have been far more costly.`,
       keyTakeaway: 'Great execution depends on great intelligence. Before acting on any major initiative, invest time in methodical reconnaissance — mapping the landscape, assessing defenses, evaluating morale, and locating your objective. The time spent observing saves far more time in avoiding costly mistakes.',
-      actionItem: 'Before your next major initiative (a pitch, a launch, a difficult conversation), apply Hanuman\'s six-step reconnaissance: (1) Go small first, (2) Map the landscape, (3) Assess defenses, (4) Check morale, (5) Find vulnerabilities, (6) Locate your objective. Do this before you take any action.',
-      quiz: {
-        question: 'What strategic framework does Hanuman\'s reconnaissance in Lanka exemplify?',
-        options: [
-          'The SWOT analysis — Strengths, Weaknesses, Opportunities, Threats',
-          'The OODA loop — Observe, Orient, Decide, Act',
-          'The 4P marketing mix',
-          'Porter\'s Five Forces'
-        ],
-        correct: 1,
-        explanation: 'Hanuman\'s approach exemplified the OODA loop (Observe, Orient, Decide, Act) by investing extensive time in Observing and Orienting — mapping Lanka\'s defenses, assessing morale, gathering intelligence — before making any Decisions or taking Action.'
-      }
+      actionItem: 'Before your next major initiative (a pitch, a launch, a difficult conversation), apply Hanuman\'s six-step reconnaissance: (1) Go small first, (2) Map the landscape, (3) Assess defenses, (4) Check morale, (5) Find vulnerabilities, (6) Locate your objective. Do this before you take any action.'
     }
   },
   {
@@ -489,18 +280,7 @@ export const epicLessonsLevel3: PathwayLesson[] = [
       overview: 'After being captured and having his tail set on fire, Hanuman turned the attack into an opportunity — using the flaming tail to burn Lanka. This was not random destruction; it was strategic signaling that communicated capability, reach, and the cost of continued defiance.',
       mainContent: `## Turning an Attack Into a Strategic Message\n\nRavana\'s court captured Hanuman and, as a humiliation, set his tail on fire. Instead of panicking, Hanuman reframed the situation instantly. He broke free and leaped across Lanka, using his burning tail to systematically set key structures on fire.\n\nThis was not revenge. It was a **strategic communication** designed to deliver several messages simultaneously.\n\n## The Messages in the Fire\n\n1. **Capability message** (to Ravana): \"If one agent can burn your city, imagine what an army will do.\"\n2. **Morale message** (to Lankan citizens): \"Your defenses are not as strong as you think.\"\n3. **Hope message** (to Sita): \"Rescue is coming, and we have the power to deliver.\"\n4. **Intelligence message** (to Rama): \"Here is what Lanka\'s defenses look like under stress.\"\n\n## The Theory of Strategic Signaling\n\nPolitical scientist Thomas Schelling (Nobel laureate) developed the concept of **costly signaling**: actions that demonstrate commitment and capability precisely because they are expensive or risky. Burning Lanka was a costly signal — it demonstrated that Rama\'s forces could project power deep into enemy territory.\n\nIn business, this is equivalent to a startup winning a marquee client — not just for the revenue, but for the signal it sends to the market about capability.\n\n## Proportional Destruction\n\nNotice what Hanuman did NOT burn: the Ashoka Vatika where Sita was held. His destruction was targeted and strategic, not indiscriminate. He destroyed military infrastructure and symbols of power while protecting what mattered.\n\nThis is the difference between strategic pressure and terrorism. Strategic pressure targets infrastructure and sends a calculated message. Indiscriminate destruction creates enemies and erodes legitimacy.\n\n## The Reframe Skill\n\nThe deepest lesson is about **situational reframing**. Hanuman was captured, humiliated, and literally set on fire. Most people would see this as a catastrophe. Hanuman saw it as a resource — free fire to use against the enemy.\n\nThis is an extreme version of what psychologists call **benefit finding** — the ability to identify advantage within adversity. Research by Tennen and Affleck shows that people who consistently practice benefit finding have better recovery from setbacks and higher long-term performance.\n\n## Your Burning Tail Moments\n\nWhen has someone tried to humiliate or punish you, and you could have turned it into an advantage? A public criticism that you could redirect into visibility. A setback that you could reframe as a pivot opportunity. A constraint that you could use as fuel.\n\nThe burning tail is available to everyone. Most people just do not think to use it.`,
       keyTakeaway: 'When someone tries to use something against you, ask whether it can be turned into a strategic advantage. Every attack contains energy that can be redirected. The ability to reframe adversity as resource is one of the highest-leverage skills in leadership.',
-      actionItem: 'Identify one current "burning tail" in your life — a setback, criticism, or constraint that was imposed on you. How can you reframe it as fuel? What strategic message can you send by turning the attack into an advantage?',
-      quiz: {
-        question: 'What is "costly signaling" as demonstrated by Hanuman burning Lanka?',
-        options: [
-          'Wasting resources to impress people',
-          'Actions that demonstrate commitment and capability precisely because they are expensive or risky',
-          'Spending money on marketing',
-          'Destroying enemy property for revenge'
-        ],
-        correct: 1,
-        explanation: 'Costly signaling (Thomas Schelling) refers to actions that credibly demonstrate commitment and capability because they require taking real risks or incurring real costs — like Hanuman burning Lanka to signal that Rama\'s forces could project power deep into enemy territory.'
-      }
+      actionItem: 'Identify one current "burning tail" in your life — a setback, criticism, or constraint that was imposed on you. How can you reframe it as fuel? What strategic message can you send by turning the attack into an advantage?'
     }
   },
   {
@@ -513,18 +293,7 @@ export const epicLessonsLevel3: PathwayLesson[] = [
       overview: 'The Vanara army built a bridge across the ocean — an engineering feat that required every member contributing according to their unique ability. Even a squirrel helped by rolling in sand and shaking it between the rocks. A masterclass in inclusive project management.',
       mainContent: `## The Project That Could Not Be Done\n\nBuild a bridge across the ocean. No modern engineering. No machines. An army of monkeys and bears as your workforce.\n\nThis is possibly the greatest project management challenge in all of literature. And it succeeded because of three principles that modern project management keeps rediscovering.\n\n## Principle 1: Every Contribution Counts\n\nThe most famous detail: a small squirrel contributed by rolling in wet sand and shaking it off between the rocks. Rama himself stroked the squirrel in appreciation — which is why squirrels have stripes, according to the story.\n\nThe management principle: **there are no small contributions to a large project, only unrecognized ones.** In software development, this maps to the concept that a junior developer fixing a small bug can be as critical as a senior architect designing the system.\n\n## Principle 2: Leverage Unique Capabilities\n\nNala and Nila had a specific boon — anything they touched would float on water. Instead of trying to make everyone do the same thing, the project leadership **identified unique capabilities and assigned roles accordingly.**\n\nThis is what strengths-based management (Gallup\'s CliftonStrengths) recommends: instead of fixing weaknesses, identify each person\'s unique strength and position them where that strength has maximum impact.\n\n## Principle 3: Clear Goal, Flexible Methods\n\nRama did not micromanage the bridge construction. He set the goal (cross the ocean), provided resources (the army), and let the team figure out the method. This is the **commander\'s intent** doctrine used by the U.S. military: define what needs to be achieved, then let the people closest to the work determine how.\n\n## The Inclusion Metric\n\nModern diversity research by Scott Page (\"The Diversity Bonus\") proves mathematically that diverse teams with varied perspectives outperform homogeneous teams of individually higher performers. The Vanara army was maximally diverse — different species, sizes, capabilities — and that diversity was their competitive advantage.\n\n## Your Bridge Project Exercise\n\nThink about a major project you are working on. Answer these questions:\n\n1. **Who is the squirrel?** Who is contributing in small ways that you might be overlooking?\n2. **Who has unique capabilities?** Who has a specific strength you are not leveraging?\n3. **Are you over-managing methods?** Have you clearly communicated the goal while leaving room for creative solutions?\n4. **Are you leveraging diversity?** Is everyone contributing from their strength, or are you forcing conformity?\n\n## The Bridge as Metaphor\n\nThe bridge to Lanka is a metaphor for every \"impossible\" collective achievement. The space program. Open-source software. Building a city. None of these was accomplished by individual genius. All were accomplished by collective effort where every contribution was valued and unique capabilities were leveraged.`,
       keyTakeaway: 'Impossible projects become possible when every contribution is valued (even the squirrel\'s), unique capabilities are leveraged (not forced into conformity), and leadership defines the goal clearly while allowing flexible methods.',
-      actionItem: 'For your current major project, do the squirrel audit: (1) Who is contributing in small ways you have not acknowledged? Thank them today. (2) Who has an underutilized strength? Reposition them. (3) Are you micromanaging methods? Step back and clarify the goal instead.',
-      quiz: {
-        question: 'What project management principle does the squirrel\'s contribution to the bridge represent?',
-        options: [
-          'Only large contributions matter in big projects',
-          'Animals should be included in all engineering projects',
-          'There are no small contributions to a large project — only unrecognized ones',
-          'Small team members should work harder to match large team members'
-        ],
-        correct: 2,
-        explanation: 'The squirrel\'s contribution represents the principle that every contribution to a large project matters, regardless of size. The squirrel filled gaps between rocks with sand — a small but necessary step. Rama personally acknowledged it, demonstrating that great leaders recognize all contributions.'
-      }
+      actionItem: 'For your current major project, do the squirrel audit: (1) Who is contributing in small ways you have not acknowledged? Thank them today. (2) Who has an underutilized strength? Reposition them. (3) Are you micromanaging methods? Step back and clarify the goal instead.'
     }
   },
   {
@@ -537,18 +306,7 @@ export const epicLessonsLevel3: PathwayLesson[] = [
       overview: 'Vibhishana, Ravana\'s own brother, defected to Rama\'s side — not from cowardice but from a principled conviction that his brother was wrong. His story raises the hardest question in organizational life: when does loyalty to a person become betrayal of a principle?',
       mainContent: `## The Most Difficult Decision in Organizational Life\n\nVibhishana loved his brother. He repeatedly counseled Ravana privately to return Sita and avoid war. He tried every internal channel. He argued in court. He begged.\n\nRavana refused. And when Vibhishana made one final appeal, Ravana kicked him out — literally.\n\nVibhishana then did the unthinkable: he crossed enemy lines and joined Rama.\n\n## The Whistleblower\'s Dilemma\n\nVibhishana\'s story is the ancient version of every modern whistleblower\'s dilemma:\n- You work for an organization doing something wrong\n- You have tried internal channels and been ignored or punished\n- You must choose between loyalty to the organization and loyalty to your principles\n- Both choices have enormous personal costs\n\n## The Trust Problem\n\nWhen Vibhishana arrived at Rama\'s camp, he was not welcomed with open arms. Sugriva and others argued he was a spy. Why would Ravana\'s brother suddenly switch sides?\n\nRama accepted him anyway, citing a principle: **anyone who seeks refuge must be given a fair hearing.** This is both a moral principle and a strategic one — defectors provide the most valuable intelligence in any conflict.\n\n## When to Defect: The Vibhishana Criteria\n\nNot every disagreement warrants defection. Vibhishana\'s case met specific criteria that justify leaving:\n\n1. **Exhausted internal remedies**: He tried repeatedly to change things from within\n2. **The wrong is fundamental, not trivial**: Kidnapping and potential war, not a policy disagreement\n3. **Staying enables harm**: His continued presence gave Ravana legitimacy\n4. **He brought solutions, not just complaints**: He offered strategic intelligence and alliance, not just criticism\n5. **He accepted personal cost**: He knew he would be called a traitor by his own people\n\n## The Value of Constructive Defectors\n\nOrganizations that punish all dissent lose their best corrective mechanism. Research by Amy Edmondson (Harvard) on psychological safety shows that teams where people can voice disagreement without punishment make better decisions and fewer catastrophic errors.\n\nRavana\'s Lanka was the opposite — a culture where disagreement was met with exile. This meant Ravana was surrounded by yes-men who told him what he wanted to hear, leading to strategic blindness.\n\n## The Corporate Application\n\nIf you are in an organization doing something wrong:\n1. First, exhaust internal channels genuinely and thoroughly\n2. Document your concerns in writing\n3. Assess whether the wrong is fundamental or correctable\n4. If you must leave, bring solutions and constructive intelligence, not just grievances\n5. Accept the personal cost with open eyes`,
       keyTakeaway: 'Loyalty to a person or organization must eventually yield to loyalty to principle — but only after internal remedies are exhausted, the wrong is fundamental, and the defector brings solutions rather than just complaints. The organizations that punish dissent are the ones that need it most.',
-      actionItem: 'Evaluate one organization you belong to (workplace, group, community). Is there a Vibhishana-level issue you have been avoiding? If so, have you exhausted internal channels? If not, start there. If you have, it may be time for a harder conversation with yourself about your obligations.',
-      quiz: {
-        question: 'Which of the following is NOT one of the criteria that justified Vibhishana\'s defection?',
-        options: [
-          'He had exhausted all internal remedies',
-          'He wanted personal power and advancement with Rama',
-          'The wrong was fundamental, not trivial',
-          'He brought solutions and intelligence, not just complaints'
-        ],
-        correct: 1,
-        explanation: 'Vibhishana\'s defection was principled, not self-serving. He did not defect for personal power — he defected because internal remedies were exhausted, the wrong was fundamental, staying enabled harm, and he brought constructive intelligence, not just grievances.'
-      }
+      actionItem: 'Evaluate one organization you belong to (workplace, group, community). Is there a Vibhishana-level issue you have been avoiding? If so, have you exhausted internal channels? If not, start there. If you have, it may be time for a harder conversation with yourself about your obligations.'
     }
   },
   {
@@ -561,18 +319,7 @@ export const epicLessonsLevel3: PathwayLesson[] = [
       overview: 'Before building the bridge, Rama tried diplomacy — fasting at the ocean\'s edge, requesting passage. When that failed, he took up his bow in anger. The ocean then responded. A lesson in the three escalation levels of getting what you need.',
       mainContent: `## The Three-Stage Negotiation\n\nRama\'s interaction with the ocean followed a clear escalation pattern:\n\n**Stage 1 — Request (Diplomacy)**: Rama sat at the ocean\'s edge for three days, fasting and requesting passage. This was respectful, patient, and procedurally correct. The ocean did not respond.\n\n**Stage 2 — Demand (Escalation)**: Rama picked up his bow and threatened to dry up the entire ocean. The ocean immediately appeared in personified form, ready to negotiate.\n\n**Stage 3 — Act (Resolution)**: The ocean suggested the bridge idea, Nala and Nila\'s capabilities were revealed, and construction began.\n\n## The Escalation Ladder in Modern Life\n\nThis three-stage pattern appears in every negotiation:\n\n1. **Polite request**: \"Could you please help with this?\"\n2. **Clear demand with consequences**: \"I need this resolved by Friday, or I will need to escalate.\"\n3. **Action**: Actually escalating, finding an alternative, or implementing unilaterally.\n\nMost people get stuck at Stage 1 forever — endlessly asking politely while nothing happens. Others jump straight to Stage 3 — acting aggressively without giving diplomacy a chance.\n\nRama\'s model shows the correct sequence: give diplomacy genuine time, then escalate clearly, then act.\n\n## Why Three Days Matters\n\nRama waited three days at Stage 1. Not three minutes. Not three months. He gave diplomacy a genuine, patient, reasonable attempt. Only when it clearly failed did he escalate.\n\nThe lesson: **patience has a limit, and knowing that limit is a leadership skill.** Too little patience and you escalate prematurely. Too much patience and you enable inaction.\n\nHow do you know when to move from Stage 1 to Stage 2? When you have:\n- Clearly communicated your need\n- Given a reasonable timeline\n- Received no response or inadequate response\n- Confirmed the other party understood your request\n\n## The Credible Threat Principle\n\nRama\'s threat to dry up the ocean worked because it was **credible**. The ocean knew Rama could actually do it. An incredible threat — one the other party knows you will not or cannot execute — is worse than no threat, because it undermines your credibility.\n\nBefore making a threat in negotiation, ask: \"Can I actually follow through? And does the other party believe I can?\" If either answer is no, find a different leverage point.\n\n## The Collaborative Solution\n\nThe beautiful part: once the ocean responded, the solution was collaborative. The ocean did not simply part — it offered the specific conditions (floating rocks via Nala and Nila) that made bridge-building possible. The escalation led not to domination but to creative problem-solving.\n\nThe best negotiations escalate to engagement, not destruction.`,
       keyTakeaway: 'Effective influence follows three stages: genuine diplomatic request, clear escalation with credible consequences, and decisive action. The skill is knowing when to transition between stages — neither rushing past diplomacy nor waiting indefinitely.',
-      actionItem: 'Identify one situation where you have been stuck at Stage 1 — politely asking for something without result. Draft your Stage 2 statement: a clear demand with a specific timeline and credible consequence. You do not have to deliver it today — but having it ready shifts your psychological position.',
-      quiz: {
-        question: 'What made Rama\'s escalation from request to threat effective?',
-        options: [
-          'He was angry enough that the ocean feared him',
-          'He gave diplomacy genuine time first, and his threat was credible — the ocean knew he could follow through',
-          'He had already built the bridge as a backup plan',
-          'The ocean was programmed to respond to threats'
-        ],
-        correct: 1,
-        explanation: 'Rama\'s escalation was effective because he first gave diplomacy genuine time (three days), and his threat was credible — the ocean knew Rama had the actual capability to dry it up. Incredible threats undermine credibility; Rama\'s was backed by demonstrated power.'
-      }
+      actionItem: 'Identify one situation where you have been stuck at Stage 1 — politely asking for something without result. Draft your Stage 2 statement: a clear demand with a specific timeline and credible consequence. You do not have to deliver it today — but having it ready shifts your psychological position.'
     }
   },
 ];
@@ -764,18 +511,7 @@ He didn't just accept Vibhishana -- he:
 **Bottom line:** Vibhishana-type defectors are rare and valuable. Most switchers are just career-maximizing. The key is discernment, not blanket rules.
       `,
       keyTakeaway: 'Trust defectors who left for principles, bring unique value, and have a track record of integrity. But verify everything, and give them skin in the game.',
-      actionItem: 'Think of someone who recently switched to your team/company. Do they pass the Vibhishana Test? What can you do to integrate them better?',
-      quiz: {
-        question: 'What was the PRIMARY reason Rama accepted Vibhishana despite warnings it might be a trap?',
-        options: [
-          'Rama believed anyone seeking refuge deserved protection, regardless of risk',
-          'Rama was desperate and needed insider intelligence at any cost',
-          'Sugriva convinced him Vibhishana could be controlled',
-          'Hanuman vouched for Vibhishana\'s character after investigating'
-        ],
-        correct: 0,
-        explanation: 'Rama\'s decision was based on principle -- he believed in offering refuge to anyone who sought it, even if it posed a risk. This reflected his commitment to dharma over tactical safety. The intelligence value was a bonus, not the primary reason.'
-      }
+      actionItem: 'Think of someone who recently switched to your team/company. Do they pass the Vibhishana Test? What can you do to integrate them better?'
     }
   },
   {
@@ -1054,24 +790,13 @@ Hypothetically, he might have won faster. But:
 **Bottom line:** Rama's ethical warfare wasn't naive idealism. It was **strategic long-term thinking** that maximized loyalty, legitimacy, and sustainability.
       `,
       keyTakeaway: 'Ethical constraints force innovation and build long-term legitimacy. Short-term tactical wins from cutting corners erode strategic trust and compound badly.',
-      actionItem: 'Identify one "gray area" tactic you or your team uses. Could you compete more ethically and force yourself to innovate instead?',
-      quiz: {
-        question: 'What was the PRIMARY strategic benefit of Rama\'s ethical rules of engagement during the war?',
-        options: [
-          'Long-term legitimacy -- ethical conduct made post-war governance possible and prevented backlash',
-          'Divine favor -- the gods rewarded Rama\'s righteousness with supernatural aid',
-          'Moral superiority -- it made him feel better about the violence of war',
-          'Recruitment advantage -- more warriors joined him because of his reputation'
-        ],
-        correct: 0,
-        explanation: 'While other factors played roles, the primary strategic benefit was long-term legitimacy. Rama\'s ethical conduct allowed him to install Vibhishana as king and govern Lanka effectively post-war. Ethical behavior built sustainable political capital, not just short-term military wins.'
-      }
+      actionItem: 'Identify one "gray area" tactic you or your team uses. Could you compete more ethically and force yourself to innovate instead?'
     }
   },
   {
     id: 'epic-029',
     title: 'The Final Battle -- Rama vs Ravana',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -1202,18 +927,7 @@ Rama's final battle teaches a framework:
 Let's see if you absorbed the strategic lessons from the final battle.
       `,
       keyTakeaway: 'Finishing is the hardest part. Attack root causes, not symptoms. Use your ultimate weapon decisively and as a last resort. Respect the defeated to build long-term legitimacy.',
-      actionItem: 'Identify one project or conflict where you\'re "attacking the heads instead of the heart." What\'s the root cause you\'ve been avoiding?',
-      quiz: {
-        question: 'Why did Rama wait until the final day of the battle to use the Brahmastra (his ultimate weapon)?',
-        options: [
-          'He saved it for the decisive moment after identifying the exact target (Ravana\'s heart) and exhausting other options',
-          'He needed permission from the gods, which took 9 days to receive',
-          'He wanted to give Ravana multiple chances to surrender honorably',
-          'He was testing his own strength to see if he could win without divine weapons'
-        ],
-        correct: 0,
-        explanation: 'Rama used the Brahmastra only after 9 days of battle revealed that conventional weapons weren\'t enough, and after Vibhishana identified the precise target (Ravana\'s heart). The lesson: save your "nuclear options" for decisive moments, and use them with precision, not desperation.'
-      }
+      actionItem: 'Identify one project or conflict where you\'re "attacking the heads instead of the heart." What\'s the root cause you\'ve been avoiding?'
     }
   },
   {
@@ -1529,18 +1243,7 @@ Fill in:
 **Rama teaches:** Victory is possible, but it's never clean. Count the cost, then decide. But once you commit, don't half-ass it.
       `,
       keyTakeaway: 'Every victory has three costs: visible (resources), hidden (opportunities), and invisible (moral). Count them all before committing. Once committed, accept them fully.',
-      actionItem: 'Run the Rama Framework on your biggest current goal. List all three types of costs. Is it still worth it?',
-      quiz: {
-        question: 'What was the most significant OPPORTUNITY COST of Rama\'s 14-year exile and war?',
-        options: [
-          'He didn\'t govern Ayodhya during his prime years, missing the chance to build institutions and consolidate power',
-          'He lost thousands of vanara allies in the war who died fighting for his cause',
-          'He had to publicly question Sita\'s purity, damaging their relationship',
-          'He spent his personal wealth funding the war effort against Ravana'
-        ],
-        correct: 0,
-        explanation: 'Opportunity cost refers to what you CAN\'T do while pursuing a goal. The vanara deaths and Sita\'s trial were visible/moral costs. The opportunity cost was the 14 years Rama didn\'t spend governing, building institutions, and developing non-military leadership skills -- time he could never recover.'
-      }
+      actionItem: 'Run the Rama Framework on your biggest current goal. List all three types of costs. Is it still worth it?'
     }
   },
   {
@@ -2091,18 +1794,7 @@ Rama maintained Lakshmana's loyalty through consistent behavior. He didn't cash 
 **Lakshmana's loyalty was **chosen**, not coerced.** That's the difference.
       `,
       keyTakeaway: 'Radical loyalty multiplies leadership effectiveness, but only when it\'s reciprocated, values-aligned, and bounded. Loyalty to mission and truth beats blind obedience to a person.',
-      actionItem: 'Run the Loyalty Audit on your primary professional or personal relationship. Is it Lakshmana-healthy or exploitation-unhealthy?',
-      quiz: {
-        question: 'What is the PRIMARY difference between healthy Lakshmana-style loyalty and toxic blind obedience?',
-        options: [
-          'Healthy loyalty is to shared values and truth, with boundaries; toxic loyalty is fear-based obedience without dissent',
-          'Healthy loyalty requires a blood relationship like Rama and Lakshmana had',
-          'Healthy loyalty means never questioning decisions; toxic loyalty involves constant pushback',
-          'Healthy loyalty is only appropriate in family contexts, not professional ones'
-        ],
-        correct: 0,
-        explanation: 'Lakshmana was loyal to Rama\'s dharma and mission, not blindly obedient. He questioned unjust decisions (like Sita\'s trial) while remaining committed. Healthy loyalty requires reciprocity, boundaries, and alignment to truth -- not just compliance based on fear or duty.'
-      }
+      actionItem: 'Run the Loyalty Audit on your primary professional or personal relationship. Is it Lakshmana-healthy or exploitation-unhealthy?'
     }
   },
   {
@@ -2523,24 +2215,13 @@ Do something bold that advances the mission without explicit permission. Example
 **Bottom line:** Hanuman's power came from combining devotion with agency. Master that balance, and you become irreplaceable.
       `,
       keyTakeaway: 'High-performers combine devotion to mission with radical autonomy in execution. Understand the "why," deliver reliably, take calculated risks, and credit others publicly.',
-      actionItem: 'Identify one task this week where you can "go Hanuman" -- proactively solve the mission, not just the task, and report back with results and recommendations.',
-      quiz: {
-        question: 'What is the PRIMARY reason Hanuman was so valuable to Rama?',
-        options: [
-          'He combined mission devotion with autonomous execution -- he understood the goal and figured out creative solutions without micromanagement',
-          'He had supernatural strength and could fly, making him physically superior to all other allies',
-          'He never questioned Rama\'s orders and followed instructions exactly as given',
-          'He was more loyal than Lakshmana and willing to take on any task'
-        ],
-        correct: 0,
-        explanation: 'While Hanuman\'s physical abilities helped, his true value was strategic autonomy within mission parameters. He understood Rama\'s goals and took bold, creative actions (burning Lanka, negotiating with Ravana) without explicit permission. This combination of devotion and agency is what made him irreplaceable.'
-      }
+      actionItem: 'Identify one task this week where you can "go Hanuman" -- proactively solve the mission, not just the task, and report back with results and recommendations.'
     }
   },
   {
     id: 'epic-037',
     title: 'Ravana\'s Fatal Flaw -- When Ego Beats Intelligence',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -2718,18 +2399,7 @@ By the final battle, Ravana had lost:
 Let's see if you've absorbed the Ravana lessons.
       `,
       keyTakeaway: 'Past success doesn\'t guarantee future wins. Ego blinds you to changing contexts. Listen to advisors, respect enemies, adapt strategies, and build coalitions.',
-      actionItem: 'Run the Ravana Test on your biggest current project. If you answered "yes" to 3+ questions, identify ONE ego-driven decision to reverse this week.',
-      quiz: {
-        question: 'What was Ravana\'s BIGGEST strategic mistake that led to his downfall?',
-        options: [
-          'Refusing to return Sita despite all advisors warning it would destroy Lanka -- ego overrode strategic thinking',
-          'Kidnapping Sita in the first place, which provoked the war',
-          'Underestimating Rama and the vanara army due to their lower status',
-          'Fighting Rama in single combat rather than using his full remaining forces'
-        ],
-        correct: 0,
-        explanation: 'While kidnapping Sita started the conflict, Ravana\'s BIGGEST mistake was refusing to course-correct. Every advisor (Vibhishana, Mandodari, ministers) told him to return Sita and avoid war. His ego -- "I don\'t back down" -- turned a recoverable mistake into total destruction. The lesson: Past the point of no return, adaptability beats pride.'
-      }
+      actionItem: 'Run the Ravana Test on your biggest current project. If you answered "yes" to 3+ questions, identify ONE ego-driven decision to reverse this week.'
     }
   },
   {
@@ -3585,18 +3255,7 @@ Karna approached Drona for training. Drona **rejected him** because he wasn't a 
 **The lesson:** Favor dedication and results, but don't gatekeep entry.
       `,
       keyTakeaway: 'Mastery requires specialization, deliberate practice with feedback, competitive pressure, and real-world application. Great mentors favor dedication over credentials, but gatekeeping destroys potential.',
-      actionItem: 'Identify your "Arjuna skill" (what you\'re naturally obsessive about). Commit to 30 days of deliberate practice with daily feedback. Find your "Karna" (rival who pushes you).',
-      quiz: {
-        question: 'What was the PRIMARY lesson from Drona\'s "bird\'s eye" test with the princes?',
-        options: [
-          'Mastery requires narrow focus on the precise target, eliminating all distractions',
-          'Archery is the most important martial skill for warriors to develop',
-          'Only naturally talented people like Arjuna can achieve mastery',
-          'Group training is less effective than individual instruction'
-        ],
-        correct: 0,
-        explanation: 'The bird\'s eye test revealed that mastery requires seeing ONLY the target (the eye), not the surrounding context. Amateurs see everything; experts eliminate distractions and focus with surgical precision. This principle applies to any skill -- narrow your focus to what matters most.'
-      }
+      actionItem: 'Identify your "Arjuna skill" (what you\'re naturally obsessive about). Commit to 30 days of deliberate practice with daily feedback. Find your "Karna" (rival who pushes you).'
     }
   },
   // CONTINUATION OF LEVEL 6 (lessons 43-48) + LEVELS 7-10 (lessons 49-80)
@@ -4044,24 +3703,13 @@ Examples:
 - Remember: Duryodhana had everything and died miserable. Don't repeat his mistake.
       `,
       keyTakeaway: 'Jealousy is zero-sum thinking that destroys everyone. Escape it by reframing to abundance, building intrinsic identity, letting go of ego wounds, and channeling envy into healthy emulation.',
-      actionItem: 'Run the Duryodhana Self-Audit. If you scored 3+ "Duryodhana" answers, pick ONE escape strategy to practice this week. Start with celebrating one peer\'s success genuinely.',
-      quiz: {
-        question: 'What was the PRIMARY psychological trap that led Duryodhana to destroy himself and his kingdom?',
-        options: [
-          'Zero-sum thinking -- he believed Pandava success meant his failure, even though both could prosper',
-          'Lack of skill -- he wasn\'t as talented as the Pandavas and knew it',
-          'Bad advisors like Shakuni who manipulated him into making poor decisions',
-          'Public humiliation at Indraprastha palace that damaged his reputation permanently'
-        ],
-        correct: 0,
-        explanation: 'While the humiliation triggered his worst actions and Shakuni enabled him, the ROOT cause was zero-sum thinking. Duryodhana saw every Pandava win as his loss, even though Hastinapura was wealthy enough for both branches to thrive. This mindset made collaboration impossible and revenge inevitable.'
-      }
+      actionItem: 'Run the Duryodhana Self-Audit. If you scored 3+ "Duryodhana" answers, pick ONE escape strategy to practice this week. Start with celebrating one peer\'s success genuinely.'
     }
   },
   {
     id: 'epic-045',
     title: 'When Vows Become Chains -- Bhishma\'s Terrible Oath',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -4235,18 +3883,7 @@ Bhishma died on a bed of arrows (shot by Arjuna, via Shikhandi). As he lay dying
 Let's see if you've absorbed the Bhishma lessons.
       `,
       keyTakeaway: 'Absolute vows without escape clauses trap you in ethical compromises. Build conditional, timeboxed, principle-based commitments. When vows require injustice, break them.',
-      actionItem: 'Audit your current commitments (job, relationships, organizations). Do any have "Bhishma trap" warning signs? Build an exit clause if needed.',
-      quiz: {
-        question: 'What was Bhishma\'s FUNDAMENTAL ethical error that led him to enable injustice for decades?',
-        options: [
-          'He made an absolute vow to a structure (the throne) rather than to principles (dharma/justice), trapping him when the throne became corrupt',
-          'He wasn\'t brave enough to stand up to Duryodhana and Dhritarashtra',
-          'He prioritized his father\'s happiness over his own life and future',
-          'He should have married and had children to pass on his wisdom to the next generation'
-        ],
-        correct: 0,
-        explanation: 'Bhishma\'s core mistake was vowing loyalty to a STRUCTURE (whoever sits on the throne) rather than to PRINCIPLES (protecting innocents, upholding dharma). This meant when corrupt people held the throne, his vow forced him to serve corruption. The lesson: commit to principles, not structures. Structures can be captured; principles can\'t.'
-      }
+      actionItem: 'Audit your current commitments (job, relationships, organizations). Do any have "Bhishma trap" warning signs? Build an exit clause if needed.'
     }
   },
   {
@@ -5318,18 +4955,7 @@ Why? Because Arjuna had Krishna. And Krishna represented something Duryodhana co
 
 In your life, this translates directly: invest in mentorship, strategic thinking, and wise counsel. Don't just accumulate resources -- make sure you have someone who can help you use them effectively.
 `,
-      keyTakeaway: 'Strategic wisdom outweighs raw resources. The best force multiplier in any conflict isn\'t more troops or bigger budgets -- it\'s having the right advisor who can see what you can\'t and guide you through complexity.',
-      quiz: {
-        question: 'What was Krishna\'s role during the Kurukshetra war after Arjuna chose him?',
-        options: [
-          'He fought alongside Arjuna with divine weapons',
-          'He served as Arjuna\'s charioteer and strategic advisor',
-          'He commanded the Pandava army from behind',
-          'He used his army to secretly help the Pandavas'
-        ],
-        correct: 1,
-        explanation: 'Krishna served as Arjuna\'s charioteer and strategic advisor throughout the war, providing counsel, strategy, and moral guidance (including the Bhagavad Gita) without directly fighting himself.'
-      }
+      keyTakeaway: 'Strategic wisdom outweighs raw resources. The best force multiplier in any conflict isn\'t more troops or bigger budgets -- it\'s having the right advisor who can see what you can\'t and guide you through complexity.'
     },
   },
 
@@ -5461,31 +5087,6 @@ Krishna teaches us: strategy isn't about fighting harder. It's about thinking mo
     },
   },
 
-  {
-    id: 'epic-061',
-    title: 'Strategic Thinking Assessment',
-    type: 'quiz',
-    duration: 12,
-    xpReward: 100,
-    content: {
-      overview: 'Test your understanding of Krishna\'s strategic principles during the Kurukshetra war.',
-      mainContent: `
-Let's assess your grasp of the strategic lessons from Krishna's role in the Mahabharata war.
-`,
-      keyTakeaway: 'Strategic mastery requires understanding when to act, how to maximize psychological advantage, and accepting that meaningful victories come with costs.',
-      quiz: {
-        question: 'What was Krishna\'s primary strategic approach during the Kurukshetra war?',
-        options: [
-          'Constantly intervening in every battle to help the Pandavas',
-          'Waiting for critical inflection points to make decisive interventions',
-          'Using his divine powers to guarantee victory without cost',
-          'Focusing solely on military tactics while ignoring morale'
-        ],
-        correct: 1,
-        explanation: 'Krishna\'s strategic genius was in recognizing inflection points -- critical moments where one decisive action could change the entire war\'s trajectory. He didn\'t micromanage every battle; he saved intervention for when it mattered most.'
-      }
-    },
-  },
 
   {
     id: 'epic-062',
@@ -5613,18 +5214,7 @@ This doesn't make action painless. It makes action possible. And that's what Arj
 
 The Gita doesn't glorify violence. It addresses the reality that sometimes, in the midst of necessary conflict, we need philosophy that helps us act with integrity rather than philosophy that gives us permission to hide.
 `,
-      keyTakeaway: 'The Bhagavad Gita teaches action in the face of paralyzing complexity: perform your duty with full effort, detach from outcomes you cannot control, and recognize that you\'re part of a larger pattern beyond your immediate crisis.',
-      quiz: {
-        question: 'Why did Arjuna refuse to fight at the start of the Kurukshetra war?',
-        options: [
-          'He was physically exhausted from the journey to the battlefield',
-          'He realized he would have to kill family members, teachers, and friends',
-          'He wanted to negotiate for more territory before the battle',
-          'Krishna advised him to demonstrate reluctance for strategic reasons'
-        ],
-        correct: 1,
-        explanation: 'Arjuna refused to fight when he saw that the battle would require killing his grandfather Bhishma, his teacher Drona, his cousins, and others he loved. His breakdown wasn\'t cowardice -- it was the moral weight of necessary violence against people he cared about.'
-      }
+      keyTakeaway: 'The Bhagavad Gita teaches action in the face of paralyzing complexity: perform your duty with full effort, detach from outcomes you cannot control, and recognize that you\'re part of a larger pattern beyond your immediate crisis.'
     },
   },
 
@@ -5860,18 +5450,7 @@ Whether it's the final chapter of a career, the last conversation with someone y
 
 Don't wait for the deathbed to speak your truth. Live with the urgency of someone who knows time is finite. Because it is.
 `,
-      keyTakeaway: 'Deathbed wisdom strips away everything non-essential. Bhishma\'s final teachings reveal that real wisdom comes from acknowledging mistakes, sharing hard-won truth, and using your ending to shape others\' beginnings. Don\'t wait for the end to speak what matters.',
-      quiz: {
-        question: 'What was Bhishma\'s most significant teaching from his deathbed about vows and loyalty?',
-        options: [
-          'Keep every vow you make, no matter what circumstances change',
-          'Vows to institutions are meaningless if the institution becomes corrupt',
-          'Never make vows because they limit your freedom',
-          'Loyalty to family always overrides loyalty to principles'
-        ],
-        correct: 1,
-        explanation: 'Bhishma admitted from his deathbed that blind loyalty to vows was a mistake when those vows served injustice. He acknowledged that he should have broken his vow to the throne when it meant enabling corruption -- a profound admission from someone whose identity was built on keeping his word.'
-      }
+      keyTakeaway: 'Deathbed wisdom strips away everything non-essential. Bhishma\'s final teachings reveal that real wisdom comes from acknowledging mistakes, sharing hard-won truth, and using your ending to shape others\' beginnings. Don\'t wait for the end to speak what matters.'
     },
   },
 
@@ -6064,46 +5643,10 @@ Your survival, success, or fortune isn't something to feel guilty about. It's a 
 
 The Mahabharata says: Live in a way that makes your survival worthwhile. Build something that justifies the cost. Honor those who fell by refusing to waste the opportunity to continue.
 `,
-      keyTakeaway: 'Survivor\'s guilt is natural but not helpful. The Mahabharata teaches that the best way to honor those lost is not to diminish your own life, but to live so fully and purposefully that your survival becomes meaningful. Transform guilt into commitment.',
-      quiz: {
-        question: 'How did Krishna address Yudhisthira\'s survivor\'s guilt after the war?',
-        options: [
-          'He told him to forget the past and focus only on the present',
-          'He said guilt is a form of self-indulgence that wastes the sacrifice of the fallen',
-          'He encouraged him to become a monk to atone for the deaths',
-          'He blamed Duryodhana entirely to remove Yudhisthira\'s sense of responsibility'
-        ],
-        correct: 1,
-        explanation: 'Krishna reframed Yudhisthira\'s guilt by explaining that it doesn\'t honor the dead -- instead, ruling wisely so their deaths meant something does. He essentially said: transform guilt into commitment to build something worthy of their sacrifice, rather than withdrawing from life.'
-      }
+      keyTakeaway: 'Survivor\'s guilt is natural but not helpful. The Mahabharata teaches that the best way to honor those lost is not to diminish your own life, but to live so fully and purposefully that your survival becomes meaningful. Transform guilt into commitment.'
     },
   },
 
-  {
-    id: 'epic-069',
-    title: 'Grief Integration Assessment',
-    type: 'quiz',
-    duration: 12,
-    xpReward: 100,
-    content: {
-      overview: 'Test your understanding of how the Mahabharata handles post-war grief and trauma.',
-      mainContent: `
-Let's assess your grasp of the Mahabharata's teachings on processing loss, survivor's guilt, and moving forward after devastating outcomes.
-`,
-      keyTakeaway: 'Healthy grief processing requires full acknowledgment, ritual space, and eventual integration -- not bypass or endless wallowing. The goal is to carry loss with wisdom, not to erase it or be trapped by it.',
-      quiz: {
-        question: 'What was the Mahabharata\'s primary message about processing grief after the war?',
-        options: [
-          'Suppress grief and focus on victory to maintain morale',
-          'Feel grief fully, ritualize it properly, then integrate it into wise action',
-          'Avoid thinking about losses by staying constantly busy with rebuilding',
-          'Blame others for the losses to avoid personal responsibility'
-        ],
-        correct: 1,
-        explanation: 'The Mahabharata dedicates significant space to showing proper grief processing: the women\'s laments, funeral rites for all fallen (including enemies), and working through survivor\'s guilt. Only after fully honoring losses do the Pandavas move forward into wise rulership. The epic rejects both suppression and endless wallowing.'
-      }
-    },
-  },
 
   {
     id: 'epic-070',
@@ -6301,18 +5844,7 @@ What are you rebuilding right now? A career, relationship, health, business, com
 
 Reconstruction is the real test. The war gets attention. The rebuilding determines whether the war mattered.
 `,
-      keyTakeaway: 'Reconstruction is harder and more important than victory. The Mahabharata teaches that rebuilding after devastation requires stability before growth, justice with mercy, inclusion of former enemies, long-term thinking, and honest trauma processing -- unglamorous work that defines whether sacrifice was meaningful.',
-      quiz: {
-        question: 'What was the Mahabharata\'s teaching about the first priority when rebuilding after devastation?',
-        options: [
-          'Immediately expand territory and pursue new ambitious projects',
-          'Establish stability (food security, safety, basic infrastructure) before growth',
-          'Punish all former enemies to establish dominance',
-          'Focus on symbolic victories to boost morale rather than practical necessities'
-        ],
-        correct: 1,
-        explanation: 'The Mahabharata teaches that reconstruction must prioritize stability before growth -- ensuring basic needs (food, safety, infrastructure) are met before pursuing expansion or ambitious new projects. This principle applies to personal, organizational, and societal rebuilding.'
-      }
+      keyTakeaway: 'Reconstruction is harder and more important than victory. The Mahabharata teaches that rebuilding after devastation requires stability before growth, justice with mercy, inclusion of former enemies, long-term thinking, and honest trauma processing -- unglamorous work that defines whether sacrifice was meaningful.'
     },
   },
 
@@ -6661,18 +6193,7 @@ Yudhisthira must build something better: a system where even he is accountable, 
 
 That's the circle of justice. And it's the hardest thing to build.
 `,
-      keyTakeaway: 'Justice must balance protection of the vulnerable, accountability for harm, and rehabilitation toward growth. The Mahabharata warns against justice that is delayed, unequally applied, performative, or lacking accountability. True justice requires overriding immediate emotions to serve the larger system.',
-      quiz: {
-        question: 'What are the three core functions of justice according to Bhishma\'s teaching in the Shanti Parva?',
-        options: [
-          'Punishment, revenge, and deterrence',
-          'Protection of the vulnerable, accountability for actions, and rehabilitation',
-          'Maintaining order, enforcing hierarchy, and preserving tradition',
-          'Demonstrating power, instilling fear, and eliminating opposition'
-        ],
-        correct: 1,
-        explanation: 'Bhishma teaches that justice serves three purposes: protecting the vulnerable from the powerful, holding people (including leaders) accountable for their actions, and enabling rehabilitation rather than just punishment. A justice system that ignores any of these three functions becomes unbalanced and fails its purpose.'
-      }
+      keyTakeaway: 'Justice must balance protection of the vulnerable, accountability for harm, and rehabilitation toward growth. The Mahabharata warns against justice that is delayed, unequally applied, performative, or lacking accountability. True justice requires overriding immediate emotions to serve the larger system.'
     },
   },
 
@@ -6974,46 +6495,10 @@ Bhishma's teaching: The wise ruler knows they don't know everything. The foolish
 
 Which one are you?
 `,
-      keyTakeaway: 'An effective council needs diverse roles: strategist, truth-teller, domain expert, people\'s voice, and ethical anchor. The Mahabharata teaches that you must seek counsel before deciding (not after), share real information, create safety for disagreement, seek conflicting views, then decide yourself and own it.',
-      quiz: {
-        question: 'What was the key difference between Yudhisthira\'s use of advisors and Duryodhana\'s council?',
-        options: [
-          'Yudhisthira had more advisors than Duryodhana',
-          'Yudhisthira surrounded himself with diverse perspectives who would challenge him; Duryodhana surrounded himself with enablers who reinforced his biases',
-          'Yudhisthira ignored all counsel and decided alone; Duryodhana followed every advisor\'s recommendation',
-          'Yudhisthira only consulted Krishna; Duryodhana consulted many people'
-        ],
-        correct: 1,
-        explanation: 'Yudhisthira built a council with diverse perspectives (Krishna as strategist, Bhishma as expert, his brothers with different views) who would challenge his thinking. Duryodhana surrounded himself with people like Shakuni and Dushasana who enabled his worst impulses and created an echo chamber. The result was catastrophically different decision-making quality.'
-      }
+      keyTakeaway: 'An effective council needs diverse roles: strategist, truth-teller, domain expert, people\'s voice, and ethical anchor. The Mahabharata teaches that you must seek counsel before deciding (not after), share real information, create safety for disagreement, seek conflicting views, then decide yourself and own it.'
     },
   },
 
-  {
-    id: 'epic-077',
-    title: 'Governance Systems Assessment',
-    type: 'quiz',
-    duration: 12,
-    xpReward: 100,
-    content: {
-      overview: 'Test your understanding of the Mahabharata\'s teachings on governance, justice, and leadership.',
-      mainContent: `
-Let's assess your grasp of the Shanti Parva's teachings on how to lead, govern, and make decisions with wisdom and integrity.
-`,
-      keyTakeaway: 'Effective governance balances justice (protection, accountability, rehabilitation), diverse counsel, and the humility to recognize that leadership means choosing between imperfect options while owning the consequences.',
-      quiz: {
-        question: 'What is "Apad Dharma" as taught in the Shanti Parva?',
-        options: [
-          'The duty to always follow rigid rules regardless of circumstances',
-          'The framework for making ethical decisions during crisis when all options have significant downsides',
-          'The obligation to abdicate leadership when faced with difficult choices',
-          'The practice of delaying decisions until perfect options become available'
-        ],
-        correct: 1,
-        explanation: 'Apad Dharma is the teaching on duty during crisis -- how to lead when all options are bad. Bhishma teaches that leadership often means choosing the least-bad option, using clear frameworks to decide, and then owning the consequences. It\'s about ethical decision-making under constraint, not avoiding hard choices or waiting for perfect options.'
-      }
-    },
-  },
 
   {
     id: 'epic-078',
@@ -7262,18 +6747,7 @@ The test of leadership isn't "Does it work while I'm here?" It's "Does it work w
 
 That's the weight of the crown -- and the privilege of legacy.
 `,
-      keyTakeaway: 'True leadership legacy comes from building institutions, not cults of personality. The Mahabharata teaches that great leaders codify systems, develop leadership pipelines, create resilience, and embed values into culture -- making themselves dispensable so their impact outlasts them.',
-      quiz: {
-        question: 'What was Yudhisthira\'s approach to ensuring his kingdom would thrive after him?',
-        options: [
-          'He focused on being the best king possible so people would remember him fondly',
-          'He concentrated power in his family to ensure his descendants ruled forever',
-          'He built systems, codified laws, trained successors, and embedded values -- creating institutions that worked regardless of who ruled',
-          'He conquered neighboring kingdoms to make his empire so large it couldn\'t fail'
-        ],
-        correct: 2,
-        explanation: 'Yudhisthira\'s approach was institutional rather than personal. He built justice systems that didn\'t rely on the king being wise, trained the next generation of leaders, created economic resilience, and embedded values into culture. His legacy was creating systems that worked after he was gone -- the opposite of making everything dependent on himself.'
-      }
+      keyTakeaway: 'True leadership legacy comes from building institutions, not cults of personality. The Mahabharata teaches that great leaders codify systems, develop leadership pipelines, create resilience, and embed values into culture -- making themselves dispensable so their impact outlasts them.'
     },
   },
 
@@ -7494,18 +6968,7 @@ When you're suffering, ask: Which head is running me right now?
 
 The genius of the ten heads: They don't tell you to be less. They show you what "more" becomes when disconnected from dharma. Ravana had ten heads' worth of intelligence and zero wisdom. That's not a cautionary tale for the mediocre -- it's a warning for the brilliant.`,
       keyTakeaway: 'Ravana\'s ten heads map ten ego traps that destroy even the brilliant: ambition, lust, greed, pride, anger, jealousy, attachment, ignorance, fear, and delusion. Each feeds the others in self-destructive loops. The diagnostic: when suffering, identify which head is running you. The cure: not less intelligence, but intelligence reconnected to dharma.',
-      actionItem: 'Ten-Head Audit: Review the last month. Which of Ravana\'s ten heads caused your biggest mistake or suffering? Write the head\'s name, the incident, and one small dharmic correction for next time. One head, one pattern, one shift.',
-      quiz: {
-        question: 'According to the lesson, what makes Ravana\'s story particularly relevant to high achievers?',
-        options: [
-          'It shows that ambition always leads to downfall',
-          'It demonstrates how intelligence without dharma multiplies delusions rather than liberating',
-          'It proves that powerful people are inherently immoral',
-          'It suggests that knowledge and achievement should be avoided'
-        ],
-        correct: 1,
-        explanation: 'Ravana\'s ten heads represent how brilliance and knowledge, disconnected from dharma, don\'t liberate -- they multiply ego traps. The warning is for the intelligent: more knowledge without wisdom makes you ten times more deluded, not enlightened.'
-      }
+      actionItem: 'Ten-Head Audit: Review the last month. Which of Ravana\'s ten heads caused your biggest mistake or suffering? Write the head\'s name, the incident, and one small dharmic correction for next time. One head, one pattern, one shift.'
     }
   }
 ];
@@ -7786,43 +7249,7 @@ The Pandavas needed Bhima. Yudhishthira's righteousness without Bhima's enforcem
 
 **The Final Teaching:** Anger isn't the problem. Aimless anger is. Suppressed anger is. Anger disconnected from dharma is. But anger in service of justice, channeled into skill, committed to through vows, and governed by wisdom? That's Bhima. That's the energy that topples kingdoms.`,
       keyTakeaway: 'Bhima represents rage channeled into power rather than suppressed or vented. His model: (1) Legitimate anger at injustice is appropriate, (2) Transform rage into vows/commitment devices, (3) Use anger as fuel for long-term training and skill-building, (4) Fulfill vows through strategic action, not random destruction, (5) Pair rage with wise governance (Krishna/Yudhishthira) to avoid indiscriminate harm. Rage isn\'t pathology -- it\'s energy. The question is direction.',
-      actionItem: 'Rage Audit: Identify one ongoing source of legitimate anger in your life. Write: (1) The injustice, (2) Your Bhima vow (what excellence/outcome you commit to), (3) The training plan (how anger fuels skill-building for 6-12 months), (4) Your governance (who keeps you strategic, not destructive).',
-      quiz: {
-        question: 'What distinguishes Bhima\'s approach to anger from both suppression and uncontrolled venting?',
-        options: [
-          'He meditates to release anger and achieve inner peace',
-          'He expresses anger immediately to avoid building resentment',
-          'He channels rage into vows, long-term training, and strategic action governed by wisdom',
-          'He suppresses anger until it naturally dissolves over time'
-        ],
-        correct: 2,
-        explanation: 'Bhima doesn\'t suppress anger or vent randomly. He transforms rage into commitment devices (vows), uses it to fuel years of disciplined training, and enacts strategic justice. Crucially, his rage is governed by Krishna and Yudhishthira to avoid becoming indiscriminate destruction.'
-      }
-    }
-  },
-  {
-    id: 'epic-053',
-    title: 'Sabha Parva Wisdom Test',
-    type: 'quiz',
-    duration: 12,
-    xpReward: 100,
-    content: {
-      overview: 'The Sabha Parva (Assembly Hall Book) contains the dice game, Draupadi\'s humiliation, and the exile decree -- the Mahabharata\'s turning point. This quiz tests your understanding of the psychological, strategic, and dharmic lessons from this brutal section.',
-      mainContent: `The Sabha Parva is where the Mahabharata pivots from political maneuvering to inevitable war. The dice game wasn't just gambling -- it was systematic humiliation designed to provoke a response that would justify violence. Shakuni's dice were loaded. Duryodhana's invitation was a trap. Yudhishthira's acceptance was compulsive. The elders' silence was complicity.
-
-What follows are 10 questions distilling the core wisdom. Each scenario tests whether you've internalized the lessons or just consumed the story.`,
-      keyTakeaway: 'The Sabha Parva teaches: (1) Compulsive behavior (Yudhishthira\'s gambling) destroys even the righteous, (2) Systemic abuse requires multiple layers of complicity, (3) Public humiliation tests dignity and agency, (4) Exile can be preparation rather than punishment, (5) Rage channeled becomes mission, suppressed becomes poison, (6) Silence in the face of injustice is participation.',
-      quiz: {
-        question: 'Yudhishthira, despite knowing gambling is his weakness, accepts Shakuni\'s loaded dice game. This best illustrates:',
-        options: [
-          'The importance of honoring all challenges from rivals',
-          'How compulsive behavior overrides wisdom, and even the "righteous" have shadow addictions that destroy them',
-          'That kings must always accept games of chance to prove courage',
-          'The inevitability of fate making choices irrelevant'
-        ],
-        correct: 1,
-        explanation: 'Yudhishthira\'s flaw is compulsive gambling masked as dharmic obligation. He knows it\'s a trap, knows his weakness, but cannot refuse. The lesson: even highly conscious people have addictions that override intelligence. Righteousness in one area doesn\'t protect you from shadow compulsions in another.'
-      }
+      actionItem: 'Rage Audit: Identify one ongoing source of legitimate anger in your life. Write: (1) The injustice, (2) Your Bhima vow (what excellence/outcome you commit to), (3) The training plan (how anger fuels skill-building for 6-12 months), (4) Your governance (who keeps you strategic, not destructive).'
     }
   },
   {
@@ -8038,18 +7465,7 @@ Arjuna's exile training teaches: Adversity isn't dead time. It's the pause that 
 
 The Kurukshetra war was won with weapons acquired in exile. Your next phase will be won with skills acquired now.`,
       keyTakeaway: 'Arjuna used exile as strategic training time, acquiring divine weapons through austerity and unexpected skills (dance) that later saved him. The model: (1) Identify high-value, rare skills you need, (2) Pay the austerity price (time, discomfort, delayed gratification), (3) Acquire "useless" cross-domain skills for unique combinations, (4) Use isolation to go deep without external validation, (5) Return upgraded, not just recovered. Exile is prep time for the war ahead.',
-      actionItem: 'Exile Arsenal Plan: If you\'re in an exile phase (or preparing for one), list: (1) Three "divine weapons" -- rare, high-value skills in your domain, (2) One "unexpected skill" -- cross-domain learning that seems irrelevant, (3) The austerity you\'ll commit to (time, sacrifice, discipline), (4) Return date and what you\'ll bring back.',
-      quiz: {
-        question: 'Why did Arjuna learn dance and music from Chitrasena, and how did it prove valuable?',
-        options: [
-          'It was required training for all warriors in heaven',
-          'He needed it to entertain his brothers during exile',
-          'The "useless" artistic skills enabled his disguise as a dance instructor during year 13, saving his life and mission',
-          'It was Shiva\'s test to see if he was worthy of weapons'
-        ],
-        correct: 2,
-        explanation: 'Arjuna\'s dance training seemed irrelevant for a warrior, but during the 13th year of exile when the Pandavas lived incognito, he disguised himself as Brihannala, a eunuch dance instructor. The "useless" skill became essential survival tool, teaching the value of cross-domain learning.'
-      }
+      actionItem: 'Exile Arsenal Plan: If you\'re in an exile phase (or preparing for one), list: (1) Three "divine weapons" -- rare, high-value skills in your domain, (2) One "unexpected skill" -- cross-domain learning that seems irrelevant, (3) The austerity you\'ll commit to (time, sacrifice, discipline), (4) Return date and what you\'ll bring back.'
     }
   },
   {

@@ -170,33 +170,6 @@ Nations spend billions protecting chokepoints they control and billions more try
     },
   },
   {
-    id: "geo-004",
-    title: "Geographic Strategy Fundamentals",
-    type: "quiz",
-    duration: 8,
-    xpReward: 150,
-    content: {
-      overview: "Test your understanding of how geography shapes power and national strategy.",
-      mainContent: `## Knowledge Check: Geography and Power
-
-Geographic constraints and opportunities create permanent strategic imperatives that persist across governments, ideologies, and leaders.
-
-Understanding these physical realities reveals why nations pursue predictable strategies and why certain conflicts prove intractable—the map itself creates incentives that leaders cannot ignore.`,
-      keyTakeaway: "Geographic literacy enables predicting national behavior based on permanent physical constraints rather than temporary political rhetoric.",
-      quiz: {
-        question: "Why does Russia consistently pursue westward expansion and buffer states despite changing governments from Tsarist to Soviet to modern?",
-        options: [
-          "The North European Plain provides no natural barriers, making buffer zones essential for defense",
-          "Russian culture has inherently expansionist values regardless of political system",
-          "Western territories contain the majority of Russia's natural resources",
-          "Orthodox Christianity requires control over Eastern European religious sites",
-        ],
-        correct: 0,
-        explanation: "Geography, not culture or ideology, drives Russian expansion. The North European Plain stretches from France to the Urals with minimal natural barriers—Napoleon and Hitler both used this flat terrain to invade deep into Russia. Every Russian government (Tsarist, Soviet, modern) pursues the same strategy: push borders westward to create defensive depth through buffer states. This explains Ukraine's strategic importance—it's geography that matters, not who leads the Kremlin.",
-      },
-    },
-  },
-  {
     id: "geo-005",
     title: "Resource Geopolitics",
     type: "concept",
@@ -324,33 +297,6 @@ The lesson: alliances hold when threat is clear and immediate, but strain under 
     },
   },
   {
-    id: "geo-007",
-    title: "Geopolitical Fundamentals Assessment",
-    type: "quiz",
-    duration: 8,
-    xpReward: 150,
-    content: {
-      overview: "Demonstrate mastery of geographic strategy, resource politics, and alliance dynamics.",
-      mainContent: `## Knowledge Check: Power and Geography
-
-Geopolitics combines geography, resources, and strategic calculation to explain why nations behave as they do—and to predict their future moves.
-
-These frameworks aren't just academic theory. Intelligence analysts, investors, military strategists, and diplomats use geopolitical analysis to anticipate conflict, identify opportunities, and assess risk.`,
-      keyTakeaway: "Geopolitical literacy means understanding the permanent constraints and incentives that shape national behavior regardless of leadership or ideology.",
-      quiz: {
-        question: "What is 'China's Malacca Dilemma' and why does it drive Chinese strategic behavior?",
-        options: [
-          "80% of China's oil transits the Strait of Malacca, which U.S. allies could blockade in conflict",
-          "Malaysia's control of the strait allows it to charge excessive fees on Chinese shipping",
-          "Chinese naval vessels cannot physically fit through the narrow Malacca passage",
-          "The strait is too shallow for modern Chinese aircraft carriers to safely navigate",
-        ],
-        correct: 0,
-        explanation: "China's Malacca Dilemma refers to its dangerous dependence on the Strait of Malacca for energy imports. 80% of Chinese oil passes through this strait controlled by U.S. allies Singapore, Malaysia, and Indonesia. In any conflict, America could blockade China into economic collapse without direct military engagement. This vulnerability explains Chinese strategy: Belt and Road overland routes, Pakistan's Gwadar port, Myanmar pipelines, South China Sea militarization—all designed to bypass or secure alternatives to Malacca.",
-      },
-    },
-  },
-  {
     id: "geo-008",
     title: "Economic Warfare in the Modern Age",
     type: "concept",
@@ -459,17 +405,6 @@ This competition manifests in various forms: trade disputes, technological races
 The lessons in this level will delve deeper into each of these major players and the theoretical frameworks that help us understand their interactions and the potential for both conflict and cooperation.`,
       keyTakeaway: 'Great Power Competition describes the contemporary strategic rivalry among major global actors like the US, China, and Russia, shaping international relations across multiple domains.',
       actionItem: 'Identify one recent news headline that you believe exemplifies Great Power Competition and briefly explain which powers are involved and why.',
-      quiz: {
-        question: 'Which of the following best describes the core concept of Great Power Competition?',
-        options: [
-          'Direct military warfare between two or more global superpowers for territorial control.',
-          'A persistent, multi-faceted strategic rivalry for influence, resources, and ideological dominance among major states.',
-          'Economic competition focused solely on trade tariffs and currency manipulation between the largest economies.',
-          'A period of global cooperation where major powers work together to solve common challenges without conflict.',
-        ],
-        correct: 1,
-        explanation: 'Great Power Competition is a persistent strategic rivalry across various domains—economic, technological, diplomatic, and military—among major global actors, not solely direct military conflict or just economic competition. It also does not describe a period of cooperation.',
-      },
     },
   },
   {
@@ -497,17 +432,6 @@ These pillars, military, economic, and soft power, have collectively enabled the
 **Key Concept**: American hegemony is founded upon a unique combination of overwhelming military superiority, dominant economic influence (including the dollar's reserve status), and extensive soft power projection through culture and democratic values.`,
       keyTakeaway: 'US hegemony is supported by its superior military, dominant economic position, and influential soft power, which collectively allow it to shape the global order.',
       actionItem: 'Consider the argument that U.S. soft power is declining. Find one example from the last year that supports this claim and one that contradicts it.',
-      quiz: {
-        question: 'Which of the following is NOT considered a primary pillar of American hegemony?',
-        options: [
-          'Unparalleled military spending and global reach.',
-          'The U.S. dollar\'s status as the world\'s primary reserve currency.',
-          'Extensive cultural influence through media and democratic ideals.',
-          'Self-imposed isolationism and minimal engagement in international organizations.',
-        ],
-        correct: 3,
-        explanation: 'American hegemony is characterized by active engagement in international organizations and global affairs, not isolationism. Military, economic, and soft power are all core pillars of its global dominance.',
-      },
     },
   },
   {
@@ -535,17 +459,6 @@ China's long-term strategy, as outlined by President Xi Jinping, aims for nation
 **Key Concept**: China's ascendance is driven by unparalleled economic growth, a massive infrastructure initiative (BRI), rapid military modernization, and an increasingly assertive diplomacy, all aimed at reshaping the global order and challenging U.S. primacy.`,
       keyTakeaway: 'China\'s rise as a global power is fueled by its massive economy, ambitious Belt and Road Initiative, rapid military modernization, and assertive diplomacy, fundamentally challenging the existing U.S.-led international order.',
       actionItem: 'Research a specific country that has joined China\'s Belt and Road Initiative. What benefits has it received, and what criticisms or challenges has it faced?',
-      quiz: {
-        question: 'Which of the following is a key initiative demonstrating China\'s expanding global economic and geopolitical influence?',
-        options: [
-          'The Trans-Pacific Partnership (TPP).',
-          'The North American Free Trade Agreement (NAFTA).',
-          'The Belt and Road Initiative (BRI).',
-          'The European Union\'s Common Agricultural Policy (CAP).',
-        ],
-        correct: 2,
-        explanation: 'The Belt and Road Initiative (BRI) is China\'s flagship infrastructure and investment project, designed to connect Asia, Africa, and Europe, thereby expanding its economic and geopolitical influence globally. The other options are unrelated regional or international agreements.',
-      },
     },
   },
   {
@@ -573,17 +486,6 @@ Russia's actions are often framed by a **revanchist narrative**, seeking to recl
 **Key Concept**: Russia's geopolitical strategy focuses on leveraging energy resources, employing hybrid warfare tactics, modernizing its military, and forming strategic partnerships to challenge Western influence and reassert its great power status, particularly in its historical sphere of influence.`,
       keyTakeaway: 'Russia\'s geopolitical strategy involves using energy leverage, hybrid warfare, military modernization, and strategic alliances to challenge Western influence and reassert its status as a great power, often acting as a disruptor.',
       actionItem: 'Choose one instance of alleged Russian hybrid warfare (e.g., in Ukraine, Syria, or a Western election). Research the details and identify the specific tactics used.',
-      quiz: {
-        question: 'Which of the following is a primary tactic employed by Russia to exert geopolitical influence?',
-        options: [
-          'Exclusive reliance on soft power and cultural exchange programs.',
-          'Large-scale economic aid programs for developing nations without any political strings.',
-          'Hybrid warfare, including cyberattacks, disinformation, and energy leverage.',
-          'Maintaining strict neutrality and avoiding involvement in regional conflicts.',
-        ],
-        correct: 2,
-        explanation: 'Russia frequently employs hybrid warfare, which combines conventional military threats with cyberattacks, disinformation campaigns, and economic tools like energy leverage, to exert influence and destabilize adversaries. It does not rely exclusively on soft power or maintain strict neutrality.',
-      },
     },
   },
   {
@@ -611,17 +513,6 @@ Despite these challenges, the EU remains a vital actor in great power competitio
 **Key Concept**: The European Union is a unique geopolitical actor whose influence stems primarily from its massive economic power and normative diplomacy, though its impact is often constrained by internal divisions and a fragmented defense policy.`,
       keyTakeaway: 'The EU is a significant global economic and normative power, but its geopolitical influence is often hampered by internal divisions and challenges in forming a unified foreign and defense policy.',
       actionItem: 'Imagine you are an EU diplomat preparing for a summit with the US and China. Draft a short statement (3-4 sentences) outlining the EU\'s main priorities in global trade, balancing member state interests and the EU\'s commitment to multilateralism.',
-      quiz: {
-        question: 'Which factor most significantly limits the EU\'s ability to act as a unified geopolitical power?',
-        options: [
-          'Its small combined economic output compared to other major powers.',
-          'Its lack of any diplomatic representation in international organizations.',
-          'The requirement for unanimous consent on many foreign policy and security decisions.',
-          'Its complete absence of military capabilities among its member states.',
-        ],
-        correct: 2,
-        explanation: 'The requirement for unanimous consent on many foreign policy and security decisions often makes it difficult for the EU to formulate and implement a swift, unified response to global events. The EU has a massive economic output, robust diplomatic representation, and significant, though fragmented, military capabilities among its members.',
-      },
     },
   },
   {
@@ -647,17 +538,6 @@ While both theories highlight the dangers of power shifts, they differ in nuance
 **Key Concept**: Thucydides's Trap suggests that war is likely when a rising power threatens to displace a ruling power due to fear and pride, while Power Transition Theory posits that systemic war is most likely when a dissatisfied rising power approaches parity with a dominant power and seeks to revise the international order.`,
       keyTakeaway: 'Thucydides\'s Trap and Power Transition Theory both warn that shifts in the balance of power, especially when a rising power challenges an established one, significantly increase the risk of large-scale conflict.',
       actionItem: 'Reflect on the current US-China relationship. Which aspects, if any, seem to align more with Thucydides\'s Trap (fear, pride, miscalculation) and which with Power Transition Theory (dissatisfaction with status quo, challenge to existing order)?',
-      quiz: {
-        question: 'What is the primary difference between Thucydides\'s Trap and Power Transition Theory regarding the cause of conflict between rising and established powers?',
-        options: [
-          'Thucydides\'s Trap focuses on economic competition, while Power Transition Theory emphasizes cultural clashes.',
-          'Thucydides\'s Trap highlights the psychological elements of fear and pride, while Power Transition Theory focuses on a dissatisfied rising power challenging the existing hierarchical order.',
-          'Thucydides\'s Trap applies only to ancient civilizations, whereas Power Transition Theory is exclusive to modern states.',
-          'Thucydides\'s Trap suggests war is always inevitable, while Power Transition Theory states war is impossible.',
-        ],
-        correct: 1,
-        explanation: 'Thucydides\'s Trap emphasizes the fear of the established power and the pride of the rising power as drivers of conflict. Power Transition Theory, conversely, focuses on the systemic dissatisfaction of a rising power with its subordinate position in the international hierarchy and its efforts to revise the existing order, leading to potential conflict if the dominant power resists.',
-      },
     },
   },
   {
@@ -687,17 +567,6 @@ The reflection on nuclear deterrence forces us to confront the profound implicat
 **Key Concept**: Nuclear deterrence, primarily through the doctrine of Mutually Assured Destruction (MAD), has prevented direct great power conflicts by ensuring catastrophic retaliation, but it also poses an existential threat and necessitates continuous arms control and crisis management.`,
       keyTakeaway: 'Nuclear deterrence, particularly MAD, has paradoxically prevented direct great power wars by guaranteeing mutual destruction, but it also creates an existential threat that requires ongoing arms control and careful diplomacy.',
       actionItem: 'Consider a hypothetical scenario where nuclear deterrence fails between two powers. What immediate geopolitical ramifications would you anticipate beyond the direct conflict zone?',
-      quiz: {
-        question: 'What is the core principle behind Mutually Assured Destruction (MAD)?',
-        options: [
-          'That a nuclear attack by one power would be met with an overwhelming conventional response, preventing nuclear escalation.',
-          'That the use of nuclear weapons by any party would result in the complete annihilation of both the attacker and defender, deterring a first strike.',
-          'That nuclear powers agree to disarm simultaneously to avoid any risk of conflict.',
-          'That only one global power should possess nuclear weapons to maintain international peace.',
-        ],
-        correct: 1,
-        explanation: 'MAD is based on the idea that any nuclear first strike would be suicidal because the attacked party would retain enough capability to launch a devastating retaliatory strike, resulting in the destruction of both sides. This ensures that no state would rationally initiate a nuclear war.',
-      },
     },
   },
   {
@@ -728,17 +597,6 @@ The outcome will depend on the choices made by leaders, the resilience of intern
 **Key Concept**: Great power diplomacy is the art of managing strategic rivalry through a combination of summits, multilateral institutions, sanctions, alliances, and coercive diplomacy, aiming to advance national interests, prevent conflict, and find areas of cooperation amidst complex global interdependence.`,
       keyTakeaway: 'Great power diplomacy is essential for managing global rivalries, preventing conflict, and fostering cooperation on shared challenges through diverse tools and strategies, navigating a world of both competition and interdependence.',
       actionItem: 'You are an advisor to a mid-sized nation (e.g., Vietnam, Germany, Brazil) caught between the influence of the US and China. Propose a diplomatic strategy (3-4 bullet points) to safeguard your nation\'s interests, considering economic benefits, security concerns, and maintaining sovereignty.',
-      quiz: {
-        question: 'Which of the following best exemplifies a tool of great power diplomacy aimed at managing rivalry and preventing escalation?',
-        options: [
-          'Unilateral withdrawal from all international treaties and organizations.',
-          'Exclusive reliance on military force to resolve all international disputes.',
-          'Regular summits between heads of state and participation in multilateral institutions.',
-          'Refusal to communicate or engage with rival nations under any circumstances.',
-        ],
-        correct: 2,
-        explanation: 'Regular summits and participation in multilateral institutions are key diplomatic tools that allow great powers to communicate, negotiate, manage rivalries, and prevent escalation, even amidst competition. Unilateral withdrawal, exclusive reliance on force, or refusal to communicate would undermine diplomacy.',
-      },
     },
   },
 ];
@@ -774,17 +632,6 @@ Today, the landscape is shifting. While hydrocarbons (oil and natural gas) remai
 This level will delve into these dynamics, from the enduring power of oil cartels to the emerging geopolitics of renewable energy, water, and food, providing a comprehensive understanding of how resources shape our world.`,
       keyTakeaway: 'Energy and resource geopolitics is the study of how the control and distribution of vital resources fundamentally shape global power, alliances, and conflicts, with a shifting focus from hydrocarbons to critical minerals and basic necessities like water and food.',
       actionItem: 'Identify a recent international news story (within the last 6 months) that directly involves a dispute or cooperation over a natural resource (e.g., oil, gas, water, minerals). Briefly consider which nations are involved and what their core interests might be.',
-      quiz: {
-        question: 'Which of the following best defines "energy and resource geopolitics"?',
-        options: [
-          'The study of how the geographic distribution and control of energy and natural resources influence international relations and power dynamics.',
-          'The economic analysis of global commodity markets and their impact on national GDPs.',
-          'The scientific discipline focused on discovering new energy sources and mineral deposits worldwide.',
-          'The political movements advocating for environmental protection and sustainable resource management.',
-        ],
-        correct: 0,
-        explanation: 'Energy and resource geopolitics specifically examines the strategic interplay between geography, resource control, and international power. It\'s not just about economics, discovery, or environmental advocacy, but about how these factors shape state behavior and global conflicts.',
-      },
     },
   },
   {
@@ -810,17 +657,6 @@ Beyond the Middle East, **Russia** is a major natural gas supplier to Europe, gi
 **Key Concept**: **Chokepoints** – Narrow geographical passages, such as straits or canals, that are critical for global trade and energy transit. Control or disruption of these chokepoints can have profound geopolitical and economic consequences. Examples include the Strait of Hormuz, the Malacca Strait, and the Suez Canal.`,
       keyTakeaway: 'Oil and natural gas remain central to global geopolitics, shaping alliances, conflicts, and economic power through their uneven distribution, strategic chokepoints, and the paramount pursuit of energy security by nations worldwide.',
       actionItem: 'Research a significant oil or gas pipeline project (e.g., Nord Stream, Keystone XL, EastMed pipeline). Identify the countries involved, the geopolitical motivations behind its construction (or opposition), and its potential impact on regional power dynamics.',
-      quiz: {
-        question: 'Which geographical feature is considered a critical "chokepoint" for global oil transit, through which approximately 20% of the world\'s oil supply passes daily?',
-        options: [
-          'The Strait of Hormuz',
-          'The Panama Canal',
-          'The Bering Strait',
-          'The English Channel',
-        ],
-        correct: 0,
-        explanation: 'The Strait of Hormuz, located between the Persian Gulf and the Gulf of Oman, is by far the most critical chokepoint for global oil transit. Its strategic importance makes it a frequent point of geopolitical tension and a key factor in global energy security.',
-      },
     },
   },
   {
@@ -846,17 +682,6 @@ The rise of **non-OPEC producers**, particularly the United States with its shal
 **Key Concept**: **Cartel Power** – A group of independent market participants who collude to control prices, limit supply, or otherwise restrict competition. OPEC functions as a cartel by coordinating oil production levels among its member states to influence global oil prices.`,
       keyTakeaway: 'OPEC, established in 1960, influences global oil prices by coordinating production among its members, famously demonstrated during the 1973 oil crisis, and now adapts its strategy through OPEC+ to maintain market leverage against rising non-OPEC production.',
       actionItem: 'Research the most recent OPEC+ meeting and its outcome. What production targets were set, and what was the stated rationale? How might these decisions impact global oil prices and the economies of major oil importers?',
-      quiz: {
-        question: 'What was a primary objective of OPEC\'s formation in 1960?',
-        options: [
-          'To coordinate and unify petroleum policies among member countries and secure stable prices.',
-          'To promote the transition to renewable energy sources globally.',
-          'To establish a global research fund for new drilling technologies.',
-          'To facilitate the export of refined petroleum products to developing nations.',
-        ],
-        correct: 0,
-        explanation: 'OPEC was formed to give oil-producing nations more control over their resources, specifically to coordinate petroleum policies and ensure stable and fair prices for producers, challenging the dominance of multinational oil companies at the time.',
-      },
     },
   },
   {
@@ -882,17 +707,6 @@ The competition for these critical minerals is intensifying, with nations seekin
 **Key Concept**: **Critical Minerals** – Raw materials, often metals, that are essential for high-tech industries, renewable energy technologies, and defense applications, and whose supply is at risk due to geological scarcity, geopolitical concentration, or lack of substitutes. Examples include lithium, cobalt, and rare earth elements.`,
       keyTakeaway: 'The global energy transition is a geopolitical revolution, shifting power from traditional fossil fuel nations to those with renewable energy potential, while simultaneously creating new strategic dependencies on critical minerals like lithium and rare earths, leading to intensified competition and potential conflicts over their supply chains.',
       actionItem: 'Identify a specific critical mineral (e.g., lithium, cobalt, neodymium). Research its primary uses, the top 3-5 producing countries, and any recent news or government initiatives aimed at securing its supply chain. Consider the geopolitical implications of this concentration.',
-      quiz: {
-        question: 'Which of the following is a key geopolitical implication of the global energy transition?',
-        options: [
-          'A shift in strategic importance from countries with oil/gas reserves to those with critical mineral deposits or renewable energy potential.',
-          'A complete elimination of all resource-related conflicts worldwide due to abundant renewable energy.',
-          'A decreased reliance on international trade as all nations become energy self-sufficient.',
-          'A guaranteed reduction in energy prices due to the widespread adoption of solar and wind power.',
-        ],
-        correct: 0,
-        explanation: 'The energy transition creates new dependencies on critical minerals and elevates the strategic importance of regions with high renewable energy potential. It does not eliminate resource conflicts, guarantee self-sufficiency, or necessarily reduce prices, but rather reconfigures the geopolitical landscape of energy.',
-      },
     },
   },
   {
@@ -925,17 +739,6 @@ The geopolitical competition over rare earths is a prime example of how resource
 **Key Concept**: **Supply Chain Vulnerability** – The susceptibility of a supply chain to disruption due to reliance on a limited number of suppliers, geographic concentration, or political instability in key producing regions. Rare earth elements exemplify this due to China's dominant role in processing.`,
       keyTakeaway: 'Rare earth elements are critical for modern technology and defense, but their supply chain is highly vulnerable due to China\'s near-monopoly on processing, leading to intense geopolitical competition and efforts by other nations to diversify their sources.',
       actionItem: 'Choose one specific rare earth element (e.g., Neodymium, Dysprosium, Yttrium). Research its primary applications, where it is primarily mined, and critically, where it is primarily processed/refined. Based on your findings, outline a potential geopolitical risk associated with its supply chain and suggest one way a consuming nation might mitigate that risk.',
-      quiz: {
-        question: 'What is the primary geopolitical concern regarding the rare earth element supply chain?',
-        options: [
-          'The vast majority of rare earth refining and processing capacity is concentrated in China.',
-          'Rare earth elements are extremely scarce and will run out within the next decade.',
-          'The demand for rare earth elements is rapidly declining due to technological advancements.',
-          'Rare earth elements are easily substituted by other, more abundant metals.',
-        ],
-        correct: 0,
-        explanation: 'While rare earths are not extremely scarce, the critical geopolitical concern is China\'s near-monopoly on their refining and processing. This concentration creates significant supply chain vulnerabilities for other nations, as substitution is often difficult or impossible, and demand is growing, not declining.',
-      },
     },
   },
   {
@@ -964,17 +767,6 @@ The geopolitical ramifications of water and food scarcity are profound. They can
 **Key Concept**: **Hydropolitics** – The politics surrounding water resources, especially concerning conflicts and cooperation over transboundary rivers, lakes, and aquifers. It encompasses issues of water allocation, quality, and the strategic leverage derived from controlling water sources.`,
       keyTakeaway: 'Water scarcity and food insecurity are escalating geopolitical flashpoints, driven by climate change and population growth, leading to disputes over transboundary rivers and threatening national stability, migration patterns, and international relations.',
       actionItem: 'Research a transboundary river basin not mentioned in the lesson (e.g., Jordan River, Colorado River, Tigris-Euphrates). Identify the riparian states, the primary uses of the water (e.g., agriculture, hydropower), and any ongoing or historical conflicts or cooperation efforts related to its management.',
-      quiz: {
-        question: 'Which of the following best describes "hydropolitics"?',
-        options: [
-          'The political and strategic interactions between states concerning shared water resources, particularly transboundary rivers and aquifers.',
-          'The study of the impact of hydroelectric power generation on national economies.',
-          'The legal framework governing the rights of access to clean drinking water for all citizens.',
-          'The scientific analysis of water quality and pollution levels in international waters.',
-        ],
-        correct: 0,
-        explanation: 'Hydropolitics specifically refers to the political dynamics and strategic interactions that arise from the management, allocation, and control of shared water resources between different states. It often involves conflict and cooperation over transboundary water bodies.',
-      },
     },
   },
   {
@@ -1002,17 +794,6 @@ Beyond the Arctic Council members, non-Arctic states like China, India, and Sout
 **Key Takeaway**: The melting Arctic is transforming into a pivotal geopolitical region, sparking intense competition among nations for its vast natural resources, strategic new shipping routes, and sovereign control, demanding a delicate balance between economic exploitation, environmental stewardship, and international cooperation.`,
       keyTakeaway: 'Rare earth element supply chains are geopolitically critical, with China\'s dominance creating strategic vulnerabilities for nations dependent on these essential materials.',
       actionItem: 'Consider the strategic implications for a non-Arctic state (e.g., China, Germany, Singapore) if the Northern Sea Route becomes a consistently viable shipping lane for much of the year. How might this impact their trade, energy security, or naval strategy?',
-      quiz: {
-        question: 'What are the two primary drivers of increased geopolitical competition in the Arctic region?',
-        options: [
-          'Access to vast untapped natural resources and the opening of new shipping routes due to melting ice.',
-          'The desire to establish new tourist destinations and scientific research outposts.',
-          'The need to protect endangered polar bear populations and pristine ecosystems.',
-          'The development of new agricultural lands and freshwater sources.',
-        ],
-        correct: 0,
-        explanation: 'The primary drivers of Arctic geopolitical competition are the vast, newly accessible natural resources (oil, gas, minerals) and the strategic advantage of new shipping routes (Northern Sea Route, Northwest Passage) that shorten global trade distances. While environmental protection is a concern, it is not the primary driver of competition.',
-      },
     },
   },
   {
@@ -1041,17 +822,6 @@ However, the resource curse is not inevitable. Some resource-rich countries, lik
 **Key Concept**: **Resource Curse** – The paradox where countries with abundant natural resources tend to experience slower economic growth, weaker democratic institutions, and higher rates of conflict compared to resource-poor nations, often due to Dutch Disease, corruption, and institutional decay.`,
       keyTakeaway: 'The resource curse is a paradox where abundant natural resources can hinder a nation\'s economic growth and foster corruption and conflict, a fate avoidable only through strong, transparent governance, economic diversification, and prudent revenue management, as demonstrated by nations like Norway and Botswana.',
       actionItem: 'Choose one resource-rich country (e.g., Nigeria, Venezuela, Australia, Saudi Arabia). Research its economic history and political development in relation to its primary resource. Evaluate whether it has fallen victim to the resource curse or successfully mitigated its effects, providing specific examples.',
-      quiz: {
-        question: 'Which of the following is NOT typically considered a mechanism contributing to the "resource curse"?',
-        options: [
-          'Diversified economic growth and reduced reliance on commodity exports.',
-          'Dutch Disease, leading to a decline in other export sectors.',
-          'Increased corruption and rent-seeking behavior among elites.',
-          'Higher likelihood of internal conflict over control of resource wealth.',
-        ],
-        correct: 0,
-        explanation: 'Diversified economic growth and reduced reliance on commodity exports are strategies used to *avoid* the resource curse, not mechanisms that contribute to it. The resource curse is characterized by precisely the opposite: a lack of diversification and over-reliance on volatile commodity exports, leading to negative outcomes.',
-      },
     },
   },
 ];
@@ -1087,17 +857,6 @@ Throughout this level, we will delve into several of the world's most critical f
 By exploring these flashpoints, you'll gain a deeper appreciation for the delicate balance of power, the intricate web of alliances, and the constant diplomatic efforts required to maintain even a fragile peace in these critical zones. Prepare to dissect the complexities that define the global security landscape.`,
       keyTakeaway: 'Regional flashpoints are areas of high geopolitical tension, driven by a confluence of geographical, resource, historical, and political factors, with potential for global impact.',
       actionItem: 'Choose one current regional conflict you\'ve heard about in the news (e.g., Ukraine, Sudan, Nagorno-Karabakh) and identify at least three contributing factors that make it a "flashpoint".',
-      quiz: {
-        question: 'Which of the following is NOT typically a primary contributing factor to a region becoming a geopolitical flashpoint?',
-        options: [
-          'Strategic geographic location',
-          'Competition over vital natural resources',
-          'Deep-seated historical grievances or ethnic/religious divides',
-          'A long-standing history of robust democratic institutions',
-        ],
-        correct: 3,
-        explanation: 'Robust democratic institutions, while not a guarantee of peace, generally foster mechanisms for peaceful conflict resolution and shared governance, reducing the likelihood of a region becoming a violent flashpoint. The other options are common drivers of tension and conflict.',
-      },
     },
   },
   {
@@ -1121,17 +880,6 @@ The strategic importance of Taiwan extends beyond sovereignty. Taiwan is a globa
 Recent years have seen increased military drills by the PRC near Taiwan, including flying warplanes into Taiwan's air defense identification zone and conducting live-fire exercises. These actions are often seen as responses to increased US diplomatic engagement with Taiwan or as a demonstration of China's growing military capabilities. The delicate balance in the Strait requires constant diplomatic vigilance and a clear understanding of the motivations and red lines of all parties involved.`,
       keyTakeaway: 'The Taiwan Strait is a critical geopolitical flashpoint driven by China\'s "One China" policy, Taiwan\'s democratic autonomy, and the island\'s vital role in global technology supply chains and regional security.',
       actionItem: 'Research the concept of the "First Island Chain" and explain in your own words why Taiwan\'s location within it is strategically significant for both China and the United States.',
-      quiz: {
-        question: 'What makes Taiwan a particularly significant flashpoint beyond its sovereignty dispute?',
-        options: [
-          'It is a major global exporter of agricultural products.',
-          'It controls the world\'s largest oil reserves.',
-          'It is the leading manufacturer of advanced semiconductors, vital for the global economy.',
-          'It possesses a vast array of rare earth minerals critical for technology.',
-        ],
-        correct: 2,
-        explanation: 'Taiwan, through companies like TSMC, dominates the production of advanced semiconductors, which are essential components for virtually all modern electronic devices. A conflict impacting this production would have catastrophic global economic consequences, making it a critical strategic asset.',
-      },
     },
   },
   {
@@ -1155,17 +903,6 @@ Beneath the waves, the South China Sea is believed to hold significant oil and n
 The ongoing disputes pose significant risks, including potential military confrontations, disruption of trade, and environmental damage to fragile marine ecosystems. Diplomacy, international law, and multilateral cooperation are continually tested in efforts to manage tensions and find peaceful resolutions, but the strategic stakes remain incredibly high for all involved.`,
       keyTakeaway: 'The South China Sea is a critical flashpoint due to overlapping territorial claims, vast energy and fishing resources, vital shipping lanes, and China\'s assertive militarization of artificial islands.',
       actionItem: 'Identify the major international shipping lanes (e.g., Malacca Strait) that rely on transit through the South China Sea and explain how a conflict in the region could impact global supply chains.',
-      quiz: {
-        question: 'Which international legal framework is frequently invoked by claimants (excluding China) to challenge China\'s extensive territorial claims in the South China Sea?',
-        options: [
-          'The Geneva Conventions',
-          'The Kyoto Protocol',
-          'The United Nations Convention on the Law of the Sea (UNCLOS)',
-          'The Treaty of Westphalia',
-        ],
-        correct: 2,
-        explanation: 'The United Nations Convention on the Law of the Sea (UNCLOS) establishes a comprehensive legal framework for ocean activities, including maritime zones and territorial claims. Other claimants often use UNCLOS to argue against China\'s "nine-dash line" historical claims, which are largely incompatible with the convention.',
-      },
     },
   },
   {
@@ -1189,17 +926,6 @@ Historical grievances, stemming from colonial borders drawn after World War I (e
 Beyond oil and sectarianism, **water scarcity** is an emerging flashpoint. The dispute over the Grand Ethiopian Renaissance Dam (GERD) on the Nile River, for example, pits Ethiopia against Egypt and Sudan, who fear significant reductions in their water supply. This highlights how essential resources, beyond fossil fuels, can become triggers for geopolitical tension. The Abraham Accords, signed in 2020, represented a shift in regional alliances, normalizing relations between Israel and several Arab nations, primarily driven by a shared concern over Iran's influence. However, this has also reshaped existing fault lines, adding another layer of complexity to the region's already intricate geopolitical map.`,
       keyTakeaway: 'The Middle East\'s geopolitical dynamics are shaped by a complex web of sectarian rivalries, proxy wars, resource competition, historical grievances, and the strategic interventions of global powers.',
       actionItem: 'Research a specific proxy conflict in the Middle East (e.g., Yemen, Syria) and identify the main regional and international actors involved, explaining their motivations.',
-      quiz: {
-        question: 'Which two countries are considered the primary regional rivals driving sectarian proxy conflicts across the Middle East?',
-        options: [
-          'Egypt and Turkey',
-          'Israel and Syria',
-          'Saudi Arabia and Iran',
-          'Iraq and Jordan',
-        ],
-        correct: 2,
-        explanation: 'Saudi Arabia, a predominantly Sunni power, and Iran, a Shia-majority nation, are the two main regional rivals. Their competition for influence often manifests through support for opposing factions in conflicts across the Middle East, leading to proxy wars in countries like Yemen, Syria, and Iraq.',
-      },
     },
   },
   {
@@ -1226,17 +952,6 @@ Beyond Kashmir, other factors contribute to the rivalry:
 Despite numerous attempts at dialogue and peace initiatives, trust remains low. The rivalry has broader implications, drawing in other global powers like China, which has strong ties with Pakistan, and the United States, which seeks stability in the region while balancing relationships with both nations. Understanding this flashpoint requires appreciating the deep historical wounds, the constant threat of escalation, and the immense human cost of unresolved conflict.`,
       keyTakeaway: 'The India-Pakistan rivalry is a critical nuclear flashpoint, primarily driven by the unresolved Kashmir dispute, historical animosities stemming from partition, and cross-border terrorism.',
       actionItem: 'Imagine you are a UN special envoy tasked with mediating between India and Pakistan on the Kashmir issue. Identify three key concessions or confidence-building measures that each side would need to consider for a viable peace process, considering their historical grievances and security concerns.',
-      quiz: {
-        question: 'What is the primary territorial dispute that has fueled multiple wars and ongoing tensions between India and Pakistan?',
-        options: [
-          'The control of the Punjab region',
-          'Access to the Ganges River',
-          'Sovereignty over the state of Jammu and Kashmir',
-          'Ownership of the Thar Desert',
-        ],
-        correct: 2,
-        explanation: 'The unresolved dispute over the former princely state of Jammu and Kashmir has been the central territorial conflict between India and Pakistan since their independence in 1947, leading to multiple wars and persistent military standoffs along the Line of Control.',
-      },
     },
   },
   {
@@ -1264,17 +979,6 @@ The geopolitical landscape surrounding the Korean Peninsula is complex, involvin
 Inter-Korean relations fluctuate between periods of high tension and tentative dialogue. Efforts towards denuclearization have largely stalled, with North Korea demanding sanctions relief as a precondition for significant disarmament, while the U.S. insists on verifiable denuclearization first. The economic disparity between the impoverished, isolated North and the prosperous, democratic South further complicates any path to reunification or lasting peace. The constant threat of military provocation from the North, coupled with the potential for miscalculation, keeps the world on edge regarding this persistent flashpoint.`,
       keyTakeaway: 'The Korean Peninsula remains a volatile Cold War flashpoint, defined by North Korea\'s nuclear program, the enduring armistice, and the complex interplay of interests among the U.S., China, Japan, and Russia.',
       actionItem: 'Research the "Sunshine Policy" implemented by South Korea in the late 1990s and early 2000s. Describe its main goals and assess its effectiveness in reducing tensions with North Korea.',
-      quiz: {
-        question: 'What is the primary reason the Korean Peninsula is considered a critical geopolitical flashpoint today?',
-        options: [
-          'Disputes over fishing rights in the Yellow Sea.',
-          'North Korea\'s pursuit of nuclear weapons and ballistic missiles.',
-          'Extensive competition for rare earth minerals in the region.',
-          'Unresolved maritime border disputes between South Korea and Japan.',
-        ],
-        correct: 1,
-        explanation: 'North Korea\'s development and testing of nuclear weapons and long-range ballistic missiles is the most significant factor contributing to the Korean Peninsula\'s status as a critical flashpoint. This program poses a direct threat to regional stability and has global proliferation concerns.',
-      },
     },
   },
   {
@@ -1303,17 +1007,6 @@ The interconnectedness of these flashpoints means that a crisis in one region ca
 Understanding these flashpoints requires moving beyond a purely national or regional perspective and adopting a systemic view. Diplomacy, international law, and multilateral institutions are vital, yet often strained, tools in managing these complex challenges. The goal is not just to prevent conflict but to foster conditions for sustainable peace, which necessitates addressing root causes like economic inequality, governance issues, and historical injustices. Reflecting on these lessons helps us appreciate the fragility of peace and the constant vigilance required to navigate a world brimming with potential flashpoints.`,
       keyTakeaway: 'Regional flashpoints are interconnected by common drivers like strategic geography, resource competition, historical grievances, and external power interventions, making their analysis crucial for understanding global stability.',
       actionItem: 'Write a short essay (200-300 words) discussing how the interests of a major global power (e.g., the United States or China) intersect in at least two different regional flashpoints discussed in this level, and how their involvement impacts regional dynamics.',
-      quiz: {
-        question: 'Which of the following is a common underlying factor across many regional flashpoints, as discussed in this level?',
-        options: [
-          'A universal adherence to democratic principles.',
-          'Abundant and equally distributed natural resources.',
-          'Deep-seated historical grievances and competition over strategic resources or territory.',
-          'A complete absence of external influence from major global powers.',
-        ],
-        correct: 2,
-        explanation: 'Deep-seated historical grievances, combined with competition over strategic resources (like oil, water, or technology) or disputed territory, are recurring and powerful drivers of tension and conflict across a multitude of regional flashpoints worldwide. External influence is almost always present, and resources are rarely equally distributed.',
-      },
     },
   },
   {
@@ -1340,17 +1033,6 @@ The Arctic region, once considered a remote and frozen wasteland, is now at the 
 This exercise will require you to synthesize information, connect concepts across different flashpoints, and apply your critical thinking skills to a dynamic, evolving geopolitical landscape. Remember to consider not just military aspects, but also economic, environmental, and diplomatic dimensions.`,
       keyTakeaway: 'Applying a structured geopolitical framework allows for the analysis of any emerging flashpoint, identifying key drivers, actors, and potential pathways for conflict or cooperation.',
       actionItem: 'Prepare a concise geopolitical briefing (250-400 words) on the Arctic, addressing the four points outlined in the main content. Focus on identifying specific resources, strategic routes, and the motivations of key state actors. Consider how climate change acts as a unique accelerant in this flashpoint.',
-      quiz: {
-        question: 'In the context of the Arctic as a potential flashpoint, which factor is uniquely accelerating geopolitical competition in the region?',
-        options: [
-          'Historical religious conflicts between indigenous groups.',
-          'The discovery of ancient archaeological sites.',
-          'Rapid climate change leading to melting ice and opening new access routes and resources.',
-          'A sudden surge in tourism to the North Pole.',
-        ],
-        correct: 2,
-        explanation: 'Rapid climate change is uniquely accelerating geopolitical competition in the Arctic. The melting ice caps are opening up previously inaccessible shipping routes (like the Northern Sea Route) and making vast untapped oil, gas, and mineral resources more reachable, intensifying claims and strategic interests among Arctic and non-Arctic nations.',
-      },
     },
   },
 ];
@@ -1400,17 +1082,6 @@ Understanding these mechanisms is crucial for comprehending contemporary interna
 This level will delve into each of these tools, examining their mechanics, historical applications, and real-world implications, preparing you to analyze the intricate landscape of modern economic warfare.`,
       keyTakeaway: 'Economic warfare utilizes financial, trade, and technological instruments to achieve geopolitical objectives, often serving as a powerful alternative to military conflict in an interconnected world.',
       actionItem: 'Research a historical instance of economic warfare (e.g., the 1973 OPEC oil embargo, the U.S. embargo on Cuba) and identify the economic tools used and their stated objectives.',
-      quiz: {
-        question: 'Which of the following best describes the primary characteristic of modern economic warfare?',
-        options: [
-          'It primarily involves direct military conflict over economic resources.',
-          'It leverages financial, trade, and technological tools to achieve geopolitical objectives without direct military action.',
-          'It focuses solely on humanitarian aid and development to foster international cooperation.',
-          'It is exclusively conducted by international organizations to regulate global trade.',
-        ],
-        correct: 1,
-        explanation: 'Modern economic warfare distinguishes itself by using non-military economic instruments—like sanctions, trade wars, and technology controls—to achieve strategic foreign policy goals, often as an alternative to armed conflict.',
-      },
     },
   },
   {
@@ -1458,17 +1129,6 @@ For instance, the extensive sanctions regime against Iran over its nuclear progr
 **Key Takeaway**: Sanctions are a powerful, yet complex and often controversial, foreign policy tool with varied effectiveness, significant humanitarian risks, and the potential for unintended geopolitical consequences.`,
       keyTakeaway: 'Explore how economic tools have become primary instruments of state power in modern geopolitics, shaping global alliances and conflicts without military engagement.',
       actionItem: 'Choose a current sanctions regime (e.g., against Iran, North Korea, or Russia) and research its stated goals, the specific measures imposed, and any reported economic or humanitarian impacts.',
-      quiz: {
-        question: 'What is a key difference between "comprehensive sanctions" and "targeted sanctions"?',
-        options: [
-          'Comprehensive sanctions focus on military assets, while targeted sanctions focus on civilian goods.',
-          'Comprehensive sanctions apply broad restrictions across an entire economy, while targeted sanctions aim at specific individuals, entities, or sectors.',
-          'Comprehensive sanctions are imposed by the UN, while targeted sanctions are unilateral.',
-          'Comprehensive sanctions are primarily for humanitarian aid, while targeted sanctions are for military intervention.',
-        ],
-        correct: 1,
-        explanation: 'Comprehensive sanctions impose broad economic restrictions on an entire country, often with widespread humanitarian impact. Targeted sanctions, conversely, are designed to affect specific individuals, entities, or industries to minimize harm to the general population while still achieving policy goals.',
-      },
     },
   },
   {
@@ -1511,17 +1171,6 @@ From a geopolitical perspective, trade wars can strain diplomatic relations, und
 **Key Takeaway**: Trade wars, driven by tariffs and other protectionist measures, aim to achieve economic or political objectives but typically result in higher costs for consumers, disrupted supply chains, reduced global trade, and strained international relations.`,
       keyTakeaway: 'Examine economic sanctions as a foreign policy instrument, exploring their types, objectives, effectiveness, and significant humanitarian and geopolitical consequences.',
       actionItem: 'Research a specific tariff imposed during the U.S.-China trade war (e.g., on steel, aluminum, or specific technology products) and analyze its intended effects, actual economic impact on businesses and consumers, and any retaliatory measures.',
-      quiz: {
-        question: 'What is a common economic consequence of a country imposing tariffs on imported goods during a trade war?',
-        options: [
-          'Reduced prices for domestic consumers due to increased competition.',
-          'Increased global trade volumes and stronger international alliances.',
-          'Higher costs for domestic consumers and businesses, potentially disrupting supply chains.',
-          'A significant boost in the exporting country\'s economic growth.',
-        ],
-        correct: 2,
-        explanation: 'Tariffs increase the cost of imported goods, which often translates to higher prices for domestic consumers and increased input costs for businesses relying on those imports. This can disrupt established supply chains and lead to overall economic inefficiency.',
-      },
     },
   },
   {
@@ -1561,17 +1210,6 @@ The weaponization of SWIFT and other financial mechanisms underscores the vulner
 **Key Takeaway**: Currency manipulation provides a powerful, often contentious, way to gain trade advantages, while the weaponization of global financial networks like SWIFT offers a potent tool for isolating and coercing adversaries by restricting their access to international commerce.`,
       keyTakeaway: 'Explore the dynamics of trade wars, tariffs, and other protectionist measures, analyzing their causes, economic impacts, and geopolitical ramifications on global trade and relations.',
       actionItem: 'Research the impact of the 2022 SWIFT exclusion on Russia. Investigate how Russia has attempted to mitigate these effects, such as by developing its own financial messaging system (SPFS) or increasing trade with non-Western partners.',
-      quiz: {
-        question: 'What is the primary purpose of a country engaging in currency devaluation?',
-        options: [
-          'To make its imports cheaper and its exports more expensive.',
-          'To increase the value of its currency relative to others, attracting foreign investment.',
-          'To make its exports cheaper and its imports more expensive, boosting its trade balance.',
-          'To stabilize global currency markets and promote free trade.',
-        ],
-        correct: 2,
-        explanation: 'Currency devaluation makes a country\'s exports more affordable for foreign buyers and its imports more expensive for domestic consumers. This policy aims to stimulate exports, reduce imports, and improve the country\'s trade balance, though it can lead to accusations of unfair trade practices.',
-      },
     },
   },
   {
@@ -1627,17 +1265,6 @@ For example, China has been accused of using economic coercion against several c
 **Key Takeaway**: Analyzing economic coercion requires a systematic approach to identify the coercer's and target's strengths and vulnerabilities, the specific tools employed, the objectives, and the often complex and multi-faceted outcomes and unintended consequences.`,
       keyTakeaway: 'Delve into the mechanisms of currency manipulation and the weaponization of global financial systems, particularly SWIFT, as tools of economic coercion and geopolitical influence.',
       actionItem: 'Choose one of the following real-world scenarios and apply the analytical framework: \n1. China\'s economic pressure on Australia (2020-2023) \n2. Russia\'s use of energy supply as leverage against Europe (pre-2022 and during the Ukraine war) \n3. U.S. sanctions against North Korea. \nIdentify the coercer, target, tools, objectives, and assess the observed outcomes and effectiveness, including any unintended consequences.',
-      quiz: {
-        question: 'When analyzing a case of economic coercion, why is it important to consider the target country\'s economic vulnerabilities?',
-        options: [
-          'To determine the coercer\'s military capabilities.',
-          'To understand how resilient the target is to economic pressure and where leverage can be applied.',
-          'To identify potential humanitarian aid routes for the coercer.',
-          'To calculate the global market share of the target\'s primary exports.',
-        ],
-        correct: 1,
-        explanation: 'Understanding a target country\'s economic vulnerabilities, such as heavy reliance on specific imports/exports or limited financial reserves, helps assess how effectively economic pressure can be applied and how resilient the target might be to coercion. This directly impacts the coercer\'s leverage and the potential for success.',
-      },
     },
   },
   {
@@ -1679,17 +1306,6 @@ The COVID-19 pandemic starkly highlighted the fragility of global supply chains 
 **Key Takeaway**: Technology export controls and supply chain weaponization are increasingly vital tools in economic warfare, enabling nations to control access to critical innovations and exploit strategic dependencies to gain geopolitical advantage and protect national security.`,
       keyTakeaway: 'Apply a structured framework to analyze real-world instances of economic coercion, identifying key actors, tools, objectives, and assessing their effectiveness and consequences.',
       actionItem: 'Choose one critical technology or raw material (e.g., semiconductors, rare earth elements, lithium, advanced AI chips) and research its global supply chain. Identify key producers, major consumers, and potential chokepoints or vulnerabilities that could be weaponized by a state actor.',
-      quiz: {
-        question: 'What is the primary goal of technology export controls on "dual-use" items?',
-        options: [
-          'To promote unrestricted global trade in all technological goods.',
-          'To ensure that all countries have equal access to advanced technologies.',
-          'To prevent adversaries from acquiring technologies that could enhance their military capabilities or critical infrastructure.',
-          'To subsidize domestic technology companies by limiting foreign competition.',
-        ],
-        correct: 2,
-        explanation: 'Dual-use technologies have both civilian and military applications. Export controls on these items are primarily implemented to prevent their proliferation to potential adversaries, thereby safeguarding national security and maintaining a technological advantage.',
-      },
     },
   },
   {
@@ -1731,17 +1347,6 @@ For instance, while the U.S. and EU sanctions on Russia have significantly impac
 **Key Takeaway**: Economic statecraft presents profound ethical dilemmas regarding humanitarian impact and national sovereignty, while its practical effectiveness is highly variable, depending on the target's resilience, the breadth of international cooperation, and the specific objectives and tools employed.`,
       keyTakeaway: 'Explore how critical technologies and global supply chains are weaponized in geopolitical competition, focusing on export controls and strategic dependencies.',
       actionItem: 'Consider a hypothetical scenario where a major power imposes comprehensive economic sanctions on a smaller nation due to alleged human rights abuses. Formulate an argument for or against the ethics and likely effectiveness of these sanctions, citing specific concepts from this lesson.',
-      quiz: {
-        question: 'Which of the following is a common criticism regarding the ethical implications of comprehensive economic sanctions?',
-        options: [
-          'They always lead to immediate military intervention.',
-          'They disproportionately harm civilian populations and can exacerbate humanitarian crises.',
-          'They are too difficult to implement and rarely achieve any economic impact.',
-          'They promote free trade and global economic equality.',
-        ],
-        correct: 1,
-        explanation: 'A major ethical criticism of comprehensive sanctions is their tendency to inflict widespread economic hardship on the general civilian population, leading to humanitarian crises, even if the primary target is a specific regime or leadership.',
-      },
     },
   },
   {
@@ -1783,17 +1388,6 @@ This scenario requires you to synthesize your understanding of sanctions, trade 
 **Key Takeaway**: Navigating complex geopolitical economic crises requires a holistic understanding of various economic tools, their interconnected impacts, and the ability to formulate multi-faceted strategies that consider both immediate mitigation and long-term resilience.`,
       keyTakeaway: 'Reflect on the complex ethical dilemmas and practical effectiveness of using economic tools as weapons, considering humanitarian impacts, international law, and long-term geopolitical consequences.',
       actionItem: 'Based on the "Rare Earth Chokepoint" scenario, outline a strategic response for Nation A. Detail at least three specific actions covering immediate mitigation, long-term resilience, and diplomatic engagement, justifying each action by referencing concepts from this level (e.g., supply chain diversification, currency stabilization, targeted counter-sanctions, alliance building).',
-      quiz: {
-        question: 'In the "Rare Earth Chokepoint" crisis, if Nation A chooses to accelerate domestic rare earth mining and processing, which concept of economic statecraft is it primarily addressing?',
-        options: [
-          'Currency manipulation to devalue Nation B\'s currency.',
-          'Financial warfare by freezing Nation B\'s assets.',
-          'Supply chain resilience and de-weaponization.',
-          'Imposing comprehensive trade sanctions on all of Nation B\'s exports.',
-        ],
-        correct: 2,
-        explanation: 'Accelerating domestic mining and processing directly addresses Nation A\'s vulnerability to supply chain weaponization by Nation B. It aims to build resilience, reduce dependence on a single source, and de-weaponize its critical rare earth supply chain, reflecting a long-term strategic response.',
-      },
     },
   },
 ];
@@ -1829,17 +1423,6 @@ This level will delve into these transformations, examining how traditional geop
 The lessons ahead will equip you with the knowledge to analyze these complex dynamics, from the strategic importance of a narrow strait to the ethical dilemmas of autonomous weapons systems, and the global implications of a nation's nuclear ambitions.`,
       keyTakeaway: 'Modern military strategy has expanded beyond conventional warfare to include diverse technological, economic, and asymmetric threats, requiring adaptive and comprehensive defense approaches.',
       actionItem: 'Research a recent example of "hybrid warfare" (e.g., in Ukraine or the Baltics) and identify the different elements used in the conflict.',
-      quiz: {
-        question: 'Which of the following best describes the fundamental shift in military strategy in the 21st century?',
-        options: [
-          'A move from solely conventional ground battles to integrated multi-domain conflicts including cyber and space.',
-          'An increased focus on building larger armies and navies for traditional power projection.',
-          'A complete abandonment of conventional forces in favor of purely digital and information warfare.',
-          'The return to highly localized conflicts with minimal international involvement.',
-        ],
-        correct: 0,
-        explanation: 'The 21st century has seen a significant shift towards multi-domain conflicts, where conventional forces are integrated with new forms of warfare in cyberspace, outer space, and information environments. This represents an expansion, not an abandonment, of traditional military roles.',
-      },
     },
   },
   {
@@ -1867,17 +1450,6 @@ The **Strait of Malacca**, located between Malaysia, Indonesia, and Singapore, i
 The strategic significance of naval chokepoints extends beyond economic factors to military projection. Control over these passages allows navies to project power into specific regions, restrict adversary movements, or protect their own supply lines. Conversely, losing access or having a chokepoint blocked can severely hamper a nation's military capabilities and economic stability. Therefore, safeguarding these critical arteries of global commerce and power projection remains a paramount concern for major naval powers and international security organizations alike.`,
       keyTakeaway: 'Naval chokepoints are critical, narrow maritime passages whose control or disruption can profoundly impact global trade, energy security, and military power projection.',
       actionItem: 'On a world map, locate the Bab-el-Mandeb Strait and research its geopolitical significance, especially concerning trade between Europe and Asia.',
-      quiz: {
-        question: 'Which naval chokepoint is most critical for the global oil supply, with approximately 20% of the world\'s petroleum passing through it?',
-        options: [
-          'The Strait of Hormuz',
-          'The Suez Canal',
-          'The Strait of Malacca',
-          'The Panama Canal',
-        ],
-        correct: 0,
-        explanation: 'The Strait of Hormuz, located between the Persian Gulf and the Arabian Sea, is strategically vital for global oil supply, with roughly one-fifth of the world\'s petroleum passing through it daily. Disruptions here can significantly impact global energy markets.',
-      },
     },
   },
   {
@@ -1907,17 +1479,6 @@ The economic implications of defense spending are vast. It fuels a massive **def
 Understanding military alliances and defense economics reveals how nations pool resources for security, the economic trade-offs involved, and the complex interplay between national interests and collective defense commitments. These factors profoundly shape geopolitical landscapes and the balance of power.`,
       keyTakeaway: 'Military alliances, based on collective security, deter aggression but necessitate significant defense spending and present ongoing challenges in equitable burden-sharing among member states.',
       actionItem: 'Research the current defense spending (as a percentage of GDP) of three different NATO member countries and compare their contributions.',
-      quiz: {
-        question: 'What is the primary purpose of Article 5 of the NATO treaty?',
-        options: [
-          'To commit member states to mutual defense if one is attacked.',
-          'To establish economic sanctions against aggressor nations.',
-          'To regulate international arms trade among member states.',
-          'To provide humanitarian aid in conflict zones.',
-        ],
-        correct: 0,
-        explanation: 'Article 5 is the cornerstone of NATO, stating that an armed attack against one member shall be considered an attack against all. This principle of collective defense is designed to deter potential aggressors by ensuring a united response.',
-      },
     },
   },
   {
@@ -1947,17 +1508,6 @@ Despite the NPT, challenges to non-proliferation persist. Nations like Iran and 
 The nuclear shadow continues to loom large over global geopolitics. Understanding the dynamics of deterrence, the efforts to prevent proliferation, and the inherent risks of these ultimate weapons is essential for grasping the complexities of contemporary security strategy.`,
       keyTakeaway: 'Nuclear weapons are primarily used for deterrence through the concept of Mutually Assured Destruction (MAD), but their proliferation poses an immense global risk that international treaties like the NPT strive to mitigate.',
       actionItem: 'Research the current status of the Joint Comprehensive Plan of Action (JCPOA) regarding Iran\'s nuclear program and its implications for non-proliferation.',
-      quiz: {
-        question: 'What is the core principle behind the doctrine of Mutually Assured Destruction (MAD)?',
-        options: [
-          'That a full-scale nuclear attack by one side would inevitably lead to the destruction of both attacker and defender.',
-          'That nuclear weapons should only be used as a last resort in defensive warfare.',
-          'That nations should mutually agree to reduce their nuclear arsenals to zero.',
-          'That nuclear powers should assist non-nuclear states in developing peaceful nuclear energy.',
-        ],
-        correct: 0,
-        explanation: 'MAD is based on the premise that the catastrophic consequences of a nuclear exchange for all parties involved make a first strike unthinkable. This mutual vulnerability creates a strong incentive for restraint and prevents large-scale nuclear conflict.',
-      },
     },
   },
   {
@@ -1985,17 +1535,6 @@ The convergence of these technologies presents a complex strategic landscape. A 
 These new forms of warfare require nations to develop robust cyber defenses, integrate drone technology into their armed forces, and grapple with profound ethical questions about the future of conflict. They are central to understanding modern military strategy.`,
       keyTakeaway: 'Cyber warfare and drone technology have introduced new, often asymmetric, forms of conflict with significant strategic implications and complex ethical challenges regarding attribution, civilian casualties, and autonomous decision-making.',
       actionItem: 'Imagine you are a national security advisor. Propose three specific measures your country could take to deter state-sponsored cyber attacks on its critical infrastructure.',
-      quiz: {
-        question: 'What is a significant ethical concern associated with the widespread use of armed drones in warfare?',
-        options: [
-          'The potential for increased civilian casualties due to remote operation and reduced accountability.',
-          'The high cost of manufacturing and maintaining drone fleets compared to traditional aircraft.',
-          'The requirement for drones to operate exclusively within a nation\'s own airspace.',
-          'The inability of drones to gather intelligence effectively in conflict zones.',
-        ],
-        correct: 0,
-        explanation: 'A primary ethical concern with armed drones is the risk of civilian casualties, often linked to the "distance" of remote operators from the battlefield and the potential for reduced accountability. While drones can be precise, controversies surrounding their use often revolve around the targeting process and collateral damage.',
-      },
     },
   },
   {
@@ -2023,17 +1562,6 @@ The core of asymmetric warfare lies in avoiding the opponent's strengths and att
 The interplay between space militarization and asymmetric warfare is growing. Space assets can provide intelligence to asymmetric actors or be targeted by them. Understanding these dual challenges—the race for dominance in space and the persistent threat from unconventional adversaries—is crucial for comprehending the future of global security and military strategy.`,
       keyTakeaway: 'Outer space is a critical domain for military advantage, leading to militarization and the development of anti-satellite capabilities, while asymmetric warfare continues to challenge conventional military power through unconventional tactics.',
       actionItem: 'Identify a current conflict or geopolitical tension and describe how asymmetric tactics might be employed by one of the parties involved.',
-      quiz: {
-        question: 'Which of the following best defines asymmetric warfare?',
-        options: [
-          'Conflict between belligerents with significantly different military power, strategies, or tactics, often involving unconventional methods.',
-          'Warfare conducted exclusively by autonomous drones and AI systems without human intervention.',
-          'Conflicts where both sides possess nuclear weapons and adhere strictly to Mutually Assured Destruction (MAD).',
-          'Battles fought primarily over the control of vital naval chokepoints.',
-        ],
-        correct: 0,
-        explanation: 'Asymmetric warfare is characterized by a significant imbalance in military capabilities or approaches between opposing sides. The weaker party often employs unconventional tactics to exploit the stronger opponent\'s vulnerabilities, such as guerrilla warfare or cyber attacks.',
-      },
     },
   },
   {
@@ -2059,17 +1587,6 @@ The strategic environment is no longer a simple two-player game. It's a multi-pl
 This calls for a constant re-evaluation of **defense spending trends**, ensuring resources are allocated not just to maintain legacy systems but also to invest in cutting-edge research and development for emerging threats. It demands robust **military alliances** that can adapt to new challenges and maintain a credible collective defense. Ultimately, understanding modern military strategy means recognizing the intricate dance between these diverse factors and the imperative for nations to be resilient, adaptable, and forward-thinking in their defense postures. The goal is not just to win wars, but to prevent them through a nuanced and integrated approach to security.`,
       keyTakeaway: 'Modern military strategy requires an integrated approach to security, recognizing the deep interconnectedness of traditional and emerging threats across all domains of conflict.',
       actionItem: 'Write a short paragraph explaining how a cyber attack could impact the strategic importance of a naval chokepoint.',
-      quiz: {
-        question: 'What is a key characteristic of modern defense challenges, as discussed in this reflection?',
-        options: [
-          'The deep interconnectedness of traditional and emerging threats across multiple domains of conflict.',
-          'A renewed focus solely on conventional ground warfare and large-scale troop movements.',
-          'The complete irrelevance of naval chokepoints due to advancements in air and space power.',
-          'The isolation of cyber warfare and space militarization from traditional military planning.',
-        ],
-        correct: 0,
-        explanation: 'Modern defense challenges are defined by the intricate relationships between various threats, from conventional to cyber and space-based, requiring an integrated and holistic strategic response. Threats rarely occur in isolation and often leverage multiple domains simultaneously.',
-      },
     },
   },
   {
@@ -2103,17 +1620,6 @@ This scenario requires you to synthesize concepts from across the level, underst
 Reflect on how each concept we've discussed — from the vulnerability of chokepoints to the complexities of cyber attribution and the role of alliances — comes into play. Your ability to integrate these elements will determine the effectiveness of your proposed strategy.`,
       keyTakeaway: 'Geopolitical crises are complex, requiring an integrated understanding of naval chokepoints, cyber warfare, asymmetric threats, military alliances, defense spending, and the specter of nuclear proliferation to formulate effective responses.',
       actionItem: 'Outline a potential diplomatic solution to the "Strait of Cygnus Crisis" that aims to de-escalate tensions and secure the strait without resorting to military force.',
-      quiz: {
-        question: 'In the "Strait of Cygnus Crisis" scenario, which concept highlights the difficulty in proving Borealis\'s involvement in the cyber attack?',
-        options: [
-          'The Attribution Problem',
-          'Mutually Assured Destruction (MAD)',
-          'Collective Security',
-          'Naval Chokepoint Vulnerability',
-        ],
-        correct: 0,
-        explanation: 'The "Attribution Problem" refers to the inherent difficulty in definitively identifying the perpetrator of a cyber attack, especially when state-sponsored actors employ sophisticated obfuscation techniques. This ambiguity is a key strategic advantage in cyber warfare, as it makes retaliation and deterrence more challenging for the victim.',
-      },
     },
   },
 ];
@@ -2149,17 +1655,6 @@ The stakes in these shadow wars are incredibly high. The success or failure of i
 As we delve deeper into this level, we'll explore the agencies, methods, and profound implications of these modern shadow wars, revealing how they quietly shape the world we live in.`,
       keyTakeaway: 'Intelligence and information warfare are integral, often unseen, components of modern geopolitical power struggles, using knowledge and narrative to achieve strategic objectives.',
       actionItem: 'Research a historical example of how intelligence or a disinformation campaign impacted a major geopolitical event (e.g., the Cuban Missile Crisis, Operation Mincemeat).',
-      quiz: {
-        question: 'Which statement best describes the primary difference between "intelligence" and "information warfare" in geopolitics?',
-        options: [
-          'Intelligence focuses on gathering and analyzing information, while information warfare focuses on manipulating information to achieve objectives.',
-          'Intelligence is only conducted by government agencies, while information warfare is only conducted by non-state actors.',
-          'Intelligence primarily uses military force, while information warfare uses economic sanctions.',
-          'Intelligence deals with historical data, while information warfare deals with future predictions.',
-        ],
-        correct: 0,
-        explanation: 'Intelligence is about acquiring accurate, relevant information to inform decision-making. Information warfare is about actively shaping the information environment, often through manipulation, to influence outcomes and achieve strategic goals.',
-      },
     },
   },
   {
@@ -2189,17 +1684,6 @@ Espionage targets are vast, ranging from military capabilities and technological
 Understanding these methods helps us appreciate the hidden forces at play in international relations and the constant, often invisible, struggle for strategic advantage.`,
       keyTakeaway: 'Intelligence agencies employ various methods, including HUMINT, SIGINT, IMINT, MASINT, and OSINT, to conduct espionage and gather critical information for national security and foreign policy.',
       actionItem: 'Identify a major intelligence agency from a country not explicitly mentioned (e.g., France\'s DGSE, Germany\'s BND) and research its primary mandate and a notable historical operation.',
-      quiz: {
-        question: 'Which intelligence discipline involves gathering information primarily through clandestine agents and informants?',
-        options: [
-          'Human Intelligence (HUMINT)',
-          'Signals Intelligence (SIGINT)',
-          'Imagery Intelligence (IMINT)',
-          'Open-Source Intelligence (OSINT)',
-        ],
-        correct: 0,
-        explanation: 'HUMINT focuses on information derived from human sources, often involving direct contact with agents or informants in the field, making it the most classic form of espionage.',
-      },
     },
   },
   {
@@ -2227,17 +1711,6 @@ These tools are often employed as part of **psychological operations (PSYOPs)**,
 Recognizing these tactics is the first step in building resilience against information warfare and fostering a more informed global citizenry.`,
       keyTakeaway: 'Propaganda seeks to persuade with biased information, disinformation deliberately deceives with falsehoods, and misinformation spreads false information unintentionally, all impacting public opinion and geopolitical outcomes.',
       actionItem: 'Analyze a recent news story or social media trend. Try to identify if any elements of propaganda, disinformation, or misinformation are present, and explain your reasoning.',
-      quiz: {
-        question: 'What is the key distinguishing factor between "disinformation" and "misinformation"?',
-        options: [
-          'Disinformation is spread intentionally to deceive, while misinformation is spread unintentionally.',
-          'Disinformation is always politically motivated, while misinformation is always about health topics.',
-          'Misinformation is only found on social media, while disinformation is only found in traditional news.',
-          'Disinformation is always completely false, while misinformation contains partial truths.',
-        ],
-        correct: 0,
-        explanation: 'The crucial difference lies in intent. Disinformation is created and spread with the deliberate purpose to deceive or mislead, whereas misinformation is false information spread without malicious intent, often due to error or misunderstanding.',
-      },
     },
   },
   {
@@ -2267,17 +1740,6 @@ The broader concept of **Information Operations (IO)** encompasses a wide range 
 Understanding these tactics is crucial for safeguarding democratic integrity and developing robust defenses against foreign interference.`,
       keyTakeaway: 'Election interference uses information operations like hacking, disinformation, and social media manipulation to influence democratic processes and achieve strategic geopolitical objectives.',
       actionItem: 'Research a specific instance of alleged or proven foreign election interference (e.g., in the UK, France, Germany, or another nation) and identify the specific tactics reportedly used.',
-      quiz: {
-        question: 'Which of the following is NOT a common tactic used in election interference via information operations?',
-        options: [
-          'Direct military invasion to seize ballot boxes.',
-          'Hacking political organizations to leak sensitive documents.',
-          'Spreading disinformation through fake social media accounts.',
-          'Amplifying divisive social issues to polarize the electorate.',
-        ],
-        correct: 0,
-        explanation: 'Election interference, as a form of information operation, relies on non-kinetic methods like cyberattacks, disinformation, and social media manipulation. Direct military invasion is a conventional military action, not an information operation.',
-      },
     },
   },
   {
@@ -2327,17 +1789,6 @@ Think critically about each point. This exercise trains your mind to spot the si
 **Key Takeaway**: Critically analyzing information sources, content, and dissemination patterns is essential for identifying and resisting information warfare tactics and developing media literacy.`,
       keyTakeaway: 'By systematically analyzing source credibility, content characteristics, and dissemination patterns, one can effectively identify and resist information warfare tactics.',
       actionItem: 'Choose an online article, social media post, or video related to a current geopolitical event. Apply the learned analytical framework to assess its potential as an information operation. Document your findings and reasoning.',
-      quiz: {
-        question: 'You encounter a news article from an unknown website claiming a major political scandal. It uses highly emotional language, cites anonymous sources, and is being aggressively shared by many newly created social media accounts. Which aspect of this scenario is the LEAST immediate red flag for potential information warfare?',
-        options: [
-          'The article\'s use of highly emotional language.',
-          'The article\'s discussion of a political scandal.',
-          'The reliance on anonymous sources without corroboration.',
-          'The aggressive sharing by newly created social media accounts.',
-        ],
-        correct: 1,
-        explanation: 'Political scandals are legitimate news topics. However, the use of highly emotional language, reliance on uncorroborated anonymous sources, and aggressive sharing by suspicious accounts are all strong indicators of potential information warfare tactics designed to manipulate opinion rather than report facts.',
-      },
     },
   },
   {
@@ -2378,17 +1829,6 @@ OSINT is powerful because it's legal, cost-effective, and often provides real-ti
 These two domains, though distinct in their methods, highlight the evolving nature of intelligence in an interconnected world.`,
       keyTakeaway: 'Cyber espionage involves clandestine digital infiltration to steal information, while OSINT leverages publicly available data, both evolving as crucial intelligence disciplines in the digital age.',
       actionItem: 'Explore the website of an OSINT investigative group (e.g., Bellingcat, Centre for Information Resilience) and summarize the methodology and findings of one of their investigations.',
-      quiz: {
-        question: 'Which of the following scenarios is an example of Open-Source Intelligence (OSINT)?',
-        options: [
-          'Analyzing publicly available satellite imagery to track troop movements.',
-          'Intercepting encrypted communications between foreign government officials.',
-          'Recruiting a foreign diplomat to secretly provide classified documents.',
-          'Deploying malware to steal data from a competitor\'s internal network.',
-        ],
-        correct: 0,
-        explanation: 'OSINT specifically refers to gathering and analyzing information from publicly available sources. Analyzing commercial satellite imagery falls under this category, as it is accessible to the public, unlike intercepted communications, human espionage, or cyberattacks.',
-      },
     },
   },
   {
@@ -2418,17 +1858,6 @@ Finally, the challenge of **accountability** in clandestine operations is ever-p
 These are not easy questions, and there are no simple answers. They require continuous reflection, public debate, and a commitment to upholding democratic values even in the face of grave threats.`,
       keyTakeaway: 'Intelligence and information warfare raise significant ethical dilemmas concerning privacy, deception, unintended consequences, and accountability, demanding careful consideration of means and ends.',
       actionItem: 'Consider a hypothetical scenario where a national intelligence agency discovers a credible threat but can only neutralize it by using a highly deceptive tactic that might violate civil liberties. Articulate the ethical considerations involved and how you would weigh the competing values.',
-      quiz: {
-        question: 'The "dirty hands" problem in intelligence ethics primarily refers to:',
-        options: [
-          'The necessity for leaders to sometimes commit morally questionable acts for a greater national good.',
-          'The difficulty of obtaining clean intelligence data without contamination.',
-          'The physical dangers faced by intelligence operatives in the field.',
-          'The legal restrictions preventing intelligence agencies from acting decisively.',
-        ],
-        correct: 0,
-        explanation: 'The "dirty hands" problem describes the ethical paradox where a leader or agent must engage in morally reprehensible actions (like deception, manipulation, or violence) to achieve a morally desirable outcome (like national security or preventing a greater harm).',
-      },
     },
   },
   {
@@ -2467,17 +1896,6 @@ This challenge requires you to not only recall definitions but also to understan
 **Key Takeaway**: Understanding modern geopolitics requires an integrated perspective on intelligence, information warfare, and their strategic interplay to effectively analyze and respond to complex information campaigns.`,
       keyTakeaway: 'Successfully analyzing complex geopolitical information campaigns requires integrating knowledge of intelligence methods, disinformation tactics, cyber operations, and ethical considerations to identify actors, objectives, and effective countermeasures.',
       actionItem: 'Propose a comprehensive strategy for Veridia to defend against the "Crisis of Confidence" information warfare campaign, considering technical defenses, public education, diplomatic responses, and international cooperation.',
-      quiz: {
-        question: 'In the "Crisis of Confidence" scenario, the use of "ShadowNet" to compromise email servers and leak documents primarily exemplifies which intelligence/information warfare method?',
-        options: [
-          'Cyber Espionage and Disinformation.',
-          'Human Intelligence (HUMINT) and Propaganda.',
-          'Open-Source Intelligence (OSINT) and Misinformation.',
-          'Signals Intelligence (SIGINT) and Psychological Operations (PSYOPs).',
-        ],
-        correct: 0,
-        explanation: 'Compromising email servers to steal information is a classic act of cyber espionage. Leaking those documents, especially out of context, to mislead the public is a form of disinformation, aimed at manipulating public perception and trust.',
-      },
     },
   },
 ];
@@ -2513,17 +1931,6 @@ The body of **international law** underpins these institutions. It's a system of
 The effectiveness of these global structures is a continuous debate. They often face challenges related to state sovereignty, power imbalances, and the willingness of member states to comply with agreed-upon norms and decisions. Yet, their continued existence and evolution underscore the enduring human need for collective action in the face of shared global challenges.`,
       keyTakeaway: 'International institutions and law provide essential frameworks for global cooperation, conflict resolution, and the establishment of norms, though their effectiveness is often challenged by state sovereignty and power dynamics.',
       actionItem: 'Identify one major international institution (e.g., UN, WTO, NATO) and briefly research its primary mission and one recent major initiative it has undertaken.',
-      quiz: {
-        question: 'Which of the following best describes the primary purpose of international institutions and international law?',
-        options: [
-          'To provide frameworks for states to cooperate, resolve disputes, and manage shared global challenges.',
-          'To establish a single global government with universal enforcement powers over all nations.',
-          'To primarily serve the economic interests of the most powerful nations.',
-          'To replace national sovereignty with a system of international rule.',
-        ],
-        correct: 0,
-        explanation: 'International institutions and law are designed to facilitate cooperation and manage global issues through agreed-upon rules and forums, without necessarily replacing national sovereignty or establishing a global government. They aim to bring order and predictability to international relations.',
-      },
     },
   },
   {
@@ -2555,17 +1962,6 @@ However, the UN faces profound constraints. The **veto power** of the five perma
 Despite these limitations, the UN remains an indispensable forum for multilateral diplomacy, providing legitimacy to international actions and a platform for addressing shared global challenges that no single nation can tackle alone. Its continued relevance underscores humanity's persistent aspiration for a more peaceful and cooperative world order.`,
       keyTakeaway: 'The United Nations serves as a vital global forum for cooperation and peace but is significantly constrained by the Security Council\'s veto power, the principle of state sovereignty, and the diverse interests of its member states.',
       actionItem: 'Research a specific UN peacekeeping mission (past or present). What were its objectives, and what challenges did it face in achieving them?',
-      quiz: {
-        question: 'What is the primary reason the UN Security Council often faces challenges in taking decisive action on international conflicts?',
-        options: [
-          'The General Assembly has the final say on all Security Council decisions.',
-          'All 193 member states must unanimously agree on any resolution.',
-          'The five permanent members possess veto power, allowing any one of them to block a resolution.',
-          'The UN Charter explicitly forbids intervention in internal conflicts.',
-        ],
-        correct: 2,
-        explanation: 'The five permanent members of the UN Security Council (China, France, Russia, the United Kingdom, and the United States) each hold veto power. If any one of them votes against a substantive resolution, it cannot pass, often leading to deadlock on critical issues like the Syrian civil war.',
-      },
     },
   },
   {
@@ -2602,17 +1998,6 @@ However, the ICC faces considerable limitations. Major powers like the United St
 Both institutions represent crucial steps towards a more ordered and just international system, but their effectiveness is continually tested by geopolitical realities, national interests, and the enduring challenge of reconciling state sovereignty with global governance.`,
       keyTakeaway: 'The WTO regulates global trade through rules and dispute settlement, while the ICC prosecutes individuals for heinous international crimes, with both facing significant challenges in enforcement and universal jurisdiction due to state sovereignty and political will.',
       actionItem: 'Research a recent trade dispute brought before the WTO or an ongoing investigation by the ICC. Who are the parties involved, and what are the core issues?',
-      quiz: {
-        question: 'What is a key difference between the World Trade Organization (WTO) and the International Criminal Court (ICC)?',
-        options: [
-          'The WTO focuses on human rights, while the ICC focuses on economic disputes.',
-          'The WTO settles disputes between states regarding trade, while the ICC prosecutes individuals for international crimes.',
-          'The WTO has universal membership, but the ICC does not.',
-          'The WTO has binding enforcement mechanisms, while the ICC relies solely on voluntary compliance.',
-        ],
-        correct: 1,
-        explanation: 'The WTO provides a forum and rules for resolving trade disputes between member states, whereas the ICC is a judicial body that prosecutes individuals (not states) for crimes like genocide, war crimes, and crimes against humanity. Both aim for a rule-based order but in different domains.',
-      },
     },
   },
   {
@@ -2646,17 +2031,6 @@ Limitations of BRICS include the vast economic and political diversity among its
 Both NATO and BRICS exemplify different strategies for states to pursue their interests and shape the international order. NATO through collective defense and security, and BRICS through economic cooperation and advocacy for a rebalanced global power structure. Their evolving roles will continue to be central to geopolitical stability and change.`,
       keyTakeaway: 'NATO is a robust military alliance that has adapted to post-Cold War threats, while BRICS is an economic and political bloc of emerging economies aiming to reshape global governance, both reflecting different approaches to multilateralism and power balancing.',
       actionItem: 'Compare the founding principles of NATO with the stated objectives of the BRICS group. How do their core aims and methods of influence differ?',
-      quiz: {
-        question: 'What is a fundamental difference in the nature and purpose of NATO compared to BRICS?',
-        options: [
-          'NATO is a global economic trade bloc, while BRICS is a regional military alliance.',
-          'NATO is a military alliance focused on collective defense, while BRICS is an economic and political cooperation forum for emerging economies.',
-          'NATO primarily promotes human rights, while BRICS focuses on environmental protection.',
-          'NATO members are all democracies, while BRICS members are all authoritarian states.',
-        ],
-        correct: 1,
-        explanation: 'NATO is a military alliance based on collective security (Article 5), primarily focused on defense. BRICS, conversely, is an association of major emerging economies that aims to foster economic, political, and cultural cooperation and advocate for reforms in global governance, without being a military alliance.',
-      },
     },
   },
   {
@@ -2694,17 +2068,6 @@ The Libyan intervention remains a highly debated case, illustrating the profound
 **Key Concept**: The Responsibility to Protect (R2P) doctrine attempts to reconcile state sovereignty with the imperative to prevent mass atrocities, but its application remains controversial, often complicated by geopolitical interests, implementation challenges, and the potential for unintended consequences.`,
       keyTakeaway: 'The tension between a state\'s sovereignty and the international community\'s responsibility to protect populations from mass atrocities is a fundamental dilemma, with doctrines like R2P attempting to provide a framework, but real-world applications remain highly contested and complex.',
       actionItem: 'Imagine you are a diplomat advising your country\'s leader on a similar crisis. Would you recommend intervention under R2P principles, and if so, what specific conditions or limitations would you propose to prevent mission creep and ensure a stable outcome?',
-      quiz: {
-        question: 'Which international legal principle is often cited as a counter-argument to humanitarian intervention in a sovereign state?',
-        options: [
-          'The Responsibility to Protect (R2P)',
-          'The principle of collective security from the UN Charter.',
-          'Article 2(7) of the UN Charter, emphasizing non-intervention in domestic affairs.',
-          'The Most-Favored-Nation (MFN) principle from the WTO.',
-        ],
-        correct: 2,
-        explanation: 'Article 2(7) of the UN Charter explicitly states that the UN should not intervene in matters essentially within the domestic jurisdiction of any state, making state sovereignty a primary defense against external interference, even in humanitarian crises. R2P attempts to bridge this gap but still requires UN Security Council authorization for military intervention.',
-      },
     },
   },
   {
@@ -2744,17 +2107,6 @@ International law also includes a spectrum from "hard law" (binding treaties and
 Despite these limitations, international law is not irrelevant. It provides a common language for diplomacy, legitimizes actions, shapes expectations, and influences domestic legal systems. Scholars like **Louis Henkin** famously observed that "almost all nations observe almost all principles of international law and almost all of their obligations almost all of the time." Its influence is pervasive, even if its enforcement is imperfect. The challenge lies in strengthening its institutions and fostering a greater commitment to compliance, especially among the most powerful actors.`,
       keyTakeaway: 'International law\'s effectiveness is fundamentally limited by its reliance on state consent, the absence of a universal enforcement body with coercive power, and the geopolitical reality that powerful states can sometimes disregard norms without immediate repercussion.',
       actionItem: 'Identify a specific instance where a major power has been accused of violating international law (e.g., a specific treaty or customary norm). Research the arguments for and against the accusation and the actual consequences, if any.',
-      quiz: {
-        question: 'Which of the following is the most significant limitation on the enforcement of international law?',
-        options: [
-          'The universal jurisdiction of the International Criminal Court (ICC).',
-          'The principle of "soft law" being more binding than "hard law".',
-          'The absence of a centralized, universally recognized global police force and judiciary with coercive enforcement powers.',
-          'The overwhelming power of the UN General Assembly to impose sanctions on any state.',
-        ],
-        correct: 2,
-        explanation: 'Unlike national legal systems, international law lacks a centralized enforcement mechanism, such as a global police force or a judiciary with compulsory jurisdiction over all states. Enforcement often relies on state consent, reciprocity, and reputation, making it challenging to compel compliance, especially from powerful states.',
-      },
     },
   },
   {
@@ -2800,17 +2152,6 @@ However, even states that lean towards unilateralism often find themselves needi
 This ongoing geopolitical tug-of-war has significant implications for how effectively the world addresses issues like climate change, nuclear proliferation, economic crises, and humanitarian disasters. The choice between these paths determines the nature of global governance and the future of international cooperation.`,
       keyTakeaway: 'Multilateralism emphasizes collective action through international institutions to solve shared problems, while unilateralism prioritizes a state\'s national interests and independent action, with the balance between these approaches constantly shifting and impacting global stability.',
       actionItem: 'Consider a current global issue (e.g., climate change, a regional conflict, economic recession). Describe how a purely unilateral approach by a major power might attempt to address it, and then contrast that with a multilateral approach, highlighting the potential advantages and disadvantages of each.',
-      quiz: {
-        question: 'Which of the following scenarios best exemplifies a unilateralist approach to foreign policy?',
-        options: [
-          'A group of nations collectively imposing sanctions on a country that violated international law.',
-          'A country withdrawing from an international climate agreement to prioritize its domestic economic growth.',
-          'Multiple countries contributing troops to a UN-mandated peacekeeping mission.',
-          'Nations negotiating a new global trade agreement through the World Trade Organization.',
-        ],
-        correct: 1,
-        explanation: 'Unilateralism involves a state acting alone or primarily in its own interest, often disregarding international agreements or institutions. Withdrawing from an international climate agreement to prioritize domestic economic growth is a classic example of a unilateral action, as it prioritizes national interest over collective international commitments.',
-      },
     },
   },
   {
@@ -2857,17 +2198,6 @@ Your recommendation should aim to be pragmatic, considering the constraints, whi
 This challenge forces you to apply all the concepts from this level, demonstrating your ability to think critically about real-world geopolitical dilemmas. There is no single 'right' answer, but a well-reasoned and comprehensive approach is key.`,
       keyTakeaway: 'Addressing complex geopolitical crises effectively requires synthesizing knowledge of international law, institutional capabilities and limitations, the balance between sovereignty and intervention, and the strategic interests of states to formulate pragmatic and justifiable policy responses.',
       actionItem: 'Formulate a short policy brief (150-200 words) for the GSC, outlining your recommended actions for the Veridian crisis. Justify your recommendations by referencing specific international legal principles, institutional capacities, and geopolitical realities.',
-      quiz: {
-        question: 'In the Veridian Crisis scenario, what is the most significant obstacle to the Global Stability Council (GSC) authorizing a robust military intervention to protect civilians?',
-        options: [
-          'The lack of verifiable reports of atrocities against civilians.',
-          'The Veridian government\'s request for international military assistance.',
-          'The absence of any international legal framework for humanitarian intervention.',
-          'The veto power of Nation B, which opposes intervention and supports the Veridian government.',
-        ],
-        correct: 3,
-        explanation: 'As highlighted in the scenario, Nation B, a permanent member of the GSC, has threatened to veto any resolution authorizing military force or strong sanctions. This mirrors the UN Security Council\'s structure, where the veto power of any of the five permanent members can effectively block collective action, even in severe humanitarian crises.',
-      },
     },
   },
 ];
@@ -2903,17 +2233,6 @@ This level will explore critical topics such as the global population decline cr
 By the end of this level, you'll have a deeper appreciation for how these powerful, long-term trends are fundamentally altering the geopolitical map, creating both immense challenges and new opportunities for nations and the global community.`,
       keyTakeaway: 'Demographic shifts and climate change are fundamental and interconnected geopolitical forces driving 21st-century global power dynamics, stability, and conflict.',
       actionItem: 'Research a country currently experiencing significant demographic shifts (e.g., rapid aging or a large youth bulge) or severe climate impacts, and identify one major geopolitical challenge it faces as a result.',
-      quiz: {
-        question: 'Which of the following best describes the core focus of "climate geopolitics"?',
-        options: [
-          'Analyzing how climate change impacts international security, resource access, and state stability.',
-          'Studying the scientific causes and effects of global warming on ecosystems.',
-          'Developing new technologies for renewable energy and sustainable development.',
-          'Examining the economic costs of climate change on national budgets.',
-        ],
-        correct: 0,
-        explanation: 'Climate geopolitics specifically focuses on the security, resource, and stability implications of climate change for nations and their interactions, moving beyond purely environmental or economic analyses.',
-      },
     },
   },
   {
@@ -2943,17 +2262,6 @@ Understanding this crisis is essential because it's not a temporary blip but a l
 This silent crisis is fundamentally reshaping the global distribution of power and resources, challenging traditional notions of national strength and requiring innovative policy responses.`,
       keyTakeaway: 'Declining birth rates lead to aging societies, causing economic stagnation, reduced military capacity, and shifts in global geopolitical influence.',
       actionItem: 'Identify a country with a fertility rate significantly below replacement level. Research one specific policy initiative it has implemented to address population decline or its economic consequences.',
-      quiz: {
-        question: 'Which of the following is NOT a typical geopolitical consequence of a nation experiencing significant population decline and an aging society?',
-        options: [
-          'Increased military recruitment pool and capacity.',
-          'Reduced economic productivity and innovation.',
-          'Increased burden on social welfare systems like pensions and healthcare.',
-          'Diminished geopolitical influence relative to younger, growing nations.',
-        ],
-        correct: 0,
-        explanation: 'Population decline and aging typically lead to a *smaller* pool of potential military recruits, thereby *decreasing* military capacity, not increasing it. The other options are well-documented consequences.',
-      },
     },
   },
   {
@@ -2981,17 +2289,6 @@ Beyond internal instability, youth bulges are a major driver of **migration pres
 Recognizing the potential for instability, many governments and international organizations are now focusing on youth employment programs, education reforms, and political inclusion initiatives to transform potential demographic liabilities into assets. The challenge lies in creating sufficient opportunities and inclusive governance structures to channel youthful energy productively rather than destructively.`,
       keyTakeaway: 'Youth bulges, when combined with high unemployment and lack of opportunities, are significant drivers of political instability, conflict, and international migration.',
       actionItem: 'Research a country that has recently experienced significant political unrest. Analyze whether a youth bulge, coupled with economic or political grievances, played a role in the events.',
-      quiz: {
-        question: 'What is a primary geopolitical consequence of a significant youth bulge when coupled with high unemployment and limited opportunities?',
-        options: [
-          'Increased political stability and social cohesion.',
-          'Reduced rates of international migration.',
-          'Increased potential for political instability, social unrest, and conflict.',
-          'Rapid economic growth due to an abundant labor supply.',
-        ],
-        correct: 2,
-        explanation: 'While a youth bulge *can* lead to economic growth if opportunities exist (demographic dividend), when coupled with unemployment and lack of opportunities, it often fuels frustration, leading to political instability, unrest, and conflict, and increasing migration pressures.',
-      },
     },
   },
   {
@@ -3021,17 +2318,6 @@ Beyond direct conflict, climate change can also undermine state capacity. Extrem
 Understanding climate change through a security lens emphasizes the urgent need for not only mitigation and adaptation strategies but also robust diplomatic and conflict-prevention efforts that account for these environmental stressors. The future of global stability depends on our ability to manage these interconnected challenges.`,
       keyTakeaway: 'Climate change is a "threat multiplier" that exacerbates existing vulnerabilities, leading to resource scarcity, displacement, and increased potential for conflict and instability globally.',
       actionItem: 'Research a specific region (e.g., the Sahel, Horn of Africa, Mekong Delta) where climate change impacts (like drought or flooding) are currently contributing to social unrest or conflict, and identify the key actors involved.',
-      quiz: {
-        question: 'How does climate change primarily function as a "threat multiplier" in geopolitical contexts?',
-        options: [
-          'By directly causing new wars between nations over specific climate policies.',
-          'By intensifying existing political, social, and economic vulnerabilities, making conflicts more likely.',
-          'By accelerating the development of new military technologies for climate adaptation.',
-          'By reducing global demand for fossil fuels, thereby stabilizing energy markets.',
-        ],
-        correct: 1,
-        explanation: 'Climate change acts as a threat multiplier by exacerbating pre-existing conditions like poverty, resource scarcity, and political instability, thereby increasing the likelihood and severity of conflicts rather than solely causing new wars.',
-      },
     },
   },
   {
@@ -3065,17 +2351,6 @@ As climate change intensifies, the geopolitics of borders will become increasing
 This issue demands innovative policy responses that balance national security concerns with humanitarian imperatives, recognizing that climate migration is a global problem requiring global solutions.`,
       keyTakeaway: 'Climate migration poses significant geopolitical challenges to border security, infrastructure, and social cohesion in receiving countries, exacerbated by the lack of international legal frameworks for "climate refugees."',
       actionItem: 'Imagine you are part of a UN task force addressing climate migration. Develop a brief proposal (3-5 bullet points) outlining key principles or actions for an international framework to manage large-scale climate-induced displacement, considering both humanitarian needs and geopolitical realities.',
-      quiz: {
-        question: 'What is a significant geopolitical challenge posed by the current lack of international legal status for "climate refugees"?',
-        options: [
-          'It simplifies the process for nations to accept large numbers of climate migrants.',
-          'It ensures that all climate migrants receive immediate asylum under existing laws.',
-          'It creates a legal limbo for displaced individuals, complicating protection and management efforts.',
-          'It encourages climate migrants to return to their home countries quickly.',
-        ],
-        correct: 2,
-        explanation: 'The absence of a specific legal status for "climate refugees" means these individuals often fall outside existing protection frameworks, leading to legal uncertainty, humanitarian challenges, and difficulties in international management of their displacement.',
-      },
     },
   },
   {
@@ -3108,17 +2383,6 @@ The geopolitical challenge extends to larger coastal nations as well. Major citi
 Addressing sea level rise requires not only aggressive climate mitigation but also proactive international diplomacy to clarify legal frameworks, establish mechanisms for managing displaced populations, and prevent future conflicts over shrinking maritime territories.`,
       keyTakeaway: 'Sea level rise threatens the territorial integrity and sovereignty of low-lying nations, causing displacement and generating complex maritime boundary disputes over Exclusive Economic Zones (EEZs) and resource access.',
       actionItem: 'Research a specific low-lying island nation (e.g., Tuvalu, Maldives). Identify one concrete measure or policy its government is pursuing to address the existential threat of sea level rise.',
-      quiz: {
-        question: 'How does sea level rise primarily impact a nation\'s Exclusive Economic Zone (EEZ) under UNCLOS?',
-        options: [
-          'It automatically expands the EEZ as more ocean surface becomes available.',
-          'It has no impact on the EEZ, as these boundaries are permanently fixed.',
-          'It can reduce or eliminate the EEZ if the baselines from which it\'s measured (coastlines/islands) recede or disappear.',
-          'It only affects fishing rights within the EEZ, not its overall size.',
-        ],
-        correct: 2,
-        explanation: 'A nation\'s EEZ is typically measured from its coastline or island baselines. If these recede or disappear due to sea level rise, the legal basis for the EEZ can be compromised, potentially shrinking or eliminating it and causing disputes over maritime resources.',
-      },
     },
   },
   {
@@ -3148,17 +2412,6 @@ The geopolitical implications of these contrasting demographic trends are signif
 The critical takeaway is that demographics are not fate, but they present a powerful set of constraints and opportunities. Policy choices – in education, healthcare, economic development, and immigration – determine whether a nation can successfully harness a demographic dividend or effectively manage the challenges of an aging population, ultimately shaping its geopolitical future.`,
       keyTakeaway: 'A demographic dividend offers a window for economic growth and geopolitical influence through strategic investments, while aging societies face economic stagnation and reduced capacity, highlighting the importance of wise policy choices.',
       actionItem: 'Reflect on the demographic situation of a country you are familiar with. Do you think it is currently experiencing a demographic dividend, or is it transitioning towards an aging society? What specific policy recommendations would you make to leverage its demographic trend or mitigate its challenges?',
-      quiz: {
-        question: 'What is a primary prerequisite for a country to successfully harness a "demographic dividend"?',
-        options: [
-          'A rapid increase in the elderly population requiring extensive social welfare programs.',
-          'Strict policies to limit international trade and foreign investment.',
-          'Strategic investments in education, healthcare, good governance, and job creation.',
-          'A complete cessation of all international migration.',
-        ],
-        correct: 2,
-        explanation: 'A demographic dividend is not automatic; it must be actively harnessed through strategic investments in human capital (education, healthcare) and economic policies (job creation, good governance) that enable the large working-age population to be productive.',
-      },
     },
   },
   {
@@ -3197,17 +2450,6 @@ The interconnectedness means that a failure in one area can quickly cascade into
 The challenge is immense, but so is the opportunity for proactive leadership and innovative solutions. The nations that successfully integrate these complex variables into their long-term planning will be the ones best positioned to thrive in the geopolitically turbulent 21st century.`,
       keyTakeaway: 'Demographic and climate challenges are deeply interconnected, requiring integrated geopolitical strategies that combine demographic planning, climate adaptation, diplomacy, and economic diversification to ensure future stability.',
       actionItem: 'Consider a real-world country currently grappling with a combination of aging population, significant climate impacts (e.g., sea level rise, drought), and/or migration pressures. Based on what you\'ve learned, outline its top three geopolitical priorities and suggest one specific policy action for each priority.',
-      quiz: {
-        question: 'Why is an "integrated geopolitical strategy" crucial for nations facing both demographic and climate challenges?',
-        options: [
-          'Because demographic and climate issues are completely separate and require independent solutions.',
-          'Because focusing solely on military solutions is sufficient for these complex, non-traditional threats.',
-          'Because these challenges are interconnected and a failure in one area can exacerbate problems in others, requiring holistic solutions.',
-          'Because international law mandates that all countries address these issues with a single, unified policy.',
-        ],
-        correct: 2,
-        explanation: 'Demographic and climate challenges are deeply interconnected, meaning that addressing them effectively requires integrated strategies that consider their cascading effects. A failure to address one can worsen others, necessitating a holistic approach beyond traditional security measures.',
-      },
     },
   },
 ];
@@ -3245,17 +2487,6 @@ This level aims to equip you with the frameworks to understand these complex, in
 Understanding these dynamics is crucial for navigating an increasingly complex and interconnected world. The tools of power are changing, and with them, the rules of the international game.`,
       keyTakeaway: 'The future of geopolitics is being reshaped by emerging technologies like AI, biotech, and space exploration, alongside a shift towards a multipolar global order and the formation of technology-driven alliances.',
       actionItem: 'Reflect on a recent technological advancement (e.g., ChatGPT, a new space launch, a medical breakthrough) and consider how it might impact the balance of power between nations in the next decade.',
-      quiz: {
-        question: 'Which of the following is NOT presented as a primary driver reshaping future geopolitical dynamics?',
-        options: [
-          'Artificial intelligence',
-          'Traditional fossil fuel reserves',
-          'Space exploration and militarization',
-          'Advanced biotechnology',
-        ],
-        correct: 1,
-        explanation: 'While fossil fuel reserves remain important, the lesson emphasizes emerging technologies like AI, space, and biotech as the *primary* new drivers reshaping future geopolitical dynamics, moving beyond traditional factors.',
-      },
     },
   },
   {
@@ -3283,17 +2514,6 @@ Beyond military and economic applications, AI's impact on surveillance and socia
 The race for AI supremacy is not just about technological innovation; it's about shaping the future global order. Control over AI infrastructure, talent, and data will determine which nations lead in the 21st century.`,
       keyTakeaway: 'AI is a critical determinant of future national power, impacting military capabilities, economic competitiveness, and the extent of state surveillance and control.',
       actionItem: 'Research a major country\'s national AI strategy (e.g., USA, China, EU) and identify its stated goals regarding military, economic, or ethical AI development.',
-      quiz: {
-        question: 'In the context of geopolitical power, what is a primary concern regarding AI\'s application in warfare?',
-        options: [
-          'The high cost of AI development',
-          'The ethical implications of autonomous decision-making in weapons systems',
-          'The limited range of AI-powered weapons',
-          'The lack of skilled personnel to operate AI systems',
-        ],
-        correct: 1,
-        explanation: 'A major geopolitical and ethical concern for AI in warfare is the development of autonomous weapons systems that can make life-and-death decisions without direct human intervention, raising complex moral and accountability questions.',
-      },
     },
   },
   {
@@ -3321,17 +2541,6 @@ Looking further ahead, the prospect of **resource extraction** from the Moon and
 The Outer Space Treaty of 1967, which designates space as the "province of all mankind" and prohibits the stationing of weapons of mass destruction, is increasingly challenged by these developments. Defining norms of behavior and preventing conflict in this new strategic frontier will be a defining challenge for 21st-century diplomacy.`,
       keyTakeaway: 'Space geopolitics is dominated by the militarization of orbit, the strategic impact of commercial space ventures, and the future potential for resource extraction, all contributing to a new era of international competition.',
       actionItem: 'Identify a major space agency (e.g., NASA, ESA, CNSA, Roscosmos) or a leading private space company (e.g., SpaceX) and research their current long-term strategic goals for space exploration or utilization.',
-      quiz: {
-        question: 'Which of the following best describes the "militarization of space"?',
-        options: [
-          'The use of satellites for civilian weather forecasting',
-          'The development and deployment of anti-satellite (ASAT) weapons and electronic warfare capabilities',
-          'The establishment of international space stations for scientific research',
-          'The commercial launch of satellites for global internet services',
-        ],
-        correct: 1,
-        explanation: 'The militarization of space specifically refers to the development and deployment of capabilities, such as ASAT weapons and electronic warfare, designed to disrupt, disable, or destroy an adversary\'s space assets, or protect one\'s own.',
-      },
     },
   },
   {
@@ -3359,17 +2568,6 @@ The control and analysis of **health data** also represent a new frontier in geo
 The future of biotechnology demands careful international governance, ethical frameworks, and robust biosecurity protocols. The race to harness its benefits while mitigating its dangers will be a defining challenge of 21st-century geopolitics.`,
       keyTakeaway: 'Biotechnology offers unprecedented power through genetic engineering and synthetic biology but also introduces significant vulnerabilities like bioweapons and the potential misuse of health data, creating complex ethical and security dilemmas for nations.',
       actionItem: 'Consider the ethical implications of widespread genetic editing for human enhancement. How might different nations or cultures approach this technology, and what geopolitical tensions could arise?',
-      quiz: {
-        question: 'Which biotechnology allows for precise modification of DNA and was developed by Jennifer Doudna and Emmanuelle Charpentier?',
-        options: [
-          'Cloning',
-          'CRISPR-Cas9',
-          'Stem cell therapy',
-          'Polymerase Chain Reaction (PCR)',
-        ],
-        correct: 1,
-        explanation: 'CRISPR-Cas9 is the gene-editing tool developed by Jennifer Doudna and Emmanuelle Charpentier in 2012, which allows for highly precise modifications to DNA, revolutionizing genetic research and therapy.',
-      },
     },
   },
   {
@@ -3397,17 +2595,6 @@ Another critical area is **semiconductor manufacturing**. The global reliance on
 Understanding these blocs is crucial for analyzing future trade relations, cybersecurity threats, and the overall balance of power. The "Silicon Curtain" is descending, creating distinct technological ecosystems that will shape economic development and international relations for decades to come.`,
       keyTakeaway: 'Technology blocs are emerging alliances based on shared tech standards, supply chains, and values, driven by national security and economic competition, leading to a fragmented global technological landscape.',
       actionItem: 'Choose a specific emerging technology (e.g., quantum computing, advanced robotics, AI chips) and research which countries or alliances are leading its development and control. Identify potential bloc formations around this technology.',
-      quiz: {
-        question: 'What is a primary driver for the formation of technology blocs?',
-        options: [
-          'Universal agreement on open-source software standards',
-          'The desire to integrate all global supply chains into one system',
-          'National security concerns, economic competition, and ideological alignment regarding technology governance',
-          'A global push for uniform internet censorship policies',
-        ],
-        correct: 2,
-        explanation: 'Technology blocs are primarily driven by national security concerns over critical supply chains, economic competition for technological leadership, and ideological differences in how technology should be governed and used, leading to distinct technological ecosystems.',
-      },
     },
   },
   {
@@ -3435,17 +2622,6 @@ The geopolitical implications of CBDCs are significant. A nation with a widely a
 The future of global finance will likely involve a complex interplay between decentralized cryptocurrencies, traditional fiat currencies, and state-issued CBDCs. The outcome will have profound effects on economic power, individual privacy, and the very nature of state control.`,
       keyTakeaway: 'Cryptocurrencies challenge state sovereignty by decentralizing finance, leading governments to develop Central Bank Digital Currencies (CBDCs) to maintain control over monetary policy and project economic influence.',
       actionItem: 'Research a country that has either adopted or is actively developing a Central Bank Digital Currency (CBDC). Identify its stated motivations and potential geopolitical implications for that nation.',
-      quiz: {
-        question: 'What is the primary way decentralized cryptocurrencies challenge a state\'s monetary sovereignty?',
-        options: [
-          'They require states to print more physical cash.',
-          'They are centrally controlled by national governments.',
-          'They operate independently of central banks and traditional financial intermediaries, bypassing state oversight.',
-          'They only allow for transactions within a single country.',
-        ],
-        correct: 2,
-        explanation: 'Decentralized cryptocurrencies challenge state sovereignty because they operate on blockchain technology, bypassing central banks and traditional financial systems, thereby limiting a state\'s ability to control money supply, capital flows, and taxation.',
-      },
     },
   },
   {
@@ -3473,17 +2649,6 @@ However, it's crucial to acknowledge the nuances. Civilizations are not monolith
 The interplay between emerging technologies (AI, biotech, space), economic competition (tech blocs, crypto), and these deeper civilizational currents will define the future of geopolitics. Understanding this complex tapestry requires moving beyond simplistic binaries and appreciating the multifaceted nature of global power and identity.`,
       keyTakeaway: 'The shift to a multipolar world brings renewed focus on civilizational geopolitics, where cultural and historical identities increasingly influence alliances and rivalries, alongside technological and economic factors.',
       actionItem: 'Reflect on a current international dispute or alliance. How might historical or cultural identities, in addition to economic and strategic interests, be influencing the actors involved?',
-      quiz: {
-        question: 'According to the concept of civilizational geopolitics, what is expected to be a primary source of future global conflict?',
-        options: [
-          'Scarcity of traditional fossil fuels',
-          'Competition over control of the internet',
-          'Cultural fault lines separating major civilizations',
-          'Disputes over international maritime law',
-        ],
-        correct: 2,
-        explanation: 'Samuel Huntington\'s "Clash of Civilizations" thesis, which underpins civilizational geopolitics, posits that future conflicts will primarily arise along the cultural and religious fault lines that divide major civilizations.',
-      },
     },
   },
   {
@@ -3519,17 +2684,6 @@ This scenario highlights the interwoven nature of future geopolitical challenges
 By dissecting such hypothetical situations, we develop the critical thinking skills necessary to anticipate and respond to the real-world challenges of tomorrow's global stage.`,
       keyTakeaway: 'Future geopolitical challenges will involve complex interactions between emerging technologies (AI, space, biotech), new financial systems (crypto, CBDCs), and competing technology blocs in a multipolar world.',
       actionItem: 'Create a short (2-3 paragraph) scenario outlining a future geopolitical challenge that integrates at least three distinct emerging technologies discussed in this level. Identify the key actors and potential sources of conflict.',
-      quiz: {
-        question: 'In the "Lunar AI Nexus" scenario, what primary geopolitical challenge does the "Cosmic Coin" present to the Terra Alliance?',
-        options: [
-          'It facilitates seamless cross-border payments within the Terra Alliance.',
-          'It represents a decentralized financial system that bypasses traditional state control and sanctions mechanisms.',
-          'It is exclusively used for purchasing rare-earth elements, giving the Celestial Pact an unfair advantage.',
-          'It causes electromagnetic interference with Terra Alliance\'s quantum AI experiments.',
-        ],
-        correct: 1,
-        explanation: 'The "Cosmic Coin" is described as a decentralized, blockchain-based currency. This type of system challenges traditional state financial control and can be used to circumvent sanctions or bypass existing financial infrastructures, posing a significant challenge to blocs relying on state-controlled CBDCs like the Terra Alliance.',
-      },
     },
   },
 ];

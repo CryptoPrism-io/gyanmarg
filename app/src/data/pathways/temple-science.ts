@@ -59,13 +59,7 @@ These texts contain over 32 prescriptive criteria that must be satisfied before 
 3. **Cultural Preservation**: Decode ancestral wisdom
 4. **Spiritual Enhancement**: Create sacred spaces in your life`,
       keyTakeaway: 'Hindu temples are precision-engineered spaces designed to facilitate specific states of consciousness through acoustic, geometric, and electromagnetic principles.',
-      actionItem: 'Visit a traditional Hindu temple and spend 15 minutes in quiet observation. Notice the temperature difference inside, the acoustic qualities, and how you feel in different areas.',
-      quiz: {
-        question: 'According to temple symbolism, which part of the temple represents the heart?',
-        options: ['The entrance gate (Gopuram)', 'The inner sanctum (Garbhagriha)', 'The outer hall (Mandapa)', 'The tower (Shikhara)'],
-        correct: 1,
-        explanation: 'The Garbhagriha (womb chamber/sanctum) is considered the heart (Hridaya) of the temple, where the main deity resides and from which spiritual energy emanates.'
-      }
+      actionItem: 'Visit a traditional Hindu temple and spend 15 minutes in quiet observation. Notice the temperature difference inside, the acoustic qualities, and how you feel in different areas.'
     }
   },
   {
@@ -141,13 +135,7 @@ Temples take Vastu to extreme precision:
 - Proportions derived from sacred mathematics
 - Every element placed according to the Mandala`,
       keyTakeaway: 'Vastu Shastra is a systematic science that correlates spatial arrangement with the five elements, cardinal directions, and cosmic energies to create spaces that support human flourishing.',
-      actionItem: 'Draw a simple floor plan of your home. Identify which elements govern each area based on the Vastu Purusha Mandala. Note any potential imbalances.',
-      quiz: {
-        question: 'According to Vastu Shastra, which corner is associated with the fire element and is ideal for the kitchen?',
-        options: ['Northeast (Ishana)', 'Southeast (Agni)', 'Southwest (Nirrti)', 'Northwest (Vayu)'],
-        correct: 1,
-        explanation: 'The Southeast corner is governed by Agni (fire) and is the ideal location for kitchens, as it aligns the cooking fire with its corresponding elemental direction.'
-      }
+      actionItem: 'Draw a simple floor plan of your home. Identify which elements govern each area based on the Vastu Purusha Mandala. Note any potential imbalances.'
     }
   },
   {
@@ -254,13 +242,7 @@ Hindu temples demonstrate fractal geometry - self-similar patterns at different 
 - Pattern repeats down to sculptural details
 - Same ratio maintained throughout`,
       keyTakeaway: 'Sacred geometry reveals mathematical constants (Golden Ratio, Fibonacci, Pi) that temples encode to create resonance with the fundamental patterns underlying all creation.',
-      actionItem: 'Create a simple Sri Yantra using compass and ruler. Notice how the interlocking triangles create a sense of depth and movement. Meditate on the bindu (central point) for 5 minutes.',
-      quiz: {
-        question: 'What mathematical constant is represented by the ratio approximately equal to 1.618?',
-        options: ['Pi (π)', 'Euler\'s number (e)', 'The Golden Ratio (Phi/φ)', 'Square root of 2'],
-        correct: 2,
-        explanation: 'The Golden Ratio (Phi/φ ≈ 1.618) is found throughout nature and temple architecture. It creates proportions perceived as harmonious and beautiful.'
-      }
+      actionItem: 'Create a simple Sri Yantra using compass and ruler. Notice how the interlocking triangles create a sense of depth and movement. Meditate on the bindu (central point) for 5 minutes.'
     }
   },
   {
@@ -368,13 +350,7 @@ Movement through a temple follows deliberate sequence:
 5. **Encounter**: Garbhagriha for darshan
 6. **Integration**: Pradakshina for absorption`,
       keyTakeaway: 'Temple architecture follows a precise grammar where each element - from the womb-like sanctum to the mountain-like spire - guides the devotee through stages of consciousness transformation.',
-      actionItem: 'Study photographs or visit a Hindu temple. Identify each component discussed: garbhagriha, shikhara, mandapa, antarala, and pradakshina path. Note how your experience changes in each space.',
-      quiz: {
-        question: 'What is the primary purpose of the Pradakshina Patha in temple architecture?',
-        options: ['To display sculptures', 'For clockwise circumambulation around the sanctum', 'To store ritual items', 'For priests to rest'],
-        correct: 1,
-        explanation: 'The Pradakshina Patha is designed for devotees to walk clockwise around the sanctum, creating a meditative vortex and mimicking planetary orbits around the cosmic center.'
-      }
+      actionItem: 'Study photographs or visit a Hindu temple. Identify each component discussed: garbhagriha, shikhara, mandapa, antarala, and pradakshina path. Note how your experience changes in each space.'
     }
   },
   {
@@ -471,13 +447,7 @@ Modern research suggests:
 - Ritual substances may affect ionic composition
 - Continuous worship maintains energetic charge`,
       keyTakeaway: 'Temple consecration is a sophisticated process that transforms inert materials into a living spiritual organism through precise rituals, sacred geometry, and ongoing energetic maintenance.',
-      actionItem: 'Research when your nearest major temple was last consecrated (Kumbhabhishekam). If possible, attend the next one - they occur roughly every 12 years and are profound experiences.',
-      quiz: {
-        question: 'What is the ceremony called when water is poured over the temple tower during major consecration?',
-        options: ['Prana Pratishtha', 'Kumbhabhishekam', 'Netra Unmilana', 'Shilanyas'],
-        correct: 1,
-        explanation: 'Kumbhabhishekam (pot ceremony) is the grand consecration where sacred water from 108 pots is poured over the shikhara to activate the temple\'s energy channels.'
-      }
+      actionItem: 'Research when your nearest major temple was last consecrated (Kumbhabhishekam). If possible, attend the next one - they occur roughly every 12 years and are profound experiences.'
     }
   },
 
@@ -579,13 +549,7 @@ Cymatics shows sound creates geometric patterns:
 - Temple geometry may represent "frozen sound"
 - Sri Yantra matches specific frequency pattern`,
       keyTakeaway: 'Temples were engineered as acoustic instruments where specific dimensions, materials, and shapes amplify mantras and create soundscapes that induce altered states of consciousness.',
-      actionItem: 'Visit a temple during a quiet time. In the sanctum or main hall, chant OM for 5 minutes. Notice how the sound behaves differently than in a normal room. Feel the vibration in your body.',
-      quiz: {
-        question: 'What makes the musical pillars of Vijaya Vittala Temple in Hampi remarkable?',
-        options: ['They are made of gold', 'Each produces a different musical note when struck', 'They are hollow inside', 'They were built in the 20th century'],
-        correct: 1,
-        explanation: 'The 56 granite pillars at Vijaya Vittala Temple each produce different musical notes when struck, creating a full scale - a feat of acoustic engineering from single-stone carvings.'
-      }
+      actionItem: 'Visit a temple during a quiet time. In the sanctum or main hall, chant OM for 5 minutes. Notice how the sound behaves differently than in a normal room. Feel the vibration in your body.'
     }
   },
   {
@@ -682,13 +646,7 @@ Key practices for absorption:
 - **Vibhuti/Kumkum**: Applying charged substances
 - **Parikrama**: Walking meditation around sanctum`,
       keyTakeaway: 'Temples function as energy accumulators using geopathic positioning, electromagnetic principles, and sacred materials to create measurable and subtle energy fields that affect visitors.',
-      actionItem: 'Next time you visit a temple, pay attention to subtle sensations: tingling, temperature changes, pressure variations, emotional shifts. Note where these occur most strongly.',
-      quiz: {
-        question: 'What property of granite makes it significant for temple construction\'s energy aspects?',
-        options: ['Its red color', 'Its piezoelectric properties from quartz content', 'Its light weight', 'Its flexibility'],
-        correct: 1,
-        explanation: 'Granite contains quartz crystals which exhibit piezoelectric properties - generating electrical charge under pressure - potentially contributing to the temple\'s energy dynamics.'
-      }
+      actionItem: 'Next time you visit a temple, pay attention to subtle sensations: tingling, temperature changes, pressure variations, emotional shifts. Note where these occur most strongly.'
     }
   },
   {
@@ -803,13 +761,7 @@ Each chakra has corresponding yantra:
 - **Ajna**: Two petals, downward triangle
 - **Sahasrara**: Thousand petals, full lotus`,
       keyTakeaway: 'Yantras are precision geometric instruments that focus consciousness, encode specific frequencies, and serve as portals to invoke and embody particular energetic qualities.',
-      actionItem: 'Obtain a Sri Yantra (can be printed). Practice trataka (steady gazing) for 5-10 minutes daily for one week. Journal any experiences, visions, or shifts in mental clarity.',
-      quiz: {
-        question: 'How many interlocking triangles compose the Sri Yantra?',
-        options: ['7 triangles', '9 triangles', '12 triangles', '16 triangles'],
-        correct: 1,
-        explanation: 'The Sri Yantra consists of 9 interlocking triangles - 4 pointing upward (representing Shiva/masculine) and 5 pointing downward (representing Shakti/feminine).'
-      }
+      actionItem: 'Obtain a Sri Yantra (can be printed). Practice trataka (steady gazing) for 5-10 minutes daily for one week. Journal any experiences, visions, or shifts in mental clarity.'
     }
   },
   {
@@ -911,13 +863,7 @@ Despite differences, both styles share:
 - Agamic consecration
 - Same spiritual purpose`,
       keyTakeaway: 'Nagara (North) and Dravida (South) styles represent two distinct but equally sophisticated approaches to temple architecture - one emphasizing vertical ascent, the other horizontal expansion.',
-      actionItem: 'Find images of Lingaraj Temple (Nagara) and Brihadeeswarar Temple (Dravida). Note the differences in tower shape, entrance treatment, and overall composition. Which style resonates more with you?',
-      quiz: {
-        question: 'What is the most distinctive external feature of Dravida (South Indian) temple architecture?',
-        options: ['Curvilinear shikhara', 'Massive gopurams (gateway towers)', 'Beehive-shaped domes', 'Amalaka disc finials'],
-        correct: 1,
-        explanation: 'Dravida temples are known for their massive gopurams - elaborately carved gateway towers that are often taller than the main shrine and covered with colorful sculptures.'
-      }
+      actionItem: 'Find images of Lingaraj Temple (Nagara) and Brihadeeswarar Temple (Dravida). Note the differences in tower shape, entrance treatment, and overall composition. Which style resonates more with you?'
     }
   },
   {
@@ -1025,13 +971,7 @@ When temples are painted (especially South Indian):
 - **Green**: Fertility, prosperity
 - **Black**: Transcendence, absorption`,
       keyTakeaway: 'Temple iconography is a sophisticated visual language where every hand gesture, weapon, animal, and number communicates specific spiritual teachings to the informed visitor.',
-      actionItem: 'On your next temple visit, identify at least 5 mudras and 5 vahanas (vehicles) on different deities. Note what aspects each might represent based on what you\'ve learned.',
-      quiz: {
-        question: 'What does the Abhaya Mudra (hand raised, palm facing outward) symbolize?',
-        options: ['Boon-giving and grace', 'Protection and "fear not"', 'Teaching and instruction', 'Meditation and absorption'],
-        correct: 1,
-        explanation: 'The Abhaya Mudra with raised hand and outward-facing palm is a universal gesture of protection, conveying the message "fear not" - the divine protection of the deity.'
-      }
+      actionItem: 'On your next temple visit, identify at least 5 mudras and 5 vahanas (vehicles) on different deities. Note what aspects each might represent based on what you\'ve learned.'
     }
   },
 
@@ -1146,13 +1086,7 @@ Beneath Nayak-period paintings, original Chola murals:
 - Cultural preservation
 - Educational institution`,
       keyTakeaway: 'Brihadeeswarar Temple demonstrates that 11th-century Indian civilization possessed engineering, astronomical, and artistic knowledge that challenges our assumptions about pre-modern capabilities.',
-      actionItem: 'Watch a detailed documentary on Brihadeeswarar Temple (several available on YouTube). Make a list of features that surprise you most. If possible, visit this UNESCO site.',
-      quiz: {
-        question: 'What is the approximate weight of the single granite capstone atop the Brihadeeswarar Temple\'s 216-foot tower?',
-        options: ['25 tons', '40 tons', '80 tons', '150 tons'],
-        correct: 2,
-        explanation: 'The capstone weighs approximately 80 tons - a single granite block placed atop a 216-foot tower in 1010 CE using methods that remain debated by engineers today.'
-      }
+      actionItem: 'Watch a detailed documentary on Brihadeeswarar Temple (several available on YouTube). Make a list of features that surprise you most. If possible, visit this UNESCO site.'
     }
   },
   {
@@ -1276,13 +1210,7 @@ Equal shrines for Shiva and Shakti:
 - Model for household harmony
 - Tantric philosophy made public`,
       keyTakeaway: 'Meenakshi Temple demonstrates how ancient city planning could integrate spiritual principles into urban design, creating a living mandala where the entire city becomes a sacred space.',
-      actionItem: 'Research the Meenakshi Temple Thirukalyanam festival (April). If you ever visit South India, time it for this spectacular 12-day celebration when the divine wedding is enacted.',
-      quiz: {
-        question: 'What makes Meenakshi Temple unique among major Hindu temples in terms of its deities?',
-        options: ['It has the largest idol in India', 'It has two equally important main deities (Meenakshi and Sundareswarar)', 'It is the oldest temple in India', 'It is the only temple with musical pillars'],
-        correct: 1,
-        explanation: 'Meenakshi Temple is unique in having two equally important main deities - Meenakshi (Parvati) and Sundareswarar (Shiva) - with their nightly ritual "marriage" as a central feature.'
-      }
+      actionItem: 'Research the Meenakshi Temple Thirukalyanam festival (April). If you ever visit South India, time it for this spectacular 12-day celebration when the divine wedding is enacted.'
     }
   },
   {
@@ -1405,13 +1333,7 @@ Temples served as:
 - Navigation reference points
 - Pilgrimage route guides`,
       keyTakeaway: 'Hindu temples served as sophisticated astronomical instruments, encoding solar, lunar, and stellar alignments that mark time, predict events, and demonstrate cosmic order through light and shadow.',
-      actionItem: 'Research when the next equinox or solstice occurs. If there\'s a traditionally-oriented temple near you, visit at sunrise on that day to observe any special alignments.',
-      quiz: {
-        question: 'What astronomical phenomenon do the 12 pairs of wheels at Konark Sun Temple represent?',
-        options: ['12 zodiac signs', '12 months of the year', '12 hours of daylight', '12 main deities'],
-        correct: 1,
-        explanation: 'The 12 pairs of wheels at Konark Sun Temple represent the 12 months of the year, with each wheel functioning as a sundial with 8 spokes representing the 8 prahars (3-hour periods).'
-      }
+      actionItem: 'Research when the next equinox or solstice occurs. If there\'s a traditionally-oriented temple near you, visit at sunrise on that day to observe any special alignments.'
     }
   },
   {
@@ -1549,13 +1471,7 @@ Research shows temple-like elements aid healing:
 - Acoustic comfort
 - Spiritual/contemplative spaces`,
       keyTakeaway: 'Temple science principles - from Vastu spatial arrangement to sacred geometry to acoustic engineering - offer tested wisdom applicable to modern homes, offices, and community spaces.',
-      actionItem: 'Evaluate your primary living or working space against Vastu principles. Identify one small change you could make (clearing the center, adjusting orientation of desk, adding plants to appropriate corners).',
-      quiz: {
-        question: 'What is the Brahmasthana and how should it be treated in both temples and homes?',
-        options: ['It\'s the entrance and should be elaborate', 'It\'s the center and should remain open and uncluttered', 'It\'s the corner and should contain storage', 'It\'s the roof and should be heavy'],
-        correct: 1,
-        explanation: 'The Brahmasthana is the sacred center of any space (temple or home) and should remain open and uncluttered to allow energy to circulate freely and create psychological spaciousness.'
-      }
+      actionItem: 'Evaluate your primary living or working space against Vastu principles. Identify one small change you could make (clearing the center, adjusting orientation of desk, adding plants to appropriate corners).'
     }
   },
   {
@@ -1667,13 +1583,7 @@ As a student of temple science:
 - Apply principles in your spaces
 - Honor the lineage of knowledge`,
       keyTakeaway: 'Temple science ultimately teaches that the physical temple mirrors an internal reality - your body and consciousness are the true temple, and external sacred spaces exist to help you recognize this.',
-      actionItem: 'Create a simple ritual for entering your home that mirrors temple entry: pause at threshold, take three conscious breaths, set intention, cross mindfully. Practice for 21 days.',
-      quiz: {
-        question: 'According to temple science, what is the ultimate purpose of studying external temple architecture?',
-        options: ['To become an architect', 'To recognize the temple within yourself', 'To judge which temples are best', 'To collect historical knowledge'],
-        correct: 1,
-        explanation: 'The ultimate purpose of temple science is to help us recognize that the physical temple mirrors our internal reality - our body and consciousness are the true temple, and external sacred spaces help us recognize this.'
-      }
+      actionItem: 'Create a simple ritual for entering your home that mirrors temple entry: pause at threshold, take three conscious breaths, set intention, cross mindfully. Practice for 21 days.'
     }
   }
 ];

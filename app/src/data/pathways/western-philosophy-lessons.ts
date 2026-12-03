@@ -136,33 +136,6 @@ Modern physics echoes this. Quantum mechanics reveals that solid matter is mostl
     },
   },
   {
-    id: "wphil-004",
-    title: "Classical Philosophy Foundations",
-    type: "quiz",
-    duration: 8,
-    xpReward: 150,
-    content: {
-      overview: "Test your grasp of the fundamental ideas that launched Western philosophical thought.",
-      mainContent: `## Knowledge Check: Ancient Foundations
-
-The pre-Socratics, Socrates, and Plato established questions and methods that still structure philosophical inquiry 2,500 years later.
-
-Understanding these foundations isn't historical trivia—it's intellectual infrastructure. Every modern debate about truth, reality, knowledge, and ethics builds on these thinkers' breakthroughs.`,
-      keyTakeaway: "Ancient Greek philosophy created the conceptual tools we still use to think clearly about fundamental questions.",
-      quiz: {
-        question: "What was Socrates' primary reason for accepting execution rather than exile?",
-        options: [
-          "Living without freedom to pursue philosophy wasn't worth living",
-          "He believed his death would inspire political revolution in Athens",
-          "The gods commanded him to accept the jury's verdict",
-          "He was too old and sick to survive exile",
-        ],
-        correct: 0,
-        explanation: "Socrates argued that 'the unexamined life is not worth living.' Athens offered him exile, but that would mean living without the freedom to question and philosophize publicly. For Socrates, philosophy wasn't a hobby—it was the essence of human existence. Accepting death rather than abandoning philosophy demonstrated that truth-seeking matters more than mere survival.",
-      },
-    },
-  },
-  {
     id: "wphil-005",
     title: "Aristotle's Empirical Turn",
     type: "concept",
@@ -271,33 +244,6 @@ Navy SEALs train using Stoic principles. Silicon Valley executives journal like 
     },
   },
   {
-    id: "wphil-007",
-    title: "Ancient Philosophy Assessment",
-    type: "quiz",
-    duration: 8,
-    xpReward: 150,
-    content: {
-      overview: "Demonstrate mastery of ancient philosophical frameworks and their modern relevance.",
-      mainContent: `## Knowledge Check: Classical Wisdom
-
-From Socratic questioning to Platonic idealism to Aristotelian empiricism to Stoic acceptance, ancient philosophy created conceptual tools that remain powerfully relevant.
-
-These aren't museum pieces—they're operational frameworks used by therapists, executives, scientists, and anyone seeking to think clearly about fundamental questions.`,
-      keyTakeaway: "Ancient philosophical frameworks provide timeless tools for clear thinking about perennial human challenges.",
-      quiz: {
-        question: "How does Aristotle's concept of the 'Golden Mean' differ from simply splitting the difference between extremes?",
-        options: [
-          "The mean varies by person and situation; it's the right amount for you now, not a fixed midpoint",
-          "The mean always requires choosing exactly halfway between two opposite vices",
-          "The mean represents divine perfection that humans can only approximate",
-          "The mean changes based on democratic voting about community standards",
-        ],
-        correct: 0,
-        explanation: "Aristotle's virtue ethics is sophisticated and contextual. The 'mean' isn't mathematical averaging—it's situational judgment. The right amount of courage for a soldier in battle differs from a civilian's daily courage. The proper generosity depends on your resources and the recipient's needs. Virtue requires practical wisdom (phronesis) to judge the appropriate response for each specific context.",
-      },
-    },
-  },
-  {
     id: "wphil-008",
     title: "Philosophy as a Way of Life",
     type: "reflection",
@@ -373,17 +319,6 @@ The philosophical tension between Plato's idealism and Aristotle's empiricism is
 From medieval scholasticism to modern science, the ideas of Plato and Aristotle have been continuously debated, refined, and reinterpreted. Plato's concept of an ideal state influenced political theory for centuries, while Aristotle's logical system remained the dominant form of logic until the 19th century. Their ethical frameworks continue to inform contemporary discussions on morality and human flourishing. This level will explore their key theories, starting with Plato's profound insights into reality and knowledge, and then moving to Aristotle's systematic approach to understanding the world.`,
       keyTakeaway: 'Plato and Aristotle, teacher and student, laid the foundational stones of Western philosophy with their contrasting idealist and empiricist approaches, respectively.',
       actionItem: 'Reflect on what you already know about Plato and Aristotle. What comes to mind when you hear their names? Are you more inclined towards an idealist or an empirical view of the world?',
-      quiz: {
-        question: 'Which statement best describes the primary philosophical difference between Plato and Aristotle?',
-        options: [
-          'Plato emphasized a realm of perfect Forms, while Aristotle focused on empirical observation of the physical world.',
-          'Plato believed in a democratic society, while Aristotle advocated for monarchy.',
-          'Plato was concerned with ethics, while Aristotle primarily studied logic.',
-          'Plato rejected the idea of an afterlife, while Aristotle strongly believed in it.',
-        ],
-        correct: 0,
-        explanation: 'The core distinction lies in their approach to reality and knowledge. Plato posited a transcendent realm of Forms, accessible through reason, while Aristotle emphasized studying the immanent, physical world through sensory experience and logical deduction.',
-      },
     },
   },
   {
@@ -413,17 +348,6 @@ For Plato, true knowledge (episteme) is only possible when we apprehend the Form
 The Theory of Forms has profound implications. It suggests that reality is fundamentally dualistic: there's the imperfect, material world of particulars and the perfect, immaterial world of universals. It also provides a basis for objective morality and truth. If there is a Form of Justice, then justice is not merely a social construct but an eternal ideal that we can strive to understand and embody. This quest for understanding and living according to the Forms is central to Plato's ethical and political philosophy, guiding individuals and states towards *eudaimonia*, or human flourishing. The Forms give meaning and order to an otherwise chaotic sensory world.`,
       keyTakeaway: 'Plato\'s Theory of Forms posits an eternal, perfect realm of non-physical essences that serve as the true reality, which physical objects imperfectly imitate and which reason can apprehend.',
       actionItem: 'Choose an abstract concept like "friendship," "courage," or "beauty." Try to imagine what its perfect, unchanging Form might be like, independent of any specific example you\'ve encountered.',
-      quiz: {
-        question: 'According to Plato\'s Theory of Forms, what is the primary characteristic of the Forms?',
-        options: [
-          'They are perfect, eternal, and non-physical archetypes.',
-          'They are subjective ideas created by human minds.',
-          'They are constantly changing and evolving with the physical world.',
-          'They are physical objects that exist in a hidden dimension.',
-        ],
-        correct: 0,
-        explanation: 'Plato\'s Forms are described as perfect, unchanging, and existing independently of the physical world. They are not mental constructs but objective realities that serve as the ideal patterns for everything we perceive.',
-      },
     },
   },
   {
@@ -453,17 +377,6 @@ The freed prisoner, having glimpsed true reality, would feel pity for his former
 The Allegory of the Cave remains profoundly relevant today. It prompts us to question our own assumptions about reality, the sources of our knowledge, and the influence of media or societal narratives that might be 'casting shadows' for us. It challenges us to consider what it means to be truly educated and to recognize the potential for enlightenment, even if it requires a difficult and uncomfortable journey away from familiar illusions. It underscores the philosopher's duty to seek truth and share it, even when met with resistance.`,
       keyTakeaway: 'The Allegory of the Cave illustrates humanity\'s imprisonment in sensory illusion, the arduous journey to philosophical enlightenment through reason, and the philosopher\'s duty to guide others towards truth.',
       actionItem: 'Consider a time in your life when you realized something you believed to be true was actually an illusion or a partial truth. How did that realization feel, and how did it change your perspective?',
-      quiz: {
-        question: 'In Plato\'s Allegory of the Cave, what do the shadows on the wall primarily represent?',
-        options: [
-          'The illusions and imperfect perceptions of the physical world.',
-          'The true, perfect Forms of reality.',
-          'The philosopher\'s enlightened understanding.',
-          'The physical objects themselves, in their natural state.',
-        ],
-        correct: 0,
-        explanation: 'The shadows represent the limited and imperfect perceptions that prisoners (humanity) mistake for reality. They are merely reflections of actual objects, symbolizing the sensory world\'s deceptive nature compared to the true Forms.',
-      },
     },
   },
   {
@@ -499,17 +412,6 @@ Aristotle's emphasis on logic reflected his broader commitment to understanding 
 Aristotle's logical system, particularly his theory of the syllogism, dominated Western thought until the rise of modern symbolic logic in the 19th century with figures like George Boole and Gottlob Frege. Even today, the principles of clear argumentation and valid inference that Aristotle articulated remain fundamental to critical thinking, philosophy, mathematics, and computer science. His work established that knowledge isn't just about *what* we know, but *how* we know it, providing the essential tools for constructing coherent and defensible arguments.`,
       keyTakeaway: 'Aristotle developed formal logic, particularly the syllogism, as a foundational tool for deductive reasoning, emphasizing empirical observation and systematic analysis to derive knowledge from the physical world.',
       actionItem: 'Try to identify a simple everyday argument or statement and break it down into a syllogistic structure (Major Premise, Minor Premise, Conclusion). Does the conclusion necessarily follow?',
-      quiz: {
-        question: 'What is the primary purpose of a syllogism in Aristotelian logic?',
-        options: [
-          'To derive a specific conclusion necessarily from two or more general premises.',
-          'To generate new, creative ideas through brainstorming.',
-          'To explore hypothetical scenarios without reaching a definitive conclusion.',
-          'To persuade an audience through emotional appeal.',
-        ],
-        correct: 0,
-        explanation: 'A syllogism is a form of deductive reasoning where a conclusion is logically guaranteed if the premises are true. It\'s a tool for valid inference, not for generating new ideas or emotional persuasion.',
-      },
     },
   },
   {
@@ -546,17 +448,6 @@ Aristotle believed that virtues are not innate but developed through practice an
 His ethical framework provided a profound alternative to Plato's more abstract idealism, offering a practical guide for living a good life here on Earth. It emphasizes personal responsibility, continuous self-improvement, and the integration of reason and emotion in ethical decision-making. Aristotle's virtue ethics continues to be highly influential in contemporary moral philosophy, management, and education.`,
       keyTakeaway: 'Aristotle\'s virtue ethics advocates for cultivating a virtuous character to achieve *eudaimonia* (human flourishing), guided by the Golden Mean—a desirable middle ground between vices of excess and deficiency.',
       actionItem: 'Choose one of the virtues (e.g., patience, honesty, humility). Identify its corresponding vices of excess and deficiency. Then, reflect on a recent situation where you could have applied the Golden Mean to achieve that virtue.',
-      quiz: {
-        question: 'According to Aristotle, what does the "Golden Mean" represent in virtue ethics?',
-        options: [
-          'A desirable middle ground between two extreme vices.',
-          'The average of all possible actions in any given situation.',
-          'The pursuit of maximum pleasure and minimal pain.',
-          'A fixed, universal rule that applies equally to everyone.',
-        ],
-        correct: 0,
-        explanation: 'The Golden Mean is Aristotle\'s concept that virtue lies in a balanced state between two vices: one of excess and one of deficiency. It is not a fixed average but a contextual balance determined by practical wisdom.',
-      },
     },
   },
   {
@@ -596,17 +487,6 @@ Consider a simple example: a house.
 Aristotle believed that by understanding these four aspects, we could gain a complete understanding of any object, organism, or phenomenon. This comprehensive analytical framework profoundly influenced scientific inquiry, theology, and philosophy for centuries, demonstrating his commitment to understanding the world through empirical observation and rational categorization.`,
       keyTakeaway: 'Aristotle\'s Four Causes (Material, Formal, Efficient, Final) provide a comprehensive framework for understanding the nature and purpose of any object or phenomenon in the world.',
       actionItem: 'Choose an everyday object (e.g., a chair, a book, a plant) and analyze it using Aristotle\'s Four Causes. What is its material, form, efficient cause, and final cause?',
-      quiz: {
-        question: 'Which of Aristotle\'s Four Causes explains the *purpose or end* for which something exists?',
-        options: [
-          'Final Cause',
-          'Material Cause',
-          'Efficient Cause',
-          'Formal Cause',
-        ],
-        correct: 0,
-        explanation: 'The Final Cause, or *telos*, refers to the purpose or goal of a thing. For example, the final cause of a knife is to cut, and for a human, it is *eudaimonia* (flourishing).',
-      },
     },
   },
   {
@@ -641,17 +521,6 @@ Despite their disagreements, their philosophies are often seen as complementary.
 The "Platonic versus Aristotelian" debate has resonated throughout history. Medieval scholasticism, for example, saw a deep engagement with both traditions, with figures like St. Augustine leaning more Platonic and St. Thomas Aquinas heavily influenced by Aristotle. The scientific revolution, while moving beyond some of Aristotle's specific conclusions, built upon his empirical spirit and logical rigor. Even today, discussions about the nature of reality, the source of knowledge, and the best way to live a good life invariably return to the foundational questions posed by these two giants. Understanding their distinct contributions helps us appreciate the richness and complexity of philosophical inquiry itself.`,
       keyTakeaway: 'Plato\'s idealism (transcendent Forms, reason) and Aristotle\'s empiricism (immanent forms, observation) represent two distinct yet complementary approaches that profoundly shaped Western metaphysics, epistemology, ethics, and politics.',
       actionItem: 'Considering the core ideas of Plato and Aristotle, which philosopher\'s overall approach to understanding the world (idealistic and rational, or empirical and observational) do you find more compelling or intuitive, and why?',
-      quiz: {
-        question: 'Which statement accurately reflects a key difference between Plato\'s and Aristotle\'s views on the source of true knowledge?',
-        options: [
-          'Plato believed true knowledge comes from apprehending eternal Forms, while Aristotle held that it originates from sensory experience.',
-          'Plato emphasized logical deduction, while Aristotle focused on emotional intuition.',
-          'Plato argued for a democratic society, whereas Aristotle advocated for an authoritarian state.',
-          'Plato rejected the concept of virtue, while Aristotle made it central to his ethics.',
-        ],
-        correct: 0,
-        explanation: 'Plato believed true knowledge (episteme) was gained through reason\'s access to the Forms, independent of the senses. Aristotle, however, argued that knowledge begins with sensory experience and observation of the physical world, leading to the abstraction of universals.',
-      },
     },
   },
   {
@@ -686,17 +555,6 @@ Your task is to analyze the problem of "fake news" from both a Platonic and an A
 This challenge isn't about finding a single 'right' answer, but about demonstrating your ability to articulate and apply these complex philosophical systems to a real-world problem. Consider how their insights might offer complementary ways to understand and combat misinformation.`,
       keyTakeaway: 'Applying Platonic idealism and Aristotelian empiricism to contemporary issues like "fake news" reveals their enduring relevance and how their distinct frameworks offer complementary insights into truth, knowledge, and societal well-being.',
       actionItem: 'Write a short essay (200-300 words) or bullet-point analysis addressing the challenge outlined above. For each philosopher (Plato and Aristotle), explain how they would analyze the problem of "fake news" and what solutions or concerns they might articulate.',
-      quiz: {
-        question: 'Considering the challenge of "fake news," which Platonic concept would best describe people who uncritically accept misinformation?',
-        options: [
-          'The prisoners in the Allegory of the Cave, mistaking shadows for reality.',
-          'The philosopher-king, seeking true knowledge beyond appearances.',
-          'A person practicing the Golden Mean, balancing extremes.',
-          'One who understands the Four Causes of a phenomenon.',
-        ],
-        correct: 0,
-        explanation: 'Plato\'s Allegory of the Cave vividly illustrates how people can be chained to illusions, mistaking mere shadows (misinformation) for true reality. Uncritically accepting "fake news" is analogous to the prisoners believing the shadows are all there is.',
-      },
     },
   },
 ];
@@ -730,17 +588,6 @@ The Renaissance, beginning in Italy around the 14th century, marked a dramatic p
 **Key Transition**: The journey from theocentric medieval thought to anthropocentric Renaissance humanism represents a crucial intellectual evolution, setting the stage for modern philosophy's emphasis on individual reason and scientific inquiry.`,
       keyTakeaway: 'The Medieval and Renaissance periods represent a complex philosophical transition, moving from faith-dominated theological inquiry to a renewed focus on human reason, classical learning, and individual potential.',
       actionItem: 'Reflect on a modern conflict between faith and reason. How do the historical shifts in this period offer context for understanding contemporary debates?',
-      quiz: {
-        question: 'Which of the following best characterizes the philosophical shift from the Medieval period to the Renaissance?',
-        options: [
-          'A move from a theocentric worldview to an anthropocentric one.',
-          'A complete abandonment of religious thought for secularism.',
-          'A decline in logical reasoning in favor of mystical experiences.',
-          'A focus solely on scientific discovery, rejecting all classical texts.',
-        ],
-        correct: 0,
-        explanation: 'The Medieval period was largely theocentric, centering philosophy on God and Christian doctrine. The Renaissance saw a significant shift towards an anthropocentric worldview, emphasizing human potential, achievements, and classical learning, though not entirely abandoning religious thought.',
-      },
     },
   },
   {
@@ -766,17 +613,6 @@ In his monumental work, *City of God*, written after the sack of Rome in 410 CE,
 **Key Concept**: Augustine's philosophy hinges on the synthesis of Christian faith with Neoplatonic ideas, emphasizing the role of faith in attaining understanding, defining evil as a privation of good, and establishing a dualistic view of human society in the 'City of God'.`,
       keyTakeaway: 'Augustine of Hippo integrated Christian doctrine with Neoplatonic philosophy, famously arguing for "faith seeking understanding" and explaining evil as a privation resulting from human free will.',
       actionItem: 'Read an excerpt from Augustine\'s *Confessions* or *City of God*. Identify how he uses both personal experience and philosophical reasoning to support his arguments.',
-      quiz: {
-        question: 'Which statement best encapsulates Augustine\'s view on the relationship between faith and reason?',
-        options: [
-          'Faith is a necessary prerequisite for true understanding, guiding reason towards divine truths.',
-          'Reason is entirely separate from faith and can achieve truth independently.',
-          'Faith is a blind acceptance that negates the need for rational inquiry.',
-          'Reason always precedes faith, leading to belief only after complete intellectual proof.',
-        ],
-        correct: 0,
-        explanation: 'Augustine famously stated, "I believe in order that I may understand" ("credo ut intelligam"). For him, faith provides the initial trust and framework within which reason can then operate to deepen and clarify understanding of divine truths.',
-      },
     },
   },
   {
@@ -802,17 +638,6 @@ Aquinas's ethics are teleological, meaning they are goal-oriented. All human act
 **Key Concept**: Aquinas’s philosophy achieved a grand synthesis of Aristotelian reason and Christian faith, most notably through his theory of natural law, which posits that universal moral principles are discoverable through human reason by reflecting on our natural inclinations towards good.`,
       keyTakeaway: 'Thomas Aquinas integrated Aristotelian philosophy with Christian theology, arguing that faith and reason are complementary paths to truth, and developed the theory of natural law as a rational basis for universal moral principles.',
       actionItem: 'Consider a modern ethical dilemma. How might Aquinas\'s natural law theory be applied to analyze the situation and suggest a moral course of action?',
-      quiz: {
-        question: 'According to Aquinas, what is natural law?',
-        options: [
-          'The part of God\'s eternal law discoverable by human reason, based on our natural inclinations towards good.',
-          'A set of divine commands revealed directly through scripture and prophetic visions.',
-          'Laws enacted by human governments to maintain social order and prevent chaos.',
-          'Subjective moral feelings that vary from person to person and culture to culture.',
-        ],
-        correct: 0,
-        explanation: 'Aquinas defined natural law as the participation of rational creatures in the eternal law. It is the moral order inherent in creation, discoverable through human reason by reflecting on our fundamental inclinations, such as self-preservation, procreation, and the pursuit of truth.',
-      },
     },
   },
   {
@@ -852,17 +677,6 @@ This method, exemplified in Aquinas's *Summa Theologica*, fostered intellectual 
 **Key Concepts**: The Problem of Universals debated whether general concepts exist independently (Realism) or are merely names (Nominalism). The Scholastic Method was the systematic, dialectical approach used to resolve such complex philosophical and theological questions through reasoned argumentation and reconciliation of authorities.`,
       keyTakeaway: 'The Problem of Universals debated the reality of general concepts, leading to Realist and Nominalist positions, while the Scholastic Method provided a rigorous, dialectical framework for medieval philosophical inquiry.',
       actionItem: 'Choose a universal concept (e.g., "justice" or "beauty"). Argue for a realist position, then a nominalist position, and finally a conceptualist position regarding its existence. Which do you find most convincing?',
-      quiz: {
-        question: 'Which of the following best describes William of Ockham\'s nominalist position on universals?',
-        options: [
-          'Universals are mere names or mental constructs; only individual things truly exist.',
-          'Universals exist independently as perfect Forms in a separate realm.',
-          'Universals exist within particulars and also as divine ideas in God\'s mind.',
-          'Universals are concepts in the human mind, reflecting objective similarities but not existing independently.',
-        ],
-        correct: 0,
-        explanation: 'William of Ockham was a prominent nominalist. He argued that universals are simply mental concepts or words we use to categorize individual things, and that only individual, particular entities have true existence. This stance is famously linked to Ockham\'s Razor, which advocates for parsimony in explanation.',
-      },
     },
   },
   {
@@ -902,17 +716,6 @@ The 'Respondeo' would then involve the philosopher's synthesis, perhaps distingu
 **Key Insight**: The scholastic method encourages a thorough, balanced, and logical approach to philosophical inquiry, forcing engagement with diverse perspectives and leading to nuanced conclusions.`,
       keyTakeaway: 'The scholastic method provides a robust framework for dissecting complex philosophical questions by systematically presenting arguments for and against, leading to a reasoned and nuanced synthesis.',
       actionItem: 'Using the "Quaestio: Is it possible for human beings to know God through natural reason alone?" as a guide, draft your own "Respondeo." Synthesize the arguments, distinguish between points, and formulate your own reasoned conclusion, addressing the initial objections.',
-      quiz: {
-        question: 'What is the primary purpose of the "Sed contra" section in the scholastic method?',
-        options: [
-          'To present arguments that contradict the initial proposition or the "Videtur quod sic" arguments.',
-          'To state the master\'s final conclusion on the quaestio.',
-          'To provide historical context for the philosophical debate.',
-          'To list all the sources and authorities cited in the discussion.',
-        ],
-        correct: 0,
-        explanation: 'The "Sed contra" (meaning "on the contrary" or "against") section is specifically designed to present arguments that oppose the initial affirmative proposition or the arguments previously made in favor of it. This ensures a comprehensive and dialectical approach to the question.',
-      },
     },
   },
   {
@@ -946,17 +749,6 @@ Machiavelli introduced the concept of *virtù* (not moral virtue, but a combinat
 **Key Contrast**: While Renaissance humanists like Erasmus sought moral and spiritual renewal through classical learning and civic virtue, Machiavelli offered a pragmatic, amoral analysis of power, prioritizing state stability and survival over traditional ethical concerns. Both, however, represent a decisive turn away from medieval scholasticism and towards a more anthropocentric view of the world.`,
       keyTakeaway: 'Renaissance Humanism, exemplified by Erasmus, focused on human potential and moral reform through classical learning, while Machiavelli\'s political realism prioritized power and state stability through pragmatic, often amoral, means.',
       actionItem: 'Compare and contrast the ideal leader according to Erasmus (implicitly, a virtuous, learned Christian ruler) and Machiavelli (a pragmatic, adaptable, and often ruthless prince). Which ideal do you think is more relevant or achievable in modern politics, and why?',
-      quiz: {
-        question: 'Which of the following is a key difference between Erasmus\'s humanism and Machiavelli\'s political philosophy?',
-        options: [
-          'Erasmus emphasized moral reform and Christian virtue, while Machiavelli prioritized state power and pragmatic action regardless of morality.',
-          'Erasmus advocated for a return to classical Greek texts, whereas Machiavelli focused solely on Roman political structures.',
-          'Erasmus believed in the inherent goodness of human nature, while Machiavelli saw humans as primarily rational and self-interested.',
-          'Erasmus rejected all forms of religious authority, while Machiavelli sought to integrate Church power with state power.',
-        ],
-        correct: 0,
-        explanation: 'Erasmus, as a Christian humanist, sought to use classical learning to promote moral and spiritual renewal. Machiavelli, on the other hand, divorced politics from traditional morality, advising rulers to act pragmatically and sometimes ruthlessly to maintain and expand their power, focusing on the realities of human nature and political life.',
-      },
     },
   },
   {
@@ -984,17 +776,6 @@ His skepticism was ultimately a form of intellectual humility, leading to tolera
 **Key Concept**: Montaigne's skepticism, expressed through his *Essays* and the motto "Que sais-je?", championed intellectual humility, questioning human certainty and demonstrating the variability of human experience and opinion, thereby fostering tolerance and paving the way for modern subjective inquiry.`,
       keyTakeaway: 'Michel de Montaigne\'s skepticism, embodied in his *Essays*, advocated for intellectual humility and self-reflection, questioning absolute certainty and highlighting the subjective nature of human knowledge, thereby influencing the transition to modern philosophy.',
       actionItem: 'Choose a strongly held belief you have. Spend 15 minutes trying to articulate arguments *against* that belief, or reasons why someone might reasonably disagree. How does this exercise in "self-doubt" change your perspective?',
-      quiz: {
-        question: 'What was Montaigne\'s primary philosophical aim with his *Essays*?',
-        options: [
-          'To demonstrate the variability of human opinion and the limits of human certainty through self-reflection.',
-          'To establish a new, definitive system of universal moral truths.',
-          'To prove the existence of God using purely rational arguments.',
-          'To critique the Protestant Reformation and reaffirm Catholic doctrine.',
-        ],
-        correct: 0,
-        explanation: 'Montaigne\'s *Essays* were a project of profound self-examination. His primary aim was to explore the vast range of human experience, customs, and beliefs, ultimately demonstrating the provisional and subjective nature of human knowledge and emphasizing intellectual humility, encapsulated by his motto "Que sais-je?"',
-      },
     },
   },
   {
@@ -1028,17 +809,6 @@ This period witnessed the gradual erosion of a unified, divinely ordered worldvi
 **The Great Transition**: The shift from Medieval to Renaissance philosophy represents a move from a theocentric, faith-driven, and authority-bound intellectual landscape to one increasingly anthropocentric, reason-oriented, and critically inquisitive, thereby laying the crucial foundations for the modern philosophical era.`,
       keyTakeaway: 'The transition from Medieval to Renaissance philosophy involved a profound shift from a theocentric, faith-based worldview to an anthropocentric one, emphasizing human reason, individual experience, and pragmatic political thought, thereby initiating early modern philosophy.',
       actionItem: 'Imagine you are a philosopher living in 1550. Write a short letter to a contemporary, explaining what you believe is the most significant philosophical change happening in your lifetime, citing at least two specific thinkers or ideas from this level.',
-      quiz: {
-        question: 'Which of the following best represents a radical departure from Medieval philosophy that emerged during the Renaissance?',
-        options: [
-          'The separation of political theory from traditional moral and religious ethics, as seen in Machiavelli.',
-          'The continued dominance of the scholastic method in all intellectual fields.',
-          'An unwavering belief in the absolute certainty of religious dogma and divine revelation.',
-          'A renewed interest in Plato\'s Forms as the ultimate reality, rejecting Aristotle entirely.',
-        ],
-        correct: 0,
-        explanation: 'Machiavelli\'s political realism, which divorced statecraft from traditional morality and religious ethics, was a radical departure from the medieval tradition that sought to integrate governance with Christian virtue. This shift signaled a move towards a more secular and pragmatic view of power, characteristic of the early modern era.',
-      },
     },
   },
 ];
@@ -1074,17 +844,6 @@ This level will delve into the arguments of these influential philosophers, expl
 **Key Concept**: The core distinction lies in the **origin of knowledge**: is it primarily from **reason** (rationalism) or **experience** (empiricism)? This foundational disagreement leads to vastly different conclusions about the nature of reality, morality, and even God. Understanding this initial split is crucial for appreciating the development of modern philosophy.`,
       keyTakeaway: 'Rationalism emphasizes reason and innate ideas as the source of knowledge, while Empiricism asserts that all knowledge originates from sensory experience.',
       actionItem: 'Consider a truth you hold to be certain (e.g., a mathematical truth, a moral principle). Do you believe you learned it through experience, or does it feel inherently true to your mind?',
-      quiz: {
-        question: 'Which of the following best describes the core tenet of Empiricism?',
-        options: [
-          'Knowledge is primarily derived from sensory experience.',
-          'Knowledge is primarily derived from innate ideas and reason.',
-          'Knowledge is a combination of both innate ideas and sensory experience in equal measure.',
-          'Knowledge is impossible to attain due to the limitations of human perception.',
-        ],
-        correct: 0,
-        explanation: 'Empiricism, as championed by philosophers like Locke and Hume, asserts that all knowledge ultimately stems from sensory experience. The mind is seen as a "blank slate" at birth, filled by perceptions.',
-      },
     },
   },
   {
@@ -1108,17 +867,6 @@ From this bedrock of self-awareness, Descartes sought to rebuild knowledge. He a
 **Key Concept**: Descartes' "Cogito, ergo sum" establishes the **thinking self** as the first indubitable truth. His method of doubt aimed to find a foundation for knowledge that could withstand even the most radical skepticism, leading to the rationalist emphasis on clear and distinct ideas as criteria for truth. His work profoundly influenced subsequent philosophy, setting the stage for the rationalist tradition.`,
       keyTakeaway: 'Descartes\' method of systematic doubt led him to the undeniable truth of his own existence as a thinking being ("Cogito, ergo sum"), which he used as the foundation for all subsequent knowledge.',
       actionItem: 'Choose one belief you hold (e.g., "the sky is blue" or "I am currently sitting"). Try to apply Descartes\' method of doubt to it. Can you genuinely doubt it? What makes it resistant or susceptible to doubt?',
-      quiz: {
-        question: 'What was the primary purpose of Descartes\' method of systematic doubt?',
-        options: [
-          'To prove that all knowledge is inherently uncertain and unknowable.',
-          'To establish a foundation of absolute certainty for knowledge.',
-          'To demonstrate the superiority of sensory experience over reason.',
-          'To argue for the existence of an evil demon as a literal entity.',
-        ],
-        correct: 1,
-        explanation: 'Descartes employed systematic doubt not to become a skeptic, but to find an absolutely certain starting point for knowledge. By doubting everything possible, he aimed to discover what, if anything, remained indubitable.',
-      },
     },
   },
   {
@@ -1146,17 +894,6 @@ Spinoza's work was highly controversial in his time, leading to his excommunicat
 **Key Concept**: Spinoza's **monism** asserts that there is only one infinite substance – God or Nature – which possesses infinite attributes (of which we perceive Thought and Extension). All individual things are merely modes of this single, deterministic substance.`,
       keyTakeaway: 'Spinoza argued for a radical monism where God and Nature are one and the same infinite substance, of which all existing things are merely modes or expressions, leading to a deterministic view of reality.',
       actionItem: 'Reflect on the idea of determinism. If all actions are necessary consequences of a single substance, what does that imply for personal responsibility or the concept of morality? How might Spinoza reconcile this with a meaningful life?',
-      quiz: {
-        question: 'According to Spinoza, what is the nature of "substance"?',
-        options: [
-          'There are two distinct substances: mind and matter.',
-          'Substance is an illusion created by our senses.',
-          'There is only one infinite substance, which is God or Nature.',
-          'Substance is a collection of individual, interacting units called monads.',
-        ],
-        correct: 2,
-        explanation: 'Spinoza\'s core philosophical tenet is monism, stating that there is only one, infinite, self-existent substance, which he identifies with both God and Nature. All other things are merely "modes" or expressions of this single substance.',
-      },
     },
   },
   {
@@ -1182,17 +919,6 @@ Leibniz also famously argued that this universe, with its pre-established harmon
 **Key Concept**: Leibniz's **monadology** posits that reality is composed of infinitely many simple, non-interacting, mind-like substances called monads. Their apparent interaction and the order of the universe are explained by **pre-established harmony**, orchestrated by God, who created the "best of all possible worlds."`,
       keyTakeaway: 'Leibniz proposed that reality consists of infinite, non-interacting "monads" whose apparent harmony is pre-established by God, creating the "best of all possible worlds."',
       actionItem: 'Imagine a complex clockwork mechanism. How does Leibniz\'s pre-established harmony differ from the idea of gears physically interacting? Consider how this concept might explain the apparent connection between your thoughts and your body\'s actions without direct causation.',
-      quiz: {
-        question: 'What does Leibniz\'s concept of "pre-established harmony" explain?',
-        options: [
-          'How monads physically interact with each other to form complex objects.',
-          'How God continuously intervenes to synchronize individual monads.',
-          'The apparent interaction and correspondence between non-interacting monads.',
-          'The origin of innate ideas within each monad.',
-        ],
-        correct: 2,
-        explanation: 'Pre-established harmony is Leibniz\'s solution to the problem of interaction between "windowless" monads. It posits that God created all monads to unfold in perfect synchronization, so their internal states and actions correspond as if they were interacting, without direct causal influence.',
-      },
     },
   },
   {
@@ -1232,17 +958,6 @@ This debate about innate ideas has had profound implications for education, psyc
 **Key Concept**: The **innate ideas debate** centers on whether the mind is born with certain pre-existing concepts and principles (Rationalism) or if it begins as a "tabula rasa" and acquires all knowledge solely through sensory experience and reflection (Empiricism).`,
       keyTakeaway: 'Rationalists argue for innate ideas as a source of fundamental knowledge, while empiricists like Locke propose the "tabula rasa," asserting that all knowledge is acquired through experience.',
       actionItem: 'Consider the concept of "justice." Do you believe the idea of justice is innate, something humans are born with a predisposition to understand, or is it entirely learned through societal norms, laws, and experiences? Write down a few points supporting each side of the argument for this specific concept.',
-      quiz: {
-        question: 'John Locke\'s concept of "tabula rasa" directly opposes which rationalist idea?',
-        options: [
-          'The existence of God.',
-          'The reliability of sensory experience.',
-          'The existence of innate ideas.',
-          'The method of systematic doubt.',
-        ],
-        correct: 2,
-        explanation: 'Locke\'s "tabula rasa," meaning "blank slate," is his direct refutation of the rationalist claim that humans are born with certain innate ideas or knowledge. He argued that the mind is empty at birth and all knowledge comes from experience.',
-      },
     },
   },
   {
@@ -1280,17 +995,6 @@ Hume's skepticism was a devastating blow to both rationalist claims of certain k
 **Key Concept**: Empiricism, beginning with Locke's "tabula rasa" and distinction between primary/secondary qualities, progressed to Berkeley's immaterialism ("to be is to be perceived") and culminated in Hume's radical skepticism regarding causation, induction, and the self, by tracing all ideas back to impressions.`,
       keyTakeaway: 'Locke established empiricism with "tabula rasa" and primary/secondary qualities; Berkeley radicalized it with immaterialism ("esse est percipi"); Hume pushed it to skepticism about causation, induction, and the self by reducing all ideas to impressions.',
       actionItem: 'Observe an object (e.g., a coffee mug). List its primary qualities (shape, size) and secondary qualities (color, temperature) according to Locke. Then, try to imagine the mug existing without being perceived by any mind, as Berkeley challenged. What difficulties arise?',
-      quiz: {
-        question: 'Which of the following statements would George Berkeley most likely agree with?',
-        options: [
-          'Material objects exist independently of human perception, but their qualities do not.',
-          'All ideas are ultimately derived from impressions, leading to skepticism about causation.',
-          'To be is to be perceived; therefore, material objects only exist as ideas in a mind.',
-          'The mind is a blank slate at birth, and all knowledge comes from sensation and reflection.',
-        ],
-        correct: 2,
-        explanation: 'Berkeley\'s core doctrine is immaterialism, encapsulated by "Esse est percipi" (To be is to be perceived). He argued that there is no material substance independent of mind, and physical objects are merely collections of ideas in the minds of perceivers, ultimately guaranteed by God.',
-      },
     },
   },
   {
@@ -1320,17 +1024,6 @@ Understanding this historical dialogue is crucial because it continues to resona
 **Key Takeaway**: The rationalist and empiricist traditions offered starkly different accounts of knowledge acquisition, culminating in Hume's skepticism which exposed the fragility of our knowledge foundations and prompted future philosophers like Kant to seek a synthesis.`,
       keyTakeaway: 'The rationalist and empiricist traditions offered starkly different accounts of knowledge acquisition, culminating in Hume\'s skepticism which exposed the fragility of our knowledge foundations and prompted future philosophers like Kant to seek a synthesis.',
       actionItem: 'Consider a specific scientific discovery (e.g., gravity, evolution, quantum mechanics). How would a rationalist explain our ability to understand this discovery (e.g., through mathematical reasoning, innate concepts)? How would an empiricist explain it (e.g., through observation, experimentation, data collection)? Which approach seems more dominant in modern science?',
-      quiz: {
-        question: 'Which philosopher is famously credited with attempting a synthesis of rationalism and empiricism?',
-        options: [
-          'René Descartes',
-          'John Locke',
-          'David Hume',
-          'Immanuel Kant',
-        ],
-        correct: 3,
-        explanation: 'Immanuel Kant was deeply influenced by both rationalist and empiricist thought, particularly by Hume\'s skepticism. He developed a critical philosophy that sought to reconcile the two, arguing that knowledge requires both sensory experience and innate mental categories for its structure.',
-      },
     },
   },
   {
@@ -1363,17 +1056,6 @@ The debate between rationalism and empiricism helps us frame the problem of AI c
 **Key Takeaway**: Applying rationalist and empiricist frameworks to AI consciousness highlights the fundamental disagreement on whether intelligence and consciousness arise from innate logical structures and deduction or solely from learned experience and observable behavior, challenging our definitions of mind and knowledge.`,
       keyTakeaway: 'Applying rationalist and empiricist frameworks to AI consciousness highlights the fundamental disagreement on whether intelligence and consciousness arise from innate logical structures and deduction or solely from learned experience and observable behavior, challenging our definitions of mind and knowledge.',
       actionItem: 'Choose either a rationalist or an empiricist perspective. Write a short argument (1-2 paragraphs) for why a highly advanced AI either *could* or *could not* achieve genuine consciousness, based solely on the tenets of your chosen philosophical tradition.',
-      quiz: {
-        question: 'Which of the following would be an empiricist\'s primary method for determining if an AI is truly intelligent or conscious?',
-        options: [
-          'Analyzing its internal logical architecture and algorithms for clear and distinct ideas.',
-          'Examining its capacity for deductive reasoning and innate conceptual understanding.',
-          'Observing its behavior, learning patterns, and how it processes sensory data (inputs).',
-          'Consulting a divine source to determine if it has an immaterial soul.',
-        ],
-        correct: 2,
-        explanation: 'Empiricists emphasize sensory experience and observable behavior as the source of knowledge. Therefore, they would primarily assess an AI\'s intelligence or consciousness by observing its outputs, how it learns from data, and its interactions with the world, rather than its internal, non-observable structures or innate ideas.',
-      },
     },
   },
 ];
@@ -1415,17 +1097,6 @@ His work laid the groundwork for **German Idealism**, a philosophical movement t
 Kant's project wasn't just about epistemology; it extended to ethics and aesthetics, creating a comprehensive philosophical system that profoundly influenced nearly all subsequent Western thought. His emphasis on human autonomy, duty, and the active role of the mind in shaping reality continues to be debated and explored today.`,
       keyTakeaway: 'Immanuel Kant initiated a "Copernican Revolution" in philosophy, arguing that our minds actively structure experience and thus bridging the divide between rationalism and empiricism, which then spurred the development of German Idealism.',
       actionItem: 'Reflect on how Kant\'s idea that our minds structure reality might change your perception of "objective truth." Is anything truly objective if it\'s filtered through our cognitive faculties?',
-      quiz: {
-        question: 'What was a primary philosophical challenge that spurred Immanuel Kant\'s critical philosophy?',
-        options: [
-          'David Hume\'s skepticism regarding causality and objective knowledge.',
-          'The rise of scientific materialism threatening religious belief.',
-          'The conflict between political absolutism and individual rights.',
-          'The debate between nominalism and realism concerning universals.',
-        ],
-        correct: 0,
-        explanation: 'Kant stated that David Hume\'s skepticism about causality "interrupted my dogmatic slumber," leading him to seek a new foundation for objective knowledge that could reconcile rationalism and empiricism.',
-      },
     },
   },
   {
@@ -1463,17 +1134,6 @@ Therefore, when we say "every event has a cause," we are not describing a featur
 **Key Concept**: Kant's transcendental idealism argues that synthetic a priori knowledge is possible because our minds, through innate forms of intuition and categories of understanding, actively structure our experience of the phenomenal world.`,
       keyTakeaway: 'Kant\'s distinction between phenomena and noumena, coupled with his explanation of synthetic a priori judgments, demonstrates how our minds actively structure our experience of reality through innate cognitive faculties.',
       actionItem: 'Consider a scientific law, like Newton\'s law of universal gravitation. How might Kant argue that our ability to understand and formulate such a law relies on a priori structures of our mind, rather than solely on empirical observation?',
-      quiz: {
-        question: 'According to Kant, what is the key difference between \'phenomena\' and \'noumena\'?',
-        options: [
-          'Phenomena are things-in-themselves; noumena are things as they appear to us.',
-          'Phenomena are things as they appear to us; noumena are things-in-themselves.',
-          'Phenomena are empirical observations; noumena are purely rational concepts.',
-          'Phenomena are sensory illusions; noumena are objective realities.',
-        ],
-        correct: 1,
-        explanation: 'Kant defined phenomena as objects as they appear to us, shaped by our senses and understanding. Noumena, or "things-in-themselves," are objects independent of our perception, which remain unknowable to us.',
-      },
     },
   },
   {
@@ -1517,17 +1177,6 @@ Kant presented several formulations of the Categorical Imperative, which he beli
 Kant's ethical system champions human autonomy – the idea that we are free to act morally by choosing to follow the rational moral law we prescribe for ourselves. This emphasis on duty, reason, and respect for persons has had an enormous and lasting impact on modern ethical thought, influencing human rights discourse and theories of justice.`,
       keyTakeaway: 'The Categorical Imperative is Kant\'s unconditional moral law, requiring actions to be based on universalizable maxims and to always treat humanity as an end, never merely as a means, thereby grounding ethics in duty and rational autonomy.',
       actionItem: 'Consider a common ethical dilemma, such as whether it\'s okay to lie to protect someone\'s feelings. How would Kant\'s Formula of Universal Law guide your decision? What about the Formula of Humanity?',
-      quiz: {
-        question: 'Which of the following best describes a Categorical Imperative in Kant\'s ethics?',
-        options: [
-          'A command that tells you what you should do to achieve a particular goal.',
-          'An unconditional moral command that applies to all rational beings, regardless of their desires.',
-          'A moral principle derived from observing the consequences of actions.',
-          'A subjective rule of thumb that guides individual behavior.',
-        ],
-        correct: 1,
-        explanation: 'A Categorical Imperative is an absolute and unconditional command of reason that dictates what one *must* do, universally and necessarily, without reference to any particular ends or desires. It is distinct from hypothetical imperatives, which are conditional.',
-      },
     },
   },
   {
@@ -1565,17 +1214,6 @@ Fichte's philosophy places a strong emphasis on **freedom** and **moral action**
 Fichte's radical idealism profoundly influenced later German Idealists, particularly Schelling and Hegel, who would both engage with and transform his ideas about the Absolute and its unfolding. His emphasis on the active, striving nature of consciousness also resonated with later existentialist thinkers.`,
       keyTakeaway: 'Fichte developed Kant\'s idealism by positing the Absolute Ego as the self-positing origin of both consciousness and the external world, emphasizing freedom and moral striving as core to human existence.',
       actionItem: 'Consider how Fichte\'s idea of the Ego positing the Non-Ego might relate to our experience of overcoming challenges. When you face a difficult task, do you feel like you are "creating" the challenge by engaging with it, and then "overcoming" it through your own active will?',
-      quiz: {
-        question: 'According to Fichte, what is the primary act of the Absolute Ego?',
-        options: [
-          'To passively receive impressions from the external world.',
-          'To deduce logical truths from innate ideas.',
-          'To posit itself as existing, thereby establishing its own being.',
-          'To discover the objective laws of nature through scientific observation.',
-        ],
-        correct: 2,
-        explanation: 'Fichte argued that the fundamental act of the Absolute Ego is to posit itself, meaning it establishes its own existence through an act of self-consciousness. This self-positing is the ultimate ground of all reality and knowledge in his system.',
-      },
     },
   },
   {
@@ -1627,17 +1265,6 @@ Based on your analysis, which option aligns more closely with Kantian ethical pr
 **Key Takeaway**: Kantian ethics demands a rigorous assessment of actions based on their universalizability and respect for human dignity, often leading to conclusions that prioritize individual rights and moral duty over purely utilitarian outcomes.`,
       keyTakeaway: 'Kantian ethics demands rigorous assessment of actions based on universalizability and respect for human dignity, prioritizing individual rights and moral duty over utilitarian outcomes.',
       actionItem: 'Write down your analysis for the AI healthcare scenario. Discuss which option Kant would endorse and why, referencing the specific formulations of the Categorical Imperative. Then, consider if you personally agree with Kant\'s conclusion in this case.',
-      quiz: {
-        question: 'When applying the Formula of Humanity to an ethical dilemma, what is the primary question to ask?',
-        options: [
-          'Will this action produce the greatest good for the greatest number?',
-          'Does this action treat any individual solely as a tool or object, rather than recognizing their inherent worth?',
-          'Is this action in line with my personal desires and inclinations?',
-          'Will this action lead to the most efficient outcome?',
-        ],
-        correct: 1,
-        explanation: 'The Formula of Humanity commands us to treat humanity, both in ourselves and others, never merely as a means, but always as an end. The primary question is whether an action respects the inherent dignity and rational autonomy of individuals, or if it reduces them to mere instruments for another\'s goals.',
-      },
     },
   },
   {
@@ -1678,17 +1305,6 @@ The *Phenomenology* shows how every stage of consciousness, from immediate sense
 Hegel's philosophy, though notoriously difficult, exerted an immense influence on subsequent thinkers, including Karl Marx (who inverted Hegel's idealism into historical materialism), existentialists, and critical theorists. His emphasis on history, totality, and the interconnectedness of ideas continues to shape contemporary thought.`,
       keyTakeaway: 'Hegel\'s philosophy describes reality as the Absolute Spirit unfolding dialectically through thesis, antithesis, and synthesis, a process of historical and conceptual development towards complete self-knowledge, as shown in the *Phenomenology of Spirit*.',
       actionItem: 'Think about a major historical or social change (e.g., the Civil Rights Movement, the rise of the internet). Can you identify elements of a Hegelian dialectic (thesis, antithesis, synthesis) in its development?',
-      quiz: {
-        question: 'What is the core mechanism of Hegel\'s dialectical method?',
-        options: [
-          'Deductive reasoning from self-evident axioms.',
-          'Empirical observation and inductive generalization.',
-          'A process of development through the conflict and resolution of opposing ideas (thesis, antithesis, synthesis).',
-          'Subjective intuition leading to immediate, unmediated knowledge.',
-        ],
-        correct: 2,
-        explanation: 'Hegel\'s dialectical method involves the progression of ideas or historical stages through a three-part structure: an initial concept (thesis), its opposition or negation (antithesis), and their resolution into a higher, more comprehensive stage (synthesis). This process drives the unfolding of the Absolute Spirit.',
-      },
     },
   },
   {
@@ -1724,17 +1340,6 @@ Despite their profound influence, German Idealism also drew significant criticis
 **Key Takeaway**: German Idealism, initiated by Kant, profoundly reshaped Western philosophy by emphasizing the active role of the mind in constituting reality, influencing diverse fields while also attracting significant criticisms that spurred new philosophical directions, notably Schopenhauer's pessimistic philosophy of the Will.`,
       keyTakeaway: 'Dive into the complex and influential philosophy of G.W.F. Hegel, exploring his concept of the dialectic and the journey of consciousness in the *Phenomenology of Spirit*.',
       actionItem: 'Consider a contemporary debate (e.g., artificial intelligence, environmental ethics, social justice). How might the concepts of "autonomy" (Kant), "self-positing" (Fichte), or "dialectical development" (Hegel) offer different perspectives or analytical tools for understanding it?',
-      quiz: {
-        question: 'Which of the following philosophical movements or thinkers was *not* a direct proponent of German Idealism, but rather offered a significant critique or alternative?',
-        options: [
-          'Johann Gottlieb Fichte',
-          'Arthur Schopenhauer',
-          'G.W.F. Hegel',
-          'Friedrich Schelling',
-        ],
-        correct: 1,
-        explanation: 'While deeply influenced by Kant, Arthur Schopenhauer developed a pessimistic philosophy centered on the irrational "Will" as the thing-in-itself, offering a stark contrast to the rational and optimistic trajectories of Fichte, Schelling, and Hegel, who are considered the core figures of German Idealism.',
-      },
     },
   },
   {
@@ -1778,17 +1383,6 @@ How would Kant, Fichte, and Hegel each interpret this artist's act of freedom?
 **Key Takeaway**: Kant, Fichte, and Hegel each offer distinct yet interconnected understandings of freedom, ranging from Kant's autonomous adherence to moral law, to Fichte's active, self-positing striving, and Hegel's historical self-realization within an ethical community.`,
       keyTakeaway: 'Reflect on the profound and multifaceted legacy of Kant and the German Idealists, examining their lasting influence on philosophy, science, and culture, as well as the criticisms they faced.',
       actionItem: 'Write a short essay (200-300 words) discussing how Kant, Fichte, and Hegel would interpret the artist\'s act of freedom in the provided scenario. Highlight the unique aspects of each philosopher\'s perspective.',
-      quiz: {
-        question: 'Which philosopher among Kant, Fichte, and Hegel would most strongly emphasize freedom as an infinite, active "striving" of the Ego against self-imposed limitations?',
-        options: [
-          'Immanuel Kant',
-          'G.W.F. Hegel',
-          'Johann Gottlieb Fichte',
-          'Arthur Schopenhauer',
-        ],
-        correct: 2,
-        explanation: 'Fichte\'s philosophy centers on the Absolute Ego\'s continuous, infinite striving to overcome the limitations of the Non-Ego, viewing this dynamic activity as the essence of freedom and self-realization. Kant focused on freedom as rational autonomy and adherence to moral law, while Hegel saw it as the historical self-realization of Spirit within an ethical community.',
-      },
     },
   },
 ];
@@ -1826,17 +1420,6 @@ In this level, we'll grapple with fundamental debates, such as whether moral tru
 Understanding these disciplines provides critical tools for navigating complex real-world dilemmas, from personal choices to global policy decisions. Prepare to challenge your assumptions about what is right, fair, and just.`,
       keyTakeaway: 'Ethics examines individual morality, while political philosophy questions the justice and legitimacy of societal structures, with both fields often overlapping and addressing fundamental human concerns.',
       actionItem: 'Reflect on a recent news story involving a moral or political dilemma. What fundamental ethical or political questions does it raise for you?',
-      quiz: {
-        question: 'Which of the following best describes the primary focus of political philosophy?',
-        options: [
-          'Investigating the nature of moral judgment and individual conduct.',
-          'Examining fundamental questions about the state, government, justice, and rights.',
-          'Analyzing the history of philosophical thought from ancient Greece to the present.',
-          'Studying the principles of logical reasoning and argumentation.',
-        ],
-        correct: 1,
-        explanation: 'Political philosophy primarily concerns itself with the organization and justification of society and the state, including concepts like justice, rights, and legitimate governance. Individual moral judgment falls under ethics.',
-      },
     },
   },
   {
@@ -1872,17 +1455,6 @@ There are two main branches of utilitarianism:
 Despite its criticisms, utilitarianism remains a powerful and influential ethical framework, widely applied in economics, public policy, and everyday moral reasoning.`,
       keyTakeaway: 'Utilitarianism is a consequentialist ethical theory where the morally right action is the one that produces the greatest happiness or good for the greatest number of people.',
       actionItem: 'Consider a public policy decision (e.g., building a new highway, funding a specific medical treatment). How would a utilitarian approach analyze this decision? What would be the predicted \'greatest good\'?',
-      quiz: {
-        question: 'Which of the following scenarios best illustrates the core principle of utilitarianism?',
-        options: [
-          'A person always tells the truth, regardless of the consequences, because they believe honesty is an absolute moral duty.',
-          'A government decides to build a new hospital in a remote area, even though it will only benefit a small number of people, because it fulfills a promise made to that community.',
-          'A company chooses to implement a new production method that slightly reduces profits but significantly improves the working conditions and safety for its employees and also reduces environmental pollution.',
-          'An individual follows religious commandments strictly, believing these rules are divinely ordained and therefore inherently good.',
-        ],
-        correct: 2,
-        explanation: 'Utilitarianism seeks to maximize overall well-being. The company\'s decision, by improving conditions for employees and reducing pollution, generates the greatest good for the greatest number, even if it impacts profit.',
-      },
     },
   },
   {
@@ -1920,17 +1492,6 @@ Central to Kant's ethics is the **Categorical Imperative**, a supreme principle 
 Despite its challenges, Kant's deontological framework remains incredibly influential, particularly in discussions of human rights, justice, and the foundations of moral obligation.`,
       keyTakeaway: 'Deontological ethics, exemplified by Kant, argues that moral actions are based on duty and adherence to universal moral rules (like the Categorical Imperative), not on their consequences.',
       actionItem: 'Think of a situation where telling a lie might lead to a positive outcome (e.g., to spare someone\'s feelings). How would Kant\'s Categorical Imperative analyze this action? Would it be considered moral?',
-      quiz: {
-        question: 'According to Kant\'s Categorical Imperative (Formula of Humanity), why is it wrong to use a person merely as a means to an end?',
-        options: [
-          'Because doing so would likely lead to negative consequences for society as a whole.',
-          'Because it violates a universal law that would contradict itself if universalized.',
-          'Because every rational being possesses inherent dignity and value and should be treated as an end in themselves.',
-          'Because it prevents the maximization of happiness for the greatest number of people.',
-        ],
-        correct: 2,
-        explanation: 'The Formula of Humanity states that we must treat humanity, whether in ourselves or others, never merely as a means but always as an end. This is because rational beings have inherent dignity and are valuable in themselves, not just for what they can do for others.',
-      },
     },
   },
   {
@@ -1958,17 +1519,6 @@ Different philosophers imagined the **state of nature** and the resulting ideal 
 **Key Takeaway**: Social contract theory attempts to explain the origin of government and the obligations of citizens by imagining a hypothetical agreement among individuals. While differing on the details of the state of nature and the terms of the contract, these theories all seek to justify political authority and the moral rules that govern society.`,
       keyTakeaway: 'Social contract theory proposes that political authority and moral rules derive their legitimacy from a mutual agreement among individuals, who consent to give up some freedoms for societal order and protection of rights.',
       actionItem: 'Imagine you are tasked with creating a new society from scratch. Based on the ideas of Hobbes, Locke, and Rousseau, what kind of government would you establish, and what would be the core principles of its social contract?',
-      quiz: {
-        question: 'How did John Locke\'s view of the "state of nature" differ significantly from Thomas Hobbes\'s?',
-        options: [
-          'Locke believed the state of nature was a utopian ideal, while Hobbes saw it as a state of perfect harmony.',
-          'Locke believed individuals in the state of nature possessed natural rights and were governed by natural law, while Hobbes described it as a chaotic "war of all against all" without morality.',
-          'Locke argued that the state of nature was a historical period that actually occurred, whereas Hobbes considered it purely hypothetical.',
-          'Locke thought the state of nature would lead to an absolute monarchy, while Hobbes advocated for direct democracy.',
-        ],
-        correct: 1,
-        explanation: 'Locke saw the state of nature as governed by natural law and individuals possessing natural rights, though enforcement was imperfect. Hobbes, conversely, depicted it as a brutal, lawless "war of all against all," necessitating an absolute sovereign for peace.',
-      },
     },
   },
   {
@@ -2012,17 +1562,6 @@ Consider a slight modification: You are on a bridge overlooking the tracks. A tr
 **Key Insight**: The Trolley Problem reveals a tension between our consequentialist inclinations (save the most lives) and our deontological intuitions (don't actively kill an innocent person). It forces us to confront how different ethical frameworks lead to different conclusions in morally ambiguous situations.`,
       keyTakeaway: 'The Trolley Problem highlights the tension between utilitarianism (maximizing good outcomes) and deontology (adhering to moral duties and not using individuals as mere means), demonstrating how different ethical frameworks lead to contrasting moral judgments in dilemmas.',
       actionItem: 'Consider a real-world dilemma where a choice must be made between two undesirable outcomes (e.g., allocating limited medical resources, environmental policy). How would a utilitarian and a deontologist each argue for their preferred solution?',
-      quiz: {
-        question: 'In the classic Trolley Problem, a utilitarian would most likely argue for which action?',
-        options: [
-          'Doing nothing, as actively causing a death is always wrong.',
-          'Pulling the lever to divert the trolley, saving five lives at the cost of one.',
-          'Consulting the five people on the main track for their consent before making a decision.',
-          'Sacrificing oneself to save both groups of people.',
-        ],
-        correct: 1,
-        explanation: 'A utilitarian would prioritize the outcome that maximizes overall well-being. Saving five lives at the cost of one results in a net gain of four lives, which is considered the greatest good for the greatest number, aligning with utilitarian principles.',
-      },
     },
   },
   {
@@ -2064,17 +1603,6 @@ Communitarians contend that the liberal emphasis on individual rights, autonomy,
 These theories offer powerful, yet often conflicting, blueprints for how we might structure our societies, balance individual freedom with collective well-being, and define what truly constitutes justice.`,
       keyTakeaway: 'Rawls\'s theory of justice advocates for principles chosen behind a "Veil of Ignorance" to ensure fairness, while libertarianism prioritizes individual liberty and minimal state intervention, and communitarianism emphasizes the constitutive role of community and shared values.',
       actionItem: 'Consider a specific social policy debate (e.g., universal basic income, affirmative action, public funding for arts). How would Rawls, a libertarian, and a communitarian likely argue for or against it?',
-      quiz: {
-        question: 'According to John Rawls\'s "Difference Principle," when are social and economic inequalities considered just?',
-        options: [
-          'Only when they are entirely eliminated through redistribution.',
-          'When they are attached to positions open to all and benefit the most talented individuals in society.',
-          'When they result from a purely free market without any government intervention.',
-          'When they are arranged to be to the greatest benefit of the least advantaged members of society.',
-        ],
-        correct: 3,
-        explanation: 'The Difference Principle states that social and economic inequalities are permissible only if they benefit the least advantaged members of society, ensuring that even those at the bottom are better off than they would be under a perfectly equal distribution.',
-      },
     },
   },
   {
@@ -2119,17 +1647,6 @@ Proponents of moral objectivism often point to:
 **The Implications**: The debate between relativism and objectivism has profound implications for how we engage in ethical discussions, how we approach international relations, and how we understand the possibility of universal human rights. If there are no objective moral truths, then how can we condemn genocide or advocate for universal justice? If there are objective truths, how do we discover and agree upon them in a diverse world? This reflection encourages you to consider your own stance on these fundamental questions.`,
       keyTakeaway: 'Moral objectivism asserts universal moral truths, while moral relativism claims morality is dependent on culture or individual perspective, with profound implications for ethical judgment and universal values.',
       actionItem: 'Reflect on a moral value you hold strongly (e.g., honesty, compassion, justice). Do you believe this value is universally true, or is its truth conditional on your culture or personal beliefs? What are the implications of your answer?',
-      quiz: {
-        question: 'Which of the following is a common criticism leveled against moral relativism?',
-        options: [
-          'It is too rigid and fails to account for the diversity of moral practices.',
-          'It implies that moral progress is impossible and makes it difficult to criticize harmful practices in any culture.',
-          'It overly emphasizes universal human rights, neglecting cultural differences.',
-          'It relies too heavily on a single, objective source of moral truth.',
-        ],
-        correct: 1,
-        explanation: 'A significant criticism of moral relativism is that if all moral judgments are relative to a culture, then there is no objective standard by which to judge moral progress or to criticize practices within any culture, even those considered harmful by external standards.',
-      },
     },
   },
   {
@@ -2166,17 +1683,6 @@ Imagine the world faces a new, unprecedented global crisis – perhaps a rapidly
 This challenge requires you to not just recall the definitions of these theories but to critically synthesize them. There are no easy answers, and different philosophical lenses will lead to different, equally defensible, conclusions. The complexity of this task underscores why ethics and political philosophy remain vital fields of inquiry.`,
       keyTakeaway: 'Designing a just global society requires synthesizing various ethical and political philosophies, grappling with the tension between universal principles and cultural diversity, and balancing individual rights with collective duties on a global scale.',
       actionItem: 'Formulate a personal ethical stance on a complex global issue (e.g., climate change refugees, global wealth inequality, pandemic response). Justify your stance by explicitly referencing at least two ethical or political philosophies learned in this level.',
-      quiz: {
-        question: 'When attempting to design a just global society, which philosophical concept would most directly address the challenge of establishing universal principles despite diverse cultural values?',
-        options: [
-          'Jeremy Bentham\'s felicific calculus, by quantifying pleasure and pain across cultures.',
-          'John Locke\'s emphasis on the right to private property, as a universal economic principle.',
-          'The debate between moral relativism and objectivism, as it directly questions the possibility of universal moral truths.',
-          'Robert Nozick\'s entitlement theory, by focusing on just acquisition and transfer of holdings.',
-        ],
-        correct: 2,
-        explanation: 'The core challenge of establishing universal principles for a global society directly confronts the tension between moral relativism (morality is culture-dependent) and moral objectivism (morality is universal). Addressing this debate is crucial for determining whether universal moral principles are even possible or justifiable.',
-      },
     },
   },
 ];
@@ -2210,17 +1716,6 @@ The early 20th century witnessed a profound shift in Western philosophy, moving 
 Both movements share a concern with the lived human experience, rejecting abstract systems that detach philosophy from life. While phenomenology provides a method for describing experience, existentialism often explores the ethical and psychological implications of that experience, particularly concerning freedom, responsibility, anxiety, and the search for authentic existence in a seemingly meaningless world. They challenge us to look inward and take responsibility for who we are and who we become.`,
       keyTakeaway: 'Existentialism and Phenomenology both prioritize subjective human experience and individual responsibility, with phenomenology offering a method for understanding consciousness and existentialism exploring the ethical implications of freedom.',
       actionItem: 'Think about a time you made a significant personal choice. How did you feel before, during, and after? Was there a sense of burden or freedom?',
-      quiz: {
-        question: 'Which of the following best describes the core shared concern of Existentialism and Phenomenology?',
-        options: [
-          'The objective structure of reality independent of human consciousness.',
-          'The historical development of societal norms and institutions.',
-          'The subjective experience of human existence and the search for meaning.',
-          'The logical analysis of language and scientific propositions.',
-        ],
-        correct: 2,
-        explanation: 'Both Existentialism and Phenomenology fundamentally shifted philosophical focus towards the subjective experience of being human, emphasizing individual consciousness, freedom, and the creation of meaning, rather than objective, external realities or linguistic structures.',
-      },
     },
   },
   {
@@ -2244,17 +1739,6 @@ It is in the **religious stage** that the individual confronts the ultimate chal
 This anxiety arises from the realization of infinite possibilities and the burden of absolute freedom to choose, coupled with the uncertainty of the outcome and the lack of a universal guide. It's the dread of having to become oneself, to choose one's own path without guarantees. For Kierkegaard, this anxiety is not something to be avoided but a necessary catalyst for achieving authentic selfhood and making genuine, personal commitments. The leap of faith, whether towards God or a deeply personal commitment, is an act of radical subjectivity that defines the individual.`,
       keyTakeaway: 'Kierkegaard argued that true individual existence requires a "leap of faith" beyond rational and ethical systems, driven by existential anxiety and leading to a unique, subjective commitment.',
       actionItem: 'Reflect on a time you made a significant decision that felt irrational or went against conventional wisdom. What was the source of that conviction, and what anxieties did you face?',
-      quiz: {
-        question: 'According to Kierkegaard, what is the primary characteristic of the "leap of faith"?',
-        options: [
-          'It is a rational deduction based on empirical evidence.',
-          'It is a communal decision made in agreement with societal norms.',
-          'It is a passionate, subjective commitment that transcends rational and ethical understanding.',
-          'It is an aesthetic choice made for immediate pleasure and gratification.',
-        ],
-        correct: 2,
-        explanation: 'Kierkegaard defined the leap of faith as a profound, subjective commitment that goes beyond the bounds of both reason and conventional ethics. It is a passionate choice made by the individual, often in the face of anxiety, without the comfort of objective proof or universal ethical guidelines.',
-      },
     },
   },
   {
@@ -2278,17 +1762,6 @@ Nietzsche argued that moral systems are not divinely ordained or universally tru
 Nietzsche called for a **"revaluation of all values,"** urging individuals to critically examine and overcome inherited moral frameworks and create their own, life-affirming values. This process is embodied in the concept of the **Übermensch** (Overman or Superman), an ideal figure who transcends conventional morality, embraces suffering, and creates their own meaning and values through an affirmation of life. The thought experiment of **eternal recurrence** – imagining living the same life endlessly – serves as a test: would you affirm this life if you had to relive it infinitely? For Nietzsche, the Übermensch would answer "yes," embracing every moment with joyful affirmation.`,
       keyTakeaway: 'Nietzsche declared "God is dead," positing the "will to power" as life\'s fundamental drive, and called for a "revaluation of values" to overcome slave morality and create meaning through the Übermensch.',
       actionItem: 'Identify a widely accepted moral value in your society. How might it have originated? Does it serve to empower or constrain individuals, according to Nietzsche\'s framework?',
-      quiz: {
-        question: 'According to Nietzsche, what is the "will to power"?',
-        options: [
-          'A desire to dominate and oppress weaker individuals.',
-          'The fundamental drive for growth, overcoming, self-mastery, and creation in all living things.',
-          'A psychological complex stemming from childhood trauma.',
-          'The societal force that establishes and maintains order and hierarchy.',
-        ],
-        correct: 1,
-        explanation: 'Nietzsche\'s "will to power" is a broader concept than mere domination; it\'s the fundamental drive towards strength, enhancement, and the affirmation of life. It encompasses self-overcoming, creativity, and the striving for excellence, not just aggression.',
-      },
     },
   },
   {
@@ -2312,17 +1785,6 @@ A core concept in phenomenology is **intentionality**. Following his teacher Fra
 Through the \`epoché\` and the analysis of intentionality, Husserl sought to uncover the \`essences\` of phenomena – not in the Platonic sense of transcendent forms, but as the invariant structures that make a conscious experience what it is. For example, the essence of 'perception' involves a certain structure of appearing, no matter what is perceived. This method provided a powerful framework for subsequent philosophers, particularly the existentialists like Heidegger and Sartre, who adapted and transformed Husserl's insights to explore human existence, freedom, and meaning. His work laid the groundwork for understanding the structure of lived experience, emphasizing that knowledge begins not with objective facts, but with how those facts are constituted in our consciousness.`,
       keyTakeaway: 'Husserl\'s phenomenology, through its method of `epoché` and the concept of `intentionality`, aims to rigorously describe the essential structures of conscious experience as they appear, "to the things themselves."',
       actionItem: 'Choose a simple object in your immediate environment (e.g., a cup, a pen). For two minutes, try to observe it without thinking about its name, its purpose, or its scientific properties. Just focus on its pure appearance: colors, shapes, textures, light. What do you notice?',
-      quiz: {
-        question: 'What is the primary purpose of Husserl\'s `epoché` or phenomenological reduction?',
-        options: [
-          'To prove the objective existence of the external world.',
-          'To suspend natural assumptions about the world to focus purely on phenomena as they appear to consciousness.',
-          'To reduce all experiences to their underlying psychological causes.',
-          'To establish universal ethical principles through rational deduction.',
-        ],
-        correct: 1,
-        explanation: 'The `epoché` is Husserl\'s method for "bracketing" or suspending our ordinary, uncritical beliefs about the world. This allows philosophers to focus solely on the pure appearance of phenomena in consciousness, without being distracted by assumptions about their objective existence or scientific properties.',
-      },
     },
   },
   {
@@ -2348,17 +1810,6 @@ To avoid the burden of radical freedom and responsibility, individuals often res
 Sartre argued that to live authentically is to embrace our radical freedom, acknowledge our responsibility, and make choices with full awareness of our role in creating our own essence. It's a call to constantly transcend our past and present circumstances, to define ourselves anew with every act.`,
       keyTakeaway: 'Sartre\'s "existence precedes essence" means humans are radically free and responsible for creating their own meaning, and denying this freedom is "bad faith."',
       actionItem: 'Reflect on a situation where you felt compelled to act in a certain way due to a role (e.g., student, employee, parent). Did you feel a sense of internal conflict or a desire to act differently? How might Sartre analyze your behavior in terms of "bad faith" or authentic freedom?',
-      quiz: {
-        question: 'What does Sartre mean by "existence precedes essence" for humans?',
-        options: [
-          'Humans are born with a predetermined nature or purpose that they must discover.',
-          'Humans exist first as conscious beings and then define their own nature and purpose through their choices and actions.',
-          'Humans are essentially objects, defined by their physical properties and functions.',
-          'Humans only exist as part of a larger, collective essence or spirit.',
-        ],
-        correct: 1,
-        explanation: 'Sartre\'s core idea is that humans are not born with a pre-defined "essence" or purpose. Instead, we first exist as conscious beings, and it is through our choices, actions, and commitments that we create and define our own essence and meaning in the world. We are responsible for who we become.',
-      },
     },
   },
   {
@@ -2387,17 +1838,6 @@ The path to **authenticity** for Dasein lies in confronting its own finitude, sp
 Authenticity is not a moral state but an existential one: it means taking ownership of one's thrownness and projecting oneself into one's own possibilities, facing the anxiety that accompanies this freedom, and accepting the finitude of one's existence. Heidegger's work profoundly influenced existentialism and continental philosophy, challenging us to re-think our most basic understanding of what it means "to be."`,
       keyTakeaway: 'Heidegger\'s `Dasein` is `Being-in-the-world`, characterized by `thrownness` and a tendency to `fallenness`, with `authenticity` achieved by confronting `Being-towards-death` and taking ownership of one\'s existence.',
       actionItem: 'Consider an aspect of your life where you feel you\'re simply doing what "one" does (e.g., career path, social activities). How might you challenge this "fallenness" and make a choice that aligns more with your own unique possibilities, even if it brings anxiety?',
-      quiz: {
-        question: 'According to Heidegger, what is `Dasein`?',
-        options: [
-          'A universal human essence shared by all individuals.',
-          'The objective, material world independent of human consciousness.',
-          'Human existence, characterized by its unique relationship to Being and its own possibilities.',
-          'A scientific term for the human brain and its functions.',
-        ],
-        correct: 2,
-        explanation: 'For Heidegger, `Dasein` is the specific term for human existence, emphasizing that humans are the beings for whom Being itself is an issue. Dasein is distinct from other beings because it is capable of reflecting on its own existence and its possibilities, constantly engaging with the question of "what it means to be."',
-      },
     },
   },
   {
@@ -2424,17 +1864,6 @@ Camus illustrates this revolt through the ancient Greek myth of **Sisyphus**, co
 Camus imagines Sisyphus finding joy in the very act of pushing the stone, in his conscious defiance. "The struggle itself toward the heights is enough to fill a man's heart. One must imagine Sisyphus happy." This isn't naive optimism, but a profound affirmation of life *despite* its inherent meaninglessness. By acknowledging the lack of external purpose, we become free to create our own values and live with intense awareness, embracing the present moment and the beauty of human experience. The absurd demands that we live without appeal, without hope for an afterlife or ultimate redemption, but with a passionate embrace of the finite, present existence.`,
       keyTakeaway: 'Camus\'s absurdism highlights the clash between humanity\'s search for meaning and the universe\'s indifference, advocating for `revolt`, `freedom`, and `passion` in embracing this absurdity, exemplified by the defiant joy of Sisyphus.',
       actionItem: 'Think about a repetitive or seemingly meaningless task you regularly perform. How might you, like Sisyphus, find a sense of personal revolt or even joy in the conscious act of performing it, rather than just enduring it?',
-      quiz: {
-        question: 'According to Camus, what is the "absurd"?',
-        options: [
-          'The inherent meaninglessness of the universe itself.',
-          'Humanity\'s innate desire for meaning and clarity.',
-          'The irreconcilable conflict between humanity\'s desire for meaning and the universe\'s indifference.',
-          'The feeling of despair that leads to suicide.',
-        ],
-        correct: 2,
-        explanation: 'Camus defines the absurd not as the universe or humanity in isolation, but as the fundamental clash or confrontation. It arises from the human mind\'s persistent demand for meaning and purpose, set against the universe\'s refusal to provide any such inherent meaning, leaving humanity in a state of irreducible tension.',
-      },
     },
   },
   {
@@ -2460,17 +1889,6 @@ De Beauvoir emphasized that this oppression is not a natural state but a result 
 Her work critiques the myths and stereotypes that confine women, from biological essentialism to the idealization of femininity. De Beauvoir called for a society where individuals, regardless of their sex, can recognize each other as free subjects and engage in mutual recognition and shared projects. True liberation, she argued, involves both individual acts of freedom and a fundamental transformation of societal structures that perpetuate inequality. Her insights remain profoundly relevant for understanding gender, power, and the ongoing struggle for human liberation.`,
       keyTakeaway: 'Simone de Beauvoir\'s existentialist feminism argues that women are historically relegated to "The Other," denying them `transcendence` and trapping them in `immanence`, calling for societal change to reclaim their freedom and subjectivity.',
       actionItem: 'Identify a current societal issue or debate (e.g., in politics, media, or workplace). Analyze how one group might be subtly or overtly positioned as "The Other," thereby limiting their agency or capacity for "transcendence" in that context.',
-      quiz: {
-        question: 'According to Simone de Beauvoir, what does it mean for women to be relegated to "The Other"?',
-        options: [
-          'They are naturally less capable of rational thought and action.',
-          'They are viewed as secondary and inessential, defined by men as the primary subject, denying women their full subjectivity and freedom.',
-          'They are granted special privileges and protections due to their unique biological role.',
-          'They are encouraged to embrace traditional gender roles as a path to fulfillment.',
-        ],
-        correct: 1,
-        explanation: 'De Beauvoir argues that men have historically established themselves as the primary "Self" or "Subject," defining women as "The Other" – secondary, inessential, and objectified. This process strips women of their autonomy, their freedom to define themselves, and their capacity for self-transcendence, trapping them in a state of immanence.',
-      },
     },
   },
 ];
@@ -2506,17 +1924,6 @@ This initial phase of analytic philosophy, often termed **"classical analytic ph
 **Key Concept**: The **Linguistic Turn** refers to the shift in philosophy from a primary focus on epistemology and metaphysics to a primary focus on language and its role in shaping our understanding of reality.`,
       keyTakeaway: 'Analytic philosophy emerged from a "linguistic turn," prioritizing logical rigor and language analysis to resolve philosophical problems, inspired by advancements in mathematical logic.',
       actionItem: 'Reflect on a common philosophical debate (e.g., free will vs. determinism). How might a focus on the language used in this debate change or clarify the problem?',
-      quiz: {
-        question: 'Which of the following best describes the primary shift introduced by the "linguistic turn" in philosophy?',
-        options: [
-          'A move from focusing on epistemology and metaphysics to focusing on language and logic.',
-          'A shift from rationalism to empiricism as the dominant philosophical method.',
-          'A renewed emphasis on ancient Greek philosophical texts and their interpretations.',
-          'A rejection of scientific methods in favor of subjective, introspective analysis.',
-        ],
-        correct: 0,
-        explanation: 'The linguistic turn marked a fundamental shift where philosophers began to see many philosophical problems as arising from misunderstandings or misuses of language, leading them to prioritize the analysis of language and logic as the primary philosophical methodology.',
-      },
     },
   },
   {
@@ -2550,17 +1957,6 @@ Frege's work laid the groundwork for much of 20th-century philosophy of language
 **Key Concept**: **Sense and Reference** distinguishes between the factual referent of a term (what it points to in the world) and the conceptual mode of presentation (the way it presents that referent).`,
       keyTakeaway: 'Frege revolutionized logic with predicate calculus and introduced the crucial distinction between sense (mode of presentation) and reference (what an expression points to) in the philosophy of language.',
       actionItem: 'Identify two different phrases or descriptions that refer to the same person or object (e.g., "the author of *Hamlet*" and "the Bard of Avon"). Explain how they share a reference but possess distinct senses.',
-      quiz: {
-        question: 'According to Frege\'s distinction, what do "the morning star" and "the evening star" share?',
-        options: [
-          'The same reference but different senses.',
-          'The same sense but different references.',
-          'Both the same sense and the same reference.',
-          'Neither the same sense nor the same reference.',
-        ],
-        correct: 0,
-        explanation: 'Both "the morning star" and "the evening star" refer to the planet Venus, so they share the same reference. However, they present Venus in different ways (as a morning object versus an evening object), giving them different senses.',
-      },
     },
   },
   {
@@ -2597,17 +1993,6 @@ According to Russell, since the first proposition ("There is at least one x such
 **Key Concept**: **Russell's Theory of Descriptions** analyzes definite descriptions as complex logical statements involving existence and uniqueness, rather than simple referring terms, thereby resolving problems with non-referring expressions.`,
       keyTakeaway: 'Russell\'s Paradox exposed a fundamental flaw in naive set theory, while his Theory of Descriptions offered a groundbreaking solution to the problem of non-referring expressions by analyzing them as complex logical forms.',
       actionItem: 'Consider the statement "The largest prime number is divisible by three." Analyze this statement using Russell\'s Theory of Descriptions to show why it is false, rather than meaningless.',
-      quiz: {
-        question: 'What was the primary purpose of Bertrand Russell\'s Theory of Descriptions?',
-        options: [
-          'To demonstrate the inherent contradictions within mathematical set theory.',
-          'To show how proper names directly refer to objects in the world.',
-          'To provide a logical analysis of definite descriptions that avoids problems with non-referring terms.',
-          'To argue that all mathematical truths are ultimately empirical observations.',
-        ],
-        correct: 2,
-        explanation: 'Russell\'s Theory of Descriptions aimed to show how definite descriptions, even those that do not refer to existing entities (like "the present King of France"), can be analyzed logically without positing the existence of non-existent objects, thus allowing sentences containing them to be meaningful and either true or false.',
-      },
     },
   },
   {
@@ -2640,17 +2025,6 @@ Wittgenstein famously concluded the *Tractatus* by stating, "Whereof one cannot 
 **Key Concept**: The **picture theory of language** posits that propositions represent states of affairs in the world by sharing a common logical form, while the *Tractatus* also delineates the strict limits of what can be meaningfully said, relegating ethics, aesthetics, and the mystical to the realm of the "unsayable."`,
       keyTakeaway: 'Wittgenstein\'s *Tractatus* presented the picture theory of language, asserting that propositions mirror states of affairs, and rigorously defined the limits of meaningful language, deeming ethics, aesthetics, and metaphysics as "unsayable."',
       actionItem: 'Consider a simple declarative sentence, like "The cat is on the mat." How does this sentence, according to the picture theory, "picture" the state of affairs it describes?',
-      quiz: {
-        question: 'According to Wittgenstein\'s *Tractatus*, what is the primary function of a meaningful proposition?',
-        options: [
-          'To express personal feelings and subjective experiences.',
-          'To establish moral truths and ethical principles.',
-          'To picture or model a possible state of affairs in the world.',
-          'To construct elaborate metaphysical systems about reality.',
-        ],
-        correct: 2,
-        explanation: 'The *Tractatus* proposes the "picture theory" of language, where meaningful propositions function by sharing a logical form with, and thereby picturing, possible states of affairs in the world. Anything that does not picture a fact is considered "nonsense" in a technical sense.',
-      },
     },
   },
   {
@@ -2687,17 +2061,6 @@ This kind of rigorous analysis helps uncover hidden assumptions, clarify argumen
 **Key Concept**: **Logical analysis** in analytic philosophy involves breaking down complex claims to clarify terms, expose ambiguities, and examine the underlying logical structure, often using distinctions like sense/reference.`,
       keyTakeaway: 'Applying logical analysis involves deconstructing philosophical claims to clarify terms, identify ambiguities, and examine logical structure, using tools like Frege\'s sense and reference to achieve precision.',
       actionItem: 'Take the statement "God is the greatest conceivable being." Write a short paragraph (3-5 sentences) analyzing its terms using the sense/reference distinction and identifying potential logical ambiguities, as described in the lesson.',
-      quiz: {
-        question: 'When analyzing the statement "Truth is subjective," what is a key question an analytic philosopher would first ask about the term "truth"?',
-        options: [
-          'Is "truth" a universally accepted moral principle?',
-          'What is the historical origin of the concept of "truth"?',
-          'What does "truth" refer to, and what is its mode of presentation (sense)?',
-          'How does "truth" relate to mystical experiences?',
-        ],
-        correct: 2,
-        explanation: 'An analytic philosopher would first seek to clarify the meaning and reference of the term "truth" itself. Understanding whether it refers to propositions, beliefs, or facts, and its specific sense, is crucial for analyzing the claim "Truth is subjective" with precision.',
-      },
     },
   },
   {
@@ -2730,17 +2093,6 @@ Quine's critique led to a significant shift in analytic philosophy, moving away 
 **Key Concept**: **Logical Positivism** advocated the Verification Principle, asserting that only analytic or empirically verifiable statements are meaningful. **Quine's "Two Dogmas of Empiricism"** challenged this by arguing against the analytic-synthetic distinction and reductionism, proposing confirmation holism and a more naturalistic view of knowledge.`,
       keyTakeaway: 'Logical Positivism, with its Verification Principle, sought to eliminate metaphysics, but Quine\'s "Two Dogmas of Empiricism" critically undermined its foundations by challenging the analytic-synthetic distinction and reductionism, leading to a more holistic view of knowledge.',
       actionItem: 'Think of a statement often considered metaphysical (e.g., "The soul is immortal"). How would a Logical Positivist evaluate its meaningfulness? How might Quine\'s critique challenge that evaluation?',
-      quiz: {
-        question: 'What was one of the "two dogmas" that Quine criticized in his famous essay?',
-        options: [
-          'The belief that all knowledge comes from divine revelation.',
-          'The analytic-synthetic distinction.',
-          'The idea that ethical statements are objectively true.',
-          'The notion that mathematics is purely a human invention.',
-        ],
-        correct: 1,
-        explanation: 'Quine\'s "Two Dogmas of Empiricism" famously criticized the analytic-synthetic distinction, arguing that it is ultimately untenable and that all statements, even those considered analytic, are ultimately subject to empirical revision within a holistic web of belief.',
-      },
     },
   },
   {
@@ -2772,17 +2124,6 @@ This concept of a posteriori necessity dramatically broke the traditional link b
 **Key Concept**: **Kripke\'s rigid designators** are terms that refer to the same object across all possible worlds, allowing for the concept of **a posteriori necessities**—truths that are necessarily true but discoverable only through empirical investigation, such as 'water is H2O.'`,
       keyTakeaway: 'Kripke introduced rigid designators and argued for a posteriori necessities (e.g., "Water is H2O"), fundamentally challenging the traditional association between necessity and a priori knowledge and revitalizing metaphysics in analytic philosophy.',
       actionItem: 'Consider the statement "Gold is the element with atomic number 79." Explain why, according to Kripke, this statement represents an a posteriori necessity.',
-      quiz: {
-        question: 'Which of the following best exemplifies an "a posteriori necessity" as argued by Kripke?',
-        options: [
-          'All bachelors are unmarried men.',
-          'The capital of France is Paris.',
-          'Water is H2O.',
-          'Circles are round.',
-        ],
-        correct: 2,
-        explanation: 'Kripke argued that "Water is H2O" is a posteriori (discovered empirically) but necessarily true (true in all possible worlds where water exists), because H2O constitutes the essence of water. This challenges the traditional view that all necessary truths are knowable a priori.',
-      },
     },
   },
   {
@@ -2822,17 +2163,6 @@ The challenge for you, as a learner, is to recognize these distinct approaches a
 **Key Concept**: The **Analytic-Continental Divide** distinguishes between two broad traditions in 20th-century Western philosophy: analytic (emphasizing logic, language, science, clarity) and continental (emphasizing history, lived experience, textual interpretation, broader cultural themes).`,
       keyTakeaway: 'The Analytic-Continental Divide represents two distinct philosophical traditions, with analytic philosophy prioritizing logic, language, and scientific rigor, while continental philosophy emphasizes history, lived experience, and textual interpretation.',
       actionItem: 'Choose a philosophical problem (e.g., the nature of consciousness). Briefly describe how an analytic philosopher might approach it, and then how a continental philosopher (e.g., a phenomenologist) might approach it, highlighting their methodological differences.',
-      quiz: {
-        question: 'Which of the following is typically NOT a characteristic emphasis of analytic philosophy?',
-        options: [
-          'Logical analysis of language.',
-          'Compatibility with empirical science.',
-          'Meticulous interpretation of historical texts.',
-          'Clarity and rigor in argumentation.',
-        ],
-        correct: 2,
-        explanation: 'While analytic philosophers engage with historical texts, meticulous textual interpretation as an end in itself, or as a primary methodology, is more characteristic of continental philosophy. Analytic philosophy tends to focus on problem-solving and conceptual clarity, often using historical texts as a springboard for contemporary debates rather than as the sole object of inquiry.',
-      },
     },
   },
 ];
@@ -2868,17 +2198,6 @@ This level will explore core concepts such as the **mind-body problem**, various
 **Key Questions**: How can we reconcile subjective experience with objective scientific measurement? What are the limits of scientific explanation? Can philosophy contribute to scientific progress, and vice-versa? These are the kinds of profound questions we'll tackle.`,
       keyTakeaway: 'Philosophy of Mind and Philosophy of Science explore the fundamental nature of consciousness, knowledge, and scientific inquiry, challenging our assumptions about reality and how we understand it.',
       actionItem: 'Take a moment to consider a recent scientific discovery you found fascinating. What philosophical questions does it raise about the nature of reality or human knowledge?',
-      quiz: {
-        question: 'Which of the following best describes the primary focus of the Philosophy of Mind?',
-        options: [
-          'Investigating the nature of consciousness, mental states, and their relationship to the physical body.',
-          'Analyzing the logical structure and methodology of scientific theories and practices.',
-          'Studying the ethical implications of artificial intelligence and neuroscience.',
-          'Exploring the historical development of psychological theories from ancient to modern times.',
-        ],
-        correct: 0,
-        explanation: 'The Philosophy of Mind is primarily concerned with the nature of mental phenomena, including consciousness, perception, emotion, and their connection to the physical brain and body. While it informs ethics and draws on science, its core is about the fundamental nature of the mind itself.',
-      },
     },
   },
   {
@@ -2908,17 +2227,6 @@ The mind-body problem remains open because each solution faces significant chall
 **Key Concept**: The mind-body problem explores the relationship between mental properties and physical properties. Dualism posits two distinct substances (mind and body), while physicalism asserts that everything is ultimately physical, with various sub-theories like identity theory and eliminative materialism.`,
       keyTakeaway: 'The mind-body problem fundamentally asks how mental states relate to physical states, with dualism proposing two distinct substances and physicalism arguing that everything is ultimately physical.',
       actionItem: 'Consider a strong emotion you recently felt. How would a Cartesian dualist explain it? How would an identity theorist explain it? Which explanation feels more intuitive to you and why?',
-      quiz: {
-        question: 'What is the primary challenge faced by Cartesian substance dualism regarding the mind-body problem?',
-        options: [
-          'It struggles to explain how a non-physical mind can causally interact with a physical body.',
-          'It fails to account for the existence of subjective experiences or "qualia."',
-          'It proposes that all mental states are identical to brain states, which is not empirically supported.',
-          'It implies that mental states are merely dispositions to behave, ignoring internal feelings.',
-        ],
-        correct: 0,
-        explanation: 'The most significant challenge for Cartesian dualism is the "problem of interaction" – explaining how two fundamentally different substances (a non-physical mind and a physical body) can exert causal influence on each other, specifically in the pineal gland as Descartes suggested.',
-      },
     },
   },
   {
@@ -2948,17 +2256,6 @@ The debate over consciousness also involves a spectrum of positions on its reduc
 **Key Concept**: Consciousness is the subjective experience of being aware. The "hard problem" asks why and how physical processes give rise to qualia (subjective qualities). Theories like IIT and GWT attempt to explain its mechanisms, while philosophers debate its fundamental nature and reducibility.`,
       keyTakeaway: 'Consciousness, characterized by subjective experience (qualia), presents the "hard problem" of explaining its emergence from physical processes, with theories like IIT and GWT offering potential frameworks.',
       actionItem: 'Reflect on a time you were deeply absorbed in an activity (e.g., playing music, painting, a sport). How did your conscious awareness shift during this "flow state"? Which aspects align with GWT or IIT?',
-      quiz: {
-        question: 'What does David Chalmers\'s "hard problem of consciousness" primarily refer to?',
-        options: [
-          'Explaining how the brain processes sensory information and integrates it into a coherent perception.',
-          'Explaining why and how physical processes give rise to subjective, qualitative experiences (qualia).',
-          'Developing artificial intelligence that can replicate human-level conscious thought and emotion.',
-          'Understanding the neural correlates of consciousness (NCCs) in various brain regions.',
-        ],
-        correct: 1,
-        explanation: 'The "hard problem" specifically addresses the qualitative aspect of consciousness – the "what it\'s like" of subjective experience or qualia – rather than the functional or computational aspects, which Chalmers calls the "easy problems."',
-      },
     },
   },
   {
@@ -2992,17 +2289,6 @@ These theories highlight the complex interplay between our sensory organs, our b
 **Key Concept**: Functionalism defines mental states by their causal roles, allowing for multiple realizability. Philosophy of perception explores how we experience the world, with direct realism claiming unmediated access, indirect realism positing mental representations, and idealism denying mind-independent matter.`,
       keyTakeaway: 'Functionalism defines mental states by their roles rather than their physical makeup, while the philosophy of perception debates whether we directly experience the world or through mental representations.',
       actionItem: 'Imagine a future AI that perfectly mimics human emotional responses. Based on functionalism, could this AI truly experience emotions? What are the limitations of this argument?',
-      quiz: {
-        question: 'What is the primary advantage of functionalism over identity theory in explaining mental states?',
-        options: [
-          'Functionalism provides a more direct explanation for the subjective experience of qualia.',
-          'Functionalism avoids the problem of interaction between mind and body.',
-          'Functionalism allows for mental states to be "multiply realizable" in different physical systems.',
-          'Functionalism argues that all mental states are ultimately illusions created by the brain.',
-        ],
-        correct: 2,
-        explanation: 'Functionalism\'s strength lies in its concept of multiple realizability, meaning a mental state can be instantiated in various physical forms (e.g., human brain, alien brain, computer). This addresses a major criticism of identity theory, which ties mental states directly to specific brain states.',
-      },
     },
   },
   {
@@ -3034,17 +2320,6 @@ The implications of this debate are profound. If we lack free will, can we be tr
 **Key Concept**: The free will debate centers on whether human actions are genuinely chosen or predetermined. Libertarianism affirms free will and denies determinism. Hard determinism affirms determinism and denies free will. Compatibilism argues that free will and determinism can coexist, redefining freedom as acting according to one's own desires without external coercion.`,
       keyTakeaway: 'The free will debate explores if our choices are truly free or predetermined, with libertarianism, hard determinism, and compatibilism offering distinct perspectives on the relationship between freedom and causality.',
       actionItem: 'Reflect on a recent decision you made. Try to analyze it through the lens of a hard determinist, a libertarian, and a compatibilist. Which perspective feels most compelling for explaining your action, and why?',
-      quiz: {
-        question: 'Which position argues that free will and determinism are compatible, often by redefining "free will" as acting according to one\'s own desires without external constraint?',
-        options: [
-          'Libertarianism',
-          'Hard Determinism',
-          'Compatibilism',
-          'Eliminative Materialism',
-        ],
-        correct: 2,
-        explanation: 'Compatibilism seeks to reconcile free will with determinism. It typically defines free will as the ability to act on one\'s own motives and desires without coercion, even if those motives and desires are themselves causally determined by prior events.',
-      },
     },
   },
   {
@@ -3082,17 +2357,6 @@ While Popper emphasized logical rigor and objective falsification, Kuhn highligh
 **Key Concept**: Karl Popper's falsificationism states that scientific theories must be testable and refutable. Thomas Kuhn's theory of paradigm shifts describes scientific progress as periods of normal science within an established paradigm, punctuated by crises and revolutionary shifts to new, incommensurable paradigms.`,
       keyTakeaway: 'Popper argues science progresses by falsifying theories, while Kuhn posits that science advances through revolutionary paradigm shifts that redefine scientific understanding.',
       actionItem: 'Think of a historical scientific theory (e.g., phlogiston, ether, Lamarckism). How would Popper explain its decline? How would Kuhn explain its replacement by a new paradigm?',
-      quiz: {
-        question: 'According to Thomas Kuhn, what characterizes "normal science"?',
-        options: [
-          'A period of rapid theoretical innovation and constant questioning of fundamental assumptions.',
-          'The accumulation of anomalies that directly lead to a paradigm shift.',
-          'Scientific activity conducted within an established paradigm, solving puzzles and extending its reach.',
-          'A process of conjectures and refutations aimed at falsifying existing theories.',
-        ],
-        correct: 2,
-        explanation: 'Kuhn defined normal science as the routine problem-solving and puzzle-solving activity that takes place within the framework of an accepted paradigm. During this period, scientists typically do not question the fundamental assumptions of their paradigm, but rather work to articulate and extend it.',
-      },
     },
   },
   {
@@ -3120,17 +2384,6 @@ Ultimately, the philosophy of mind and science challenges us to reconsider our p
 **Key Takeaway**: The philosophy of mind and science reveals the intricate relationship between subjective experience and objective reality, highlighting the limits and methods of both philosophical and scientific inquiry in understanding consciousness, perception, and scientific progress.`,
       keyTakeaway: 'The philosophy of mind and science reveals the intricate relationship between subjective experience and objective reality, highlighting the limits of both philosophical and scientific inquiry.',
       actionItem: 'Consider a news article about a new scientific breakthrough (e.g., in AI, neuroscience, or physics). How do the concepts from this level (e.g., mind-body, consciousness, falsification, paradigm shifts) help you critically analyze or understand its broader implications?',
-      quiz: {
-        question: 'How do the philosophies of mind and science collectively challenge our everyday understanding of reality?',
-        options: [
-          'They primarily reinforce the intuitive belief that our perceptions directly reflect an objective reality.',
-          'They suggest that scientific progress is a linear accumulation of facts, making philosophical inquiry obsolete.',
-          'They reveal the complexity of consciousness, the interpretive nature of perception, and the dynamic, theory-laden process of scientific knowledge acquisition.',
-          'They argue that all mental states are illusions and that scientific theories are purely subjective constructions.',
-        ],
-        correct: 2,
-        explanation: 'Both fields challenge common intuitions. Philosophy of mind questions direct access to reality and the nature of consciousness, while philosophy of science shows that scientific knowledge is built on changing paradigms and interpretations, not just raw facts.',
-      },
     },
   },
   {
@@ -3158,17 +2411,6 @@ This thought experiment illustrates how all the major themes of this level conve
 **Key Takeaway**: The emergence of advanced AI challenges our understanding of consciousness, functionalism, and free will, demonstrating how philosophical frameworks are essential for interpreting scientific advancements and their profound implications.`,
       keyTakeaway: 'Reflect on the profound implications of the philosophy of mind and science for our understanding of ourselves and the world.',
       actionItem: 'Design a hypothetical "consciousness test" for an advanced AI that goes beyond the Turing Test. What specific criteria would it need to meet to convince you it truly possesses subjective experience, and which philosophical theory (e.g., IIT, GWT, qualia) informs your criteria?',
-      quiz: {
-        question: 'If an advanced AI perfectly mimicked all human behaviors and verbalized emotions, but lacked biological neurons, which philosophical position would most strongly argue it *could* still be conscious?',
-        options: [
-          'Substance Dualism',
-          'Identity Theory',
-          'Functionalism',
-          'Eliminative Materialism',
-        ],
-        correct: 2,
-        explanation: 'Functionalism, due to its principle of multiple realizability, would be the most amenable to the idea that an AI could be conscious. It defines mental states by their functional roles, not by the specific physical substrate (like biological neurons) that realizes them. As long as the AI performs the same causal functions, it could be considered conscious.',
-      },
     },
   },
 ];
@@ -3200,17 +2442,6 @@ This era also witnesses philosophy's deep engagement with emerging fields and gl
 **Key Characteristic**: Contemporary philosophy is marked by its **pluralism**, its critical stance towards universal systems, and its deep engagement with interdisciplinary issues and real-world problems. It's a vibrant, often contentious, but always relevant field of inquiry.`,
       keyTakeaway: 'Contemporary philosophy is a diverse and critical period, moving beyond modern foundationalism to engage with language, power, and urgent global challenges.',
       actionItem: 'Consider a major global issue today, like climate change or AI ethics. How do you think traditional philosophical concepts (e.g., ethics, knowledge) might need to adapt to address it?',
-      quiz: {
-        question: 'Which characteristic best defines contemporary Western philosophy?',
-        options: [
-          'A unified pursuit of universal, foundational truths through rational deduction.',
-          'A skeptical and pluralistic approach, often questioning grand narratives and engaging with interdisciplinary issues.',
-          'A return to purely metaphysical speculation, detached from social or scientific concerns.',
-          'An exclusive focus on the philosophy of mind, ignoring ethics and political theory.',
-        ],
-        correct: 1,
-        explanation: 'Contemporary philosophy is characterized by its skepticism towards universal truths and grand narratives, embracing pluralism and deeply engaging with interdisciplinary and real-world problems, rather than seeking a single unified theory or retreating from societal concerns.',
-      },
     },
   },
   {
@@ -3238,17 +2469,6 @@ Derrida's work, such as *Of Grammatology* (1967), showed how Western thought oft
 **Key Concept**: Postmodernism questions universal truths and grand narratives, while deconstruction, as articulated by Derrida, is a method for analyzing texts to reveal their internal contradictions, hidden assumptions, and the instability of meaning, particularly through the critique of binary oppositions.`,
       keyTakeaway: 'Postmodernism critiques universal truths and grand narratives, while Derrida\'s deconstruction reveals the inherent instability of meaning and hidden hierarchies within texts and concepts.',
       actionItem: 'Choose a common cultural narrative (e.g., "The American Dream" or "technological progress") and try to identify its underlying assumptions, binary oppositions, and how it might marginalize alternative perspectives, similar to a deconstructive analysis.',
-      quiz: {
-        question: 'What is the primary aim of Derrida\'s deconstruction?',
-        options: [
-          'To definitively establish the single, true meaning of a text.',
-          'To destroy texts and eliminate all meaning and interpretation.',
-          'To uncover hidden assumptions, internal contradictions, and hierarchical oppositions within texts, revealing the instability of meaning.',
-          'To create new, more stable grand narratives for society to follow.',
-        ],
-        correct: 2,
-        explanation: 'Deconstruction aims to critically analyze texts to expose their underlying assumptions, internal inconsistencies, and the way they privilege certain concepts over others. It highlights the inherent instability and deferral of meaning, rather than establishing a single truth or destroying texts.',
-      },
     },
   },
   {
@@ -3276,17 +2496,6 @@ The pragmatist revival offers a powerful alternative to both rigid empiricism an
 **Key Concept**: The pragmatism revival, championed by figures like Rorty and Putnam, emphasizes the practical consequences of ideas, rejects foundationalist epistemology, and focuses on the social and experiential aspects of knowledge and truth.`,
       keyTakeaway: 'The contemporary pragmatism revival, led by Rorty and Putnam, shifts philosophy from seeking foundational truths to evaluating ideas based on their practical consequences and utility in human experience.',
       actionItem: 'Think about a belief you hold (e.g., about education, politics, or personal growth). Instead of asking if it\'s "objectively true," consider what its practical consequences are, and how it "works out" in your experience or in society. This is a pragmatic way of evaluating it.',
-      quiz: {
-        question: 'What was a central tenet of Richard Rorty\'s neo-pragmatism?',
-        options: [
-          'The belief that philosophy\'s primary role is to mirror nature and provide objective representations of reality.',
-          'The advocacy for a return to metaphysical realism as the foundation of all knowledge.',
-          'The rejection of foundationalist epistemology and a shift towards social solidarity and practical conversations.',
-          'The exclusive focus on linguistic analysis to uncover universal logical truths.',
-        ],
-        correct: 2,
-        explanation: 'Rorty famously rejected the idea of philosophy as a "mirror of nature" and argued against foundationalist epistemology. He advocated for a shift in philosophy\'s role towards fostering social solidarity and engaging in practical conversations, rather than seeking universal, objective truths.',
-      },
     },
   },
   {
@@ -3314,17 +2523,6 @@ The virtue ethics revival shifts the ethical question from "What should I do?" (
 **Key Concept**: Virtue ethics, revived by thinkers like Anscombe, MacIntyre, and Foot, focuses on the cultivation of moral character and virtues as central to achieving human flourishing (eudaimonia), shifting emphasis from rules or consequences to the agent's being.`,
       keyTakeaway: 'The virtue ethics revival, championed by Anscombe, MacIntyre, and Foot, re-centers moral philosophy on character development and the cultivation of virtues for human flourishing, rather than solely on rules or outcomes.',
       actionItem: 'Identify a moral dilemma you or someone you know recently faced. Instead of thinking about rules or consequences, consider what a truly virtuous person (e.g., someone with integrity, compassion, or courage) would do in that situation. How might their character guide their actions?',
-      quiz: {
-        question: 'According to Alasdair MacIntyre, what was a significant problem with modern moral discourse?',
-        options: [
-          'It overly emphasized the role of divine law in moral decision-making.',
-          'It successfully grounded morality in universal, abstract reason, leading to clear ethical principles.',
-          'It had become disordered, losing its coherent framework and leading to an emotivist culture where moral judgments were merely personal feelings.',
-          'It neglected the importance of individual rights in favor of collective duties.',
-        ],
-        correct: 2,
-        explanation: 'MacIntyre argued in *After Virtue* that modern moral discourse was in "grave disorder," having lost its coherent framework and degenerated into emotivism, where moral judgments were seen as mere expressions of personal feelings rather than rationally grounded claims. He sought to revive an Aristotelian framework for virtue.',
-      },
     },
   },
   {
@@ -3363,17 +2561,6 @@ How would different ethical frameworks approach this?
 This exercise highlights how environmental ethics pushes us to broaden our moral scope and reconsider the boundaries of our ethical obligations.`,
       keyTakeaway: 'Environmental ethics explores humanity\'s moral relationship with the natural world, debating anthropocentric versus non-anthropocentric values and applying various ethical frameworks to urgent ecological dilemmas.',
       actionItem: 'Choose a specific environmental issue (e.g., plastic pollution, overfishing, urban sprawl, factory farming). Briefly analyze it from two different ethical perspectives discussed (e.g., anthropocentric utilitarianism vs. ecocentrism) and note how their conclusions might differ.',
-      quiz: {
-        question: 'What is the primary difference between anthropocentrism and ecocentrism in environmental ethics?',
-        options: [
-          'Anthropocentrism focuses on human economic benefit, while ecocentrism prioritizes technological solutions.',
-          'Anthropocentrism holds that only humans have intrinsic value, while ecocentrism attributes intrinsic value to entire ecosystems or the Earth itself.',
-          'Anthropocentrism advocates for nature conservation, while ecocentrism promotes unregulated resource extraction.',
-          'Anthropocentrism is a form of deontology, while ecocentrism is a form of utilitarianism.',
-        ],
-        correct: 1,
-        explanation: 'Anthropocentrism is a human-centered view, asserting that only humans possess intrinsic value, with nature\'s value being instrumental. Ecocentrism, conversely, extends intrinsic value to entire ecosystems and the Earth, emphasizing the interconnectedness and inherent worth of non-human entities.',
-      },
     },
   },
   {
@@ -3409,17 +2596,6 @@ EA challenges traditional notions of charity, urging people to move beyond emoti
 **Key Concepts**: The Philosophy of AI grapples with machine consciousness, ethics, and alignment, while Effective Altruism applies utilitarian principles and evidence-based reasoning to maximize positive global impact.`,
       keyTakeaway: 'The philosophy of AI explores machine consciousness and ethics, while Effective Altruism applies utilitarian principles and evidence to maximize positive global impact.',
       actionItem: 'Research a charity or intervention (e.g., Against Malaria Foundation, GiveDirectly). From an Effective Altruism perspective, what makes it a highly effective way to do good? Alternatively, consider a recent AI development: what ethical questions does it raise?',
-      quiz: {
-        question: 'What is a core principle of Effective Altruism?',
-        options: [
-          'Prioritizing charitable giving to causes that are personally meaningful, regardless of their measurable impact.',
-          'Using evidence and reason to identify the most effective ways to benefit others and maximize positive impact.',
-          'Focusing exclusively on local community projects without considering global needs.',
-          'Advocating for the complete abolition of all forms of charity in favor of systemic change.',
-        ],
-        correct: 1,
-        explanation: 'Effective Altruism emphasizes using rigorous evidence and reason to identify and support interventions that achieve the greatest good per unit of effort. It moves beyond emotional appeals to focus on maximizing positive impact, often on a global scale, rather than solely on personal preference or local projects.',
-      },
     },
   },
   {
@@ -3451,17 +2627,6 @@ Ultimately, contemporary philosophy is an ongoing, collaborative, and often cont
 **Key Takeaway**: Contemporary philosophy's diverse schools offer varied tools for critical engagement, contextual application, and personal integration, emphasizing that philosophical inquiry is an ongoing, vital process for understanding and navigating our complex world.`,
       keyTakeaway: 'Synthesizing contemporary philosophical wisdom involves critically engaging with diverse perspectives, applying relevant tools to complex problems, and integrating insights into a nuanced, evolving worldview.',
       actionItem: 'Reflect on a personal or societal value you hold (e.g., justice, freedom, sustainability). How might a postmodernist, a pragmatist, and a virtue ethicist each interpret or approach this value differently? What insights do their distinct perspectives offer?',
-      quiz: {
-        question: 'Which best describes the approach to "synthesizing philosophical wisdom" in contemporary thought?',
-        options: [
-          'Identifying a single, overarching philosophical system that unifies all contemporary ideas into one grand narrative.',
-          'Dismissing all philosophical theories as equally valid or invalid, leading to complete relativism.',
-          'Critically engaging with diverse approaches, applying relevant tools contextually, and fostering interdisciplinary dialogue while developing a nuanced, evolving personal worldview.',
-          'Focusing exclusively on historical philosophical texts, ignoring contemporary relevance.',
-        ],
-        correct: 2,
-        explanation: 'Synthesizing wisdom in contemporary philosophy involves a nuanced approach: critically engaging with various schools of thought, understanding their strengths and weaknesses, applying them contextually, and integrating insights into a personal worldview that remains open to revision, rather than seeking a single unified system or dismissing all theories.',
-      },
     },
   },
   {
@@ -3488,17 +2653,6 @@ Consider the following questions through the lens of contemporary philosophical 
 This challenge requires you to move beyond simply defining these concepts and to actively apply them, demonstrating your ability to synthesize diverse philosophical tools to address complex, real-world problems. There are no single "right" answers, but rather a process of informed, critical reasoning.`,
       keyTakeaway: 'Applying contemporary philosophical concepts like postmodernism, pragmatism, virtue ethics, and effective altruism helps analyze the complex ethical and societal implications of advanced Artificial General Intelligence.',
       actionItem: 'Select one of the four philosophical perspectives (Postmodern, Pragmatist, Virtue Ethics, or Effective Altruism/AI Ethics) presented in the challenge scenario. Write a short paragraph (100-150 words) outlining how that perspective would analyze the implications of advanced AGI on society, highlighting specific concerns or recommendations.',
-      quiz: {
-        question: 'In the context of advanced AGI, how might a pragmatist approach the question of its development and regulation?',
-        options: [
-          'By focusing on uncovering the ultimate, objective truth about AI consciousness before any action is taken.',
-          'By critically examining the "grand narrative" of technological progress and its inherent power structures.',
-          'By prioritizing practical consequences and evaluating different regulatory approaches based on their efficacy in promoting human well-being and social stability.',
-          'By cultivating virtues like caution and humility as the sole guiding principles for AI development.',
-        ],
-        correct: 2,
-        explanation: 'A pragmatist would focus on the practical consequences of AGI development and regulation. They would evaluate different approaches based on what "works" or is most useful in practice, aiming to achieve desired outcomes like human well-being and social stability, rather than seeking ultimate truths or solely focusing on virtues.',
-      },
     },
   },
 ];

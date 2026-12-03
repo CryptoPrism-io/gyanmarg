@@ -110,33 +110,6 @@ The Maya, Angkor, Easter Island—each followed similar patterns. Success bred c
     },
   },
   {
-    id: "hist-004",
-    title: "Patterns in Decline",
-    type: "quiz",
-    duration: 8,
-    xpReward: 150,
-    content: {
-      overview: "Test your understanding of how and why great civilizations fall.",
-      mainContent: `## Knowledge Check: Collapse Patterns
-
-Civilizational collapse isn't random—it follows identifiable patterns that repeat across cultures and centuries. This quiz examines your grasp of these critical dynamics.
-
-Understanding collapse patterns isn't academic—it's survival knowledge. Societies that recognize early warning signs can adapt. Those that ignore them repeat history's most devastating mistakes.`,
-      keyTakeaway: "Recognizing collapse patterns enables proactive adaptation rather than reactive crisis management.",
-      quiz: {
-        question: "According to Joseph Tainter's research, what is the primary driver of civilizational collapse?",
-        options: [
-          "When the cost of maintaining complexity exceeds its benefits",
-          "External military invasions by stronger enemies",
-          "Moral decay and loss of traditional values",
-          "Natural disasters and environmental catastrophes",
-        ],
-        correct: 0,
-        explanation: "Tainter's 'The Collapse of Complex Societies' argues that civilizations collapse when diminishing returns on complexity make systems unsustainable. While invasions, moral issues, and disasters contribute, the core problem is overly complex systems that consume more resources than they generate.",
-      },
-    },
-  },
-  {
     id: "hist-005",
     title: "Empires vs. City-States",
     type: "concept",
@@ -186,33 +159,6 @@ The optimal solution? Neither extreme. Successful systems combine local autonomy
     },
   },
   {
-    id: "hist-006",
-    title: "Historical Cycles Theory",
-    type: "quiz",
-    duration: 8,
-    xpReward: 150,
-    content: {
-      overview: "Do civilizations follow predictable cycles, or is history truly unpredictable?",
-      mainContent: `## Knowledge Check: Cyclical History
-
-From ancient China's "Mandate of Heaven" to Ibn Khaldun's dynastic cycles to modern economic boom-bust patterns, thinkers have identified recurring rhythms in human civilization.
-
-Understanding whether history cycles or progresses linearly affects everything from investment strategy to political forecasting to personal planning.`,
-      keyTakeaway: "Cyclical theories provide useful pattern recognition, but treating them as deterministic laws ignores human agency and adaptation.",
-      quiz: {
-        question: "Ibn Khaldun's 14th-century theory of dynastic cycles identified what as the critical factor in empire rise and fall?",
-        options: [
-          "Asabiyyah (social cohesion) strengthens in hardship, weakens in prosperity",
-          "Divine favor granted and withdrawn based on ruler virtue",
-          "Technological advantage determining military superiority",
-          "Population growth exceeding agricultural capacity",
-        ],
-        correct: 0,
-        explanation: "Ibn Khaldun observed that tribal groups with strong asabiyyah (social solidarity) could conquer civilized areas, but prosperity gradually eroded their cohesion across generations, making them vulnerable to new groups with stronger bonds. This cycle repeated across Islamic dynasties, and his analysis remains influential in understanding institutional decay.",
-      },
-    },
-  },
-  {
     id: "hist-007",
     title: "Cultural Transmission Across Civilizations",
     type: "concept",
@@ -246,35 +192,6 @@ When the Nazis expelled Jewish scientists, America gained Einstein, Fermi, von N
 China's early technological lead (printing, gunpowder, compass, paper) didn't translate to lasting dominance because Ming Dynasty isolationism blocked knowledge exchange.`,
       keyTakeaway: "Civilizations rise by importing and building on others' knowledge; they decline when they close themselves to external learning and talent.",
       actionItem: "Trace one modern technology or idea backwards through history. What civilizations contributed to its development?",
-    },
-  },
-  {
-    id: "hist-008",
-    title: "Foundations Assessment",
-    type: "quiz",
-    duration: 10,
-    xpReward: 150,
-    content: {
-      overview: "Demonstrate your mastery of civilizational patterns and historical dynamics.",
-      mainContent: `## Comprehensive Review
-
-You've explored the fundamental patterns that govern civilizational rise and fall—from the environmental constraints that shape cultures to the knowledge transmission that links disparate societies.
-
-These aren't just historical curiosities. They're operational principles that determine which nations thrive, which companies dominate, which communities flourish.
-
-**Integration Challenge:** The best historical thinking combines multiple frameworks simultaneously. Great strategists see environmental factors, cultural dynamics, economic systems, and individual agency operating together, not in isolation.`,
-      keyTakeaway: "Historical literacy means recognizing patterns without becoming deterministic—understanding constraints while preserving agency.",
-      quiz: {
-        question: "What best explains why the Indus Valley Civilization (2600-1900 BCE) remains mysterious despite extensive archaeological evidence?",
-        options: [
-          "Their writing system remains undeciphered, blocking access to their records and culture",
-          "Religious prohibitions prevented them from building monuments or leaving inscriptions",
-          "Climate change erased all physical evidence of their cities and infrastructure",
-          "They deliberately destroyed all records before their civilization ended",
-        ],
-        correct: 0,
-        explanation: "Despite excavating sophisticated urban centers like Mohenjo-daro with advanced drainage, uniform weights, and extensive trade networks, we cannot read their script. Unlike Egyptian hieroglyphics (deciphered via the Rosetta Stone) or cuneiform (deciphered through bilingual texts), Indus script appears on brief seal inscriptions without bilingual keys, leaving their governance, beliefs, and decline mysterious.",
-      },
     },
   },
 ];
@@ -311,17 +228,6 @@ Understanding these early civilizations isn't just about memorizing names and da
 By studying Mesopotamia and Ancient Egypt, we gain crucial insights into the fundamental elements that define human civilization and appreciate the enduring impact of their contributions on subsequent cultures across the globe.`,
       keyTakeaway: 'Mesopotamia and Ancient Egypt were foundational civilizations in the Fertile Crescent and along the Nile, respectively, developing key aspects of complex society under distinct environmental influences.',
       actionItem: 'Reflect on how geographical features like rivers might influence the development and characteristics of a civilization. What advantages and disadvantages would the Tigris/Euphrates and the Nile have presented?',
-      quiz: {
-        question: 'What primary geographical feature defined the development of Ancient Egyptian civilization?',
-        options: [
-          'The annual flooding of the Nile River',
-          'The fertile plains between the Tigris and Euphrates Rivers',
-          'The vast deserts of the Arabian Peninsula',
-          'The mountainous terrain of Anatolia',
-        ],
-        correct: 0,
-        explanation: 'Ancient Egyptian civilization was uniquely dependent on the predictable annual flooding of the Nile River, which deposited rich silt, making agriculture possible in an otherwise arid region. This consistent natural cycle deeply influenced their worldview and societal structure.',
-      },
     },
   },
   {
@@ -349,17 +255,6 @@ Beyond writing, the Sumerians are credited with the invention of the **wheel** (
 The rise of Sumerian city-states represents a pivotal moment in human history, marking the transition from scattered agricultural communities to organized, urbanized societies with complex social structures and technological capabilities that profoundly shaped the ancient world.`,
       keyTakeaway: 'Sumerian city-states were the first urban centers, characterized by ziggurats and the invention of cuneiform writing, which revolutionized administration and communication.',
       actionItem: 'Imagine you are a Sumerian scribe. What kind of records would you keep for your city-state, and why would cuneiform be an efficient system for this task compared to oral tradition?',
-      quiz: {
-        question: 'Which of the following was a key innovation developed by the Sumerians?',
-        options: [
-          'Cuneiform writing',
-          'Hieroglyphic writing',
-          'The alphabet',
-          'Papyrus scrolls',
-        ],
-        correct: 0,
-        explanation: 'The Sumerians are credited with developing cuneiform, the world\'s first known writing system, around 3400-3200 BCE. This system of wedge-shaped marks on clay tablets was crucial for record-keeping and communication in their complex city-states.',
-      },
     },
   },
   {
@@ -387,17 +282,6 @@ Beyond its specific laws, the Code of Hammurabi reveals much about Babylonian so
 Hammurabi's Code represents a monumental step in the development of legal systems, moving from arbitrary rulings to a codified set of laws that applied (though unevenly) across an entire empire. Its influence can be seen in later legal traditions and it remains a vital source for understanding ancient Mesopotamian life and governance.`,
       keyTakeaway: 'Hammurabi\'s Code established a foundational legal system in ancient Babylon, codifying laws based on social status and the principle of "an eye for an eye," providing insight into their societal structure.',
       actionItem: 'Research a specific law from Hammurabi\'s Code (e.g., related to property, marriage, or trade). How does it compare to modern laws on similar topics, and what does this tell you about ancient Babylonian values?',
-      quiz: {
-        question: 'What principle is most famously associated with Hammurabi\'s Code?',
-        options: [
-          'Lex talionis ("an eye for an eye")',
-          'Universal suffrage for all citizens',
-          'The divine right of kings to be above the law',
-          'Separation of powers within government',
-        ],
-        correct: 0,
-        explanation: 'Hammurabi\'s Code is renowned for its principle of "lex talionis," meaning "an eye for an eye, a tooth for a tooth." This concept of reciprocal justice, though applied with variations based on social status, was a defining characteristic of his legal system.',
-      },
     },
   },
   {
@@ -425,17 +309,6 @@ The construction of these pyramids required immense organization, skilled crafts
 The enduring legacy of Ancient Egypt, from its pharaohs and pyramids to its hieroglyphic writing and complex religious beliefs, continues to fascinate and inspire. Their civilization, shaped by the Nile, stands as a testament to human ingenuity and the power of a unified vision.`,
       keyTakeaway: 'The predictable Nile River fostered Ancient Egypt\'s stability and the divine rule of pharaohs, who oversaw the construction of monumental pyramids to ensure their eternal journey and cosmic order.',
       actionItem: 'Imagine you are a subject of a pharaoh during the Old Kingdom. How would you perceive the pharaoh\'s role in your daily life and in the grand scheme of the cosmos, given the importance of the Nile and the construction of pyramids?',
-      quiz: {
-        question: 'What was the primary role of the pharaoh in Ancient Egyptian society?',
-        options: [
-          'A divine ruler and mediator between gods and humans',
-          'A military general focused solely on conquest',
-          'A high priest with no political power',
-          'A purely symbolic figurehead',
-        ],
-        correct: 0,
-        explanation: 'The pharaoh was considered a living god, holding absolute religious and political authority. Their primary role was to maintain Ma\'at (cosmic order and justice) and act as the essential link between the gods and the Egyptian people.',
-      },
     },
   },
   {
@@ -470,17 +343,6 @@ The construction of a true pyramid like Khufu's was an extraordinary feat. It in
 The pyramids stand as a testament to the organizational power of the ancient Egyptian state and their profound belief in the afterlife. They embody a monumental effort spanning generations, driven by a unified cultural and religious purpose.`,
       keyTakeaway: 'Pyramid construction was an evolving process, from mastabas to true pyramids, relying on sophisticated engineering, logistical planning, and a skilled, organized labor force rather than just brute force.',
       actionItem: 'Draw a simple diagram illustrating one of the proposed ramp theories for pyramid construction (e.g., a straight ramp or a spiral ramp). Consider the advantages and disadvantages of your chosen method for lifting massive stone blocks.',
-      quiz: {
-        question: 'Which of the following statements about pyramid construction in Ancient Egypt is most accurate?',
-        options: [
-          'Pyramids were primarily built by a well-organized workforce of skilled laborers and farmers, not enslaved people.',
-          'All pyramids were built using a single, massive straight ramp that stretched for miles.',
-          'The earliest pyramids were already smooth-sided, like the Great Pyramid of Giza.',
-          'Egyptians had access to advanced machinery like cranes and bulldozers.',
-        ],
-        correct: 0,
-        explanation: 'Archaeological evidence, including worker\'s villages and cemeteries, indicates that pyramids were constructed by a highly organized workforce of skilled craftsmen and temporary laborers, often farmers, who were compensated for their work. The construction evolved from mastabas and used various ramp systems, not just one type.',
-      },
     },
   },
   {
@@ -521,17 +383,6 @@ The causes of this collapse are still debated by historians and archaeologists, 
 The Bronze Age Collapse marked a profound discontinuity, leading to a period of decentralization and the eventual emergence of new political and technological landscapes, including the rise of iron-wielding empires like the Neo-Assyrians themselves, who learned from the past and built anew on different foundations.`,
       keyTakeaway: 'The Neo-Assyrian Empire rose through formidable military power and iron technology, while the earlier Bronze Age Collapse (c. 1200 BCE) was a complex, multi-factor event that devastated established civilizations across the Near East.',
       actionItem: 'Imagine you are an archaeologist investigating a site from the Bronze Age Collapse. What specific types of evidence (e.g., pottery, settlement patterns, written records) would you look for to support or refute the various theories about its causes?',
-      quiz: {
-        question: 'Which of the following is NOT a widely accepted theory for the cause of the Bronze Age Collapse around 1200 BCE?',
-        options: [
-          'A sudden, widespread alien invasion',
-          'Invasions by mysterious "Sea Peoples"',
-          'Prolonged drought and climate change',
-          'Internal rebellions and systemic collapse of trade networks',
-        ],
-        correct: 0,
-        explanation: 'While the Bronze Age Collapse is complex and debated, theories generally revolve around invasions (like the Sea Peoples), climate change, and internal societal issues. There is no historical or archaeological evidence to support a theory of alien invasion.',
-      },
     },
   },
   {
@@ -569,17 +420,6 @@ Having explored Mesopotamia and Ancient Egypt individually, it's time to reflect
 By comparing these two ancient giants, we gain a deeper understanding of how diverse environmental factors and cultural beliefs can lead to varied expressions of human civilization, each with its unique strengths and lasting contributions to history.`,
       keyTakeaway: 'Mesopotamia and Ancient Egypt, though both early civilizations, developed distinct political structures, worldviews, and architectural styles due to their differing river systems and geographical isolation.',
       actionItem: 'Create a T-chart or Venn diagram listing at least three key differences and one similarity between Mesopotamian and Ancient Egyptian civilization in terms of their environment, political structure, or religious beliefs.',
-      quiz: {
-        question: 'Which statement accurately describes a key difference between Mesopotamian and Ancient Egyptian political structures?',
-        options: [
-          'Mesopotamia was initially a collection of independent city-states, while Egypt was a unified kingdom under a divine pharaoh.',
-          'Mesopotamia was a unified kingdom, while Egypt was a collection of independent city-states.',
-          'Both civilizations were ruled by elected councils of elders.',
-          'Neither civilization had a centralized government; they were anarchic.',
-        ],
-        correct: 0,
-        explanation: 'Mesopotamia began as a collection of independent city-states that were later unified by various empires. Ancient Egypt, however, was largely a unified kingdom from its early dynastic period, ruled by a centralized divine monarch, the pharaoh, for most of its history.',
-      },
     },
   },
   {
@@ -611,17 +451,6 @@ These ancient civilizations were not static; they were dynamic, evolving entitie
 This level has provided you with a deep dive into the origins of civilization. As you move forward, remember how these early societies wrestled with fundamental questions of governance, belief, and survival, setting the stage for the millennia of human history that followed.`,
       keyTakeaway: 'Mesopotamia and Ancient Egypt established foundational elements of civilization, including writing, law, monumental architecture, and complex governance, profoundly influencing subsequent human history.',
       actionItem: 'Synthesize your learning by writing a short paragraph (3-5 sentences) discussing which single invention or development from either Mesopotamia or Ancient Egypt you believe had the most significant long-term impact on global civilization, and why.',
-      quiz: {
-        question: 'Which statement best summarizes the lasting impact of both Mesopotamian and Ancient Egyptian civilizations?',
-        options: [
-          'They independently developed foundational elements of civilization such as writing, organized religion, and complex governance, influencing future societies.',
-          'They were primarily isolated cultures whose innovations had little impact beyond their immediate regions.',
-          'Their main contribution was the development of advanced military technologies that led to widespread conquest.',
-          'Both civilizations were short-lived and quickly forgotten, with minimal archaeological evidence remaining.',
-        ],
-        correct: 0,
-        explanation: 'Mesopotamia and Ancient Egypt are considered "cradles of civilization" precisely because they independently pioneered many fundamental aspects of complex human society, including writing (cuneiform, hieroglyphs), codified law (Hammurabi\'s Code), organized religion, monumental architecture, and sophisticated governance. These innovations laid crucial groundwork for subsequent civilizations across the globe.',
-      },
     },
   },
 ];
@@ -657,17 +486,6 @@ Following the Greek zenith, the Roman civilization rose to prominence, evolving 
 This level will explore the unique contributions and intertwined histories of these two colossal civilizations, examining their rise, conflicts, achievements, and eventual transformations.`,
       keyTakeaway: 'Classical Greece and Rome were foundational civilizations whose innovations in philosophy, governance, law, and engineering profoundly shaped the course of Western history and continue to influence modern society.',
       actionItem: 'Reflect on a modern concept (e.g., democracy, architecture, law) and consider how it might have roots in ancient Greece or Rome. Share your thoughts with a friend or in a journal.',
-      quiz: {
-        question: 'Which of the following concepts is primarily associated with the innovations of Classical Greece?',
-        options: [
-          'Direct democracy and philosophical inquiry',
-          'Vast legal codes and advanced aqueduct systems',
-          'Mass production and steam power',
-          'Feudalism and chivalric codes',
-        ],
-        correct: 0,
-        explanation: 'Classical Greece is renowned for its pioneering work in direct democracy, exemplified by Athens, and for the revolutionary philosophical inquiries of thinkers like Socrates, Plato, and Aristotle. While Rome excelled in law and engineering, and the other options belong to much later historical periods, Greek intellectual contributions are distinct.',
-      },
     },
   },
   {
@@ -695,17 +513,6 @@ Spartan government consisted of two kings (a dual monarchy), a council of elders
 **Key Concept**: The fundamental divergence in societal values and political structures between Athens (democracy, intellectualism, arts) and Sparta (oligarchy, militarism, discipline) shaped their respective influences and legacies within Classical Greece.`,
       keyTakeaway: 'Athenian democracy emphasized direct citizen participation, intellectualism, and the arts, while Spartan militarism prioritized strict discipline, military training, and state loyalty under an oligarchic system.',
       actionItem: 'Research a modern nation\'s government structure. How does it incorporate (or reject) elements of direct democracy, representative democracy, or even oligarchic principles, compared to Athens or Sparta?',
-      quiz: {
-        question: 'What was a key difference in the education systems for boys in Classical Athens and Sparta?',
-        options: [
-          'Athenian boys focused on military training from age seven, while Spartan boys studied philosophy and rhetoric.',
-          'Athenian boys received a well-rounded education including arts and rhetoric, while Spartan boys underwent rigorous military training.',
-          'Both Athenian and Spartan boys received identical education focused on physical prowess and logic.',
-          'Athenian boys were educated by private tutors, whereas Spartan boys received no formal education.',
-        ],
-        correct: 1,
-        explanation: 'Athenian boys received a comprehensive education encompassing physical training, music, rhetoric, and philosophy, aiming to create well-rounded citizens. Spartan boys, conversely, entered the *agoge* at age seven for intense, state-sponsored military training designed to produce disciplined soldiers, with little emphasis on intellectual pursuits.',
-      },
     },
   },
   {
@@ -734,17 +541,6 @@ Ten years later, in 480 BCE, Darius's son Xerxes I launched a massive second inv
 **Key Concept**: The Persian Wars were a series of conflicts that united Greek city-states against the formidable Achaemenid Empire, ultimately preserving Greek independence and ushering in the Golden Age of Athens.`,
       keyTakeaway: 'The Persian Wars, marked by iconic battles like Marathon, Thermopylae, and Salamis, were crucial in forging a unified Greek identity, preserving their independence from the Persian Empire, and catalyzing the Golden Age of Athens.',
       actionItem: 'Imagine you are a citizen of Athens during the Persian Wars. Write a short diary entry describing your feelings and observations about one of the major battles (e.g., Marathon or Salamis), considering the stakes involved.',
-      quiz: {
-        question: 'Which battle was a decisive naval victory for the Greeks during the Persian Wars, significantly weakening the Persian supply lines?',
-        options: [
-          'Battle of Marathon',
-          'Battle of Thermopylae',
-          'Battle of Salamis',
-          'Battle of Plataea',
-        ],
-        correct: 2,
-        explanation: 'The Battle of Salamis was a crucial naval engagement where the Athenian fleet, led by Themistocles, outmaneuvered and decimated the larger Persian navy in the narrow straits. This victory crippled Persian naval power and their ability to sustain their massive army, proving to be a turning point in the war.',
-      },
     },
   },
   {
@@ -778,17 +574,6 @@ This period, from Alexander's death to the rise of the Roman Empire (roughly 323
 **Key Concept**: Alexander the Great's conquests dramatically expanded Greek influence across a vast empire, leading to the Hellenistic Age, a period characterized by the widespread blending of Greek and Eastern cultures and significant advancements in science and philosophy.`,
       keyTakeaway: 'Alexander the Great\'s rapid conquests unified an immense territory and profoundly influenced the Hellenistic Age, a period defined by the extensive spread of Greek culture, language, and thought across the Mediterranean and Near East.',
       actionItem: 'Research a specific Hellenistic city (e.g., Alexandria, Antioch, Pergamum) and identify one major cultural or scientific achievement that occurred there during the Hellenistic Age. Consider its lasting impact.',
-      quiz: {
-        question: 'Which famous philosopher was Alexander the Great\'s tutor?',
-        options: [
-          'Socrates',
-          'Plato',
-          'Aristotle',
-          'Epicurus',
-        ],
-        correct: 2,
-        explanation: 'Alexander the Great was tutored by Aristotle, one of the most influential figures in Western philosophy. Aristotle instilled in Alexander an appreciation for Greek culture, science, and philosophy, which influenced Alexander\'s policies during his conquests and the subsequent Hellenistic Age.',
-      },
     },
   },
   {
@@ -820,17 +605,6 @@ This intricate system of shared power, term limits, and the right of veto (espec
 **Key Concept**: The Roman Republic developed a sophisticated system of checks and balances through its consuls, Senate, and various assemblies and tribunes, designed to prevent tyranny and manage the complex political landscape of a growing state.`,
       keyTakeaway: 'The Roman Republic established a complex system of governance with dual consuls, a powerful Senate, and various assemblies and tribunes, all designed to balance power and prevent any single entity from becoming too powerful.',
       actionItem: 'Imagine you are a Roman citizen in 250 BCE. A new law is proposed that you believe unfairly benefits the patricians. How would you attempt to influence the government using the institutions available to you (e.g., appealing to a tribune, speaking in an assembly)? Write a short paragraph outlining your strategy.',
-      quiz: {
-        question: 'Which Roman Republican office had the power to veto any law or action by a magistrate deemed harmful to the plebeians?',
-        options: [
-          'Consul',
-          'Senator',
-          'Tribune of the Plebs',
-          'Praetor',
-        ],
-        correct: 2,
-        explanation: 'The Tribunes of the Plebs were a unique office specifically created to protect the interests of the plebeian class. They possessed the power of *veto* (meaning "I forbid") over the actions of other magistrates and even legislation, making them a powerful check against aristocratic overreach.',
-      },
     },
   },
   {
@@ -863,17 +637,6 @@ Despite Carthage's weakened state, some Romans, most famously **Cato the Elder**
 **Key Concept**: The Punic Wars were a series of brutal conflicts between Rome and Carthage that, despite immense Roman losses, ultimately resulted in Rome's decisive victory, cementing its control over the Mediterranean and laying the groundwork for its imperial expansion.`,
       keyTakeaway: 'The three Punic Wars were a monumental struggle between Rome and Carthage that, through figures like Hannibal and Scipio Africanus, ultimately established Rome as the undisputed master of the Western Mediterranean and a burgeoning empire.',
       actionItem: 'Research the tactics used by Hannibal at the Battle of Cannae. How did his innovative approach allow a smaller force to defeat a much larger one? Consider how these tactics might compare to modern military strategies.',
-      quiz: {
-        question: 'Which Roman general is credited with finally defeating Hannibal in North Africa at the Battle of Zama?',
-        options: [
-          'Fabius Maximus',
-          'Julius Caesar',
-          'Scipio Africanus',
-          'Pompey the Great',
-        ],
-        correct: 2,
-        explanation: 'Scipio Africanus was the brilliant Roman general who invaded North Africa, forcing Hannibal to return from Italy. Their decisive confrontation at the Battle of Zama in 202 BCE resulted in Hannibal\'s defeat and effectively ended the Second Punic War, securing Roman supremacy.',
-      },
     },
   },
   {
@@ -903,17 +666,6 @@ The "Fall of Rome" is one of history's most debated and complex topics. While tr
 **Key Concept**: The fall of the Western Roman Empire was a complex, multi-causal process driven by a combination of economic instability, military overextension, political corruption, social fragmentation, and sustained pressure from barbarian invasions over several centuries.`,
       keyTakeaway: 'The fall of the Western Roman Empire was not a singular event but a prolonged process influenced by a complex interplay of economic crises, military strains, political instability, social changes, and continuous barbarian incursions.',
       actionItem: 'Consider modern-day challenges faced by nations or empires (e.g., economic inequality, border security, political polarization). How do these challenges echo some of the factors that contributed to the decline of the Roman Empire? Write down 2-3 parallels.',
-      quiz: {
-        question: 'Which of the following was NOT a commonly cited factor contributing to the fall of the Western Roman Empire?',
-        options: [
-          'Economic instability and inflation',
-          'Widespread adoption of advanced industrial technology',
-          'Military overextension and reliance on mercenaries',
-          'Political instability and frequent changes in leadership',
-        ],
-        correct: 1,
-        explanation: 'The Roman Empire did not experience the widespread adoption of advanced industrial technology; the Industrial Revolution occurred much later, in the 18th and 19th centuries. Economic instability, military challenges, and political turmoil were indeed significant factors in its decline.',
-      },
     },
   },
   {
@@ -946,17 +698,6 @@ Your challenge is to select one specific aspect of the modern world (e.g., a cou
 This exercise requires you to draw connections across the entire level's content, demonstrating a holistic understanding of how these two powerful civilizations, though distinct, collectively forged much of the world we inhabit today.`,
       keyTakeaway: 'Classical Greece and Rome, through their distinct yet complementary contributions in areas like governance, philosophy, law, art, and engineering, have profoundly and enduringly shaped the foundations of the modern world.',
       actionItem: 'Choose a modern concept (e.g., representative government, public health infrastructure, dramatic theatre) and, using your knowledge from this level, write a brief analysis (100-150 words) explaining how both Greek and Roman legacies contributed to its development.',
-      quiz: {
-        question: 'Which modern concept is most directly influenced by both Athenian democracy and Roman Republican institutions?',
-        options: [
-          'Absolute monarchy',
-          'Feudal land ownership',
-          'Representative government with checks and balances',
-          'The divine right of kings',
-        ],
-        correct: 2,
-        explanation: 'Athenian democracy introduced the concept of citizen participation in governance, while the Roman Republic developed sophisticated systems of checks and balances, separation of powers (e.g., consuls, Senate), and representative elements. These combined influences are clearly visible in the structures of many modern representative governments.',
-      },
     },
   },
 ];
@@ -992,17 +733,6 @@ We will also delve into the astonishing rise and impact of the **Mongol Empire**
 Prepare to uncover the political structures, cultural achievements, economic engines, and philosophical underpinnings that defined these monumental empires. Their legacies continue to resonate, influencing modern societies, cultures, and global interactions today.`,
       keyTakeaway: 'Asian empires were incredibly diverse and influential, characterized by unique political systems, philosophical traditions, and extensive trade networks that connected vast regions.',
       actionItem: 'Before proceeding, take a moment to research one major empire from China, India, or Japan, and identify one significant contribution it made to world history.',
-      quiz: {
-        question: 'Which of the following is NOT a primary focus of this level on Asian Empires & Dynasties?',
-        options: [
-          'The philosophical foundations of Chinese governance like Confucianism',
-          'The impact and routes of the Silk Road trade networks',
-          'The detailed history of ancient Egyptian pharaohs and their pyramids',
-          'The rise of the Mongol Empire and Japanese feudalism',
-        ],
-        correct: 2,
-        explanation: 'This level focuses on Asian empires. While ancient Egypt is an important civilization, it is located in Africa and the Middle East, not primarily within the scope of "Asian Empires & Dynasties" as defined for this level.',
-      },
     },
   },
   {
@@ -1030,17 +760,6 @@ Later dynasties like the **Ming** (1368–1644 CE) restored Han Chinese rule aft
 Understanding these cycles and the contributions of each dynasty is crucial to grasping the enduring legacy of Chinese civilization, from its governance structures to its technological breakthroughs that influenced global development.`,
       keyTakeaway: 'Chinese history is characterized by the Dynastic Cycle, where new dynasties rise and fall, legitimized by the Mandate of Heaven, each contributing significant innovations like paper, printing, gunpowder, and the compass.',
       actionItem: 'Research one specific technological innovation from the Song Dynasty (e.g., gunpowder, movable type, compass) and briefly explain how it impacted the world beyond China.',
-      quiz: {
-        question: 'Which Chinese dynasty is credited with inventing paper and establishing the Silk Road?',
-        options: [
-          'The Han Dynasty',
-          'The Qin Dynasty',
-          'The Tang Dynasty',
-          'The Song Dynasty',
-        ],
-        correct: 0,
-        explanation: 'The Han Dynasty (206 BCE–220 CE) is widely recognized for the invention of paper around 105 CE by Cai Lun, and for officially opening and expanding the Silk Road trade routes that connected China with the West.',
-      },
     },
   },
   {
@@ -1068,17 +787,6 @@ Complementing Confucianism was the concept of the **Mandate of Heaven** (Tianmin
 Together, Confucianism and the Mandate of Heaven shaped the political theory and practical governance of imperial China for over two millennia, creating a unique system that valued education, moral integrity, and social stability.`,
       keyTakeaway: 'Confucianism, with its emphasis on morality and social harmony, became the ethical foundation of Chinese governance and education, while the Mandate of Heaven provided the divine justification for a ruler\'s authority, contingent upon their just rule.',
       actionItem: 'Consider a modern leader or public figure. How might their actions be judged if applying the Confucian principle of Ren (benevolence) or Li (propriety)?',
-      quiz: {
-        question: 'According to the Mandate of Heaven, what could cause a ruler to lose their right to govern?',
-        options: [
-          'Failing to expand the empire\'s borders',
-          'Becoming corrupt or tyrannical',
-          'Converting to a foreign religion',
-          'Marrying a commoner',
-        ],
-        correct: 1,
-        explanation: 'The Mandate of Heaven was conditional on the ruler\'s just and benevolent governance. If a ruler became corrupt, tyrannical, or failed to protect their people, the Mandate could be withdrawn, leading to their overthrow.',
-      },
     },
   },
   {
@@ -1106,17 +814,6 @@ The economic impact of the Silk Road was immense, creating wealth for merchants,
 While the land routes eventually declined with the rise of maritime trade, the legacy of the Silk Road remains a testament to the enduring human drive for connection, commerce, and curiosity, fundamentally shaping the course of global history.`,
       keyTakeaway: 'The Silk Road was a crucial network of trade routes that facilitated extensive exchange of goods, ideas, religions, and technologies between East and West, profoundly shaping the cultural and economic development of Eurasia.',
       actionItem: 'Identify three distinct types of items (e.g., goods, religions, technologies) that traveled along the Silk Road and briefly explain their origin and destination.',
-      quiz: {
-        question: 'Besides silk, what major cultural or technological innovation spread from China to the West via the Silk Road?',
-        options: [
-          'The Latin alphabet',
-          'Gunpowder and papermaking',
-          'Roman concrete techniques',
-          'The concept of democracy',
-        ],
-        correct: 1,
-        explanation: 'Gunpowder and papermaking are two significant Chinese inventions that were transmitted to the Middle East and Europe via the Silk Road, leading to profound transformations in warfare, communication, and knowledge dissemination.',
-      },
     },
   },
   {
@@ -1144,17 +841,6 @@ The empire eventually fragmented into several independent khanates, including th
 This exercise will help you visualize the immense scale of the Mongol conquests and their impact on global networks.`,
       keyTakeaway: 'The Mongol Empire, founded by Genghis Khan, created the largest contiguous land empire, facilitating the Pax Mongolica which spurred unprecedented trade, cultural exchange, and technological transfer across Eurasia.',
       actionItem: '**Exercise**: Find a historical map of the Mongol Empire at its greatest extent (c. 1279 CE). On a blank map, trace the approximate borders of the empire and mark at least three major cities or regions that were conquered. Then, draw two major Silk Road routes that would have been active during the Pax Mongolica.',
-      quiz: {
-        question: 'What was a significant positive consequence of the Mongol Empire\'s rule across Eurasia?',
-        options: [
-          'The invention of the printing press',
-          'The establishment of the Pax Mongolica, facilitating trade and cultural exchange',
-          'The widespread adoption of democratic governance',
-          'The complete eradication of all previous local cultures',
-        ],
-        correct: 1,
-        explanation: 'Despite the initial devastation of their conquests, the Mongol Empire established the Pax Mongolica, a period of relative peace and stability that greatly enhanced the safety and efficiency of trade and cultural exchange along the Silk Road.',
-      },
     },
   },
   {
@@ -1182,17 +868,6 @@ The **Tokugawa Shogunate** (1603–1868) brought an end to the civil wars, estab
 The legacy of feudal Japan, with its iconic samurai, intricate social structure, and rich cultural output, profoundly shaped Japan\'s identity and continues to fascinate and influence global culture today.`,
       keyTakeaway: 'Japan\'s feudal system was characterized by military rule under Shoguns, powerful Daimyo, and the loyal Samurai who followed the Bushido code, leading to periods of both conflict and significant cultural flourishing, particularly under the Tokugawa Shogunate.',
       actionItem: 'Research one aspect of Samurai culture or the Bushido code that you find particularly interesting. How did it influence their daily lives or their role in society?',
-      quiz: {
-        question: 'What was the primary role of the Shogun in feudal Japan?',
-        options: [
-          'To serve as the spiritual and symbolic head of Japan',
-          'To be the chief warrior and military dictator, holding real political power',
-          'To manage the daily affairs of the imperial court and advise the Emperor',
-          'To oversee the trade routes and negotiate with foreign powers',
-        ],
-        correct: 1,
-        explanation: 'In feudal Japan, the Shogun was the military dictator who held the actual political and military power, while the Emperor remained a symbolic and spiritual figurehead with little direct authority in governance.',
-      },
     },
   },
   {
@@ -1222,17 +897,6 @@ The legacies of these empires are not confined to history books. The philosophic
 Reflecting on these legacies helps us understand the roots of contemporary Asian societies, their strengths, challenges, and their continuing contributions to the global community.`,
       keyTakeaway: 'Asian empires, from India\'s Golden Age to the architectural wonders of Southeast Asia and the resilient cultures of Korea and Vietnam, left enduring legacies in philosophy, science, art, and governance that continue to shape the modern world.',
       actionItem: 'Identify one specific cultural practice (e.g., a festival, a food tradition, a philosophical idea) in a modern Asian country (beyond China or Japan) that you believe has roots in one of the ancient empires discussed in this level.',
-      quiz: {
-        question: 'Which Indian empire is credited with ushering in a "Golden Age" and significant advancements in mathematics, including the concept of zero?',
-        options: [
-          'The Maurya Empire',
-          'The Mughal Empire',
-          'The Gupta Empire',
-          'The Chola Empire',
-        ],
-        correct: 2,
-        explanation: 'The Gupta Empire (c. 320–550 CE) is often referred to as India\'s "Golden Age" due to its significant advancements in various fields, notably mathematics, where the decimal system and the concept of zero were refined.',
-      },
     },
   },
   {
@@ -1268,17 +932,6 @@ This challenge requires you to recall key facts, understand core concepts, and c
 Take your time to reflect on the knowledge you've gained. How do these ancient empires continue to resonate in the modern world? What lessons can we draw from their rise, flourishing, and eventual decline?`,
       keyTakeaway: 'Asian empires were characterized by diverse governance structures, profound cultural and philosophical contributions, and significant interconnectedness through trade and intellectual exchange, all of which shaped their individual trajectories and the broader history of the continent.',
       actionItem: 'Choose two distinct Asian empires from this level (e.g., Han China and Maurya India, or the Mongol Empire and Tokugawa Japan). Write a short paragraph comparing and contrasting their political structures OR their major cultural contributions.',
-      quiz: {
-        question: 'Which two empires, despite being geographically distant, were significantly connected by the Silk Road trade network?',
-        options: [
-          'The Tokugawa Shogunate and the Khmer Empire',
-          'The Roman Empire and the Han Dynasty',
-          'The Maurya Empire and the Mongol Empire',
-          'The Srivijaya Empire and the Gupta Empire',
-        ],
-        correct: 1,
-        explanation: 'The Roman Empire (in the West) and the Han Dynasty (in the East) were two of the primary civilizations linked by the Silk Road, facilitating extensive trade in luxury goods like silk and fostering cultural exchange across Eurasia.',
-      },
     },
   },
 ];
@@ -1312,17 +965,6 @@ This period, roughly from 500 CE to 1500 CE, is characterized by significant cul
 **Key Concept**: The 'Medieval' period is not monolithic. It represents a diverse array of civilizations undergoing distinct yet interconnected transformations, with significant intellectual and cultural innovation occurring simultaneously in different regions.`,
       keyTakeaway: 'The medieval period was a dynamic era marked by the fragmentation of Western Europe, the enduring power of the Byzantine Empire, and the explosive growth and intellectual flourishing of Islamic civilization.',
       actionItem: 'Research one major event or figure from the 7th century CE in either Western Europe, the Byzantine Empire, or the Islamic world, and briefly describe its significance.',
-      quiz: {
-        question: 'Which of the following best describes the global landscape immediately following the fall of the Western Roman Empire?',
-        options: [
-          'Western Europe fragmented, while the Byzantine Empire and Islamic civilization rose as powerful, distinct entities.',
-          'A unified "Dark Age" descended upon all former Roman territories.',
-          'The entire Roman Empire collapsed, leaving a power vacuum everywhere.',
-          'Western Europe quickly re-unified under new Roman emperors.',
-        ],
-        correct: 0,
-        explanation: 'The fall of the Western Roman Empire led to fragmentation in the West, but the Eastern Roman (Byzantine) Empire continued to thrive, and the Islamic civilization rapidly emerged, creating a diverse and dynamic global landscape.',
-      },
     },
   },
   {
@@ -1346,17 +988,6 @@ This discontent contributed to the **Abbasid Revolution** in 750 CE, which usher
 **Key Concept**: The early Islamic caliphates (Rashidun, Umayyad, Abbasid) were not just political entities but engines of cultural synthesis, integrating diverse peoples and knowledge systems across a vast geographical expanse, culminating in the intellectual peak of the Abbasid era.`,
       keyTakeaway: 'The Islamic caliphates expanded rapidly through military conquest and cultural integration, evolving from the early Rashidun to the vast Umayyad Empire, and culminating in the intellectual and cosmopolitan Abbasid Golden Age centered in Baghdad.',
       actionItem: 'On a world map, trace the maximum extent of the Umayyad Caliphate and identify at least three major cities that were under its control.',
-      quiz: {
-        question: 'Which caliphate established its capital in Baghdad and is most associated with the flourishing of the Islamic Golden Age?',
-        options: [
-          'The Abbasid Caliphate',
-          'The Umayyad Caliphate',
-          'The Rashidun Caliphate',
-          'The Ottoman Caliphate',
-        ],
-        correct: 0,
-        explanation: 'The Abbasid Caliphate, founded in 750 CE, moved its capital to Baghdad and presided over a period of immense intellectual and cultural flourishing, known as the Islamic Golden Age. The Umayyads had their capital in Damascus, and the Rashidun in Medina/Kufa.',
-      },
     },
   },
   {
@@ -1382,17 +1013,6 @@ These scholars were not working in isolation. Their ideas spread through the vas
 **Key Concept**: The Islamic Golden Age was a crucible of scientific innovation, driven by a culture of inquiry and translation, leading to foundational advancements in mathematics, medicine, astronomy, and optics that profoundly influenced global intellectual history.`,
       keyTakeaway: 'The Islamic Golden Age produced groundbreaking scientific and philosophical achievements in mathematics, medicine, and astronomy, driven by institutions like the House of Wisdom and the work of scholars like Al-Khwarizmi, Ibn Sina, and Ibn al-Haytham.',
       actionItem: 'Identify one modern scientific or mathematical concept (e.g., algebra, surgical instruments) and research how its origins can be traced back to the Islamic Golden Age.',
-      quiz: {
-        question: 'Which scholar from the Islamic Golden Age is credited with developing algebra and introducing Indian numerals to the Islamic world?',
-        options: [
-          'Al-Khwarizmi',
-          'Ibn Sina',
-          'Ibn al-Haytham',
-          'Al-Razi',
-        ],
-        correct: 0,
-        explanation: 'Al-Khwarizmi, a Persian mathematician, is renowned for his treatise on algebra, from which the term "algebra" is derived. He also played a crucial role in popularizing the use of the Hindu-Arabic numeral system.',
-      },
     },
   },
   {
@@ -1416,17 +1036,6 @@ Byzantine culture was deeply intertwined with **Orthodox Christianity**. The emp
 **Key Concept**: The Byzantine Empire was a direct continuation of the Roman Empire in the East, preserving classical culture and developing a distinct Orthodox Christian identity, while acting as a crucial intermediary between East and West for over a millennium.`,
       keyTakeaway: 'The Byzantine Empire, with its capital Constantinople, preserved Roman law through Justinian\'s Code, developed a unique Orthodox Christian culture exemplified by the Hagia Sophia, and served as a vital cultural and defensive bridge between East and West.',
       actionItem: 'Compare and contrast the political and religious authority of the Byzantine Emperor with that of a contemporary Western European monarch or the Islamic Caliph.',
-      quiz: {
-        question: 'Which Byzantine emperor is renowned for codifying Roman law into the "Corpus Juris Civilis" and overseeing the construction of the Hagia Sophia?',
-        options: [
-          'Justinian I',
-          'Constantine I',
-          'Basil II',
-          'Leo III',
-        ],
-        correct: 0,
-        explanation: 'Justinian I (reigned 527-565 CE) was responsible for the monumental legal reform known as Justinian\'s Code and commissioned the construction of the magnificent Hagia Sophia, which remains a testament to Byzantine architectural prowess.',
-      },
     },
   },
   {
@@ -1450,17 +1059,6 @@ The **consequences** of the Crusades were profound and far-reaching. In Europe, 
 **Key Concept**: The Crusades were a series of religiously sanctioned military expeditions driven by a complex mix of spiritual, economic, and political motives, resulting in temporary territorial gains for European powers but leaving a lasting legacy of increased trade, cultural exchange, and deep-seated religious and political tensions between East and West.`,
       keyTakeaway: 'The Crusades were religiously motivated wars with complex political and economic underpinnings, leading to temporary Christian control of the Holy Land, but ultimately resulting in increased trade, cultural exchange, and enduring animosity between the Christian West and Islamic East.',
       actionItem: 'Imagine you are a European knight or a Muslim scholar living during the time of the Crusades. Write a short journal entry (100-150 words) reflecting on your perception of the conflict and the "other" side.',
-      quiz: {
-        question: 'Which of the following was a significant long-term consequence of the Crusades for Western Europe?',
-        options: [
-          'Stimulation of trade with the East and exposure to new goods and ideas.',
-          'The permanent establishment of European control over the Holy Land.',
-          'A lasting unification of the Western and Eastern Christian Churches.',
-          'A decline in the power and prestige of the Papacy.',
-        ],
-        correct: 0,
-        explanation: 'While the Crusades did not lead to permanent control of the Holy Land or church unification, they significantly stimulated trade between Europe and the East, introducing new goods and intellectual concepts that fueled European development. The Papacy\'s power initially increased but faced challenges later.',
-      },
     },
   },
   {
@@ -1484,17 +1082,6 @@ Despite the local nature of feudalism and the disruptions of Viking raids, **med
 **Key Concept**: Medieval Western Europe was shaped by the decentralized feudal system and manorial economy, while simultaneously experiencing the dynamic impact of Viking expansion and the gradual revival and expansion of interregional trade networks that connected it to broader Afro-Eurasian markets.`,
       keyTakeaway: 'Feudalism and manorialism defined the socio-economic structure of much of Western Europe, while Viking expansion brought both disruption and new trade connections. Concurrently, medieval trade routes, including the Hanseatic League and Italian city-states, gradually re-established links across Afro-Eurasia.',
       actionItem: 'Research a specific medieval trade good (e.g., salt, spices, wool, amber) and trace its probable journey from its origin to a major European market during the medieval period.',
-      quiz: {
-        question: 'Which of the following best describes the economic relationship between a lord and a serf under the feudal system?',
-        options: [
-          'Serfs provided labor and a share of their produce to the lord in exchange for protection and the right to work the land.',
-          'Lords paid serfs wages for their agricultural labor.',
-          'Serfs were free to leave the lord\'s land at any time but chose not to.',
-          'Lords and serfs were economic equals, sharing profits from the land.',
-        ],
-        correct: 0,
-        explanation: 'Under feudalism and manorialism, serfs were legally tied to the land and obligated to provide labor and a portion of their harvest to the lord. In return, the lord offered protection and the right for the serfs to cultivate a portion of the manorial land for their sustenance.',
-      },
     },
   },
   {
@@ -1520,17 +1107,6 @@ These intellectual developments, alongside renewed trade and exposure to Islamic
 **Key Concept**: The medieval period in Western Europe saw the rise of universities and the development of Scholasticism, a rigorous intellectual method that sought to reconcile faith and reason, epitomized by Thomas Aquinas, thereby preserving and advancing classical knowledge and setting the stage for the Renaissance.`,
       keyTakeaway: 'Medieval Europe saw the birth of universities and the intellectual movement of Scholasticism, exemplified by Thomas Aquinas, which aimed to synthesize faith and reason using rediscovered classical philosophy, laying crucial groundwork for future intellectual awakenings like the Renaissance.',
       actionItem: 'Reflect on your own educational experiences. How do modern universities and academic methods still reflect the legacy of medieval scholasticism and the early university system?',
-      quiz: {
-        question: 'Which intellectual movement in medieval Europe sought to reconcile Christian theology with classical philosophy, particularly Aristotle\'s works, through rigorous logical debate?',
-        options: [
-          'Scholasticism',
-          'Humanism',
-          'Nominalism',
-          'Empiricism',
-        ],
-        correct: 0,
-        explanation: 'Scholasticism was the dominant intellectual method of medieval universities, focused on synthesizing Christian doctrine with classical philosophy, largely through the works of Aristotle. Figures like Thomas Aquinas were central to this movement.',
-      },
     },
   },
   {
@@ -1558,17 +1134,6 @@ The **Crusades** stand as a stark example of these interconnections—a series o
 **Key Concept**: The medieval period was a complex interplay of distinct civilizations—Islamic, Byzantine, and Western European—whose interactions through trade, scholarship, and conflict led to a rich tapestry of cultural exchange and parallel developments that profoundly influenced the course of world history.`,
       keyTakeaway: 'The medieval world was defined by the dynamic interplay of the intellectually advanced Islamic Caliphates, the enduring Byzantine Empire, and the developing feudal kingdoms of Western Europe, whose conflicts and exchanges laid the foundations for future global interactions.',
       actionItem: 'Create a timeline (physical or digital) highlighting at least five simultaneous or interconnected events from different regions (Islamic world, Byzantium, Western Europe) during the medieval period (e.g., foundation of Baghdad, completion of Hagia Sophia, a major Crusade, a Viking settlement, founding of a university).',
-      quiz: {
-        question: 'Which statement best summarizes the relationship between the Islamic world, the Byzantine Empire, and Western Europe during the medieval period?',
-        options: [
-          'They were distinct civilizations that frequently interacted through trade, conflict, and cultural exchange, mutually influencing each other\'s development.',
-          'They existed in complete isolation from one another, with no significant interactions.',
-          'The Islamic world and Byzantine Empire were dominant, while Western Europe remained entirely stagnant and undeveloped.',
-          'Western Europe conquered both the Islamic world and the Byzantine Empire, unifying the regions.',
-        ],
-        correct: 0,
-        explanation: 'The medieval period was characterized by extensive interactions between these three major civilizations. They engaged in trade, conflict (like the Crusades), and significant cultural and intellectual exchange, all of which contributed to their individual and collective development. They were far from isolated or completely stagnant.',
-      },
     },
   },
 ];
@@ -1606,17 +1171,6 @@ These three movements were not isolated but deeply intertwined. Renaissance huma
 This level will explore each of these transformative movements, examining their causes, key figures, and lasting impacts on civilization.`,
       keyTakeaway: 'The Renaissance, Reformation, and Age of Exploration were interconnected movements that dramatically reshaped European society, religion, and global interactions, marking the transition to the modern world.',
       actionItem: 'Reflect on how these three movements might have influenced each other. Can you think of one way the Renaissance\'s focus on humanism might have contributed to the Reformation or Exploration?',
-      quiz: {
-        question: 'Which of the following best describes the unifying characteristic of the Renaissance, Reformation, and Age of Exploration?',
-        options: [
-          'They all challenged existing medieval paradigms and fostered significant change.',
-          'They were primarily focused on strengthening the authority of the Catholic Church.',
-          'They exclusively promoted isolationism and local economies.',
-          'They led to a complete and immediate end of all religious conflict in Europe.',
-        ],
-        correct: 0,
-        explanation: 'All three movements—Renaissance, Reformation, and Age of Exploration—represented significant departures from medieval thought and practice, challenging established norms in art, religion, and geography, thus ushering in a new era of change and innovation.',
-      },
     },
   },
   {
@@ -1650,17 +1204,6 @@ The Italian Renaissance was not merely a revival; it was a transformation that i
 The impact of this artistic and intellectual explosion reverberated throughout Europe, setting the stage for further revolutionary changes.`,
       keyTakeaway: 'The Italian Renaissance was a period of intense cultural rebirth driven by humanism, classical revival, and artistic innovation, particularly in city-states like Florence, producing masterpieces and foundational intellectual shifts.',
       actionItem: 'Research one Renaissance artist or thinker not mentioned above (e.g., Donatello, Botticelli, Baldassare Castiglione) and identify one of their key contributions to the era.',
-      quiz: {
-        question: 'Which intellectual movement was central to the Italian Renaissance, emphasizing human potential and the study of classical texts?',
-        options: [
-          'Humanism',
-          'Scholasticism',
-          'Monasticism',
-          'Feudalism',
-        ],
-        correct: 0,
-        explanation: 'Humanism was the defining intellectual movement of the Italian Renaissance. It focused on the value and agency of human beings, drawing inspiration from classical Greek and Roman philosophy, literature, and art, shifting emphasis from divine matters to human achievement.',
-      },
     },
   },
   {
@@ -1694,17 +1237,6 @@ The printing press fundamentally transformed communication, education, and socia
 The printing press was not just a technological leap; it was a catalyst for monumental shifts in religion, science, and the very structure of society.`,
       keyTakeaway: 'Gutenberg\'s printing press revolutionized knowledge dissemination, dramatically increasing literacy and accelerating the spread of ideas, profoundly impacting the Reformation, science, and the development of a shared public sphere.',
       actionItem: 'Consider a modern information technology (e.g., internet, social media). In what ways is its impact similar to or different from the printing press in terms of spreading ideas and changing society?',
-      quiz: {
-        question: 'Which of the following was a direct and significant impact of the printing press?',
-        options: [
-          'Rapid dissemination of new ideas and increased literacy rates.',
-          'A decline in the overall production of books and written materials.',
-          'The strengthening of the Roman Catholic Church\'s sole authority over information.',
-          'An immediate end to all religious conflicts in Europe.',
-        ],
-        correct: 0,
-        explanation: 'The printing press led to an explosion in the availability of printed materials, making books more affordable and accessible. This directly resulted in a rapid spread of new ideas, including those of the Reformation, and contributed to a significant increase in literacy among the populace.',
-      },
     },
   },
   {
@@ -1736,17 +1268,6 @@ The Reformation fostered a spirit of individualism and critical inquiry, contrib
 This religious upheaval dramatically changed how Europeans viewed faith, authority, and their place in the world, paving the way for further transformations.`,
       keyTakeaway: 'The Protestant Reformation, sparked by Martin Luther\'s challenge to Catholic Church practices, led to the fragmentation of Western Christianity, widespread religious wars, and a fundamental shift in European religious and political landscapes.',
       actionItem: 'Compare and contrast the key theological differences between Martin Luther\'s teachings (e.g., sola fide, sola scriptura) and traditional Catholic doctrine of the time.',
-      quiz: {
-        question: 'What was a primary theological principle championed by Martin Luther during the Protestant Reformation?',
-        options: [
-          'Salvation by faith alone (sola fide).',
-          'The unquestionable authority of the Pope in all matters.',
-          'The necessity of purchasing indulgences for salvation.',
-          'The exclusive use of Latin in all religious services.',
-        ],
-        correct: 0,
-        explanation: 'Martin Luther\'s core theological principle was *sola fide*, or "faith alone," which asserted that salvation is a gift from God received through faith, rather than through good works or the purchase of indulgences. This directly challenged the Catholic Church\'s teachings and practices at the time.',
-      },
     },
   },
   {
@@ -1787,17 +1308,6 @@ The Age of Exploration was a period of immense change, connecting previously iso
 Understanding these voyages is crucial to grasp how our interconnected world began to take shape, for better and for worse.`,
       keyTakeaway: 'The Age of Exploration was driven by European desires for wealth, glory, and religious expansion, enabled by new navigational technologies, and led to global connections, colonial empires, and profound impacts on indigenous populations.',
       actionItem: 'On a world map (digital or physical), trace the primary routes of Vasco da Gama, Christopher Columbus (first voyage), and Ferdinand Magellan\'s circumnavigation. Note the major continents and oceans they traversed.',
-      quiz: {
-        question: 'Which of the following technological advancements was crucial for enabling long-distance voyages during the Age of Exploration?',
-        options: [
-          'The caravel and astrolabe.',
-          'The steam engine and telegraph.',
-          'The airplane and radar.',
-          'The printing press and microscope.',
-        ],
-        correct: 0,
-        explanation: 'The caravel, a highly maneuverable ship, and the astrolabe, used for determining latitude, were both critical navigational tools that allowed European explorers to undertake long-distance oceanic voyages with greater accuracy and efficiency during the Age of Exploration.',
-      },
     },
   },
   {
@@ -1835,17 +1345,6 @@ The Columbian Exchange fundamentally altered the course of human history. It led
 This era of global interaction laid the foundation for modern globalization, but also for centuries of colonial exploitation and racial injustice.`,
       keyTakeaway: 'The Columbian Exchange was a vast biological and cultural transfer between the Old and New Worlds, leading to global population changes, new food sources, devastating epidemics among indigenous peoples, and the rise of colonial empires fueled by the transatlantic slave trade.',
       actionItem: 'Identify three foods commonly eaten today in your region that originated in the Americas and three that originated in the Old World. Reflect on how global food systems were transformed by the Columbian Exchange.',
-      quiz: {
-        question: 'Which of the following was a major negative consequence of the Columbian Exchange for indigenous populations of the Americas?',
-        options: [
-          'The introduction of Old World diseases like smallpox, causing massive population decline.',
-          'The widespread adoption of new, highly nutritious crops like potatoes and maize.',
-          'The introduction of horses, which greatly improved transportation and hunting.',
-          'The rapid increase in their overall population due to new resources.',
-        ],
-        correct: 0,
-        explanation: 'The most devastating consequence of the Columbian Exchange for indigenous Americans was the introduction of Old World diseases such as smallpox, measles, and influenza. Lacking immunity, Native American populations suffered catastrophic declines, with estimates suggesting up to 90% perished in some regions, facilitating European conquest.',
-      },
     },
   },
   {
@@ -1877,17 +1376,6 @@ These foundational movements of the Renaissance, Reformation, and Exploration co
 This era truly planted the "seeds of modernity," transforming how humans understood themselves, their world, and their place within the cosmos.`,
       keyTakeaway: 'The Renaissance, Reformation, and Age of Exploration, facilitated by the printing press, fostered a spirit of inquiry, challenged traditional authority, and expanded global knowledge, thereby creating the essential conditions for the Scientific Revolution and the Enlightenment.',
       actionItem: 'Reflect on Galileo Galilei\'s conflict with the Catholic Church. How does this specific event illustrate the tension between established authority (religious) and emerging scientific inquiry, a tension partly fueled by the Reformation and Renaissance?',
-      quiz: {
-        question: 'How did the Renaissance\'s humanism contribute to the later Scientific Revolution?',
-        options: [
-          'It fostered a spirit of critical inquiry and observation, focusing on human potential and the natural world.',
-          'It strictly enforced adherence to traditional religious doctrines, suppressing new scientific ideas.',
-          'It led to a complete abandonment of all classical texts and ancient knowledge.',
-          'It primarily focused on abstract theological debates, unrelated to empirical science.',
-        ],
-        correct: 0,
-        explanation: 'Renaissance humanism emphasized human reason, observation, and the study of the natural world, drawing inspiration from classical scholars. This critical and empirical approach directly contributed to the intellectual climate that allowed the Scientific Revolution to flourish by encouraging questioning and direct investigation.',
-      },
     },
   },
   {
@@ -1925,17 +1413,6 @@ This period was truly a crucible of change. It not only redefined art, religion,
 This era was a testament to humanity's capacity for both incredible innovation and profound destruction, setting the stage for all subsequent history.`,
       keyTakeaway: 'The Renaissance, Reformation, and Age of Exploration were deeply interconnected movements, facilitated by the printing press, that collectively dismantled medieval structures, fostered individualism, created global networks, and laid the complex foundations for modern civilization.',
       actionItem: 'Imagine you are a historian writing a short essay. Choose two of the three movements (Renaissance, Reformation, Exploration) and explain in detail how they influenced each other, providing specific examples.',
-      quiz: {
-        question: 'Which statement best synthesizes the interconnected impact of the Renaissance, the Printing Press, and the Protestant Reformation?',
-        options: [
-          'Renaissance humanism fostered critical thinking, which, amplified by the printing press, enabled the widespread dissemination of ideas that challenged religious authority during the Reformation.',
-          'The Printing Press primarily served to suppress Renaissance art and Reformation ideas by limiting their distribution to a select few.',
-          'The Protestant Reformation led to a resurgence of medieval scholasticism, while the Renaissance focused solely on religious art, unrelated to any challenges to authority.',
-          'The Age of Exploration was the only significant movement of this era, with the Renaissance and Reformation having minimal global impact.',
-        ],
-        correct: 0,
-        explanation: 'Renaissance humanism encouraged critical thought and individualism. The printing press then dramatically accelerated the spread of these ideas, including the challenges to religious authority that characterized the Protestant Reformation. These movements were mutually reinforcing, leading to profound societal and intellectual changes.',
-      },
     },
   },
 ];
@@ -1971,17 +1448,6 @@ This level will delve into specific revolutions – the English, American, Frenc
 **Key Concept**: The Age of Revolutions was a period of interconnected political, economic, and social transformations, largely driven by Enlightenment ideals and new economic realities, leading to the formation of modern nation-states and global societal shifts.`,
       keyTakeaway: 'The Age of Revolutions was a pivotal period where Enlightenment ideals, economic shifts, and social unrest converged to fundamentally reshape global politics and society.',
       actionItem: 'Reflect on a current political or social movement. How do its core demands or underlying grievances echo themes from historical revolutions?',
-      quiz: {
-        question: 'Which intellectual movement primarily provided the philosophical foundation for many of the revolutions during the 17th-19th centuries?',
-        options: [
-          'The Enlightenment',
-          'The Renaissance',
-          'The Reformation',
-          'Scholasticism',
-        ],
-        correct: 0,
-        explanation: 'The Enlightenment, with its emphasis on reason, individual rights, and popular sovereignty, directly inspired the political and social ideals behind many of the revolutions of this era, such as the American and French Revolutions.',
-      },
     },
   },
   {
@@ -2006,17 +1472,6 @@ The intellectual ferment surrounding these events significantly influenced Enlig
 
 **Key Concept**: The English Civil War and the subsequent Glorious Revolution established the principle of parliamentary supremacy and constitutional monarchy, profoundly influencing Enlightenment political thought and serving as a precursor to later democratic revolutions.`,
       keyTakeaway: 'The English Civil War challenged the divine right of kings, leading to parliamentary supremacy and influencing Enlightenment ideas about government by consent.',
-      quiz: {
-        question: 'What was the primary outcome of the Glorious Revolution of 1688 in England?',
-        options: [
-          'It established a constitutional monarchy and parliamentary supremacy.',
-          'It led to the permanent abolition of the monarchy.',
-          'It resulted in England becoming an absolute monarchy.',
-          'It ended all religious conflict in England.',
-        ],
-        correct: 0,
-        explanation: 'The Glorious Revolution of 1688, a largely bloodless event, secured the power of Parliament over the monarch and led to the English Bill of Rights, establishing England as a constitutional monarchy where the monarch\'s power was limited by law.',
-      },
     },
   },
   {
@@ -2039,17 +1494,6 @@ The French Revolution's radical phase and its eventual culmination in the rise o
 
 **Key Differences**: The American Revolution was largely a conservative revolution focused on preserving existing liberties against perceived tyranny, whereas the French Revolution was a radical social upheaval aiming to create a new society from scratch. The American Revolution had the advantage of geographical distance and a relatively unified revolutionary elite. The French Revolution faced deep internal divisions, external threats from monarchical powers, and a more entrenched aristocratic system, contributing to its more violent trajectory. Despite these differences, both irrevocably changed the course of history, demonstrating the power of popular sovereignty and the potential for people to reshape their governments and societies.`,
       keyTakeaway: 'The American and French Revolutions, though inspired by similar Enlightenment ideals, differed in their contexts and outcomes, yet both profoundly impacted the development of modern democratic thought and nationalism.',
-      quiz: {
-        question: 'What was a key difference between the American and French Revolutions?',
-        options: [
-          'The American Revolution primarily sought independence, while the French Revolution aimed to dismantle an existing social order.',
-          'The American Revolution was led by a king, while the French Revolution was led by commoners.',
-          'The American Revolution established a monarchy, while the French Revolution established a democracy.',
-          'The American Revolution had no impact on other nations, unlike the French Revolution.',
-        ],
-        correct: 0,
-        explanation: 'The American Revolution was largely a war for independence from colonial rule and the preservation of existing liberties. In contrast, the French Revolution sought to completely overturn the *Ancien Régime*, an absolute monarchy and feudal social structure, leading to a much more radical social transformation.',
-      },
     },
   },
   {
@@ -2072,17 +1516,6 @@ Simultaneously, throughout Spanish and Portuguese America, a series of complex a
 
 Key figures emerged as liberators: **Simón Bolívar**, known as "El Libertador," led campaigns that freed Venezuela, Colombia, Ecuador, Peru, and Bolivia. **José de San Martín** liberated Argentina, Chile, and Peru. Mexico's independence movement began with the Grito de Dolores (Cry of Dolores) in 1810, led by Father Miguel Hidalgo, eventually achieving independence in 1821. Brazil, under Portuguese rule, achieved independence more peacefully in 1822 when Dom Pedro I declared independence. The newly independent Latin American nations faced immense challenges, including political instability, regional conflicts, economic dependence, and the persistence of social hierarchies, but their emergence irrevocably changed the global geopolitical map. These revolutions, from Haiti to the Southern Cone, demonstrated the unstoppable force of self-determination, even in the face of overwhelming odds.`,
       keyTakeaway: 'The Haitian Revolution marked the only successful slave revolt leading to statehood, while Latin American independence movements, led by figures like Bolívar and San Martín, created new nations from European colonies, reshaping global power dynamics.',
-      quiz: {
-        question: 'Who was a prominent leader of the Haitian Revolution?',
-        options: [
-          'Toussaint Louverture',
-          'Simón Bolívar',
-          'José de San Martín',
-          'Miguel Hidalgo',
-        ],
-        correct: 0,
-        explanation: 'Toussaint Louverture was a key leader of the Haitian Revolution, a former enslaved man who became a brilliant general and diplomat, leading the enslaved population to victory against colonial powers and establishing the first free black republic.',
-      },
     },
   },
   {
@@ -2116,17 +1549,6 @@ Consider the following excerpts, which encapsulate the spirit of their respectiv
 These documents, though separated by geography and specific historical events, collectively articulate a powerful demand for self-determination and human dignity that defined the Age of Revolutions. They demonstrate how Enlightenment ideals were adapted and applied to diverse struggles against various forms of oppression, be it colonial rule, absolute monarchy, or social hierarchy.`,
       keyTakeaway: 'Analyzing revolutionary documents reveals both universal Enlightenment ideals of liberty and self-determination, and the specific grievances and contexts unique to each revolutionary movement.',
       actionItem: 'Choose one of the provided excerpts and write a short paragraph (3-5 sentences) explaining what specific grievance or ideal it highlights and how it connects to the broader revolutionary movement it represents.',
-      quiz: {
-        question: 'Which of the following documents explicitly states that governments derive their just powers from "the consent of the governed"?',
-        options: [
-          'The American Declaration of Independence',
-          'The French Declaration of the Rights of Man and of the Citizen',
-          'Simón Bolívar\'s Jamaica Letter',
-          'The English Bill of Rights',
-        ],
-        correct: 0,
-        explanation: 'The American Declaration of Independence (1776) prominently features the Enlightenment idea that legitimate government authority comes from the consent of the people it governs, a concept central to American revolutionary thought.',
-      },
     },
   },
   {
@@ -2149,17 +1571,6 @@ Amidst these colossal shifts, the moral conscience of humanity was stirred by th
 
 The Industrial Revolution, nationalism, and abolition were deeply interconnected. Industrialization created new forms of wealth and power, influencing colonial expansion and the demand for raw materials (often produced by enslaved labor), but also provided the means for faster communication and organization for movements like abolition. Nationalism, while often unifying, could also create divisions, but its emphasis on self-determination subtly undermined the legitimacy of owning other human beings. These three forces, each revolutionary in its own right, collectively forged the economic, political, and moral landscape of the modern world.`,
       keyTakeaway: 'The Industrial Revolution transformed economies and societies, nationalism reshaped political boundaries and identities, and the abolition of slavery marked a significant moral shift, with all three forces profoundly interconnected in shaping the modern world.',
-      quiz: {
-        question: 'Which figure is most associated with the unification of Germany in 1871?',
-        options: [
-          'Otto von Bismarck',
-          'Giuseppe Garibaldi',
-          'Simón Bolívar',
-          'James Watt',
-        ],
-        correct: 0,
-        explanation: 'Otto von Bismarck, as the Chancellor of Prussia, was the architect of German unification, employing a policy of "blood and iron" to consolidate various German states into a single empire under Prussian leadership in 1871.',
-      },
     },
   },
   {
@@ -2188,17 +1599,6 @@ Nationalism, a powerful force for unification and self-determination, also sowed
 Ultimately, the Age of Revolutions left an indelible mark on the world. It democratized political thought, empowered ordinary citizens, and initiated processes of social and economic change that continue to unfold. Its complex legacy compels us to critically examine the nature of progress, the costs of freedom, and the ongoing challenge of building more just and equitable societies.`,
       keyTakeaway: 'The Age of Revolutions introduced foundational ideals of liberty and self-determination but also brought complex challenges, including social inequalities, violence, and the selective application of universal rights, shaping both the triumphs and unresolved issues of the modern world.',
       actionItem: 'Consider a modern-day issue (e.g., climate change, social inequality, political polarization). How do the historical patterns and challenges from the Age of Revolutions offer insights into understanding or addressing this contemporary issue?',
-      quiz: {
-        question: 'Which of the following was a significant negative consequence of the Industrial Revolution?',
-        options: [
-          'Widespread social inequality and harsh working conditions.',
-          'The complete elimination of national borders.',
-          'A return to absolute monarchical rule across Europe.',
-          'The immediate and universal abolition of slavery worldwide.',
-        ],
-        correct: 0,
-        explanation: 'While the Industrial Revolution brought progress, it also led to severe social problems, including the exploitation of labor, vast economic disparities between factory owners and workers, and the creation of unhealthy urban environments.',
-      },
     },
   },
   {
@@ -2233,17 +1633,6 @@ Consider the following questions as you formulate your synthesis:
 This challenge encourages you to think critically about the causality and interconnectedness of history, moving beyond simple timelines to a deeper understanding of the forces that shaped the modern world.`,
       keyTakeaway: 'The Age of Revolutions was a period where political, economic, and social transformations were deeply interconnected, with Enlightenment ideals, economic shifts, and the spread of revolutionary thought collectively shaping the emergence of modern nations and global society.',
       actionItem: 'Outline the key arguments you would make in your report, providing at least one specific example for each of the five highlighted points (Enlightenment, economic factors, spread of ideals, new identities/governance, contradictory outcomes).',
-      quiz: {
-        question: 'Which of the following best describes the interconnectedness of the Haitian Revolution with other global events of its time?',
-        options: [
-          'It was directly inspired by the ideals of the French Revolution and influenced by the American Revolution\'s success, while simultaneously terrifying slave-holding nations.',
-          'It was an isolated event with no significant ties to European or American revolutionary movements.',
-          'It primarily served as a direct cause of the Industrial Revolution in Britain.',
-          'It led to the immediate and peaceful abolition of slavery across all European colonies.',
-        ],
-        correct: 0,
-        explanation: 'The Haitian Revolution was profoundly influenced by the Enlightenment ideals of liberty and equality from the French Revolution, and its success as an independence movement mirrored the American Revolution. Its outcome also had significant global repercussions, inspiring other enslaved people and alarming colonial powers, profoundly influencing the abolitionist movement.',
-      },
     },
   },
 ];
@@ -2279,17 +1668,6 @@ This era saw the rise of global superpowers like the British Empire, which by 19
 Understanding this complex interplay of expansion, exploitation, and resistance is crucial to comprehending the foundations of our modern world, its interconnectedness, and its enduring inequalities.`,
       keyTakeaway: 'The Age of Empires was driven by economic, political, and ideological motives, leading to widespread European dominance but also sparking diverse forms of resistance that laid the groundwork for decolonization.',
       actionItem: 'Reflect on a modern global inequality or conflict. Can you identify any historical roots in the era of empires and colonialism?',
-      quiz: {
-        question: 'Which of the following was NOT a primary motivation for European imperialism in the 19th century?',
-        options: [
-          'The desire for new markets for manufactured goods',
-          'The need for raw materials to fuel industrialization',
-          'A genuine belief in the inherent equality of all cultures',
-          'Competition for political prestige and strategic advantage among European powers',
-        ],
-        correct: 2,
-        explanation: 'While some colonizers might have claimed benevolent intentions, the prevailing ideology of the time was often one of cultural superiority, not equality. The primary drivers were economic gain, political power, and strategic positioning.',
-      },
     },
   },
   {
@@ -2320,17 +1698,6 @@ Culturally, the empire left an indelible mark. English became a global lingua fr
 The scale of the British Empire's influence is unparalleled, and its historical study is essential to understanding global power dynamics, cultural diffusion, and the roots of many contemporary issues.`,
       keyTakeaway: 'The British Empire, the largest in history, maintained control through diverse methods, profoundly impacting global economies, cultures, and political structures, with a legacy still debated today.',
       actionItem: 'Research a specific former British colony (e.g., India, Kenya, Jamaica) and identify one lasting impact of British rule on its language, legal system, or economy.',
-      quiz: {
-        question: 'Which of the following was a primary economic benefit for Britain from its colonies?',
-        options: [
-          'The establishment of free trade agreements that benefited all parties equally',
-          'Access to vast reserves of cheap labor for British factories',
-          'A reliable source of raw materials and captive markets for manufactured goods',
-          'The transfer of advanced industrial technology from colonies to Britain',
-        ],
-        correct: 2,
-        explanation: 'The British Empire primarily functioned as a system to extract raw materials from colonies and then sell manufactured goods back to those same colonies. This created a highly advantageous economic cycle for Britain, often at the expense of colonial development.',
-      },
     },
   },
   {
@@ -2359,17 +1726,6 @@ The consequences of the Scramble and the Berlin Conference were catastrophic and
 **Key Event**: The **Battle of Adwa (1896)**, where Ethiopian forces decisively defeated an invading Italian army, stands as a rare successful resistance against European colonization during the Scramble.`,
       keyTakeaway: 'The Scramble for Africa and the Berlin Conference led to the rapid, arbitrary partition of Africa by European powers without African consent, creating artificial borders and exploitative systems with enduring negative consequences.',
       actionItem: 'Examine a modern map of Africa. Can you identify any straight-line borders that might be a legacy of the Berlin Conference, ignoring natural geographical features or ethnic distributions?',
-      quiz: {
-        question: 'What was a key outcome of the Berlin Conference (1884-1885) regarding the partition of Africa?',
-        options: [
-          'It established a system of joint European-African governance for newly claimed territories.',
-          'It recognized the sovereignty of existing African kingdoms and states.',
-          'It formalized the rules for European powers to claim and occupy African territory, without African representation.',
-          'It created a unified African economic zone to promote internal trade.',
-        ],
-        correct: 2,
-        explanation: 'The Berlin Conference was a meeting of European powers only, where they set the "rules of the game" for carving up Africa. The principle of "effective occupation" was established, meaning a European power had to demonstrate control over an area to claim it, completely disregarding African sovereignty.',
-      },
     },
   },
   {
@@ -2407,17 +1763,6 @@ By selectively adopting Western technology and institutions while retaining its 
 **Key Figures**: **Commodore Matthew Perry** (U.S.) who forced open Japan; **Emperor Meiji** who presided over Japan's rapid modernization.`,
       keyTakeaway: 'China\'s resistance to Western demands led to its subjugation in the Opium Wars, while Japan\'s proactive Meiji Restoration embraced modernization to avoid colonization and emerge as an imperial power.',
       actionItem: 'Consider the role of internal political structures in China and Japan. How might the centralized but weakened Qing dynasty have differed from Japan\'s feudal Shogunate in their ability to adapt to external threats?',
-      quiz: {
-        question: 'What was a key difference in Japan\'s response to Western pressure compared to China\'s during the mid-19th century?',
-        options: [
-          'Japan immediately engaged in armed conflict with Western powers, while China pursued diplomatic solutions.',
-          'Japan embraced rapid modernization and selective Westernization to strengthen itself, while China largely resisted reforms initially.',
-          'China successfully expelled all Western influence, while Japan became a Western colony.',
-          'Both nations adopted identical strategies of industrialization and military reform.',
-        ],
-        correct: 1,
-        explanation: 'After Commodore Perry\'s arrival, Japan\'s leaders quickly recognized the need to modernize and reform to avoid China\'s fate. The Meiji Restoration was a period of intense, government-led Westernization and industrialization, whereas the Qing Dynasty initially resisted fundamental reforms, leading to its weakening and eventual collapse.',
-      },
     },
   },
   {
@@ -2451,17 +1796,6 @@ By actively engaging with historical maps, you can gain a deeper appreciation fo
 **Key Skill**: **Geospatial Analysis** – the ability to interpret and understand information based on its location and spatial relationships.`,
       keyTakeaway: 'Analyzing historical maps reveals the geographical extent of empires, strategic colonial interests, arbitrary borders, and the spatial context of resistance movements like the Indian Rebellion and the Boxer Rebellion.',
       actionItem: 'Find a historical map of colonial Africa or Asia from the late 19th or early 20th century. Identify two distinct colonial powers and one major resistance movement that occurred within their claimed territories. Consider why that area might have been a site of resistance.',
-      quiz: {
-        question: 'What does the presence of numerous straight-line borders on a historical map of Africa from the late 19th century most likely indicate?',
-        options: [
-          'The natural geographical divisions of the continent, such as rivers and mountain ranges.',
-          'The careful negotiation and agreement between African states on their territorial limits.',
-          'Borders drawn by European powers with little regard for pre-existing ethnic or cultural boundaries.',
-          'The boundaries of ancient African kingdoms that were preserved by colonial powers.',
-        ],
-        correct: 2,
-        explanation: 'The straight-line borders in Africa are a direct legacy of the Berlin Conference and the Scramble for Africa, where European powers drew boundaries on maps in Europe, often ignoring the complex pre-existing ethnic, linguistic, and political landscapes of the continent.',
-      },
     },
   },
   {
@@ -2501,17 +1835,6 @@ By the early 20th century, the Ottoman Empire had lost most of its European terr
 **Key Concept**: **Geopolitics** – the study of the influence of geography on politics, especially international relations. The Ottoman Empire's strategic location made it central to 19th-century geopolitics.`,
       keyTakeaway: 'The Ottoman Empire\'s decline resulted from internal weaknesses like administrative decay and nationalism, compounded by external pressures from European powers, particularly the "Great Game" rivalry between Britain and Russia, ultimately leading to its dissolution after WWI.',
       actionItem: 'Research one of the nationalist movements within the Ottoman Empire (e.g., Greek War of Independence, Armenian nationalism). How did European powers influence or react to these movements?',
-      quiz: {
-        question: 'What was "The Great Game" primarily about in relation to the Ottoman Empire?',
-        options: [
-          'A series of athletic competitions between Ottoman and European soldiers.',
-          'A diplomatic effort by European powers to jointly modernize the Ottoman Empire.',
-          'A strategic rivalry between the British and Russian Empires for influence over Central Asia and Ottoman territories.',
-          'A cultural exchange program to introduce Western arts and sciences to the Ottoman court.',
-        ],
-        correct: 2,
-        explanation: 'The Great Game was a intense geopolitical rivalry between Britain and Russia over control and influence in Central Asia and the territories of the weakening Ottoman Empire. Both powers sought to expand their spheres of influence for strategic and economic reasons.',
-      },
     },
   },
   {
@@ -2552,17 +1875,6 @@ The legacy of decolonization is complex and enduring. While independence brought
 Decolonization fundamentally reshaped the world, creating a multitude of new sovereign states, profoundly influencing international relations, and leaving a lasting impact on the economic, political, and social development of former colonies. Understanding this process is vital for comprehending contemporary global challenges.`,
       keyTakeaway: 'Decolonization was driven by post-WWII European weakness, rising nationalist movements, Cold War pressures, and UN advocacy, leading to new nations that often grappled with legacies of economic dependence, political instability, and cultural identity issues.',
       actionItem: 'Reflect on the legacy of a specific colonial power (e.g., France, Belgium). How do you see the impacts of their colonial rule playing out in a former colony today, whether positively or negatively?',
-      quiz: {
-        question: 'Which of the following was a significant factor contributing to the acceleration of decolonization after World War II?',
-        options: [
-          'The strengthening of European colonial powers after their wartime victories.',
-          'The widespread desire of colonial populations to remain under European rule.',
-          'The weakening of European powers and the rise of nationalist movements in colonies.',
-          'A global agreement among imperial powers to voluntarily dismantle their empires.',
-        ],
-        correct: 2,
-        explanation: 'World War II severely depleted the resources and moral authority of European colonial powers, making it difficult to maintain their empires. This, coupled with the growing strength and organization of nationalist movements in colonies, created an unstoppable momentum towards independence.',
-      },
     },
   },
   {
@@ -2599,17 +1911,6 @@ This scenario highlights that imperialism wasn't always about direct conquest, b
 **Key Concept**: **Sphere of Influence** – an area or region over which a state or organization has a level of cultural, economic, military, or political exclusivity, without necessarily having formal control.`,
       keyTakeaway: 'The Anglo-Russian rivalry in Persia exemplifies how nations could lose sovereignty through spheres of influence and indirect control, demonstrating the multifaceted nature of imperialism beyond direct colonization and highlighting the varied responses and consequences for affected nations.',
       actionItem: 'Write a short paragraph (5-7 sentences) addressing one of the challenge questions about Persia (e.g., Imperial Motivations or Mechanisms of Control), drawing on specific concepts from this level.',
-      quiz: {
-        question: 'The Anglo-Russian Entente of 1907, which divided Persia into spheres of influence, is an example of what type of imperial control?',
-        options: [
-          'Direct colonial rule, where Persia was formally annexed by both empires.',
-          'Economic partnership, where Persia freely invited foreign investment and expertise.',
-          'Indirect imperial control, where foreign powers exerted exclusive economic and political influence without formal annexation.',
-          'A mutual defense treaty, protecting Persia from external aggression.',
-        ],
-        correct: 2,
-        explanation: 'The Anglo-Russian Entente formalized spheres of influence, meaning Britain and Russia each claimed exclusive rights to economic and political activity in their respective zones within Persia. This allowed them to control Persia\'s resources and policies without formally colonizing it, which is a classic form of indirect imperial control.',
-      },
     },
   },
 ];
@@ -2645,17 +1946,6 @@ Understanding these patterns isn't about predicting the future with certainty, b
 By the end of this level, you'll be equipped with analytical frameworks to identify and interpret these patterns, making the vast tapestry of human history more coherent and understandable. We'll delve into specific theories and historical examples to illustrate these universal themes.`,
       keyTakeaway: 'Civilizations exhibit recurring patterns in their development and decline, offering valuable insights into the fundamental forces of historical change.',
       actionItem: 'Think about two different historical civilizations you\'ve learned about. Can you identify any common challenges or achievements they shared, despite their differences?',
-      quiz: {
-        question: 'What is the primary goal of studying "Patterns of Civilization"?',
-        options: [
-          'To identify recurring dynamics and overarching themes across different human societies.',
-          'To predict the exact future events of modern nations.',
-          'To create a universal timeline of all civilizational collapses.',
-          'To prove that history is entirely cyclical and predetermined.',
-        ],
-        correct: 0,
-        explanation: 'Studying civilizational patterns aims to identify recurring dynamics and overarching themes, helping us understand the fundamental forces that shape societies, rather than making exact predictions or proving determinism.',
-      },
     },
   },
   {
@@ -2683,17 +1973,6 @@ While not strictly about civilizational rise and fall, the concept of **Kondrati
 It's crucial to remember that these cycles are not deterministic; human agency and specific historical contexts always play a role. However, these theories provide powerful frameworks for analyzing the long-term trajectories of complex societies.`,
       keyTakeaway: 'Theories by Toynbee and Ibn Khaldun offer frameworks for understanding civilizational cycles, emphasizing internal factors like societal response to challenges and the strength of social cohesion.',
       actionItem: 'Choose a historical civilization (e.g., Ancient Rome, Han Dynasty). Can you identify phases of its rise and decline, and how Toynbee\'s "challenge and response" or Khaldun\'s "asabiyyah" might apply?',
-      quiz: {
-        question: 'Which scholar proposed the concept of \'asabiyyah (group solidarity) as a key factor in the rise and fall of civilizations?',
-        options: [
-          'Ibn Khaldun',
-          'Arnold J. Toynbee',
-          'Nikolai Kondratieff',
-          'Jared Diamond',
-        ],
-        correct: 0,
-        explanation: 'Ibn Khaldun, a 14th-century Arab scholar, introduced the concept of \'asabiyyah, or group solidarity, to explain the cyclical nature of civilizational power, where strong cohesion leads to conquest and weak cohesion leads to decline.',
-      },
     },
   },
   {
@@ -2721,17 +2000,6 @@ The Han Dynasty in China also experienced significant institutional decay. Towar
 Understanding institutional decay is crucial because it highlights that internal factors, related to governance and social justice, can be as destructive as any external force.`,
       keyTakeaway: 'Institutional decay, marked by corruption, inefficiency, and a loss of public trust, is a critical internal factor that undermines a civilization\'s stability and legitimacy, contributing to its decline.',
       actionItem: 'Research a historical example of institutional decay (e.g., the decline of the Ottoman Empire, the late Ming Dynasty). Identify specific institutions that weakened and how this impacted the society.',
-      quiz: {
-        question: 'According to Acemoglu and Robinson, what type of institutions tend to lead to long-term societal instability and decay?',
-        options: [
-          'Extractive institutions, which concentrate power and wealth among a small elite.',
-          'Inclusive institutions, which broadly distribute political power and economic opportunity.',
-          'Democratic institutions, which prioritize individual freedoms.',
-          'Bureaucratic institutions, focused on administrative efficiency.',
-        ],
-        correct: 0,
-        explanation: 'Acemoglu and Robinson argue that extractive institutions, which concentrate power and wealth, lead to stagnation and instability because they do not incentivize broad participation or innovation, ultimately contributing to societal decay.',
-      },
     },
   },
   {
@@ -2764,17 +2032,6 @@ Alongside internal innovation, **cultural transmission** is a fundamental proces
 These processes are rarely simple or one-directional. Technologies are often adapted and refined in new contexts, and cultural elements are syncretized, blending with existing traditions to create something new. This constant interplay is a defining feature of civilizational development.`,
       keyTakeaway: 'Technological disruption profoundly alters societies, and cultural transmission, through trade, conquest, and migration, facilitates the exchange of ideas and innovations that drive civilizational evolution.',
       actionItem: 'Choose one historical technology (e.g., the stirrup, printing press, compass). Research how it spread between civilizations and what disruptive impact it had on the societies that adopted it.',
-      quiz: {
-        question: 'Which of the following is NOT a primary mechanism of cultural transmission between civilizations?',
-        options: [
-          'Internal political isolationism',
-          'Trade routes like the Silk Road',
-          'Military conquest and empire building',
-          'Migration and missionary activity',
-        ],
-        correct: 0,
-        explanation: 'Internal political isolationism would hinder, rather than facilitate, cultural transmission. Trade, conquest, migration, and missionary activity are all well-documented mechanisms for the spread of ideas and cultural practices between societies.',
-      },
     },
   },
   {
@@ -2809,17 +2066,6 @@ Choose two distinct historical civilizations (e.g., Ancient Greece and Tokugawa 
 4.  How did economic changes influence social structures or political power?`,
       keyTakeaway: 'Economic systems evolve through distinct stages (subsistence, agrarian, mercantile, industrial, post-industrial), with each transition profoundly reshaping a civilization\'s social, political, and environmental landscape.',
       actionItem: 'Compare the economic evolution of two historical civilizations, identifying their primary means of production, wealth distribution, role of trade, and the influence of economic changes on social and political structures.',
-      quiz: {
-        question: 'What economic system is characterized by mass production, factory systems, urbanization, and the widespread use of machinery and fossil fuels?',
-        options: [
-          'Industrial economy',
-          'Agrarian economy',
-          'Mercantile economy',
-          'Subsistence economy',
-        ],
-        correct: 0,
-        explanation: 'The industrial economy, which emerged with the Industrial Revolution, is defined by mass production in factories, extensive use of machinery and fossil fuels, and significant urbanization, transforming societal structures and production methods.',
-      },
     },
   },
   {
@@ -2854,17 +2100,6 @@ Human activity itself can exacerbate environmental problems. Over-farming, clear
 Understanding these intertwined forces helps us appreciate the delicate balance required for sustained civilizational success.`,
       keyTakeaway: 'Demographic changes and environmental stress, such as population shifts, climate change, and resource depletion, are interconnected forces that significantly impact a civilization\'s stability and long-term viability.',
       actionItem: 'Research a historical event where either a major demographic shift (e.g., a plague, mass migration) or significant environmental stress (e.g., a prolonged drought, volcanic eruption) profoundly impacted a civilization. Describe the cause and its consequences.',
-      quiz: {
-        question: 'According to Jared Diamond\'s research, which environmental factor significantly contributed to the decline of several past societies, including the Maya and Easter Islanders?',
-        options: [
-          'Deforestation and soil erosion',
-          'Sudden seismic activity',
-          'Excessive volcanic eruptions',
-          'The invention of new agricultural tools',
-        ],
-        correct: 0,
-        explanation: 'Jared Diamond\'s research highlights deforestation and subsequent soil erosion as a major environmental factor that undermined the agricultural base and long-term sustainability of societies like the Maya and the inhabitants of Easter Island, contributing to their decline.',
-      },
     },
   },
   {
@@ -2899,17 +2134,6 @@ Some theories, like those proposed by **Joseph Tainter** in *The Collapse of Com
 Consider the various patterns and theories we've discussed in this level. How do they interact? Can you identify a dominant theme or a combination of factors that you believe are most critical in determining a civilization's long-term survival? How might these historical lessons apply to contemporary global challenges?`,
       keyTakeaway: 'Civilizational collapse is a complex, multi-causal phenomenon often resulting from the interaction of internal decay, external shocks, environmental stress, economic vulnerabilities, and demographic pressures, rather than a single factor.',
       actionItem: 'Reflect on a contemporary global challenge (e.g., climate change, political polarization, economic inequality). Based on the patterns of civilizational collapse, what historical parallels or warnings can you identify?',
-      quiz: {
-        question: 'Which statement best describes the nature of civilizational collapse as understood by modern historians?',
-        options: [
-          'It is rarely caused by a single factor, but rather a confluence of interacting stressors.',
-          'It is always a sudden and complete disappearance of a society.',
-          'It is primarily caused by external barbarian invasions.',
-          'It is solely the result of moral and spiritual decay within a population.',
-        ],
-        correct: 0,
-        explanation: 'Modern historical understanding emphasizes that civilizational collapse is typically a multi-causal process, resulting from the complex interplay of various internal and external stressors, not just one isolated factor or a sudden disappearance.',
-      },
     },
   },
   {
@@ -2943,17 +2167,6 @@ Consider the following questions to guide your analysis:
 This exercise isn't about finding a single "right" answer, as historical interpretation is always evolving. Instead, it's about demonstrating your ability to apply a multi-faceted analytical lens to a complex historical event, recognizing the interplay of various civilizational patterns.`,
       keyTakeaway: 'Analyzing civilizational trajectories requires synthesizing multiple patterns, including institutional decay, environmental stress, demographic shifts, technological impact, and economic evolution, to understand the complex interplay of factors leading to rise and decline.',
       actionItem: 'Analyze the Classic Maya Collapse, identifying at least three distinct patterns (e.g., institutional decay, environmental stress, demographic shifts) that contributed to their decline and how these factors interacted.',
-      quiz: {
-        question: 'When analyzing the Classic Maya Collapse, which combination of factors is most frequently cited by historians as contributing to their decline?',
-        options: [
-          'Prolonged droughts, deforestation, and endemic warfare between city-states.',
-          'Sudden invasion by the Aztec Empire and the introduction of new diseases.',
-          'Widespread adoption of a new, inefficient agricultural technology.',
-          'Complete lack of any form of writing or record-keeping.',
-        ],
-        correct: 0,
-        explanation: 'Historians largely agree that a combination of environmental factors like prolonged droughts and deforestation, coupled with intense endemic warfare between competing city-states, played a significant role in the decline and eventual abandonment of many Classic Maya centers. The other options are either historically inaccurate or less central to the collapse.',
-      },
     },
   },
 ];
@@ -2991,17 +2204,6 @@ Beyond these socio-political and technological shifts, we'll delve into the prof
 This level challenges you to synthesize knowledge across disciplines, to think critically about causality and consequence on a planetary scale, and to envision the complex, multifaceted future that awaits human civilization.`,
       keyTakeaway: 'Understanding global history and its underlying forces, from globalization to environmental changes and digital revolutions, is crucial for anticipating and shaping the future of civilization.',
       actionItem: 'Reflect on one current global issue (e.g., climate change, a pandemic, a technological breakthrough) and consider how its roots can be traced back through different historical periods and how it impacts diverse regions.',
-      quiz: {
-        question: 'Which of the following best describes the primary focus of global history?',
-        options: [
-          'Analyzing the interconnectedness and overarching patterns across all human societies and eras.',
-          'Documenting the rise and fall of individual empires and nation-states in chronological order.',
-          'Focusing exclusively on the history of Western civilizations and their influence.',
-          'Studying the pre-modern world before the advent of widespread international trade.',
-        ],
-        correct: 0,
-        explanation: 'Global history emphasizes the interconnectedness, interactions, and comparisons among societies across the entire human experience, moving beyond singular national or regional narratives to find broader patterns.',
-      },
     },
   },
   {
@@ -3033,17 +2235,6 @@ The period after World War II saw another surge in globalization, often termed t
 Understanding these historical layers of globalization reveals that it's a dynamic, ongoing process with deep roots, constantly evolving and reshaping the human experience on Earth.`,
       keyTakeaway: 'Globalization is a long-term historical process with distinct phases, from ancient trade routes and the Age of Exploration to the Industrial Revolution and the digital age, each profoundly altering human societies and interactions.',
       actionItem: 'Research the origins of a common global food item (e.g., coffee, chocolate, potatoes) and trace its journey from its native region to its global consumption, noting the historical periods and trade routes involved.',
-      quiz: {
-        question: 'Which historical event is most closely associated with the initial emergence of truly global trade networks and the widespread exchange of biological species between continents?',
-        options: [
-          'The establishment of the Silk Road by the Han Dynasty.',
-          'The Age of Exploration and the Columbian Exchange.',
-          'The invention of the printing press by Johannes Gutenberg.',
-          'The construction of the Suez Canal in the 19th century.',
-        ],
-        correct: 1,
-        explanation: 'The Age of Exploration, particularly with the Columbian Exchange following Columbus\'s voyages, directly led to the first widespread, intercontinental exchange of plants, animals, and diseases, creating truly global networks.',
-      },
     },
   },
   {
@@ -3077,17 +2268,6 @@ For example, the division of Vietnam, the Korean War, and conflicts in Angola or
 The end of the Cold War in 1991 brought an end to the bipolar world, but its legacy, along with the enduring impact of decolonization, continues to influence global governance, economic disparities, and political stability in many parts of the world today.`,
       keyTakeaway: 'The Cold War and decolonization were twin processes that fundamentally reshaped global power dynamics, redrew geopolitical maps, and continue to influence contemporary international relations, economic structures, and political stability.',
       actionItem: 'Choose one newly independent nation (e.g., Ghana, Vietnam, Algeria) and research how the Cold War influenced its early development, political alignment, or internal conflicts.',
-      quiz: {
-        question: 'Which of the following was a primary characteristic of the Cold War era?',
-        options: [
-          'Direct large-scale military conflict between the United States and the Soviet Union.',
-          'A unified global effort to establish a single world government.',
-          'Ideological rivalry and proxy wars between two superpowers, avoiding direct military confrontation.',
-          'The rapid expansion of European colonial empires across Asia and Africa.',
-        ],
-        correct: 2,
-        explanation: 'The Cold War was defined by an intense ideological rivalry between the US and the USSR, leading to proxy wars and a global struggle for influence, but crucially, it avoided direct military conflict between the two superpowers.',
-      },
     },
   },
   {
@@ -3125,17 +2305,6 @@ The impacts are wide-ranging:
 While offering immense benefits, the digital revolution also presents significant challenges, including privacy concerns, the spread of misinformation, the digital divide, and the ethical implications of artificial intelligence. Understanding its ongoing evolution is key to navigating the future of civilization.`,
       keyTakeaway: 'The digital revolution represents a paradigm shift comparable to the agricultural and industrial revolutions, fundamentally altering human interaction, societal organization, and the global economy through the widespread adoption of computers and the internet.',
       actionItem: 'Research the impact of the digital revolution on a specific industry (e.g., music, journalism, transportation) and analyze how it has fundamentally changed its business models, products, and consumer experiences.',
-      quiz: {
-        question: 'Which invention is most credited with making the internet widely accessible to the general public by enabling easy navigation of information?',
-        options: [
-          'The transistor.',
-          'The personal computer.',
-          'The World Wide Web (WWW).',
-          'The ARPANET.',
-        ],
-        correct: 2,
-        explanation: 'While ARPANET was the precursor to the internet and personal computers made computing accessible, Tim Berners-Lee\'s invention of the World Wide Web provided the user-friendly interface and hyperlink system that allowed the general public to navigate and access information easily, leading to its widespread adoption.',
-      },
     },
   },
   {
@@ -3173,17 +2342,6 @@ The cumulative impact of human activity has become so profound that many scienti
 Understanding environmental history and the concept of the Anthropocene challenges us to recognize humanity's profound and often irreversible impact on the planet, underscoring the urgency of addressing global environmental crises for the future of civilization.`,
       keyTakeaway: 'Human history is inextricably linked to environmental history, with our impact on the planet intensifying dramatically in recent centuries, leading to the proposed Anthropocene epoch where human activity is the dominant geological force.',
       actionItem: 'Research a major environmental movement or policy initiative from the 20th or 21st century (e.g., the establishment of the EPA, the Montreal Protocol, the Paris Agreement). Analyze its historical context, the scientific understanding that prompted it, and its effectiveness in addressing environmental challenges.',
-      quiz: {
-        question: 'Which term describes a proposed new geological epoch defined by the significant and pervasive impact of human activities on Earth\'s geology and ecosystems?',
-        options: [
-          'The Holocene.',
-          'The Pleistocene.',
-          'The Anthropocene.',
-          'The Mesozoic.',
-        ],
-        correct: 2,
-        explanation: 'The Anthropocene is the proposed new geological epoch that acknowledges humanity\'s dominant role in shaping Earth\'s geological and ecological systems, distinct from previous natural eras like the Holocene.',
-      },
     },
   },
   {
@@ -3219,17 +2377,6 @@ Conversely, many developing countries still have **youth bulges** – a large pr
 These demographic shifts have profound implications for resource demand (food, water, energy), economic development (productivity, innovation), social structures (family units, community services), and political stability. Adapting to these changes will be central to the resilience and sustainability of future civilizations.`,
       keyTakeaway: 'Understanding and adapting to global demographic megatrends, including population growth, rapid urbanization, aging populations, and international migration, is critical for future societal planning, resource management, and global stability.',
       actionItem: 'Explore the demographic profile of your own country or region using data from official sources (e.g., national census bureau, UN Population Division). Identify its main demographic trends (e.g., aging, youth bulge, migration patterns) and consider their potential impact on local services and economy.',
-      quiz: {
-        question: 'Which of the following is a significant challenge associated with rapid global urbanization?',
-        options: [
-          'A decrease in overall global population due to lower birth rates in cities.',
-          'Increased pressure on infrastructure, housing, and resources in urban areas.',
-          'A shift towards a primarily agrarian global economy.',
-          'The complete elimination of national borders and identities.',
-        ],
-        correct: 1,
-        explanation: 'Rapid urbanization concentrates large populations in specific areas, leading to increased demand and pressure on existing infrastructure, housing, public services, and natural resources, often resulting in challenges like congestion and pollution.',
-      },
     },
   },
   {
@@ -3261,17 +2408,6 @@ While cultural differences and identity politics remain significant factors in i
 Reflecting on the "clash" debate encourages us to critically examine how we perceive and interact with different cultures, recognizing both the potential for conflict and the immense opportunities for shared progress in an increasingly interconnected world.`,
       keyTakeaway: 'While cultural differences can be a source of tension, the future of civilization is more likely to be shaped by complex interactions, cooperation, and hybridity rather than a simple \'clash\' of monolithic blocs, requiring critical engagement with theories of civilizational interaction.',
       actionItem: 'Reflect on a current international event or conflict. Do you see elements that align with Huntington\'s "clash of civilizations" thesis, or do other factors (economic, political, historical, environmental) seem more dominant in explaining the situation? Write down your reasoning.',
-      quiz: {
-        question: 'Which of the following is a primary criticism leveled against Samuel Huntington\'s "Clash of Civilizations?" thesis?',
-        options: [
-          'It accurately predicted the end of all ideological conflicts in the 21st century.',
-          'It oversimplifies complex global interactions by reducing individuals to single civilizational identities.',
-          'It failed to recognize the economic drivers of conflict in the post-Cold War era.',
-          'It argued for the inevitable triumph of Western civilization over all others.',
-        ],
-        correct: 1,
-        explanation: 'A major criticism of Huntington\'s thesis is that it oversimplifies the diverse and complex identities of individuals and societies, reducing them to monolithic civilizational blocs and overlooking the extensive history of cross-cultural exchange and cooperation.',
-      },
     },
   },
   {
@@ -3303,17 +2439,6 @@ These are just a few possibilities. The actual future will undoubtedly be more c
 The challenge for us, as inheritors of a long and complex civilizational history, is to critically analyze these trends, understand their potential trajectories, and make informed choices that steer humanity towards a more equitable, sustainable, and flourishing future.`,
       keyTakeaway: 'The future of civilization is a complex interplay of historical trends, emerging technologies, environmental constraints, and human choices, requiring critical thinking and proactive engagement to envision and shape potential pathways.',
       actionItem: 'Imagine a specific future civilization in the year 2100. Write a short paragraph (5-7 sentences) describing its key characteristics, considering at least three of the megatrends discussed in this level (e.g., globalization, digital revolution, environmental impact, demographics). How do these trends interact in your imagined future?',
-      quiz: {
-        question: 'Which of the following best describes the role of human choice in shaping the future of civilization, given the various megatrends discussed?',
-        options: [
-          'Human choices have little impact, as megatrends are predetermined and inevitable.',
-          'Human choices can significantly influence the trajectory and outcomes of megatrends, steering civilization towards different futures.',
-          'Only technological advancements, not human choices, determine the future.',
-          'Past human choices have no bearing on future outcomes; only present decisions matter.',
-        ],
-        correct: 1,
-        explanation: 'While megatrends represent powerful forces, human choices, policies, and collective actions play a crucial role in how these trends unfold and interact, allowing humanity to actively influence and shape the future of civilization rather than merely being passive recipients.',
-      },
     },
   },
 ];

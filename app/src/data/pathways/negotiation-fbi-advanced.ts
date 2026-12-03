@@ -82,17 +82,6 @@ Let them respond. Often they'll say:
       `,
       keyTakeaway: 'List every negative thing they might think about you and voice it first. This defuses negativity and builds trust through demonstrated self-awareness.',
       actionItem: 'Before your next difficult conversation, write an accusation audit of 5-10 things the other person might be thinking negatively about you or your position.',
-      quiz: {
-        question: 'Why does leading with an accusation audit work psychologically?',
-        options: [
-          'It confuses the other party',
-          'Labeling negative emotions reduces amygdala activity and defuses fear',
-          'It shows you are smarter than them',
-          'It wastes their time preparing objections',
-        ],
-        correct: 1,
-        explanation: 'When you label negative emotions, it activates the rational prefrontal cortex and reduces fear-based amygdala responses, making the other party more receptive.',
-      },
     },
   },
   {
@@ -277,17 +266,6 @@ If they say "no" - they've just opened the door.
       `,
       keyTakeaway: 'Frame questions to invite "no" instead of "yes." People feel protected and empowered saying "no," which paradoxically opens them to your proposal.',
       actionItem: 'Rewrite three of your common requests as no-oriented questions. Notice how the dynamic changes.',
-      quiz: {
-        question: 'Why does Chris Voss recommend asking "Have you given up on this project?" instead of "Are you still interested?"',
-        options: [
-          'It\'s more aggressive',
-          '"No" makes people feel safe and in control, leading to more honest engagement',
-          'It confuses them into agreeing',
-          'It\'s a manipulation technique',
-        ],
-        correct: 1,
-        explanation: 'Saying "no" feels protective and empowering. When they say "no, I haven\'t given up," they\'ve committed to continuing the conversation.',
-      },
     },
   },
   {
@@ -375,17 +353,6 @@ At the end, add something of low cost to you:
       `,
       keyTakeaway: 'The Ackerman model provides a systematic approach: offer at 65%, raise in decreasing increments (85%, 95%, 100%), use precise final numbers, and add a non-monetary item.',
       actionItem: 'Plan your next price negotiation using the Ackerman model. Write out your target, your three calculated offers, and what non-monetary items you could include.',
-      quiz: {
-        question: 'In the Ackerman model, why should your final offer be a precise number like $74,853 instead of $75,000?',
-        options: [
-          'It\'s easier to calculate',
-          'It confuses the other party',
-          'Precise numbers signal careful calculation and credibility, suggesting a firm limit',
-          'Banks prefer odd numbers',
-        ],
-        correct: 2,
-        explanation: 'Precise numbers signal that you\'ve carefully calculated what you can afford. Round numbers seem arbitrary and negotiable.',
-      },
     },
   },
   {
@@ -562,17 +529,6 @@ Deadlines are often artificial but powerfully motivating because of loss aversio
       `,
       keyTakeaway: 'People fear loss 2x more than they value equivalent gains. Frame your proposals around what they\'ll lose by not acting, not what they\'ll gain.',
       actionItem: 'Rewrite your next pitch or proposal to emphasize what the prospect will lose by not acting, rather than what they\'ll gain.',
-      quiz: {
-        question: 'According to loss aversion research, losing $100 feels emotionally equivalent to:',
-        options: [
-          'Gaining $100',
-          'Gaining $50',
-          'Gaining $200-250',
-          'Gaining $500',
-        ],
-        correct: 2,
-        explanation: 'Losses are felt 2-2.5x more intensely than equivalent gains. This is why framing around loss is so powerful.',
-      },
     },
   },
   {
@@ -767,17 +723,6 @@ Please let me know if I've captured this correctly."
       `,
       keyTakeaway: '"Yes" is meaningless without implementation. Use calibrated questions to surface obstacles, identify stakeholders, and create accountability for execution.',
       actionItem: 'After your next agreement, ask the five implementation questions. Notice how it changes the quality of commitment you receive.',
-      quiz: {
-        question: 'What is the "Rule of Three" in guaranteeing execution?',
-        options: [
-          'Get the agreement signed by three people',
-          'Wait three days before following up',
-          'Get them to agree to the same thing three different ways to test real commitment',
-          'Send three reminder emails',
-        ],
-        correct: 2,
-        explanation: 'If someone won\'t commit to the same thing three different ways (initial agreement, summary confirmation, implementation details), they likely aren\'t truly committed.',
-      },
     },
   },
 
@@ -999,17 +944,6 @@ Most people are one dominant type:
       `,
       keyTakeaway: 'Identify if you\'re facing an Analyst (data-driven), Accommodator (relationship-focused), or Assertive (results-focused), then adapt your approach accordingly.',
       actionItem: 'Identify your own negotiator type and your blind spots. Think of someone you negotiate with regularly - what type are they?',
-      quiz: {
-        question: 'If someone agrees quickly to everything but doesn\'t follow through, they\'re likely a(n):',
-        options: [
-          'Analyst',
-          'Accommodator',
-          'Assertive',
-          'Bad faith negotiator',
-        ],
-        correct: 1,
-        explanation: 'Accommodators value relationships and dislike conflict, so they often agree to avoid friction, even when they can\'t or won\'t deliver. Use calibrated questions to surface their real concerns.',
-      },
     },
   },
   {
@@ -1232,17 +1166,6 @@ This isn't manipulation - it's deep human connection applied to problem-solving.
       `,
       keyTakeaway: 'The FBI system flows from preparation (one-sheet) through opening (accusation audit), discovery (mirrors, labels, calibrated questions), bargaining (Ackerman), to closing (execution guarantee).',
       actionItem: 'Map out your next significant negotiation using all five phases. Practice the flow until it becomes natural.',
-      quiz: {
-        question: 'What\'s the key moment you\'re listening for during the discovery phase?',
-        options: [
-          'When they say "yes"',
-          'When they make a concession',
-          'When they say "that\'s right"',
-          'When they reveal their budget',
-        ],
-        correct: 2,
-        explanation: '"That\'s right" means they feel fully understood - you\'ve broken through. It\'s different from "you\'re right" (which is dismissive) and indicates real rapport.',
-      },
     },
   },
 ];
