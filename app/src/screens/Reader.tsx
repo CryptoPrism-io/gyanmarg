@@ -12,6 +12,7 @@ import { QuickSettings } from '@/reader/QuickSettings';
 import { ReelStack } from '@/reader/ReelStack';
 import { ReaderSessionContext } from '@/reader/session';
 import { useCardStack } from '@/reader/useCardStack';
+import { useReadingLog } from '@/reader/useReadingLog';
 import type { NextStop } from '@/reader/types';
 import { usePrefs } from '@/state/prefs';
 import { useProgress } from '@/state/progress';
@@ -99,11 +100,13 @@ function Lesson({ moduleId, level, lesson, index, held }: { moduleId: string; le
   const [params] = useSearchParams();
   const start = Math.max(0, Number(params.get('card')) || 0);
   // A feed post opens its lesson at that card, read as reels; the feed itself starts from a plain lesson link.
-  const Layout = reader.mode === 'feed' && params.has('card') ? ReelStack : READER_LAYOUTS[reader.mode];
+  const feedPost = reader.mode === 'feed' && params.has('card');
+  const Layout = feedPost ? ReelStack : READER_LAYOUTS[reader.mode];
 
   const quiz = useQuiz(moduleId, lesson.id, reader.quizzes);
   const plain = useCardStack(lesson, cardContext(moduleId, level, index));
   const cards = useMemo(() => withQuiz(plain, quiz), [plain, quiz]);
+  const log = useReadingLog(moduleId, lesson.id, cards, feedPost ? 'reels' : reader.mode, start);
 
   // Read once per lesson: finishing this lesson must not move the target the end card already shows.
   const next = useMemo(() => {
@@ -125,13 +128,17 @@ function Lesson({ moduleId, level, lesson, index, held }: { moduleId: string; le
     };
   }, [lesson.title]);
 
-  const onComplete = useCallback(() => completeLesson(lesson.id, lesson.xpReward), [completeLesson, lesson.id, lesson.xpReward]);
+  const onComplete = useCallback(() => {
+    completeLesson(lesson.id, lesson.xpReward);
+    log.finished();
+  }, [completeLesson, lesson.id, lesson.xpReward, log]);
 
   // The card the open layout is on, so switching modes mid-lesson opens the new one at the same card.
   const position = useRef({ lessonId: lesson.id, card: start });
   const report = useCallback((card: number) => {
     position.current = { lessonId: lesson.id, card };
-  }, [lesson.id]);
+    log.seen(card);
+  }, [lesson.id, log]);
   const session = useMemo(() => ({ held, report }), [held, report]);
   const at = position.current.lessonId === lesson.id ? position.current.card : start;
 
