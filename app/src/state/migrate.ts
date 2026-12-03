@@ -61,8 +61,13 @@ export const READER_LIMITS = {
 
 export const clamp = (v: number, { min, max }: { min: number; max: number }) => Math.min(max, Math.max(min, v));
 
+/** Colour theme. 'auto' follows the device. */
+export const THEME_CHOICES = ['light', 'auto', 'dark'] as const;
+export type ThemeChoice = (typeof THEME_CHOICES)[number];
+
 export interface ReaderPrefs {
   mode: ReaderMode;
+  theme: ThemeChoice;
   quizzes: boolean;
   showXp: boolean;
   showStreak: boolean;
@@ -84,6 +89,7 @@ export interface PrefsData {
 
 export const DEFAULT_READER: ReaderPrefs = {
   mode: 'reels',
+  theme: 'auto',
   quizzes: false,
   showXp: true,
   showStreak: true,
@@ -210,6 +216,7 @@ export function toPrefsData(raw: unknown): PrefsData {
     favoriteModules: [...new Set(strings(s.favoriteModules))],
     reader: {
       mode: READER_MODES.find((m) => m === reader.mode) ?? DEFAULT_READER.mode,
+      theme: THEME_CHOICES.find((t) => t === reader.theme) ?? DEFAULT_READER.theme,
       quizzes: bool(reader.quizzes, DEFAULT_READER.quizzes),
       showXp: bool(reader.showXp, DEFAULT_READER.showXp),
       showStreak: bool(reader.showStreak, DEFAULT_READER.showStreak),
