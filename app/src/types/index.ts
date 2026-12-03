@@ -108,6 +108,10 @@ export interface PathwayLevel {
   unlockRequirement: number;
 }
 
+// Content-free shapes used by the generated pathway index.
+export type PathwayLessonSummary = Pick<PathwayLesson, 'id' | 'title' | 'type' | 'duration' | 'xpReward'>;
+export type PathwayLevelSummary = Omit<PathwayLevel, 'lessons'> & { lessons: PathwayLessonSummary[] };
+
 // Book & Content Types
 export interface BookContent {
   title: string;
