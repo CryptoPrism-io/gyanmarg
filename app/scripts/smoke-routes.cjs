@@ -3,9 +3,10 @@
 // quick settings sheet: mode switch at the same card, text size, holding timed modes, Read twice into the next lesson.
 // First it runs a theme pass: both device schemes on Auto, then a choice from Settings, which must paint before the app script runs.
 // Then the You screen in both themes: a seeded month of reading (opened from the header pill, Review 5, a path pick) and a new reader.
-// Fails on any page error. Optional third argument: a directory for screenshots. --modes runs only the reading modes, --you only the You screen.
+// Then every Library view at 390, 440 and 1440: all 72 modules with whole titles, 44px targets, filters, the remembered view, auto.
+// Fails on any page error. Optional third argument: a directory for screenshots. --modes runs only the reading modes, --you only the You screen, --library only the Library.
 //   npm run build && npx vite preview --port 4173
-//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you]
+//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library]
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -15,6 +16,7 @@ const BASE = args[0] || 'http://localhost:4173';
 const SHOTS = args[1];
 const ONLY_MODES = process.argv.includes('--modes');
 const ONLY_YOU = process.argv.includes('--you');
+const ONLY_LIBRARY = process.argv.includes('--library');
 const WIDTHS = [
   { name: 'desktop', viewport: { width: 1440, height: 900 }, isMobile: false },
   { name: 'phone', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
@@ -343,6 +345,92 @@ const painted = (page) =>
   page.evaluate(() => ({ theme: document.documentElement.dataset.theme, meta: document.querySelector('meta[name="theme-color"]').content, bg: getComputedStyle(document.body).backgroundColor }));
 
 /** Both themes: Auto follows the device, the choice in Settings wins and is applied before the app's script runs. */
+const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+const LIBRARY_VIEWS = ['list', 'grid', 'shelves', 'stack', 'spines'];
+
+/** Books on the Library: unique modules, and the titles cut off or turned sideways where they should not be. */
+const libraryBooks = (page) =>
+  page.evaluate(() => {
+    const view = document.querySelector('[role="tabpanel"]').dataset.view;
+    const ids = new Set([...document.querySelectorAll('[data-book]')].map((a) => a.getAttribute('href')));
+    const cut = [...document.querySelectorAll('[data-book-title]')]
+      .filter((t) => {
+        const r = t.getBoundingClientRect();
+        const sideways = getComputedStyle(t).writingMode !== 'horizontal-tb';
+        return !r.width || !r.height || t.scrollWidth > t.clientWidth + 1 || t.scrollHeight > t.clientHeight + 1 || (sideways && view !== 'spines');
+      })
+      .map((t) => t.textContent);
+    const small = [...document.querySelectorAll('[role="tabpanel"] a, [role="tablist"] button, [aria-label="Show books"] button')]
+      .filter((e) => { const r = e.getBoundingClientRect(); return r.width > 1 && (r.width < 44 || r.height < 44) && !e.closest('[aria-hidden]'); })
+      .map((e) => e.textContent.trim().slice(0, 30));
+    return { view, ids: [...ids], cut, small };
+  });
+
+const lessonIdsOf = (moduleId) => {
+  const src = fs.readFileSync(path.join(__dirname, '../src/data/pathway-titles.generated.ts'), 'utf8');
+  const titles = JSON.parse(JSON.parse(src.match(/JSON\.parse\((".*")\)/s)[1]));
+  return titles[moduleId].flatMap((level) => level[3].map((l) => l[0]));
+};
+
+/** Every Library view at phone and desktop width: all 72 modules with whole titles, filters, the remembered view, and auto. */
+async function checkLibrary(browser) {
+  const temple = lessonIdsOf('temple-science');
+  const psych = lessonIdsOf('psychology');
+  const seeded = JSON.stringify({ state: { completed: [...temple, psych[0], psych[1]], lastRead: { moduleId: 'psychology', lessonId: psych[2], at: new Date().toISOString() } }, version: 2 });
+  for (const width of [390, 440, 1440]) {
+    const ctx = await browser.newContext({ viewport: { width, height: 900 }, isMobile: width < 768, hasTouch: width < 768, serviceWorkers: 'block', reducedMotion: 'reduce' });
+    const page = await ctx.newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+    const tag = (msg) => `[library ${width}] ${msg}`;
+    await page.goto(BASE + '/');
+    await page.evaluate((p) => { localStorage.clear(); localStorage.setItem('gyanmarg-progress', p); }, seeded);
+    await page.goto(BASE + '/');
+    await page.locator('[role="tabpanel"]').waitFor();
+
+    const auto = await page.locator('[role="tabpanel"]').getAttribute('data-view');
+    if (width !== 440) check(auto === (width < 768 ? 'list' : 'spines'), tag(`auto shows ${width < 768 ? 'List' : 'Spines'} (got ${auto})`));
+    check((await page.getByTestId('continue').getAttribute('href')) === `/m/psychology/${psych[2]}`, tag('Reading now continues the last lesson'));
+
+    for (const view of LIBRARY_VIEWS) {
+      await page.getByRole('tab', { name: view[0].toUpperCase() + view.slice(1) }).click();
+      await page.locator(`[role="tabpanel"][data-view="${view}"]`).waitFor();
+      const books = await libraryBooks(page);
+      check(books.ids.length === 72, tag(`${view} shows all 72 modules (${books.ids.length})`));
+      if (width < 768) check(books.cut.length === 0, tag(`${view} titles are whole and upright${books.cut.length ? `: ${books.cut.slice(0, 4).join(', ')}` : ''}`));
+      check(books.small.length === 0, tag(`${view} targets are at least 44px${books.small.length ? `: ${books.small.slice(0, 4).join(', ')}` : ''}`));
+    }
+
+    await page.getByRole('button', { name: 'In progress' }).click();
+    check(same(await page.evaluate(() => [...new Set([...document.querySelectorAll('[data-book]')].map((a) => a.getAttribute('href')))]), ['/m/psychology']), tag('In progress shows only the book being read'));
+    await page.getByRole('tab', { name: 'Grid' }).click();
+    check(same(await page.evaluate(() => [...new Set([...document.querySelectorAll('[data-book]')].map((a) => a.getAttribute('href')))]), ['/m/psychology']), tag('the filter holds when the view changes'));
+    await page.getByRole('button', { name: 'Finished' }).click();
+    check(same(await page.evaluate(() => [...new Set([...document.querySelectorAll('[data-book]')].map((a) => a.getAttribute('href')))]), ['/m/temple-science']), tag('Finished shows only the finished book'));
+
+    await page.getByRole('tab', { name: 'Stack' }).focus();
+    await page.keyboard.press('ArrowRight');
+    check((await page.getByRole('tab', { name: 'Spines' }).getAttribute('aria-selected')) === 'true' && (await page.evaluate(() => document.activeElement.textContent)) === 'Spines', tag('arrow keys move along the view tabs'));
+    await page.keyboard.press('ArrowLeft');
+    await page.reload();
+    await page.locator('[role="tabpanel"]').waitFor();
+    check((await page.locator('[role="tabpanel"]').getAttribute('data-view')) === 'stack' && (await page.getByRole('tab', { name: 'Stack' }).getAttribute('aria-selected')) === 'true', tag('the chosen view survives a reload'));
+    check((await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-user')).state.libraryView)) === 'stack', tag('the view is stored as prefs.libraryView'));
+
+    await page.evaluate(() => localStorage.clear());
+    await page.reload();
+    await page.locator('[role="tabpanel"]').waitFor();
+    await page.getByRole('button', { name: 'Finished' }).click();
+    const empty = (await page.getByTestId('library-empty').textContent()) || '';
+    check(/Read every lesson in a book/.test(empty), tag(`a new reader's Finished says what to do (${empty.trim().slice(0, 50)})`));
+    await page.getByRole('button', { name: 'Show all books' }).click();
+    check((await libraryBooks(page)).ids.length === 72, tag('Show all books brings every module back'));
+
+    check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+    await ctx.close();
+  }
+}
+
 async function checkThemes(browser, w) {
   const tag = (msg) => `[${w.name} themes] ${msg}`;
   for (const scheme of ['dark', 'light']) {
@@ -507,6 +595,12 @@ async function checkYou(browser, w) {
 
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome' });
+  if (!ONLY_MODES && !ONLY_YOU) await checkLibrary(browser);
+  if (ONLY_LIBRARY) {
+    await browser.close();
+    console.log(failures ? `${failures} FAILED` : 'smoke passed');
+    process.exit(failures ? 1 : 0);
+  }
   if (!ONLY_YOU) for (const w of WIDTHS) await checkThemes(browser, w);
   if (!ONLY_MODES) for (const w of WIDTHS) await checkYou(browser, w);
   for (const w of ONLY_YOU ? [] : WIDTHS) {
@@ -606,7 +700,7 @@ async function checkYou(browser, w) {
 
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
     await page.waitForTimeout(200);
-    const tiles = page.locator('main ul a[href^="/m/"]');
+    const tiles = page.locator('[data-book]');
     await tiles.last().click();
     await page.locator('h1').waitFor();
     await page.waitForTimeout(150);
