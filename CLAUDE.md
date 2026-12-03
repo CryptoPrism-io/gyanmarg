@@ -30,13 +30,13 @@ npm run preview      # Preview production build
 
 ### Loading and offline
 
-- `index.html` holds the loader (`#app-loader`). `src/boot/loader.ts` rotates facts, numbers and quotes from `data/loader-facts.generated.json` and drives the bar. `src/boot/core.ts` loads the core set: the titles index, the route's screen, the first 8 Library covers, and the URL's or last-read module with its cover. The loader closes when the core set is in and React has mounted: at least 1.2 s on a first visit, no minimum once a service worker controls the page, and never later than 6 s.
-- After it closes, `src/boot/background.ts` registers `public/sw.js`, warms every Library cover, and asks the worker to download the rest of the build (`precache.json`, in order: scripts, covers, level images) into the `polymind-assets` cache. Quiz chunks are included only when quiz checks are on. It stops on Save-Data or 2G and resumes on the next visit. Lesson chunks are stored by the worker, never run on the page until opened.
+- `index.html` holds the loader (`#app-loader`). `src/boot/loader.ts` rotates facts, numbers and quotes from `data/loader-facts.generated.json` and drives the bar. `src/boot/core.ts` loads the core set: the titles index, the route's screen, and the URL's or last-read module with its cover plate. The loader closes when the core set is in and React has mounted: at least 1.2 s on a first visit, no minimum once a service worker controls the page, and never later than 6 s.
+- After it closes, `src/boot/background.ts` registers `public/sw.js`, warms every Library cover, and asks the worker to download the rest of the build (`precache.json`, in order: scripts, cover plates, level plates) into the `polymind-assets` cache. Quiz chunks are included only when quiz checks are on. It stops on Save-Data or 2G and resumes on the next visit. Lesson chunks are stored by the worker, never run on the page until opened.
 - A new build ships a new `VERSION` in `sw.js`. The new worker installs once the new boot files are stored, then deletes the old `polymind-shell-*` cache and every cached asset the new `precache.json` does not list.
 
 ## Tech Stack
 
-React 19, TypeScript (strict), Vite 7.2, TailwindCSS 3.4, Zustand 4.5, Framer Motion (visualizations only), React Router DOM 7.1, Lucide React, Firebase (optional sign-in).
+React 19, TypeScript (strict), Vite 7.2, TailwindCSS 3.4, Zustand 4.5, React Router DOM 7.1, Lucide React, Firebase (optional sign-in). framer-motion is still in package.json but nothing imports it.
 
 ## Architecture
 
@@ -46,9 +46,9 @@ React 19, TypeScript (strict), Vite 7.2, TailwindCSS 3.4, Zustand 4.5, Framer Mo
 
 ### Layout
 
-- `src/app/` — `App.tsx` (routes and redirects), `Shell.tsx` (the one layout: header with quiet XP and streak, search, settings; the reader gets the full viewport), `SearchDialog.tsx`
-- `src/screens/` — `Library`, `Module`, `Reader`, `Settings`, `PrivacyPolicy`, `TermsOfService`, `NotFound`
-- `src/reader/` — `useCardStack.ts` (lesson to `Card[]`, only through `splitIntoCards` in `lib/lessonCards.ts`), `layouts.ts` (one layout per `ReaderMode`; every mode but reels is a lazy chunk), the nine layouts (`ReelStack`, `PageStack`, `Article`, `Feed`, `Stories`, `Focus`, `Listen`, `SpeedRead`, `ReadTwice`), `QuickSettings.tsx` (the "Aa" sheet over the reader: mode, text size, speed, review time, auto-next, quiz checks; keys s, Esc, [ ], - =), `session.ts` (layouts report their card, so a mode switch keeps the place, and read `held`, so timed modes stand still while the sheet is open), `rsvp.ts` and `RsvpWord.tsx` (the word-at-a-time display Speed read and Read twice share), `EndCard.tsx` (shared end card and auto-next countdown), `slides.tsx`, `QuizCard.tsx`, `lessonSource.ts` (cards for a lesson other than the open one), `plainText.ts` (cards as sentences for Listen and Speed read), `Markdown.tsx`, `Viz.tsx`. Every layout takes the same props (`ReaderLayoutProps`) and ends in the end card's next stop
+- `src/app/` — `App.tsx` (routes and redirects), `Shell.tsx` (the one layout: header with the streak and XP pill linking to `/you`, search, settings; the reader gets the full viewport), `SearchDialog.tsx`, `theme.ts` (applies the Light / Auto / Dark choice; `useTheme` for anything that picks a picture by theme)
+- `src/screens/` — `Library` (shelves of cloth spines), `Module` (title page and contents, one level plate per level), `Reader` (top bar with close, Aa and running head), `You` (stub tabs), `Settings`, `PrivacyPolicy`, `TermsOfService`, `NotFound`
+- `src/reader/` — `useCardStack.ts` (lesson to `Card[]`, only through `splitIntoCards` in `lib/lessonCards.ts`), `layouts.ts` (one layout per `ReaderMode`; every mode but reels is a lazy chunk), the nine layouts (`ReelStack`, `PageStack`, `Article`, `Feed`, `Stories`, `Focus`, `Listen`, `SpeedRead`, `ReadTwice`), `QuickSettings.tsx` (the "Aa" sheet over the reader: mode, text size, speed, review time, auto-next, quiz checks; keys s, Esc, [ ], - =), `session.ts` (layouts report their card, so a mode switch keeps the place, and read `held`, so timed modes stand still while the sheet is open), `rsvp.ts` and `RsvpWord.tsx` (the word-at-a-time display Speed read and Read twice share), `EndCard.tsx` (shared end card and auto-next countdown), `slides.tsx`, `QuizCard.tsx`, `lessonSource.ts` (cards for a lesson other than the open one), `plainText.ts` (cards as sentences for Listen and Speed read), `Markdown.tsx`, `Viz.tsx` (registers only reachable visualizations; `scripts/check-viz-reach.mts`), `Verso.tsx` (left page of the desktop reels spread), `useWide.ts` (spread breakpoint, 1024px). Reels, Book pages and Stories set their opening card differently through `Slide`'s `look`; Book pages shows a two-page spread on wide screens. Every layout takes the same props (`ReaderLayoutProps`) and ends in the end card's next stop
 - `src/lib/catalog.ts` — lookups over the titles index (`data/pathway-titles.generated.ts`): shelves, lesson places, next stop, resume point
 - `src/boot/` — `loader.ts`, `core.ts`, `background.ts` (see Loading and offline)
 
@@ -56,7 +56,7 @@ React 19, TypeScript (strict), Vite 7.2, TailwindCSS 3.4, Zustand 4.5, Framer Mo
 
 One `Shell` layout route wraps every screen. No route is gated, and no route transition remounts the page.
 
-- `/` Library, `/m/:moduleId` module, `/m/:moduleId/:lessonId` reader, `/settings`, `/privacy`, `/terms`
+- `/` Library, `/m/:moduleId` module, `/m/:moduleId/:lessonId` reader, `/you`, `/settings`, `/privacy`, `/terms`
 - Redirects: `/pathway/:m/:level/:lesson`, `/lab/:mode/:m/:lesson`, `/preview/:m/:lesson` go to `/m/:m/:lesson`; `/pathway/:m` to `/m/:m`; `/pathway`, `/dashboard`, `/explore` and other retired paths to `/`; `/profile`, `/saved`, `/review` to `/settings`
 - Unknown paths render `screens/NotFound`
 
@@ -67,7 +67,7 @@ Two Zustand stores in `src/state/`, each `version: 1` with a `migrate` that read
 | Store | Key | Purpose |
 |-------|-----|---------|
 | `useProgress` | `gyanmarg-progress` | completed lessons (one list), XP, level, streak, last read, starred cards, bookmarks |
-| `usePrefs` | `gyanmarg-user` | name, favourite modules, `reader` (mode, quizzes, showXp, showStreak, celebrations, autoNext, endless, fontScale, wpm, reviewSeconds) |
+| `usePrefs` | `gyanmarg-user` | name, favourite modules, `reader` (mode, theme, quizzes, showXp, showStreak, celebrations, autoNext, endless, fontScale, wpm, reviewSeconds) |
 
 `gyanmarg-spaced-repetition-v3` has no store any more (flashcards were removed), but existing users still have it. Never clear or rename it; sync and export still carry it. `node scripts/check-migration.mts` proves the old shapes migrate. The prefs store runs every load through `toPrefsData`, because a version 1 key saved before a field existed skips `migrate`.
 
@@ -125,12 +125,11 @@ interface PathwayLevel {
 
 Quiz checks are optional (Settings, off by default). They live apart from lesson content in `data/quizzes/{module-id}.json`, rebuilt by `scripts/extract-quizzes.mts`, and load lazily through `lib/quizzes.ts` only when the reader turns them on. Options are shuffled with the lesson id as seed, because the source data favours the longest option and never the last.
 
-### Image System (`lib/moduleImages.ts`)
+### Image System (plates)
 
-- Module images: `assets/ai-images/modules/module-{id}.webp`
-- Level images: `assets/ai-images/levels/level-{prefix}-{n}.webp`
-- `moduleImages` record maps module ID → import, `levelImages` maps level ID → import
-- Fallback: missing level image → module image → personalDevelopment default
+- Covers and level pictures are printed at build time by `scripts/gen-plates.mjs` as two-ink plates: brass on ink for dark, the exact RGB inverse (blue-on-paper cyanotype) for light. Run it after adding art; `--check` fails on a missing plate.
+- Sources: `assets/ai-images/modules/` and `assets/ai-images/levels/`, named per module and level id in `scripts/plate-sources.json`. Per-cover crops live in the script.
+- Output: `assets/plates/{moduleId}-{dark|light}.webp` (4:5) and `assets/plates/levels/{levelId}-{dark|light}.webp` (3:2), read through `lib/plates.ts` (`coverPlate`) and `lib/levelPlates.ts` (`levelPlate`, falls back to the cover). `vite.config.ts` never inlines plates.
 
 ## Adding a New Module (Checklist)
 
@@ -140,8 +139,8 @@ Quiz checks are optional (Settings, off by default). They live apart from lesson
 4. **Update** `data/pathway-loader.ts` — add one `'module-id': () => import('./pathways/...')` line to the registry
 5. **Run** `node scripts/gen-pathway-index.mts` — regenerates `data/pathway-titles.generated.ts` (what the app reads: level and lesson titles, level descriptions, minutes) and `data/pathway-index.generated.ts` (every summary field, for the scripts); `--check` verifies both match the content and fails on a repeated lesson id or a lesson that swallowed the next one
 6. **Run** `node scripts/gen-loader-facts.mts` — regenerates the loader's facts; `--check` fails when they are stale
-7. **Update** `lib/moduleImages.ts` — import + register module image and all level images
-8. **Create** image files in `assets/ai-images/levels/` and `assets/ai-images/modules/`
+7. **Create** image files in `assets/ai-images/levels/` and `assets/ai-images/modules/` and name them in `scripts/plate-sources.json`
+8. **Run** `node scripts/gen-plates.mjs` and commit the plates
 
 ## Utility Scripts (`app/scripts/`)
 
@@ -153,7 +152,9 @@ Quiz checks are optional (Settings, off by default). They live apart from lesson
 | `check-entry-chunk.mjs` | Fails if the entry chunk imports anything but vendor chunks |
 | `check-cards.mts` | Proves splitting lessons into cards loses no text |
 | `check-migration.mts` | Proves stored progress from older versions survives |
-| `smoke-routes.cjs` | Every screen, redirect, a full lesson read in each of the 9 reading modes, quiz checks on and off, and the quick settings sheet (mode switch at the same card, text size, holding timed modes, Read twice into the next lesson with `window.__readerTimeScale` shortening its timers), at desktop and phone width, against `vite preview` (`--modes` runs only the modes) |
+| `gen-plates.mjs` | Prints cover and level plates for both themes; `--check` for missing ones |
+| `check-viz-reach.mts` | Fails if a registered visualization is unreachable or a reachable one is missing |
+| `smoke-routes.cjs` | Both themes (Auto on a dark and a light device, a choice from Settings painted before the app script), every screen, redirect, a full lesson read in each of the 9 reading modes, quiz checks on and off, and the quick settings sheet (mode switch at the same card, text size, holding timed modes, Read twice into the next lesson with `window.__readerTimeScale` shortening its timers), at desktop and phone width, against `vite preview` (`--modes` runs only the modes) |
 | `bench-routes.cjs` | Cold-load timing per route on a throttled phone |
 | `generate-ai-images.py` | Generate module/level images via Gemini API |
 | `compress-images.py` | Batch compress images |
@@ -162,9 +163,11 @@ Quiz checks are optional (Settings, off by default). They live apart from lesson
 
 ## Design System
 
-**Dark theme only** (tokens in `src/index.css`): base `rgb(18 17 16)`, elevated `rgb(30 28 26)`, gold accent `#C5A368` / `#E6C183`, sage `#98D3B9`
+**Folio** (spec: `docs/superpowers/specs/2026-12-03-polymind-revamp-design.md`, last addendum). Tokens are CSS variables in `src/index.css` (`--pm-*`), mapped to Tailwind colours `bg`, `surface`, `surface-2`, `ink`, `ink-2`, `ink-3`, `rule`, `accent`, `accent-ink`, `danger` (alpha works: `bg-ink/[0.06]`). Dark is ink and brass (`#17140F`, `#C9A15E`); light is the RGB inverse (`#E8EBF0`, `#365EA1`). `ink-3` is below AA for text: rules and decoration only. Shared classes: `.btn`, `.btn-ghost`, `.icon-btn`, `.row-link` with `.row-title`, `.plate`, `.spine`, `.drop-cap`. No hex colours in components.
 
-**Typography**: Playfair Display (serif headings), Inter (body), Outfit (display)
+**Typography**: Newsreader (self-hosted latin subset in `assets/fonts/`, roman 400 to 500 and italic 400) for everything you read, the system UI font (`font-sans`) for small controls. No tracked uppercase.
+
+**Theme**: Light / Auto / Dark in Settings and the reader's quick sheet, stored as `reader.theme`. An inline script in `index.html` sets `data-theme` and `theme-color` before first paint.
 
 ## Known Gotchas
 
