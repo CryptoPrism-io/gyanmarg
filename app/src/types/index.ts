@@ -81,9 +81,9 @@ export interface PathwayLevel {
   unlockRequirement: number;
 }
 
-// Content-free shapes used by the generated pathway index.
-export type PathwayLessonSummary = Pick<PathwayLesson, 'id' | 'title' | 'type' | 'duration' | 'xpReward'>;
-export type PathwayLevelSummary = Omit<PathwayLevel, 'lessons'> & { lessons: PathwayLessonSummary[] };
+// Content-free shapes the app reads from data/pathway-titles.generated.ts.
+export type PathwayLessonSummary = Pick<PathwayLesson, 'id' | 'title' | 'duration'>;
+export type PathwayLevelSummary = Pick<PathwayLevel, 'id' | 'title' | 'description'> & { lessons: PathwayLessonSummary[] };
 
 // Achievement Types
 export interface Achievement {

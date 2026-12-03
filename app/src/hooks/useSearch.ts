@@ -9,17 +9,17 @@ export interface SearchResult {
   lessonTitle: string;
 }
 
-// Built the first time search opens, from the content-free index, so search covers every
+// Built the first time search opens, from the titles index, so search covers every
 // lesson without downloading lesson text.
 let searchIndex: SearchResult[] | null = null;
 let searchIndexLoad: Promise<SearchResult[]> | null = null;
 
 function loadSearchIndex(): Promise<SearchResult[]> {
-  searchIndexLoad ??= import('@/data/pathway-index.generated').then(({ pathwayIndex }) => {
+  searchIndexLoad ??= import('@/lib/catalog').then(({ levelsOf }) => {
     const index: SearchResult[] = [];
     for (const mod of modulesMeta) {
       if (!mod.isAvailable) continue;
-      for (const level of pathwayIndex[mod.id] ?? []) {
+      for (const level of levelsOf(mod.id)) {
         for (const lesson of level.lessons) {
           index.push({ moduleId: mod.id, moduleName: mod.title, levelName: level.title, lessonId: lesson.id, lessonTitle: lesson.title });
         }

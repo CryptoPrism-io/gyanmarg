@@ -56,10 +56,10 @@ export default defineConfig({
           if (id.includes('data/flashcards')) {
             return 'flashcard-data';
           }
-          // Lesson index: lazy routes import it statically and search imports it dynamically
+          // Titles index: lazy routes import it statically and search imports it dynamically
           // from the entry. Without its own chunk Rollup folds it into the entry bundle.
-          if (id.includes('data/pathway-index.generated')) {
-            return 'pathway-index';
+          if (id.includes('data/pathway-titles.generated')) {
+            return 'pathway-titles';
           }
           // No manual chunk for components/visualizations: Rollup pulled lucide-react and
           // lib/animations into it, so the entry imported all 840 KB of it on every screen.

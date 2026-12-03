@@ -1,5 +1,5 @@
 // Module metadata only. Lesson content loads per module through pathway-loader.ts;
-// counts, titles and XP come from pathway-index.generated.ts.
+// counts and titles come from pathway-titles.generated.ts.
 export interface ModuleConfig {
   id: string;
   number: number;

@@ -1,7 +1,7 @@
-/** Lookups over the content-free lesson index: where a lesson sits, what comes after it, where to resume. */
+/** Lookups over the content-free titles index: where a lesson sits, what comes after it, where to resume. */
 import { moduleCategories } from '@/data/categories';
 import { modulesMeta, type ModuleMeta } from '@/data/modules-meta';
-import { pathwayIndex } from '@/data/pathway-index.generated';
+import { pathwayTitles } from '@/data/pathway-titles.generated';
 import type { ModuleCategory, PathwayLessonSummary, PathwayLevelSummary } from '@/types';
 import type { NextStop } from '@/reader/types';
 
@@ -21,11 +21,24 @@ export const shelves: Shelf[] = [...moduleCategories]
   .filter((shelf) => shelf.modules.length > 0);
 
 /** A module a reader can open: marked available and present in the lesson index. */
-export const isReadable = (moduleId: string): boolean => Boolean(moduleById.get(moduleId)?.isAvailable && pathwayIndex[moduleId]?.length);
+export const isReadable = (moduleId: string): boolean => Boolean(moduleById.get(moduleId)?.isAvailable && pathwayTitles[moduleId]?.length);
 
 const readableInOrder: string[] = [...new Set(shelves.flatMap((s) => s.modules.map((m) => m.id)))].filter(isReadable);
 
-export const levelsOf = (moduleId: string): PathwayLevelSummary[] => pathwayIndex[moduleId] ?? [];
+const levelCache = new Map<string, PathwayLevelSummary[]>();
+export function levelsOf(moduleId: string): PathwayLevelSummary[] {
+  let levels = levelCache.get(moduleId);
+  if (!levels) {
+    levels = (pathwayTitles[moduleId] ?? []).map(([id, title, description, lessons]) => ({
+      id,
+      title,
+      description,
+      lessons: lessons.map(([id, title, duration]) => ({ id, title, duration })),
+    }));
+    levelCache.set(moduleId, levels);
+  }
+  return levels;
+}
 
 const lessonIdCache = new Map<string, string[]>();
 export function lessonIdsOf(moduleId: string): string[] {
