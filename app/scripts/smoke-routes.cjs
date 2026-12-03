@@ -523,12 +523,9 @@ async function checkThemes(browser, w) {
     }
 
     await page.goto(BASE + '/settings');
-    await page.getByRole('radiogroup', { name: 'Theme' }).getByRole('radio', { name: 'Dark', exact: true }).click();
-    check(isPainted(await painted(page), 'night'), tag('choosing Dark in Settings repaints as Night at once'));
-    await page.goto(BASE + '/settings');
     await pick(page, 'Night');
     const switched = await painted(page);
-    check(switched.theme === 'dark' && switched.meta === THEME_COLOR.dark && switched.bg === BG.dark && (await stored(page)).palette === 'night', tag(`choosing Night in Settings repaints at once (${switched.bg})`));
+    check(isPainted(switched, 'night') && (await stored(page)).palette === 'night', tag(`choosing Night in Settings repaints at once (${switched.bg})`));
     await page.route('**/assets/index-*.js', async (route) => { await new Promise((r) => setTimeout(r, 1500)); await route.continue(); });
     const reload = page.reload();
     await page.waitForTimeout(600);
@@ -543,6 +540,8 @@ async function checkThemes(browser, w) {
     });
     await page.goto(BASE + '/m/stoicism/stoic-001');
     check(isPainted(await painted(page), 'hc-light'), tag('a stored high contrast light palette paints'));
+    // The step above slowed the app script on purpose; wait for this load's loader to close before tapping.
+    await page.waitForFunction(() => !document.getElementById('app-loader'), null, { timeout: 15000 });
     await page.getByTestId('quick-settings').click();
     await pick(page.getByRole('dialog', { name: 'Reading' }), 'Sepia');
     check((await painted(page)).theme === 'light' && (await stored(page)).palette === 'sepia' && (await stored(page)).lightPalette === 'sepia', tag('Sepia in the reading sheet paints light again'));

@@ -178,6 +178,26 @@
       </div>
     </div>
     <div id="root"></div>
+    <script>
+      // If the app's code never arrives (a dropped connection, a blocked file), the loader would stay up for good.
+      // After 15 seconds, offer a way out. The app removes #app-loader when it opens, which makes this a no-op.
+      setTimeout(function () {
+        var l = document.getElementById('app-loader');
+        if (!l || document.getElementById('loader-retry')) return;
+        var p = document.createElement('p');
+        p.id = 'loader-retry';
+        p.style.cssText = 'margin:12px 0 0;font:15px/1.4 system-ui,sans-serif;color:var(--l-text-2)';
+        p.textContent = 'Taking longer than usual. ';
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = 'Reload';
+        b.style.cssText = 'min-height:44px;padding:0 16px;border:1px solid var(--l-rule);border-radius:999px;background:none;color:var(--l-accent);font:inherit;cursor:pointer;pointer-events:auto';
+        b.onclick = function () { location.reload(); };
+        p.appendChild(b);
+        var foot = l.querySelector('.loader-foot') || l;
+        foot.appendChild(p);
+      }, 15000);
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
