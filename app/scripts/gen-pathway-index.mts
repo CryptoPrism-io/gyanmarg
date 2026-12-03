@@ -1,6 +1,7 @@
 // Generates src/data/pathway-index.generated.ts from the pathway files.
 //   node scripts/gen-pathway-index.mts          write the index
-//   node scripts/gen-pathway-index.mts --check  fail if the committed index differs from the content
+//   node scripts/gen-pathway-index.mts --check  fail if the committed index differs from the content,
+//                                               a lesson id repeats, or a lesson has swallowed the next one
 // The app sources use the `@/` alias and extensionless imports, so they are loaded through Vite.
 import { writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -36,6 +37,31 @@ function totals(levels) {
   };
 }
 
+// A lesson whose text holds another lesson's source fields has swallowed it: the generator lost a
+// closing backtick, so the next lesson renders inside this one and is missing from the module.
+const SWALLOWED = /mainContent:\s*`|^\s*(?:keyTakeaway|actionItem|mainContent):\s*['"`]|^\s*id:\s*['"][\w-]+['"],\s*\n\s*title:\s*['"]/m;
+
+// Progress is keyed by lesson id alone, so an id must be unique across every module.
+function contentProblems(full) {
+  const problems = [];
+  const seen = new Map();
+  for (const [moduleId, levels] of Object.entries(full)) {
+    for (const level of levels) {
+      for (const lesson of level.lessons) {
+        const where = `${moduleId}/${level.id}`;
+        if (seen.has(lesson.id)) problems.push(`duplicate lesson id ${lesson.id}: ${seen.get(lesson.id)} and ${where}`);
+        else seen.set(lesson.id, where);
+        for (const [field, value] of Object.entries(lesson.content)) {
+          if (typeof value === 'string' && SWALLOWED.test(value)) {
+            problems.push(`swallowed lesson: ${where}/${lesson.id} ${field} contains lesson source fields`);
+          }
+        }
+      }
+    }
+  }
+  return problems;
+}
+
 let exitCode = 0;
 try {
   const { modules } = await server.ssrLoadModule('/src/data/modules.ts');
@@ -48,7 +74,7 @@ try {
 
   if (check) {
     const { pathwayIndex } = await server.ssrLoadModule('/src/data/pathway-index.generated.ts');
-    const problems = [];
+    const problems = contentProblems(full);
     const ids = new Set([...Object.keys(full), ...Object.keys(pathwayIndex)]);
     let lessonCount = 0;
     for (const id of ids) {
@@ -73,6 +99,12 @@ try {
       console.log(`parity ok: ${ids.size} modules, ${lessonCount} lessons`);
     }
   } else {
+    const problems = contentProblems(full);
+    if (problems.length > 0) {
+      console.error(`content FAILED, index not written:\n  ${problems.join('\n  ')}`);
+      await server.close();
+      process.exit(1);
+    }
     const index = Object.fromEntries(Object.entries(full).map(([id, levels]) => [id, summarize(levels)]));
     // Lessons are written as tuples: repeating five key names 5,000 times would add about 280 KB.
     const body = Object.entries(index)
@@ -96,7 +128,7 @@ const rows: Record<string, LevelRow[]> = {
 ${body}
 };
 
-// Key = module id from modules.ts. Lessons stay arrays in file order: some modules repeat a lesson id.
+// Key = module id from modules.ts. Lessons stay arrays in file order.
 export const pathwayIndex: Record<string, PathwayLevelSummary[]> = Object.fromEntries(
   Object.entries(rows).map(([moduleId, levels]) => [
     moduleId,

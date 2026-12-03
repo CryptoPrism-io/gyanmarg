@@ -1317,8 +1317,8 @@ The debate also highlights the limitations and strengths of each approach. Ratio
 
 Understanding this historical dialogue is crucial because it continues to resonate in contemporary discussions about artificial intelligence (innate programming vs. learned experience), cognitive science (nature vs. nurture), and even political philosophy (universal rights vs. cultural relativism). The quest for knowledge foundations remains one of philosophy's most enduring and challenging endeavors.
 
-**Key Takeaway**: The rationalist and empiricist traditions offered starkly different accounts of knowledge acquisition, culminating in Hume's skepticism which exposed the fragility of our knowledge foundations and prompted future philosophers like Kant to seek a synthesis.',
-      keyTakeaway: 'Trace the development of Empiricism through its three most influential figures: John Locke, George Berkeley, and David Hume, culminating in Hume\',
+**Key Takeaway**: The rationalist and empiricist traditions offered starkly different accounts of knowledge acquisition, culminating in Hume's skepticism which exposed the fragility of our knowledge foundations and prompted future philosophers like Kant to seek a synthesis.`,
+      keyTakeaway: 'The rationalist and empiricist traditions offered starkly different accounts of knowledge acquisition, culminating in Hume\'s skepticism which exposed the fragility of our knowledge foundations and prompted future philosophers like Kant to seek a synthesis.',
       actionItem: 'Consider a specific scientific discovery (e.g., gravity, evolution, quantum mechanics). How would a rationalist explain our ability to understand this discovery (e.g., through mathematical reasoning, innate concepts)? How would an empiricist explain it (e.g., through observation, experimentation, data collection)? Which approach seems more dominant in modern science?',
       quiz: {
         question: 'Which philosopher is famously credited with attempting a synthesis of rationalism and empiricism?',
@@ -1341,7 +1341,7 @@ Understanding this historical dialogue is crucial because it continues to resona
     xpReward: 100,
     content: {
       overview: 'Apply the principles of Rationalism and Empiricism to a contemporary philosophical problem: the nature of Artificial Intelligence and consciousness.',
-      mainContent: \`## Thinking Machines: A Philosophical Test
+      mainContent: `## Thinking Machines: A Philosophical Test
 
 We've explored how Rationalists and Empiricists grappled with the origins and limits of human knowledge. Now, let\'s apply these lenses to one of the most pressing philosophical questions of our time: the nature of **Artificial Intelligence (AI)** and the possibility of **AI consciousness**.
 
@@ -1361,7 +1361,7 @@ An empiricist would look primarily at the AI's observable behavior and its learn
 The debate between rationalism and empiricism helps us frame the problem of AI consciousness. Are we looking for an internal, rational spark, or an externally observable, experiential capacity? The very definition of "mind" and "knowledge" is at stake. As AI capabilities advance, these philosophical distinctions become increasingly relevant, forcing us to re-evaluate what it means to think, to know, and to be conscious.
 
 **Key Takeaway**: Applying rationalist and empiricist frameworks to AI consciousness highlights the fundamental disagreement on whether intelligence and consciousness arise from innate logical structures and deduction or solely from learned experience and observable behavior, challenging our definitions of mind and knowledge.`,
-      keyTakeaway: 'Reflect on the profound challenges posed by Rationalism and Empiricism to our understanding of knowledge, truth, and reality, and consider their lasting impact.',
+      keyTakeaway: 'Applying rationalist and empiricist frameworks to AI consciousness highlights the fundamental disagreement on whether intelligence and consciousness arise from innate logical structures and deduction or solely from learned experience and observable behavior, challenging our definitions of mind and knowledge.',
       actionItem: 'Choose either a rationalist or an empiricist perspective. Write a short argument (1-2 paragraphs) for why a highly advanced AI either *could* or *could not* achieve genuine consciousness, based solely on the tenets of your chosen philosophical tradition.',
       quiz: {
         question: 'Which of the following would be an empiricist\'s primary method for determining if an AI is truly intelligent or conscious?',

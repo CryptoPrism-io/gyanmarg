@@ -30,7 +30,7 @@ interface LessonPosition {
   lessonIndex: number;
 }
 
-// First lesson with this id, in level order. Some modules repeat a lesson id.
+// First lesson with this id, in level order.
 function findLessonPosition(levels: PathwayLevelSummary[], lessonId: string): LessonPosition | null {
   for (let levelIndex = 0; levelIndex < levels.length; levelIndex++) {
     const lessonIndex = levels[levelIndex].lessons.findIndex((l) => l.id === lessonId);
