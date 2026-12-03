@@ -1,5 +1,6 @@
 import { Bookmark } from 'lucide-react';
 import { useTheme } from '@/app/theme';
+import { DrawsOn } from '@/components/BookTitles';
 import { levelPlate } from '@/lib/levelPlates';
 import { useProgress } from '@/state/progress';
 import { Markdown, parseInline } from './Markdown';
@@ -13,7 +14,7 @@ import type { Card } from './types';
  */
 export type CoverLook = 'reel' | 'page' | 'story' | 'plain';
 
-const body = 'text-[calc(1.0625rem*var(--reader-scale))] leading-[1.62] text-ink';
+const body = 'r-text text-ink';
 
 function SaveButton({ card }: { card: Card }) {
   const saved = useProgress((s) => s.starredCards.some((c) => c.cardId === card.id));
@@ -45,7 +46,7 @@ function Heading({ card }: { card: Card }) {
   return (
     <header className="mb-4">
       {card.kicker && <p className="mb-1 italic text-accent">{card.kicker}</p>}
-      {card.title && <h2 className="text-[1.6rem] font-medium leading-[1.15] tracking-[-0.01em] text-ink md:text-[1.75rem]">{parseInline(card.title)}</h2>}
+      {card.title && <h2 className="text-[1.6rem] font-medium leading-[1.15] tracking-[-0.01em] text-head md:text-[1.75rem]">{parseInline(card.title)}</h2>}
     </header>
   );
 }
@@ -54,7 +55,7 @@ function LevelPlate({ card, className }: { card: Card; className: string }) {
   const theme = useTheme();
   if (!card.levelId) return null;
   return (
-    <span className={`plate ${className}`} style={{ aspectRatio: '3 / 2' }}>
+    <span className={`plate plate-hero ${className}`} style={{ aspectRatio: '3 / 2' }}>
       <img src={levelPlate(card.levelId, card.moduleId, theme)} alt="" width={480} height={320} decoding="async" />
     </span>
   );
@@ -66,7 +67,8 @@ function Cover({ card, meta, look }: { card: Card; meta: string; look: CoverLook
       <div className="flex flex-1 flex-col gap-6 pt-2">
         <LevelPlate card={card} className="w-full" />
         <div className="flex flex-1 flex-col justify-center pb-6">
-          <h1 className="text-[1.75rem] font-medium leading-[1.18] tracking-[-0.01em] text-ink md:text-[2.25rem]">{card.title}</h1>
+          <h1 className="text-[1.75rem] font-medium leading-[1.18] tracking-[-0.01em] text-head md:text-[2.25rem]">{card.title}</h1>
+          <DrawsOn moduleId={card.moduleId} lessonId={card.lessonId} className="mt-2 text-[15px]" />
           <p className={`mt-4 ${body}`}>{card.content}</p>
         </div>
       </div>
@@ -75,7 +77,8 @@ function Cover({ card, meta, look }: { card: Card; meta: string; look: CoverLook
   if (look === 'page') {
     return (
       <div className="pt-2">
-        <h1 className="mb-4 mt-2 text-center text-[1.4rem] font-medium leading-[1.2] text-ink md:text-[1.6rem]">{card.title}</h1>
+        <h1 className="mb-4 mt-2 text-center text-[1.4rem] font-medium leading-[1.2] text-head md:text-[1.6rem]">{card.title}</h1>
+        <DrawsOn moduleId={card.moduleId} lessonId={card.lessonId} className="-mt-2 mb-4 text-center text-[15px]" />
         <p className={`drop-cap hyphens-auto text-justify ${body}`}>{card.content}</p>
       </div>
     );
@@ -84,7 +87,8 @@ function Cover({ card, meta, look }: { card: Card; meta: string; look: CoverLook
     return (
       <div className="flex flex-1 flex-col justify-end pb-4 lg:justify-center">
         <p className="mb-3 italic text-ink-2">{meta}</p>
-        <h1 className="mb-4 text-[1.9rem] font-medium leading-[1.08] tracking-[-0.015em] text-ink md:text-[2.4rem]">{card.title}</h1>
+        <h1 className="mb-4 text-[1.9rem] font-medium leading-[1.08] tracking-[-0.015em] text-head md:text-[2.4rem]">{card.title}</h1>
+        <DrawsOn moduleId={card.moduleId} lessonId={card.lessonId} className="-mt-2 mb-4 text-[15px]" />
         <p className={`drop-cap ${body}`}>{card.content}</p>
       </div>
     );
@@ -93,7 +97,8 @@ function Cover({ card, meta, look }: { card: Card; meta: string; look: CoverLook
     <div className="flex flex-col pb-6">
       <LevelPlate card={card} className="mb-6 w-full max-w-md" />
       <p className="mb-2 italic text-ink-2">{meta}</p>
-      <h1 className="text-[2rem] font-medium leading-[1.1] tracking-[-0.015em] text-ink md:text-[2.6rem]">{card.title}</h1>
+      <h1 className="text-[2rem] font-medium leading-[1.1] tracking-[-0.015em] text-head md:text-[2.6rem]">{card.title}</h1>
+      <DrawsOn moduleId={card.moduleId} lessonId={card.lessonId} className="mt-3 text-[15px]" />
       <p className={`drop-cap mt-5 ${body}`}>{card.content}</p>
     </div>
   );
@@ -106,7 +111,7 @@ function Quote({ card, flow }: { card: Card; flow: boolean }) {
   return (
     <figure className={standalone(flow)}>
       <Heading card={card} />
-      <blockquote className="border-t border-rule pt-5 text-[calc(1.4rem*var(--reader-scale))] italic leading-[1.4] text-ink md:text-[calc(1.6rem*var(--reader-scale))]">
+      <blockquote className="border-l-2 border-accent pl-5 text-[calc(1.4rem*var(--reader-scale))] italic leading-[1.4] text-ink md:text-[calc(1.6rem*var(--reader-scale))]">
         {parseInline(quote.text)}
       </blockquote>
       {quote.cite && <figcaption className="mt-4 text-ink-2">{parseInline(quote.cite)}</figcaption>}
@@ -124,7 +129,7 @@ function Table({ card }: { card: Card }) {
           <thead>
             <tr>
               {table.headers.map((h, i) => (
-                <th key={i} scope="col" className="border-b border-accent py-2.5 pr-4 align-bottom font-medium text-ink">
+                <th key={i} scope="col" className="border-b border-accent py-2.5 pr-4 align-bottom font-medium text-head">
                   {parseInline(h)}
                 </th>
               ))}
@@ -150,7 +155,7 @@ function Table({ card }: { card: Card }) {
 function Statement({ card, label, flow }: { card: Card; label: string; flow: boolean }) {
   return (
     <div className={standalone(flow)}>
-      <p className="mb-3 italic text-ink-2">{label}</p>
+      <p className="mb-3 italic text-accent">{label}</p>
       <p className="text-[calc(1.4rem*var(--reader-scale))] italic leading-[1.38] text-ink md:text-[calc(1.6rem*var(--reader-scale))]">{card.content}</p>
     </div>
   );
@@ -184,7 +189,7 @@ export function Slide({ card, meta, flow = false, look = 'plain', onAnswer }: { 
 
   const overlaySave = flow || (card.type === 'overview' && look !== 'page');
   return (
-    <div className={`relative flex flex-col px-6 md:px-0 ${flow ? 'py-2 [&_header]:pr-7 md:[&_header]:pr-0' : 'flex-1 pb-8 pt-2'}`}>
+    <div className={`r-font relative flex flex-col px-6 md:px-0 ${flow ? 'py-2 [&_header]:pr-7 md:[&_header]:pr-0' : 'flex-1 pb-8 pt-2'}`}>
       {card.type !== 'quiz' && (
         <div className={`flex justify-end ${overlaySave ? 'absolute right-2 top-1 z-10 md:-right-14' : '-mr-3 md:-mr-12'}`}>
           <SaveButton card={card} />

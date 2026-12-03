@@ -1,4 +1,6 @@
+import { motionReduced } from '@/app/theme';
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useVoice } from './voices';
 import { Pause, Play } from 'lucide-react';
 import { usePrefs } from '@/state/prefs';
 import { EndCard } from './EndCard';
@@ -45,6 +47,7 @@ export default function Listen({ moduleId, lesson, cards, onComplete, next, star
   useReportCard(current < sentences.length ? owner[current] : cards.length);
   const [playing, setPlaying] = useState(() => keepListening && speechSupported);
   const [rate, setRate] = useState<number>(1);
+  const { voices, voice, choose } = useVoice();
   const [problem, setProblem] = useState<string | null>(speechSupported ? null : 'This browser cannot read aloud. The text is all here to read.');
   const [done, setDone] = useState(false);
   const autoNext = usePrefs((s) => s.reader.autoNext);
@@ -78,7 +81,10 @@ export default function Listen({ moduleId, lesson, cards, onComplete, next, star
     let live = true;
     const utterance = new SpeechSynthesisUtterance(sentences[current]);
     utterance.rate = rate;
-    utterance.lang = document.documentElement.lang || 'en';
+    if (voice) {
+      utterance.voice = voice;
+      utterance.lang = voice.lang;
+    } else utterance.lang = document.documentElement.lang || 'en';
     utterance.onend = () => {
       if (!live) return;
       if (current + 1 < sentences.length) {
@@ -102,7 +108,7 @@ export default function Listen({ moduleId, lesson, cards, onComplete, next, star
       live = false;
       speechSynthesis.cancel();
     };
-  }, [playing, held, current, rate, sentences, finish, autoNext, next.kind]);
+  }, [playing, held, current, rate, voice, sentences, finish, autoNext, next.kind]);
 
   useEffect(() => {
     keepListening = false;
@@ -113,7 +119,7 @@ export default function Listen({ moduleId, lesson, cards, onComplete, next, star
 
   useEffect(() => {
     if (!playing) return;
-    const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const smooth = !motionReduced();
     scroller.current?.querySelector(`[data-sentence="${current}"]`)?.scrollIntoView({ block: 'center', behavior: smooth ? 'smooth' : 'auto' });
   }, [current, playing]);
 
@@ -140,8 +146,8 @@ export default function Listen({ moduleId, lesson, cards, onComplete, next, star
   return (
     <div className="relative flex h-full flex-col">
       <div ref={scroller} className="min-h-0 flex-1 overflow-y-auto" data-testid="listen">
-        <div className="mx-auto w-full max-w-2xl px-6 pb-10 pt-16 md:px-0">
-          <h1 className="mb-6 text-[2rem] font-medium leading-[1.12] tracking-tight text-ink md:text-[2.5rem]">{lesson.title}</h1>
+        <div className="r-col mx-auto w-full px-6 pb-10 pt-16 md:px-0">
+          <h1 className="mb-6 text-[2rem] font-medium leading-[1.12] tracking-tight text-head md:text-[2.5rem]">{lesson.title}</h1>
           {sections.map(({ card, title, paragraphs }) =>
             card.type === 'quiz' || card.type === 'visualization' ? (
               <div key={card.id} className="-mx-6 my-6 md:mx-0">
@@ -150,10 +156,10 @@ export default function Listen({ moduleId, lesson, cards, onComplete, next, star
             ) : (
               <section key={card.id} className="mb-6">
                 {title !== undefined && card.type !== 'overview' && (
-                  <h2 className="mb-2 text-[calc(1.25rem*var(--reader-scale))] font-medium text-ink">{sentence(title)}</h2>
+                  <h2 className="mb-2 text-[calc(1.25rem*var(--reader-scale))] font-medium text-head">{sentence(title)}</h2>
                 )}
                 {paragraphs.map((p, i) => (
-                  <p key={i} className="mb-3 text-[calc(1.0625rem*var(--reader-scale))] leading-[1.75] text-ink-2">
+                  <p key={i} className="r-text mb-3 text-ink">
                     {card.type === 'overview' && i === 0 && title !== undefined && <span className="sr-only">{sentence(title)}</span>}
                     {p.map((k) => <Fragment key={k}>{sentence(k)}</Fragment>)}
                   </p>
@@ -180,6 +186,23 @@ export default function Listen({ moduleId, lesson, cards, onComplete, next, star
               </button>
             ))}
           </div>
+          {voices.length > 1 && (
+            <label className="flex min-h-11 items-center gap-1.5 text-sm text-ink-2">
+              <span>Voice</span>
+              <select
+                value={voice?.name ?? ''}
+                onChange={(e) => choose(e.target.value)}
+                data-testid="listen-voice"
+                className="max-w-[11rem] truncate rounded-md border border-rule bg-bg px-2 py-1.5 text-ink"
+              >
+                {voices.map((v) => (
+                  <option key={v.name} value={v.name}>
+                    {v.name.replace(/\s*\(.*\)$/, '')} ({v.lang.replace(/^en-/, '')})
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
           <span className="text-xs text-ink-2" role="status" data-testid="listen-status">
             {problem ?? `${Math.min(current + 1, sentences.length)} of ${sentences.length}`}
           </span>

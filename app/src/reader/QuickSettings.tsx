@@ -1,10 +1,13 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { Minus, Plus, X } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { ChevronRight, Minus, Plus, X } from 'lucide-react';
 import { Toggle } from '@/components/atoms/Toggle';
-import { THEME_LABEL } from '@/app/theme';
-import { READER_LIMITS, READER_MODES, THEME_CHOICES, clamp, type ReaderPrefs } from '@/state/migrate';
+import { READER_LIMITS, READER_MODES, clamp, type ReaderPrefs } from '@/state/migrate';
 import { usePrefs } from '@/state/prefs';
+import { withPalette } from '@/state/presets';
 import { READER_MODE_INFO } from '@/state/modes';
+import { PalettePicker } from '@/screens/settings/controls';
+import { MODE_GLYPH, PALETTE_INFO, changeReader } from '@/screens/settings/looks';
 
 const NOTICE_MS = 1400;
 const REVIEW_FROM_AUTO = 5;
@@ -53,21 +56,21 @@ const typing = (target: EventTarget | null) =>
   target instanceof HTMLElement && Boolean(target.closest('textarea, select, [contenteditable], input:not([type="radio"]):not([type="range"])'));
 
 /**
- * The reader's "Aa" button and the sheet it opens: mode, text size, pace, auto-next and quiz checks, changed in place.
+ * The reader's "Aa" button and the sheet it opens: mode, text size, palette and auto-next (speed and review time in the
+ * modes that use them), changed in place, with a link to every setting.
  * Keys: s opens and closes it, Esc closes, [ and ] change text size, - and = change the speed.
  */
 export function QuickSettings({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
   const reader = usePrefs((s) => s.reader);
-  const setReader = usePrefs((s) => s.setReader);
   const trigger = useRef<HTMLButtonElement>(null);
   const sheet = useRef<HTMLDivElement>(null);
   const [notice, setNotice] = useState<string | null>(null);
   const uses = READER_MODE_INFO[reader.mode].uses;
   const nudge = nudges(reader);
 
-  const latest = useRef({ open, reader, uses, onOpenChange, setReader });
+  const latest = useRef({ open, reader, uses, onOpenChange });
   useEffect(() => {
-    latest.current = { open, reader, uses, onOpenChange, setReader };
+    latest.current = { open, reader, uses, onOpenChange };
   });
 
   useEffect(() => {
@@ -80,10 +83,10 @@ export function QuickSettings({ open, onOpenChange }: { open: boolean; onOpenCha
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.metaKey || e.ctrlKey || e.altKey) return;
-      const { open, reader, uses, onOpenChange, setReader } = latest.current;
+      const { open, reader, uses, onOpenChange } = latest.current;
       const n = nudges(reader);
       const change = (patch: Partial<ReaderPrefs>, say: (r: ReaderPrefs) => string) => () => {
-        setReader(patch);
+        changeReader(patch);
         if (!open) setNotice(say({ ...reader, ...patch }));
       };
       const actions: Record<string, (() => void) | undefined> = {
@@ -107,7 +110,7 @@ export function QuickSettings({ open, onOpenChange }: { open: boolean; onOpenCha
       } else if (open) e.stopPropagation();
     };
     const trap = (e: KeyboardEvent) => {
-      const items = [...(sheet.current?.querySelectorAll<HTMLElement>('button:not(:disabled), input:checked') ?? [])];
+      const items = [...(sheet.current?.querySelectorAll<HTMLElement>('a[href], button:not(:disabled), input:checked') ?? [])];
       if (!items.length) return;
       const first = items[0];
       const last = items[items.length - 1];
@@ -131,7 +134,7 @@ export function QuickSettings({ open, onOpenChange }: { open: boolean; onOpenCha
     wasOpen.current = open;
   }, [open]);
 
-  const set = (patch: Partial<ReaderPrefs>) => setReader(patch);
+  const set = changeReader;
   const chip = 'flex min-h-11 items-center justify-center rounded-md border px-2 py-1.5 text-center font-sans text-[13px] leading-tight transition-colors';
 
   return (
@@ -183,6 +186,7 @@ export function QuickSettings({ open, onOpenChange }: { open: boolean; onOpenCha
                         reader.mode === mode ? 'border-accent bg-surface-2 font-semibold text-ink' : 'border-rule text-ink-2 hover:border-accent hover:text-ink'
                       }`}
                     >
+                      <span aria-hidden className="mr-1 text-accent">{MODE_GLYPH[mode]}</span>
                       {READER_MODE_INFO[mode].name}
                     </span>
                   </label>
@@ -191,17 +195,8 @@ export function QuickSettings({ open, onOpenChange }: { open: boolean; onOpenCha
             </fieldset>
 
             <fieldset className="mt-4">
-              <legend className="mb-2 italic text-ink-2">Theme</legend>
-              <div className="grid grid-cols-3 gap-1.5">
-                {THEME_CHOICES.map((theme) => (
-                  <label key={theme} className="cursor-pointer">
-                    <input type="radio" name="quick-theme" value={theme} checked={reader.theme === theme} onChange={() => set({ theme })} className="peer sr-only" />
-                    <span className={`${chip} peer-focus-visible:ring-2 peer-focus-visible:ring-accent ${reader.theme === theme ? 'border-accent bg-surface-2 font-semibold text-ink' : 'border-rule text-ink-2 hover:border-accent hover:text-ink'}`}>
-                      {THEME_LABEL[theme]}
-                    </span>
-                  </label>
-                ))}
-              </div>
+              <legend className="mb-2 italic text-ink-2">Palette <span className="not-italic text-ink">· {PALETTE_INFO[reader.palette].name}</span></legend>
+              <PalettePicker compact name="quick-palette" value={reader.palette} onChange={(p) => set(withPalette(p))} />
             </fieldset>
 
             <div className="mt-3 divide-y divide-rule">
@@ -230,8 +225,10 @@ export function QuickSettings({ open, onOpenChange }: { open: boolean; onOpenCha
                 </Row>
               )}
               <Toggle label="Next lesson by itself" checked={reader.autoNext} onChange={(autoNext) => set({ autoNext })} />
-              <Toggle label="Quiz checks" checked={reader.quizzes} onChange={(quizzes) => set({ quizzes })} />
             </div>
+            <Link to="/settings" onClick={() => onOpenChange(false)} className="mt-2 flex min-h-11 items-center justify-between border-t border-rule pt-2 font-sans text-sm text-accent" data-testid="more-settings">
+              More settings <ChevronRight size={16} aria-hidden />
+            </Link>
           </div>
         </div>
       )}

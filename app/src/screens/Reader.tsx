@@ -1,6 +1,6 @@
-import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { memo, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
-import { X } from 'lucide-react';
+import { ChevronLeft, X } from 'lucide-react';
 import { loadPathway } from '@/data/pathway-loader';
 import { usePathway } from '@/hooks/usePathway';
 import { isReadable, locate, modulePath, moduleById, nextModuleOf, nextStop } from '@/lib/catalog';
@@ -9,6 +9,7 @@ import { loadQuizzes, quizIfLoaded, withQuiz, type Quiz } from '@/lib/quizzes';
 import { READER_LAYOUTS } from '@/reader/layouts';
 import { cardContext } from '@/reader/lessonSource';
 import { QuickSettings } from '@/reader/QuickSettings';
+import { ReadingRuler } from '@/reader/ReadingRuler';
 import { ReelStack } from '@/reader/ReelStack';
 import { ReaderSessionContext } from '@/reader/session';
 import { useCardStack } from '@/reader/useCardStack';
@@ -92,7 +93,18 @@ function ReaderStatus({ moduleId, retry }: { moduleId: string; retry?: () => voi
   );
 }
 
-function Lesson({ moduleId, level, lesson, index, held }: { moduleId: string; level: PathwayLevel; lesson: PathwayLesson; index: number; held: boolean }) {
+interface LessonProps {
+  moduleId: string;
+  level: PathwayLevel;
+  lesson: PathwayLesson;
+  index: number;
+  held: boolean;
+  /** The card the open layout is on, out of the lesson's cards, for the top bar's progress line. */
+  onProgress: (card: number, total: number) => void;
+}
+
+// Memoised so the top bar's progress line, which the reader updates on every card, does not re-render the layout.
+const Lesson = memo(function Lesson({ moduleId, level, lesson, index, held, onProgress }: LessonProps) {
   const reader = usePrefs((s) => s.reader);
   const completeLesson = useProgress((s) => s.completeLesson);
   const setLastRead = useProgress((s) => s.setLastRead);
@@ -137,20 +149,22 @@ function Lesson({ moduleId, level, lesson, index, held }: { moduleId: string; le
   const report = useCallback((card: number) => {
     position.current = { lessonId: lesson.id, card };
     log.seen(card);
-  }, [lesson.id, log]);
+    onProgress(card, cards.length);
+  }, [lesson.id, log, onProgress, cards.length]);
   const session = useMemo(() => ({ held, report }), [held, report]);
   const at = position.current.lessonId === lesson.id ? position.current.card : start;
 
   return (
-    <div className="h-full" style={{ '--reader-scale': reader.fontScale } as React.CSSProperties}>
+    <div className="h-full">
       <ReaderSessionContext.Provider value={session}>
         <Suspense fallback={null}>
           <Layout key={lesson.id} moduleId={moduleId} lesson={lesson} cards={cards} onComplete={onComplete} next={next} start={Math.min(at, cards.length)} />
         </Suspense>
       </ReaderSessionContext.Provider>
+      {reader.mode !== 'speed' && <ReadingRuler />}
     </div>
   );
-}
+});
 
 export function Reader() {
   const { moduleId = '', lessonId = '' } = useParams();
@@ -158,6 +172,8 @@ export function Reader() {
   const pathway = usePathway(isReadable(moduleId) ? moduleId : undefined);
   const quizzes = usePrefs((s) => s.reader.quizzes);
   const [sheetOpen, setSheetOpen] = useState(false);
+  const [progress, setProgress] = useState({ lessonId, card: 0, total: 0 });
+  const onProgress = useCallback((card: number, total: number) => setProgress({ lessonId, card, total }), [lessonId]);
   useEffect(() => {
     if (quizzes && isReadable(moduleId)) loadQuizzes(moduleId).catch(() => {});
   }, [moduleId, quizzes]);
@@ -171,22 +187,34 @@ export function Reader() {
     const level = pathway.levels.find((l) => l.lessons.some((x) => x.id === lessonId));
     const index = level?.lessons.findIndex((x) => x.id === lessonId) ?? -1;
     if (!level || index === -1) return <Navigate to={modulePath(moduleId)} replace />;
-    body = <Lesson moduleId={moduleId} level={level} lesson={level.lessons[index]} index={index} held={sheetOpen} />;
+    body = <Lesson moduleId={moduleId} level={level} lesson={level.lessons[index]} index={index} held={sheetOpen} onProgress={onProgress} />;
   }
 
   const place = locate(moduleId, lessonId);
+  // The end card counts as the last step, so the line fills only when the lesson is finished.
+  const read = progress.lessonId === lessonId && progress.total > 0 ? Math.min(1, (progress.card + 1) / (progress.total + 1)) : 0;
 
   return (
     <div className="flex h-full flex-col">
-      <div className="relative z-30 flex h-14 shrink-0 items-center gap-1 border-b border-rule bg-bg px-2 md:px-4">
-        <Link to={modulePath(moduleId)} aria-label={`Close lesson, back to ${module.title}`} className="icon-btn">
+      <div className="relative z-30 flex h-14 shrink-0 items-center gap-1 border-b border-rule bg-bg px-1 md:px-3">
+        <Link to={modulePath(moduleId)} aria-label={`Back to ${module.title}`} data-testid="reader-back" className="nav-link max-w-[30%] shrink-0 gap-0.5 pl-1 pr-2 text-[14px] md:max-w-[240px]">
+          <ChevronLeft size={20} strokeWidth={1.8} aria-hidden className="shrink-0" />
+          <span className="truncate">{module.title}</span>
+        </Link>
+        <div className="min-w-0 flex-1 text-center leading-tight">
+          <p className="truncate text-[16px] italic text-ink">{place?.lesson.title ?? module.title}</p>
+          {place && (
+            <p className="truncate font-sans text-[12px] text-ink-2" data-testid="reader-place">
+              Lesson {place.lessonIndex + 1} of {place.level.lessons.length}
+              <span className="hidden sm:inline">, Level {place.levelIndex + 1}</span>
+            </p>
+          )}
+        </div>
+        <QuickSettings open={sheetOpen} onOpenChange={setSheetOpen} />
+        <Link to="/" aria-label="Close lesson, back to the Library" className="icon-btn shrink-0">
           <X size={20} strokeWidth={1.6} aria-hidden />
         </Link>
-        <QuickSettings open={sheetOpen} onOpenChange={setSheetOpen} />
-        <p className="ml-auto flex min-w-0 items-baseline gap-4 pr-2 text-[15px] text-ink-2">
-          <span className="truncate italic text-ink">{module.title}</span>
-          {place && <span className="hidden whitespace-nowrap sm:inline">Level {place.levelIndex + 1}</span>}
-        </p>
+        <span aria-hidden data-testid="reader-progress" className="reader-progress" style={{ transform: `scaleX(${read})` }} />
       </div>
       <div className="relative min-h-0 flex-1">{body}</div>
     </div>

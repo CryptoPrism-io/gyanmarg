@@ -47,7 +47,7 @@ export function PathTab({ x }: TabProps) {
           {picks.map((p) => (
             <article key={p.lessonId} data-testid="you-pick" data-kind={p.kind} className="flex flex-col border border-rule p-4">
               <p className="text-[15px] italic text-accent">{KIND_LABEL[p.kind]}</p>
-              <h3 className="mt-1 text-[17px] font-medium leading-snug text-ink">{p.title}</h3>
+              <h3 className="mt-1 text-[17px] font-medium leading-snug text-head">{p.title}</h3>
               <p className="mt-1.5 flex-1 text-[15px] leading-normal text-ink-2">{p.reason}</p>
               <Link
                 to={lessonPath(p.moduleId, p.lessonId)}

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
-import { useTheme } from '@/app/theme';
+import { useReducedMotion, useTheme } from '@/app/theme';
 import { lessonIdsOf, moduleById } from '@/lib/catalog';
 import { coverPlate } from '@/lib/plates';
 import { EndCard } from './EndCard';
@@ -14,17 +14,6 @@ const TAP_PX = 10;
 
 /** Slides the reader works with rather than reads in a glance hold still. */
 const holdsStill = (card: Card | undefined) => !card || card.type === 'quiz' || card.type === 'visualization';
-
-function useReducedMotion(): boolean {
-  const [reduced, setReduced] = useState(() => window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-  useEffect(() => {
-    const query = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const onChange = () => setReduced(query.matches);
-    query.addEventListener('change', onChange);
-    return () => query.removeEventListener('change', onChange);
-  }, []);
-  return reduced;
-}
 
 function usePageHidden(): boolean {
   const [hidden, setHidden] = useState(document.hidden);
@@ -81,7 +70,7 @@ export default function Stories({ moduleId, lesson, cards, onComplete, next, sta
   const theme = useTheme();
 
   return (
-    <div className="relative mx-auto flex h-full w-full max-w-2xl flex-col">
+    <div className="r-col relative mx-auto flex h-full w-full flex-col">
       <StoryBars count={last + 1} index={index} playing={playing} reduced={reduced} onDone={() => go(1)} />
       <p className="flex items-center gap-2.5 px-4 pb-2 font-sans text-[13.5px] text-ink-2 md:px-0">
         <span className="plate w-7 shrink-0" style={{ outlineOffset: 1 }}>

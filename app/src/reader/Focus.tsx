@@ -60,7 +60,7 @@ export default function Focus({ moduleId, lesson, cards, onComplete, next, start
         ) : thought.block ? (
           <div key={index} className="flex min-h-full flex-col justify-center px-6 py-16 md:px-4">
             {heading && <p className="mb-5 text-sm text-accent">{parseInline(heading)}</p>}
-            <div className="reader-prose text-[calc(1.5rem*var(--reader-scale))] leading-[1.45] text-ink md:text-[calc(1.875rem*var(--reader-scale))]">
+            <div className="reader-prose r-font text-[calc(1.5rem*var(--reader-scale))] leading-[1.45] tracking-[var(--r-ls)] text-ink md:text-[calc(1.875rem*var(--reader-scale))]">
               <Markdown content={thought.block} />
             </div>
           </div>

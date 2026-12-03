@@ -81,7 +81,7 @@ export default function Article({ moduleId, lesson, cards, onComplete, next, sta
       </div>
 
       <div ref={scroller} tabIndex={0} role="region" aria-label={lesson.title} data-testid="article" className="h-full overflow-y-auto overscroll-contain outline-none">
-        <article className="mx-auto w-full max-w-2xl pb-6 pt-3">
+        <article className="r-col mx-auto w-full pb-6 pt-3">
           {cards.map((card, i) => (
             <div key={card.id} data-index={i}>
               <Slide card={card} meta={`${lesson.duration} min read`} flow />
@@ -91,7 +91,7 @@ export default function Article({ moduleId, lesson, cards, onComplete, next, sta
         <div ref={end} className="h-px" />
 
         {showRunOn ? (
-          <div className="mx-auto w-full max-w-2xl pb-[60vh]">
+          <div className="r-col mx-auto w-full pb-[60vh]">
             <div className="mx-6 border-t border-rule py-8 md:mx-0">
               <p className="text-sm text-ink-2">
                 Lesson complete. Keep scrolling: <Link to={next.to} className="text-accent underline underline-offset-4">{next.label.toLowerCase()}</Link> starts here.
@@ -104,7 +104,7 @@ export default function Article({ moduleId, lesson, cards, onComplete, next, sta
             </div>
           </div>
         ) : (
-          <div className="mx-auto flex min-h-[80%] w-full max-w-2xl flex-col justify-center px-6 py-10 md:px-0">
+          <div className="r-col mx-auto flex min-h-[80%] w-full flex-col justify-center px-6 py-10 md:px-0">
             <EndCard moduleId={moduleId} lesson={lesson} next={next} active={done} />
           </div>
         )}

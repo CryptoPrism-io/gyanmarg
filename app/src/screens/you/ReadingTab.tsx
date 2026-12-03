@@ -3,6 +3,7 @@ import { moduleTitle } from '@/lib/insights/lessons';
 import { TYPICAL_WPM } from '@/lib/insights/reading';
 import { coverPlate } from '@/lib/plates';
 import { READER_MODE_INFO } from '@/state/modes';
+import { BooksRead } from './BooksRead';
 import { Bars, Empty, Heading, Ledger, type TabProps } from './parts';
 
 const TIME_LABEL = { morning: 'Morning', afternoon: 'Afternoon', evening: 'Evening', night: 'Night' } as const;
@@ -122,6 +123,8 @@ export function ReadingTab({ x }: TabProps) {
           )}
         </>
       )}
+
+      <BooksRead />
 
       {modes.length > 0 && (
         <>

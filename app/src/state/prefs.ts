@@ -1,10 +1,11 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { KEYS, PREFS_VERSION } from './keys';
-import { EMPTY_PREFS, mergePrefs, toPrefsData, type PrefsData, type ReaderPrefs } from './migrate';
+import { EMPTY_PREFS, PALETTE_OF_THEME, mergePrefs, toPrefsData, type LibraryViewChoice, type PrefsData, type ReaderPrefs } from './migrate';
 
 interface PrefsActions {
   setReader: (patch: Partial<ReaderPrefs>) => void;
+  setLibraryView: (view: LibraryViewChoice) => void;
   toggleFavorite: (moduleId: string) => void;
   mergeIn: (other: PrefsData) => void;
   reset: () => void;
@@ -12,14 +13,17 @@ interface PrefsActions {
 
 export type PrefsState = PrefsData & PrefsActions;
 
-export const prefsData = (s: PrefsState): PrefsData => ({ name: s.name, favoriteModules: s.favoriteModules, reader: s.reader });
+export const prefsData = (s: PrefsState): PrefsData => ({ name: s.name, favoriteModules: s.favoriteModules, reader: s.reader, libraryView: s.libraryView });
 
 export const usePrefs = create<PrefsState>()(
   persist(
     (set) => ({
       ...EMPTY_PREFS,
 
-      setReader: (patch) => set((s) => ({ reader: toPrefsData({ reader: { ...s.reader, ...patch } }).reader })),
+      setReader: ({ theme, ...patch }) =>
+        set((s) => ({ reader: toPrefsData({ reader: { ...s.reader, ...patch, ...(theme && { palette: PALETTE_OF_THEME[theme] }) } }).reader })),
+
+      setLibraryView: (libraryView) => set({ libraryView }),
 
       toggleFavorite: (moduleId) =>
         set((s) => ({

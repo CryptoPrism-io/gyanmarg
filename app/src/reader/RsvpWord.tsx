@@ -7,7 +7,7 @@ export function RsvpWord({ word, idle }: { word: string; idle?: string }) {
     <div className="flex flex-col items-center justify-center">
       <div aria-hidden className="h-3 w-px bg-accent/50" />
       <div
-        className="grid w-full grid-cols-[1fr_auto_1fr] py-3 text-[calc(2.25rem*var(--reader-scale))] leading-none text-ink md:text-[calc(3rem*var(--reader-scale))]"
+        className="r-font grid w-full grid-cols-[1fr_auto_1fr] py-3 text-[calc(2.25rem*var(--reader-scale))] leading-none text-ink md:text-[calc(3rem*var(--reader-scale))]"
         aria-live="off"
         data-testid="rsvp-word"
       >
