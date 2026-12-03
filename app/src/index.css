@@ -270,3 +270,90 @@ button, input, select, textarea {
 .reader-prose > * + * { margin-top: 1em; }
 .reader-prose strong { color: var(--pm-text); font-weight: 500; }
 .reader-prose a { color: var(--pm-accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+/* Navigation: the desktop links, the phone tabs and the reader's progress line. */
+.nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 8px;
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-size: 15px;
+  color: var(--pm-text-2);
+  white-space: nowrap;
+  transition: color var(--pm-dur-1), background-color var(--pm-dur-1);
+}
+.nav-link:hover { color: var(--pm-text); background-color: var(--pm-surface-2); }
+.nav-link[aria-current='page'] { color: var(--pm-text); }
+.nav-link[aria-current='page']::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: -6px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--pm-accent);
+}
+
+.tab {
+  position: relative;
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 58px;
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-size: 12px;
+  color: var(--pm-text-2);
+}
+.tab:hover { color: var(--pm-text); }
+.tab[aria-current='page'],
+.tab[aria-expanded='true'] { color: var(--pm-accent); }
+.tab[aria-current='page']::before,
+.tab[aria-expanded='true']::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 30%;
+  right: 30%;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--pm-accent);
+}
+.tab-continue svg { color: var(--pm-accent); }
+.tab[aria-disabled='true'] > * { opacity: 0.5; }
+.tab-hint {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  padding: 8px 12px;
+  border: 1px solid var(--pm-rule);
+  border-radius: 6px;
+  background: var(--pm-surface);
+  color: var(--pm-text);
+  font-size: 13px;
+}
+
+/* Room under every screen for the phone tab bar, so nothing hides behind it. */
+.under-tabs { padding-bottom: calc(58px + env(safe-area-inset-bottom)); }
+@media (min-width: 768px) { .under-tabs { padding-bottom: 0; } }
+
+.reader-progress {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  height: 2px;
+  width: 100%;
+  background: var(--pm-accent);
+  transform-origin: left;
+  transition: transform var(--pm-dur-2) var(--pm-ease);
+}
+@media (prefers-reduced-motion: reduce) { .reader-progress { transition: none; } }
