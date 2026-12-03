@@ -12,7 +12,7 @@ export const READER_LAYOUTS: Record<ReaderMode, ReaderLayout> = {
   stories: lazy(() => import('./Stories')),
   focus: lazy(() => import('./Focus')),
   listen: lazy(() => import('./Listen')),
-  speed: ReelStack,
+  speed: lazy(() => import('./SpeedRead')),
 };
 
 export const READER_MODE_LABELS: Record<ReaderMode, { name: string; hint: string }> = {
