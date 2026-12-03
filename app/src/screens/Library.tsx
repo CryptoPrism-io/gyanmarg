@@ -5,6 +5,7 @@ import { completedIn, isReadable, lessonIdsOf, lessonPath, levelsOf, locate, mod
 import { coverPlate } from '@/lib/plates';
 import { useProgress } from '@/state/progress';
 import type { ModuleMeta } from '@/data/modules-meta';
+import loaderFacts from '@/data/loader-facts.generated.json';
 
 function ContinueRow({ completed }: { completed: ReadonlySet<string> }) {
   const theme = useTheme();
@@ -61,6 +62,37 @@ function Spine({ module, cloth, completed, onShow }: { module: ModuleMeta; cloth
   );
 }
 
+type Quote = { text: string; by: string; moduleId: string };
+const quotes = (loaderFacts as { kind: string; text: string; by?: string; moduleId: string }[]).filter(
+  (f): f is Quote & { kind: string } => f.kind === 'quote' && !!f.by,
+);
+
+/** One quote per calendar day, the same for every reader, from the lessons' own quotes. */
+function QuoteOfTheDay() {
+  // Local calendar day number, read once when the Library opens.
+  const [day] = useState(() => Math.floor((Date.now() - new Date().getTimezoneOffset() * 60_000) / 86_400_000));
+  const quote = quotes[day % quotes.length];
+  if (!quote) return null;
+  const from = moduleById.get(quote.moduleId);
+  return (
+    <figure data-testid="quote-of-the-day" className="mt-6 max-w-md md:mt-1 md:text-right">
+      <figcaption className="font-sans text-[12.5px] text-ink-2">Quote of the day</figcaption>
+      <blockquote className="mt-1.5 text-[19px] italic leading-snug text-ink md:text-[21px]">“{quote.text}”</blockquote>
+      <p className="mt-2 text-[15px] text-ink-2">
+        {quote.by}
+        {from && isReadable(from.id) && (
+          <>
+            {', from '}
+            <Link to={modulePath(from.id)} className="text-accent underline-offset-4 hover:underline">
+              {from.title}
+            </Link>
+          </>
+        )}
+      </p>
+    </figure>
+  );
+}
+
 type ShelfData = (typeof shelves)[number];
 
 /** One shelf of spines, with the hovered or focused book shown face-out beside it. */
@@ -112,11 +144,14 @@ export function Library() {
 
   return (
     <div className="mx-auto w-full max-w-6xl px-5 pb-24 pt-7 md:px-8 md:pt-12">
-      <header className="border-b border-rule pb-5">
-        <h1 className="text-[2rem] font-normal leading-[1.08] tracking-[-0.01em] text-ink md:text-[2.75rem]">The library</h1>
-        <p className="mt-2 text-[16px] text-ink-2">
-          {moduleIds.length} modules on {readableShelves.length} shelves. {lessonCount.toLocaleString()} lessons, read your way.
-        </p>
+      <header className="border-b border-rule pb-5 md:flex md:items-start md:justify-between md:gap-12">
+        <div>
+          <h1 className="text-[2rem] font-normal leading-[1.08] tracking-[-0.01em] text-ink md:text-[2.75rem]">The library</h1>
+          <p className="mt-2 text-[16px] text-ink-2">
+            {moduleIds.length} modules on {readableShelves.length} shelves. {lessonCount.toLocaleString()} lessons, read your way.
+          </p>
+        </div>
+        <QuoteOfTheDay />
       </header>
 
       <ContinueRow completed={completed} />
