@@ -1,11 +1,8 @@
 import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useState } from 'react';
-import { Link, Outlet, useLocation, useMatch, useOutletContext } from 'react-router-dom';
-import { Flame, Moon, Search, Settings as SettingsIcon, Sun } from 'lucide-react';
-import { useThemeToggle, useThemeChoice } from './theme';
+import { Outlet, useLocation, useMatch, useOutletContext } from 'react-router-dom';
+import { useThemeChoice } from './theme';
+import { TabBar, TopBar } from './nav/Nav';
 import { ErrorBoundary } from '@/components/atoms/ErrorBoundary';
-import { liveStreak } from '@/state/migrate';
-import { usePrefs } from '@/state/prefs';
-import { useProgress } from '@/state/progress';
 
 // Search needs the lesson index, so it downloads the first time it opens rather than with every screen.
 const SearchDialog = lazy(() => import('./SearchDialog').then((m) => ({ default: m.SearchDialog })));
@@ -26,7 +23,7 @@ function ScreenFallback() {
   );
 }
 
-/** The one layout every screen renders in. The reader takes the whole viewport, so it gets no top bar. */
+/** The one layout every screen renders in. The reader takes the whole viewport, so it gets neither the top bar nor the phone tabs. */
 export function Shell() {
   const { pathname } = useLocation();
   const reading = useMatch('/m/:moduleId/:lessonId') !== null;
@@ -37,11 +34,6 @@ export function Shell() {
   const closeSearch = useCallback(() => setSearchingOn(null), []);
 
   useThemeChoice();
-  const xp = useProgress((s) => s.xp);
-  const streak = useProgress((s) => liveStreak(s.streak, new Date()));
-  const showXp = usePrefs((s) => s.reader.showXp);
-  const showStreak = usePrefs((s) => s.reader.showStreak);
-  const stats = [showStreak && streak > 0 && `${streak} ${streak === 1 ? 'day' : 'days'}`, showXp && `${xp.toLocaleString()} XP`].filter(Boolean).join(', ');
 
   // Every screen opens at its top. Without this a module opened from far down the Library starts mid-page.
   useLayoutEffect(() => {
@@ -59,7 +51,6 @@ export function Shell() {
     return () => window.removeEventListener('keydown', onKey);
   }, []);
 
-
   const context: ShellContext = { openSearch };
 
   return (
@@ -67,54 +58,20 @@ export function Shell() {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:bg-surface focus:px-3 focus:py-2 focus:text-sm">
         Skip to content
       </a>
-      {!reading && (
-        <header className="sticky top-0 z-30 border-b border-rule bg-bg">
-          <div className="mx-auto flex h-14 w-full max-w-6xl items-center gap-1 pl-5 pr-2 md:px-8">
-            <Link to="/" className="wordmark mr-auto inline-flex min-h-11 items-center text-[21px] font-medium text-ink">
-              Polymind
-            </Link>
-            <Link
-              to="/you"
-              data-testid="header-stats"
-              aria-label={stats ? `You: ${stats}` : 'You'}
-              className="pill mr-1 inline-flex min-h-11 items-center gap-1.5 rounded-full border border-rule px-3 font-sans text-[13px] tabular-nums text-ink-2"
-            >
-              {showStreak && streak > 0 && <Flame size={15} className="text-accent" aria-hidden />}
-              <span>{stats || 'You'}</span>
-            </Link>
-            <ThemeButton />
-            <button type="button" onClick={openSearch} aria-label="Search" aria-keyshortcuts="Control+K Meta+K" className="icon-btn">
-              <Search size={19} strokeWidth={1.6} aria-hidden />
-            </button>
-            <Link to="/settings" aria-label="Settings" className="icon-btn">
-              <SettingsIcon size={19} strokeWidth={1.6} aria-hidden />
-            </Link>
-          </div>
-        </header>
-      )}
-      <main id="main" className={reading ? 'h-full' : ''}>
+      {!reading && <TopBar onSearch={openSearch} />}
+      <main id="main" className={reading ? 'h-full' : 'under-tabs'}>
         <ErrorBoundary>
           <Suspense fallback={<ScreenFallback />}>
             <Outlet context={context} />
           </Suspense>
         </ErrorBoundary>
       </main>
+      {!reading && <TabBar onSearch={openSearch} searching={searching} />}
       {searching && (
         <Suspense fallback={null}>
           <SearchDialog open onClose={closeSearch} />
         </Suspense>
       )}
     </div>
-  );
-}
-
-/** Light / dark switch in the header; Settings keeps the full Light / Auto / Dark choice. */
-function ThemeButton() {
-  const { theme, toggle } = useThemeToggle();
-  const next = theme === 'dark' ? 'light' : 'dark';
-  return (
-    <button type="button" onClick={toggle} aria-label={`Switch to ${next} theme`} title={`Switch to ${next} theme`} className="icon-btn" data-testid="theme-toggle">
-      {theme === 'dark' ? <Sun size={19} strokeWidth={1.6} aria-hidden /> : <Moon size={19} strokeWidth={1.6} aria-hidden />}
-    </button>
   );
 }
