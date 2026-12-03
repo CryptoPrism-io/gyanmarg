@@ -18,7 +18,9 @@ const ROUTES = ['/', '/explore', '/dashboard', '/pathway', '/pathway/stoicism', 
   for (const route of ROUTES) {
     const runs = [];
     for (let i = 0; i < RUNS; i++) {
-      const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+      // The service worker is blocked: once it claims the page, later requests go through it, are not
+      // throttled, and report 0 bytes here, which hides the lesson chunk and every image.
+      const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, serviceWorkers: 'block' });
       const page = await ctx.newPage();
       const cdp = await ctx.newCDPSession(page);
       await cdp.send('Network.enable');
