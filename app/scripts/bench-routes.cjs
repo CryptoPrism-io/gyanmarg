@@ -21,6 +21,16 @@ const ROUTES = ['/', '/m/stoicism', LESSON_ROUTE, '/settings'];
       // The service worker is blocked: once it claims the page, later requests go through it, are not
       // throttled, and report 0 bytes here, which hides the lesson chunk and every image.
       const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, serviceWorkers: 'block' });
+      // When the loader starts to fade: from then on the page takes taps.
+      await ctx.addInitScript(() => {
+        const poll = setInterval(() => {
+          const loader = document.getElementById('app-loader');
+          if (document.body && (!loader || loader.classList.contains('loader-fade'))) {
+            window.__loaderMs = Math.round(performance.now());
+            clearInterval(poll);
+          }
+        }, 10);
+      });
       const page = await ctx.newPage();
       const cdp = await ctx.newCDPSession(page);
       await cdp.send('Network.enable');
@@ -54,10 +64,11 @@ const ROUTES = ['/', '/m/stoicism', LESSON_ROUTE, '/settings'];
         }).observe({ type: 'largest-contentful-paint', buffered: true });
         setTimeout(() => resolve(-1), 3000);
       }));
+      const loaderMs = await page.waitForFunction(() => window.__loaderMs, null, { timeout: 10000 }).then((h) => h.jsonValue(), () => -1);
       const rootKids = await page.evaluate(() => document.getElementById('root')?.children.length || 0);
       const lessonShown = route === LESSON_ROUTE ? await page.getByText(LESSON_TITLE).first().isVisible() : undefined;
       runs.push({
-        idleMs, lcp, rootKids, errs, big, lessonShown,
+        idleMs, lcp, loaderMs, rootKids, errs, big, lessonShown,
         totalKB: Math.round(total / 1024),
         jsKB: Math.round((byType.Script || 0) / 1024),
         imgKB: Math.round((byType.Image || 0) / 1024),
@@ -66,7 +77,7 @@ const ROUTES = ['/', '/m/stoicism', LESSON_ROUTE, '/settings'];
     }
     const median = (key) => runs.map((r) => r[key]).sort((a, b) => a - b)[Math.floor(runs.length / 2)];
     results[route] = {
-      idleMs: median('idleMs'), lcp: median('lcp'), totalKB: median('totalKB'), jsKB: median('jsKB'), imgKB: median('imgKB'),
+      idleMs: median('idleMs'), lcp: median('lcp'), loaderMs: median('loaderMs'), totalKB: median('totalKB'), jsKB: median('jsKB'), imgKB: median('imgKB'),
       rootKids: median('rootKids'), errs: median('errs'),
       lessonShown: runs.every((r) => r.lessonShown !== false) ? runs[0].lessonShown : false,
       spread: runs.map((r) => r.idleMs), lcpSpread: runs.map((r) => r.lcp), big: runs[0].big,
