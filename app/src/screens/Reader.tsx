@@ -8,6 +8,7 @@ import { getLevelImage } from '@/lib/moduleImages';
 import { loadQuizzes, quizIfLoaded, withQuiz, type Quiz } from '@/lib/quizzes';
 import { READER_LAYOUTS } from '@/reader/layouts';
 import { cardContext } from '@/reader/lessonSource';
+import { QuickSettings } from '@/reader/QuickSettings';
 import { ReelStack } from '@/reader/ReelStack';
 import { ReaderSessionContext } from '@/reader/session';
 import { useCardStack } from '@/reader/useCardStack';
@@ -150,6 +151,7 @@ export function Reader() {
   const module = moduleById.get(moduleId);
   const pathway = usePathway(isReadable(moduleId) ? moduleId : undefined);
   const quizzes = usePrefs((s) => s.reader.quizzes);
+  const [sheetOpen, setSheetOpen] = useState(false);
   useEffect(() => {
     if (quizzes && isReadable(moduleId)) loadQuizzes(moduleId).catch(() => {});
   }, [moduleId, quizzes]);
@@ -163,7 +165,7 @@ export function Reader() {
     const level = pathway.levels.find((l) => l.lessons.some((x) => x.id === lessonId));
     const index = level?.lessons.findIndex((x) => x.id === lessonId) ?? -1;
     if (!level || index === -1) return <Navigate to={modulePath(moduleId)} replace />;
-    body = <Lesson moduleId={moduleId} level={level} lesson={level.lessons[index]} index={index} held={false} />;
+    body = <Lesson moduleId={moduleId} level={level} lesson={level.lessons[index]} index={index} held={sheetOpen} />;
   }
 
   return (
@@ -175,6 +177,7 @@ export function Reader() {
       >
         <X size={20} aria-hidden />
       </Link>
+      <QuickSettings open={sheetOpen} onOpenChange={setSheetOpen} />
       {body}
     </div>
   );
