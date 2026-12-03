@@ -15,7 +15,8 @@ import {
 } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { useProgressStore } from '@/store/progressStore';
-import { useSoundEffects, useReviewGate } from '@/hooks';
+import { useSoundEffects } from '@/hooks';
+import { useReviewGate } from '@/hooks/useReviewGate';
 import { ModuleLayout } from '@/components/templates';
 import { GlassCard } from '@/components/molecules';
 import { Button, Badge, ProgressBar } from '@/components/atoms';

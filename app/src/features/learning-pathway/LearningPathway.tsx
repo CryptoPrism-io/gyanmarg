@@ -34,17 +34,17 @@ import { getModuleImage, getLevelImage, getModuleImageByTheme } from '@/lib/modu
 import { getFlashcardCountForLesson, hasFlashcardsForLessons } from '@/data/lesson-flashcard-map';
 import type { SpacedRepetitionCard } from '@/types';
 
-// Lazy flashcard loader — avoids 4.2 MB eager import
+// Flashcards are a 3.4 MB chunk. They load only once `needed`: a screen is about to show a card count.
 let _flashcardsCache: SpacedRepetitionCard[] | null = null;
-function useFlashcards(): SpacedRepetitionCard[] {
+function useFlashcards(needed: boolean): SpacedRepetitionCard[] {
   const [cards, setCards] = useState<SpacedRepetitionCard[]>(_flashcardsCache || []);
   useEffect(() => {
-    if (_flashcardsCache) return;
+    if (!needed || _flashcardsCache) return;
     import('@/data/flashcards-index').then(m => {
       _flashcardsCache = m.allFlashcards;
       setCards(m.allFlashcards);
     });
-  }, []);
+  }, [needed]);
   return cards;
 }
 
@@ -93,7 +93,6 @@ function LessonLoadState({ onRetry, onBack }: { onRetry?: () => void; onBack: ()
 }
 
 export function LearningPathway() {
-  const allFlashcards = useFlashcards();
   const { completeLesson, isLessonCompleted, pathwayProgress } = useProgressStore();
   const { requireAuth, AuthGateModal } = useAuthGate();
   const favoriteModules = useUserStore((s) => s.favoriteModules);
@@ -314,6 +313,12 @@ export function LearningPathway() {
     [selectedLevelId, pathwayLevels]
   );
 
+  // Card counts show on completed lesson rows and on a lesson's last card. An open lesson is
+  // non-null only after its text has loaded, so the flashcards download behind it, not beside it.
+  const allFlashcards = useFlashcards(
+    activeLesson !== null || !!selectedLevel?.lessons.some((l) => isLessonCompleted(l.id))
+  );
+
   // Scroll to level detail when returning from lesson viewer
   useEffect(() => {
     if (pendingScrollToLevel.current && !activeLessonPosition && selectedLevel) {
@@ -335,7 +340,7 @@ export function LearningPathway() {
       }
     }
     return counts;
-  }, [selectedLevel, isLessonCompleted]);
+  }, [selectedLevel, isLessonCompleted, allFlashcards]);
 
   // Total flashcard count for the selected level
   const levelFlashcardCount = useMemo(() => {
@@ -350,7 +355,7 @@ export function LearningPathway() {
   const activeLessonFlashcardCount = useMemo(() => {
     if (!activeLesson) return 0;
     return getFlashcardCountForLesson(allFlashcards, activeLesson.id);
-  }, [activeLesson]);
+  }, [activeLesson, allFlashcards]);
 
   // Check if module has any completed lessons with flashcards (for module-level revise)
   const moduleHasFlashcards = useMemo(() => {
@@ -359,7 +364,7 @@ export function LearningPathway() {
       .filter((l) => isLessonCompleted(l.id))
       .map((l) => l.id);
     return hasFlashcardsForLessons(allFlashcards, completedLessonIds);
-  }, [pathwayLevels, isLessonCompleted]);
+  }, [pathwayLevels, isLessonCompleted, allFlashcards]);
 
   // All levels are visible so users can browse before committing
   const isLevelUnlocked = (_level: PathwayLevelSummary, _levelIndex: number): boolean => {
