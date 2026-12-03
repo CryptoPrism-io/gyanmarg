@@ -1,7 +1,8 @@
 // Walks every screen, every redirect, and a full lesson read into the next one, at desktop and phone width.
 // Then reads a lesson into the next one in every reading mode, with quiz checks off and on, and works the
 // quick settings sheet: mode switch at the same card, text size, holding timed modes, Read twice into the next lesson.
-// First it runs a theme pass: both device schemes on Auto, then a choice from Settings, which must paint before the app script runs.
+// First it runs a palette pass: Sepia (light) on either device, then Night from Settings, which must paint before the app script runs.
+// Settings: each preset applied reads back as itself, search filters the index, and the danger-zone reset asks before erasing.
 // Then the You screen in both themes: a seeded month of reading (opened from the header pill, Review 5, a path pick) and a new reader.
 // Fails on any page error. Optional third argument: a directory for screenshots. --modes runs only the reading modes, --you only the You screen.
 //   npm run build && npx vite preview --port 4173
@@ -70,6 +71,9 @@ async function shot(page, width, name) {
   await page.waitForTimeout(250);
   await page.screenshot({ path: path.join(SHOTS, `${width}-${name}.png`) });
 }
+
+/** Clicks the label of a visually hidden radio, as a reader would. */
+const pick = (scope, name) => scope.locator('label', { has: (scope.page ? scope.page() : scope).getByRole('radio', { name, exact: true }) }).click();
 
 const h1 = (page) => page.locator('h1').first().textContent({ timeout: 10000 }).catch(() => '');
 
@@ -166,11 +170,11 @@ async function checkQuickSheet(page, w, check, tag) {
   const small = await sheet.evaluate((el) => [...el.querySelectorAll('button, label')].filter((e) => { const r = e.getBoundingClientRect(); return r.width > 1 && (r.width < 44 || r.height < 44); }).map((e) => e.getAttribute('aria-label') || e.textContent.trim().slice(0, 20)));
   check(small.length === 0, tag(`every sheet control is at least 44px (${small.join(', ') || 'none smaller'})`));
 
-  await sheet.getByText('Stories', { exact: true }).click();
+  await pick(sheet, 'Stories');
   await page.getByTestId('stories').waitFor();
   const slide = await page.locator('[data-testid="stories"]').locator('xpath=..').locator('p.sr-only').textContent();
   check(/^Slide 4 of/.test(slide) && (await sheet.isVisible()), tag(`switching reels to stories mid-lesson keeps card 4 and the sheet (${slide})`));
-  await sheet.getByText('Read twice', { exact: true }).click();
+  await pick(sheet, 'Read twice');
   await page.getByTestId('twice').waitFor();
   check((await twiceAt(page)).card === 3, tag(`switching on to Read twice keeps card 4 (card ${(await twiceAt(page)).card + 1})`));
   check((await sheet.getByRole('group', { name: 'Speed' }).count()) === 1 && (await sheet.getByRole('group', { name: 'Review time' }).count()) === 1, tag('Read twice shows its speed and review time in the sheet'));
@@ -337,12 +341,67 @@ async function checkModes(page, w, check, tag) {
   }
 }
 
+/** Presets read back as themselves, search filters the index, the danger zone asks before it erases. */
+async function checkSettings(page, w, tag) {
+  const current = () => page.getByTestId('preset-current').textContent();
+  const names = await page.locator('[data-preset]').evaluateAll((els) => els.map((e) => [e.dataset.preset, e.querySelector('span').textContent]));
+  check(names.length === 6, tag(`six presets lead the page (${names.map((n) => n[1]).join(', ')})`));
+  for (const [id, name] of names) {
+    await page.locator(`[data-preset="${id}"]`).click();
+    const now = await current();
+    const pressed = await page.locator('[data-preset][aria-pressed="true"]').evaluateAll((els) => els.map((e) => e.dataset.preset));
+    check(now.includes(name) && pressed.length === 1 && pressed[0] === id, tag(`${name} applied shows as the current preset (${now.trim()})`));
+  }
+  const speed = names.find(([id]) => id === 'speed');
+  await page.locator('[data-preset="speed"]').click();
+  const r = await stored(page);
+  check(r.mode === 'twice' && r.wpm === 400 && r.font === 'lexend' && r.fontScale === 1.15 && r.measure === 'narrow' && r.letterSpacing === 0.04, tag(`${speed[1]} stores its fields (${r.mode}, ${r.wpm} wpm, ${r.fontScale})`));
+  await page.goto(BASE + '/settings?g=look');
+  await page.locator('#s-size').waitFor();
+  await page.locator('#s-size').evaluate((el) => {
+    Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(el, '1.3');
+    el.dispatchEvent(new Event('input', { bubbles: true }));
+  });
+  check((await current()).includes('Custom') && (await page.locator('[data-preset][aria-pressed="true"]').count()) === 0, tag('changing the text size after a preset reads as Custom'));
+  const previewSize = await page.getByTestId('settings-preview').evaluate((el) => getComputedStyle(el.querySelector('h2').parentElement).fontSize);
+  check(previewSize === `${(19 * 1.3).toFixed(1)}px`, tag(`the preview follows the text size (${previewSize})`));
+
+  await page.goto(BASE + '/settings?g=read');
+  await page.locator('[data-setting="mode"]').waitFor();
+  check((await page.locator('[data-setting="wpm"]').count()) === 1 && (await page.locator('[data-setting="review"]').count()) === 1, tag('Read twice shows speed and review time'));
+  await pick(page, 'Reels');
+  check((await page.locator('[data-setting="wpm"]').count()) === 0 && (await page.locator('[data-setting="review"]').count()) === 0, tag('Reels hides speed and review time'));
+
+  const search = page.getByTestId('settings-search');
+  await search.fill('dyslexia');
+  const hits = await page.locator('[data-setting]').evaluateAll((els) => els.map((e) => e.dataset.setting));
+  check(hits.includes('font') && hits.includes('letters') && hits.includes('ruler') && !hits.includes('palette') && !hits.includes('xp'), tag(`search "dyslexia" finds font, spacing and ruler across groups (${hits.join(', ')})`));
+  await search.fill('zzzz');
+  check((await page.locator('[data-setting]').count()) === 0 && /No setting matches/.test(await page.getByTestId('settings-rows').textContent()), tag('a search with no match says so'));
+  await search.fill('');
+  check((await page.locator('[data-setting]').count()) > 0, tag('clearing the search brings the group back'));
+  await page.goto(BASE + '/settings?g=data');
+  await page.getByTestId('reset').waitFor();
+  check((await page.locator('[data-setting="sync"]').count()) === 0, tag('the sync row is hidden when sign-in is not set up'));
+  const before = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state.completed.length);
+  await page.getByTestId('reset').click();
+  const asked = await page.getByRole('alertdialog').isVisible();
+  await page.getByRole('button', { name: 'Cancel' }).click();
+  const kept = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state.completed.length);
+  check(asked && kept === before && before > 0, tag(`Reset asks first, and Cancel keeps all ${kept} lessons`));
+  await page.getByTestId('reset').click();
+  await shot(page, w.name, 'settings-danger');
+  await page.getByTestId('reset-confirm').click();
+  const after = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state.completed.length);
+  check(after === 0, tag(`confirming erases progress (${before} to ${after})`));
+}
+
 const THEME_COLOR = { dark: '#17140F', light: '#E8EBF0' };
 const BG = { dark: 'rgb(23, 20, 15)', light: 'rgb(232, 235, 240)' };
 const painted = (page) =>
   page.evaluate(() => ({ theme: document.documentElement.dataset.theme, meta: document.querySelector('meta[name="theme-color"]').content, bg: getComputedStyle(document.body).backgroundColor }));
 
-/** Both themes: Auto follows the device, the choice in Settings wins and is applied before the app's script runs. */
+/** Palettes: Sepia paints light on a dark or light device, Night from Settings repaints at once and before the app script on reload. */
 async function checkThemes(browser, w) {
   const tag = (msg) => `[${w.name} themes] ${msg}`;
   for (const scheme of ['dark', 'light']) {
@@ -352,32 +411,33 @@ async function checkThemes(browser, w) {
     page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
     await page.goto(BASE + '/');
     await page.evaluate(() => localStorage.clear());
+    await page.goto(BASE + '/settings');
+    await page.locator('h1').waitFor();
     for (const s of SCREENS) {
       await page.goto(BASE + s.path);
       const text = await h1(page);
       const p = await painted(page);
-      check(text.includes(s.heading) && p.theme === scheme && p.meta === THEME_COLOR[scheme] && p.bg === BG[scheme], tag(`${scheme} device, Auto: ${s.path} is ${p.theme} (${p.bg}, theme-color ${p.meta})`));
+      check(text.includes(s.heading) && p.theme === 'light' && p.bg === BG.light, tag(`${scheme} device, Sepia default: ${s.path} is light (${p.bg})`));
     }
     await setPrefs(page, { mode: 'pages' });
     await page.goto(BASE + '/m/stoicism/stoic-001');
     check(await readInMode(page, 'pages'), tag(`${scheme} device: a lesson in book pages reads to its Next button`));
 
-    const other = scheme === 'dark' ? 'light' : 'dark';
     await page.goto(BASE + '/settings');
-    await page.getByRole('radiogroup', { name: 'Theme' }).getByRole('radio', { name: other === 'dark' ? 'Dark' : 'Light', exact: true }).click();
+    await pick(page, 'Night');
     const switched = await painted(page);
-    check(switched.theme === other && switched.meta === THEME_COLOR[other] && switched.bg === BG[other], tag(`choosing ${other} in Settings repaints at once (${switched.bg})`));
+    check(switched.theme === 'dark' && switched.meta === THEME_COLOR.dark && switched.bg === BG.dark && (await stored(page)).palette === 'night', tag(`choosing Night in Settings repaints at once (${switched.bg})`));
     await page.route('**/assets/index-*.js', async (route) => { await new Promise((r) => setTimeout(r, 1500)); await route.continue(); });
     const reload = page.reload();
     await page.waitForTimeout(600);
     const early = await painted(page);
-    check(early.theme === other && early.meta === THEME_COLOR[other], tag(`a reload paints ${other} before the app script runs (${early.theme})`));
+    check(early.theme === 'dark' && early.meta === THEME_COLOR.dark, tag(`a reload paints Night before the app script runs (${early.theme})`));
     await reload;
     await page.unroute('**/assets/index-*.js');
     await page.goto(BASE + '/m/stoicism/stoic-001');
     await page.getByTestId('quick-settings').click();
-    await page.getByRole('dialog', { name: 'Reading' }).getByText('Auto', { exact: true }).first().click();
-    check((await painted(page)).theme === scheme, tag(`Auto in the reading sheet follows the ${scheme} device again`));
+    await pick(page.getByRole('dialog', { name: 'Reading' }), 'Sepia');
+    check((await painted(page)).theme === 'light' && (await stored(page)).palette === 'sepia' && (await stored(page)).lightPalette === 'sepia', tag('Sepia in the reading sheet paints light again'));
     check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
     await ctx.close();
   }
@@ -615,15 +675,16 @@ async function checkYou(browser, w) {
     await page.locator('h1').waitFor();
     await shot(page, w.name, 'module');
 
-    await page.goto(BASE + '/settings');
+    await page.goto(BASE + '/settings?g=focus');
     await page.getByRole('switch', { name: 'Show XP' }).click();
     await page.goto(BASE + '/');
     await page.locator('h1').waitFor();
     check(!/XP/.test((await page.getByTestId('header-stats').textContent().catch(() => '')) || ''), tag('turning XP off in Settings hides it in the header'));
-    await page.goto(BASE + '/settings');
+    await page.goto(BASE + '/settings?g=focus');
     await page.getByRole('switch', { name: 'Show XP' }).click();
     await page.locator('h1').waitFor();
     await shot(page, w.name, 'settings');
+    await checkSettings(page, w, tag);
 
     await page.evaluate((legacy) => { localStorage.clear(); localStorage.setItem('gyanmarg-progress', legacy); }, LEGACY_PROGRESS);
     await page.goto(BASE + '/');
