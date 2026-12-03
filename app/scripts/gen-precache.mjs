@@ -25,9 +25,17 @@ const manifest = JSON.parse(readFileSync(path.join(dist, '.vite/manifest.json'),
 const files = new Set(readdirSync(path.join(dist, 'assets')).map((f) => `assets/${f}`));
 
 const core = new Set();
+// A screen that another chunk also imports is emitted as a shared chunk keyed `_<Name>-<hash>.js`
+// instead of by its source path, so fall back to the one chunk carrying that screen's name.
+const resolve = (key) => {
+  if (manifest[key]) return manifest[key];
+  const name = path.basename(key).replace(/\.[^.]+$/, '');
+  const shared = Object.entries(manifest).filter(([k, c]) => k.startsWith('_') && c.name === name);
+  if (shared.length !== 1) throw new Error(`gen-precache: ${key} is not in the build manifest (${shared.length} chunks named ${name})`);
+  return shared[0][1];
+};
 const visit = (key) => {
-  const chunk = manifest[key];
-  if (!chunk) throw new Error(`gen-precache: ${key} is not in the build manifest`);
+  const chunk = resolve(key);
   if (core.has(chunk.file)) return;
   core.add(chunk.file);
   for (const css of chunk.css ?? []) core.add(css);
