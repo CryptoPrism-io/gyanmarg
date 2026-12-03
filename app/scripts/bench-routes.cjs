@@ -8,9 +8,9 @@ const fs = require('fs');
 const BASE = process.argv[2] || 'http://localhost:4173';
 const OUT = process.argv[3] || 'bench.json';
 const RUNS = 3;
-const LESSON_ROUTE = '/pathway/stoicism/stoic-level1/stoic-001';
+const LESSON_ROUTE = '/m/stoicism/stoic-001';
 const LESSON_TITLE = 'What is Stoicism? Philosophy for Modern Life';
-const ROUTES = ['/', '/explore', '/dashboard', '/pathway', '/pathway/stoicism', LESSON_ROUTE, '/profile'];
+const ROUTES = ['/', '/m/stoicism', LESSON_ROUTE, '/settings'];
 
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome' });
