@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
+import { DrawsOn } from '@/components/BookTitles';
 import { feedQueue, lessonPath, moduleById, type FeedStop } from '@/lib/catalog';
 import { usePrefs } from '@/state/prefs';
 import { useProgress } from '@/state/progress';
@@ -60,6 +61,7 @@ function Post({ entry, card, index }: { entry: LoadedLesson; card: Card; index: 
       {heading && !interactive && (
         <h3 className={`mb-2 font-medium leading-snug text-ink ${card.type === 'overview' ? 'text-[1.625rem]' : 'text-[1.25rem]'}`}>{parseInline(heading)}</h3>
       )}
+      {card.type === 'overview' && <DrawsOn moduleId={entry.moduleId} lessonId={entry.lesson.id} className="mb-3 text-[15px]" />}
       <PostBody card={card} />
     </article>
   );

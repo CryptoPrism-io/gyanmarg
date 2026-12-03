@@ -2,6 +2,7 @@ import { useEffect, useMemo } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ChevronLeft } from 'lucide-react';
 import { useTheme } from '@/app/theme';
+import { DrawnFrom } from '@/components/BookTitles';
 import { loadPathway } from '@/data/pathway-loader';
 import { modulesMeta } from '@/data/modules-meta';
 import { completedIn, isReadable, lessonIdsOf, lessonPath, levelName, levelsOf, moduleById, resumePlace } from '@/lib/catalog';
@@ -49,7 +50,7 @@ export function Module() {
 
       <header className="border-b border-rule pb-8 pt-2 text-center">
         <figure className="mx-auto w-[150px] md:w-[190px]">
-          <span className="plate">
+          <span className="plate plate-hero">
             <img src={coverPlate(moduleId, theme)} alt="" width={190} height={238} decoding="async" />
           </span>
           <figcaption className="mt-3 text-[13px] italic text-ink-2">Plate {plateNumber}</figcaption>
@@ -66,6 +67,8 @@ export function Module() {
         )}
       </header>
 
+      <DrawnFrom moduleId={moduleId} />
+
       <section aria-labelledby="contents" className="pt-7">
         <h2 id="contents" className="text-[15px] font-medium italic text-ink-2">Contents</h2>
         <ol>
@@ -73,7 +76,7 @@ export function Module() {
             const levelDone = level.lessons.filter((l) => completed.has(l.id)).length;
             return (
               <li key={level.id} aria-labelledby={`level-${level.id}`} className="grid gap-x-10 gap-y-4 border-b border-rule py-8 md:grid-cols-[minmax(0,1fr)_minmax(0,0.8fr)] md:items-start">
-                <figure className={`plate w-full md:mt-1 ${n % 2 === 0 ? 'md:order-2' : 'md:order-1'}`} style={{ aspectRatio: '3 / 2' }}>
+                <figure className={`plate plate-hero w-full md:mt-1 ${n % 2 === 0 ? 'md:order-2' : 'md:order-1'}`} style={{ aspectRatio: '3 / 2' }}>
                   <img src={levelPlate(level.id, moduleId, theme)} alt="" width={480} height={320} loading={n === 0 ? 'eager' : 'lazy'} decoding="async" />
                 </figure>
                 <div className={n % 2 === 0 ? 'md:order-1' : 'md:order-2'}>

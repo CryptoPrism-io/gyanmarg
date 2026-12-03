@@ -167,6 +167,9 @@ button, input, select, textarea {
     outline: 1px solid var(--pm-rule);
     outline-offset: 3px;
   }
+  /* A hero plate (title page, level plates, the reader's opening plate, the Library face-out) is printed
+     straight onto the page: no keyline. Small thumbnails keep theirs. */
+  .plate.plate-hero { outline: none; }
   .plate > img {
     display: block;
     width: 100%;

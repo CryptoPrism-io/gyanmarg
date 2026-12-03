@@ -594,6 +594,13 @@ async function checkYou(browser, w) {
       check(new URL(page.url()).pathname === to, tag(`${from} redirects to ${to} (at ${new URL(page.url()).pathname})`));
     }
 
+    await page.goto(BASE + '/m/stoicism');
+    const drawn = (await page.getByTestId('drawn-from').textContent()).replace(/\s+/g, ' ');
+    check((await page.getByTestId('drawn-from').locator('li').count()) === 4 && /Drawn from 4 books/.test(drawn) && /Meditations\d+ lessons/.test(drawn), tag(`the module page lists its books with lesson counts (${drawn.slice(0, 80)})`));
+    await page.goto(BASE + '/m/stoicism/stoic-010');
+    const fallback = await page.getByTestId('draws-on').first().textContent();
+    check(fallback === 'This module draws on 4 books', tag(`a lesson that names no book shows the module's count (${fallback})`));
+
     await page.evaluate(() => localStorage.clear());
     await page.goto(BASE + '/');
     await page.locator('h1').waitFor();
@@ -614,6 +621,8 @@ async function checkYou(browser, w) {
     const small = await page.$$eval('button:visible, a:visible', (els) =>
       els.filter((e) => { const r = e.getBoundingClientRect(); return r.width > 1 && (r.width < 44 || r.height < 44); }).map((e) => e.getAttribute('aria-label') || e.textContent.trim().slice(0, 30)));
     check(small.length === 0, tag(`every reader control is at least 44px (${small.join(', ') || 'none smaller'})`));
+    const drawsOn = await page.getByTestId('draws-on').first().textContent();
+    check(drawsOn === 'Draws on Meditations, Letters from a Stoic and The Daily Stoic', tag(`the opening card names the books the lesson draws on (${drawsOn})`));
     const progressOf = () => page.getByTestId('reader-progress').evaluate((e) => new DOMMatrix(getComputedStyle(e).transform).a);
     await page.waitForTimeout(400);
     const before = await progressOf();
@@ -624,6 +633,8 @@ async function checkYou(browser, w) {
     check(before > 0 && before < middle && middle < after && after === 1, tag(`the progress line advances with the cards (${before.toFixed(2)} → ${middle.toFixed(2)} → ${after.toFixed(2)})`));
     check(fitted, tag('the end card shows "Next lesson" on screen'));
     await shot(page, w.name, 'reader-end');
+    const endBooks = (await page.getByTestId('end-books').textContent()).replace(/\s+/g, ' ');
+    check(endBooks.startsWith('You just read ideas from 3 books: Meditations'), tag(`the end card counts the books (${endBooks})`));
     const stats = await page.getByTestId('end-stats').textContent();
     check(/\+\d+ XP/.test(stats), tag(`the end card shows the XP earned (${stats.trim()})`));
     const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state);
@@ -670,6 +681,8 @@ async function checkYou(browser, w) {
     await page.getByTestId('you-tab-reading').click();
     const totalsText = await page.getByTestId('you-totals').textContent();
     check(/Lessons read[^0-9]*[1-9]/.test(totalsText) && !/Minutes read0/.test(totalsText.replace(/\s/g, '')), tag(`You counts lessons and minutes from the log (${totalsText.replace(/\s+/g, ' ').slice(0, 80)})`));
+    const booksRead = (await page.getByTestId('you-books').textContent()).replace(/\s+/g, ' ');
+    check(/Meditations/.test(booksRead) && (await page.getByTestId('you-books').locator('li').count()) >= 3, tag(`You lists the books read from (${booksRead.slice(0, 80)})`));
     await page.getByTestId('you-tab-path').click();
     await page.getByTestId('you-balance').waitFor();
     check((await page.getByTestId('you-pick').count()) === 3, tag('You offers a comfort, a just-right and a stretch pick'));

@@ -122,7 +122,7 @@ function Shelf({ shelf, cloth, completed }: { shelf: ShelfData; cloth: number; c
           data-testid="face-out"
           className="face-out hidden w-[150px] shrink-0 pb-1 md:block"
         >
-          <span className="plate block">
+          <span className="plate plate-hero block">
             <img key={shown.id} src={coverPlate(shown.id, theme)} alt="" width={150} height={188} decoding="async" className="face-out-img block h-auto w-full" />
           </span>
           <span className="mt-1.5 block truncate text-[13px] italic text-ink-2">{shown.title}</span>
