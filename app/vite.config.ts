@@ -39,6 +39,9 @@ export default defineConfig({
     },
   },
   build: {
+    // Plates are listed by URL in lib/plates.ts and lib/levelPlates.ts; inlining the small ones as data URLs
+    // would put them all in the chunk.
+    assetsInlineLimit: (file) => (file.includes('/assets/plates/') ? false : undefined),
     // scripts/gen-precache.mjs reads dist/.vite/manifest.json to list the boot set and the quiz chunks.
     manifest: true,
     rollupOptions: {
