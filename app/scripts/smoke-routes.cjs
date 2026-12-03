@@ -367,12 +367,11 @@ async function checkThemes(browser, w) {
       await page.evaluate((t) => localStorage.setItem('gyanmarg-user', JSON.stringify({ state: { name: null, favoriteModules: [], reader: { mode: 'reels', theme: t } }, version: 1 })), theme);
       await page.goto(BASE + '/');
       const p = await painted(page);
-      const kept = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-user')).state.reader);
-      check(isPainted(p, palette) && kept.palette === palette && !('theme' in kept), tag(`a stored ${theme} theme opens as ${palette} and is rewritten as a palette (${p.palette}, ${kept.palette})`));
+      check(isPainted(p, palette), tag(`a stored ${theme} theme opens as ${palette} (${p.palette})`));
     }
 
     await page.goto(BASE + '/settings');
-    await page.getByRole('radiogroup').first().getByRole('radio', { name: 'Dark', exact: true }).click();
+    await page.getByRole('radiogroup', { name: 'Theme' }).getByRole('radio', { name: 'Dark', exact: true }).click();
     check(isPainted(await painted(page), 'night'), tag('choosing Dark in Settings repaints as Night at once'));
     await page.route('**/assets/index-*.js', async (route) => { await new Promise((r) => setTimeout(r, 1500)); await route.continue(); });
     const reload = page.reload();

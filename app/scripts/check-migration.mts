@@ -168,6 +168,8 @@ try {
   assert(usePrefs.getState().reader.lightPalette === 'hc-light', 'choosing a light palette remembers it for the header switch');
   const written = JSON.parse(disk.get(KEYS.prefs)!).state.reader;
   assert(written.palette === 'night' && !('theme' in written), 'the rewritten prefs key holds the palette and no theme');
+  usePrefs.getState().setReader({ ...usePrefs.getState().reader, theme: 'auto' });
+  assert(usePrefs.getState().reader.palette === 'sepia' && !('theme' in usePrefs.getState().reader), 'the compat theme setter, given the whole reader, still sets the palette');
 
   const presets = await server.ssrLoadModule('/src/state/presets.ts');
   assert(presets.matchPreset(m.DEFAULT_READER)?.id === 'default', 'the defaults match the Polymind default preset');

@@ -20,7 +20,7 @@ export const usePrefs = create<PrefsState>()(
       ...EMPTY_PREFS,
 
       setReader: ({ theme, ...patch }) =>
-        set((s) => ({ reader: toPrefsData({ reader: { ...s.reader, ...(theme && { palette: PALETTE_OF_THEME[theme] }), ...patch } }).reader })),
+        set((s) => ({ reader: toPrefsData({ reader: { ...s.reader, ...patch, ...(theme && { palette: PALETTE_OF_THEME[theme] }) } }).reader })),
 
       toggleFavorite: (moduleId) =>
         set((s) => ({
