@@ -144,7 +144,7 @@ try {
     if (!same(out, m.EMPTY_PROGRESS)) assert(false, `junk input ${JSON.stringify(junk)} yields empty progress`);
   }
   assert(same(m.toPrefsData(undefined), m.EMPTY_PREFS), 'missing or junk storage yields empty state, not a crash');
-  assert(m.DEFAULT_READER.fontScale === 1.05 && m.DEFAULT_READER.endless === true && m.DEFAULT_READER.showXp && m.DEFAULT_READER.showStreak && !m.DEFAULT_READER.celebrations, 'reader defaults are the owner\'s picks');
+  assert(m.DEFAULT_READER.fontScale === 1 && m.DEFAULT_READER.endless === true && m.DEFAULT_READER.showXp && m.DEFAULT_READER.showStreak && !m.DEFAULT_READER.celebrations, 'reader defaults are the owner\'s picks');
   const chosen = m.toPrefsData({ reader: { mode: 'pages', endless: false, fontScale: 1.2 } }).reader;
   assert(chosen.mode === 'pages' && chosen.endless === false && chosen.fontScale === 1.2 && chosen.autoNext === true, 'a stored reading mode not built yet is kept, and missing fields take defaults');
   assert(m.toPrefsData({ reader: { mode: 'chat', fontScale: 9 } }).reader.mode === 'reels' && m.toPrefsData({ reader: { fontScale: 9 } }).reader.fontScale === 1.4, 'an unknown mode reads as reels and text size is clamped');
@@ -154,6 +154,35 @@ try {
   const wild = m.toPrefsData({ reader: { wpm: 5000, reviewSeconds: 0.5 } }).reader;
   const junk = m.toPrefsData({ reader: { wpm: 'fast', reviewSeconds: 'later' } }).reader;
   assert(wild.wpm === 600 && wild.reviewSeconds === 2 && junk.wpm === 350 && junk.reviewSeconds === 'auto', `speed and review time are clamped, junk falls back (${wild.wpm}, ${wild.reviewSeconds}, ${junk.wpm}, ${junk.reviewSeconds})`);
+
+  const d = m.DEFAULT_READER;
+  assert(d.palette === 'sepia' && d.lightPalette === 'sepia' && !d.nightAfterSunset && d.font === 'lexend' && d.lineHeight === 1.75 && d.letterSpacing === 0.01
+    && d.measure === 'medium' && d.ruler === 'line' && d.underlineKeyTerms && d.reduceMotion === 'system', 'reading-system defaults are the contract\'s: Sepia, Lexend at 19px, 1.75 lines, 0.01em, medium width, line ruler');
+  const fromTheme = (theme: string) => m.toPrefsData({ reader: { theme } }).reader;
+  assert(fromTheme('dark').palette === 'night' && fromTheme('dark').lightPalette === 'sepia', 'an old Dark theme becomes the Night palette');
+  assert(fromTheme('light').palette === 'cyanotype' && fromTheme('light').lightPalette === 'cyanotype', 'an old Light theme becomes Folio Light, also remembered as the light palette');
+  assert(fromTheme('auto').palette === 'sepia' && fromTheme('nonsense').palette === 'sepia', 'an old Auto theme, or junk, becomes Sepia');
+  assert(m.toPrefsData({ reader: { theme: 'dark', palette: 'hc-light' } }).reader.palette === 'hc-light', 'a stored palette wins over the old theme');
+  const aids = m.toPrefsData({ reader: { palette: 'hc-dark', lightPalette: 'hc-light', nightAfterSunset: true, font: 'atkinson', lineHeight: 1.9, letterSpacing: 0, measure: 'narrow', ruler: 'focus', underlineKeyTerms: false, reduceMotion: 'on' } }).reader;
+  assert(aids.palette === 'hc-dark' && aids.lightPalette === 'hc-light' && aids.nightAfterSunset && aids.font === 'atkinson' && aids.lineHeight === 1.9 && aids.letterSpacing === 0
+    && aids.measure === 'narrow' && aids.ruler === 'focus' && !aids.underlineKeyTerms && aids.reduceMotion === 'on', 'every reading-system field is kept, including zero letter spacing');
+  const wildAids = m.toPrefsData({ reader: { palette: 'folio-dark', lightPalette: 'night', font: 'comic', lineHeight: 9, letterSpacing: -1, measure: 'huge', ruler: 1, reduceMotion: true } }).reader;
+  assert(wildAids.palette === 'sepia' && wildAids.lightPalette === 'sepia' && wildAids.font === 'lexend' && wildAids.lineHeight === 2.1 && wildAids.letterSpacing === 0
+    && wildAids.measure === 'medium' && wildAids.ruler === 'line' && wildAids.reduceMotion === 'system', `out-of-range or unknown reading-system values clamp or fall back (${wildAids.lineHeight}, ${wildAids.letterSpacing})`);
+
+  const presets = await server.ssrLoadModule('/src/state/presets.ts');
+  assert(presets.matchPreset(d)?.id === 'default', 'the defaults read as Polymind default');
+  for (const p of presets.PRESETS) {
+    for (const start of [d, { ...d, palette: 'night' }, { ...d, quizzes: true, mode: 'feed' }]) {
+      const after = m.toPrefsData({ reader: { ...start, ...p.fields(start) } }).reader;
+      const hit = presets.matchPreset(after)?.id;
+      if (hit !== p.id) assert(false, `applying ${p.name} from ${start.palette}/${start.mode} reads back as ${p.name} (got ${hit ?? 'Custom'})`);
+    }
+  }
+  assert(true, `each of the ${presets.PRESETS.length} presets, applied from three starting points, reads back as itself`);
+  const lowNight = presets.PRESETS.find((p: { id: string }) => p.id === 'low-vision').fields({ ...d, palette: 'night' });
+  assert(lowNight.palette === 'hc-dark', 'Low vision from Night picks High contrast dark');
+  assert(presets.matchPreset({ ...d, fontScale: 1.2 }) === null, 'a changed setting reads as Custom');
 
   const migrated = m.toProgressData(legacyProgress);
   const cloudDoc = { uid: 'u1', user: legacyUser, progress: legacyProgress, habits: { habits: [], completions: [] }, spacedRepetition: JSON.parse(spacedBlob).state };

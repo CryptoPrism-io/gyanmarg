@@ -61,17 +61,43 @@ export const READER_LIMITS = {
   fontScale: { min: 0.85, max: 1.4, step: 0.05 },
   wpm: { min: 150, max: 600, step: 25 },
   reviewSeconds: { min: 2, max: 12 },
+  lineHeight: { min: 1.4, max: 2.1, step: 0.05 },
+  letterSpacing: { min: 0, max: 0.06, step: 0.01 },
 } as const;
 
 export const clamp = (v: number, { min, max }: { min: number; max: number }) => Math.min(max, Math.max(min, v));
 
-/** Colour theme. 'auto' follows the device. */
+/** Colour palette for the whole app. Night and High contrast dark are the dark ones. */
+export const PALETTES = ['sepia', 'cyanotype', 'night', 'hc-dark', 'hc-light'] as const;
+export type Palette = (typeof PALETTES)[number];
+export const LIGHT_PALETTES = ['sepia', 'cyanotype', 'hc-light'] as const;
+export type LightPalette = (typeof LIGHT_PALETTES)[number];
+export const isLightPalette = (p: Palette): p is LightPalette => (LIGHT_PALETTES as readonly string[]).includes(p);
+
+export const READER_FONTS = ['newsreader', 'lexend', 'atkinson'] as const;
+export type ReaderFont = (typeof READER_FONTS)[number];
+/** Line length: narrow 58ch, medium 66ch, wide 76ch. */
+export const MEASURES = ['narrow', 'medium', 'wide'] as const;
+export type Measure = (typeof MEASURES)[number];
+export const RULERS = ['off', 'line', 'focus'] as const;
+export type Ruler = (typeof RULERS)[number];
+/** 'system' follows the device's reduced-motion setting. */
+export const MOTION_CHOICES = ['system', 'on', 'off'] as const;
+export type MotionChoice = (typeof MOTION_CHOICES)[number];
+
+/** Pre-palette theme. src/app/theme.ts still reads it until the palette theme script lands; the merge drops it. */
 export const THEME_CHOICES = ['light', 'auto', 'dark'] as const;
 export type ThemeChoice = (typeof THEME_CHOICES)[number];
 
 export interface ReaderPrefs {
   mode: ReaderMode;
   theme: ThemeChoice;
+  palette: Palette;
+  /** The last light palette, where the header's sun/moon toggle returns from Night. */
+  lightPalette: LightPalette;
+  /** Night from 19:00 to 06:00 local time. */
+  nightAfterSunset: boolean;
+  font: ReaderFont;
   quizzes: boolean;
   showXp: boolean;
   showStreak: boolean;
@@ -83,6 +109,13 @@ export interface ReaderPrefs {
   /** Words a minute for Speed read and the fast pass of Read twice. */
   wpm: number;
   reviewSeconds: ReviewSeconds;
+  lineHeight: number;
+  /** In em. */
+  letterSpacing: number;
+  measure: Measure;
+  ruler: Ruler;
+  underlineKeyTerms: boolean;
+  reduceMotion: MotionChoice;
 }
 
 export interface PrefsData {
@@ -93,16 +126,26 @@ export interface PrefsData {
 
 export const DEFAULT_READER: ReaderPrefs = {
   mode: 'reels',
-  theme: 'auto',
+  theme: 'light',
+  palette: 'sepia',
+  lightPalette: 'sepia',
+  nightAfterSunset: false,
+  font: 'lexend',
   quizzes: false,
   showXp: true,
   showStreak: true,
   celebrations: false,
   autoNext: true,
   endless: true,
-  fontScale: 1.05,
+  fontScale: 1,
   wpm: 350,
   reviewSeconds: 'auto',
+  lineHeight: 1.75,
+  letterSpacing: 0.01,
+  measure: 'medium',
+  ruler: 'line',
+  underlineKeyTerms: true,
+  reduceMotion: 'system',
 };
 
 export const EMPTY_PROGRESS: ProgressData = {
@@ -126,6 +169,12 @@ const num = (v: unknown): number => (typeof v === 'number' && Number.isFinite(v)
 const str = (v: unknown): string | null => (typeof v === 'string' && v ? v : null);
 const strings = (v: unknown): string[] => (Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string' && x !== '') : []);
 const bool = (v: unknown, fallback: boolean): boolean => (typeof v === 'boolean' ? v : fallback);
+const oneOf = <T extends string>(choices: readonly T[], v: unknown, fallback: T): T => choices.find((c) => c === v) ?? fallback;
+const ranged = (v: unknown, limits: { min: number; max: number }, fallback: number): number =>
+  typeof v === 'number' && Number.isFinite(v) ? Math.round(clamp(v, limits) * 1000) / 1000 : fallback;
+
+/** The palette the removed `theme` field stands for: dark is Night, light is Folio Light, auto is the Sepia default. */
+const PALETTE_FOR_THEME: Record<string, Palette> = { dark: 'night', light: 'cyanotype', auto: 'sepia' };
 
 function uniqueBy<T>(items: T[], key: (item: T) => string): T[] {
   const seen = new Set<string>();
@@ -216,6 +265,9 @@ export function toProgressData(raw: unknown): ProgressData {
 export function toPrefsData(raw: unknown): PrefsData {
   const s = bag(raw);
   const reader = bag(s.reader);
+  const fromTheme = typeof reader.theme === 'string' ? PALETTE_FOR_THEME[reader.theme] : undefined;
+  const palette = oneOf(PALETTES, reader.palette, fromTheme ?? DEFAULT_READER.palette);
+  const lightPalette = oneOf(LIGHT_PALETTES, reader.lightPalette, fromTheme === 'cyanotype' ? 'cyanotype' : DEFAULT_READER.lightPalette);
   const fontScale = typeof reader.fontScale === 'number' ? clamp(reader.fontScale, READER_LIMITS.fontScale) : DEFAULT_READER.fontScale;
   const wpm = num(reader.wpm) ? Math.round(clamp(num(reader.wpm), READER_LIMITS.wpm)) : DEFAULT_READER.wpm;
   const reviewSeconds = num(reader.reviewSeconds) ? Math.round(clamp(num(reader.reviewSeconds), READER_LIMITS.reviewSeconds)) : DEFAULT_READER.reviewSeconds;
@@ -225,6 +277,10 @@ export function toPrefsData(raw: unknown): PrefsData {
     reader: {
       mode: READER_MODES.find((m) => m === reader.mode) ?? DEFAULT_READER.mode,
       theme: THEME_CHOICES.find((t) => t === reader.theme) ?? DEFAULT_READER.theme,
+      palette,
+      lightPalette,
+      nightAfterSunset: bool(reader.nightAfterSunset, DEFAULT_READER.nightAfterSunset),
+      font: oneOf(READER_FONTS, reader.font, DEFAULT_READER.font),
       quizzes: bool(reader.quizzes, DEFAULT_READER.quizzes),
       showXp: bool(reader.showXp, DEFAULT_READER.showXp),
       showStreak: bool(reader.showStreak, DEFAULT_READER.showStreak),
@@ -234,6 +290,12 @@ export function toPrefsData(raw: unknown): PrefsData {
       fontScale,
       wpm,
       reviewSeconds,
+      lineHeight: ranged(reader.lineHeight, READER_LIMITS.lineHeight, DEFAULT_READER.lineHeight),
+      letterSpacing: ranged(reader.letterSpacing, READER_LIMITS.letterSpacing, DEFAULT_READER.letterSpacing),
+      measure: oneOf(MEASURES, reader.measure, DEFAULT_READER.measure),
+      ruler: oneOf(RULERS, reader.ruler, DEFAULT_READER.ruler),
+      underlineKeyTerms: bool(reader.underlineKeyTerms, DEFAULT_READER.underlineKeyTerms),
+      reduceMotion: oneOf(MOTION_CHOICES, reader.reduceMotion, DEFAULT_READER.reduceMotion),
     },
   };
 }
