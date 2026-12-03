@@ -1,64 +1,61 @@
-import { Link } from 'react-router-dom';
-import { lessonPath } from '@/lib/catalog';
+import { useRef, type KeyboardEvent } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { useInsights } from '@/lib/insights/useInsights';
-import { moduleTitle } from '@/lib/insights/lessons';
+import { PathTab } from './you/PathTab';
+import { ReadingTab } from './you/ReadingTab';
+import { RememberTab } from './you/RememberTab';
 
-const fmt = (n: number) => n.toLocaleString('en-US');
+const TABS = [
+  { id: 'reading', name: 'Reading', Panel: ReadingTab },
+  { id: 'remember', name: 'Things to remember', Panel: RememberTab },
+  { id: 'path', name: 'Your path', Panel: PathTab },
+] as const;
 
-/** The You screen's data, laid out plainly. Its visual design lands separately; this keeps the route and data honest. */
+/** The reader's ledger: what they read, what to remember, and where to go next. The tab lives in the URL, so Back returns to it. */
 export function You() {
-  const x = useInsights();
+  const [params, setParams] = useSearchParams();
+  const at = Math.max(0, TABS.findIndex((t) => t.id === params.get('tab')));
+  const tab = TABS[at];
+  const insights = useInsights(tab.id === 'remember');
+  const buttons = useRef<(HTMLButtonElement | null)[]>([]);
+
+  const select = (i: number) => setParams(i === 0 ? {} : { tab: TABS[i].id }, { replace: true });
+  const onKey = (e: KeyboardEvent) => {
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+    if (!step) return;
+    e.preventDefault();
+    const next = (at + step + TABS.length) % TABS.length;
+    select(next);
+    buttons.current[next]?.focus();
+  };
+
   return (
-    <main className="mx-auto max-w-2xl px-5 py-10 text-text-primary">
-      <h1 className="font-serif text-3xl">Your reading</h1>
-
-      <section aria-labelledby="you-reading" className="mt-8">
-        <h2 id="you-reading" className="text-xl">Reading</h2>
-        <dl data-testid="you-totals" className="mt-3 grid grid-cols-2 gap-1 text-sm">
-          <dt>Lessons read</dt><dd>{fmt(x.totals.lessons)}</dd>
-          <dt>Minutes read</dt><dd>{fmt(x.totals.minutes)}</dd>
-          <dt>Words read, about</dt><dd>{fmt(x.totals.words)}</dd>
-          <dt>Current streak</dt><dd>{x.streak.current} days</dd>
-          <dt>Longest streak</dt><dd>{x.streak.longest} days</dd>
-          <dt>Pace</dt><dd>{x.wpm === null ? 'Not enough yet' : `${x.wpm} words a minute`}</dd>
-        </dl>
-        <ul className="mt-3 text-sm">
-          {x.topModules.map((m) => <li key={m.id}>{moduleTitle(m.id)}: {m.lessons} lessons</li>)}
-        </ul>
-      </section>
-
-      <section aria-labelledby="you-remember" className="mt-8">
-        <h2 id="you-remember" className="text-xl">To remember</h2>
-        <ol data-testid="you-review" className="mt-3 text-sm">
-          {x.review.map((n) => (
-            <li key={n.lessonId}>
-              <b>{n.title}</b> ({n.moduleTitle}): {n.takeaway ?? (x.reviewLoading ? 'Loading' : '')}
-            </li>
-          ))}
-        </ol>
-        {x.notes.map((g) => (
-          <div key={g.moduleId} data-testid="you-notes" className="mt-4 text-sm">
-            <h3 className="font-medium">{g.title}</h3>
-            {g.status === 'error' ? (
-              <button type="button" onClick={x.retryNotes}>Notes did not load. Try again</button>
-            ) : (
-              <dl>{g.notes.map((n) => [<dt key={`t${n.lessonId}`}>{n.title}</dt>, <dd key={`d${n.lessonId}`}>{n.takeaway ?? 'Loading'}</dd>])}</dl>
-            )}
-          </div>
+    <div className="mx-auto w-full max-w-2xl px-5 pb-24 pt-8 md:px-8 md:pt-14">
+      <h1 className="text-[2rem] font-normal leading-[1.08] tracking-[-0.01em] text-ink md:text-[2.75rem]">Your reading</h1>
+      <div role="tablist" aria-label="Your reading" className="mt-6 flex border-b border-rule" onKeyDown={onKey}>
+        {TABS.map((t, i) => (
+          <button
+            key={t.id}
+            ref={(el) => {
+              buttons.current[i] = el;
+            }}
+            type="button"
+            role="tab"
+            id={`you-tab-${t.id}`}
+            data-testid={`you-tab-${t.id}`}
+            aria-selected={i === at}
+            aria-controls="you-panel"
+            tabIndex={i === at ? 0 : -1}
+            onClick={() => select(i)}
+            className={`-mb-px min-h-11 flex-auto whitespace-nowrap md:flex-1 border-b-2 px-2 font-sans text-[13.5px] md:text-[14px] font-medium transition-colors ${i === at ? 'border-accent text-ink' : 'border-transparent text-ink-2 hover:text-ink'}`}
+          >
+            {t.name}
+          </button>
         ))}
-      </section>
-
-      <section aria-labelledby="you-path" className="mt-8">
-        <h2 id="you-path" className="text-xl">Your path</h2>
-        <p data-testid="you-balance" className="mt-3 text-sm">{x.path.balance.state}. {x.path.balance.evidence.join(' ')}</p>
-        <ul className="mt-3 text-sm">
-          {x.path.picks.map((p) => (
-            <li key={p.lessonId} data-testid="you-pick">
-              {p.kind}: <Link to={lessonPath(p.moduleId, p.lessonId)}>{p.title}</Link>. {p.reason}
-            </li>
-          ))}
-        </ul>
-      </section>
-    </main>
+      </div>
+      <div role="tabpanel" id="you-panel" aria-labelledby={`you-tab-${tab.id}`} className="pt-8">
+        <tab.Panel x={insights} />
+      </div>
+    </div>
   );
 }

@@ -65,8 +65,11 @@ const noteOf = (lessonId: string): Note => {
   return { lessonId, moduleId: facts.moduleId, title: facts.title, takeaway: takeaways.get(facts.moduleId)?.get(lessonId) ?? null };
 };
 
-/** Everything the You screen shows, from the progress store. Takeaways load per module as the screen opens. */
-export function useInsights() {
+/**
+ * Everything the You screen shows, from the progress store. Takeaways download per module, and only once
+ * `withNotes` is set, so the Reading and Your path tabs never fetch lesson text.
+ */
+export function useInsights(withNotes: boolean) {
   const completed = useProgress((s) => s.completed);
   const stored = useProgress((s) => s.streak);
   const readingLog = useProgress((s) => s.readingLog);
@@ -94,7 +97,7 @@ export function useInsights() {
   }, [readingLog, completed, stored, lastRead, now]);
 
   const groups = useMemo(() => finishedByModule(completed), [completed]);
-  const loads = useTakeaways(groups.map((g) => g.moduleId));
+  const loads = useTakeaways(withNotes ? groups.map((g) => g.moduleId) : []);
   // Review picks are chosen when the screen opens, so marking one reviewed does not reshuffle the five on screen.
   const [reviewIds] = useState(() => pickReview(completed, reviewedAt, now));
 
