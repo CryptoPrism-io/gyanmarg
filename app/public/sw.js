@@ -1,119 +1,161 @@
-const CACHE_NAME = 'polymind-v3';
-const STATIC_ASSETS = [
-  '/',
-  '/index.html',
-  '/manifest.json',
-  '/icons/icon-192x192.png',
-  '/icons/icon-512x512.png'
-];
+// Stamped by scripts/gen-precache.mjs at build time; 'dev' means there is no precache.json.
+const VERSION = 'dev';
+const SHELL_CACHE = `polymind-shell-${VERSION}`;
+// Hashed files never change under one name, so they outlive deploys; activate prunes names the build dropped.
+const ASSET_CACHE = 'polymind-assets';
+const SHELL_FILES = ['/', '/index.html', '/manifest.json', '/icons/icon-192x192.png', '/icons/icon-512x512.png'];
+const PRECACHE_KEY = '/precache.json';
+const DOWNLOAD_CONCURRENCY = 2;
 
-// Install event - cache static assets
+const assetUrl = (base, file) => new URL(base + file, self.location.origin).href;
+const cacheable = (res) => res && res.status === 200 && (res.type === 'basic' || res.type === 'cors');
+
+function networkTooCostly() {
+  const c = self.navigator.connection;
+  return Boolean(c && (c.saveData || c.effectiveType === '2g' || c.effectiveType === 'slow-2g'));
+}
+
+async function readPrecache() {
+  const res = await caches.match(PRECACHE_KEY, { cacheName: SHELL_CACHE });
+  return res ? res.json() : null;
+}
+
+/** Fetches and stores one hashed file unless it is already cached. A network failure rejects with TypeError. */
+async function store(cache, url, init) {
+  if (await cache.match(url, { ignoreVary: true })) return;
+  const res = await fetch(url, init);
+  if (!cacheable(res)) throw new Error(`not cached: ${res.status} ${url}`);
+  await cache.put(url, res);
+}
+
+// The new version installs only once its boot files are stored, so an offline reload after a deploy
+// never meets an index.html whose entry chunk is missing. Until then the old worker keeps serving.
+async function install() {
+  const shell = await caches.open(SHELL_CACHE);
+  await Promise.allSettled(SHELL_FILES.map((f) => shell.add(f)));
+  if (VERSION === 'dev') return;
+  const res = await fetch(PRECACHE_KEY, { cache: 'no-store' });
+  if (!res.ok) throw new Error(`precache.json: ${res.status}`);
+  await shell.put(PRECACHE_KEY, res.clone());
+  const { base, core } = await res.json();
+  const assets = await caches.open(ASSET_CACHE);
+  await Promise.all(core.map((f) => store(assets, assetUrl(base, f))));
+}
+
+// Deletes caches of other versions and cached assets this build does not list. Runs on activate and
+// again before each download, because a page still on the old build can store old files after activate.
+async function cleanUp() {
+  const names = await caches.keys();
+  await Promise.all(names.filter((n) => n.startsWith('polymind-') && n !== SHELL_CACHE && n !== ASSET_CACHE).map((n) => caches.delete(n)));
+  const manifest = await readPrecache();
+  if (!manifest) return;
+  const keep = new Set(manifest.assets.map((f) => assetUrl(manifest.base, f)));
+  const assets = await caches.open(ASSET_CACHE);
+  for (const req of await assets.keys()) {
+    if (!keep.has(req.url)) await assets.delete(req);
+  }
+}
+
+// Stores every file of this build that is not cached yet, in the order precache.json lists them
+// (scripts first, so lessons open offline, then covers, then level images). Quiz chunks only when the
+// reader has quiz checks on. Stops on a lost or costly connection; the next visit's request resumes it,
+// because files already stored are skipped.
+async function backfill(quizzes) {
+  await cleanUp();
+  const manifest = await readPrecache();
+  if (!manifest) return;
+  const skip = new Set(quizzes ? [] : manifest.quiz);
+  const queue = manifest.assets.filter((f) => !skip.has(f)).map((f) => assetUrl(manifest.base, f));
+  const cache = await caches.open(ASSET_CACHE);
+  const worker = async () => {
+    for (let url = queue.shift(); url && !networkTooCostly(); url = queue.shift()) {
+      try {
+        await store(cache, url, { priority: 'low' });
+      } catch (err) {
+        if (err instanceof TypeError) return;
+      }
+    }
+  };
+  await Promise.all(Array.from({ length: DOWNLOAD_CONCURRENCY }, worker));
+}
+
+let downloading = Promise.resolve();
+const download = (quizzes) => (downloading = downloading.then(() => backfill(quizzes)).catch(() => {}));
+
 self.addEventListener('install', (event) => {
-  event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => {
-      console.log('Caching static assets');
-      return cache.addAll(STATIC_ASSETS);
-    })
-  );
+  event.waitUntil(install());
   self.skipWaiting();
 });
 
-// Activate event - clean up old caches
 self.addEventListener('activate', (event) => {
-  event.waitUntil(
-    caches.keys().then((cacheNames) => {
-      return Promise.all(
-        cacheNames
-          .filter((name) => name !== CACHE_NAME)
-          .map((name) => caches.delete(name))
-      );
-    })
-  );
-  self.clients.claim();
+  event.waitUntil(cleanUp().catch(() => {}).then(() => self.clients.claim()));
 });
 
-// Fetch event - serve from cache, fallback to network
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'download') event.waitUntil(download(event.data.quizzes === true));
+});
+
+// Hashed build output: cache first, forever.
+async function assetFirst(request) {
+  const cache = await caches.open(ASSET_CACHE);
+  const hit = await cache.match(request, { ignoreVary: true });
+  if (hit) return hit;
+  const res = await fetch(request);
+  if (cacheable(res)) cache.put(request, res.clone()).catch(() => {});
+  return res;
+}
+
+// Navigations go to the network first, bypassing the HTTP cache, so a new deploy is picked up on
+// the next load. Cache-first here would pin users to a stale index.html, and so to old asset hashes.
+async function navigation(request) {
+  try {
+    const res = await fetch(request.url, { cache: 'reload', credentials: 'same-origin' });
+    if (res && res.status === 200) {
+      const copy = res.clone();
+      caches.open(SHELL_CACHE).then((c) => c.put('/index.html', copy));
+    }
+    return res;
+  } catch {
+    return (await caches.match('/index.html', { cacheName: SHELL_CACHE })) ?? (await caches.match('/index.html')) ?? Response.error();
+  }
+}
+
+// Unhashed same-origin public files (icons, manifest): serve the cached copy, refresh it behind.
+async function staleWhileRevalidate(event) {
+  const cache = await caches.open(SHELL_CACHE);
+  const hit = await cache.match(event.request);
+  const fresh = fetch(event.request).then((res) => {
+    if (cacheable(res)) cache.put(event.request, res.clone()).catch(() => {});
+    return res;
+  });
+  if (hit) {
+    event.waitUntil(fresh.catch(() => {}));
+    return hit;
+  }
+  return fresh;
+}
+
+// Only these three kinds of request are touched. Everything else (the sync API, Firebase,
+// analytics, fonts) goes straight to the network with no worker in the way.
 self.addEventListener('fetch', (event) => {
-  // Skip non-GET requests
-  if (event.request.method !== 'GET') return;
+  const { request } = event;
+  if (request.method !== 'GET') return;
+  const url = new URL(request.url);
+  if (url.protocol !== 'https:' && url.protocol !== 'http:') return;
+  const sameOrigin = url.origin === self.location.origin;
 
-  // Skip chrome-extension and other non-http requests
-  if (!event.request.url.startsWith('http')) return;
-
-  // Skip Vite dev server requests (HMR, source files, websockets)
-  const url = new URL(event.request.url);
-  if (url.pathname.startsWith('/src/') || url.pathname.startsWith('/node_modules/') ||
-      url.pathname.startsWith('/@') || url.pathname.includes('?t=') ||
-      url.pathname.endsWith('.ts') || url.pathname.endsWith('.tsx')) return;
-
-  // Navigation requests go to the network first, bypassing the HTTP cache, so a
-  // new deploy is picked up on the next load. Cache-first here would pin users
-  // to a stale index.html — and therefore to old asset hashes — indefinitely.
-  if (event.request.mode === 'navigate') {
-    event.respondWith(
-      fetch(event.request.url, { cache: 'reload', credentials: 'same-origin' })
-        .then((response) => {
-          if (response && response.status === 200) {
-            const responseClone = response.clone();
-            caches.open(CACHE_NAME).then((cache) => {
-              cache.put('/index.html', responseClone);
-            });
-          }
-          return response;
-        })
-        .catch(() => caches.match('/index.html'))
-    );
+  if (request.mode === 'navigate' && sameOrigin) {
+    event.respondWith(navigation(request));
     return;
   }
-
-  event.respondWith(
-    caches.match(event.request).then((cachedResponse) => {
-      if (cachedResponse) {
-        // Return cached version and update cache in background
-        event.waitUntil(
-          fetch(event.request).then((response) => {
-            if (response && response.status === 200) {
-              const responseClone = response.clone();
-              caches.open(CACHE_NAME).then((cache) => {
-                cache.put(event.request, responseClone);
-              });
-            }
-          }).catch(() => {})
-        );
-        return cachedResponse;
-      }
-
-      // Not in cache - fetch from network
-      return fetch(event.request).then((response) => {
-        // Don't cache non-successful or opaque responses. 'cors' must be allowed:
-        // hashed assets are served from CloudFront, so they arrive as cross-origin
-        // CORS responses. Accepting only 'basic' would silently drop every asset
-        // from the cache and disable offline support entirely.
-        if (
-          !response ||
-          response.status !== 200 ||
-          (response.type !== 'basic' && response.type !== 'cors')
-        ) {
-          return response;
-        }
-
-        // Cache the fetched response
-        const responseClone = response.clone();
-        caches.open(CACHE_NAME).then((cache) => {
-          cache.put(event.request, responseClone);
-        });
-
-        return response;
-      }).catch(() => {
-        // Offline fallback for navigation requests
-        if (event.request.mode === 'navigate') {
-          return caches.match('/index.html');
-        }
-        // Return a proper error response instead of undefined
-        return new Response('Network error', { status: 408, statusText: 'Request Timeout' });
-      });
-    })
-  );
+  // Opaque cross-origin responses are never stored: each costs megabytes of quota and can hide an error.
+  if (url.pathname.startsWith('/assets/') && (sameOrigin || request.mode === 'cors') && !request.headers.has('authorization')) {
+    event.respondWith(assetFirst(request));
+    return;
+  }
+  if (sameOrigin && (url.pathname.startsWith('/icons/') || url.pathname === '/manifest.json')) {
+    event.respondWith(staleWhileRevalidate(event));
+  }
 });
 
 // Handle push notifications (for future use)
@@ -159,13 +201,5 @@ self.addEventListener('notificationclick', (event) => {
     event.waitUntil(
       clients.openWindow(event.notification.data?.url || '/')
     );
-  }
-});
-
-// Handle messages from main thread (e.g., send notification)
-self.addEventListener('message', (event) => {
-  if (event.data.type === 'SEND_NOTIFICATION') {
-    const { title, options } = event.data;
-    self.registration.showNotification(title, options);
   }
 });

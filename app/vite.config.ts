@@ -39,6 +39,8 @@ export default defineConfig({
     },
   },
   build: {
+    // scripts/gen-precache.mjs reads dist/.vite/manifest.json to list the boot set and the quiz chunks.
+    manifest: true,
     rollupOptions: {
       output: {
         manualChunks(id) {
