@@ -49,6 +49,7 @@ React 19, TypeScript (strict), Vite 7.2, TailwindCSS 3.4, Zustand 4.5, Framer Mo
 - `src/app/` — `App.tsx` (routes and redirects), `Shell.tsx` (the one layout: header with quiet XP and streak, search, settings; the reader gets the full viewport), `SearchDialog.tsx`
 - `src/screens/` — `Library`, `Module`, `Reader`, `Settings`, `PrivacyPolicy`, `TermsOfService`, `NotFound`
 - `src/reader/` — `useCardStack.ts` (lesson to `Card[]`, only through `splitIntoCards` in `lib/lessonCards.ts`), `layouts.ts` (one layout per `ReaderMode`; every mode but reels is a lazy chunk), the nine layouts (`ReelStack`, `PageStack`, `Article`, `Feed`, `Stories`, `Focus`, `Listen`, `SpeedRead`, `ReadTwice`), `QuickSettings.tsx` (the "Aa" sheet over the reader: mode, text size, speed, review time, auto-next, quiz checks; keys s, Esc, [ ], - =), `session.ts` (layouts report their card, so a mode switch keeps the place, and read `held`, so timed modes stand still while the sheet is open), `rsvp.ts` and `RsvpWord.tsx` (the word-at-a-time display Speed read and Read twice share), `EndCard.tsx` (shared end card and auto-next countdown), `slides.tsx`, `QuizCard.tsx`, `lessonSource.ts` (cards for a lesson other than the open one), `plainText.ts` (cards as sentences for Listen and Speed read), `Markdown.tsx`, `Viz.tsx`. Every layout takes the same props (`ReaderLayoutProps`) and ends in the end card's next stop
+- `src/lib/insights/` — pure selectors for `/you`, loaded only by that route: `reading.ts` (totals, streaks, calendar, time of day, modes, pace), `notes.ts` (takeaways by module, saved cards, review picker), `path.ts` (balance too easy / just right / too hard and the comfort, just-right and stretch picks), `useInsights.ts` (the hook; takeaways load per module)
 - `src/lib/catalog.ts` — lookups over the titles index (`data/pathway-titles.generated.ts`): shelves, lesson places, next stop, resume point
 - `src/boot/` — `loader.ts`, `core.ts`, `background.ts` (see Loading and offline)
 
@@ -56,7 +57,7 @@ React 19, TypeScript (strict), Vite 7.2, TailwindCSS 3.4, Zustand 4.5, Framer Mo
 
 One `Shell` layout route wraps every screen. No route is gated, and no route transition remounts the page.
 
-- `/` Library, `/m/:moduleId` module, `/m/:moduleId/:lessonId` reader, `/settings`, `/privacy`, `/terms`
+- `/` Library, `/m/:moduleId` module, `/m/:moduleId/:lessonId` reader, `/you` (reading stats, notes, flow path), `/settings`, `/privacy`, `/terms`
 - Redirects: `/pathway/:m/:level/:lesson`, `/lab/:mode/:m/:lesson`, `/preview/:m/:lesson` go to `/m/:m/:lesson`; `/pathway/:m` to `/m/:m`; `/pathway`, `/dashboard`, `/explore` and other retired paths to `/`; `/profile`, `/saved`, `/review` to `/settings`
 - Unknown paths render `screens/NotFound`
 
@@ -154,7 +155,8 @@ Quiz checks are optional (Settings, off by default). They live apart from lesson
 | `gen-precache.mjs` | Run by `npm run build`: `dist/precache.json` and the stamped `dist/sw.js` |
 | `check-entry-chunk.mjs` | Fails if the entry chunk imports anything but vendor chunks |
 | `check-cards.mts` | Proves splitting lessons into cards loses no text |
-| `check-migration.mts` | Proves stored progress from older versions survives |
+| `check-migration.mts` | Proves stored progress from older versions survives, and the reading log through export, import and sync |
+| `check-insights.mts` | Proves the `/you` numbers and the flow path against synthetic reading logs |
 | `smoke-routes.cjs` | Every screen, redirect, a full lesson read in each of the 9 reading modes, quiz checks on and off, and the quick settings sheet (mode switch at the same card, text size, holding timed modes, Read twice into the next lesson with `window.__readerTimeScale` shortening its timers), at desktop and phone width, against `vite preview` (`--modes` runs only the modes) |
 | `bench-routes.cjs` | Cold-load timing per route on a throttled phone |
 | `generate-ai-images.py` | Generate module/level images via Gemini API |

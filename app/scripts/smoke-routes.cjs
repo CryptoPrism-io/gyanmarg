@@ -22,6 +22,7 @@ const SCREENS = [
   { path: '/m/stoicism', heading: 'Stoicism' },
   { path: '/m/stoicism/stoic-001', heading: 'What is Stoicism' },
   { path: '/settings', heading: 'Settings' },
+  { path: '/you', heading: 'Your reading' },
   { path: '/privacy', heading: 'Privacy Policy' },
   { path: '/terms', heading: 'Terms' },
   { path: '/no-such-page', heading: 'Page not found' },
@@ -411,6 +412,16 @@ async function checkModes(page, w, check, tag) {
     await page.getByTestId('continue').waitFor();
     check((await page.getByTestId('continue').getAttribute('href')) === '/m/stoicism/stoic-080', tag('the Continue row resumes the last lesson read'));
     check(/XP/.test(await page.getByTestId('header-stats').textContent()), tag('the header shows XP'));
+
+    await page.goto(BASE + '/you');
+    const notes = page.getByTestId('you-notes').first();
+    await notes.waitFor();
+    await page.waitForFunction(() => !document.querySelector('[data-testid="you-notes"]').textContent.includes('Loading'), null, { timeout: 10000 }).catch(() => {});
+    const notesText = await notes.textContent();
+    check(notesText.includes('Stoicism') && !notesText.includes('Loading') && notesText.length > 200, tag(`You lists the takeaways of finished lessons (${notesText.trim().slice(0, 60)})`));
+    const totalsText = await page.getByTestId('you-totals').textContent();
+    check(/Lessons read[^0-9]*[1-9]/.test(totalsText) && !/Minutes read0/.test(totalsText.replace(/\s/g, '')), tag(`You counts lessons and minutes from the log (${totalsText.replace(/\s+/g, ' ').slice(0, 80)})`));
+    check((await page.getByTestId('you-pick').count()) === 3, tag('You offers a comfort, a just-right and a stretch pick'));
     await shot(page, w.name, 'library');
 
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
