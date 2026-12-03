@@ -1,0 +1,530 @@
+{
+ "vedic-001": {
+  "question": "What makes the Vedic oral tradition historically remarkable?",
+  "options": [
+   "It was the first religious tradition ever created",
+   "Texts were transmitted orally for 2000+ years with virtually no variations",
+   "The Vedas were written down immediately after composition",
+   "Only one person memorized the entire corpus"
+  ],
+  "correct": 1,
+  "explanation": "The Vedic tradition is remarkable because entire texts totaling hundreds of thousands of syllables were transmitted orally for over 2000 years before writing, using sophisticated memorization techniques that resulted in virtually identical versions across regions—an achievement UNESCO recognized as having no parallel in human civilization."
+ },
+ "vedic-003": {
+  "question": "Why was the Atharva Veda called the \"Veda of the people\" by scholar Wendy Doniger?",
+  "options": [
+   "It was written in a simpler language than the other Vedas",
+   "It addressed practical daily concerns like healing, protection, and love rather than just cosmic abstractions",
+   "It was the most popular Veda among ancient Indians",
+   "Common people were allowed to recite it while other Vedas were restricted"
+  ],
+  "correct": 1,
+  "explanation": "Doniger called the Atharva Veda the \"Veda of the people\" because unlike the other three Vedas which focus on cosmic forces and elite ritual, it addresses practical daily struggles—disease, poverty, romantic rejection, protection from enemies—revealing the lived religion of ordinary Vedic people rather than just priestly concerns."
+ },
+ "vedic-004": {
+  "question": "What astounded scientist Carl Sagan about Vedic cosmology?",
+  "options": [
+   "The Vedas accurately predicted the speed of light",
+   "A kalpa (4.32 billion years) is remarkably close to Earth actual age (4.54 billion years)",
+   "The Vedas described the solar system structure accurately",
+   "Vedic texts mentioned black holes before modern physics"
+  ],
+  "correct": 1,
+  "explanation": "Carl Sagan was astounded that Vedic cosmology conceived of time in kalpas of 4.32 billion years—remarkably close to Earth actual age of 4.54 billion years determined by modern science. He noted that Hinduism was unique among world religions in being dedicated to the idea of cosmic cycles across immense time spans, anticipating modern astronomy understanding of deep time."
+ },
+ "vedic-006": {
+  "question": "What does the Rig Veda verse \"To what is One, sages give many names\" (1.164.46) signify about Vedic theology?",
+  "options": [
+   "Different gods exist but one is the most powerful",
+   "The seers realized unity underlying apparent multiplicity, laying groundwork for Brahman doctrine",
+   "Sages should only worship one god instead of many",
+   "All gods are equally powerful and important"
+  ],
+  "correct": 1,
+  "explanation": "This verse represents a revolutionary insight: the apparent multiplicity of deities (Indra, Agni, Varuna, etc.) are different names and forms for one underlying reality. This realization that unity underlies diversity laid the philosophical groundwork for the later development of Brahman doctrine—the understanding that one infinite reality manifests as all forms."
+ },
+ "vedic-009": {
+  "question": "What does the term Upanishad literally mean, and what does it evoke about the teaching method?",
+  "options": [
+   "Secret knowledge that must never be shared with anyone",
+   "Sitting down near a teacher to receive intimate wisdom transmission",
+   "Forest dwelling and abandoning all worldly possessions",
+   "The final and most important Vedic text"
+  ],
+  "correct": 1,
+  "explanation": "Upanishad literally means \"sitting down near\" (upa = near, ni = down, sad = sit), evoking the image of a student sitting close to a teacher in a forest hermitage to receive intimate wisdom transmission. This etymology emphasizes the personal, experiential nature of the teaching—secret not because it is hidden, but because it must be directly realized through proper guidance."
+ },
+ "vedic-011": {
+  "question": "What is the significance of the Chandogya Upanishad teaching \"Tat Tvam Asi\" (That Thou Art)?",
+  "options": [
+   "It teaches that you should worship Brahman as something separate from yourself",
+   "It identifies individual consciousness (thou) with ultimate reality (that), pointing to Atman-Brahman unity",
+   "It means that you will become Brahman after death if you perform rituals correctly",
+   "It establishes a hierarchy where Brahman is superior to individual souls"
+  ],
+  "correct": 1,
+  "explanation": "\"Tat Tvam Asi\" (That Thou Art) is one of the four great statements (Mahavakyas) that directly identifies individual consciousness (tvam/thou) with universal reality (tat/that). This is not a statement about future attainment or worship of something separate, but a present recognition that your deepest self (Atman) is already identical with ultimate reality (Brahman)—you are what you seek."
+ },
+ "vedic-013": {
+  "question": "Why is the Vijnanamaya kosha (intellectual sheath) considered the trickiest in terms of misidentification?",
+  "options": [
+   "It is the most difficult to understand intellectually",
+   "It contains the ego sense and witnessing function, making it feel like the true self while still being an object of awareness",
+   "It is the most painful sheath to work with in meditation",
+   "It requires the longest time to transcend through practice"
+  ],
+  "correct": 1,
+  "explanation": "The Vijnanamaya kosha is trickiest because it contains the ego (ahamkara) and witnessing function—the sense of being the subject who decides, knows, and observes. This feels very much like the true self, making it easy to stop the inquiry here. However, even this sheath is object of awareness since you can observe your own decision-making and the ego-sense strengthens and weakens, proving it is not the unchanging Atman."
+ },
+ "vedic-015": {
+  "question": "What does the chariot metaphor in the Katha Upanishad teach about the relationship between Self, body, mind, and senses?",
+  "options": [
+   "The Self is the chariot that carries everything else",
+   "The body is the passenger and the mind is the vehicle",
+   "Atman is the passenger (lord), body is the chariot (vehicle), intellect is the charioteer, mind is the reins, and senses are the horses",
+   "All components are equally important and there is no hierarchy"
+  ],
+  "correct": 2,
+  "explanation": "The chariot metaphor establishes a clear hierarchy: Atman (Self) is the passenger/lord, body is the chariot (vehicle), intellect (buddhi) is the charioteer (decision-maker), mind is the reins (control mechanism), senses are the horses (powerful but needing direction), and sense objects are the paths. This teaches that most people let the horses (senses) run wild with a sleeping charioteer, but spiritual practice means awakening discriminative awareness to steer toward the true goal."
+ },
+ "vedic-018": {
+  "question": "What makes Arjuna crisis different from simple cowardice?",
+  "options": [
+   "He is afraid of dying in battle",
+   "He lacks confidence in his fighting skills",
+   "His paralysis comes from moral insight and compassion for his kinsmen",
+   "He secretly wants the enemy to win"
+  ],
+  "correct": 2,
+  "explanation": "Arjuna crisis stems from deep moral insight about the consequences of violence against his teachers and relatives, not from fear or weakness. His compassion and ethical sensitivity actually cause his paralysis."
+ },
+ "vedic-019": {
+  "question": "According to Krishna, what is the relationship between the Self and the body?",
+  "options": [
+   "They are identical and inseparable",
+   "The Self is eternal and inhabits the body like a person wears clothes",
+   "The body is more important than the Self",
+   "The Self dies when the body dies"
+  ],
+  "correct": 1,
+  "explanation": "Krishna teaches that the eternal Self (Atman) inhabits the body but is distinct from it, just as a person wears and discards clothes. The Self is immortal and unchanging while the body is temporary."
+ },
+ "vedic-021": {
+  "question": "What is the primary practice of jnana yoga?",
+  "options": [
+   "Reading as many spiritual books as possible",
+   "Discriminating between the eternal Self and temporary phenomena through self-inquiry",
+   "Memorizing philosophical concepts",
+   "Debating spiritual ideas with others"
+  ],
+  "correct": 1,
+  "explanation": "Jnana yoga centers on viveka (discrimination) through practices like self-inquiry and neti-neti, directly investigating what is real versus temporary. It is not intellectual study but lived wisdom through observation and discernment."
+ },
+ "vedic-022": {
+  "question": "What distinguishes pure bhakti from lower forms of devotion?",
+  "options": [
+   "The amount of time spent in prayer",
+   "The number of rituals performed",
+   "Love offered without any selfish motive, for its own sake",
+   "Devotion only to a specific form of deity"
+  ],
+  "correct": 2,
+  "explanation": "Pure bhakti is characterized by selfless love for the divine without seeking any personal benefit. While Krishna accepts all sincere forms of devotion, the highest form loves God for its own sake, not for relief from suffering or attainment of knowledge."
+ },
+ "vedic-024": {
+  "question": "How does nishkama karma differ from not caring about the quality of our actions?",
+  "options": [
+   "Nishkama karma means doing the minimum required work",
+   "Nishkama karma involves acting with full skill and engagement while releasing attachment to outcomes",
+   "Nishkama karma means never having any goals or intentions",
+   "There is no difference; both mean the same thing"
+  ],
+  "correct": 1,
+  "explanation": "Nishkama karma is not indifference or carelessness. It means performing our duty with maximum skill and dedication while remaining free from egoic attachment to results. This actually improves performance by removing anxiety and distortion."
+ },
+ "vedic-026": {
+  "question": "What is the relationship between karma and fatalism according to the Gita?",
+  "options": [
+   "Karma is fatalistic and we cannot change our destiny",
+   "Karma is not fatalistic; while we cannot change past karma, we control our present actions and create new karma",
+   "Karma means everything is predetermined",
+   "Karma only applies to religious people"
+  ],
+  "correct": 1,
+  "explanation": "The Gita teaching on karma is empowering, not fatalistic. While prarabdha karma (consequences of past actions) shapes our circumstances, we have complete freedom in how we respond and what new karma we create through present choices."
+ },
+ "vedic-028": {
+  "question": "What is the difference between videha mukti and jivan mukti?",
+  "options": [
+   "There is no difference; they are the same thing",
+   "Videha mukti is liberation at death; jivan mukti is liberation while still living in a body",
+   "Videha mukti is for monks only; jivan mukti is for householders",
+   "Jivan mukti is temporary; videha mukti is permanent"
+  ],
+  "correct": 1,
+  "explanation": "Videha mukti is liberation that occurs at the death of the body, with no further rebirth. Jivan mukti is liberation while still living; the person continues to act in the world but is free from identification and attachment."
+ },
+ "vedic-030": {
+  "question": "How does the karma teaching differ from fatalism?",
+  "options": [
+   "Karma is the same as fatalism; both say everything is predetermined",
+   "Karma acknowledges past consequences but insists on present freedom and responsibility for creating new karma",
+   "Fatalism is more optimistic than karma",
+   "Karma applies only to spiritual matters, fatalism to worldly affairs"
+  ],
+  "correct": 1,
+  "explanation": "Karma is empowering, not fatalistic. While it explains present circumstances as consequences of past actions, it insists absolutely on our freedom to choose our present response and create new karma that shapes the future."
+ },
+ "vedic-032": {
+  "question": "What is the relationship between the different yoga paths in an integrated spiritual life?",
+  "options": [
+   "You must choose only one path and stick to it exclusively",
+   "The paths contradict each other and cannot be combined",
+   "Karma yoga purifies action, jnana yoga develops wisdom, bhakti yoga opens the heart, and raja yoga trains the mind; all support each other",
+   "Only karma yoga is practical for modern life"
+  ],
+  "correct": 2,
+  "explanation": "The Gita teaches that the different yoga paths are complementary, not contradictory. An integrated practice combines selfless action, discriminative wisdom, loving devotion, and meditative discipline, each supporting the others in the journey toward realization."
+ },
+ "vedic-033": {
+  "question": "What does the Sanskrit term \"sutra\" literally mean?",
+  "options": [
+   "Sacred scripture",
+   "Thread",
+   "Meditation technique",
+   "Ancient wisdom"
+  ],
+  "correct": 1,
+  "explanation": "Sutra means thread, indicating these are concise threads of wisdom that weave together into a comprehensive teaching when studied deeply."
+ },
+ "vedic-034": {
+  "question": "Which chapter of the Yoga Sutras focuses specifically on the eight limbs and practical methods?",
+  "options": [
+   "Samadhi Pada (Chapter 1)",
+   "Sadhana Pada (Chapter 2)",
+   "Vibhuti Pada (Chapter 3)",
+   "Kaivalya Pada (Chapter 4)"
+  ],
+  "correct": 1,
+  "explanation": "The Sadhana Pada (Chapter 2) focuses on practice, introducing the eight limbs and practical techniques for working with the mind and body."
+ },
+ "vedic-035": {
+  "question": "What does \"nirodha\" mean in the context of Patanjali Yoga Sutras?",
+  "options": [
+   "Forceful suppression of thoughts",
+   "Complete elimination of all mental activity",
+   "Natural cessation or settling of mental fluctuations",
+   "Achievement of supernatural powers"
+  ],
+  "correct": 2,
+  "explanation": "Nirodha means natural cessation or settling, like waves naturally calming when wind stops, not forceful suppression which creates inner conflict."
+ },
+ "vedic-036": {
+  "question": "What are the final three limbs of ashtanga yoga that form the process of samyama?",
+  "options": [
+   "Asana, Pranayama, Pratyahara",
+   "Yama, Niyama, Asana",
+   "Dharana, Dhyana, Samadhi",
+   "Pratyahara, Dharana, Dhyana"
+  ],
+  "correct": 2,
+  "explanation": "Dharana (concentration), Dhyana (meditation), and Samadhi (absorption) are the final three limbs that form samyama, the complete process of meditative absorption."
+ },
+ "vedic-037": {
+  "question": "Which yama is considered foundational to all others according to classical yoga teaching?",
+  "options": [
+   "Satya (truthfulness)",
+   "Ahimsa (non-violence)",
+   "Asteya (non-stealing)",
+   "Aparigraha (non-possessiveness)"
+  ],
+  "correct": 1,
+  "explanation": "Ahimsa (non-violence) is considered foundational because when truly practiced, it naturally includes and supports all other yamas."
+ },
+ "vedic-038": {
+  "question": "How does Patanjali define proper asana in the Yoga Sutras?",
+  "options": [
+   "Complex and challenging poses that build strength",
+   "Flowing sequences synchronized with breath",
+   "Steady and comfortable posture",
+   "Standing poses that improve balance"
+  ],
+  "correct": 2,
+  "explanation": "Patanjali defines asana simply as steady and comfortable posture (sthira sukham asanam), emphasizing stability for meditation rather than complex physical achievement."
+ },
+ "vedic-039": {
+  "question": "According to traditional yoga texts, how long does unbroken concentration need to last to qualify as one dharana?",
+  "options": [
+   "One minute",
+   "Twelve seconds",
+   "Five minutes",
+   "One hour"
+  ],
+  "correct": 1,
+  "explanation": "Traditional texts state that twelve seconds of complete, unbroken concentration equals one dharana, though this is an ideal measure that takes significant practice to achieve."
+ },
+ "vedic-040": {
+  "question": "What is the root klesha from which all other obstacles arise according to Patanjali?",
+  "options": [
+   "Asmita (egoism)",
+   "Raga (attachment)",
+   "Avidya (ignorance)",
+   "Abhinivesha (fear of death)"
+  ],
+  "correct": 2,
+  "explanation": "Avidya (ignorance or misperception of reality) is the root affliction from which all other kleshas, including egoism, attachment, aversion, and fear of death, arise."
+ },
+ "vedic-041": {
+  "question": "What are the three foundational texts of Vedanta philosophy called?",
+  "options": [
+   "The four Vedas",
+   "The Yoga Sutras",
+   "The prasthana trayi (Upanishads, Brahma Sutras, Bhagavad Gita)",
+   "The Puranas"
+  ],
+  "correct": 2,
+  "explanation": "The prasthana trayi (triple foundation) consists of the Upanishads, Brahma Sutras, and Bhagavad Gita, which all Vedanta schools accept as authoritative texts."
+ },
+ "vedic-042": {
+  "question": "What is the Advaita Vedanta position on the relationship between Atman and Brahman?",
+  "options": [
+   "They are eternally distinct",
+   "They are completely identical",
+   "They are similar but not the same",
+   "They are unrelated concepts"
+  ],
+  "correct": 1,
+  "explanation": "Advaita (non-dualism) teaches complete identity between Atman (individual self) and Brahman (ultimate reality), with apparent separation due to ignorance."
+ },
+ "vedic-043": {
+  "question": "What is the meaning of Vishishtadvaita?",
+  "options": [
+   "Complete dualism",
+   "Absolute non-dualism",
+   "Qualified non-dualism",
+   "Devotional worship"
+  ],
+  "correct": 2,
+  "explanation": "Vishishtadvaita means qualified non-dualism, teaching that while Brahman is the sole reality, distinctions within Brahman (souls and matter) are also real."
+ },
+ "vedic-044": {
+  "question": "How many fundamental distinctions (pancha-bheda) does Madhva identify in Dvaita Vedanta?",
+  "options": [
+   "Three",
+   "Five",
+   "Seven",
+   "Ten"
+  ],
+  "correct": 1,
+  "explanation": "Madhva teaches five eternal distinctions (pancha-bheda): between God and soul, God and matter, soul and matter, between souls, and between material objects."
+ },
+ "vedic-045": {
+  "question": "What are the two powers of maya according to Advaita Vedanta?",
+  "options": [
+   "Creation and destruction",
+   "Avarana (concealing) and vikshepa (projecting)",
+   "Knowledge and ignorance",
+   "Attraction and repulsion"
+  ],
+  "correct": 1,
+  "explanation": "Maya has two powers: avarana shakti (concealing the true nature of Brahman) and vikshepa shakti (projecting the appearance of multiplicity)."
+ },
+ "vedic-046": {
+  "question": "What is the meaning of the Vedantic practice of neti neti?",
+  "options": [
+   "Yes, yes (affirmation)",
+   "Not this, not this (negation)",
+   "Maybe, maybe (doubt)",
+   "All, all (inclusion)"
+  ],
+  "correct": 1,
+  "explanation": "Neti neti means not this, not this, the practice of systematically negating all objects of awareness to reveal the pure subject, consciousness itself."
+ },
+ "vedic-047": {
+  "question": "What is the relationship between viveka and vairagya in Vedantic practice?",
+  "options": [
+   "They are unrelated practices",
+   "Vairagya must come before viveka",
+   "Viveka (discrimination) naturally leads to vairagya (dispassion)",
+   "They are identical concepts"
+  ],
+  "correct": 2,
+  "explanation": "Viveka (discrimination) naturally leads to vairagya (dispassion) because when you clearly see the temporary nature of objects, attachment naturally loosens without force."
+ },
+ "vedic-049": {
+  "question": "What is the central ethical teaching of the Ramayana according to Devdutt Pattanaik?",
+  "options": [
+   "Good always triumphs over evil",
+   "The establishment of dharma over adharma, where adharma is subtle",
+   "Kings must always obey their promises regardless of consequences",
+   "Devotion to God guarantees worldly success"
+  ],
+  "correct": 1,
+  "explanation": "Pattanaik emphasizes that the Ramayana is about dharma versus adharma rather than a simple good versus evil narrative. Adharma is subtle and requires discernment to recognize."
+ },
+ "vedic-051": {
+  "question": "What does Sita demonstrate through her final choice to return to Earth Mother?",
+  "options": [
+   "Despair and defeat in the face of injustice",
+   "Self-respect and refusal to endlessly prove her worth",
+   "Anger and revenge against Rama",
+   "Desire to escape worldly responsibilities"
+  ],
+  "correct": 1,
+  "explanation": "Sita refuses to prove herself repeatedly to a doubting public, instead asserting her dignity by choosing to return to Earth Mother—an act of self-respect rather than defeat."
+ },
+ "vedic-053": {
+  "question": "What makes the Mahabharata fundamentally different from the Ramayana in its treatment of dharma?",
+  "options": [
+   "The Mahabharata features gods while the Ramayana does not",
+   "The Mahabharata presents moral complexity and ambiguity rather than clear right and wrong",
+   "The Mahabharata is longer and therefore more detailed",
+   "The Mahabharata focuses on war while the Ramayana focuses on peace"
+  ],
+  "correct": 1,
+  "explanation": "Unlike the Ramayana clear dharma versus adharma narrative, the Mahabharata operates in moral gray zones, presenting complex situations without simple answers."
+ },
+ "vedic-055": {
+  "question": "What is the fundamental legal and moral question Draupadi poses to the assembly?",
+  "options": [
+   "Why did Yudhishthira gamble when he knew he would lose?",
+   "If Yudhishthira lost himself first, did he have authority to stake her afterward?",
+   "How can the elders allow this humiliation to proceed?",
+   "Why does Krishna not intervene to stop the violation?"
+  ],
+  "correct": 1,
+  "explanation": "Draupadi questions whether Yudhishthira, having enslaved himself, retained legal authority to wager her—a question that exposes the assembly logical and moral contradictions."
+ },
+ "vedic-057": {
+  "question": "What is the fundamental principle of health according to Ayurveda?",
+  "options": [
+   "Eliminating all disease-causing bacteria and viruses",
+   "Maintaining one natural constitutional balance (prakriti)",
+   "Achieving the same ideal state that works for everyone",
+   "Treating symptoms as they arise with herbal remedies"
+  ],
+  "correct": 1,
+  "explanation": "Ayurveda defines health as maintaining one unique constitutional balance (prakriti), recognizing that each person has different optimal states rather than a one-size-fits-all ideal."
+ },
+ "vedic-058": {
+  "question": "According to Ayurvedic principle, how should a person balance an aggravated dosha?",
+  "options": [
+   "By increasing foods and activities that match the dosha qualities",
+   "By using opposite qualities to the aggravated dosha",
+   "By eliminating that dosha completely from the constitution",
+   "By taking the same approach regardless of which dosha is imbalanced"
+  ],
+  "correct": 1,
+  "explanation": "Ayurveda teaches that like increases like, so balance comes through opposite qualities. For example, aggravated Vata (cold, dry, mobile) is balanced with warm, moist, grounding interventions."
+ },
+ "vedic-060": {
+  "question": "Why is noon considered the optimal time for the largest meal in Ayurveda?",
+  "options": [
+   "Because it breaks up the workday conveniently",
+   "Because Pitta dosha and digestive fire (agni) are strongest when the sun is highest",
+   "Because eating earlier prevents late-night hunger",
+   "Because Vata time requires heavy food for grounding"
+  ],
+  "correct": 1,
+  "explanation": "Pitta dosha governs transformation and is strongest during 10 AM-2 PM when the sun is highest, making digestive fire (agni) most powerful and capable of processing the main meal."
+ },
+ "vedic-062": {
+  "question": "Which three tastes should a Kapha person emphasize to balance their constitution?",
+  "options": [
+   "Sweet, sour, and salty to provide nourishment",
+   "Pungent, bitter, and astringent to stimulate and lighten",
+   "Sweet, bitter, and astringent to cool and calm",
+   "All six tastes equally in every meal"
+  ],
+  "correct": 1,
+  "explanation": "Kapha heavy, slow, and cool qualities are balanced by pungent, bitter, and astringent tastes, which are light, stimulating, and drying."
+ },
+ "vedic-064": {
+  "question": "What is the fundamental philosophical difference between Vedic astrology understanding of planetary influences and deterministic fate?",
+  "options": [
+   "Vedic astrology claims planets control everything with no human agency",
+   "The chart shows karmic tendencies that can be worked with consciously, not fixed fate",
+   "Vedic astrology denies any planetary influence on human life",
+   "Only remedial measures can change outcomes, consciousness makes no difference"
+  ],
+  "correct": 1,
+  "explanation": "Jyotisha views the birth chart as showing karmic patterns and tendencies, not fixed fate. Consciousness and free will can work with these patterns rather than being mechanically controlled by them."
+ },
+ "vedic-065": {
+  "question": "What was Vivekananda's revolutionary teaching about the relationship between different religions?",
+  "options": [
+   "Hinduism is superior to all other religions",
+   "All religions are different paths to the same truth",
+   "Only Vedanta leads to ultimate realization",
+   "Religion should be abandoned for science"
+  ],
+  "correct": 1,
+  "explanation": "Vivekananda taught that all religions are different paths to the same ultimate truth, promoting religious universalism and mutual respect rather than exclusivism."
+ },
+ "vedic-067": {
+  "question": "What is the core practice of Ramana Maharshi's teaching?",
+  "options": [
+   "Elaborate rituals and mantras",
+   "Studying ancient philosophical texts",
+   "Self-inquiry by asking \"Who am I?\"",
+   "Devotional worship of deities"
+  ],
+  "correct": 2,
+  "explanation": "Ramana Maharshi taught self-inquiry (Atma-vichara) as the most direct path: tracing the I-thought to its source through the question \"Who am I?\" until only pure consciousness remains."
+ },
+ "vedic-070": {
+  "question": "What did Nisargadatta Maharaj identify as the core practice for recognizing your true nature?",
+  "options": [
+   "Performing elaborate rituals daily",
+   "Dwelling in the sense of \"I Am\" before any qualification",
+   "Reading ancient scriptures extensively",
+   "Achieving supernatural powers"
+  ],
+  "correct": 1,
+  "explanation": "Nisargadatta taught dwelling in the bare sense of \"I Am\"—the feeling of existence before any thought qualifies it as this or that—as the direct way to recognize your absolute nature."
+ },
+ "vedic-072": {
+  "question": "What is the primary challenge in transmitting Vedic wisdom to Western culture?",
+  "options": [
+   "Westerners cannot understand Sanskrit words",
+   "Preserving transformative depth while adapting cultural form",
+   "Finding enough teachers to spread the message",
+   "Convincing people to abandon their religions"
+  ],
+  "correct": 1,
+  "explanation": "The central challenge is maintaining the transformative power and philosophical depth of Vedic wisdom while adapting language and presentation to Western culture, avoiding both rigid orthodoxy and superficial dilution."
+ },
+ "vedic-075": {
+  "question": "What is the primary purpose of returning attention to the breath when mind wanders during meditation?",
+  "options": [
+   "To punish yourself for lack of concentration",
+   "To build the muscle of awareness through repeated gentle return",
+   "To stop all thinking permanently",
+   "To achieve supernatural powers"
+  ],
+  "correct": 1,
+  "explanation": "The repeated gentle return of attention when mind wanders is the essence of meditation practice—it builds the capacity for awareness and gradually reveals the consciousness that witnesses thought."
+ },
+ "vedic-078": {
+  "question": "What does the perennial philosophy teach about the relationship between different spiritual traditions?",
+  "options": [
+   "Only one tradition contains the complete truth",
+   "All traditions are equally wrong and should be abandoned",
+   "Different traditions point to the same ultimate truth through different forms",
+   "Traditions should be mixed together for best results"
+  ],
+  "correct": 2,
+  "explanation": "The perennial philosophy recognizes that diverse spiritual traditions, despite different languages and practices, point toward the same ultimate truth—as the Rig Veda states: \"Truth is one; sages call it by many names.\""
+ },
+ "vedic-080": {
+  "question": "What does Sanatana Dharma ultimately point to?",
+  "options": [
+   "A set of Hindu religious beliefs",
+   "The eternal truth underlying all existence, beyond time and culture",
+   "Ancient Indian cultural practices",
+   "A spiritual organization or institution"
+  ],
+  "correct": 1,
+  "explanation": "Sanatana Dharma means eternal truth or law—the timeless principles underlying reality itself, discovered not invented, transcending culture and religion while manifesting through infinite particular forms."
+ }
+}

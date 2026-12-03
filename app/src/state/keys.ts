@@ -1,0 +1,13 @@
+/** Every localStorage key the app reads or writes. Existing users hold data under these names, so none may be renamed or cleared. */
+export const KEYS = {
+  progress: 'gyanmarg-progress',
+  prefs: 'gyanmarg-user',
+  /** Flashcard data from the removed review feature. Carried by export and sync, never cleared. */
+  spacedRepetition: 'gyanmarg-spaced-repetition-v3',
+  /** Habit data from a store that no longer exists. Carried by export only. */
+  habits: 'gyanmarg-habits',
+  /** 'on' while this device is signed in, 'off' after sign-out. Decides whether the sync code loads at boot. */
+  sync: 'gyanmarg-sync',
+} as const;
+
+export const STORE_VERSION = 1;

@@ -174,18 +174,7 @@ Minutes 20+:   Potential for profound states
 **The moment you notice your mind wandered is the moment of practice—not failure.**
       `,
       keyTakeaway: 'Meditation produces measurable brain changes: increased gray matter in regions for learning and emotional regulation, decreased reactivity in stress centers. These changes require consistent practice over weeks.',
-      actionItem: 'Practice breath-focused meditation for 10 minutes. Count breaths 1-10, restart when you lose count. The goal isn\'t to prevent mind-wandering but to notice it and return. Track how many times you restart—this number typically decreases over weeks.',
-      quiz: {
-        question: 'What happens to the amygdala with regular meditation practice?',
-        options: [
-          'It grows larger to handle more emotions',
-          'It shrinks, reducing stress reactivity',
-          'It remains unchanged',
-          'It moves to a different brain location'
-        ],
-        correct: 1,
-        explanation: 'Research shows regular meditation practice reduces gray matter in the amygdala, the brain\'s fear and stress response center, resulting in decreased reactivity to stressors.'
-      }
+      actionItem: 'Practice breath-focused meditation for 10 minutes. Count breaths 1-10, restart when you lose count. The goal isn\'t to prevent mind-wandering but to notice it and return. Track how many times you restart—this number typically decreases over weeks.'
     }
   },
   {
@@ -553,18 +542,7 @@ M - Lips close, humming
 \`\`\`
       `,
       keyTakeaway: 'Mantra repetition is a powerful focus technique that produces measurable neurological changes. The rhythmic repetition gives the mind something to hold, creating concentrated states that quiet mental chatter.',
-      actionItem: 'Practice chanting OM for 5 minutes. Take a deep breath, chant AUM slowly, feel each part vibrate in body (A-belly, U-chest, M-head). Rest in silence after. Notice your state before and after.',
-      quiz: {
-        question: 'What does the word "mantra" literally mean?',
-        options: [
-          'Sacred prayer',
-          'Mind protection/instrument',
-          'Holy chant',
-          'Spiritual song'
-        ],
-        correct: 1,
-        explanation: 'Mantra comes from "manas" (mind) and "tra" (protection or instrument), meaning an instrument for protecting or focusing the mind through repetition of sound.'
-      }
+      actionItem: 'Practice chanting OM for 5 minutes. Take a deep breath, chant AUM slowly, feel each part vibrate in body (A-belly, U-chest, M-head). Rest in silence after. Notice your state before and after.'
     }
   },
   {
@@ -1444,18 +1422,7 @@ Bhakti allows choosing a personal form of the divine:
 - Christ, Buddha, etc.
       `,
       keyTakeaway: 'Bhakti Yoga uses the heart\'s natural capacity for love as a spiritual path. By directing love toward the divine (in whatever form resonates), all emotions become fuel for awakening.',
-      actionItem: 'Find a kirtan (devotional chanting) recording and listen/chant along for 15 minutes. Notice how the repetition and melody affect your emotional state. Bhakti works through feeling, not thinking.',
-      quiz: {
-        question: 'What makes Bhakti Yoga unique among spiritual paths?',
-        options: [
-          'It requires the most intellectual study',
-          'It uses love and emotion as the vehicle for spiritual growth',
-          'It focuses only on physical postures',
-          'It requires complete renunciation of the world'
-        ],
-        correct: 1,
-        explanation: 'Bhakti Yoga is the path of devotion that transforms the heart\'s natural capacity for love into a spiritual practice. It uses emotion—rather than intellect or action—as the primary vehicle for awakening.'
-      }
+      actionItem: 'Find a kirtan (devotional chanting) recording and listen/chant along for 15 minutes. Notice how the repetition and melody affect your emotional state. Bhakti works through feeling, not thinking.'
     }
   },
   {

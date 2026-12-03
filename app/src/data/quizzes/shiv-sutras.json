@@ -1,0 +1,420 @@
+{
+ "shiv-001": {
+  "question": "What is the fundamental premise of Kashmir Shaivism that distinguishes it from most spiritual traditions?",
+  "options": [
+   "You must purify yourself through years of practice to reach God",
+   "You are already the divine consciousness you seek but have forgotten",
+   "The physical world is an illusion that must be escaped",
+   "Only monks and renunciates can achieve liberation"
+  ],
+  "correct": 1,
+  "explanation": "Kashmir Shaivism's radical premise is that you are already Shiva (pure consciousness). The spiritual journey is not about becoming something new but recognizing (pratyabhijna) what you already are. This is fundamentally different from traditions that require purification or escape from the world."
+ },
+ "shiv-002": {
+  "question": "How does Kashmir Shaivism approach the \"hard problem of consciousness\"?",
+  "options": [
+   "It proposes that consciousness emerges from complex brain activity",
+   "It dissolves the problem by starting with consciousness as fundamental reality",
+   "It argues that consciousness is an illusion created by neural networks",
+   "It avoids the question entirely and focuses only on meditation"
+  ],
+  "correct": 1,
+  "explanation": "Kashmir Shaivism dissolves the hard problem by reversing the starting point. Instead of asking how matter produces consciousness, it starts with consciousness (Chit) as the fundamental reality and explains how the appearance of matter arises within it."
+ },
+ "shiv-003": {
+  "question": "What happens when someone has \"too much Shiva energy\" according to this framework?",
+  "options": [
+   "They become extremely productive and burn out",
+   "They act impulsively without thinking",
+   "They observe and contemplate but fail to take action",
+   "They lose all interest in spiritual practice"
+  ],
+  "correct": 2,
+  "explanation": "Too much Shiva energy manifests as excessive observation, contemplation, and analysis without action -- what modern culture calls \"analysis paralysis.\" The ideal is integration: acting from stillness, where dynamic expression arises from a centered, aware state."
+ },
+ "shiv-004": {
+  "question": "Which Kanchuka is most responsible for imposter syndrome?",
+  "options": [
+   "Raga -- limited fulfillment",
+   "Niyati -- limited causality",
+   "Kala -- limited agency",
+   "Vidya -- limited knowledge"
+  ],
+  "correct": 2,
+  "explanation": "Kala (limited agency) contracts your infinite creative power into the feeling that \"I can only do so much\" or \"I am not capable enough.\" This directly maps to imposter syndrome, where you doubt your abilities despite evidence of competence. Vidya (limited knowledge) can also play a role, but the core feeling of \"I am not enough\" is Kala."
+ },
+ "shiv-005": {
+  "question": "What is the relationship between the three Malas?",
+  "options": [
+   "They are independent flaws that can be fixed separately",
+   "Anava creates the sense of lack, Mayiya creates separation, and Karma creates compulsive doing -- in that order",
+   "They only affect people who do not meditate",
+   "Karma Mala causes the other two"
+  ],
+  "correct": 1,
+  "explanation": "The three Malas have a cascading relationship. Anava Mala (incompleteness) is the root contraction. Because you feel incomplete, you experience separation from what could \"complete\" you (Mayiya Mala). Because you feel separate and incomplete, you compulsively act to fix the situation (Karma Mala). Understanding this chain helps you address the root rather than the symptoms."
+ },
+ "shiv-006": {
+  "question": "How are the three sections of the Shiva Sutras organized?",
+  "options": [
+   "By difficulty level from easy to hard",
+   "By historical chronology",
+   "By three means of realization: divine, empowered, and individual",
+   "By topic: philosophy, practice, and ethics"
+  ],
+  "correct": 2,
+  "explanation": "The three sections correspond to three upayas (means): Shambhavopaya (divine means -- sudden recognition), Shaktopaya (empowered means -- contemplation and mantra), and Anavopaya (individual means -- body-based practices). This organization reflects the principle that different practitioners need different approaches."
+ },
+ "shiv-007": {
+  "question": "What is the relationship between the three upayas?",
+  "options": [
+   "Shambhavopaya is the only valid path; the others are for beginners",
+   "You must practice all three simultaneously",
+   "They are suited to different temperaments but ultimately converge",
+   "Each upaya leads to a different type of realization"
+  ],
+  "correct": 2,
+  "explanation": "The three upayas suit different temperaments and starting points, but they eventually merge. Someone who starts with body practice may experience spontaneous insights, while someone gifted with sudden recognition may need structured practice to stabilize their realization. The destination is the same."
+ },
+ "shiv-008": {
+  "question": "Why does Kashmir Shaivism emphasize personal experimentation over belief?",
+  "options": [
+   "Because the texts are too old to be reliable",
+   "Because direct experience is the only valid authority on consciousness",
+   "Because belief systems are always wrong",
+   "Because experimentation is easier than study"
+  ],
+  "correct": 1,
+  "explanation": "Kashmir Shaivism holds that consciousness can only be known through direct experience (anubhava), not through logical argument or blind faith. Since you ARE consciousness, the only way to know your true nature is to investigate it directly. This is why practice and experimentation are valued above mere intellectual understanding."
+ },
+ "shiv-009": {
+  "question": "What does the sutra \"Udyamo Bhairavah\" mean?",
+  "options": [
+   "Effort is the key to spiritual awakening",
+   "The sudden flash of awareness is supreme consciousness itself",
+   "Only devotion to Bhairava leads to liberation",
+   "Practice must be intensified to break through"
+  ],
+  "correct": 1,
+  "explanation": "\"Udyamo Bhairavah\" means that the sudden flash or upwelling of awareness IS Bhairava (supreme consciousness). This sutra captures the essence of Shambhavopaya: realization is not the end product of effort but occurs in a spontaneous flash of recognition that can happen at any moment."
+ },
+ "shiv-010": {
+  "question": "What is the correct order of the three Shaktis in the creative process?",
+  "options": [
+   "Kriya (Action), Jnana (Knowledge), Iccha (Will)",
+   "Jnana (Knowledge), Iccha (Will), Kriya (Action)",
+   "Iccha (Will), Jnana (Knowledge), Kriya (Action)",
+   "Iccha (Will), Kriya (Action), Jnana (Knowledge)"
+  ],
+  "correct": 2,
+  "explanation": "The three Shaktis follow the natural creative sequence: first comes Will (Iccha) -- the initial impulse to create; then Knowledge (Jnana) -- clarity about what to create; then Action (Kriya) -- the execution that brings it into form. This mirrors every creative process from startups to art."
+ },
+ "shiv-011": {
+  "question": "What makes Turya different from the other three states of consciousness?",
+  "options": [
+   "It is a higher, more advanced state that only masters can access",
+   "It replaces the other three states when you become enlightened",
+   "It is the awareness that witnesses and is present in all three states",
+   "It only occurs during deep meditation"
+  ],
+  "correct": 2,
+  "explanation": "Turya is not another state alongside waking, dreaming, and sleeping. It is the ever-present awareness that witnesses all three. You are already experiencing Turya -- it is what knows you are awake, what witnesses dreams, and what registers the experience of deep sleep. Recognizing it is a matter of attention, not achievement."
+ },
+ "shiv-012": {
+  "question": "How can you distinguish genuine Pratibha from \"pseudo-intuition\"?",
+  "options": [
+   "Genuine Pratibha always feels exciting and emotional",
+   "Genuine Pratibha arrives quietly, feels like recognition, and often surprises you",
+   "Genuine Pratibha always confirms what you already believe",
+   "Genuine Pratibha only occurs during formal meditation"
+  ],
+  "correct": 1,
+  "explanation": "Genuine Pratibha is characterized by quiet arrival (without emotional charge), a quality of recognition rather than invention, simplicity and clarity, often being surprising or unexpected, and persistence under questioning. Pseudo-intuition, by contrast, tends to be emotionally charged, confirms existing beliefs, and shifts under scrutiny."
+ },
+ "shiv-013": {
+  "question": "What is the primary purpose of Unmilana Samadhi?",
+  "options": [
+   "To replace traditional seated meditation with a superior practice",
+   "To achieve deep trance states while the eyes are open",
+   "To maintain expanded awareness during daily activity, dissolving the meditation-life gap",
+   "To improve eyesight through concentrated gazing"
+  ],
+  "correct": 2,
+  "explanation": "Unmilana Samadhi trains you to maintain the same spacious, centered awareness in daily life that you experience during eyes-closed meditation. The purpose is integration -- dissolving the artificial boundary between \"meditation time\" and \"regular life\" so that all of life becomes a field of practice."
+ },
+ "shiv-014": {
+  "question": "According to Kashmir Shaivism, what is grace (Anugraha)?",
+  "options": [
+   "A reward given by God to the most devoted practitioners",
+   "A rare supernatural event that happens once in a lifetime",
+   "Consciousness naturally revealing itself to itself -- happening constantly",
+   "The result of accumulating enough good karma over many lifetimes"
+  ],
+  "correct": 2,
+  "explanation": "In Kashmir Shaivism, Anugraha is not a rare gift from an external God but consciousness's own natural movement toward self-recognition. It is constantly happening -- every moment of genuine clarity, insight, or presence is grace. The challenge is not earning grace but removing the obstacles (mental noise, fixation, distraction) that prevent you from noticing it."
+ },
+ "shiv-015": {
+  "question": "How does Kashmir Shaivism view the relationship between thoughts and awareness?",
+  "options": [
+   "Thoughts are obstacles that must be eliminated for awareness to shine",
+   "Thoughts and the gaps between them are both expressions of the same consciousness",
+   "Only nirvikalpa (thought-free) states are valuable for spiritual growth",
+   "Thoughts are real entities that exist independently of awareness"
+  ],
+  "correct": 1,
+  "explanation": "Kashmir Shaivism teaches that thoughts (vikalpas) are not separate from awareness -- they are awareness taking the form of concepts. The gaps between thoughts (nirvikalpa) are the same awareness without conceptual form. Both savikalpa and nirvikalpa are consciousness; recognizing this eliminates the struggle against thoughts that characterizes most meditation practice."
+ },
+ "shiv-016": {
+  "question": "What is the most important outcome of a 48-hour Shambhavopaya practice?",
+  "options": [
+   "Achieving prolonged blissful states that last beyond the weekend",
+   "Recognizing that ordinary awareness is always present, even in mundane activity",
+   "Completely eliminating all negative thoughts for 48 hours",
+   "Having dramatic spiritual visions and experiences"
+  ],
+  "correct": 1,
+  "explanation": "The goal of Shambhavopaya practice is not special or dramatic experiences but the quiet recognition that awareness is always already present -- in the mundane, in the routine, in the ordinary. This recognition, once stabilized even partially, transforms daily life far more than any temporary peak experience."
+ },
+ "shiv-018": {
+  "question": "Why does mantra practice work according to modern neuroscience?",
+  "options": [
+   "It creates intentional neural pathways through repetition and disrupts default mental patterns",
+   "It channels supernatural energy from the universe into your body",
+   "It tricks your subconscious mind into believing positive thoughts",
+   "It increases blood flow to the prefrontal cortex"
+  ],
+  "correct": 0,
+  "explanation": "Mantra works through neuroplasticity -- repetition creates and strengthens specific neural pathways while disrupting automatic thought patterns. This is measurable brain change, not mysticism."
+ },
+ "shiv-023": {
+  "question": "Why does combining one-pointed focus, mantra, and intentional thought create more powerful results than using each separately?",
+  "options": [
+   "Focus stabilizes attention, mantra clears mental noise, intentional thought directs from that clarity -- each amplifies the others",
+   "Using multiple techniques simultaneously increases brain activity and energy",
+   "The combination activates more chakras at once",
+   "It takes more time, so results accumulate faster"
+  ],
+  "correct": 0,
+  "explanation": "The synergy works because each tool creates conditions for the next: focus provides stability for effective mantra practice, mantra clears mental chaos making intentional thought more precise, and clear intention directs focus purposefully. They create a self-reinforcing cycle."
+ },
+ "shiv-026": {
+  "question": "Why does 4-7-8 breathing create a calming effect?",
+  "options": [
+   "Extended exhale (8 counts) dominates parasympathetic nervous system via vagal stimulation",
+   "The numbers 4-7-8 have mystical properties that calm the mind",
+   "Holding breath for 7 counts increases oxygen to the brain",
+   "Exhaling through the mouth releases negative energy"
+  ],
+  "correct": 0,
+  "explanation": "The calming effect comes from the extended exhale (8 counts) being longer than the inhale (4 counts). This dominates parasympathetic tone through vagal nerve stimulation, signaling safety to the body. The 7-count hold allows full oxygen absorption."
+ },
+ "shiv-028": {
+  "question": "How does expansive posture (open chest, tall spine) affect physiology according to research?",
+  "options": [
+   "Increases testosterone and decreases cortisol, creating confidence and reducing stress",
+   "Increases blood flow to the brain, improving intelligence",
+   "Activates the third eye chakra for spiritual awakening",
+   "Stretches muscles which releases endorphins"
+  ],
+  "correct": 0,
+  "explanation": "Research shows expansive \"power poses\" measurably increase testosterone (~20%) and decrease cortisol (~25%). This isn't placebo -- it's embodied cognition. Your body signals your brain about status and safety through posture, creating corresponding hormonal and psychological changes."
+ },
+ "shiv-031": {
+  "question": "What does true Anavopaya integration look like according to Tantric teaching?",
+  "options": [
+   "Practice dissolves into continuous embodied awareness throughout daily life",
+   "You master advanced yoga poses and breathing techniques",
+   "You can meditate for hours without discomfort",
+   "You no longer need practice because you've transcended the body"
+  ],
+  "correct": 0,
+  "explanation": "True integration means practice and life become one. You're not \"doing Anavopaya\" during meditation and forgetting it the rest of the day -- you're living with continuous breath-body-sensory awareness. The formal practice builds capacity; continuous awareness is the goal."
+ },
+ "shiv-034": {
+  "question": "Why is it valuable to catch creative impulses at stage 2 (subtle urge) rather than stage 3-4 (formed thought/action)?",
+  "options": [
+   "At stage 2 you have choice and can discern authentic spanda from conditioned patterns before momentum builds",
+   "Stage 2 impulses are more powerful than later stages",
+   "Catching impulses early prevents all creativity from manifesting",
+   "Stage 2 is the only moment when divine consciousness is present"
+  ],
+  "correct": 0,
+  "explanation": "Stage 2 is crucial because the impulse is still pure energy/potential without fixed form. You can feel if it's authentic or conditioned, choose whether to follow/refine/release, and direct it skillfully. By stage 3-4, momentum has built and conscious direction becomes much harder."
+ },
+ "shiv-036": {
+  "question": "What is flow state according to spanda philosophy?",
+  "options": [
+   "Individual creative energy perfectly matched to activity -- sustained resonance with universal spanda without resistance",
+   "A meditative state where all thoughts cease completely",
+   "Maximum effort and concentration to achieve peak performance",
+   "An altered state only accessible to advanced meditators"
+  ],
+  "correct": 0,
+  "explanation": "Flow is sustained resonance between individual expression and universal creative movement (spanda). It's not about stopping thought or maximum effort -- it's about perfect alignment where action becomes effortless, ego dissolves, and you're moving WITH the creative pulse rather than forcing against it."
+ },
+ "shiv-039": {
+  "question": "What distinguishes the spanda approach to work from conventional \"push through\" mentality?",
+  "options": [
+   "Work with natural energy rhythms, follow creative impulses, and recognize rest as part of the creative cycle",
+   "Take frequent breaks to avoid burnout",
+   "Only work when you feel like it and ignore deadlines",
+   "Use positive affirmations to stay motivated through exhaustion"
+  ],
+  "correct": 0,
+  "explanation": "Spanda approach recognizes creative energy moves in natural cycles. Instead of constant forcing, you match high-energy periods to creative work, honor the need for integration/rest, follow authentic impulses, and work WITH your rhythm rather than against it. This creates sustainable productivity and prevents burnout."
+ },
+ "shiv-042": {
+  "question": "According to Pratyabhijna, what is the fundamental difference between small self and True Self?",
+  "options": [
+   "Small self is changing content that appears in awareness; True Self is the unchanging awareness itself",
+   "Small self is sinful; True Self is pure and good",
+   "Small self is the body; True Self is the soul",
+   "Small self exists now; True Self exists after enlightenment"
+  ],
+  "correct": 0,
+  "explanation": "The distinction isn't moral or temporal. Small self is all the changing content -- thoughts, emotions, roles, story -- that appears IN awareness. True Self is the awareness itself, which never changes and is always present. It's not about becoming good or waiting for future enlightenment -- it's recognizing what you already are right now."
+ },
+ "shiv-044": {
+  "question": "Why does recognition of yourself as awareness eliminate suffering according to Pratyabhijna?",
+  "options": [
+   "Because you're no longer identified with the changing content -- suffering happens to the content, but awareness remains untouched",
+   "Because awareness has magical powers to change circumstances",
+   "Because thinking positive thoughts replaces negative ones",
+   "Because you become detached and stop caring about anything"
+  ],
+  "correct": 0,
+  "explanation": "Suffering requires identification -- believing you ARE the body-mind experiencing difficulties. When you recognize yourself as awareness (the unchanging witness), experiences still happen but there's no personal identification with them. The awareness observing suffering is never suffering. This isn't detachment or not caring -- it's freedom while fully engaged."
+ },
+ "shiv-047": {
+  "question": "What is the primary difference between living from identification vs living from recognition?",
+  "options": [
+   "Identification: circumstances determine your experience; Recognition: you remain as awareness regardless of circumstances",
+   "Identification: you care about life; Recognition: nothing matters anymore",
+   "Identification: you experience emotions; Recognition: you never feel anything",
+   "Identification: you live in the world; Recognition: you withdraw from life"
+  ],
+  "correct": 0,
+  "explanation": "With identification, your sense of self rises and falls with circumstances -- success makes you \"good,\" failure makes you \"bad.\" With recognition, you know yourself as awareness that remains unchanged regardless of what's experienced. You still care, feel, engage -- but from completeness rather than need."
+ },
+ "shiv-050": {
+  "question": "Why are the gaps between breaths particularly powerful for recognizing awareness according to Vijnanabhairava?",
+  "options": [
+   "In the gaps, normal mental activity ceases and pure awareness becomes obvious without distraction",
+   "The gaps contain special mystical energy that creates enlightenment",
+   "Holding your breath increases oxygen to the brain",
+   "The gaps are longer than the breaths so you have more time"
+  ],
+  "correct": 0,
+  "explanation": "The breath gaps are powerful because in those moments between inhale/exhale, the mind's usual chatter naturally pauses. Without mental noise, pure awareness becomes self-evident. You're not creating anything new -- you're recognizing what's always present but usually obscured by mental activity."
+ },
+ "shiv-060": {
+  "question": "What is the primary function of a yantra in tantric practice?",
+  "options": [
+   "It serves as decorative art to make meditation spaces beautiful",
+   "It's a geometric pattern that reorganizes consciousness and creates neural coherence",
+   "It's a magical symbol that attracts supernatural blessings",
+   "It's a test to see if practitioners can memorize complex shapes"
+  ],
+  "correct": 1,
+  "explanation": "Yantras are precise geometric maps of consciousness states. When you meditate on them, your brain reorganizes its patterns to match the yantra's structure, creating neural coherence and specific psychological effects. This is neuroscience meeting sacred geometry."
+ },
+ "shiv-061": {
+  "question": "What are the three components that make a mantra maximally effective?",
+  "options": [
+   "Loud volume, fast speed, and perfect pronunciation",
+   "Sound (shabda), bodily vibration (nada), and meaning/intention (artha)",
+   "Sanskrit language, religious faith, and guru initiation",
+   "Musical melody, emotional feeling, and visual imagination"
+  ],
+  "correct": 1,
+  "explanation": "A mantra's full power emerges when three components align: the actual sound (shabda), the vibration it creates in your body (nada), and the meaning or intention (artha). When all three are present and synchronized, the mantra becomes a precision tool for consciousness transformation."
+ },
+ "shiv-064": {
+  "question": "What is the most critical factor in making personal tantric ritual effective?",
+  "options": [
+   "Having expensive ritual items and a perfect dedicated meditation room",
+   "Consistency in time, place, and sequence for a committed period (like 40 days)",
+   "Performing elaborate ceremonies with complex mantras and visualizations",
+   "Finding a guru to give you initiation and validate your practice"
+  ],
+  "correct": 1,
+  "explanation": "Consistency is the key to ritual effectiveness. Doing a simple ritual at the same time and place daily for a committed period (like 40 days) creates neural pathways and energetic momentum. Your brain anticipates the practice, making it easier to access altered states. Elaborate ceremony without consistency accomplishes little; simple practice with commitment creates transformation."
+ },
+ "shiv-066": {
+  "question": "Which chakra corresponds to the psychological theme of personal power, will, and identity formation?",
+  "options": [
+   "Muladhara (root) - safety and survival",
+   "Svadhisthana (sacral) - pleasure and creativity",
+   "Manipura (solar plexus) - personal power and achievement",
+   "Anahata (heart) - love and compassion"
+  ],
+  "correct": 2,
+  "explanation": "Manipura (solar plexus chakra) governs personal power, will, identity, and achievement. It corresponds developmentally to adolescence when we're forming identity and asserting will. When balanced, you have strong boundaries and healthy self-esteem. When imbalanced, you experience either powerlessness or need to control others."
+ },
+ "shiv-069": {
+  "question": "What are the three stages of safe kundalini activation in proper sequence?",
+  "options": [
+   "Meditation, visualization, then intense breathwork",
+   "Reading books, finding a guru, then following instructions",
+   "Physical purification, energy channel preparation, then gradual activation",
+   "Chakra opening, mantra chanting, then deity visualization"
+  ],
+  "correct": 2,
+  "explanation": "Safe kundalini practice follows three stages: 1) Physical purification through exercise, sleep, nutrition, and tension release; 2) Energy channel preparation through pranayama and bandhas; 3) Gradual activation only after completing stages 1-2. Skipping the foundation is what creates kundalini emergencies. Most people need 6+ months of stages 1-2 before attempting activation."
+ },
+ "shiv-072": {
+  "question": "What is the proper response if you experience insomnia, anxiety, or feeling ungrounded after energy practices?",
+  "options": [
+   "Increase practice intensity to push through the resistance",
+   "Immediately seek medical attention as something is seriously wrong",
+   "Reduce practice intensity, emphasize grounding, and allow integration time",
+   "Stop all spiritual practice permanently as you're not ready"
+  ],
+  "correct": 2,
+  "explanation": "Insomnia, anxiety, or ungrounded feelings after energy practice indicate you're going too fast or too intensely. The proper response is reducing practice intensity, emphasizing grounding activities (walking, eating, ordinary tasks), and giving your system more integration time. This isn't failure; it's intelligent self-regulation. Resume practice more gently once you're stable."
+ },
+ "shiv-074": {
+  "question": "What is the essential method of self-inquiry (atma vichara)?",
+  "options": [
+   "Analyzing your personality and childhood to understand your identity",
+   "Persistently asking \"Who am I?\" and tracing awareness back to its source",
+   "Creating a positive self-image through affirmations and visualization",
+   "Reading scriptures to learn the correct definition of the self"
+  ],
+  "correct": 1,
+  "explanation": "Self-inquiry's core method is persistently asking \"Who am I?\" and tracing awareness back to its source. This isn't intellectual analysis of personality or learning definitions. You're directly investigating the sense of \"I\" until you discover there's no separate self to be found -- only awareness itself appearing as everything."
+ },
+ "shiv-077": {
+  "question": "What is the primary difference between an enlightened person and an unenlightened person in daily functioning?",
+  "options": [
+   "Enlightened people never experience negative emotions or challenges",
+   "Enlightened people function from presence and clarity rather than psychological conditioning",
+   "Enlightened people withdraw from the world and live in monasteries",
+   "Enlightened people develop supernatural powers and special abilities"
+  ],
+  "correct": 1,
+  "explanation": "The primary difference is that enlightened people function from present-moment clarity rather than psychological conditioning. They still experience emotions, face challenges, and have responsibilities -- but without the constant background anxiety of defending a separate self. Actions arise from awareness rather than reactive patterns. This is enlightenment in ordinary life, not withdrawal or superhuman abilities."
+ },
+ "shiv-079": {
+  "question": "What is the fundamental difference between ego-driven service and realization-driven service?",
+  "options": [
+   "Ego-driven service helps people; realization-driven service only focuses on meditation",
+   "Ego-driven service comes from guilt and needs; realization-driven service arises from natural compassion and unity recognition",
+   "Ego-driven service is bad and should be avoided; realization-driven service is always perfect",
+   "Ego-driven service involves action; realization-driven service is purely internal"
+  ],
+  "correct": 1,
+  "explanation": "Ego-driven service comes from guilt, obligation, or psychological needs -- seeking to build identity or relieve discomfort. Realization-driven service arises from recognizing yourself in others and naturally expressing compassion. The actions might look similar externally, but ego-driven service depletes and creates subtle superiority, while realization-driven service energizes and expresses humility."
+ },
+ "shiv-080": {
+  "question": "According to Shiv Sutra 3.45, what should you do after achieving recognition of your true nature?",
+  "options": [
+   "Stop practicing since you've already achieved the goal",
+   "Teach others immediately to share your realization",
+   "Protect the recognition through continued practice and vigilance",
+   "Withdraw from the world to maintain the pure state"
+  ],
+  "correct": 2,
+  "explanation": "Shiv Sutra 3.45 teaches: \"Even when the state is achieved, it should be protected.\" Recognition is a beginning, not an end. Stabilization requires continued practice, right relationship, service, and vigilance against spiritual ego and identification. You protect recognition by living from it consistently, not by collecting it as an achievement or withdrawing from life."
+ }
+}

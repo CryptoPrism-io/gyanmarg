@@ -1,0 +1,618 @@
+{
+ "mus-002": {
+  "question": "What is the interval pattern of a major scale?",
+  "options": [
+   "Whole-Whole-Half-Whole-Whole-Whole-Half",
+   "Whole-Half-Whole-Whole-Half-Whole-Whole",
+   "Half-Whole-Whole-Half-Whole-Whole-Whole",
+   "Whole-Whole-Whole-Half-Whole-Whole-Half"
+  ],
+  "correct": 0,
+  "explanation": "The major scale follows W-W-H-W-W-W-H, creating the bright, resolved sound associated with happiness and completion in Western music."
+ },
+ "mus-003": {
+  "question": "What time signature is used in approximately 90% of popular music?",
+  "options": [
+   "4/4 (four quarter-note beats per measure)",
+   "3/4 (three quarter-note beats per measure)",
+   "6/8 (six eighth-note beats per measure)",
+   "5/4 (five quarter-note beats per measure)"
+  ],
+  "correct": 0,
+  "explanation": "4/4 time, also called common time, dominates popular music because it feels natural, creates easy groove, and is highly danceable."
+ },
+ "mus-005": {
+  "question": "What does ADSR stand for in sound design?",
+  "options": [
+   "Attack, Decay, Sustain, Release",
+   "Amplitude, Duration, Sound, Reverb",
+   "Audio, Delay, Synthesis, Rhythm",
+   "Acoustic, Digital, Stereo, Recording"
+  ],
+  "correct": 0,
+  "explanation": "ADSR describes how a sound evolves over time: how quickly it starts (Attack), drops (Decay), holds (Sustain), and fades (Release)."
+ },
+ "mus-006": {
+  "question": "What is the primary difference between a verse and a chorus in pop song structure?",
+  "options": [
+   "The chorus repeats the same lyrics and melody, while verses change lyrics but keep the same melody",
+   "Verses are always louder than choruses",
+   "Choruses use more complex chords than verses",
+   "Verses are shorter than choruses"
+  ],
+  "correct": 0,
+  "explanation": "Choruses provide the repeated emotional hook with the same lyrics/melody, while verses advance the narrative with new lyrics over the same melodic structure."
+ },
+ "mus-007": {
+  "question": "What is the primary risk when too many instruments occupy the same frequency range?",
+  "options": [
+   "The mix becomes muddy and unclear, with elements fighting for sonic space",
+   "The song becomes too loud and aggressive",
+   "The arrangement sounds too simple and boring",
+   "The rhythm section loses its groove"
+  ],
+  "correct": 0,
+  "explanation": "When multiple instruments compete in the same frequency range, they mask each other, creating a muddy mix where individual elements lose clarity."
+ },
+ "mus-008": {
+  "question": "What is the primary purpose of the mastering stage in music production?",
+  "options": [
+   "Final polish, loudness optimization, and ensuring the mix translates well across all playback systems",
+   "Recording all the instrumental and vocal performances",
+   "Writing the melody and chord progression for the song",
+   "Creating the arrangement and choosing instruments"
+  ],
+  "correct": 0,
+  "explanation": "Mastering is the final stage where an engineer applies subtle EQ, compression, and loudness processing to ensure the finished mix sounds professional on all playback systems."
+ },
+ "mus-010": {
+  "question": "A composer wants to create a sense of heroism and grandeur at the opening of a film score. Which interval would best achieve this effect?",
+  "options": [
+   "Perfect 5th -- open, powerful, and bold",
+   "Minor 2nd -- creates menacing tension",
+   "Tritone -- unstable and comedic",
+   "Minor 3rd -- tender and lullaby-like"
+  ],
+  "correct": 0,
+  "explanation": "The perfect 5th conveys heroism and open space, which is why John Williams uses it for the Star Wars theme. The minor 2nd suggests menace (Jaws), the tritone suggests instability, and the minor 3rd suggests tenderness."
+ },
+ "mus-011": {
+  "question": "A songwriter writes a 4-bar melody that ends on an unresolved note, then writes another 4-bar melody that starts similarly but ends on the home note. What structure have they created?",
+  "options": [
+   "A motif followed by a sequence",
+   "A parallel period with antecedent and consequent phrases",
+   "A through-composed melody",
+   "A retrograde inversion"
+  ],
+  "correct": 1,
+  "explanation": "This describes a parallel period -- two paired phrases where the consequent begins like the antecedent but resolves to a different (stable) ending. This question-and-answer structure is the most common melodic organization in Western music."
+ },
+ "mus-013": {
+  "question": "A film composer layers the hero's theme (ascending major melody) against the villain's theme (descending minor melody) during a confrontation scene. What contrapuntal principle makes this effective?",
+  "options": [
+   "Parallel motion reinforcing the same emotion",
+   "Contrary motion between independent melodies creating dramatic conflict",
+   "Unison doubling for maximum volume",
+   "Rhythmic augmentation of a single motif"
+  ],
+  "correct": 1,
+  "explanation": "Contrary motion -- where one melody ascends while another descends -- is a fundamental counterpoint principle. When applied to contrasting character themes, the musical opposition mirrors the dramatic conflict on screen."
+ },
+ "mus-015": {
+  "question": "A student is stuck trying to write a melody because there are too many possible note choices. Which approach would most effectively overcome this creative block?",
+  "options": [
+   "Study more music theory before attempting to write",
+   "Use constraints like limiting to 5 notes of a pentatonic scale to reduce choice paralysis",
+   "Copy an existing melody and change a few notes",
+   "Wait for inspiration to strike naturally"
+  ],
+  "correct": 1,
+  "explanation": "Constraints paradoxically boost creativity by removing the paralysis of infinite choice. Limiting to a pentatonic scale (as Bobby McFerrin demonstrates) makes it nearly impossible to produce dissonant results while still allowing melodic freedom."
+ },
+ "mus-016": {
+  "question": "A student composes a 16-bar melody but it feels random and hard to remember. Which revision strategy would most improve its coherence?",
+  "options": [
+   "Add more notes to fill every beat",
+   "Ensure the opening motif returns (varied) throughout all four phrases, creating thematic unity",
+   "Transpose the entire melody to a different key",
+   "Speed up the tempo to make it more exciting"
+  ],
+  "correct": 1,
+  "explanation": "Motivic unity -- threading the opening motif through all phrases via sequence, inversion, and fragmentation -- is the primary technique for making a melody feel coherent. Random melodies lack this thematic thread."
+ },
+ "mus-018": {
+  "question": "A film composer wants to create an uneasy, searching quality for a scene where a character wanders through uncertain territory. Which time signature would best support this mood?",
+  "options": [
+   "4/4 -- steady and predictable",
+   "5/4 -- asymmetric grouping creates a loping, unresolved feel",
+   "3/4 -- elegant waltz feel",
+   "6/8 -- galloping and energetic"
+  ],
+  "correct": 1,
+  "explanation": "5/4 creates an asymmetric, searching quality because the uneven beat grouping (3+2 or 2+3) prevents the listener from settling into a comfortable pattern. This mirrors the character's uncertainty, as heard in The Last of Us score."
+ },
+ "mus-019": {
+  "question": "A producer programs a drum pattern where every note lands perfectly on the beat. It sounds correct but lifeless. What is the most effective way to add groove?",
+  "options": [
+   "Increase the volume of all drum hits",
+   "Add more instruments playing on the beat",
+   "Shift some hi-hat and snare hits to off-beat positions, adding syncopation",
+   "Speed up the tempo significantly"
+  ],
+  "correct": 2,
+  "explanation": "Syncopation -- displacing some hits to off-beat positions -- is the primary technique for transforming rigid, lifeless beats into grooves that make listeners move. Research shows medium syncopation produces the maximum groove response."
+ },
+ "mus-021": {
+  "question": "A producer creates a beat with perfectly quantized drums at an ideal tempo, but listeners say it feels 'robotic' and 'lifeless.' What is the most likely missing element?",
+  "options": [
+   "The beat needs more instruments and layers",
+   "Human microtiming variations -- slight deviations from the grid that create a natural, grooving feel",
+   "The tempo is wrong for the genre",
+   "The melody over the beat is not catchy enough"
+  ],
+  "correct": 1,
+  "explanation": "Research shows that perfectly quantized rhythms lack groove because they eliminate the natural microtiming variations (10-40ms deviations) that human players introduce. Moderate timing imperfection is what creates the 'pocket' that makes music feel alive."
+ },
+ "mus-023": {
+  "question": "When transcribing a funk drum pattern, you notice that most snare hits fall clearly on beats 2 and 4, but there are additional very quiet snare sounds between the main beats. What are these quiet hits called?",
+  "options": [
+   "Accent notes",
+   "Crash hits",
+   "Ghost notes -- very soft hits that fill space between main beats",
+   "Rim shots"
+  ],
+  "correct": 2,
+  "explanation": "Ghost notes are extremely quiet drum hits (typically on snare) that fill the space between main beats. They are felt more than heard, but they are crucial to the groove feel of funk, hip-hop, and R&B drumming."
+ },
+ "mus-024": {
+  "question": "A producer creates a solid 8-bar drum loop for Section A. For Section B, they want to increase energy without changing the tempo. Which combination of techniques would be most effective?",
+  "options": [
+   "Just make everything louder",
+   "Double the hi-hat from eighth notes to sixteenth notes and add an additional percussion layer",
+   "Remove the snare entirely for surprise",
+   "Slow down the tempo to create contrast"
+  ],
+  "correct": 1,
+  "explanation": "Doubling the hi-hat subdivision increases rhythmic density and energy, while adding a new percussion layer creates textural development. These two changes together build intensity without changing tempo, volume, or the fundamental groove character."
+ },
+ "mus-026": {
+  "question": "A songwriter wants a chord that sounds smooth and mellow for an R&B verse but needs more warmth than a plain minor triad. Which chord type would best serve this need?",
+  "options": [
+   "Dominant 7th -- bluesy and tense",
+   "Minor 7th -- smooth, warm, and relaxed",
+   "Diminished 7th -- dark and suspenseful",
+   "Augmented -- dreamlike and otherworldly"
+  ],
+  "correct": 1,
+  "explanation": "The minor 7th chord takes the gentle quality of a minor triad and softens it further with the added minor 7th, creating the smooth, warm, relaxed character that defines R&B harmony. Artists like D'Angelo and Stevie Wonder rely on it extensively."
+ },
+ "mus-027": {
+  "question": "A songwriter in C major wants to add a moment of cinematic drama at the end of the chorus. Which borrowed chord would most effectively create this shift?",
+  "options": [
+   "G major (V) -- the dominant chord for standard resolution",
+   "Ab major (bVI) -- borrowed from the parallel minor for dramatic, cinematic effect",
+   "D minor (ii) -- standard diatonic pre-dominant",
+   "C major (I) -- returning to the tonic for stability"
+  ],
+  "correct": 1,
+  "explanation": "The bVI chord (Ab in the key of C) is the most commonly used borrowed chord for cinematic drama. It creates a powerful harmonic surprise because it introduces notes foreign to the key, shifting the emotional ground beneath the listener."
+ },
+ "mus-029": {
+  "question": "A composer ends a phrase with a V chord instead of resolving to I, creating a sense of incompleteness. What type of cadence is this?",
+  "options": [
+   "Authentic cadence -- complete and final",
+   "Plagal cadence -- the 'Amen' ending",
+   "Half cadence -- a pause that implies continuation",
+   "Deceptive cadence -- an unexpected resolution"
+  ],
+  "correct": 2,
+  "explanation": "A half cadence ends on the V chord, creating a musical 'comma' -- a pause that feels incomplete and implies that more music will follow. It is the harmonic equivalent of asking a question and leaving it hanging."
+ },
+ "mus-031": {
+  "question": "A songwriter wants to make their verse progression (C - Am - F - G) sound more sophisticated without changing the basic emotional journey. What is the most effective first step?",
+  "options": [
+   "Change the key to something more complex",
+   "Replace each triad with its corresponding seventh chord (Cmaj7 - Am7 - Fmaj7 - G7)",
+   "Add more chords to the progression",
+   "Play the chords faster"
+  ],
+  "correct": 1,
+  "explanation": "Upgrading triads to seventh chords adds harmonic sophistication while preserving the fundamental emotional character of the progression. The added 7ths create warmth and complexity without changing the chord roots or basic movement."
+ },
+ "mus-032": {
+  "question": "A student writes a 32-bar progression where all four sections use the same harmonic rhythm (one chord per bar) and the same chord types (all triads). What TWO changes would most improve the piece?",
+  "options": [
+   "Change the key and add more bars",
+   "Vary the harmonic rhythm between sections and upgrade some triads to seventh chords for color",
+   "Add a melody on top and increase the tempo",
+   "Remove some chords to create more space"
+  ],
+  "correct": 1,
+  "explanation": "Varying harmonic rhythm creates dynamic contrast between sections (slow for meditation, fast for climax), while upgrading triads to seventh chords adds harmonic sophistication and emotional nuance. These two changes address the piece's lack of variety and color."
+ },
+ "mus-034": {
+  "question": "An arranger wants to add warmth and emotional depth to a pop ballad's bridge section without overwhelming the singer. Which instrument choice would best achieve this?",
+  "options": [
+   "Full brass section playing fortissimo",
+   "Cellos playing a sustained countermelody in their mid-range",
+   "Electric guitar with heavy distortion",
+   "Timpani rolls for dramatic effect"
+  ],
+  "correct": 1,
+  "explanation": "Cellos in their mid-range produce the warm, vocal quality closest to the human voice, adding emotional depth without competing with the singer for frequency space or attention. This is why cello is the go-to arrangement choice for emotional ballad sections."
+ },
+ "mus-035": {
+  "question": "A producer's mix sounds muddy and unclear despite having a good melody and chord progression. Multiple instruments are competing in the same frequency range. What is the most effective solution?",
+  "options": [
+   "Make everything louder to increase clarity",
+   "Add more instruments to fill the gaps",
+   "Separate instruments into different frequency ranges so each has its own space",
+   "Speed up the tempo to create more energy"
+  ],
+  "correct": 2,
+  "explanation": "When multiple instruments occupy the same frequency range (especially 200-500 Hz), they mask each other and create muddiness. The solution is frequency separation -- using EQ and arrangement choices to give each instrument its own space in the frequency spectrum."
+ },
+ "mus-037": {
+  "question": "A songwriter has a verse and chorus that sound almost identical in energy and instrumentation. Listeners say the song feels 'flat' and 'monotonous.' What is the most important arrangement fix?",
+  "options": [
+   "Speed up the tempo to create more energy",
+   "Add more instruments to both sections equally",
+   "Reduce elements in the verse so the chorus feels bigger by contrast",
+   "Change the melody of the chorus"
+  ],
+  "correct": 2,
+  "explanation": "The fundamental principle of arrangement is contrast between sections. If the verse and chorus have similar energy, reducing elements in the verse (pulling back drums, removing layers) automatically makes the chorus feel bigger and more impactful without changing the chorus itself."
+ },
+ "mus-039": {
+  "question": "When analyzing Billie Eilish's 'bad guy,' a student notes that the chorus feels impactful despite having very few instruments. What arrangement principle best explains this?",
+  "options": [
+   "More instruments always equals more impact",
+   "The sparse verse creates contrast that makes even a simple bass drop feel powerful",
+   "The impact comes from the vocal melody, not the arrangement",
+   "Modern production techniques compensate for minimal instrumentation"
+  ],
+  "correct": 1,
+  "explanation": "The power of 'bad guy's' chorus comes from contrast with the extremely sparse verse. When the bass synth enters, the relative change in density and low-frequency energy creates more perceived impact than adding many instruments over an already dense arrangement would."
+ },
+ "mus-040": {
+  "question": "An arrangement has 8 instruments playing in every section from intro to outro. The songwriter says the chorus does not feel impactful enough. Without adding any new instruments, what is the most effective fix?",
+  "options": [
+   "Make all 8 instruments play louder in the chorus",
+   "Change the chord progression of the chorus",
+   "Remove several instruments from the verse so the same 8 instruments in the chorus feel bigger by contrast",
+   "Speed up the tempo during the chorus"
+  ],
+  "correct": 2,
+  "explanation": "The core principle of arrangement is contrast. If every section has the same instrumentation, nothing stands out. Removing instruments from the verse creates headroom, and when those same 8 instruments return in the chorus, the relative increase in density makes the chorus feel dramatically more powerful."
+ },
+ "mus-042": {
+  "question": "You want to create a sound that starts bright and gradually becomes darker and more muffled over 4 seconds. Which synthesis technique achieves this?",
+  "options": [
+   "Increase the oscillator pitch over time",
+   "Apply a slow-closing envelope to the low-pass filter cutoff frequency",
+   "Add more oscillators gradually",
+   "Increase the resonance to maximum"
+  ],
+  "correct": 1,
+  "explanation": "A low-pass filter envelope that starts open (bright) and closes over time (darker) creates exactly this effect. This is one of the most common and powerful techniques in subtractive synthesis."
+ },
+ "mus-043": {
+  "question": "A producer wants to create a metallic, bell-like sound with inharmonic overtones. Which synthesis method is best suited?",
+  "options": [
+   "Subtractive synthesis with a low-pass filter",
+   "FM synthesis, which naturally produces metallic and inharmonic timbres through frequency modulation",
+   "Simple additive synthesis with three sine waves",
+   "Wavetable synthesis with a basic saw wave table"
+  ],
+  "correct": 1,
+  "explanation": "FM synthesis naturally produces complex, inharmonic spectra that sound metallic and bell-like. This is why the Yamaha DX7 became famous for its electric piano and bell patches -- the FM algorithm inherently creates these timbral qualities."
+ },
+ "mus-045": {
+  "question": "What makes modular synthesis fundamentally different from a traditional synthesizer?",
+  "options": [
+   "Modular synthesizers are louder",
+   "Modular synthesizers have no fixed signal path -- every connection must be made by the user, allowing any module to connect to any other",
+   "Modular synthesizers can only make noise sounds",
+   "Modular synthesizers don't use oscillators"
+  ],
+  "correct": 1,
+  "explanation": "The defining feature of modular synthesis is the absence of a fixed signal path. In a traditional synth, oscillator always feeds filter always feeds amplifier. In a modular system, you decide every connection, enabling routing combinations that create unique and often surprising results."
+ },
+ "mus-047": {
+  "question": "A producer relies entirely on factory presets and wonders why their tracks sound like everyone else's. What's the most effective path to a unique sound?",
+  "options": [
+   "Buy more expensive synthesizers",
+   "Use presets as starting points, then modify them heavily with processing, layering, resampling, and automation to create personalized variations",
+   "Only use analog hardware synthesizers",
+   "Avoid all presets and only use sine waves"
+  ],
+  "correct": 1,
+  "explanation": "Presets are useful starting points, but signature sounds come from personal modification. Processing, layering, resampling, and automation transform generic presets into unique sonic fingerprints. The goal isn't to avoid presets but to never use them unmodified."
+ },
+ "mus-048": {
+  "question": "You need to create a sound for a massive door opening in a sci-fi film. Which layering approach would be most effective?",
+  "options": [
+   "A single sine wave at a low frequency",
+   "Layer a filtered noise sweep (air/hydraulics), a low-frequency sub rumble (weight/mass), a metallic scrape (contact sound), and a reverb tail (space size)",
+   "Use a pre-made door sound effect without modification",
+   "Record a real door and pitch it down"
+  ],
+  "correct": 1,
+  "explanation": "Professional sound design layers multiple elements that each represent a physical component of the sound: air movement (noise), mass (sub), material contact (metallic), and environment (reverb). This layered approach creates believable, impactful results."
+ },
+ "mus-050": {
+  "question": "A recording peaks at -1 dBFS. A beginner thinks this is ideal because \"louder is better.\" What's the actual problem?",
+  "options": [
+   "There's no problem -- louder recordings are better",
+   "The signal has almost no headroom, leaving no safety margin for transients and causing plugins to distort when they add even slight gain",
+   "The recording is too quiet",
+   "-1 dBFS is the optimal recording level"
+  ],
+  "correct": 1,
+  "explanation": "Recording near 0 dBFS leaves no headroom. Transient peaks will clip, and any plugin that adds gain (EQ boosts, compression makeup gain) will push the signal into distortion. Modern 24-bit recording has such a low noise floor that recording at -18 dBFS is both safe and optimal."
+ },
+ "mus-052": {
+  "question": "When recording acoustic guitar, a common beginner mistake is placing the microphone directly in front of the sound hole. Why is this problematic?",
+  "options": [
+   "The sound hole produces too little sound",
+   "The sound hole emits an overwhelming, boomy low-frequency resonance that creates a muddy, unbalanced recording",
+   "The guitar strings block the microphone",
+   "The sound hole only produces high frequencies"
+  ],
+  "correct": 1,
+  "explanation": "The sound hole is a bass port -- it radiates powerful low frequencies that overwhelm the microphone. Pointing at the 12th fret captures a balanced blend of string clarity and body resonance, producing a much more natural sound."
+ },
+ "mus-054": {
+  "question": "A producer has been working on an album for 6 months with all files on a single laptop hard drive and no backups. What is the most critical immediate action?",
+  "options": [
+   "Continue working and back up when the album is finished",
+   "Immediately implement the 3-2-1 backup strategy: copy everything to an external drive AND a cloud service today",
+   "Buy a more reliable laptop",
+   "Email the files to themselves as a backup"
+  ],
+  "correct": 1,
+  "explanation": "Six months of work on a single drive is a disaster waiting to happen. The immediate priority is creating redundant backups on different media with at least one offsite copy. No amount of gear investment matters if the work is lost."
+ },
+ "mus-055": {
+  "question": "When building a multi-track recording, why should drums and bass typically be recorded first?",
+  "options": [
+   "Because they are the least important instruments",
+   "Because they form the rhythmic and harmonic foundation that all other instruments reference -- everything else is built on top of them",
+   "Because they are the easiest to record",
+   "Because they need the most effects processing"
+  ],
+  "correct": 1,
+  "explanation": "Drums and bass establish the groove, tempo, and harmonic foundation. When guitarists, keyboardists, and vocalists overdub, they listen to and lock into the rhythm section. A strong foundation makes every subsequent layer easier to record well."
+ },
+ "mus-056": {
+  "question": "After recording 4 tracks, you notice the vocal track has a persistent low rumble not present in the room. What is the most likely cause?",
+  "options": [
+   "The vocalist was singing too quietly",
+   "Handling noise or vibrations transmitted through the mic stand -- the proximity effect amplified low-frequency rumble picked up by the directional microphone",
+   "The recording software introduced the noise",
+   "The headphones were too loud"
+  ],
+  "correct": 1,
+  "explanation": "Low-frequency rumble in vocal recordings is typically caused by vibrations traveling through the mic stand (foot taps, floor vibrations) combined with the proximity effect of a directional microphone. A shock mount and high-pass filter at 80-100Hz solve this problem."
+ },
+ "mus-058": {
+  "question": "A vocal recording sounds good in solo but gets lost when other instruments play. What EQ approach would best help the vocal cut through?",
+  "options": [
+   "Boost the vocal at every frequency",
+   "Make a gentle boost in the 2-5 kHz range on the vocal (presence/clarity region) and cut the same frequencies on competing instruments to create space",
+   "Remove all bass from the vocal",
+   "Add more reverb to make it bigger"
+  ],
+  "correct": 1,
+  "explanation": "The 2-5 kHz range is where human hearing is most sensitive and where vocal clarity lives. Boosting the vocal in this range while cutting competing instruments at the same frequencies creates a \"pocket\" for the vocal to sit in without needing excessive volume."
+ },
+ "mus-059": {
+  "question": "A drum mix sounds flat and lacks punch despite heavy compression. The compressor has a very fast attack time. What's the likely fix?",
+  "options": [
+   "Add more compression with an even faster attack",
+   "Slow down the attack time so the initial transient passes through uncompressed, restoring the punch before the compressor clamps down",
+   "Remove all compression",
+   "Boost the high frequencies with EQ"
+  ],
+  "correct": 1,
+  "explanation": "Fast attack times catch the initial transient of drum hits, squashing the very thing that creates the sensation of punch. Slowing the attack lets the transient through before compression begins, restoring impact while still controlling sustain."
+ },
+ "mus-060": {
+  "question": "A mix sounds washy and indistinct -- every instrument seems to be at the same distance. The mixer has the same reverb on every track. What's the fix?",
+  "options": [
+   "Remove all reverb",
+   "Use more reverb on everything",
+   "Vary reverb amounts across tracks -- keep lead elements relatively dry (front) and add more reverb to background elements (back) -- to create a front-to-back depth perspective",
+   "Switch to a longer reverb algorithm"
+  ],
+  "correct": 2,
+  "explanation": "Equal reverb on all tracks creates a flat, two-dimensional sound. Varying reverb amounts establishes a depth perspective: dry elements feel close to the listener, wet elements feel further away. This front-to-back layering creates the three-dimensionality that professional mixes have."
+ },
+ "mus-062": {
+  "question": "A mix sounds technically correct but lifeless. Everything sits at the same level throughout the entire song. What's missing?",
+  "options": [
+   "More plugins on every track",
+   "Automation -- the mix needs volume rides, section-level dynamics, and effects changes over time to create movement and emotional arc",
+   "Better reverb settings",
+   "A louder master volume"
+  ],
+  "correct": 1,
+  "explanation": "A static mix lacks the dynamic changes that create emotion and movement. Automation brings the mix to life by making it respond to the song -- quieter in intimate moments, louder in climaxes, with effects that evolve over time."
+ },
+ "mus-063": {
+  "question": "A producer masters their track at -8 LUFS (very loud, heavily limited) for Spotify, which normalizes to -14 LUFS. What happens?",
+  "options": [
+   "The track sounds louder than everyone else's",
+   "Spotify turns the track DOWN by 6 dB, making it quieter AND less dynamic than a track mastered at -14 LUFS -- the heavy limiting removed dynamics for no benefit",
+   "The track sounds the same as all others",
+   "Spotify boosts the quality automatically"
+  ],
+  "correct": 1,
+  "explanation": "Spotify normalizes to -14 LUFS. A -8 LUFS master gets turned down 6 dB, while a -14 LUFS master plays at full volume. The over-compressed track loses its dynamic advantage AND sounds smaller because the limiting crushed the transients. Mastering to the platform's target is now the optimal strategy."
+ },
+ "mus-064": {
+  "question": "A beginner starts mixing by immediately adding plugins to individual tracks without creating a static mix first. Why is this problematic?",
+  "options": [
+   "Plugins are unnecessary",
+   "Without a balanced static mix, the mixer is solving problems with plugins that could be solved with simple level and panning adjustments -- adding complexity where simplicity would suffice",
+   "You should only use one plugin per track",
+   "Static mixes sound better than processed mixes"
+  ],
+  "correct": 1,
+  "explanation": "A static mix reveals what actually needs processing. Many \"problems\" disappear with proper balance and panning. Starting with plugins often means over-processing tracks that just needed a volume adjustment, adding complexity and degrading the sound unnecessarily."
+ },
+ "mus-065": {
+  "question": "A songwriter writes a hit song that another artist records and releases. Which copyright does the songwriter own?",
+  "options": [
+   "The sound recording copyright",
+   "Both copyrights equally",
+   "The composition copyright",
+   "Neither -- the performing artist owns everything"
+  ],
+  "correct": 2,
+  "explanation": "The songwriter owns the composition copyright (the song itself -- melody and lyrics). The sound recording copyright belongs to whoever made that specific recording, typically the performing artist and/or their label. This is why songwriters earn publishing royalties even when others record their songs."
+ },
+ "mus-066": {
+  "question": "An artist releases one album per year with no singles in between. Why might this hurt their streaming performance?",
+  "options": [
+   "Albums cost more to produce",
+   "Streaming platforms penalize album releases",
+   "Infrequent releases cause the artist to fall out of algorithmic rotation, reducing discovery and playlist placement opportunities",
+   "Listeners prefer singles over albums"
+  ],
+  "correct": 2,
+  "explanation": "Streaming algorithms favor consistency. Artists who release regularly stay in Release Radar, maintain algorithmic momentum, and get more opportunities for playlist placement. A single annual release means 11 months of algorithmic silence, making it harder to maintain and grow an audience."
+ },
+ "mus-067": {
+  "question": "An independent artist's song gets played on a popular radio station. Which type of royalty is generated, and who collects it?",
+  "options": [
+   "Mechanical royalties, collected by the distributor",
+   "Performance royalties, collected by a PRO (like ASCAP or BMI)",
+   "Sound recording royalties, collected by SoundExchange",
+   "Sync licensing fees, collected by the publisher"
+  ],
+  "correct": 1,
+  "explanation": "Radio airplay generates performance royalties for the composition, collected by Performance Rights Organizations (PROs) like ASCAP, BMI, or SESAC. This is separate from sound recording royalties (collected by SoundExchange for digital-only radio) and mechanical royalties (generated by reproduction, not performance)."
+ },
+ "mus-068": {
+  "question": "An artist has 50,000 Spotify followers but only 200 email subscribers. Why might this be a vulnerability?",
+  "options": [
+   "Email is outdated and unnecessary",
+   "Spotify followers are more valuable than email subscribers",
+   "The artist does not own their Spotify audience -- algorithm changes or platform shifts could cut off access to those fans, while the email list is a direct connection they control",
+   "50,000 followers is not enough to sustain a career"
+  ],
+  "correct": 2,
+  "explanation": "Platform audiences are rented, not owned. Algorithm changes, policy updates, or platform decline can instantly reduce your reach to those 50,000 followers. An email list is a direct line to fans that no platform can take away. The smartest artists treat social/streaming followers as a funnel toward owned channels like email."
+ },
+ "mus-069": {
+  "question": "A musician posts high-quality content daily across 6 platforms but rarely responds to comments or engages with other artists. What is the likely outcome?",
+  "options": [
+   "Rapid growth due to high posting volume",
+   "Burnout and mediocre presence everywhere, with low engagement because social media algorithms reward interaction and community participation, not just content output",
+   "Strong growth on all platforms simultaneously",
+   "The algorithm will compensate for lack of engagement"
+  ],
+  "correct": 1,
+  "explanation": "Spreading across too many platforms leads to burnout and diluted effort. Algorithms prioritize engagement (comments, shares, saves) over mere posting frequency. An artist who posts 3 times a week on 2 platforms with genuine interaction will outperform someone posting daily across 6 platforms with no engagement."
+ },
+ "mus-070": {
+  "question": "A band goes on a 5-day tour and earns $2,000 in door guarantees but spends $1,800 on travel and accommodation. They also sell $600 in merchandise. What is their actual profit?",
+  "options": [
+   "$200 -- just the guarantee minus expenses",
+   "$800 -- the guarantee profit plus merchandise revenue",
+   "$2,600 -- total income without considering expenses",
+   "$600 -- only the merchandise counts"
+  ],
+  "correct": 1,
+  "explanation": "Total income is $2,000 (guarantees) + $600 (merch) = $2,600. Total expenses are $1,800. Profit is $2,600 - $1,800 = $800. This illustrates why merchandise is crucial -- without it, the tour would have only netted $200. Merch quadrupled their profit."
+ },
+ "mus-071": {
+  "question": "A music supervisor wants to use an independent artist's song in a TV show. The artist wrote, performed, and self-released the song with no label or publisher. What advantage does this give the music supervisor?",
+  "options": [
+   "The song is free to use without payment",
+   "Only one license is needed instead of two",
+   "The supervisor can negotiate both the sync and master licenses with one party, making the deal simpler and faster to close",
+   "Independent music sounds better on television"
+  ],
+  "correct": 2,
+  "explanation": "When an artist controls both the composition and the recording, the music supervisor only needs to negotiate with one party instead of coordinating between a publisher (sync license) and a label (master license). This \"one-stop shop\" advantage makes independent artists very attractive for sync placements, especially when deadlines are tight."
+ },
+ "mus-072": {
+  "question": "An artist earns 90% of their income from live performances. A pandemic forces all venues to close. What does this scenario illustrate about music career strategy?",
+  "options": [
+   "Live performance is an unreliable income source",
+   "Musicians should avoid live performance entirely",
+   "Over-reliance on a single revenue stream creates catastrophic vulnerability -- diversified income across streaming, sync, teaching, merchandise, and digital content provides resilience against disruption to any one source",
+   "Pandemics are unpredictable and cannot be planned for"
+  ],
+  "correct": 2,
+  "explanation": "The COVID-19 pandemic devastated artists who relied solely on live performance. Those with diversified income -- streaming revenue, online teaching, sync placements, merchandise e-commerce, Patreon subscriptions -- weathered the storm far better. Revenue diversification is not just about maximizing income; it is about survival insurance."
+ },
+ "mus-073": {
+  "question": "An emerging artist studies successful musicians in their genre and carefully replicates their sound, visuals, and marketing approach. Why is this strategy unlikely to build a lasting career?",
+  "options": [
+   "Copying is illegal",
+   "Audiences and industry gatekeepers are drawn to distinctive voices. A replica offers nothing that the original does not already provide, making the artist interchangeable and forgettable in a crowded market",
+   "Other genres are more profitable",
+   "Successful musicians guard their techniques as trade secrets"
+  ],
+  "correct": 1,
+  "explanation": "The music industry has infinite supply -- thousands of new songs are uploaded daily. When an artist sounds exactly like someone else, there is no reason for listeners, playlist curators, or sync supervisors to choose them over the original. Distinctive artistic identity is the only sustainable competitive advantage in music."
+ },
+ "mus-074": {
+  "question": "Two songwriters create a hit song together but never discussed or documented the ownership split. Now one claims 70% and the other claims 60%. What should they have done differently?",
+  "options": [
+   "Only one person should have written the song",
+   "They should have used a split sheet before or immediately after the writing session, documenting each person's contribution and agreed percentage while the collaboration was fresh and amicable",
+   "Verbal agreements are sufficient for songwriting",
+   "The person who recorded it owns everything"
+  ],
+  "correct": 1,
+  "explanation": "A split sheet is a simple document that records who wrote what and what percentage each person owns. Discussing splits before or immediately after creation -- when everyone is happy and collaborative -- prevents disputes later when money is involved and memories differ. This is the single most important business practice in songwriting collaboration."
+ },
+ "mus-075": {
+  "question": "A guitarist practices the same 5 songs for an hour every day and wonders why they are not improving. What is the core problem?",
+  "options": [
+   "An hour is not enough practice time",
+   "They need a better guitar",
+   "They are playing, not practicing -- repeating comfortable material does not challenge the brain to develop new skills. Improvement requires deliberate practice targeting specific weaknesses at the edge of current ability",
+   "They should learn more than 5 songs"
+  ],
+  "correct": 2,
+  "explanation": "Repeating familiar material is maintenance, not growth. Deliberate practice requires working on specific weaknesses at a difficulty level where you fail ~30% of the time. This creates the productive struggle that drives neural adaptation and skill development. The guitarist should identify what is weak in those songs (or beyond them) and practice *that*."
+ },
+ "mus-076": {
+  "question": "A producer has been staring at an empty DAW session for three hours, waiting for a great idea before starting. What is the most effective next step?",
+  "options": [
+   "Wait longer -- inspiration will eventually come",
+   "Give up and try again tomorrow",
+   "Set a constraint (like using only 3 sounds) and a timer (20 minutes) and start creating immediately without judgment -- action generates ideas more reliably than passive waiting",
+   "Watch tutorials until feeling more prepared"
+  ],
+  "correct": 2,
+  "explanation": "Waiting for the perfect idea is the most common creative block trap. Research consistently shows that creativity is activated by *doing*, not *thinking about doing*. Constraints reduce overwhelm (fewer choices = faster decisions), and timers create productive urgency. Most great ideas emerge mid-process, not before it begins."
+ },
+ "mus-077": {
+  "question": "A talented musician quits their day job to pursue music full-time with no savings, no team, and income from only one source (live gigs). Why is this approach risky?",
+  "options": [
+   "Day jobs provide useful networking opportunities",
+   "Musicians should never quit their day jobs",
+   "Without a financial buffer, diversified income, or support team, any disruption (injury, venue closures, slow season) becomes a career-threatening crisis rather than a manageable setback",
+   "Full-time music is always financially successful"
+  ],
+  "correct": 2,
+  "explanation": "Going full-time without financial preparation is the leading cause of musicians abandoning their careers. A 3-6 month financial buffer, multiple revenue streams, and a basic support team transform setbacks from existential crises into temporary challenges. The most successful independent musicians built their infrastructure *before* making the leap."
+ },
+ "mus-080": {
+  "question": "A musician has excellent technical skills and a unique sound but has no business knowledge, no financial plan, and no community connections. According to the Complete Musician framework, what is missing?",
+  "options": [
+   "Nothing -- talent is all that matters",
+   "They just need a record deal to handle the business side",
+   "They are missing two of the four pillars (business acumen and community/purpose), making their career fragile despite strong artistry and craft -- sustainability requires all dimensions working together",
+   "Business skills cannot be learned by musicians"
+  ],
+  "correct": 2,
+  "explanation": "The Complete Musician framework integrates four dimensions: artistry (identity and vision), craft (technical skill), business (revenue and strategy), and purpose (legacy and community). Missing any dimension creates vulnerability. Talent without business sense leads to exploitation or poverty. Skill without purpose leads to burnout. All four pillars must be developed for a sustainable, fulfilling career."
+ }
+}

@@ -38,18 +38,7 @@ Happiness cannot be pursued directly. It must ensue as the by-product of dedicat
 
 Frankl argued that mental health requires a certain degree of tension - the tension between what we have already achieved and what we still ought to accomplish. A life without tension is not a good life; it's an empty one. This healthy tension keeps us growing and striving.`,
       keyTakeaway: 'The will to meaning is the fundamental human drive - more primary than pleasure or power. Finding meaning gives life purpose even in the darkest circumstances.',
-      actionItem: 'Write down your current understanding of what gives your life meaning. Don\'t judge it - just capture your honest first thoughts. We\'ll develop this throughout the module.',
-      quiz: {
-        question: 'According to Logotherapy, what is the primary motivation in human life?',
-        options: [
-          'The pursuit of pleasure (Freud\'s will to pleasure)',
-          'The drive for power and superiority (Adler\'s will to power)',
-          'The search for meaning (Frankl\'s will to meaning)',
-          'The avoidance of pain and suffering'
-        ],
-        correct: 2,
-        explanation: 'Frankl\'s Logotherapy posits that the search for meaning is the primary motivation in life, more fundamental than pleasure or power.'
-      }
+      actionItem: 'Write down your current understanding of what gives your life meaning. Don\'t judge it - just capture your honest first thoughts. We\'ll develop this throughout the module.'
     }
   },
   {
@@ -100,18 +89,7 @@ Frankl tells of a camp guard who secretly gave prisoners extra bread. He could h
 
 What defines you is what you choose to do within your circumstances. This isn't about positive thinking or denying reality - it's about recognizing your fundamental power to choose who you become.`,
       keyTakeaway: 'No matter what happens to you externally, you always retain the freedom to choose your internal response. This is the last freedom that can never be taken away.',
-      actionItem: 'Today, when something frustrating happens, practice pausing. Notice the space between the event and your reaction. Even if you still react the same way, simply noticing the space is the beginning of freedom.',
-      quiz: {
-        question: 'What did Frankl identify as "the last of human freedoms"?',
-        options: [
-          'The freedom to escape difficult circumstances',
-          'The freedom to choose one\'s attitude in any circumstance',
-          'The freedom from physical suffering',
-          'The freedom to control other people\'s actions'
-        ],
-        correct: 1,
-        explanation: 'Frankl identified the freedom to choose one\'s attitude as the ultimate freedom - the one thing that can never be taken away, even in the most extreme circumstances.'
-      }
+      actionItem: 'Today, when something frustrating happens, practice pausing. Notice the space between the event and your reaction. Even if you still react the same way, simply noticing the space is the beginning of freedom.'
     }
   },
   {
@@ -170,18 +148,7 @@ Frankl identified three unavoidable aspects of human existence:
 
 These aren't problems to be solved but realities to be faced with meaning.`,
       keyTakeaway: 'Suffering ceases to be suffering the moment it finds a meaning. When we cannot change a situation, we are challenged to change ourselves.',
-      actionItem: 'Think of a difficult experience from your past. Write down three ways that experience, though painful, contributed to who you are today or what you learned from it.',
-      quiz: {
-        question: 'According to Frankl, suffering becomes meaningful when:',
-        options: [
-          'It is completely eliminated from life',
-          'It cannot be avoided and we find personal meaning in it',
-          'We pretend it doesn\'t exist',
-          'We blame others for causing it'
-        ],
-        correct: 1,
-        explanation: 'Frankl taught that when suffering is unavoidable and we find personal meaning within it, suffering transforms from mere pain into purpose, growth, or sacrifice.'
-      }
+      actionItem: 'Think of a difficult experience from your past. Write down three ways that experience, though painful, contributed to who you are today or what you learned from it.'
     }
   },
   {
@@ -249,18 +216,7 @@ Different life stages and circumstances call for different pathways:
 - Middle age often finds meaning through creation
 - Later life often finds meaning through attitude and reflection`,
       keyTakeaway: 'Meaning can always be found through one of three pathways: what we create and contribute, what we experience and receive, or the attitude we take toward unavoidable suffering.',
-      actionItem: 'Identify which of the three pathways is currently your primary source of meaning. Then identify one way you could strengthen each of the other two pathways in your life.',
-      quiz: {
-        question: 'Which of the following is NOT one of Frankl\'s three sources of meaning?',
-        options: [
-          'Creative values - what we give to the world',
-          'Experiential values - what we receive from the world',
-          'Material values - what we accumulate and own',
-          'Attitudinal values - our stance toward suffering'
-        ],
-        correct: 2,
-        explanation: 'Frankl\'s three sources of meaning are Creative, Experiential, and Attitudinal values. Material accumulation is not included as a pathway to authentic meaning.'
-      }
+      actionItem: 'Identify which of the three pathways is currently your primary source of meaning. Then identify one way you could strengthen each of the other two pathways in your life.'
     }
   },
   {
@@ -334,18 +290,7 @@ It can only be addressed by discovering genuine meaning - through creativity, ex
 
 Frankl predicted that the existential vacuum would become the dominant neurosis of modern times. The rise of depression, anxiety, and "deaths of despair" in affluent societies suggests he was right.`,
       keyTakeaway: 'The existential vacuum is the widespread feeling of emptiness in modern life. It cannot be filled with success, possessions, or entertainment - only with authentic meaning.',
-      actionItem: 'Honestly assess: in what ways have you tried to fill your inner vacuum with things that cannot actually provide meaning? What would genuine meaning look like instead?',
-      quiz: {
-        question: 'According to Frankl, what is the "existential vacuum"?',
-        options: [
-          'The space between stimulus and response',
-          'A widespread feeling of emptiness and meaninglessness in modern life',
-          'The void left after someone dies',
-          'A meditation technique for finding inner peace'
-        ],
-        correct: 1,
-        explanation: 'The existential vacuum is Frankl\'s term for the widespread phenomenon of inner emptiness that characterizes modern life, despite material prosperity.'
-      }
+      actionItem: 'Honestly assess: in what ways have you tried to fill your inner vacuum with things that cannot actually provide meaning? What would genuine meaning look like instead?'
     }
   },
   {
@@ -414,18 +359,7 @@ The answer isn't to eliminate rest or stay permanently busy. It's to develop sou
 
 Paradoxically, those with the clearest sense of purpose often enjoy rest most. They don't need busyness to feel meaningful - they ARE meaningful, whether working or resting.`,
       keyTakeaway: 'Sunday neurosis reveals that busyness often masks emptiness rather than providing meaning. True purpose allows us to embrace both work and rest.',
-      actionItem: 'This weekend, intentionally schedule two hours of unstructured time. Notice what feelings arise when you have nothing to do. Don\'t judge - just observe.',
-      quiz: {
-        question: 'What does "Sunday neurosis" typically indicate?',
-        options: [
-          'That we need to work more on weekends',
-          'That busyness has been masking a lack of deeper meaning',
-          'That weekends are inherently depressing',
-          'That we need more entertainment options'
-        ],
-        correct: 1,
-        explanation: 'Sunday neurosis reveals that busyness during the week was masking an underlying lack of meaning, which becomes apparent when the rush stops.'
-      }
+      actionItem: 'This weekend, intentionally schedule two hours of unstructured time. Notice what feelings arise when you have nothing to do. Don\'t judge - just observe.'
     }
   },
   {
@@ -493,18 +427,7 @@ In the camps, Frankl witnessed tragic optimism in action. Prisoners who maintain
 4. Take responsible action despite uncertainty
 5. Connect with others in shared humanity`,
       keyTakeaway: 'Tragic optimism means remaining hopeful and finding meaning while fully acknowledging life\'s suffering - not denying pain, but transcending it.',
-      actionItem: 'Think of a current difficulty in your life. Practice tragic optimism by acknowledging the full reality of the situation AND identifying one way you can respond meaningfully.',
-      quiz: {
-        question: 'How does tragic optimism differ from positive thinking?',
-        options: [
-          'They are essentially the same concept',
-          'Tragic optimism denies negative emotions',
-          'Tragic optimism fully acknowledges suffering while still finding meaning',
-          'Positive thinking is more effective than tragic optimism'
-        ],
-        correct: 2,
-        explanation: 'Unlike positive thinking, tragic optimism doesn\'t deny or minimize suffering. It fully acknowledges the tragic realities of existence while still maintaining that meaning is possible.'
-      }
+      actionItem: 'Think of a current difficulty in your life. Practice tragic optimism by acknowledging the full reality of the situation AND identifying one way you can respond meaningfully.'
     }
   },
   {
@@ -575,18 +498,7 @@ Ask: Am I using my life for something, or just using things for my life?
 
 Those who use their lives FOR something transcend themselves and, paradoxically, become more fully themselves.`,
       keyTakeaway: 'Self-transcendence - dedicating ourselves to something beyond ourselves - is the path to genuine fulfillment. Self-actualization comes as a by-product, not a direct pursuit.',
-      actionItem: 'Identify one cause, person, or purpose outside yourself that you could dedicate more energy to. Take one small action this week to serve that transcendent purpose.',
-      quiz: {
-        question: 'According to Frankl, self-actualization:',
-        options: [
-          'Should be our primary life goal',
-          'Is only possible as a side-effect of self-transcendence',
-          'Comes before helping others',
-          'Requires eliminating self-transcendence'
-        ],
-        correct: 1,
-        explanation: 'Frankl taught that self-actualization comes only as a side-effect of self-transcendence - dedicating ourselves to something beyond ourselves.'
-      }
+      actionItem: 'Identify one cause, person, or purpose outside yourself that you could dedicate more energy to. Take one small action this week to serve that transcendent purpose.'
     }
   },
   {
@@ -660,18 +572,7 @@ It's not appropriate for depression, psychosis, or situations where the feared o
 
 Sometimes the path forward is through paradox. Letting go of the desperate grip on outcomes often allows those outcomes to happen naturally.`,
       keyTakeaway: 'Hyper-intention - trying too hard - often creates the very problem we\'re trying to solve. Paradoxical intention breaks this cycle by deliberately wishing for the symptom.',
-      actionItem: 'Identify an area where you might be suffering from hyper-intention. This week, experiment with caring less about the outcome and notice what happens.',
-      quiz: {
-        question: 'What is the technique of "paradoxical intention"?',
-        options: [
-          'Trying even harder to achieve your goal',
-          'Deliberately wishing for or trying to produce the feared symptom',
-          'Avoiding all situations that cause anxiety',
-          'Suppressing negative thoughts'
-        ],
-        correct: 1,
-        explanation: 'Paradoxical intention involves deliberately wishing for or trying to produce the very symptom you fear, which breaks the cycle of anticipatory anxiety.'
-      }
+      actionItem: 'Identify an area where you might be suffering from hyper-intention. This week, experiment with caring less about the outcome and notice what happens.'
     }
   },
   {
@@ -743,18 +644,7 @@ Every day presents choices between:
 
 The defiant power of the spirit is what makes the second option possible.`,
       keyTakeaway: 'The human spirit has the power to defy even the most crushing circumstances. This defiant capacity is what makes us uniquely human and is always available to us.',
-      actionItem: 'Identify one area where you\'ve been passively accepting circumstances that contradict your values. What would a defiant stand look like? Take one small action of defiance this week.',
-      quiz: {
-        question: 'According to Frankl, the "defiant power of the human spirit" refers to:',
-        options: [
-          'The ability to physically resist captors',
-          'The capacity to choose one\'s stance toward any circumstance',
-          'The power of positive thinking',
-          'Religious faith in a higher power'
-        ],
-        correct: 1,
-        explanation: 'The defiant power of the human spirit is our capacity to take a stand and choose our attitude toward any circumstance, maintaining our humanity even when external forces try to strip it away.'
-      }
+      actionItem: 'Identify one area where you\'ve been passively accepting circumstances that contradict your values. What would a defiant stand look like? Take one small action of defiance this week.'
     }
   },
   {
@@ -825,18 +715,7 @@ Before significant choices, pause and ask:
 
 This technique is especially powerful for choices that affect others. Imagine living the moment again, having seen how your words affected someone the first time. Would you speak differently?`,
       keyTakeaway: 'Acting as if you were living for the second time, having made the wrong choice the first time, clarifies what you truly believe is right and increases the weight of your present choices.',
-      actionItem: 'Today, when facing a decision, pause and apply the "second time" technique. Imagine you already made the wrong choice and are being given another chance. What do you choose?',
-      quiz: {
-        question: 'Frankl\'s "second time" technique involves:',
-        options: [
-          'Literally living life twice through reincarnation',
-          'Imagining you made the wrong choice the first time and now have a do-over',
-          'Waiting until the second attempt to make a decision',
-          'Copying what worked for others'
-        ],
-        correct: 1,
-        explanation: 'The technique involves imagining you\'re living life again, having made the wrong choice the first time. This clarifies what you truly believe is right and heightens responsibility.'
-      }
+      actionItem: 'Today, when facing a decision, pause and apply the "second time" technique. Imagine you already made the wrong choice and are being given another chance. What do you choose?'
     }
   },
   {
@@ -903,18 +782,7 @@ While Frankl often spoke of marital love, the principle extends to:
 
 Love involves vulnerability. The more we love, the more we can lose. But Frankl's experience shows that love's meaning transcends even death and loss. His wife died, but the love and meaning persisted.`,
       keyTakeaway: 'Love is one of the primary pathways to meaning because it enables us to see another\'s essential nature and uniqueness, calling us beyond ourselves.',
-      actionItem: 'Think of someone you love deeply. Write about what you see in them that others might miss - their essential nature, their potential, their unique irreplaceable being.',
-      quiz: {
-        question: 'According to Frankl, what does love uniquely enable us to do?',
-        options: [
-          'Control another person',
-          'Avoid suffering',
-          'See another\'s essential nature and potential',
-          'Guarantee happiness'
-        ],
-        correct: 2,
-        explanation: 'Frankl taught that love enables us to see another human being\'s innermost core and potential - what they are and what they could become.'
-      }
+      actionItem: 'Think of someone you love deeply. Write about what you see in them that others might miss - their essential nature, their potential, their unique irreplaceable being.'
     }
   },
   {
@@ -984,18 +852,7 @@ This isn't a static concept. The statue in the stone isn't fixed from birth. Our
 
 There's a deep satisfaction in becoming more aligned with our potential. It's not about achieving external goals but about the inner sense of becoming who we're meant to be.`,
       keyTakeaway: 'Like a statue hidden in marble, the person you could become already exists in potential. Life\'s work is removing what conceals that essential self.',
-      actionItem: 'Identify one habit, belief, or pattern that is concealing your essential self. What would it take to chip away at this marble?',
-      quiz: {
-        question: 'What does Frankl\'s "statue in the stone" metaphor suggest about human potential?',
-        options: [
-          'We must build ourselves from nothing',
-          'Our essential self already exists and needs to be revealed',
-          'Only artists have hidden potential',
-          'External achievements define who we become'
-        ],
-        correct: 1,
-        explanation: 'The statue metaphor suggests that our essential self and potential already exist within us, waiting to be revealed by removing what conceals it.'
-      }
+      actionItem: 'Identify one habit, belief, or pattern that is concealing your essential self. What would it take to chip away at this marble?'
     }
   },
   {
@@ -1071,18 +928,7 @@ This responsibility has weight because:
 - No one else can do what we alone can do
 - The world is affected by our response`,
       keyTakeaway: 'Responsibility is the foundation of meaning. We are not asking what life can give us, but responding to what life asks of us. Our lives are our answer.',
-      actionItem: 'Today, approach three situations asking: "What is life asking of me here?" Notice how this shifts your perspective from victim to responsible agent.',
-      quiz: {
-        question: 'According to Frankl, the proper question about meaning is:',
-        options: [
-          '"What can I expect from life?"',
-          '"Why is life so difficult?"',
-          '"What does life expect from me?"',
-          '"How can I avoid suffering?"'
-        ],
-        correct: 2,
-        explanation: 'Frankl inverted the usual question. Instead of asking what we can get from life, we should ask what life is asking of us - what is our responsibility in each situation.'
-      }
+      actionItem: 'Today, approach three situations asking: "What is life asking of me here?" Notice how this shifts your perspective from victim to responsible agent.'
     }
   },
   {
@@ -1178,18 +1024,7 @@ Finding meaning isn't a one-time event but a continuous process. Your inventory 
 
 May your meaning inventory become such a worthy goal.`,
       keyTakeaway: 'A meaning inventory transforms Frankl\'s philosophy into a practical tool for daily living. It clarifies your sources of meaning, unique assignment, and core commitments.',
-      actionItem: 'Complete all five parts of the meaning inventory. Schedule a weekly 10-minute review. Share your responsibility statement with someone who knows you well.',
-      quiz: {
-        question: 'A personal meaning inventory should include:',
-        options: [
-          'Only your career goals and financial targets',
-          'Creative, experiential, and attitudinal sources of meaning plus your unique assignment and commitments',
-          'A list of things that make you happy',
-          'Other people\'s expectations for you'
-        ],
-        correct: 1,
-        explanation: 'A complete meaning inventory covers all three sources of meaning (creative, experiential, attitudinal), your unique assignment, and your core commitments and values.'
-      }
+      actionItem: 'Complete all five parts of the meaning inventory. Schedule a weekly 10-minute review. Share your responsibility statement with someone who knows you well.'
     }
   }
 ];

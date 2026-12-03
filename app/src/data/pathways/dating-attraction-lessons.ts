@@ -45,18 +45,7 @@ These systems can operate independently, which explains why you can feel deeply 
 
 The science of attraction is empowering because it reveals that attraction is **learnable**. While you cannot change your genetics, you can optimize the signals you send -- through confidence, social skills, physical fitness, and emotional intelligence.`,
       keyTakeaway: "Attraction operates through three distinct brain systems -- lust, attraction, and attachment -- each driven by different neurochemicals and serving different evolutionary purposes.",
-      actionItem: "Reflect on your past attractions. Can you identify which of Fisher's three systems (lust, attraction, attachment) was dominant in each? Write down two examples.",
-      quiz: {
-        question: "According to Helen Fisher's research, which three brain systems drive romantic behavior?",
-        options: [
-          "Lust, attraction, and attachment",
-          "Desire, passion, and commitment",
-          "Chemistry, compatibility, and communication",
-          "Dopamine, serotonin, and oxytocin"
-        ],
-        correct: 0,
-        explanation: "Helen Fisher identified lust (driven by sex hormones), attraction (driven by dopamine/norepinephrine), and attachment (driven by oxytocin/vasopressin) as the three distinct brain systems underlying romantic love."
-      }
+      actionItem: "Reflect on your past attractions. Can you identify which of Fisher's three systems (lust, attraction, attachment) was dominant in each? Write down two examples."
     }
   },
   {
@@ -110,18 +99,7 @@ Our mating psychology evolved in small tribal groups of 50-150 people. Today we 
 
 Understanding these evolutionary roots does not mean you are enslaved by them. Awareness is the first step to making conscious, intentional choices about who and how you love.`,
       keyTakeaway: "Evolutionary psychology reveals universal patterns in mate selection, but understanding these patterns empowers you to make conscious choices rather than being driven by unconscious impulses.",
-      actionItem: "List five qualities you find most attractive in a partner. For each one, identify whether it aligns with evolutionary predictions or represents a uniquely modern preference.",
-      quiz: {
-        question: "According to Robert Trivers' parental investment theory, what determines which sex is more selective in mate choice?",
-        options: [
-          "Cultural norms and social expectations",
-          "The amount of biological investment each sex makes in offspring",
-          "Hormone levels and brain chemistry differences",
-          "Physical size and strength differences between sexes"
-        ],
-        correct: 1,
-        explanation: "Trivers' parental investment theory states that the sex investing more in offspring (typically females in mammals due to pregnancy and nursing) will be more selective in choosing mates, while the less-investing sex competes more for mating access."
-      }
+      actionItem: "List five qualities you find most attractive in a partner. For each one, identify whether it aligns with evolutionary predictions or represents a uniquely modern preference."
     }
   },
   {
@@ -182,18 +160,7 @@ Research by psychologists Aron and Dutton (the famous "bridge study") showed tha
 
 The key insight is that these triggers are most powerful when they emerge naturally from genuine self-development, not from tactical behavior. A confident person who is genuinely passionate about their work, maintains strong friendships, and takes care of their health will activate all five triggers without trying.`,
       keyTakeaway: "The five core attraction triggers -- social proof, confidence, vulnerability, status/competence, and mystery -- are most powerful when they emerge authentically from genuine self-development rather than tactical behavior.",
-      actionItem: "Rate yourself honestly from 1-10 on each of the five attraction triggers. Identify the two lowest scores and brainstorm three specific actions to improve each.",
-      quiz: {
-        question: "According to Mark Manson in 'Models', what is the single most attractive quality a person can have?",
-        options: [
-          "Physical fitness and grooming",
-          "Wealth and social status",
-          "Non-neediness -- not compromising identity for approval",
-          "Humor and storytelling ability"
-        ],
-        correct: 2,
-        explanation: "Mark Manson identifies non-neediness as the core of attractiveness -- the ability to maintain your identity and express yourself authentically without depending on others' approval for your sense of self-worth."
-      }
+      actionItem: "Rate yourself honestly from 1-10 on each of the five attraction triggers. Identify the two lowest scores and brainstorm three specific actions to improve each."
     }
   },
   {
@@ -258,18 +225,7 @@ Yes. Research shows attachment styles can shift through:
 
 Understanding your attachment style is not a label -- it is a roadmap for growth.`,
       keyTakeaway: "Your attachment style -- formed in childhood -- profoundly shapes your romantic patterns, but awareness of these patterns is the first step toward developing more secure, fulfilling relationships.",
-      actionItem: "Take a free attachment style quiz online (search for ECR-R questionnaire). Reflect on how your identified style has shown up in your past relationships.",
-      quiz: {
-        question: "According to the book 'Attached' by Amir Levine, which relationship pairing is described as the most common and most toxic?",
-        options: [
-          "Two avoidant partners together",
-          "An anxious partner with an avoidant partner",
-          "Two anxious partners together",
-          "A secure partner with a fearful-avoidant partner"
-        ],
-        correct: 1,
-        explanation: "The anxious-avoidant pairing is the most common toxic dynamic because each partner triggers the other's core fears -- the anxious partner fears abandonment while the avoidant fears engulfment, creating a painful pursue-withdraw cycle."
-      }
+      actionItem: "Take a free attachment style quiz online (search for ECR-R questionnaire). Reflect on how your identified style has shown up in your past relationships."
     }
   },
   {
@@ -384,18 +340,7 @@ Instead of obsessing over where you rank, focus on:
 3. Building a life you are proud of -- one that naturally attracts compatible partners
 4. Putting yourself in environments where your specific qualities are valued`,
       keyTakeaway: "Attraction is far more idiosyncratic than internet culture suggests -- rather than maximizing a universal score, focus on developing your unique combination of qualities and finding compatible partners who appreciate them.",
-      actionItem: "Write a personal 'dating value proposition' -- not a resume, but an honest reflection on what makes spending time with you uniquely rewarding. Include emotional qualities, not just achievements.",
-      quiz: {
-        question: "According to Eastwick and Finkel's research, how well do people's stated partner preferences predict who they actually feel attracted to in person?",
-        options: [
-          "Very accurately -- people know what they want",
-          "Moderately well -- preferences give a rough guide",
-          "Poorly -- stated preferences predict almost nothing about real attraction",
-          "Only physical preferences are predictive"
-        ],
-        correct: 2,
-        explanation: "Eastwick and Finkel's research found that people's stated preferences (like wanting someone tall, funny, or ambitious) predict almost nothing about who they actually feel attracted to when meeting people in person. Real attraction is far more idiosyncratic and context-dependent than our conscious preferences suggest."
-      }
+      actionItem: "Write a personal 'dating value proposition' -- not a resume, but an honest reflection on what makes spending time with you uniquely rewarding. Include emotional qualities, not just achievements."
     }
   },
   {
@@ -529,18 +474,7 @@ To complete this challenge:
 - Write your personal dating philosophy
 - Share one insight from this level with a trusted friend`,
       keyTakeaway: "Self-awareness is the foundation of all dating success -- understanding your attachment style, attraction patterns, and mindset gives you a roadmap for intentional growth.",
-      actionItem: "Complete the full personal assessment and write your dating philosophy. Schedule the three first-action items in your calendar for this week.",
-      quiz: {
-        question: "Which of the following best represents a healthy, research-backed approach to improving your dating life?",
-        options: [
-          "Memorize pickup lines and techniques to use on attractive people",
-          "Focus on maximizing your physical appearance above all else",
-          "Develop genuine self-awareness, emotional intelligence, and authentic confidence",
-          "Study what the opposite sex wants and become that person"
-        ],
-        correct: 2,
-        explanation: "Research consistently shows that genuine self-development -- building real confidence, emotional intelligence, and authenticity -- is far more effective than surface-level techniques or trying to become what you think others want. Attractive people are attractive because of who they genuinely are, not because of tactics."
-      }
+      actionItem: "Complete the full personal assessment and write your dating philosophy. Schedule the three first-action items in your calendar for this week."
     }
   }
 ];
@@ -607,18 +541,7 @@ People can sense these patterns, often unconsciously, and they trigger a feeling
 
 Building genuine confidence is a process, not an event. Over the next seven lessons, you will learn specific practices for developing unshakeable self-worth that attracts naturally.`,
       keyTakeaway: "Genuine confidence -- rooted in self-acceptance and emotional comfort rather than bravado -- is consistently rated as the most attractive personality trait across genders and cultures.",
-      actionItem: "Identify one situation this week where you catch yourself people-pleasing or seeking approval. Instead, practice expressing your genuine opinion, even if it risks mild disagreement.",
-      quiz: {
-        question: "According to the research, what is the key difference between genuine confidence and arrogance?",
-        options: [
-          "Confident people are louder and more dominant",
-          "Genuine confidence is rooted in self-acceptance while arrogance is rooted in insecurity",
-          "Confidence requires high social status while arrogance does not",
-          "There is no meaningful difference -- both are equally attractive"
-        ],
-        correct: 1,
-        explanation: "Genuine confidence comes from self-acceptance and comfort with one's emotions and flaws, while arrogance is actually a defense mechanism rooted in insecurity -- a need to appear superior to compensate for internal self-doubt."
-      }
+      actionItem: "Identify one situation this week where you catch yourself people-pleasing or seeking approval. Instead, practice expressing your genuine opinion, even if it risks mild disagreement."
     }
   },
   {
@@ -689,18 +612,7 @@ Action framework for the next 90 days:
 4. Define your top 5 personal values
 5. Set one meaningful goal unrelated to dating`,
       keyTakeaway: "A robust identity diversified across purpose, competence, community, health, and values creates the emotional stability that makes you naturally attractive -- and ensures you never need a relationship to feel complete.",
-      actionItem: "Draw your current identity portfolio as a pie chart. Then draw your ideal portfolio. Identify the biggest gap and take one concrete action this week to begin closing it.",
-      quiz: {
-        question: "According to the Identity Investment Model, why does investing 80% of your identity in romantic relationships create problems?",
-        options: [
-          "It makes you too busy for other activities",
-          "It creates emotional fragility because most of your self-worth is threatened when the relationship struggles",
-          "It makes your partner feel overwhelmed by attention",
-          "It prevents you from earning enough money"
-        ],
-        correct: 1,
-        explanation: "When most of your identity is invested in romantic relationships, any relationship difficulty threatens the majority of your sense of self-worth, leading to neediness, desperation, and insecurity -- all of which undermine attraction and relationship health."
-      }
+      actionItem: "Draw your current identity portfolio as a pie chart. Then draw your ideal portfolio. Identify the biggest gap and take one concrete action this week to begin closing it."
     }
   },
   {
@@ -780,18 +692,7 @@ Carol Dweck's research on growth mindset applies directly to dating:
 
 Research shows that people with a growth mindset about relationships have **more satisfying and longer-lasting partnerships** (Knee et al., 2003).`,
       keyTakeaway: "Rejection activates real pain in the brain, but gradual exposure and cognitive reframing transform it from a threat to your identity into valuable feedback that accelerates your dating growth.",
-      actionItem: "This week, practice Level 1 of the exposure hierarchy: start three conversations with strangers in low-pressure settings (coffee shop, bookstore, gym). Focus on the process, not the outcome.",
-      quiz: {
-        question: "What did Naomi Eisenberger's UCLA neuroscience research reveal about social rejection?",
-        options: [
-          "Rejection only affects people with low self-esteem",
-          "Social rejection activates the same brain regions as physical pain",
-          "Men experience rejection more intensely than women",
-          "Rejection becomes more painful with repeated exposure"
-        ],
-        correct: 1,
-        explanation: "Eisenberger's research showed that social rejection activates the dorsal anterior cingulate cortex and anterior insula -- the same brain regions involved in processing physical pain. This explains why rejection hurts so viscerally and why it is a universal human experience, not a sign of weakness."
-      }
+      actionItem: "This week, practice Level 1 of the exposure hierarchy: start three conversations with strangers in low-pressure settings (coffee shop, bookstore, gym). Focus on the process, not the outcome."
     }
   },
   {
@@ -871,18 +772,7 @@ Vulnerability should increase in proportion to established trust:
 3. **Deep vulnerability**: Sharing insecurities, past wounds, deepest values
 4. **Intimate vulnerability**: Full emotional and physical openness`,
       keyTakeaway: "Calibrated vulnerability -- sharing authentically while reading social context -- is one of the most powerful attraction tools because it creates real connection and signals the courage that people universally find attractive.",
-      actionItem: "In your next meaningful conversation, share one thing about yourself that is mildly vulnerable -- an imperfection, a genuine feeling, or an honest opinion you would normally keep to yourself. Notice the response.",
-      quiz: {
-        question: "According to the University of Mannheim 'Beautiful Messiness' study, how do people perceive vulnerability?",
-        options: [
-          "People see both their own and others' vulnerability as weakness",
-          "People see their own vulnerability as weakness but others' vulnerability as attractive and courageous",
-          "People see vulnerability as attractive only in romantic contexts",
-          "People prefer partners who never show vulnerability"
-        ],
-        correct: 1,
-        explanation: "The research found an asymmetry: people consistently rated others' vulnerability as attractive and courageous while viewing their own vulnerability as weakness. This means everyone is hiding behind the same wall, and the person brave enough to go first creates powerful connection."
-      }
+      actionItem: "In your next meaningful conversation, share one thing about yourself that is mildly vulnerable -- an imperfection, a genuine feeling, or an honest opinion you would normally keep to yourself. Notice the response."
     }
   },
   {
@@ -1017,18 +907,7 @@ Answer these questions to identify your edge:
 3. What strong opinions do you hold that most people in your circle do not?
 4. What experiences have you had that are genuinely uncommon?`,
       keyTakeaway: "In a world of sameness, genuine interestingness -- built through deep passions, wide reading, novel experiences, and distinctive perspectives -- is the most powerful differentiator in dating.",
-      actionItem: "Identify one new skill, hobby, or area of knowledge you have been curious about and commit to exploring it for 30 days. Sign up for a class, buy a book, or join a community related to it.",
-      quiz: {
-        question: "According to Rod Martin's research, which two humor styles are most attractive?",
-        options: [
-          "Aggressive and self-defeating",
-          "Affiliative and self-enhancing",
-          "Sarcastic and dry",
-          "Self-defeating and affiliative"
-        ],
-        correct: 1,
-        explanation: "Martin's research identified affiliative humor (warm, inclusive) and self-enhancing humor (finding lightness in adversity) as the most attractive styles. Aggressive humor (put-downs) and self-defeating humor (making yourself the butt of jokes) were rated as less attractive and associated with lower relationship satisfaction."
-      }
+      actionItem: "Identify one new skill, hobby, or area of knowledge you have been curious about and commit to exploring it for 30 days. Sign up for a class, buy a book, or join a community related to it."
     }
   },
   {
@@ -1178,18 +1057,7 @@ To complete this challenge:
 
 > "Between stimulus and response there is a space. In that space is our freedom and power to choose our response. In our response lies our growth and our freedom." -- Viktor Frankl`,
       keyTakeaway: "Inner game transformation requires systematic daily practice across confidence, identity, vulnerability, and belief dimensions -- it is not a one-time insight but a daily discipline that compounds over months.",
-      actionItem: "Complete your Inner Game Scorecard, write out your personalized 90-day protocol, and text one friend asking them to be your accountability partner.",
-      quiz: {
-        question: "According to research on behavior change, what increases follow-through on personal development goals by approximately 65%?",
-        options: [
-          "Reading more self-help books",
-          "Setting very ambitious goals",
-          "Public commitment and accountability partners",
-          "Rewarding yourself after each milestone"
-        ],
-        correct: 2,
-        explanation: "Research from the American Society of Training and Development (ASTD) found that having an accountability partner and making public commitments increases the likelihood of following through on goals by approximately 65%, compared to simply deciding privately to change."
-      }
+      actionItem: "Complete your Inner Game Scorecard, write out your personalized 90-day protocol, and text one friend asking them to be your accountability partner."
     }
   }
 ];
@@ -1268,18 +1136,7 @@ Research on social interactions shows that the first 30 seconds follow a predict
 
 Research by Slepian et al. (2020) found that people can detect authenticity with surprising accuracy. Participants identified genuine versus forced smiles with 80%+ accuracy, even in brief exposures. Being genuine is not just ethical -- it is strategically superior.`,
       keyTakeaway: "First impressions form in milliseconds and create powerful halo effects, but they can be optimized through warmth, confidence, and energy -- and authenticity is detected more accurately than most people realize.",
-      actionItem: "For the next three days, practice the Three-Second Rule in low-stakes situations: when you notice someone interesting, approach within three seconds with a simple comment or question. Track how many times you act versus hesitate.",
-      quiz: {
-        question: "According to Princeton researcher Alexander Todorov, how quickly do people form judgments about trustworthiness and likability?",
-        options: [
-          "About 5 minutes of conversation",
-          "Within the first 30 seconds",
-          "Within 100 milliseconds of seeing a face",
-          "After at least one full conversation"
-        ],
-        correct: 2,
-        explanation: "Todorov's research demonstrated that people form judgments about trustworthiness, competence, and likability within just 100 milliseconds -- a tenth of a second -- of seeing someone's face. These snap judgments, while not always accurate, create powerful first impression effects."
-      }
+      actionItem: "For the next three days, practice the Three-Second Rule in low-stakes situations: when you notice someone interesting, approach within three seconds with a simple comment or question. Track how many times you act versus hesitate."
     }
   },
   {
@@ -1368,18 +1225,7 @@ Anthropologist Edward Hall identified four interpersonal distance zones:
 
 In dating, gradually moving from social to personal distance -- and reading their comfort level -- is a key skill.`,
       keyTakeaway: "Body language communicates attraction more powerfully than words -- learning to read interest signals, project openness, use appropriate touch, and mirror naturally creates a nonverbal foundation for connection.",
-      actionItem: "In your next three social interactions, focus entirely on body language. Practice the OPEN framework and notice how many of the 52 interest/disinterest signals you can identify in others.",
-      quiz: {
-        question: "According to Chartrand and Bargh's 'chameleon effect' research, what happens when you subtly mirror someone's body language?",
-        options: [
-          "They become suspicious and uncomfortable",
-          "They like you more and rate the interaction as smoother, even without conscious awareness",
-          "It only works if you mirror their exact words",
-          "The effect is limited to people of the same gender"
-        ],
-        correct: 1,
-        explanation: "The chameleon effect research showed that people who were subtly mirrored liked the mimicker significantly more and rated the conversation as smoother and more enjoyable -- all without any conscious awareness that mirroring was occurring. This is a natural bonding mechanism."
-      }
+      actionItem: "In your next three social interactions, focus entirely on body language. Practice the OPEN framework and notice how many of the 52 interest/disinterest signals you can identify in others."
     }
   },
   {
@@ -1463,18 +1309,7 @@ Practical techniques:
 3. **Lower the stakes** -- your goal is to have a pleasant interaction, not to get a date
 4. **Celebrate the approach** regardless of outcome -- the courage is the win`,
       keyTakeaway: "The best approaches are spontaneous, contextual, and driven by genuine curiosity rather than scripted techniques -- focusing outward on the other person and lowering internal stakes makes approaching natural.",
-      actionItem: "This week, make three observational openers in everyday situations (coffee shop, bookstore, gym, event). Your only goal is to start a brief, pleasant interaction -- no outcome agenda.",
-      quiz: {
-        question: "According to Eastwick and Finkel's research, what effect does directly expressing interest have on perceived attractiveness?",
-        options: [
-          "It decreases attractiveness because it seems desperate",
-          "It has no effect on perceived attractiveness",
-          "It significantly increases perceived attractiveness",
-          "It only works for people who are already considered attractive"
-        ],
-        correct: 2,
-        explanation: "Research by Eastwick and Finkel found that direct expressions of interest significantly increased perceived attractiveness. People who clearly communicated their interest were rated as more attractive than those who played coy, likely because directness signals confidence and honesty."
-      }
+      actionItem: "This week, make three observational openers in everyday situations (coffee shop, bookstore, gym, event). Your only goal is to start a brief, pleasant interaction -- no outcome agenda."
     }
   },
   {
@@ -1560,18 +1395,7 @@ Calibration cannot be learned from a book alone. It requires **social reps**:
 3. Watch socially skilled people and study what they do differently
 4. Ask trusted friends for honest feedback on your social behavior`,
       keyTakeaway: "Social calibration -- the ability to accurately read situations and people, then adjust your behavior accordingly -- is the meta-skill that makes all other social skills effective. It develops through practice and reflection, not theory alone.",
-      actionItem: "At your next social event, consciously practice reading the room before engaging. After the event, journal about three moments where you calibrated well and one moment where you could have read the situation better.",
-      quiz: {
-        question: "According to Daniel Kahneman's peak-end rule, how do people primarily judge social experiences?",
-        options: [
-          "By the average quality of the entire interaction",
-          "By the first impression and opening moments",
-          "By the peak moment and the ending of the interaction",
-          "By how long the interaction lasted"
-        ],
-        correct: 2,
-        explanation: "Kahneman's peak-end rule shows that people judge experiences primarily by the most intense moment (peak) and the final moment (end), rather than by the average of the whole experience. In dating, this means creating one memorable high point and ending on a positive note matters more than making every moment perfect."
-      }
+      actionItem: "At your next social event, consciously practice reading the room before engaging. After the event, journal about three moments where you calibrated well and one moment where you could have read the situation better."
     }
   },
   {
@@ -1741,18 +1565,7 @@ They are flirting back if they:
 - Touch you reciprocally
 - Ask personal questions about you`,
       keyTakeaway: "Effective flirting combines playfulness and sincerity -- teasing with warmth, showing genuine interest, and creating fun tension while constantly calibrating to ensure both people are enjoying the interaction.",
-      actionItem: "Practice one flirting technique from this lesson in a low-stakes social interaction this week. Start with genuine compliments -- find something specific to appreciate about someone and tell them directly.",
-      quiz: {
-        question: "According to Jeffrey Hall's research at the University of Kansas, which combination of flirting styles is most effective for building romantic connections?",
-        options: [
-          "Physical and traditional",
-          "Polite and sincere",
-          "Playful and sincere",
-          "Physical and playful"
-        ],
-        correct: 2,
-        explanation: "Hall's research found that combining the playful style (humor, teasing, lighthearted banter) with the sincere style (genuine interest, deep questions, emotional connection) was most effective for building romantic connections because it creates both chemistry and genuine rapport."
-      }
+      actionItem: "Practice one flirting technique from this lesson in a low-stakes social interaction this week. Start with genuine compliments -- find something specific to appreciate about someone and tell them directly."
     }
   },
   {
@@ -1934,18 +1747,7 @@ The point of this challenge is not to "get results" in the traditional dating se
 
 > "Action is the foundational key to all success." -- Pablo Picasso`,
       keyTakeaway: "Social skills develop through deliberate practice and graduated exposure, not through theory alone -- this seven-day challenge builds the habit of social initiative that transforms your dating life.",
-      actionItem: "Commit to the 7-Day Social Dynamics Challenge starting this week. Set a daily phone reminder and keep a pocket journal or notes app for recording your observations.",
-      quiz: {
-        question: "According to the graduated exposure approach used in this challenge, what is the most effective way to reduce approach anxiety?",
-        options: [
-          "Reading more books about social skills",
-          "Waiting until you feel confident before approaching",
-          "Systematic, repeated exposure to increasingly challenging social situations",
-          "Focusing only on online dating to avoid in-person anxiety"
-        ],
-        correct: 2,
-        explanation: "Just as cognitive behavioral therapy uses graduated exposure to treat phobias, approach anxiety is best reduced through systematic, repeated exposure to social situations of increasing difficulty. Theory is helpful but insufficient -- the anxiety response only changes through direct experience."
-      }
+      actionItem: "Commit to the 7-Day Social Dynamics Challenge starting this week. Set a daily phone reminder and keep a pocket journal or notes app for recording your observations."
     }
   }
 ];
@@ -2019,18 +1821,7 @@ Research on peak experiences shows that people remember conversations where they
 3. **Challenged** -- they thought about something in a new way
 4. **Safe** -- they could be honest without judgment`,
       keyTakeaway: "Deep connection in conversation requires moving beyond surface-level facts to opinions, feelings, values, and vulnerability -- using 'why' and 'how' questions while showing genuine curiosity.",
-      actionItem: "In your next conversation with someone you are interested in, use the Depth Ladder framework: start with a Level 1-2 question, then consciously guide toward Level 3-4 with follow-up questions.",
-      quiz: {
-        question: "In Arthur Aron's famous '36 Questions' study, what was the key mechanism that created feelings of closeness between strangers?",
-        options: [
-          "The specific content of each question",
-          "A pattern of escalating vulnerability between partners",
-          "Physical proximity during the conversation",
-          "The total time spent talking together"
-        ],
-        correct: 1,
-        explanation: "The power of Aron's 36 questions lay not in the specific content but in the pattern of escalating vulnerability -- starting with mild self-disclosure and gradually progressing to deeply personal sharing. This mutual vulnerability created rapid emotional intimacy."
-      }
+      actionItem: "In your next conversation with someone you are interested in, use the Depth Ladder framework: start with a Level 1-2 question, then consciously guide toward Level 3-4 with follow-up questions."
     }
   },
   {
@@ -2113,18 +1904,7 @@ Deep listening creates a powerful feedback loop:
 4. Deeper connection --> they associate positive feelings with you
 5. Positive association --> they want to spend more time with you`,
       keyTakeaway: "Deep listening is the most underrated attraction skill because it activates the brain's reward centers in the speaker, making them associate positive feelings with your presence -- aim for empathic listening with the HEAR technique.",
-      actionItem: "In your next three conversations, practice the 2-Second Pause -- wait two full seconds after someone finishes speaking before responding. Notice how the quality of conversation changes.",
-      quiz: {
-        question: "According to Harvard research by Tamir and Mitchell, what happens in the brain when people talk about themselves?",
-        options: [
-          "The stress response is activated",
-          "The reward centers activate -- the same areas triggered by food and money",
-          "The analytical brain regions become more active",
-          "Memory formation is temporarily suppressed"
-        ],
-        correct: 1,
-        explanation: "Tamir and Mitchell's research showed that self-disclosure activates the brain's mesolimbic dopamine system -- the same reward centers activated by food, money, and sex. This means when you listen and encourage someone to share about themselves, you are literally giving them a neurological reward."
-      }
+      actionItem: "In your next three conversations, practice the 2-Second Pause -- wait two full seconds after someone finishes speaking before responding. Notice how the quality of conversation changes."
     }
   },
   {
@@ -2203,18 +1983,7 @@ One of the most powerful conversational techniques is the **callback** -- refere
 
 > "People will forget what you said, people will forget what you did, but people will never forget how you made them feel." -- Maya Angelou`,
       keyTakeaway: "Compelling personal stories synchronize brains through neural coupling, making you memorable and creating emotional connection -- prepare a bank of stories that reveal different authentic facets of your personality.",
-      actionItem: "Write out three personal stories using the Context-Conflict-Choice-Consequence-Lesson structure. Practice telling each one aloud until it flows naturally in under two minutes.",
-      quiz: {
-        question: "According to neuroscientist Uri Hasson's research at Princeton, what happens in a listener's brain during a compelling story?",
-        options: [
-          "The listener's brain shuts down to process information",
-          "The listener's brain activity begins to mirror the storyteller's brain activity",
-          "Only the language centers activate",
-          "The listener's critical thinking increases to evaluate the story"
-        ],
-        correct: 1,
-        explanation: "Hasson discovered neural coupling -- when someone tells a compelling story, the listener's brain patterns begin to mirror the storyteller's patterns. This synchronization creates a shared emotional experience and is one reason why stories are so powerful for building connection."
-      }
+      actionItem: "Write out three personal stories using the Context-Conflict-Choice-Consequence-Lesson structure. Practice telling each one aloud until it flows naturally in under two minutes."
     }
   },
   {
@@ -2297,18 +2066,7 @@ This mental exercise prevents self-absorption and helps you respond to what they
 - Low EQ: Take it personally and become needy or cold
 - High EQ: "You seem like you might have something on your mind -- is everything okay?"`,
       keyTakeaway: "Emotional intelligence -- self-awareness, self-regulation, empathy, and social skills -- predicts dating and relationship success more powerfully than any other factor, and it can be systematically developed.",
-      actionItem: "Practice emotional labeling for one full day: whenever you notice an emotion, mentally name it (nervous, excited, irritated, hopeful). At the end of the day, journal about what patterns you noticed.",
-      quiz: {
-        question: "According to John Gottman's research, what factor was the single strongest predictor of whether couples stayed together after 10 years?",
-        options: [
-          "Physical attraction and sexual compatibility",
-          "Shared hobbies and interests",
-          "Emotional intelligence in both partners",
-          "Financial stability and similar backgrounds"
-        ],
-        correct: 2,
-        explanation: "Gottman's decades of research tracking thousands of couples found that emotional intelligence was the strongest predictor of long-term relationship success. Couples where both partners scored high in EQ had an 87% chance of still being together after 10 years."
-      }
+      actionItem: "Practice emotional labeling for one full day: whenever you notice an emotion, mentally name it (nervous, excited, irritated, hopeful). At the end of the day, journal about what patterns you noticed."
     }
   },
   {
@@ -2480,18 +2238,7 @@ Chemistry is not about playing games or being manipulative. It is about being a 
 
 The goal is not to create artificial tension but to **avoid artificially eliminating it** through overeagerness.`,
       keyTakeaway: "Romantic chemistry requires a balance between security and mystery -- maintained through playful challenge, unpredictability, calibrated physical proximity, well-timed vulnerability, and the courage to let tension build naturally.",
-      actionItem: "On your next date or in your next flirtatious interaction, practice one Tension Builder consciously. Notice how it affects the energy between you. Journal about the experience.",
-      quiz: {
-        question: "What did Dutton and Aron's famous 'bridge study' demonstrate about attraction?",
-        options: [
-          "People are most attracted to partners they meet in beautiful locations",
-          "Fear makes people less attracted to potential partners",
-          "Physiological arousal from any source can be misattributed as romantic attraction",
-          "Attraction is purely based on physical appearance"
-        ],
-        correct: 2,
-        explanation: "The bridge study showed that men who experienced physiological arousal from crossing a scary suspension bridge misattributed that arousal as attraction to a woman they met immediately afterward. This demonstrates that arousal from any source -- excitement, adventure, even nervousness -- can amplify feelings of attraction."
-      }
+      actionItem: "On your next date or in your next flirtatious interaction, practice one Tension Builder consciously. Notice how it affects the energy between you. Journal about the experience."
     }
   },
   {
@@ -2658,18 +2405,7 @@ After completing all five tasks, write a reflection covering:
 
 > "Connection is the energy that exists between people when they feel seen, heard, and valued -- when they can give and receive without judgment." -- Brene Brown`,
       keyTakeaway: "Conversation and connection skills develop through structured practice with specific focus areas -- the combination of deep listening, authentic storytelling, tension-building, and navigating difficulty creates memorable interactions.",
-      actionItem: "Begin the Deep Connection Challenge this week. Start with Task 1 (The Deep Conversation) and Task 2 (The Listening Lab). Schedule the remaining tasks over the following week.",
-      quiz: {
-        question: "According to the Depth Ladder framework, at which level does genuine emotional connection begin to form?",
-        options: [
-          "Level 1 -- Facts and basic information",
-          "Level 2 -- Opinions and preferences",
-          "Level 3 -- Feelings and emotional experiences",
-          "Level 5 -- Deep vulnerability and trauma sharing"
-        ],
-        correct: 2,
-        explanation: "While Levels 1-2 (facts and opinions) are necessary to establish rapport, genuine emotional connection begins at Level 3 when people start sharing feelings. This is where the conversation shifts from informational to relational, and where trust and intimacy begin to form."
-      }
+      actionItem: "Begin the Deep Connection Challenge this week. Start with Task 1 (The Deep Conversation) and Task 2 (The Listening Lab). Schedule the remaining tasks over the following week."
     }
   }
 ];
@@ -2749,18 +2485,7 @@ If you recognize this pattern:
 4. **Seek secure partners**: Deliberately choose people who make you feel calm, not anxious
 5. **Do the inner work**: Therapy, journaling, self-awareness practices`,
       keyTakeaway: "Attachment styles manifest as specific, recognizable patterns in dating behavior -- learning to identify these patterns helps you understand dynamics, break unhealthy cycles, and choose partners who support secure relating.",
-      actionItem: "Reflect on your last three dating experiences. For each one, identify the attachment dynamic at play. Were you anxious, avoidant, or secure? What about the other person? Write down patterns you notice.",
-      quiz: {
-        question: "In the anxious-avoidant relationship cycle, what do both partners often mistake for 'true love' or 'intense chemistry'?",
-        options: [
-          "Genuine compatibility and shared values",
-          "Physical attraction and sexual chemistry",
-          "The relief and intensity of the reconnection after a pursue-withdraw cycle",
-          "Intellectual stimulation and deep conversation"
-        ],
-        correct: 2,
-        explanation: "In the anxious-avoidant cycle, the intense relief of reconnection after a period of distance and pursuit is often misinterpreted as passion or chemistry. The emotional roller coaster creates adrenaline and dopamine spikes that feel like love but are actually attachment anxiety in action."
-      }
+      actionItem: "Reflect on your last three dating experiences. For each one, identify the attachment dynamic at play. Were you anxious, avoidant, or secure? What about the other person? Write down patterns you notice."
     }
   },
   {
@@ -2846,18 +2571,7 @@ While love languages address how you express love, partner selection should also
 - **Conflict style** -- Can you disagree respectfully?
 - **Growth orientation** -- Are you both committed to personal development?`,
       keyTakeaway: "Love languages are a useful conversational framework for understanding how you and potential partners give and receive love, but deep compatibility requires alignment on values, life goals, conflict style, and growth orientation.",
-      actionItem: "Identify your primary love language and your secondary one. Then think about the last person you dated -- what was their love language? Did the match or mismatch contribute to the relationship dynamic?",
-      quiz: {
-        question: "According to research on love languages, what is the most important factor for relationship satisfaction?",
-        options: [
-          "Both partners having the same primary love language",
-          "Expressing love in the way your partner receives it, even if it is not your natural style",
-          "Physical touch being the dominant love language for both",
-          "Spending equal amounts of time on each love language"
-        ],
-        correct: 1,
-        explanation: "Research shows that relationship satisfaction is highest when partners express love in the way the other person receives it best -- even if it requires learning a new 'language.' Having the same love language makes this easier but is not required; willingness to adapt is what matters."
-      }
+      actionItem: "Identify your primary love language and your secondary one. Then think about the last person you dated -- what was their love language? Did the match or mismatch contribute to the relationship dynamic?"
     }
   },
   {
@@ -2938,18 +2652,7 @@ Values-based requirements that predict long-term happiness
 Preferences that enhance but do not define compatibility
 - Example: Specific physical traits, shared hobbies, similar taste in music`,
       keyTakeaway: "Partner selection is heavily influenced by unconscious biases -- familiarity patterns, media exposure, choice overload, and projection. Conscious selection requires knowing your patterns and distinguishing short-term attraction from long-term compatibility.",
-      actionItem: "Write out your relationship history and identify the common thread. What type of person are you consistently drawn to? Does this pattern serve you well or does it lead to recurring problems?",
-      quiz: {
-        question: "According to Harville Hendrix's Imago Theory, who are we unconsciously drawn to as romantic partners?",
-        options: [
-          "People who are the exact opposite of our parents",
-          "People who resemble our primary caregivers, including their negative traits",
-          "People who share our exact personality type",
-          "People who are significantly more attractive than our parents"
-        ],
-        correct: 1,
-        explanation: "Hendrix's Imago Theory proposes that we are unconsciously attracted to partners who resemble our primary caregivers -- including their negative traits -- because our psyche is trying to recreate childhood dynamics in order to heal unresolved wounds. This explains why people often repeat unhealthy relationship patterns."
-      }
+      actionItem: "Write out your relationship history and identify the common thread. What type of person are you consistently drawn to? Does this pattern serve you well or does it lead to recurring problems?"
     }
   },
   {
@@ -3041,18 +2744,7 @@ Read the situation with empathy:
 - Create an environment where they feel safe saying no
 - Your response to "no" reveals your character more than anything else`,
       keyTakeaway: "Navigating physical intimacy in dating requires emotional intelligence, clear communication, and an understanding that neurochemistry creates bonding regardless of intention -- making conscious, mutually enthusiastic decisions is essential.",
-      actionItem: "Reflect on your personal comfort level and boundaries regarding physical intimacy in dating. Practice stating one boundary out loud so it feels natural when the moment comes.",
-      quiz: {
-        question: "According to Esther Perel's research, what fundamental tension exists in romantic relationships?",
-        options: [
-          "The tension between wanting wealth and wanting love",
-          "The tension between safety/predictability (friendship) and novelty/mystery (passion)",
-          "The tension between family expectations and personal desire",
-          "The tension between physical attraction and intellectual compatibility"
-        ],
-        correct: 1,
-        explanation: "Perel identifies the core paradox that we want our partners to be both our safe haven (requiring predictability and comfort) and our source of passion (requiring novelty and mystery). These conditions often contradict each other, and navigating this tension is one of the central challenges of long-term relationships."
-      }
+      actionItem: "Reflect on your personal comfort level and boundaries regarding physical intimacy in dating. Practice stating one boundary out loud so it feels natural when the moment comes."
     }
   },
   {
@@ -3219,18 +2911,7 @@ Surprisingly, these factors are weak predictors of long-term success:
 - Similar educational backgrounds
 - Agreement on everything`,
       keyTakeaway: "Long-term compatibility is predicted by emotional responsiveness, shared values, healthy conflict management, and the 5:1 positive-to-negative interaction ratio -- not by initial chemistry, shared hobbies, or personality similarity.",
-      actionItem: "In your current or next relationship, track the bid-response pattern for one week. How often do you turn toward, turn away, or turn against your partner's bids? How often do they respond to yours?",
-      quiz: {
-        question: "According to Gottman's research, what is the single biggest predictor of relationship failure?",
-        options: [
-          "Frequent arguments and disagreements",
-          "Different communication styles",
-          "Contempt -- mockery, eye-rolling, and communicating superiority",
-          "Financial stress and money disagreements"
-        ],
-        correct: 2,
-        explanation: "Of the Four Horsemen (criticism, contempt, defensiveness, stonewalling), contempt is the single most destructive. It communicates disgust and superiority, signaling fundamental disrespect. Gottman found that contempt alone could predict divorce with high accuracy."
-      }
+      actionItem: "In your current or next relationship, track the bid-response pattern for one week. How often do you turn toward, turn away, or turn against your partner's bids? How often do they respond to yours?"
     }
   },
   {
@@ -3403,18 +3084,7 @@ Everything you have learned -- attachment theory, love languages, attraction psy
 
 The knowledge you have gained is powerful. The application is what transforms it into results.`,
       keyTakeaway: "A comprehensive dating strategy integrates self-knowledge (attachment style, love language, patterns), clear selection criteria (values-based non-negotiables and flag frameworks), and a structured assessment approach -- all built on a foundation of personal readiness.",
-      actionItem: "Complete all four parts of the Dating Strategy Blueprint. Share your non-negotiable values and green/red flag lists with a trusted friend for accountability and feedback.",
-      quiz: {
-        question: "According to the Three-Month Assessment framework, what should you primarily evaluate in the first month of dating someone?",
-        options: [
-          "Long-term compatibility and shared life goals",
-          "Chemistry, character consistency, and whether actions match words",
-          "Financial stability and career ambition",
-          "Sexual compatibility and physical chemistry"
-        ],
-        correct: 1,
-        explanation: "The first month should focus on chemistry and character -- do you enjoy their company, are they consistent and respectful, and do their actions match their words? Values alignment and life vision assessment come in months two and three, once basic character and chemistry are established."
-      }
+      actionItem: "Complete all four parts of the Dating Strategy Blueprint. Share your non-negotiable values and green/red flag lists with a trusted friend for accountability and feedback."
     }
   }
 ];
@@ -3488,18 +3158,7 @@ The healthiest approach treats dating apps as **one tool among many**, not the p
 
 > "Dating apps are a tool for introduction, not a replacement for genuine human connection." -- Logan Ury, *How to Not Die Alone*`,
       keyTakeaway: "Dating apps offer unprecedented access to potential partners but create psychological challenges including choice overload, objectification, and self-esteem impacts -- using them as one strategic tool among many is the healthiest approach.",
-      actionItem: "Audit your current digital dating habits: how much time do you spend on apps daily? How does swiping make you feel? Set specific time boundaries (e.g., 20 minutes per day, not while in bed) for the next week.",
-      quiz: {
-        question: "According to Barry Schwartz's research on the paradox of choice, what happens when dating app users have too many options?",
-        options: [
-          "They make better decisions because they can be more selective",
-          "They feel more satisfied because they have more control",
-          "They experience decision fatigue, increased FOMO, and reduced commitment",
-          "They match with higher-quality partners"
-        ],
-        correct: 2,
-        explanation: "Schwartz's research shows that excessive options lead to decision fatigue, lower-quality decisions, increased fear of missing out, and reduced satisfaction with and commitment to chosen options -- exactly the pattern seen in heavy dating app users."
-      }
+      actionItem: "Audit your current digital dating habits: how much time do you spend on apps daily? How does swiping make you feel? Set specific time boundaries (e.g., 20 minutes per day, not while in bed) for the next week."
     }
   },
   {
@@ -3592,18 +3251,7 @@ Treat your profile like an experiment:
 3. Track match rate and conversation quality
 4. Keep what works, iterate what does not`,
       keyTakeaway: "An effective dating profile differentiates you through specific details, personality, and conversation hooks rather than generic lists -- use the Hook-Story-Invitation structure and treat your profile as an iterative experiment.",
-      actionItem: "Rewrite your dating profile using the Hook-Story-Invitation structure. Ask two trusted friends (ideally one of your target demographic) for honest feedback before publishing.",
-      quiz: {
-        question: "According to research on dating profiles, what type of photo performs best as a primary profile photo?",
-        options: [
-          "A professional headshot with a neutral expression",
-          "A group photo showing an active social life",
-          "A photo with a genuine smile, good lighting, and a clear face",
-          "A mirror selfie showing your outfit and style"
-        ],
-        correct: 2,
-        explanation: "Research from Photofeeler and other sources found that genuine smiles outperform posed expressions by 43%, and photos with good natural lighting and a clear, unobstructed face generate the most positive responses. Authenticity and warmth are more attractive than posed perfection."
-      }
+      actionItem: "Rewrite your dating profile using the Hook-Story-Invitation structure. Ask two trusted friends (ideally one of your target demographic) for honest feedback before publishing."
     }
   },
   {
@@ -3699,18 +3347,7 @@ Getting overly romantic or sexual before meeting, creating a false sense of clos
 
 If you find yourself having your deepest conversations over text, something is off. Save the good stuff for face-to-face.`,
       keyTakeaway: "Effective texting references specific profile details, maintains a natural rhythm, and most importantly transitions to in-person meeting within 3-7 days -- text is for logistics and light connection, not deep relationship building.",
-      actionItem: "Review your last five first messages on dating apps. How many referenced something specific in the person's profile? Rewrite them using the Personalized Question Formula and use this approach going forward.",
-      quiz: {
-        question: "According to Hinge's analysis of millions of first messages, what increases the likelihood of getting a response by 29%?",
-        options: [
-          "Using humor and emojis",
-          "Sending a longer, more detailed message",
-          "Referencing something specific in the person's profile",
-          "Complimenting their physical appearance"
-        ],
-        correct: 2,
-        explanation: "Hinge's data analysis found that messages referencing a specific detail from the person's profile were 29% more likely to receive a response than generic messages, because they demonstrate genuine interest and effort, making the recipient feel seen as an individual."
-      }
+      actionItem: "Review your last five first messages on dating apps. How many referenced something specific in the person's profile? Rewrite them using the Personalized Question Formula and use this approach going forward."
     }
   },
   {
@@ -3809,18 +3446,7 @@ Be honest and kind: "I enjoyed meeting you, but I did not feel a romantic connec
 
 Direct honesty is always kinder than ghosting.`,
       keyTakeaway: "Great first dates are low-pressure, conversation-friendly, and include a novelty element -- activity-based dates in interesting venues create the best conditions for genuine connection while reducing anxiety for both people.",
-      actionItem: "Plan three creative first date ideas for your area that include an activity element and a conversation-friendly environment. Save these so you always have a suggestion ready.",
-      quiz: {
-        question: "According to Arthur Aron's research, what type of activity on a date increases reported relationship satisfaction?",
-        options: [
-          "Relaxing, familiar activities like dinner at a known restaurant",
-          "Novel, exciting activities that create shared experiences",
-          "Competitive activities where one person wins",
-          "Passive activities like watching a movie"
-        ],
-        correct: 1,
-        explanation: "Aron's research found that couples who engaged in novel, exciting activities together reported significantly higher relationship satisfaction than those who did familiar, routine activities. Novelty creates arousal that can be attributed to the partner and generates unique shared memories."
-      }
+      actionItem: "Plan three creative first date ideas for your area that include an activity element and a conversation-friendly environment. Save these so you always have a suggestion ready."
     }
   },
   {
@@ -3996,18 +3622,7 @@ Be aware of patterns that suggest dishonesty or manipulation:
 
 Digital connection is a **bridge**, not a destination. Every digital interaction should be moving toward an in-person meeting. If someone consistently avoids meeting after 2-3 weeks of regular communication, that is a significant concern worth addressing directly.`,
       keyTakeaway: "Video calls, voice notes, and creative digital interactions are powerful tools for building pre-date connection, but they should always serve as bridges to in-person meetings -- not substitutes for real-world connection.",
-      actionItem: "Next time you match with someone interesting, suggest a 20-minute video call before your first in-person date. Notice how this changes your comfort level and expectations for the meeting.",
-      quiz: {
-        question: "What is the primary strategic advantage of a video call before a first in-person date?",
-        options: [
-          "It saves money on the date",
-          "It screens for basic chemistry and authenticity before investing time in a full date",
-          "It lets you see their home environment",
-          "It gives you more time to prepare talking points"
-        ],
-        correct: 1,
-        explanation: "A brief video call efficiently screens for basic chemistry, verifies the person matches their photos, and reduces anxiety before the in-person meeting. This saves both parties time and emotional investment that might be spent on clearly incompatible matches."
-      }
+      actionItem: "Next time you match with someone interesting, suggest a 20-minute video call before your first in-person date. Notice how this changes your comfort level and expectations for the meeting."
     }
   },
   {
@@ -4162,18 +3777,7 @@ After completing this challenge, answer honestly:
 
 If your current digital dating approach is not working, this challenge gives you a structured framework for changing it. If it is working well, this challenge optimizes it further.`,
       keyTakeaway: "Optimizing your digital dating results requires systematic experimentation -- treating your profile, messages, and approach as testable hypotheses and iterating based on results, not hopes.",
-      actionItem: "Begin Phase 1 of the Digital Dating Optimization Challenge today. Gather 10 photos, recruit 3 friends for feedback, and schedule the photo and bio update for this weekend.",
-      quiz: {
-        question: "According to research on first messages, what is the optimal approach for getting responses on dating apps?",
-        options: [
-          "Send a witty, generic opener to as many people as possible",
-          "Compliment their appearance and express strong interest",
-          "Reference something specific in their profile and ask an open-ended question",
-          "Keep messages very short -- one or two words maximum"
-        ],
-        correct: 2,
-        explanation: "Research shows that messages referencing specific profile details and including open-ended questions receive significantly more responses. This approach demonstrates genuine interest and effort, makes the recipient feel seen as an individual, and provides an easy way for them to respond."
-      }
+      actionItem: "Begin Phase 1 of the Digital Dating Optimization Challenge today. Gather 10 photos, recruit 3 friends for feedback, and schedule the photo and bio update for this weekend."
     }
   }
 ];
@@ -4269,18 +3873,7 @@ Two common mistakes:
 
 The healthy middle: **progressive investment matched by growing trust and compatibility evidence**.`,
       keyTakeaway: "The transition from dating to commitment requires direct communication about desires and expectations -- healthy commitment is built progressively through satisfaction, investment, and trust, not through pressure or assumption.",
-      actionItem: "If you are currently dating someone, reflect on which of Knapp's five stages you are in. If a DTR conversation is needed, write out what you want to say using the framework from this lesson.",
-      quiz: {
-        question: "According to Caryl Rusbult's Investment Model, what three factors predict relationship commitment?",
-        options: [
-          "Love, trust, and communication",
-          "Physical attraction, shared interests, and proximity",
-          "Satisfaction, investment size, and quality of alternatives",
-          "Attachment style, love language, and emotional intelligence"
-        ],
-        correct: 2,
-        explanation: "Rusbult's Investment Model identifies satisfaction (how rewarding the relationship is), investment size (how much you have put in), and quality of alternatives (how good your other options seem) as the three factors predicting commitment. Healthy commitment comes from high satisfaction and investment, not merely from lack of alternatives."
-      }
+      actionItem: "If you are currently dating someone, reflect on which of Knapp's five stages you are in. If a DTR conversation is needed, write out what you want to say using the framework from this lesson."
     }
   },
   {
@@ -4359,18 +3952,7 @@ In early relationships, proactive transparency builds trust faster than anything
 
 This is not about surveillance -- it is about creating a culture of openness where trust is the default.`,
       keyTakeaway: "Trust is built through accumulated evidence of credibility, reliability, and emotional safety -- small, consistent actions matter more than grand gestures, and proactive transparency accelerates trust-building in new relationships.",
-      actionItem: "Evaluate the Trust Equation in your current or most recent relationship. Which component (credibility, reliability, intimacy, self-orientation) needs the most attention? Identify two specific actions to improve it.",
-      quiz: {
-        question: "According to the Trust Equation, what factor in the denominator decreases trust?",
-        options: [
-          "Lack of shared experiences",
-          "Different communication styles",
-          "High self-orientation -- being focused on oneself rather than the relationship",
-          "Physical distance between partners"
-        ],
-        correct: 2,
-        explanation: "In the Trust Equation (Trust = Credibility + Reliability + Intimacy / Self-Orientation), self-orientation sits in the denominator. When someone is highly focused on their own needs, interests, and agenda at the expense of the relationship, it divides and diminishes all the trust-building factors."
-      }
+      actionItem: "Evaluate the Trust Equation in your current or most recent relationship. Which component (credibility, reliability, intimacy, self-orientation) needs the most attention? Identify two specific actions to improve it."
     }
   },
   {
@@ -4463,18 +4045,7 @@ The healthiest relationships exist between two extremes:
 
 Interdependence means: "I can take care of myself, and I choose to share my life with you. We support each other while maintaining our individual identities."`,
       keyTakeaway: "Healthy boundaries are not walls but guidelines that protect your well-being and identity while enabling genuine intimacy -- the goal is interdependence, where two whole people choose to share their lives while maintaining individual identities.",
-      actionItem: "Identify one boundary you need to set or strengthen in your current relationship (or that you want to establish in your next one). Write it out using the Boundary-Setting Script and practice saying it aloud.",
-      quiz: {
-        question: "What is the difference between interdependence and codependence in a relationship?",
-        options: [
-          "Interdependence means spending equal time together and apart",
-          "Interdependence means two whole people choosing to share their lives while maintaining identity; codependence means losing yourself in the relationship",
-          "Codependence is healthier because it shows deeper commitment",
-          "There is no meaningful difference between the two"
-        ],
-        correct: 1,
-        explanation: "Interdependence is the healthy middle ground where two self-sufficient individuals choose to share their lives and support each other while maintaining their own identities, friendships, and interests. Codependence involves losing your identity in the relationship, making your mood dependent on your partner, and neglecting your own needs -- which ultimately harms both people."
-      }
+      actionItem: "Identify one boundary you need to set or strengthen in your current relationship (or that you want to establish in your next one). Write it out using the Boundary-Setting Script and practice saying it aloud."
     }
   },
   {
@@ -4559,18 +4130,7 @@ Healthy integration means:
 
 > "A relationship does not exist in a vacuum. How it integrates with the rest of your life determines whether it enhances or diminishes your overall well-being." -- Esther Perel`,
       keyTakeaway: "Social network integration is a critical relationship milestone -- research shows that network approval strongly predicts relationship longevity, making thoughtful introductions to friends and family an investment in your relationship's future.",
-      actionItem: "If you are in a relationship, plan the next social integration step (introducing to friends or family). Brief both sides in advance using the preparation frameworks from this lesson.",
-      quiz: {
-        question: "According to research by Sprecher and Felmlee, what role does social network approval play in relationship success?",
-        options: [
-          "It has minimal impact -- couples succeed regardless of outside approval",
-          "It is one of the strongest predictors of relationship longevity, sometimes stronger than the couple's own satisfaction",
-          "It only matters for the first year of the relationship",
-          "Only family approval matters; friends' opinions have no impact"
-        ],
-        correct: 1,
-        explanation: "Sprecher and Felmlee's research found that social network approval is one of the strongest predictors of whether a relationship lasts -- sometimes even stronger than the couple's own reported satisfaction. This is because social networks provide reality checks, support, and integration that strengthen the relationship."
-      }
+      actionItem: "If you are in a relationship, plan the next social integration step (introducing to friends or family). Brief both sides in advance using the preparation frameworks from this lesson."
     }
   },
   {
@@ -4745,18 +4305,7 @@ For any milestone conversation:
 
 Milestones should feel like natural progressions, not checkboxes. If a milestone feels forced or premature, honor that feeling -- it is usually correct.`,
       keyTakeaway: "Relationship milestones are bids for deeper commitment that require vulnerability, direct communication, and mutual readiness -- deliberate decisions with open dialogue produce far better outcomes than gradual slides without conversation.",
-      actionItem: "Identify the next natural milestone in your relationship (or the one you most want to navigate well in the future). Write out how you would initiate that conversation using the Milestone Communication Template.",
-      quiz: {
-        question: "According to researcher Scott Stanley, what approach to moving in together produces better relationship outcomes?",
-        options: [
-          "Moving in as quickly as possible to test compatibility",
-          "A deliberate decision discussed explicitly as a relationship commitment",
-          "Gradually sliding into cohabitation without a formal conversation",
-          "Waiting until marriage to live together"
-        ],
-        correct: 1,
-        explanation: "Stanley's research distinguishes between 'deciding' and 'sliding' into cohabitation. Couples who make a deliberate, discussed decision to move in together -- with clear expectations about commitment, finances, and roles -- have significantly better relationship outcomes than those who gradually slide into living together without explicit conversation."
-      }
+      actionItem: "Identify the next natural milestone in your relationship (or the one you most want to navigate well in the future). Write out how you would initiate that conversation using the Milestone Communication Template."
     }
   },
   {
@@ -4937,18 +4486,7 @@ How will you stay accountable to this blueprint?
 
 > "A great relationship is not a great find -- it is a great build." -- John Gottman`,
       keyTakeaway: "Building a great relationship requires intentional design -- creating a systematic blueprint of daily rituals, trust-building actions, clear boundaries, and milestone planning transforms good intentions into consistent practice.",
-      actionItem: "Complete all five parts of the Relationship Building Blueprint. Share the Connection Calendar section with your partner (if applicable) or save it as your personal standard for your next relationship.",
-      quiz: {
-        question: "According to the National Marriage Project research, how much more likely are couples who have a weekly date night to report being 'very happy' in their relationship?",
-        options: [
-          "1.5 times more likely",
-          "2 times more likely",
-          "3.5 times more likely",
-          "5 times more likely"
-        ],
-        correct: 2,
-        explanation: "The National Marriage Project found that couples who maintain a weekly date night are 3.5 times more likely to report being 'very happy' in their relationships. This highlights the importance of dedicated, protected couple time for maintaining relationship satisfaction."
-      }
+      actionItem: "Complete all five parts of the Relationship Building Blueprint. Share the Connection Calendar section with your partner (if applicable) or save it as your personal standard for your next relationship."
     }
   }
 ];
@@ -5025,18 +4563,7 @@ Gottman found that the single best predictor of relationship stability is the su
 
 > "The difference between happy and unhappy couples is not whether they fight -- it is whether their repair attempts are successful." -- John Gottman`,
       keyTakeaway: "69% of relationship conflicts are perpetual and unsolvable -- the key to relationship success is not eliminating conflict but managing it with respect, avoiding the Four Horsemen, and making successful repair attempts.",
-      actionItem: "Identify one perpetual conflict in your current or most recent relationship. Instead of trying to solve it, practice discussing it with curiosity: 'Help me understand why this matters so much to you.'",
-      quiz: {
-        question: "According to Gottman's research, what percentage of relationship conflicts are perpetual (will never be fully resolved)?",
-        options: [
-          "About 25%",
-          "About 40%",
-          "About 69%",
-          "About 90%"
-        ],
-        correct: 2,
-        explanation: "Gottman's research found that approximately 69% of conflicts in relationships are perpetual -- stemming from fundamental personality differences that will never be fully resolved. Happy couples learn to dialogue about these differences with humor and acceptance rather than trying to change each other."
-      }
+      actionItem: "Identify one perpetual conflict in your current or most recent relationship. Instead of trying to solve it, practice discussing it with curiosity: 'Help me understand why this matters so much to you.'"
     }
   },
   {
@@ -5121,18 +4648,7 @@ Universal human needs underlying most conflicts:
 **Scenario 3: They spend a lot of time on social media**
 "When we are together and I notice you scrolling through your phone for long periods, I feel disconnected because I need quality presence when we are spending time together. Would you be open to having phone-free time during our evenings?"`,
       keyTakeaway: "Nonviolent Communication transforms conflict by separating observation from evaluation, expressing feelings without blame, identifying underlying needs, and making specific requests -- creating dialogue instead of defensiveness.",
-      actionItem: "Think of a recent conflict or frustration with someone close to you. Rewrite what you said (or wanted to say) using the NVC four-step framework: Observation, Feeling, Need, Request.",
-      quiz: {
-        question: "In Nonviolent Communication, what is the difference between a demand and a request?",
-        options: [
-          "Demands are louder than requests",
-          "A request allows the other person to say no without punishment; a demand does not",
-          "Requests are for small things; demands are for important things",
-          "There is no meaningful difference in NVC"
-        ],
-        correct: 1,
-        explanation: "In NVC, a genuine request allows the other person to say no without facing punishment, resentment, or withdrawal. If saying no leads to consequences or guilt-tripping, it was a demand disguised as a request. True requests respect the other person's autonomy while clearly expressing your needs."
-      }
+      actionItem: "Think of a recent conflict or frustration with someone close to you. Rewrite what you said (or wanted to say) using the NVC four-step framework: Observation, Feeling, Need, Request."
     }
   },
   {
@@ -5212,18 +4728,7 @@ Keep these repair attempts ready:
 - "I appreciate you being honest with me about this."
 - Physical touch: reaching for their hand, a gentle touch on the arm`,
       keyTakeaway: "Explicit ground rules for conflict create a safe container for disagreement -- soft startups, timeouts when flooded, staying present, and ending with reconnection protect the relationship even during the most difficult conversations.",
-      actionItem: "Review the 12 Fair Fighting Rules with your partner (or prepare them for your next relationship). Agree on which rules matter most to both of you and write them down as your shared conflict commitment.",
-      quiz: {
-        question: "According to Gottman's research, what predicts the outcome of a conflict discussion with 96% accuracy?",
-        options: [
-          "The topic of the disagreement",
-          "How long the argument lasts",
-          "The tone and approach of the first three minutes (startup)",
-          "Whether the couple eventually reaches a compromise"
-        ],
-        correct: 2,
-        explanation: "Gottman found that the first three minutes of a conflict discussion predict its outcome with 96% accuracy. A harsh startup (beginning with criticism or contempt) virtually guarantees a negative resolution, while a soft startup (expressing feelings without blame) dramatically increases the chance of a productive conversation."
-      }
+      actionItem: "Review the 12 Fair Fighting Rules with your partner (or prepare them for your next relationship). Agree on which rules matter most to both of you and write them down as your shared conflict commitment."
     }
   },
   {
@@ -5320,18 +4825,7 @@ Before entering a difficult conversation, do a quick self-assessment:
 
 If the answer to any of these is no, postpone the conversation.`,
       keyTakeaway: "Emotional flooding shuts down the rational brain, making constructive conflict resolution biologically impossible -- recognizing your flooding signals and taking a structured 20-minute reset is essential for productive disagreement.",
-      actionItem: "Identify your personal flooding signals (physical and emotional). Write them down and share with your partner so both of you can recognize when a timeout is needed. Practice the 4-7-8 breathing technique for two minutes today.",
-      quiz: {
-        question: "According to Gottman's research, how long does it take for the body to return to baseline after emotional flooding?",
-        options: [
-          "About 5 minutes",
-          "A minimum of 20 minutes",
-          "About 2 hours",
-          "It varies too much to predict"
-        ],
-        correct: 1,
-        explanation: "Gottman's research shows it takes a minimum of 20 minutes for the body to physiologically return to baseline after emotional flooding. During this time, the stress hormones need to clear and the prefrontal cortex needs to come back online. Attempting to resume a conflict discussion before this period has passed will likely result in continued escalation."
-      }
+      actionItem: "Identify your personal flooding signals (physical and emotional). Write them down and share with your partner so both of you can recognize when a timeout is needed. Practice the 4-7-8 breathing technique for two minutes today."
     }
   },
   {
@@ -5520,18 +5014,7 @@ No amount of communication skills can save a fundamentally incompatible relation
 - The relationship consistently makes you a worse version of yourself
 - Abuse is present in any form`,
       keyTakeaway: "Major relationship challenges -- jealousy, trust violations, external stress, and growing apart -- require specific frameworks and honest assessment of whether the relationship is worth fighting for and whether both partners are willing to do the work.",
-      actionItem: "Identify the biggest challenge in your current or most recent relationship. Which framework from this lesson applies? Write out a specific action plan for addressing it.",
-      quiz: {
-        question: "According to relationship research, why is external stress (job loss, health issues) one of the top predictors of relationship breakdown?",
-        options: [
-          "Because it causes direct conflicts between partners",
-          "Because it reveals fundamental incompatibilities",
-          "Because it depletes the emotional resources needed to maintain the relationship",
-          "Because it changes people's core values and personality"
-        ],
-        correct: 2,
-        explanation: "External stress depletes the emotional resources -- patience, tolerance, communication quality, emotional availability -- that relationships need to thrive. The stress itself does not cause relationship problems directly, but it reduces the capacity to handle normal relationship challenges, creating a spillover effect that erodes the partnership."
-      }
+      actionItem: "Identify the biggest challenge in your current or most recent relationship. Which framework from this lesson applies? Write out a specific action plan for addressing it."
     }
   },
   {
@@ -5716,18 +5199,7 @@ Conflict skills are like any other skill -- they improve with deliberate practic
 
 > "In the middle of difficulty lies opportunity." -- Albert Einstein`,
       keyTakeaway: "Conflict mastery requires building a comprehensive personal toolkit -- understanding your patterns, practicing NVC responses, establishing fair fighting rules, and having a flooding protocol ready -- and then deliberately practicing these skills in real situations.",
-      actionItem: "Complete all five parts of the Conflict Mastery Toolkit. Share your Fair Fighting Agreement with your partner or save it for your next relationship. Practice at least 3 of the challenge items this week.",
-      quiz: {
-        question: "According to Gottman's research, what is the most important factor in determining whether conflict strengthens or damages a relationship?",
-        options: [
-          "The topic of the disagreement",
-          "How frequently the couple argues",
-          "Whether repair attempts are successful in preventing negativity from escalating",
-          "Whether both partners have the same conflict style"
-        ],
-        correct: 2,
-        explanation: "Gottman found that the success of repair attempts -- any statement or action that prevents negativity from spiraling during conflict -- is the single best predictor of relationship stability. Happy couples are not conflict-free; they are repair-skilled."
-      }
+      actionItem: "Complete all five parts of the Conflict Mastery Toolkit. Share your Fair Fighting Agreement with your partner or save it for your next relationship. Practice at least 3 of the challenge items this week."
     }
   }
 ];
@@ -5800,18 +5272,7 @@ Emily Nagoski's research in *Come As You Are* shows that desire is often **respo
 **3. The 80/20 Approach**
 Maintain 80% stability and security with 20% novelty and surprise. Neither pure predictability nor pure unpredictability sustains long-term attraction.`,
       keyTakeaway: "Passion naturally transitions from neurochemically driven intensity to a more stable form after 12-18 months -- maintaining long-term desire requires deliberate novelty, individual growth, responsive desire understanding, and prompt resolution of resentment.",
-      actionItem: "If in a relationship, identify one area where routine has replaced novelty. Plan one surprising or novel experience for your partner this week. If single, bookmark this lesson for future reference.",
-      quiz: {
-        question: "According to Emily Nagoski's research, how does desire typically work in long-term relationships?",
-        options: [
-          "Desire is always spontaneous and either there or not",
-          "Desire is primarily responsive -- it often follows arousal rather than preceding it",
-          "Desire always declines and cannot be recovered",
-          "Desire depends entirely on physical attraction"
-        ],
-        correct: 1,
-        explanation: "Nagoski's research reveals that desire in long-term relationships is predominantly responsive rather than spontaneous -- meaning it often follows arousal and the right context rather than appearing out of nowhere. Understanding this prevents the misconception that declining spontaneous desire means the relationship is failing."
-      }
+      actionItem: "If in a relationship, identify one area where routine has replaced novelty. Plan one surprising or novel experience for your partner this week. If single, bookmark this lesson for future reference."
     }
   },
   {
@@ -5897,18 +5358,7 @@ Research by Drigotas et al. (1999) describes the **Michelangelo Effect**: partne
 
 > "A great relationship is not about finding the right person. It is about being the right person -- and helping each other become more of who you are meant to be."`,
       keyTakeaway: "Long-term relationships thrive when partners support each other's individual growth while maintaining updated knowledge of each other's inner world -- the Michelangelo Effect shows that affirming your partner's ideal self creates a powerful positive growth cycle.",
-      actionItem: "Update your Love Map: ask your partner five questions about their current inner world (worries, dreams, excitements, frustrations) that you do not already know the answers to. Listen without advising.",
-      quiz: {
-        question: "What is the 'Michelangelo Effect' in relationship psychology?",
-        options: [
-          "The tendency to idealize a new partner based on appearance",
-          "Partners who support each other's ideal selves create a positive growth cycle",
-          "The phenomenon of partners becoming physically similar over time",
-          "The effect of artistic activities on relationship satisfaction"
-        ],
-        correct: 1,
-        explanation: "The Michelangelo Effect, researched by Drigotas et al., shows that when partners affirm and support each other's ideal selves -- who they aspire to become -- it creates a positive cycle of growth, gratitude, and deepening commitment. Like Michelangelo sculpting marble, partners help each other reveal their best selves."
-      }
+      actionItem: "Update your Love Map: ask your partner five questions about their current inner world (worries, dreams, excitements, frustrations) that you do not already know the answers to. Listen without advising."
     }
   },
   {
@@ -5997,18 +5447,7 @@ Attraction in long-term relationships requires ongoing investment:
 4. **Flirt with your partner** -- do not stop the playfulness that characterized early dating
 5. **Create anticipation** -- send a suggestive text during the day, plan a surprise evening`,
       keyTakeaway: "Sustainable intimacy requires deliberate daily practices of both emotional and physical connection -- reducing desire 'brakes' (stress, resentment) is often more effective than adding 'accelerators' for maintaining long-term passion.",
-      actionItem: "Identify your top three desire 'accelerators' and top three 'brakes.' Share this list with your partner and discuss one specific action each of you can take to press an accelerator or release a brake.",
-      quiz: {
-        question: "According to Emily Nagoski's research, what is often more effective for maintaining desire in long-term relationships?",
-        options: [
-          "Pressing harder on accelerators (adding exciting new things)",
-          "Reducing brakes (addressing stress, resentment, and pressure)",
-          "Scheduling intimacy at regular intervals",
-          "Focusing exclusively on physical fitness"
-        ],
-        correct: 1,
-        explanation: "Nagoski's Accelerators and Brakes model shows that reducing brakes -- addressing stress, resentment, pressure, and other desire suppressors -- is often more effective than pressing harder on accelerators. When brakes are released, desire often returns naturally."
-      }
+      actionItem: "Identify your top three desire 'accelerators' and top three 'brakes.' Share this list with your partner and discuss one specific action each of you can take to press an accelerator or release a brake."
     }
   },
   {
@@ -6114,18 +5553,7 @@ Every couple develops a unique culture -- an unspoken set of norms, values, and 
 
 Making this culture explicit and intentional -- rather than leaving it to develop randomly -- creates a stronger, more resilient partnership.`,
       keyTakeaway: "Shared meaning -- built through rituals, narratives, vision, and intentional culture -- sits at the top of Gottman's relationship model because it gives the partnership a purpose and identity that transcends daily logistics.",
-      actionItem: "Create or strengthen one ritual of connection with your partner this week. Choose from the Daily, Weekly, or Annual categories and make it explicit: 'This is something we do because it matters to us.'",
-      quiz: {
-        question: "According to Gottman's research, what does the way a couple tells their story predict?",
-        options: [
-          "How successful they will be financially",
-          "How many children they will have",
-          "The longevity and health of the relationship",
-          "How their friends perceive the relationship"
-        ],
-        correct: 2,
-        explanation: "Gottman found that couples who tell their story with fondness, humor, and pride -- even when recounting challenges -- have significantly better relationship outcomes. The narrative reflects the couple's underlying sentiment about the relationship, which predicts its trajectory."
-      }
+      actionItem: "Create or strengthen one ritual of connection with your partner this week. Choose from the Daily, Weekly, or Annual categories and make it explicit: 'This is something we do because it matters to us.'"
     }
   },
   {
@@ -6318,18 +5746,7 @@ For one week, keep a tally:
 
 This exercise often reveals that we express far more criticism than we realize and far less appreciation than we intend.`,
       keyTakeaway: "Specific, consistent appreciation is the most powerful daily practice for maintaining long-term relationship health -- it counteracts the natural negativity bias and creates a positive cycle where both partners feel valued and motivated to invest in the relationship.",
-      actionItem: "Start the Appreciation-Criticism Ratio Tracker today. Keep a running tally on your phone for one week and aim for a 5:1 ratio. Express one specific appreciation to your partner (or a close friend) today.",
-      quiz: {
-        question: "According to Sara Algoe's research, what does expressed gratitude in relationships predict?",
-        options: [
-          "Only the receiver's satisfaction increases",
-          "It predicts whether the relationship will still exist six months later",
-          "It only matters during the first year of the relationship",
-          "Gratitude has a weak effect compared to gift-giving"
-        ],
-        correct: 1,
-        explanation: "Algoe's research found that expressed gratitude is remarkably predictive of relationship longevity -- it literally predicts whether the relationship will still exist six months later. Gratitude works through a 'find-remind-bind' cycle that strengthens relational bonds for both the expresser and receiver."
-      }
+      actionItem: "Start the Appreciation-Criticism Ratio Tracker today. Keep a running tally on your phone for one week and aim for a 5:1 ratio. Express one specific appreciation to your partner (or a close friend) today."
     }
   },
   {
@@ -6497,18 +5914,7 @@ If yes, commit to it. If not, redesign it.
 
 > "Excellence is not an act but a habit." -- Aristotle`,
       keyTakeaway: "A sustainable relationship operating system with daily, weekly, monthly, quarterly, and annual practices ensures that relationship maintenance happens by design rather than by chance -- consistency over time produces extraordinary results.",
-      actionItem: "Design your personal Relationship Operating System using the five components. Start with daily practices this week and progressively add the other components over the next three months.",
-      quiz: {
-        question: "According to the relationship maintenance research covered in this level, what is the greatest long-term threat to relationships?",
-        options: [
-          "Major betrayals like infidelity",
-          "Financial stress and money problems",
-          "Quiet complacency -- the slow erosion of effort and intentionality",
-          "Fundamental personality differences"
-        ],
-        correct: 2,
-        explanation: "While dramatic betrayals get the most attention, research consistently shows that quiet complacency -- the gradual decline in effort, attention, and intentionality -- is the most common and most dangerous threat to long-term relationships. Most relationships do not end in explosions; they fade through neglect."
-      }
+      actionItem: "Design your personal Relationship Operating System using the five components. Start with daily practices this week and progressively add the other components over the next three months."
     }
   }
 ];
@@ -6590,18 +5996,7 @@ Think of the people you most admire in their relationships. They likely share th
 
 These are not techniques to be mastered. They are character qualities to be cultivated -- and they attract naturally.`,
       keyTakeaway: "True mastery in dating and relationships means integrating all skills into authentic self-expression -- moving from conscious technique application to unconscious competence where genuine confidence, curiosity, and compassion are your natural way of being.",
-      actionItem: "Reflect on which of the five Authentic Relating Principles (truth, curiosity, responsiveness, growth, contribution) is your strongest and which needs the most development. Set one intention for how you will practice the weakest principle this week.",
-      quiz: {
-        question: "According to the four stages of skill mastery, what does 'unconscious competence' in dating look like?",
-        options: [
-          "Memorizing and perfectly executing dating techniques",
-          "Being naturally nervous and awkward in every interaction",
-          "Social and emotional skills becoming natural and automatic -- part of who you are",
-          "Not needing any social skills because you are naturally charming"
-        ],
-        correct: 2,
-        explanation: "Unconscious competence -- the highest stage of mastery -- means that skills like active listening, emotional intelligence, vulnerability, and social calibration have been practiced so extensively that they become automatic and natural. You do not 'use techniques' -- you simply communicate and connect well as part of who you are."
-      }
+      actionItem: "Reflect on which of the five Authentic Relating Principles (truth, curiosity, responsiveness, growth, contribution) is your strongest and which needs the most development. Set one intention for how you will practice the weakest principle this week."
     }
   },
   {
@@ -6702,18 +6097,7 @@ After significant social interactions, record:
 - What would I do differently next time?
 - What new pattern or insight did I discover?`,
       keyTakeaway: "Advanced social calibration operates across three dimensions -- temporal (when), contextual (where), and personal (who) -- and improves through a rapid observe-assess-adjust feedback loop that becomes increasingly intuitive with practice.",
-      actionItem: "At your next social event, consciously practice the observe-assess-adjust feedback loop. After the event, complete the Calibration Journal with specific observations about what you read correctly and what you missed.",
-      quiz: {
-        question: "What are the three dimensions of advanced social calibration?",
-        options: [
-          "Visual, verbal, and physical",
-          "Temporal (when), contextual (where), and personal (who)",
-          "Emotional, intellectual, and physical",
-          "Online, in-person, and group"
-        ],
-        correct: 1,
-        explanation: "Advanced social calibration operates across temporal calibration (knowing when to say or do something), contextual calibration (reading the environment and adjusting to it), and personal calibration (customizing your approach to the specific individual). Mastery requires fluency across all three dimensions."
-      }
+      actionItem: "At your next social event, consciously practice the observe-assess-adjust feedback loop. After the event, complete the Calibration Journal with specific observations about what you read correctly and what you missed."
     }
   },
   {
@@ -6803,18 +6187,7 @@ Test your philosophy against real scenarios:
 
 If your philosophy gives you a clear, values-aligned answer for each scenario, it is well-constructed.`,
       keyTakeaway: "A coherent dating philosophy built on core values, clear standards, honest intentions, and engagement principles provides consistent, confident guidance for navigating the complexity of modern dating.",
-      actionItem: "Write your personal Dating Philosophy in 3-5 sentences using the four pillars and seven guiding questions. Test it against the four stress-test scenarios. Refine until it feels genuinely yours.",
-      quiz: {
-        question: "What is the key distinction between healthy 'standards' and potentially unhealthy 'expectations' in partner selection?",
-        options: [
-          "Standards are higher than expectations",
-          "Standards are based on values and character while expectations are often based on external attributes",
-          "Standards apply to yourself while expectations apply to others",
-          "There is no meaningful difference between them"
-        ],
-        correct: 1,
-        explanation: "Healthy standards focus on character and values (emotional maturity, honesty, kindness, growth orientation), which predict long-term relationship success. Expectations often focus on external attributes (specific appearance, income level, social status), which are weaker predictors of compatibility and can cause you to overlook genuinely compatible partners."
-      }
+      actionItem: "Write your personal Dating Philosophy in 3-5 sentences using the four pillars and seven guiding questions. Test it against the four stress-test scenarios. Refine until it feels genuinely yours."
     }
   },
   {
@@ -6910,18 +6283,7 @@ If you are introverted, this does not mean you need to become an extrovert. Inst
 
 Every person you connect with genuinely has their own network. One authentic friendship can lead to dozens of potential romantic introductions. The most successful daters are not the most persistent swipers -- they are the most connected people.`,
       keyTakeaway: "The most effective dating strategy is designing a lifestyle built on purpose, vitality, social abundance, continuous growth, and contribution -- when your life is genuinely fulfilling and well-connected, dating opportunities emerge naturally.",
-      actionItem: "Conduct the Calendar Test on your last month. Identify the biggest gap between your current lifestyle and a connection-generating lifestyle. Take one action this week to close that gap.",
-      quiz: {
-        question: "According to the Lifestyle Design Approach, what is the most effective dating strategy?",
-        options: [
-          "Spending more time on dating apps",
-          "Learning and applying dating techniques",
-          "Building a genuinely interesting, fulfilling, and social lifestyle",
-          "Focusing exclusively on physical appearance"
-        ],
-        correct: 2,
-        explanation: "The most effective dating strategy is designing a lifestyle built on purpose, vitality, social abundance, continuous growth, and contribution. When your life is genuinely interesting and well-connected, dating becomes a natural byproduct rather than a forced activity -- and the partners you attract through lifestyle alignment tend to be more compatible."
-      }
+      actionItem: "Conduct the Calendar Test on your last month. Identify the biggest gap between your current lifestyle and a connection-generating lifestyle. Take one action this week to close that gap."
     }
   },
   {
@@ -7087,18 +6449,7 @@ Everything in this module -- the attraction psychology, the inner game, the soci
 
 That is the goal. That is the mastery. Not technique. Not strategy. Genuine, courageous, wholehearted love.`,
       keyTakeaway: "The deepest dimension of romantic mastery is the courage to love fully and receive love without walls -- this requires self-worth, complete presence, non-attachment to outcome, and the willingness to be seen exactly as you are.",
-      actionItem: "Practice the Receiving Practice this week: when someone expresses appreciation, affection, or love toward you, resist the urge to deflect. Simply say 'thank you' and let the love land.",
-      quiz: {
-        question: "According to Brene Brown's research, what is often harder for people than giving love?",
-        options: [
-          "Finding a compatible partner",
-          "Maintaining physical attraction",
-          "Fully receiving love without deflection or defense",
-          "Expressing anger constructively"
-        ],
-        correct: 2,
-        explanation: "Brown's research reveals that fully receiving love is harder than giving it for most people. We defend against vulnerability through patterns like foreboding joy (expecting disaster when things go well), deflecting compliments, numbing emotions, and testing our partner's commitment -- all of which prevent us from experiencing the full depth of love available to us."
-      }
+      actionItem: "Practice the Receiving Practice this week: when someone expresses appreciation, affection, or love toward you, resist the urge to deflect. Simply say 'thank you' and let the love land."
     }
   },
   {
@@ -7273,18 +6624,7 @@ The rest -- the specific outcomes, the particular partner, the timeline -- will 
 
 > "Your task is not to seek for love, but merely to seek and find all the barriers within yourself that you have built against it." -- Rumi`,
       keyTakeaway: "Mastery in dating and attraction is ultimately about one thing: having the courage, self-knowledge, and skill to show up authentically and create genuine connections -- commit to a 90-day action plan that translates knowledge into consistent practice.",
-      actionItem: "Complete all five parts of the Mastery Integration Challenge. Share your 90-Day Action Plan with an accountability partner. Begin Month 1 actions immediately. Revisit this challenge every 90 days to reassess and redesign.",
-      quiz: {
-        question: "What is the ultimate measure of mastery in dating and attraction?",
-        options: [
-          "The number of dates you go on per month",
-          "Finding a specific type of attractive partner",
-          "Having the courage and skill to show up authentically and create genuine connections",
-          "Never experiencing rejection or relationship failure"
-        ],
-        correct: 2,
-        explanation: "True mastery in dating and attraction is not measured by external outcomes like number of dates or partner attractiveness. It is the ability to show up as your authentic self, create genuine connections through emotional intelligence and social skill, and build relationships based on mutual respect, growth, and wholehearted love."
-      }
+      actionItem: "Complete all five parts of the Mastery Integration Challenge. Share your 90-Day Action Plan with an accountability partner. Begin Month 1 actions immediately. Revisit this challenge every 90 days to reassess and redesign."
     }
   }
 ];

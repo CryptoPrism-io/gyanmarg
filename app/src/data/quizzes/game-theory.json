@@ -1,0 +1,662 @@
+{
+ "gt-002": {
+  "question": "In game theory, what does \"common knowledge\" mean?",
+  "options": [
+   "All players know the rules, know others know, and so on to infinite depth",
+   "All players have read the same textbook about the game",
+   "All players share the same strategy preferences",
+   "All players have the same payoffs"
+  ],
+  "correct": 0,
+  "explanation": "Common knowledge is a recursive concept: everyone knows the rules, everyone knows that everyone knows, and this chain of knowing extends infinitely. It is a foundational assumption in most classical game theory models."
+ },
+ "gt-003": {
+  "question": "Which of the following is a clear example of a negative-sum game?",
+  "options": [
+   "A chess match between two grandmasters",
+   "A price war where both companies slash margins to unsustainable levels",
+   "Two friends splitting a pizza equally",
+   "An auction where multiple bidders compete for a painting"
+  ],
+  "correct": 1,
+  "explanation": "A price war is negative-sum because both companies destroy profit margins, and the total value in the market decreases. Chess is zero-sum (one wins, one loses), pizza splitting is zero-sum, and auctions transfer value rather than destroy it."
+ },
+ "gt-004": {
+  "question": "What is backward induction in sequential games?",
+  "options": [
+   "Making your first move as quickly as possible",
+   "Starting analysis at the final decision and working backward to the first move",
+   "Copying the strategy your opponent used in the last game",
+   "Reversing your strategy halfway through the game"
+  ],
+  "correct": 1,
+  "explanation": "Backward induction means starting at the end of the game tree, determining what the last mover would do, then working backward to determine what earlier movers should do given how later movers will respond. It is the fundamental solution technique for sequential games."
+ },
+ "gt-006": {
+  "question": "In a Vickrey (second-price sealed-bid) auction, what is the dominant strategy for a bidder?",
+  "options": [
+   "Bid slightly below your true valuation to save money",
+   "Bid exactly your true valuation",
+   "Bid much higher than your true valuation to ensure winning",
+   "Bid the average of all other bids"
+  ],
+  "correct": 1,
+  "explanation": "In a second-price auction, you pay the second-highest bid, not your own. Bidding your true value is dominant: underbidding risks losing a profitable deal, and overbidding risks winning at a loss. This result was proven by William Vickrey and is fundamental to modern auction theory."
+ },
+ "gt-007": {
+  "question": "Why did VHS win over Betamax despite arguably inferior technical quality?",
+  "options": [
+   "Sony priced Betamax too high for consumers",
+   "JVC licensed VHS widely, creating network effects and a larger ecosystem",
+   "The US government mandated VHS as the standard format",
+   "Betamax tapes had a shorter recording time, making them useless"
+  ],
+  "correct": 1,
+  "explanation": "JVC's strategy of open licensing created a coordination game advantage: more manufacturers making VHS players meant more content producers releasing on VHS, which attracted more consumers, creating a self-reinforcing cycle. This is a classic example of network effects determining the winner in a standards war."
+ },
+ "gt-008": {
+  "question": "According to the strategic thinking framework, what should you do after finding the equilibrium of a game?",
+  "options": [
+   "Immediately play your equilibrium strategy without further analysis",
+   "Assess whether the equilibrium is desirable, and if not, try to change the game's structure",
+   "Assume the equilibrium is always the best possible outcome",
+   "Ignore the equilibrium and rely on intuition instead"
+  ],
+  "correct": 1,
+  "explanation": "The equilibrium is a prediction of what will happen, not necessarily the best outcome. In Prisoner's Dilemma structures, the equilibrium is often suboptimal for everyone. A skilled strategist assesses whether the equilibrium is desirable and looks for ways to restructure the game—through contracts, reputation, or changing incentives—to reach a better outcome."
+ },
+ "gt-010": {
+  "question": "In Axelrod's Prisoner's Dilemma tournaments, which strategy won both times?",
+  "options": [
+   "Always Cooperate—being nice unconditionally",
+   "Always Defect—never trusting anyone",
+   "Tit-for-Tat—cooperate first, then mirror the opponent's last move",
+   "Random—choosing cooperate or defect with 50/50 probability"
+  ],
+  "correct": 2,
+  "explanation": "Tit-for-Tat, submitted by Anatol Rapoport, won both of Axelrod's tournaments. It starts by cooperating and then mirrors the opponent's previous move. Its success came from being nice (never defecting first), retaliatory (punishing defection immediately), forgiving (returning to cooperation), and clear (easy for opponents to understand)."
+ },
+ "gt-012": {
+  "question": "According to Martin Nowak, which mechanism of cooperation explains why online rating systems (like eBay or Uber ratings) promote cooperation among strangers?",
+  "options": [
+   "Direct reciprocity—buyers and sellers interact repeatedly",
+   "Indirect reciprocity—reputations visible to third parties incentivize cooperative behavior",
+   "Kin selection—buyers and sellers share genetic traits",
+   "Spatial selection—buyers and sellers are geographically clustered"
+  ],
+  "correct": 1,
+  "explanation": "Online rating systems are a form of indirect reciprocity: your behavior toward one person is observed by others, creating a reputation that affects how future partners treat you. Even in one-shot transactions, the knowledge that your reputation is public incentivizes cooperation."
+ },
+ "gt-014": {
+  "question": "In Public Goods Game experiments, what happens when participants are allowed to punish free riders at a personal cost?",
+  "options": [
+   "Contributions decrease because punishment creates hostility",
+   "Contributions stabilize at around 80-90% as free riding is deterred",
+   "Nothing changes because punishment is too costly to use",
+   "All participants switch to free riding to avoid being punished"
+  ],
+  "correct": 1,
+  "explanation": "Experimental evidence consistently shows that the option to punish free riders—even at personal cost—dramatically increases and stabilizes cooperation. People are willing to pay to enforce fairness, and the threat of punishment deters free riding. This is called \"altruistic punishment\" and is a key mechanism for sustaining cooperation in groups."
+ },
+ "gt-016": {
+  "question": "What is the most common mistake when trying to build cooperation in a team that has a free rider problem?",
+  "options": [
+   "Being too generous with compensation and bonuses",
+   "Blaming individuals instead of fixing the incentive structure",
+   "Having too many team meetings and check-ins",
+   "Setting deadlines that are too aggressive"
+  ],
+  "correct": 1,
+  "explanation": "When teams experience free riding, the instinct is to blame individuals. But game theory shows that free riding is a predictable response to incentive structures—if contributing is costly and free riding is invisible, rational people will coast. The solution is to change the structure: make contributions visible, implement peer evaluation, and align individual rewards with team outcomes."
+ },
+ "gt-017": {
+  "question": "What defines a Nash Equilibrium?",
+  "options": [
+   "All players achieve their maximum possible payoff",
+   "No player can improve their payoff by unilaterally changing strategy",
+   "Players cooperate to reach the best collective outcome",
+   "The game ends in a tie between all players"
+  ],
+  "correct": 1,
+  "explanation": "A Nash Equilibrium is defined by the property that no player can do better by switching strategies on their own, given what others are doing. It does not require maximum payoffs or cooperation."
+ },
+ "gt-018": {
+  "question": "In the Hawk-Dove game above, why is (Dove, Dove) NOT a Nash Equilibrium?",
+  "options": [
+   "Both players receive zero payoff",
+   "Either player could switch to Hawk and increase their payoff from 3 to 6",
+   "It requires cooperation which is not possible",
+   "The total payoff is less than in other outcomes"
+  ],
+  "correct": 1,
+  "explanation": "At (Dove, Dove), each player gets 3. But if one switches to Hawk while the other stays Dove, the switcher gets 6. Since a unilateral deviation improves payoff, (Dove, Dove) fails the Nash Equilibrium test."
+ },
+ "gt-020": {
+  "question": "In the Stag Hunt game, why might players end up at the (Hare, Hare) equilibrium even though (Stag, Stag) is better for everyone?",
+  "options": [
+   "Players prefer hunting hares over stags",
+   "Hunting hare is risk-dominant—it guarantees a decent payoff regardless of the other player’s choice",
+   "The Stag Hunt has only one Nash Equilibrium",
+   "Communication always prevents coordination on the inferior equilibrium"
+  ],
+  "correct": 1,
+  "explanation": "Hunting hare is risk-dominant because it yields a reasonable payoff (2 or 3) no matter what the other player does. Hunting stag requires trust that the other will cooperate; without that confidence, the safe choice prevails even though mutual stag-hunting would be better."
+ },
+ "gt-021": {
+  "question": "Why is the mixed strategy equilibrium in the Battle of the Sexes worse for both players than either pure strategy equilibrium?",
+  "options": [
+   "Mixed strategies always produce lower payoffs than pure strategies",
+   "Randomizing leads to frequent miscoordination where players end up at different activities",
+   "Players cannot calculate the correct probabilities",
+   "Mixed strategies require players to communicate"
+  ],
+  "correct": 1,
+  "explanation": "In the mixed equilibrium, each player randomizes independently, which means they frequently choose different activities and end up apart (payoff 0, 0). The expected payoff of 1.2 is lower than the 2 or 3 achieved when they successfully coordinate on either pure equilibrium."
+ },
+ "gt-022": {
+  "question": "Why did most respondents in Schelling’s experiment choose Grand Central Station at noon for a New York City meeting?",
+  "options": [
+   "It is the geographically central point of New York City",
+   "It is the most strategically optimal location based on travel time",
+   "It is culturally salient—a prominent landmark that people expect others to also think of",
+   "Schelling told them it was the correct answer"
+  ],
+  "correct": 2,
+  "explanation": "Grand Central Station is a focal point because of its cultural prominence—a famous, well-known landmark that people expect others to also consider. Noon is focal because it is the most prominent time of day. Neither is \"optimal\" in any mathematical sense; they are simply salient."
+ },
+ "gt-024": {
+  "question": "Braess’s Paradox demonstrates that:",
+  "options": [
+   "Adding more roads always reduces traffic congestion",
+   "Nash Equilibrium always produces the socially optimal outcome",
+   "Adding a new road can increase total travel time when drivers selfishly optimize",
+   "Traffic equilibria require government coordination to exist"
+  ],
+  "correct": 2,
+  "explanation": "Braess’s Paradox shows that when each driver chooses their individually optimal route (Nash Equilibrium), adding road capacity can make everyone worse off. The new equilibrium, shaped by selfish routing, can be less efficient than the old one."
+ },
+ "gt-025": {
+  "question": "What critical information does the extensive form capture that the normal form (matrix) does not?",
+  "options": [
+   "The number of players in the game",
+   "The total payoffs available",
+   "The sequential structure and timing of moves",
+   "Whether the game has a Nash Equilibrium"
+  ],
+  "correct": 2,
+  "explanation": "The extensive form game tree explicitly shows who moves when, what they know at each decision point, and how the game unfolds over time. The normal form matrix compresses all this temporal information into simultaneous strategy choices, losing the sequential structure."
+ },
+ "gt-026": {
+  "question": "In the Centipede Game, backward induction predicts Player 1 takes immediately. Why is this result considered paradoxical?",
+  "options": [
+   "Player 1 should always pass to be fair",
+   "Taking immediately yields (1,0) while cooperation could reach much higher payoffs like (4,3)",
+   "Backward induction cannot be applied to the Centipede Game",
+   "Player 2 would always cooperate in practice"
+  ],
+  "correct": 1,
+  "explanation": "The paradox is that sequential rationality leads to the worst possible mutual outcome (1, 0) when far better outcomes (4, 3) are achievable through mutual cooperation. Each player’s individual rationality prevents them from capturing these cooperative gains."
+ },
+ "gt-028": {
+  "question": "Why does removing your own steering wheel work as a strategy in the game of Chicken?",
+  "options": [
+   "It makes your car go faster",
+   "It makes the opponent feel sorry for you",
+   "It credibly eliminates your ability to swerve, forcing the opponent to swerve instead",
+   "It signals that you are an experienced driver"
+  ],
+  "correct": 2,
+  "explanation": "By visibly and irreversibly removing the option to swerve, you change the game: the opponent now faces a choice between swerving (payoff -1) and crashing (payoff -5). The rational response is to swerve. Your self-imposed constraint becomes strategic power."
+ },
+ "gt-029": {
+  "question": "A large retailer threatens to match any competitor’s price. When is this threat most credible?",
+  "options": [
+   "When the retailer announces it in a press conference",
+   "When the retailer has a contractual most-favored-customer clause requiring price matching",
+   "When the retailer’s CEO says they are \"very serious\" about it",
+   "When the retailer is the market leader"
+  ],
+  "correct": 1,
+  "explanation": "A contractual clause makes the threat self-executing: the retailer MUST match prices or face legal liability to its own customers. This changes the incentive structure so that following through is automatic, not discretionary. Verbal announcements and market position do not create the same binding commitment."
+ },
+ "gt-030": {
+  "question": "What distinguishes Subgame Perfect Equilibrium from regular Nash Equilibrium?",
+  "options": [
+   "SPE requires players to cooperate while Nash allows competition",
+   "SPE eliminates strategies based on non-credible threats by requiring rationality at every decision point",
+   "SPE only applies to simultaneous games while Nash applies to sequential games",
+   "SPE always produces a unique equilibrium while Nash allows multiple"
+  ],
+  "correct": 1,
+  "explanation": "SPE strengthens Nash by requiring that strategies be rational (constitute a Nash Equilibrium) in every subgame, not just the overall game. This eliminates equilibria that rely on threats a player would not actually carry out if the relevant situation arose."
+ },
+ "gt-031": {
+  "question": "Why did Amazon’s launch of AWS represent a strong commitment strategy?",
+  "options": [
+   "Amazon threatened to punish competitors who entered cloud computing",
+   "The infrastructure investment served double duty (Amazon.com and AWS), reducing downside risk while creating first-mover advantages",
+   "Amazon waited until competitors entered before launching",
+   "AWS was a simultaneous-move game with no sequential elements"
+  ],
+  "correct": 1,
+  "explanation": "Amazon’s existing infrastructure meant AWS launch had limited downside (the servers were already needed for Amazon.com) while creating massive first-mover advantage through learning curves and customer lock-in. This asymmetric risk profile made the commitment credible and strategically powerful."
+ },
+ "gt-032": {
+  "question": "According to option theory, why might a firm rationally delay an investment that has a positive expected return?",
+  "options": [
+   "Firms are always risk-averse and avoid all investments",
+   "The option to wait has value because it lets the firm invest if conditions improve while avoiding loss if conditions worsen",
+   "Delayed investments always generate higher returns",
+   "Government regulations require waiting periods before investment"
+  ],
+  "correct": 1,
+  "explanation": "The option to wait creates an asymmetry: you capture upside if conditions improve (by investing later) while avoiding downside if conditions worsen (by not investing). This option value can make waiting rational even when the immediate expected return is positive."
+ },
+ "gt-034": {
+  "question": "In a mixed strategy Nash equilibrium, what determines Player 1's optimal mixing probabilities?",
+  "options": [
+   "Player 1's own payoffs",
+   "Player 2's payoffs",
+   "The average of both players' payoffs",
+   "The number of available strategies"
+  ],
+  "correct": 1,
+  "explanation": "Player 1 mixes to make Player 2 indifferent between their strategies. This means Player 1's mixing proportions are determined by Player 2's payoffs—a counterintuitive result of the indifference principle."
+ },
+ "gt-035": {
+  "question": "In Palacios-Huerta's study of 1,417 penalty kicks, what was the key finding about kicker behavior?",
+  "options": [
+   "Kickers always aimed for the top corners",
+   "Kickers' actual left-right proportions nearly matched game theory's mixed strategy prediction",
+   "Kickers always chose the opposite side from their previous kick",
+   "Goalkeepers were better at predicting kicks than chance would suggest"
+  ],
+  "correct": 1,
+  "explanation": "The study found that kickers went left approximately 40% of the time, almost exactly matching the 39% predicted by mixed strategy equilibrium analysis—strong evidence that experienced players intuitively play near-optimal mixed strategies."
+ },
+ "gt-036": {
+  "question": "What does the minimax theorem guarantee for two-player zero-sum games?",
+  "options": [
+   "Both players will always choose the same strategy",
+   "The game always has a pure strategy equilibrium",
+   "Both players have an optimal mixed strategy guaranteeing a specific expected payoff",
+   "The player who moves first always wins"
+  ],
+  "correct": 2,
+  "explanation": "The minimax theorem guarantees that in any finite two-player zero-sum game, both players have optimal mixed strategies that guarantee a specific expected payoff (the game's value), regardless of what the opponent does."
+ },
+ "gt-038": {
+  "question": "If the pot is $100 and your bet size is $50, what is the game-theoretically optimal bluff frequency?",
+  "options": [
+   "1/2 (50% of bets should be bluffs)",
+   "1/3 (33% of bets should be bluffs)",
+   "1/4 (25% of bets should be bluffs)",
+   "2/3 (67% of bets should be bluffs)"
+  ],
+  "correct": 1,
+  "explanation": "Using the formula B/(B+P) = 50/(50+100) = 50/150 = 1/3. One-third of your bets should be bluffs, creating a 2:1 ratio of value bets to bluffs that makes your opponent indifferent between calling and folding."
+ },
+ "gt-039": {
+  "question": "In the mixed strategy equilibrium of Rock-Paper-Scissors, why does each player choose each action with probability 1/3?",
+  "options": [
+   "Because there are exactly three strategies to choose from",
+   "Because the game is perfectly symmetric, so asymmetric mixing would be exploitable",
+   "Because players lack information about opponent preferences",
+   "Because 1/3 minimizes the number of ties"
+  ],
+  "correct": 1,
+  "explanation": "The perfect symmetry of Rock-Paper-Scissors means any deviation from 1/3-1/3-1/3 creates an exploitable pattern. If you play Rock more often, your opponent shifts to Paper. The only unexploitable mix in a symmetric game is the uniform distribution."
+ },
+ "gt-040": {
+  "question": "In the Security Game, why should the guard patrol the North entrance (with $1000 in assets) approximately 71% of the time, not 71.4% of the value-weighted proportion?",
+  "options": [
+   "Because the guard is faster at reaching the North entrance",
+   "Because 71% is easier to implement than a precise percentage",
+   "Because the optimal mix is determined by making the intruder indifferent between entrances, yielding exactly 5/7",
+   "Because the South entrance is never targeted"
+  ],
+  "correct": 2,
+  "explanation": "The guard's optimal mix comes from the indifference condition: 1000(1-p) = 400p, giving p = 5/7 ≈ 71.4%. The guard patrols North more because it has higher-value assets, but the exact proportion comes from game theory's indifference principle, not from simple value-weighting."
+ },
+ "gt-042": {
+  "question": "What does the Folk Theorem state about infinitely repeated games with patient players?",
+  "options": [
+   "Only the cooperative outcome can be sustained in equilibrium",
+   "Only the Nash equilibrium of the stage game can be sustained",
+   "Any feasible payoff above each player's minmax value can be sustained as an equilibrium",
+   "Players must always cooperate to maximize total payoffs"
+  ],
+  "correct": 2,
+  "explanation": "The Folk Theorem states that any feasible payoff giving each player at least their minmax value can be sustained as a Nash equilibrium in the infinitely repeated game when players are sufficiently patient—creating a vast multiplicity of possible equilibria."
+ },
+ "gt-043": {
+  "question": "What crucial weakness of Tit-for-Tat does the Win-Stay, Lose-Shift strategy address?",
+  "options": [
+   "Tit-for-Tat is too forgiving of defection",
+   "Tit-for-Tat creates echo effects (alternating retaliation) after accidental defections",
+   "Tit-for-Tat cannot sustain any cooperation",
+   "Tit-for-Tat requires too much memory of past interactions"
+  ],
+  "correct": 1,
+  "explanation": "Tit-for-Tat creates echo effects: if one player accidentally defects, both players alternate between CD and DC forever. Win-Stay, Lose-Shift self-corrects because mutual defection (both \"lost\") causes both players to switch back to cooperation."
+ },
+ "gt-045": {
+  "question": "When Saudi Arabia flooded the oil market in 1985-86, crashing prices from $28 to $10/barrel, what game theory concept does this exemplify?",
+  "options": [
+   "A mixed strategy equilibrium in a one-shot game",
+   "A grim trigger punishment in a repeated game to discipline cartel cheaters",
+   "A dominant strategy in a sequential game",
+   "A Pareto improvement over the previous outcome"
+  ],
+  "correct": 1,
+  "explanation": "Saudi Arabia's market flooding was a grim trigger punishment: after years of other OPEC members cheating on production quotas while Saudi Arabia bore the burden of restraint, Saudi Arabia executed its punishment strategy by maximizing production, crashing prices to discipline defectors."
+ },
+ "gt-046": {
+  "question": "According to repeated game theory, why do consumers rationally pay a premium for branded products over identical generics?",
+  "options": [
+   "Because consumers are irrational and swayed by advertising",
+   "Because the premium gives the firm a financial incentive to maintain quality (reputation rent it would lose by cheating)",
+   "Because branded products are always higher quality than generics",
+   "Because government regulations require premium pricing for branded goods"
+  ],
+  "correct": 1,
+  "explanation": "The brand premium serves as the firm's reputation rent—the ongoing financial return from maintaining quality. If a firm cuts quality, it loses this premium stream. The premium thus aligns the firm's incentives with consumer interests in a repeated game framework."
+ },
+ "gt-047": {
+  "question": "Why can excessive monitoring actually DECREASE cooperative behavior, according to Falk and Kosfeld's research?",
+  "options": [
+   "Because monitoring is too expensive to implement effectively",
+   "Because monitoring signals distrust, reducing intrinsic motivation and shifting the game from trust-based to incentive-based cooperation",
+   "Because employees become better at hiding defection when monitored",
+   "Because monitoring only works in one-shot games, not repeated games"
+  ],
+  "correct": 1,
+  "explanation": "Falk and Kosfeld found that imposing monitoring signals distrust, which reduces agents' intrinsic motivation to cooperate. It transforms the interaction from a trust game (I cooperate because we trust each other) to an incentive game (I cooperate only because I'm being watched), typically producing worse outcomes."
+ },
+ "gt-048": {
+  "question": "In the Freelancer's Dilemma with exactly three known project phases, what does backward induction predict?",
+  "options": [
+   "High quality in all three phases because the client pays a premium",
+   "High quality in phases 1-2 and low quality in phase 3",
+   "Low quality in all three phases because the game unravels from the known endpoint",
+   "Random quality levels in each phase following a mixed strategy"
+  ],
+  "correct": 2,
+  "explanation": "With a known finite endpoint, backward induction unravels cooperation completely: in phase 3 (the last round), there's no future to worry about, so the freelancer delivers low quality. Knowing this, the client won't pay premium in phase 3. In phase 2, the freelancer anticipates no premium in phase 3 and delivers low quality. This logic unravels all the way back to phase 1."
+ },
+ "gt-050": {
+  "question": "In experimental ultimatum games, what is the typical rejection rate when offers fall below 20% of the total?",
+  "options": [
+   "About 10% of respondents reject",
+   "About 30% of respondents reject",
+   "About 50% of respondents reject",
+   "About 90% of respondents reject"
+  ],
+  "correct": 2,
+  "explanation": "Approximately 50% of respondents reject offers below 20% of the total. This robust finding across cultures demonstrates that humans have strong fairness preferences that override pure self-interest."
+ },
+ "gt-051": {
+  "question": "In Rubinstein's alternating offers model, what does a higher discount factor (closer to 1) represent?",
+  "options": [
+   "Greater impatience and desire for quick resolution",
+   "Greater patience and willingness to wait",
+   "Higher total value of the pie being divided",
+   "A stronger first-mover advantage"
+  ],
+  "correct": 1,
+  "explanation": "A discount factor close to 1 means the player loses very little value from waiting (high patience). Rubinstein proved that the more patient player (higher delta) captures a larger share of the surplus in equilibrium."
+ },
+ "gt-052": {
+  "question": "According to Pinkley, Neale, and Bennett's research on 300 negotiation simulations, what percentage of outcome variance did BATNA strength predict?",
+  "options": [
+   "5-10%",
+   "15-20%",
+   "30-40%",
+   "50-60%"
+  ],
+  "correct": 2,
+  "explanation": "BATNA strength predicted 30-40% of negotiation outcome variance, making it by far the most influential factor — more than aspirations, first offers, and negotiation tactics combined."
+ },
+ "gt-053": {
+  "question": "In the Fehr & Schmidt model of inequity aversion, how do the parameters alpha and beta typically compare?",
+  "options": [
+   "Alpha equals beta (symmetric aversion)",
+   "Alpha is less than beta (people dislike being ahead more)",
+   "Alpha is greater than beta (people dislike being behind more)",
+   "Both are always zero for rational agents"
+  ],
+  "correct": 2,
+  "explanation": "Alpha (disadvantageous inequity aversion) is typically larger than beta (advantageous inequity aversion). People dislike being behind more than they dislike being ahead, which explains why underpayment causes more distress than equivalent overpayment."
+ },
+ "gt-054": {
+  "question": "According to Galinsky and Mussweiler's research, what effect does making the first offer in a salary negotiation have?",
+  "options": [
+   "It typically results in lower salaries due to anchoring too low",
+   "It has no significant effect on outcomes",
+   "It typically results in higher salaries when candidates go first",
+   "It always backfires because employers feel manipulated"
+  ],
+  "correct": 2,
+  "explanation": "Research shows that candidates who name a number first tend to achieve higher salaries because the first number serves as a powerful anchor, biasing the final outcome by 30-50%. This contradicts the common advice to \"never go first.\""
+ },
+ "gt-055": {
+  "question": "What modern technology field uses Shapley values (SHAP) to explain AI model predictions?",
+  "options": [
+   "Blockchain consensus mechanisms",
+   "Machine learning explainability",
+   "Quantum computing optimization",
+   "Network security protocols"
+  ],
+  "correct": 1,
+  "explanation": "SHAP (SHapley Additive exPlanations) applies Shapley values to explain AI/ML predictions by computing each feature's contribution across all possible feature combinations, making it the gold standard for model interpretability."
+ },
+ "gt-056": {
+  "question": "In Baron and Ferejohn's model of legislative bargaining, what share of the budget does the randomly selected proposer typically capture in equilibrium?",
+  "options": [
+   "Equal share (1/n of the budget)",
+   "Roughly 50% of the budget",
+   "Nearly 100% of the budget",
+   "The same as everyone else in the minimum winning coalition"
+  ],
+  "correct": 1,
+  "explanation": "In the Baron-Ferejohn model, the proposer captures roughly 50% of the budget and distributes the remaining 50% among the minimum number of legislators needed for a majority, explaining why agenda control is so valuable in legislative politics."
+ },
+ "gt-058": {
+  "question": "In a Vickrey (second-price sealed-bid) auction, what is the dominant strategy for every bidder?",
+  "options": [
+   "Bid half your true valuation to maximize surplus",
+   "Bid slightly above your true valuation to ensure winning",
+   "Bid exactly your true valuation",
+   "Bid based on your estimate of other bidders' valuations"
+  ],
+  "correct": 2,
+  "explanation": "In a Vickrey auction, bidding your true valuation is a dominant strategy because you never pay your own bid (you pay the second-highest). Raising your bid can only help you win without increasing your payment, while lowering it can only cause you to lose."
+ },
+ "gt-059": {
+  "question": "As the number of bidders in a common-value auction increases, how should a rational bidder adjust their bid?",
+  "options": [
+   "Bid more aggressively to stay competitive",
+   "Keep the bid constant since the item's value hasn't changed",
+   "Bid more conservatively to account for the stronger winner's curse",
+   "Drop out of the auction entirely"
+  ],
+  "correct": 2,
+  "explanation": "With more bidders, the winner's estimate is a more extreme overestimate (it's the maximum of more random draws). A rational bidder must shade their bid further downward as competition increases, which is counterintuitive since most people bid more aggressively with more competitors."
+ },
+ "gt-060": {
+  "question": "According to Myerson's optimal auction theory, what is the key modification that maximizes seller revenue beyond a standard auction?",
+  "options": [
+   "Using a Dutch auction format instead of English",
+   "Adding a well-chosen reserve price",
+   "Increasing the number of bidders",
+   "Requiring bidders to pay an entry fee"
+  ],
+  "correct": 1,
+  "explanation": "Myerson proved that the revenue-maximizing auction is essentially a second-price auction with an optimally set reserve price. This reserve price can increase expected revenue by 25% or more, though at the cost of sometimes failing to sell the item."
+ },
+ "gt-061": {
+  "question": "What key property does the Gale-Shapley Deferred Acceptance Algorithm guarantee for students in the National Resident Matching Program?",
+  "options": [
+   "Students always get their first choice",
+   "The matching is stable and truth-telling is a dominant strategy for students",
+   "Every hospital fills all its positions",
+   "The algorithm always terminates in exactly n rounds for n students"
+  ],
+  "correct": 1,
+  "explanation": "The Gale-Shapley algorithm produces a stable matching (no student-program pair would prefer each other over their current matches) and is strategy-proof for the proposing side — students have no incentive to misreport their preferences."
+ },
+ "gt-062": {
+  "question": "In the VCG mechanism, what determines each participant's payment?",
+  "options": [
+   "Their reported valuation of the item or project",
+   "The externality (harm or benefit) their participation imposes on others",
+   "An equal share of the total cost",
+   "The average of all participants' reported valuations"
+  ],
+  "correct": 1,
+  "explanation": "In VCG, each participant pays the externality they impose on others — specifically, the difference between others' total welfare without the participant versus with them. This makes truth-telling dominant because payments depend on others' reports, not your own."
+ },
+ "gt-063": {
+  "question": "Which Nobel laureate demonstrated that game theory could be applied to redesign real-world markets like kidney exchanges and school choice systems?",
+  "options": [
+   "John Nash",
+   "Roger Myerson",
+   "Alvin Roth",
+   "Paul Milgrom"
+  ],
+  "correct": 2,
+  "explanation": "Alvin Roth, who shared the 2012 Nobel Prize with Lloyd Shapley, pioneered market design — applying matching theory to redesign kidney exchanges, school choice systems, and medical residency matching, demonstrating that game theory can engineer better real-world institutions."
+ },
+ "gt-065": {
+  "question": "In Akerlof's \"Market for Lemons,\" what happens when buyers cannot distinguish good cars from bad ones?",
+  "options": [
+   "Prices rise to reflect the best quality available",
+   "Good cars drive out bad cars through competition",
+   "Bad cars drive out good cars as sellers of good cars exit the market",
+   "Buyers and sellers reach a fair compromise price"
+  ],
+  "correct": 2,
+  "explanation": "When buyers can't observe quality, they offer average prices. Sellers of good cars (peaches) find these prices too low and exit. This leaves only lemons, a process called adverse selection where bad products drive out good ones."
+ },
+ "gt-067": {
+  "question": "Why might a bank refuse to lend at any interest rate, even very high ones?",
+  "options": [
+   "Higher rates always reduce bank profits",
+   "Higher rates attract riskier borrowers through adverse selection, increasing default risk",
+   "Banks prefer to hold cash reserves rather than lend",
+   "Government regulations prevent banks from charging high rates"
+  ],
+  "correct": 1,
+  "explanation": "Stiglitz and Weiss (1981) showed that raising interest rates can worsen a bank's loan portfolio through adverse selection — safe borrowers exit while risky borrowers accept high rates. This is why credit rationing (refusing to lend) can be rational."
+ },
+ "gt-068": {
+  "question": "What makes a signal credible according to Spence's signaling theory?",
+  "options": [
+   "The signal must be widely recognized and socially accepted",
+   "The signal must be costly, with costs that differ based on the sender's true type",
+   "The signal must be approved by a regulatory authority",
+   "The signal must be impossible for low-quality types to produce"
+  ],
+  "correct": 1,
+  "explanation": "Spence showed that credible signals work because they're differentially costly — cheap for high-quality senders and expensive for low-quality ones. This cost difference, called the single-crossing condition, is what makes the signal informative."
+ },
+ "gt-069": {
+  "question": "How does an insurance company use screening to distinguish safe from risky drivers?",
+  "options": [
+   "By requiring all customers to take a driving test",
+   "By offering a menu of plans where different risk types self-select into different options",
+   "By asking customers to honestly report their driving history",
+   "By hiring private investigators to observe driving behavior"
+  ],
+  "correct": 1,
+  "explanation": "Screening works by designing a menu of options (e.g., high-deductible vs. low-deductible plans) such that different types of customers reveal their private information through their choices. Safe drivers self-select into high-deductible plans because they rarely claim."
+ },
+ "gt-070": {
+  "question": "According to Holmstrom's multi-tasking theory, what happens when teachers are evaluated solely on student test scores?",
+  "options": [
+   "Teaching quality improves across all dimensions",
+   "Teachers focus on test preparation while neglecting unmeasurable tasks like critical thinking",
+   "Teachers refuse to participate in standardized testing",
+   "Student performance improves uniformly across all subjects"
+  ],
+  "correct": 1,
+  "explanation": "Holmstrom showed that strong incentives on measurable tasks (test scores) cause agents to neglect unmeasurable but important tasks (critical thinking, creativity). This is why high-powered incentives can reduce overall performance in multi-task environments."
+ },
+ "gt-072": {
+  "question": "What is counter-signaling, and when does it work?",
+  "options": [
+   "Sending false signals to deceive competitors — it works in any situation",
+   "High-quality individuals deliberately underperforming to lower expectations",
+   "Top-quality individuals skipping signals because their quality is evident through other means",
+   "Sending the opposite signal to confuse the market"
+  ],
+  "correct": 2,
+  "explanation": "Counter-signaling occurs when the highest-quality types don't bother signaling because their quality is apparent through other channels. It works only when observers can distinguish \"too good to signal\" from \"unable to signal\" — typically via context or reputation."
+ },
+ "gt-073": {
+  "question": "What makes a strategy \"evolutionarily stable\" (ESS)?",
+  "options": [
+   "It generates the highest possible payoff for every individual",
+   "It is the strategy preferred by the strongest members of the population",
+   "Once adopted by most of the population, no rare mutant strategy can invade and spread",
+   "It remains unchanged regardless of environmental conditions"
+  ],
+  "correct": 2,
+  "explanation": "An ESS is a strategy that, when prevalent in a population, cannot be displaced by any rare alternative strategy. It's stable not because it's universally \"best\" but because it's resistant to invasion — the strategic equivalent of an ecological niche holder."
+ },
+ "gt-074": {
+  "question": "In the Hawk-Dove game, when the cost of fighting (C) exceeds the resource value (V), what is the evolutionarily stable outcome?",
+  "options": [
+   "All players become Hawks because aggression always wins",
+   "All players become Doves to avoid fighting costs",
+   "A mixed population with the fraction of Hawks equal to V/C",
+   "Players randomly alternate between Hawk and Dove each round"
+  ],
+  "correct": 2,
+  "explanation": "When C > V, neither pure Hawks nor pure Doves form a stable population. The ESS is a mixed equilibrium where the proportion of Hawks equals V/C. This elegantly predicts that aggression increases when resources become more valuable relative to fighting costs."
+ },
+ "gt-076": {
+  "question": "In Fehr and Gachter's public goods experiment, what happened when players had the option to punish free-riders?",
+  "options": [
+   "Contributions dropped because players feared being punished",
+   "Punishment was never used because it was too costly",
+   "Contributions remained high (50-95%) because altruistic punishment deterred free-riding",
+   "Only wealthy players punished, creating inequality"
+  ],
+  "correct": 2,
+  "explanation": "Fehr and Gachter showed that the option to punish free-riders — even at a personal cost — sustained high cooperation levels (50-95% of endowment contributed). Without punishment, contributions collapsed to near zero. This demonstrates that altruistic punishment is a key mechanism sustaining human cooperation."
+ },
+ "gt-077": {
+  "question": "In platform competition, why do winner-take-all dynamics often emerge?",
+  "options": [
+   "Government regulations favor the largest platform",
+   "Network effects create above-average payoffs for the leading platform, and replicator dynamics amplify the advantage",
+   "Users are contractually locked into the first platform they join",
+   "Platforms merge until only one remains"
+  ],
+  "correct": 1,
+  "explanation": "Network effects mean that larger platforms deliver more value to each user. Under replicator dynamics, above-average strategies grow and below-average strategies shrink. This creates a self-reinforcing cycle where the leading platform's advantage compounds until competitors are driven to near-zero frequency."
+ },
+ "gt-079": {
+  "question": "You're in a situation where both you and a colleague want to lead a project. If you both push hard, the conflict will damage the project. If one backs down, the other leads successfully. Which game archetype is this?",
+  "options": [
+   "Prisoner's Dilemma — you both want to cooperate but can't trust each other",
+   "Stag Hunt — you both benefit from coordinating on the same leader",
+   "Chicken/Hawk-Dove — mutual aggression is costly, but backing down means losing the lead",
+   "Coordination Game — you need to pick the same project approach"
+  ],
+  "correct": 2,
+  "explanation": "This is a Chicken/Hawk-Dove game: each player wants the other to back down (yielding the leadership), but mutual escalation (both pushing hard) is the worst outcome for both. The strategic tools include establishing precedent, finding face-saving compromises, and calculating whether the \"resource\" is worth the conflict cost."
+ },
+ "gt-080": {
+  "question": "Which of the following best captures the meta-strategic insight from game theory?",
+  "options": [
+   "Always defect first to establish dominance",
+   "The optimal strategy is always a Nash Equilibrium",
+   "You can choose which games to play — seek positive-sum games and design cooperation-supporting environments",
+   "Game theory provides exact predictions for all human interactions"
+  ],
+  "correct": 2,
+  "explanation": "The deepest strategic insight is meta-strategic: rather than optimizing within a given game, you can choose which games to play, change the rules, and design environments that make cooperation easier. This \"game selection\" and \"game design\" approach transcends any single game's optimal strategy."
+ }
+}

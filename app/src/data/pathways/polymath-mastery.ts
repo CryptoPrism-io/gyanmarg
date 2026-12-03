@@ -119,13 +119,7 @@ This module will teach you:
 4. Building your unique knowledge portfolio
 5. Creating value from unusual combinations`,
       keyTakeaway: 'Polymaths thrive by connecting knowledge across domains, creating unique value that specialists cannot match - and in an AI age, this ability is more valuable than ever.',
-      actionItem: 'List 3-5 areas that genuinely interest you, even if they seem unrelated. Start imagining connections between them. This is your initial polymath portfolio.',
-      quiz: {
-        question: 'What is the key advantage polymaths have in an age of AI?',
-        options: ['They can code faster than AI', 'They innovate at the intersections of fields', 'They have more certifications', 'They work longer hours'],
-        correct: 1,
-        explanation: 'Polymaths excel at connecting ideas across domains, creating novel combinations and innovations that emerge from intersections - something AI struggles to replicate.'
-      }
+      actionItem: 'List 3-5 areas that genuinely interest you, even if they seem unrelated. Start imagining connections between them. This is your initial polymath portfolio.'
     }
   },
   {
@@ -253,13 +247,7 @@ Each new domain benefits from all previous learning.
 
 Example: Practice "clear communication" through writing, speaking, teaching, visual design - same meta-skill, different expressions.`,
       keyTakeaway: 'Polymaths leverage transfer learning, interleaving, and compound skill acquisition to actually learn more efficiently than specialists, with each domain making subsequent domains easier to master.',
-      actionItem: 'Identify one skill that appears in multiple domains you want to learn (e.g., pattern recognition, communication, systems thinking). Practice it deliberately in all those contexts.',
-      quiz: {
-        question: 'What is "transfer learning" in the context of polymathy?',
-        options: ['Transferring credits between universities', 'Applying knowledge from one domain to another', 'Moving physically between study locations', 'Downloading knowledge directly to the brain'],
-        correct: 1,
-        explanation: 'Transfer learning is the ability to apply knowledge and skills learned in one domain to a different domain - the core mechanism that gives polymaths their learning advantage.'
-      }
+      actionItem: 'Identify one skill that appears in multiple domains you want to learn (e.g., pattern recognition, communication, systems thinking). Practice it deliberately in all those contexts.'
     }
   },
   {
@@ -394,13 +382,7 @@ Leonardo practiced this constantly:
 - Active engagement (not passive consumption)
 - Regular review and synthesis`,
       keyTakeaway: 'Leonardo\'s methods - constant notation, cultivated curiosity, comfort with ambiguity, deep observation, learning through making, and combinatory play - form a systematic approach to polymathy that anyone can adopt.',
-      actionItem: 'Start a Leonardo-style notebook this week. Carry it everywhere. Write at least one observation and one question daily. Don\'t worry about answers yet.',
-      quiz: {
-        question: 'What does "sfumato" mean as a learning mindset, beyond the painting technique?',
-        options: ['Work as fast as possible', 'Always find definitive answers', 'Embrace ambiguity and mystery', 'Focus on one thing only'],
-        correct: 2,
-        explanation: 'Sfumato as a mindset means embracing mystery and ambiguity - being comfortable not having immediate answers and allowing understanding to emerge gradually.'
-      }
+      actionItem: 'Start a Leonardo-style notebook this week. Carry it everywhere. Write at least one observation and one question daily. Don\'t worry about answers yet.'
     }
   },
   {
@@ -540,13 +522,7 @@ Adjust time allocation based on:
 - Passion evolution
 - Synergy discoveries`,
       keyTakeaway: 'Strategic domain selection - based on passion, market value, synergy, and contrarian positioning - creates unique value greater than the sum of parts.',
-      actionItem: 'Create your initial polymath portfolio: 1-2 core domains, 2-3 supporting domains, and 1 wildcard. Write one paragraph on how they might synergize.',
-      quiz: {
-        question: 'Why is being top 20% in 4 domains potentially more valuable than being top 1% in 1 domain?',
-        options: ['It\'s easier to achieve', 'It creates unique positioning (top 0.16% in the combination)', 'It requires less total time', 'It\'s more prestigious'],
-        correct: 1,
-        explanation: 'Being top 20% in 4 domains creates a unique combination that puts you in the top 0.16% of people with that specific skill stack - positioning that\'s nearly impossible to replicate.'
-      }
+      actionItem: 'Create your initial polymath portfolio: 1-2 core domains, 2-3 supporting domains, and 1 wildcard. Write one paragraph on how they might synergize.'
     }
   },
   {
@@ -688,13 +664,7 @@ Antidote:
 4. Add complementary model
 5. Repeat`,
       keyTakeaway: 'Mental models are universal thinking tools that transfer across all domains - the more models you master, the more accurately you perceive reality and solve problems.',
-      actionItem: 'Choose 3 mental models from this lesson. For the next week, consciously apply each one daily. Journal how each changes your perception of situations.',
-      quiz: {
-        question: 'What does "the map is not the territory" mean as a mental model?',
-        options: ['GPS is unreliable', 'Mental models are simplifications of reality, not reality itself', 'You should always use physical maps', 'Reality is an illusion'],
-        correct: 1,
-        explanation: 'This model reminds us that our mental frameworks and models are simplifications of reality - useful but incomplete - and we should not mistake our understanding for reality itself.'
-      }
+      actionItem: 'Choose 3 mental models from this lesson. For the next week, consciously apply each one daily. Journal how each changes your perception of situations.'
     }
   },
   {
@@ -819,13 +789,7 @@ Keep a dedicated notebook:
 3. **Not returning to sources** - Actually fill the gaps
 4. **Stopping too soon** - Continue until it's truly simple`,
       keyTakeaway: 'The Feynman Technique - explaining concepts as if teaching a child - exposes knowledge gaps and creates deep, durable understanding through active processing.',
-      actionItem: 'Choose one concept you think you understand well. Spend 15 minutes writing a Feynman explanation for a 12-year-old. Note every point where you struggle - those are your gaps.',
-      quiz: {
-        question: 'What is the primary benefit of the Feynman Technique according to this lesson?',
-        options: ['It makes you sound smarter', 'It exposes knowledge gaps by forcing you to explain simply', 'It\'s faster than reading', 'It requires no effort'],
-        correct: 1,
-        explanation: 'The Feynman Technique\'s primary benefit is exposing the illusion of understanding - you discover what you actually know versus what you only think you know.'
-      }
+      actionItem: 'Choose one concept you think you understand well. Spend 15 minutes writing a Feynman explanation for a 12-year-old. Note every point where you struggle - those are your gaps.'
     }
   },
   {
@@ -972,13 +936,7 @@ Regular revisitation:
 - Monthly: Review month's summaries
 - Quarterly: Synthesize across sources`,
       keyTakeaway: 'Effective information processing isn\'t about reading faster - it\'s about strategic selection, efficient navigation, variable speed, and systems for retention.',
-      actionItem: 'Practice the Book-in-an-Hour technique on your next non-fiction book. Time yourself and note how much of the core content you capture.',
-      quiz: {
-        question: 'According to research, what\'s the realistic maximum reading speed with good comprehension?',
-        options: ['200-300 words per minute', '400-500 words per minute', '1000+ words per minute', '2000+ words per minute'],
-        correct: 1,
-        explanation: 'Research shows that while average reading is 200-300 wpm, the realistic maximum with comprehension is 400-500 wpm - beyond that, comprehension drops significantly.'
-      }
+      actionItem: 'Practice the Book-in-an-Hour technique on your next non-fiction book. Time yourself and note how much of the core content you capture.'
     }
   },
 
@@ -1112,13 +1070,7 @@ When you see a familiar pattern forming:
 - Bubble pattern → crash likely
 - Network effect building → winner-take-all coming`,
       keyTakeaway: 'Cross-domain pattern recognition - seeing the same structures, dynamics, and relationships across different fields - is the core skill enabling polymaths to transfer knowledge and create novel solutions.',
-      actionItem: 'Start an Analogy Journal. This week, document 3 patterns you notice appearing in multiple domains. Include specific examples from each field.',
-      quiz: {
-        question: 'What is the S-curve pattern, and where does it appear?',
-        options: ['A constant linear growth, only in business', 'Slow start, rapid growth, then plateau - appears in technology adoption, learning, business, biology', 'A continuous decline pattern in markets', 'A pattern only found in mathematics'],
-        correct: 1,
-        explanation: 'The S-curve describes growth that starts slow, accelerates rapidly, then plateaus - a universal pattern appearing in technology adoption, learning curves, business growth, and biological populations.'
-      }
+      actionItem: 'Start an Analogy Journal. This week, document 3 patterns you notice appearing in multiple domains. Include specific examples from each field.'
     }
   },
   {
@@ -1256,13 +1208,7 @@ Random browsing reveals:
 4. **No linking**: Notes without links are dead
 5. **Perfect systems**: Start simple, evolve organically`,
       keyTakeaway: 'The Zettelkasten - a network of atomic, interlinked notes in your own words - enables cross-domain thinking and turns knowledge accumulation into compound intellectual growth.',
-      actionItem: 'Choose a Zettelkasten tool (Obsidian recommended for beginners). Create 10 atomic notes from recent learning. Focus on linking them to each other.',
-      quiz: {
-        question: 'What is the key principle that makes Zettelkasten different from traditional note-taking?',
-        options: ['Taking more notes', 'Using folders to organize', 'Atomic notes with rich bidirectional links', 'Color-coding notes'],
-        correct: 2,
-        explanation: 'The Zettelkasten\'s power comes from atomic (one idea) notes heavily linked to each other, creating a network where unexpected connections emerge rather than hierarchical folder organization.'
-      }
+      actionItem: 'Choose a Zettelkasten tool (Obsidian recommended for beginners). Create 10 atomic notes from recent learning. Focus on linking them to each other.'
     }
   },
   {
@@ -1419,13 +1365,7 @@ Skill growth plateaus when:
 - Celebrate small wins
 - Remember intrinsic motivation`,
       keyTakeaway: 'Deliberate practice - with specific goals, full focus, immediate feedback, and work in the stretch zone - can be applied across multiple domains through skill decomposition and cross-domain subskill transfer.',
-      actionItem: 'For one skill you\'re developing, decompose it into 5-7 subskills. Identify which subskill is currently weakest. Design a 15-minute deliberate practice session targeting that subskill.',
-      quiz: {
-        question: 'According to Josh Kaufman\'s research, how many hours of deliberate practice are needed for functional competence in a new skill?',
-        options: ['100 hours', '1,000 hours', '20 hours', '10,000 hours'],
-        correct: 2,
-        explanation: '20 hours of deliberate practice can achieve functional competence - enough to be useful - far less than the popular "10,000 hours to mastery" figure often cited.'
-      }
+      actionItem: 'For one skill you\'re developing, decompose it into 5-7 subskills. Identify which subskill is currently weakest. Design a 15-minute deliberate practice session targeting that subskill.'
     }
   },
   {
@@ -1578,13 +1518,7 @@ Constantly ask:
 - "What would a [musician/physicist/chef] think of this?"
 - "How would this problem be solved in [different field]?"`,
       keyTakeaway: 'Analogical thinking - mapping relationships from a familiar source domain to an unfamiliar target domain - enables polymaths to transfer solutions, understand deeply, and communicate effectively.',
-      actionItem: 'Choose a concept you\'re currently learning. Create 3 analogies from 3 different domains (one from nature, one from daily life, one from a professional field). Identify which transfers best.',
-      quiz: {
-        question: 'Which type of analogy involves similar underlying principles (not just appearance or function)?',
-        options: ['Surface analogy', 'Structural analogy', 'Functional analogy', 'Deep analogy'],
-        correct: 3,
-        explanation: 'Deep analogies identify similar underlying principles - like how both evolution and machine learning share principles of variation, selection, and inheritance - the most powerful but hardest to see.'
-      }
+      actionItem: 'Choose a concept you\'re currently learning. Create 3 analogies from 3 different domains (one from nature, one from daily life, one from a professional field). Identify which transfers best.'
     }
   },
   {
@@ -1720,13 +1654,7 @@ To: "What feedback loops are operating?"
 From: "How do I achieve this goal?"
 To: "What are the side effects of achieving this goal?"`,
       keyTakeaway: 'Systems thinking reveals how parts interact to create emergent wholes through feedback loops, delays, and leverage points - essential for understanding any complex domain.',
-      actionItem: 'Choose a system you\'re part of (your company, family, body, etc.). Map its key stocks, flows, and feedback loops. Identify one reinforcing and one balancing loop.',
-      quiz: {
-        question: 'What is emergence in systems thinking?',
-        options: ['When new team members join', 'When wholes have properties their parts don\'t have', 'When systems break down', 'When feedback loops stop'],
-        correct: 1,
-        explanation: 'Emergence is when wholes exhibit properties that don\'t exist in their parts - like wetness emerging from hydrogen and oxygen, or consciousness from neurons.'
-      }
+      actionItem: 'Choose a system you\'re part of (your company, family, body, etc.). Map its key stocks, flows, and feedback loops. Identify one reinforcing and one balancing loop.'
     }
   },
   {
@@ -1875,13 +1803,7 @@ Each month:
 2. Document cross-domain insights
 3. Share with communities in both fields`,
       keyTakeaway: 'Creative synthesis - deliberately combining knowledge from different domains - is where polymaths create unique value, using techniques like forced connections, concept blending, and domain swapping.',
-      actionItem: 'Try the Forced Connections technique: Write a challenge you\'re facing. Pick 2 random concepts from different fields (use random Wikipedia articles). Spend 10 minutes forcing connections. Document 3 ideas that emerge.',
-      quiz: {
-        question: 'What is the "Medici Effect" in the context of innovation?',
-        options: ['Making money through patronage', 'Innovation happening at the intersection of different fields', 'Italian Renaissance art techniques', 'Banking and finance methods'],
-        correct: 1,
-        explanation: 'The Medici Effect refers to the explosion of innovation that happens when ideas from different fields intersect - named after how the Medici family brought together diverse thinkers in Renaissance Florence.'
-      }
+      actionItem: 'Try the Forced Connections technique: Write a challenge you\'re facing. Pick 2 random concepts from different fields (use random Wikipedia articles). Spend 10 minutes forcing connections. Document 3 ideas that emerge.'
     }
   },
   {
@@ -2022,13 +1944,7 @@ The ultimate brand: "They help me think differently"
 - Respond and engage
 - Elevate community members`,
       keyTakeaway: 'Building in public allows polymaths to create unique personal brands around their specific intersection of skills, attracting communities and opportunities that leverage their diverse expertise.',
-      actionItem: 'Draft your polymath "Only" statement: "I am the only person who combines X + Y + Z to help people achieve W." Share it somewhere public this week.',
-      quiz: {
-        question: 'What is "niching diagonally" for polymaths?',
-        options: ['Focusing on one very specific topic', 'Staying broad with no focus', 'Finding your unique position at the intersection of multiple domains', 'Copying what competitors do'],
-        correct: 2,
-        explanation: 'Niching diagonally means finding your unique position at the intersection of multiple domains - not too broad (generic) and not too narrow (limited), but uniquely positioned where your domains overlap.'
-      }
+      actionItem: 'Draft your polymath "Only" statement: "I am the only person who combines X + Y + Z to help people achieve W." Share it somewhere public this week.'
     }
   },
 
@@ -2179,13 +2095,7 @@ Expert-generalists excel when:
 - Synthesis is the goal
 - Whole greater than parts`,
       keyTakeaway: 'Expert-generalists achieve deep mastery in 2-3 core areas while maintaining functional competence in 5-8 peripheral areas, creating unique value through integration and cross-pollination.',
-      actionItem: 'Map your current expertise: Which 2-3 areas could be or become your core? Which 5-8 are your periphery? Where are the gaps? Create a 1-year plan to strengthen this structure.',
-      quiz: {
-        question: 'In the Expert-Generalist model, what distinguishes "core competencies" from "peripheral competencies"?',
-        options: ['Core is what you enjoy, peripheral is what you must do', 'Core is top 5% expertise (5,000+ hours), peripheral is functional top 20% (500-2,000 hours)', 'Core is technical, peripheral is soft skills', 'There is no real distinction'],
-        correct: 1,
-        explanation: 'Core competencies are areas of deep expertise (top 5%, 5,000-10,000 hours) where you can create original contributions, while peripheral competencies are areas of functional understanding (top 20%, 500-2,000 hours) where you can apply insights.'
-      }
+      actionItem: 'Map your current expertise: Which 2-3 areas could be or become your core? Which 5-8 are your periphery? Where are the gaps? Create a 1-year plan to strengthen this structure.'
     }
   },
   {
@@ -2340,13 +2250,7 @@ Take extended break to:
 - Launch new activities
 - Return in new configuration`,
       keyTakeaway: 'Portfolio careers allow polymaths to pursue multiple professional identities simultaneously, creating financial resilience, continuous learning, and synergies across different income streams.',
-      actionItem: 'Design your ideal portfolio career 5 years from now. What 3-4 income streams would give you financial resilience, fulfillment, and synergy? What\'s the first step to add to your current situation?',
-      quiz: {
-        question: 'What is the primary advantage of a "Creator-Consultant" portfolio structure?',
-        options: ['It requires the least work', 'Content attracts consulting clients; client work generates content material', 'It has the highest income potential', 'It\'s the easiest to start'],
-        correct: 1,
-        explanation: 'The Creator-Consultant model is synergistic: creating content (blogs, videos, courses) attracts consulting clients, while consulting work provides real-world material and credibility for content creation.'
-      }
+      actionItem: 'Design your ideal portfolio career 5 years from now. What 3-4 income streams would give you financial resilience, fulfillment, and synergy? What\'s the first step to add to your current situation?'
     }
   },
   {
@@ -2507,13 +2411,7 @@ Sustainable polymathy requires energy management.
 Most domain exploration decisions can be made quickly.
 Major life/career pivots deserve more time.`,
       keyTakeaway: 'Polymaths benefit from systematic decision frameworks: compounding filter, regret minimization, reversibility test, barbell strategy, and energy audit - helping navigate choices across unlimited interests.',
-      actionItem: 'Apply the Compounding Filter to your current learning priorities. Which activities compound best? Which are dead ends? Adjust your time allocation accordingly.',
-      quiz: {
-        question: 'According to the Reversibility Test, how should you approach most learning decisions?',
-        options: ['Always deliberate for months', 'Avoid any new learning', 'Bias toward action since most learning decisions are reversible', 'Only learn things you\'re certain about'],
-        correct: 2,
-        explanation: 'Most learning decisions (trying a new skill, starting a blog, taking a course) are reversible - the cost to change course is low. Therefore, bias toward experimentation and trying things rather than endless deliberation.'
-      }
+      actionItem: 'Apply the Compounding Filter to your current learning priorities. Which activities compound best? Which are dead ends? Adjust your time allocation accordingly.'
     }
   },
   {
@@ -2663,13 +2561,7 @@ Help specialists understand each other:
 - Gradually increase audience and complexity
 - Build courses from collected materials`,
       keyTakeaway: 'Teaching is the polymath\'s ultimate learning accelerator - it reveals gaps, forces clarity, and creates value from your unique cross-domain perspective.',
-      actionItem: 'Choose something you learned recently. Write a 500-word explanation for someone in a completely different field. Use the Doorway Technique - start with what they already know.',
-      quiz: {
-        question: 'What is the "Protégé Effect" in teaching?',
-        options: ['The tendency to favor certain students', 'Learning more deeply when you teach others', 'The bias toward simple explanations', 'The challenge of teaching experts'],
-        correct: 1,
-        explanation: 'The Protégé Effect refers to the phenomenon where teaching others leads to deeper processing, better organization, improved retention, and stronger motivation to master the material.'
-      }
+      actionItem: 'Choose something you learned recently. Write a 500-word explanation for someone in a completely different field. Use the Doorway Technique - start with what they already know.'
     }
   },
   {
@@ -2839,13 +2731,7 @@ Weekly review:
 
 Each phase has different energy needs and motivation sources.`,
       keyTakeaway: 'Sustainable polymathy requires managing energy (not just time), cultivating intrinsic motivation, preventing burnout through variety and completion, and respecting the natural phases of a learning lifetime.',
-      actionItem: 'Conduct a personal energy audit this week. Track daily: energy levels, what drained you, what restored you. At week\'s end, identify one change to optimize energy for learning.',
-      quiz: {
-        question: 'Why is intrinsic motivation more durable than extrinsic motivation for lifelong learning?',
-        options: ['It\'s easier to achieve', 'It doesn\'t require effort', 'It builds on itself and isn\'t subject to hedonic adaptation', 'It\'s more prestigious'],
-        correct: 2,
-        explanation: 'Intrinsic motivation (curiosity, mastery, autonomy, purpose) is more durable because it builds on itself, isn\'t subject to hedonic adaptation (diminishing satisfaction from external rewards), and connects to personal meaning.'
-      }
+      actionItem: 'Conduct a personal energy audit this week. Track daily: energy levels, what drained you, what restored you. At week\'s end, identify one change to optimize energy for learning.'
     }
   },
   {
@@ -2982,13 +2868,7 @@ You now have the tools. The path is yours to walk.
 
 **Welcome to the polymath community.**`,
       keyTakeaway: 'Your Polymath Manifesto synthesizes your learning into a personal declaration of why, what, and how you\'ll pursue polymathy - a living document to guide your lifelong learning journey.',
-      actionItem: 'Write your complete Polymath Manifesto using the template provided. Take at least 30 minutes. Share it somewhere - even if just with one trusted person. Commit to reviewing it annually.',
-      quiz: {
-        question: 'What is the primary purpose of a Polymath Manifesto?',
-        options: ['To impress others with your knowledge', 'To create a public declaration of principles guiding your learning journey', 'To track all the things you\'ve learned', 'To apply for polymath certification'],
-        correct: 1,
-        explanation: 'A Polymath Manifesto serves as a personal declaration of intentions and principles - a north star that guides decisions and reminds you of your why, what, and how on the polymathic journey.'
-      }
+      actionItem: 'Write your complete Polymath Manifesto using the template provided. Take at least 30 minutes. Share it somewhere - even if just with one trusted person. Commit to reviewing it annually.'
     }
   }
 ];

@@ -1,0 +1,120 @@
+# Lazy Pathway Loading Implementation Plan
+
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+
+**Goal:** Opening any screen downloads only the lesson text it shows, so a lesson opens in a few seconds on a phone instead of 14.
+
+**Architecture:** `modules.ts` becomes metadata only. A generated, content-free index (level and lesson ids, titles, type, duration, XP) answers every count, progress, search and review question. Full lesson content loads per module through one registry of dynamic imports, used through a `usePathway(moduleId)` hook.
+
+**Tech Stack:** React 19, TypeScript strict, Vite 7, Zustand. Node 26 runs the generator directly (native type stripping). No new npm packages.
+
+**Spec:** No separate spec doc. The owner said the app is "stupid slow, laggy and not user friendly" and asked for self-directed diagnosis and fixes. Baseline evidence is below.
+
+## Baseline (production build, `vite preview`, phone 390x844, Fast 4G 9 Mbps / 60 ms, 4x CPU, cache off, median of 3)
+
+| Route | Downloaded | JS | Network idle | LCP |
+|---|---|---|---|---|
+| `/` | 978 KB | 664 KB | 2.2 s | 1.6 s |
+| `/explore` | 4,756 KB | 669 KB | 5.8 s | 2.0 s |
+| `/pathway` | 14,502 KB | 9,739 KB | 14.5 s | 10.5 s |
+| `/pathway/stoicism/stoic-level1/stoic-001` | 14,514 KB | 9,739 KB | 14.6 s | 14.0 s |
+| `/profile` | 12,942 KB | 8,818 KB | 13.0 s | 10.4 s |
+
+Root causes:
+1. `src/data/modules.ts` statically imports all 76 pathway files, which import every `*-lessons.ts`. `vite.config.ts` `manualChunks` groups them by name prefix, but they are still static dependencies of `modules`. So 7 routes download every lesson in the app.
+2. A 3.9 MB Material Symbols font loaded on every screen. Fixed in commit `02b0cca`.
+
+Benchmark script: `scratchpad/perf/bench.cjs` (copy it into `app/scripts/bench-routes.cjs` in Task 4).
+
+## Global Constraints
+
+- Do not change the `gyanmarg-*` localStorage keys or any store shape. Existing users' progress must load unchanged.
+- No new npm dependencies. No `npm install <pkg>`.
+- Lesson content stays in `src/data/pathways/`. Do not edit lesson text in this plan.
+- Behaviour must not change: same lessons, same order, same XP, same unlock rules, same completion counts.
+- Work on branch `fix/perf-ux`. Commit per task. Never push or merge.
+- `npx tsc -b` and `npm run build` pass after every task.
+
+## Review Focus
+
+1. A deep link straight to a lesson (`/pathway/<module>/<level>/<lesson>`) on a cold load must render the lesson, not a blank page or "not found", once its module chunk arrives. Task 3 smoke test covers it.
+2. A failed chunk load (offline, or a stale deploy where the hashed chunk is gone) must show a retry message, not a white screen. Task 2 hook returns an `error` state. Task 3 renders it.
+3. Profile and dashboard totals (lessons completed, XP per module, percent done) must equal the old numbers for a user with progress. Task 1 parity check compares index-derived totals with full-content totals.
+4. Search must still find lessons by title in modules the user never opened. Task 3 switches `useSearch` to the index.
+5. Modules with duplicate lesson ids (psychology, mythology, shiv-sutras, world-building) must keep today's behaviour. The index keeps lessons as arrays, never keyed by lesson id alone.
+
+---
+
+### Task 1: Generated pathway index and loader registry
+
+**Files:**
+- Create: `app/scripts/gen-pathway-index.mts`
+- Create (generated, committed): `app/src/data/pathway-index.generated.ts`
+- Create: `app/src/data/pathway-loader.ts`
+- Modify: `app/src/types/index.ts` (add summary types next to `PathwayLevel`)
+
+**Interfaces (Produces):**
+```ts
+export type PathwayLessonSummary = Pick<PathwayLesson, 'id' | 'title' | 'type' | 'duration' | 'xpReward'>;
+export type PathwayLevelSummary = Omit<PathwayLevel, 'lessons'> & { lessons: PathwayLessonSummary[] };
+
+// pathway-index.generated.ts
+export const pathwayIndex: Record<string, PathwayLevelSummary[]>; // key = module id from modules.ts
+
+// pathway-loader.ts
+export function loadPathway(moduleId: string): Promise<PathwayLevel[]>; // cached promise per id; rejects on unknown id
+export function hasPathway(moduleId: string): boolean;
+```
+
+- [ ] **Step 1:** In `pathway-loader.ts`, write a registry `Record<string, () => Promise<PathwayLevel[]>>` with one `() => import('./pathways/<file>').then(m => m.<export>)` per module that today has `pathway:` in `modules.ts`, copying each import name and file from `modules.ts` lines 3-104 (some are named exports, some default). Cache the promise per id. Drop the cache entry if the promise rejects, so a retry can succeed.
+- [ ] **Step 2:** Write `gen-pathway-index.mts`. It imports the current `modules` array (before Task 2 removes `pathway`), maps each module with a pathway to `PathwayLevelSummary[]`, and writes `pathway-index.generated.ts` with a `// Generated by scripts/gen-pathway-index.mts. Do not edit.` header. Run: `cd app && node scripts/gen-pathway-index.mts`. If Node cannot resolve `@/` imports, have the script import the pathway files through the loader registry, using relative paths only.
+- [ ] **Step 3:** Parity check, in the same script behind `--check`. For every module, assert that the index lesson count, total XP and ordered lesson id list equal those from the full content. Run: `node scripts/gen-pathway-index.mts --check`. Expected: `parity ok: <N> modules, <M> lessons`, with M about 5,000.
+- [ ] **Step 4:** `npx tsc -b`. Expected: no errors. Check the generated file size: `wc -c app/src/data/pathway-index.generated.ts`. Expected: under 700 KB raw.
+- [ ] **Step 5:** Commit: `perf: add content-free pathway index and per-module loader`.
+
+### Task 2: Metadata-only modules and the usePathway hook
+
+**Files:**
+- Modify: `app/src/data/modules.ts` (delete all pathway imports and every `pathway:` line; keep `ModuleConfig` without `pathway`)
+- Create: `app/src/hooks/usePathway.ts`
+- Modify: `app/vite.config.ts:59-65` (delete the `pathway-${prefix}` manualChunks rule so each dynamic import gets its own chunk)
+
+**Interfaces:**
+- Consumes: `loadPathway`, `pathwayIndex` from Task 1.
+- Produces:
+```ts
+export type PathwayState =
+  | { status: 'loading'; levels: null }
+  | { status: 'ready'; levels: PathwayLevel[] }
+  | { status: 'error'; levels: null; retry: () => void };
+export function usePathway(moduleId: string | undefined): PathwayState;
+```
+
+- [ ] **Step 1:** Edit `modules.ts` and `vite.config.ts` as listed. Add `hasPathway(id)` uses wherever code relied on `!!mod.pathway`.
+- [ ] **Step 2:** Run `npx tsc -b`. Expected: errors at every consumer of `.pathway`. That list is the work for Task 3. Save it to the task notes.
+- [ ] **Step 3:** Implement `usePathway`. Return `loading` until the promise resolves. Ignore late results after `moduleId` changes. `retry` re-calls `loadPathway`.
+- [ ] **Step 4:** Commit together with Task 3. The tree does not typecheck between them.
+
+### Task 3: Migrate every consumer
+
+**Files (each `.pathway` consumer found by grep and `tsc`):**
+- `features/learning-pathway/LearningPathway.tsx`. Use the index for the all-modules aggregates (lines ~147-200, 362-378). Use `usePathway(selectedModule.id)` for the selected module's levels and the open lesson (line ~252, 322, 821).
+- `features/profile/Profile.tsx` (301-364), `hooks/useSearch.ts` (29-30), `features/game-hub/GameHub.tsx` (138-143). Use the index where only ids, titles or XP are read. Use `loadPathway` where lesson `content` is read.
+- `features/preview/PreviewLesson.tsx`, `features/visual-lab/VisualLab.tsx` (1588), `features/experimental/{ReelReader,StoryMode,KnowledgeCards,MindMapExplorer}.tsx`. Use `usePathway`.
+- `data/review-categories.ts:51`. Use `pathwayIndex` instead of `lesson-manifest.ts`, then delete `data/lesson-manifest.ts` (stale, 17 modules missing).
+- `components/molecules/CategorySection.tsx`, `ComingSoonModuleDetails.tsx`. Use the index if they read lessons.
+
+- [ ] **Step 1:** Migrate the files. Loading state is a quiet skeleton in the existing card style, not a spinner page. Error state is one line ("Couldn't load this module.") with a Retry button calling `retry`.
+- [ ] **Step 2:** `npx tsc -b && npm run build`. Expected: both pass. In the build output, `modules-*.js` is under 150 KB and no single chunk is imported by `index-*.js` except vendor chunks.
+- [ ] **Step 3:** Smoke test with Playwright against `vite preview` (`channel: 'chrome'`; the bundled Chromium is not installed). Visit `/pathway`, `/pathway/stoicism`, `/pathway/stoicism/stoic-level1/stoic-001`, `/profile`, `/explore`, `/dashboard`, `/preview/stoicism/stoic-001`, `/lab`. For each, assert `#root` has children, there are no `pageerror` events, and the lesson route shows the text of `stoic-001`'s title. Then go offline (`context.setOffline(true)`) before opening `/pathway/mythology`, and assert the Retry text is visible.
+- [ ] **Step 4:** Seed localStorage with a progress blob that has completed lessons in 3 modules (build it from `pathwayIndex` ids). Assert `/profile` totals are the same on `master` and on this branch. Use the same Playwright script against both builds.
+- [ ] **Step 5:** Commit Tasks 2 and 3: `perf: load lesson content per module instead of all 76 up front`.
+
+### Task 4: Re-measure and lock the budget
+
+**Files:**
+- Create: `app/scripts/bench-routes.cjs` (copy of the baseline script; base URL and output path as argv)
+
+- [ ] **Step 1:** `npm run build`, `npx vite preview --port 4173`, then `node scripts/bench-routes.cjs http://localhost:4173 after.json`. Expected: the lesson route downloads under 2,500 KB with LCP under 4 s, and `/profile` is under 2,000 KB.
+- [ ] **Step 2:** If `/pathway` still pulls `flashcard-data-*.js` (912 KB) before any flashcard is shown, trace the importer (`LearningPathway.tsx:41`, `lesson-flashcard-map.ts`) and defer it until a flashcard UI opens. Re-measure.
+- [ ] **Step 3:** Commit with the before/after table in the message: `perf: measure routes after lazy pathways`.

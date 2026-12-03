@@ -64,18 +64,7 @@ A landmark 2014 study by **Kuhl et al.** at the University of Washington found t
 3. **Toxic stress** (prolonged adversity without supportive relationships) damages brain architecture
 4. Your child is **not giving you a hard time** -- they are having a hard time with an immature brain`,
       keyTakeaway: 'The child brain builds 1 million neural connections per second in early life, and the prefrontal cortex responsible for self-control does not fully mature until the mid-20s. Responsive caregiving is the single most powerful input for healthy brain development.',
-      actionItem: 'This week, practice 5 minutes of focused "serve and return" with your child -- put away your phone, get on their eye level, and respond to every cue they give you with warmth and engagement.',
-      quiz: {
-        question: 'According to Daniel Siegel\'s brain model, which part of the brain is the LAST to fully mature?',
-        options: [
-          'The brain stem (reptilian brain)',
-          'The limbic system (emotional brain)',
-          'The prefrontal cortex (upstairs brain)',
-          'The cerebellum (movement center)'
-        ],
-        correct: 2,
-        explanation: 'The prefrontal cortex, responsible for reasoning, empathy, and impulse control, does not fully mature until the mid-20s. This explains why children and teens struggle with self-regulation.'
-      }
+      actionItem: 'This week, practice 5 minutes of focused "serve and return" with your child -- put away your phone, get on their eye level, and respond to every cue they give you with warmth and engagement.'
     }
   },
   {
@@ -127,18 +116,7 @@ The goal is not perfection. Research by **Ed Tronick** (the "Still Face Experime
 4. **Repair ruptures** -- when you lose your temper, apologize and reconnect
 5. **Reflect** -- examine your own attachment history and how it shapes your parenting`,
       keyTakeaway: 'Secure attachment forms when a caregiver is consistently responsive -- not perfect. The repair cycle (disruption followed by reconnection) is what actually builds resilience and trust in children.',
-      actionItem: 'Reflect on your own attachment history. Were your parents consistently available? How might your early experiences be shaping your parenting reactions today? Write 3 sentences about patterns you notice.',
-      quiz: {
-        question: 'In Ainsworth\'s Strange Situation experiment, what percentage of infants were classified as securely attached?',
-        options: [
-          '30-40%',
-          '60-65%',
-          '80-85%',
-          '45-50%'
-        ],
-        correct: 1,
-        explanation: 'About 60-65% of infants in Ainsworth\'s studies showed secure attachment, characterized by distress at separation but quick soothing upon the caregiver\'s return.'
-      }
+      actionItem: 'Reflect on your own attachment history. Were your parents consistently available? How might your early experiences be shaping your parenting reactions today? Write 3 sentences about patterns you notice.'
     }
   },
   {
@@ -200,18 +178,7 @@ A 2011 study by **Belsky and Pluess** showed that children with the "sensitive" 
 3. **Modify the environment**, not the child -- provide extra transition time for slow-adapters
 4. **Celebrate their wiring** -- every temperament has strengths`,
       keyTakeaway: 'Children are born with distinct temperaments that are neither good nor bad. The key to effective parenting is "goodness of fit" -- adapting your approach to match your child\'s inborn wiring rather than trying to change who they are.',
-      actionItem: 'Rate your child on the nine temperament dimensions (low/medium/high). Then rate yourself. Where do you see mismatches that might be causing friction?',
-      quiz: {
-        question: 'What is the concept of "goodness of fit" in temperament research?',
-        options: [
-          'The ability of a child to fit into social groups easily',
-          'The match between a child\'s temperament and their environment',
-          'How well a child performs on standardized tests',
-          'The genetic compatibility between parent and child'
-        ],
-        correct: 1,
-        explanation: 'Goodness of fit, developed by Thomas and Chess, refers to the match between a child\'s temperament and environmental demands. A poor fit -- not "bad" temperament -- causes most behavioral struggles.'
-      }
+      actionItem: 'Rate your child on the nine temperament dimensions (low/medium/high). Then rate yourself. Where do you see mismatches that might be causing friction?'
     }
   },
   {
@@ -285,18 +252,7 @@ Authoritative parenting works because it provides two things simultaneously:
 
 Most parents have a default style inherited from their own upbringing. Under stress, you revert to this default. The first step to change is awareness -- noticing which quadrant you fall into when things get hard.`,
       keyTakeaway: 'Authoritative parenting -- high warmth combined with high structure -- produces the best outcomes across virtually every measure of child wellbeing. The key is providing both firm boundaries AND emotional connection simultaneously.',
-      actionItem: 'Think of three recent discipline situations with your child. For each one, identify which parenting style you used. Were you high or low on warmth? High or low on structure?',
-      quiz: {
-        question: 'Which parenting style combines HIGH demandingness with HIGH responsiveness?',
-        options: [
-          'Authoritarian',
-          'Permissive',
-          'Authoritative',
-          'Neglectful'
-        ],
-        correct: 2,
-        explanation: 'Authoritative parenting is characterized by high expectations (demandingness) combined with high warmth and support (responsiveness). Research consistently shows this style produces the best child outcomes.'
-      }
+      actionItem: 'Think of three recent discipline situations with your child. For each one, identify which parenting style you used. Were you high or low on warmth? High or low on structure?'
     }
   },
   {
@@ -362,18 +318,7 @@ For parents, this means:
 3. **Ages 6-12**: Leverage the "reasoning mind" for academic skills and moral development
 4. **Do not panic** about "missing windows" -- sensitive periods are guidelines, not deadlines`,
       keyTakeaway: 'The brain has specific sensitive periods when certain skills develop most efficiently. Synaptic pruning eliminates unused connections, making early enrichment highly valuable -- but neuroplasticity means it is never truly too late.',
-      actionItem: 'Based on your child\'s current age, identify which sensitive periods they are in right now. Choose one enrichment activity to add this week that aligns with their current developmental window.',
-      quiz: {
-        question: 'What happens during synaptic pruning in a child\'s brain?',
-        options: [
-          'New neurons are rapidly created',
-          'Unused neural connections are eliminated while active ones strengthen',
-          'The brain doubles in physical size',
-          'All emotional memories are consolidated'
-        ],
-        correct: 1,
-        explanation: 'Synaptic pruning eliminates neural connections that are rarely used while strengthening frequently used pathways. This "use it or lose it" process is why early experiences have such lasting impact.'
-      }
+      actionItem: 'Based on your child\'s current age, identify which sensitive periods they are in right now. Choose one enrichment activity to add this week that aligns with their current developmental window.'
     }
   },
   {
@@ -449,18 +394,7 @@ This creates a brain wired for survival, not learning -- constantly scanning for
 3. **Reduce chronic stressors** where possible -- marital conflict, financial chaos, harsh discipline
 4. **Seek support** when you cannot buffer alone -- there is no shame in needing help`,
       keyTakeaway: 'Not all stress is harmful. The critical variable is whether a supportive adult is present to buffer the child\'s stress response. Your calm, consistent presence is the most powerful protective factor against toxic stress.',
-      actionItem: 'Identify one chronic stressor in your family life right now. What is one concrete step you could take this week to either reduce it or increase your buffering presence during it?',
-      quiz: {
-        question: 'According to the Harvard Center on the Developing Child, what is the PRIMARY factor that determines whether stress becomes toxic for a child?',
-        options: [
-          'The severity of the stressful event',
-          'The child\'s genetic predisposition',
-          'The presence or absence of a supportive adult buffer',
-          'The child\'s age when the stress occurs'
-        ],
-        correct: 2,
-        explanation: 'Research consistently shows that the presence of a caring, consistent adult is the primary buffer against toxic stress. The same adverse event can be tolerable with support or toxic without it.'
-      }
+      actionItem: 'Identify one chronic stressor in your family life right now. What is one concrete step you could take this week to either reduce it or increase your buffering presence during it?'
     }
   },
   {
@@ -554,70 +488,6 @@ Based on these four exercises, write down:
       actionItem: 'Complete all four exercises above and share your findings with your co-parent or a trusted friend. Having an outside perspective often reveals blind spots.',
     }
   },
-  {
-    id: 'par-008',
-    title: 'Level 1 Assessment: Child Development Science',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 150,
-    content: {
-      overview: 'Test your understanding of brain development, attachment theory, temperament, and parenting styles with this comprehensive assessment.',
-      mainContent: `## Level 1 Review: The Science of Child Development
-
-Before moving to Level 2, let us consolidate the key concepts from this level.
-
-### Key Concept Review
-
-**Brain Development**
-- The brain builds from the bottom up: brain stem, limbic system, then prefrontal cortex
-- 1 million neural connections form every second in early life
-- The prefrontal cortex does not fully mature until the mid-20s
-- "Serve and return" interactions physically strengthen neural pathways
-
-**Attachment Theory**
-- Bowlby established that a secure emotional bond is a biological necessity
-- Ainsworth identified four attachment styles: secure, anxious-ambivalent, avoidant, disorganized
-- 60-65% of children are securely attached
-- The repair cycle matters more than perfection
-
-**Temperament**
-- Thomas and Chess identified nine temperament dimensions
-- "Goodness of fit" between child temperament and environment predicts outcomes
-- Boyce\'s orchid-dandelion theory: sensitive children have the best AND worst outcomes depending on environment
-- Adjust your approach to the child, not the child to your approach
-
-**Parenting Styles**
-- Baumrind\'s four styles: authoritative, authoritarian, permissive, neglectful
-- Authoritative (high warmth + high structure) produces the best outcomes
-- Most parents have a default style inherited from their own upbringing
-
-**Stress and the Brain**
-- Three types: positive (builds resilience), tolerable (manageable with support), toxic (damaging)
-- The ACE study links childhood adversity to adult health problems
-- Your presence as a calm, supportive adult is the primary buffer against toxic stress
-
-### Reflection Questions
-
-1. Which concept from this level most challenged your existing beliefs about parenting?
-2. What is one thing you have already changed or want to change based on what you learned?
-3. How would you explain the importance of "serve and return" to another parent?
-
-> "In the last few decades, science has given us a much clearer picture of what children need. The challenge now is translating that knowledge into everyday parenting." -- Jack Shonkoff`,
-      keyTakeaway: 'The science of child development provides a roadmap, not a rulebook. Understanding brain architecture, attachment, temperament, and stress response equips you to parent with intention rather than reaction.',
-      actionItem: 'Write a one-paragraph "parenting mission statement" based on what you learned in Level 1. What kind of parent do you want to be, informed by the science?',
-      quiz: {
-        question: 'A 3-year-old is having an intense tantrum in a grocery store. Based on brain science, why is this happening?',
-        options: [
-          'The child is being manipulative and testing boundaries',
-          'The child\'s prefrontal cortex is immature and cannot regulate the limbic system\'s emotional response',
-          'The child has a behavioral disorder that needs medical treatment',
-          'The child was not disciplined enough at home'
-        ],
-        correct: 1,
-        explanation: 'At age 3, the prefrontal cortex (responsible for impulse control and emotional regulation) is just beginning to come online. The child\'s limbic system is generating big emotions that their brain literally cannot yet manage on its own.'
-      }
-    }
-  },
 ];
 
 
@@ -683,18 +553,7 @@ For one week, every time you feel a disproportionate reaction:
 
 > "The best thing you can do for your child is heal your own wounds." -- Unknown (widely attributed in attachment literature)`,
       keyTakeaway: 'Your biggest parenting triggers almost always originate from your own unprocessed childhood experiences. When you "flip your lid," you lose access to your prefrontal cortex and parent from your emotional brain. The 90-second pause is your most powerful tool.',
-      actionItem: 'This week, track your top 3 parenting triggers. For each one, write down: the behavior that triggered you, the emotion you felt, and the earliest memory you associate with that feeling.',
-      quiz: {
-        question: 'According to neuroscientist Jill Bolte Taylor, how long does the chemical lifespan of an emotion last in the body?',
-        options: [
-          'About 5 minutes',
-          'About 90 seconds',
-          'About 30 minutes',
-          'About 10 seconds'
-        ],
-        correct: 1,
-        explanation: 'Taylor\'s research found that the initial chemical cascade of an emotion lasts approximately 90 seconds. After that, any continued emotional charge is being sustained by your own thoughts and mental narratives about the situation.'
-      }
+      actionItem: 'This week, track your top 3 parenting triggers. For each one, write down: the behavior that triggered you, the emotion you felt, and the earliest memory you associate with that feeling.'
     }
   },
   {
@@ -780,18 +639,7 @@ Example: "I understand you are furious with your sister. You can be angry -- tha
 
 > "Children need to know that feelings are acceptable, even when certain behaviors are not." -- John Gottman`,
       keyTakeaway: 'Emotion coaching -- validating feelings while setting limits on behavior -- is the most effective approach to building emotional intelligence. Naming emotions literally reduces their intensity by calming the amygdala.',
-      actionItem: 'Practice the 5-step emotion coaching method the next time your child has a strong emotional reaction. Afterward, journal how it went compared to your usual response.',
-      quiz: {
-        question: 'According to UCLA research by Matthew Lieberman, what happens in the brain when a person labels their emotion?',
-        options: [
-          'The hippocampus stores the memory more permanently',
-          'The amygdala activation decreases by up to 50%',
-          'The prefrontal cortex shuts down temporarily',
-          'Cortisol levels increase to help process the emotion'
-        ],
-        correct: 1,
-        explanation: 'Lieberman\'s neuroimaging research showed that the simple act of putting feelings into words (affect labeling) significantly reduces amygdala activation -- essentially calming the brain\'s threat response.'
-      }
+      actionItem: 'Practice the 5-step emotion coaching method the next time your child has a strong emotional reaction. Afterward, journal how it went compared to your usual response.'
     }
   },
   {
@@ -857,18 +705,7 @@ Conversely, a 2016 study in *Developmental Science* showed that maternal heart r
 3. **Self-talk**: "This is not an emergency. My child needs my calm."
 4. **Physical reset**: Splash cold water on your face (activates the dive reflex, calming the vagus nerve)`,
       keyTakeaway: 'Children cannot self-regulate until their brain is mature enough -- they need to borrow your regulation. Your calm nervous system literally rewires their stress response through mirror neurons and vagal tone. Regulate yourself first, then co-regulate your child.',
-      actionItem: 'Practice box breathing (4-4-4-4) three times today when you are NOT stressed. Building this habit when calm makes it available when triggered.',
-      quiz: {
-        question: 'Why does telling a child to "calm down" typically fail?',
-        options: [
-          'Children are too stubborn to listen to instructions',
-          'A dysregulated child cannot self-regulate -- they need an adult\'s calm nervous system first',
-          'The words "calm down" trigger more anger in children',
-          'Children under age 10 do not understand the concept of calming'
-        ],
-        correct: 1,
-        explanation: 'When a child is in fight-or-flight mode, their prefrontal cortex is offline and they literally cannot regulate themselves. They need to borrow regulation from a calm adult through co-regulation -- proximity, tone, and physiological calm.'
-      }
+      actionItem: 'Practice box breathing (4-4-4-4) three times today when you are NOT stressed. Building this habit when calm makes it available when triggered.'
     }
   },
   {
@@ -934,18 +771,7 @@ Healthy transparency has limits:
 
 > "Children have never been very good at listening to their elders, but they have never failed to imitate them." -- James Baldwin`,
       keyTakeaway: 'Your children learn about emotions primarily by watching you handle yours -- not from your lectures about feelings. Narrating your emotional process out loud and repairing after mistakes are the most powerful teaching tools you have.',
-      actionItem: 'Three times this week, narrate your emotional process out loud when you experience frustration, disappointment, or stress. Use the format: "I am feeling ___ because ___. I am going to ___."',
-      quiz: {
-        question: 'According to Sara Waters\' 2020 research, what happens when parents suppress their emotions around children?',
-        options: [
-          'Children feel safer because they see their parents in control',
-          'Children become more emotionally resilient',
-          'Children detect the suppression and become MORE anxious',
-          'Children learn to suppress their own emotions effectively'
-        ],
-        correct: 2,
-        explanation: 'Waters\' research showed that children detect suppressed emotions through subtle nonverbal cues. When parents suppressed stress, children showed higher cortisol levels and more anxious behavior than when parents were emotionally transparent.'
-      }
+      actionItem: 'Three times this week, narrate your emotional process out loud when you experience frustration, disappointment, or stress. Use the format: "I am feeling ___ because ___. I am going to ___."'
     }
   },
   {
@@ -1181,87 +1007,7 @@ Use this framework:
 
 > "Connection is not about never having conflict. It is about what you do after the conflict occurs." -- Adapted from Brene Brown`,
       keyTakeaway: 'Repair after parenting mistakes is not just damage control -- it is one of the most powerful relationship-building tools available. The four-step process (wait, approach, own it, reconnect) teaches children that love persists through imperfection.',
-      actionItem: 'Think of one recent moment where you reacted poorly with your child. Use the four-step repair framework to have a genuine repair conversation today.',
-      quiz: {
-        question: 'According to Ed Tronick\'s research, what percentage of the time are even the best parents in emotional sync with their infants?',
-        options: [
-          'About 70%',
-          'About 50%',
-          'About 30%',
-          'About 90%'
-        ],
-        correct: 2,
-        explanation: 'Tronick\'s research showed that even the most attuned parents are only in sync about 30% of the time. The critical factor is not perfection but the quality and frequency of repair after inevitable mismatches.'
-      }
-    }
-  },
-  {
-    id: 'par-016',
-    title: 'Level 2 Assessment: Emotional Intelligence',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 150,
-    content: {
-      overview: 'Test your understanding of parental emotional intelligence, co-regulation, emotion coaching, and repair.',
-      mainContent: `## Level 2 Review: Emotional Intelligence for Parents
-
-### Core Concepts Summary
-
-**Parental Triggers**
-- Your biggest triggers trace back to unprocessed childhood experiences
-- "Flipping your lid" means your prefrontal cortex goes offline
-- The 90-second rule: the chemical lifespan of an emotion
-- Track your triggers to gain awareness and control
-
-**Emotion Coaching (Gottman)**
-- Four parental styles: dismissing, disapproving, laissez-faire, emotion coaching
-- Five steps: awareness, opportunity, empathy, labeling, limits + problem-solving
-- Emotion coaching produces better health, academics, and relationships
-
-**Co-Regulation**
-- Children cannot self-regulate alone -- they borrow your regulation
-- Mirror neurons mean your calm is literally contagious
-- Polyvagal theory: safe/social, fight/flight, freeze states
-- Regulate yourself first, then move toward the child
-
-**Modeling**
-- Children learn emotions by watching you, not from lectures
-- Emotional suppression increases child anxiety (Waters, 2020)
-- Narrate your emotional process out loud
-- Repair after rupture is the most powerful teaching
-
-**Emotional Vocabulary**
-- Emotional granularity improves regulation by 30%
-- Build vocabulary progressively by age
-- Use daily check-ins, story discussions, and naming in real time
-- "Name it to tame it" reduces amygdala activation
-
-**Burnout and Guilt**
-- 87% of parents feel guilty; much of it is "false guilt"
-- Parental burnout increases neglect risk 13x
-- Self-care is a safety issue, not selfishness
-- Winnicott\'s "good-enough parent" is the healthy standard
-
-**Repair**
-- You are in sync only 30% of the time -- repair bridges the gap
-- Four steps: wait, approach, own it, reconnect
-- Avoid non-apologies, justifications, and minimization
-- Repair teaches children that relationships survive conflict
-
-> "Parenting is not about getting it right every time. It is about what you do with the moments you get it wrong."`,
-      keyTakeaway: 'Emotional intelligence in parenting starts with self-awareness: knowing your triggers, regulating your own nervous system, modeling healthy emotional expression, and repairing quickly when you fall short.',
-      actionItem: 'Choose the one concept from Level 2 that most challenges your current parenting approach. Commit to practicing it daily for the next 2 weeks and track your progress.',
-      quiz: {
-        question: 'According to John Gottman\'s research, which of the four parental meta-emotion styles produces the best outcomes for children?',
-        options: [
-          'The Dismissing Parent -- teaching children to move past negative emotions quickly',
-          'The Laissez-Faire Parent -- accepting all emotions without restriction',
-          'The Emotion Coach -- validating feelings while setting limits on behavior',
-          'The Disapproving Parent -- training children to suppress negative emotions'
-        ],
-        correct: 2,
-        explanation: 'The Emotion Coach parent treats emotional moments as teaching opportunities, validates the child\'s feelings, helps them label emotions, and sets limits on behavior while problem-solving. Gottman\'s longitudinal research showed this style produced the best outcomes across health, academics, and social skills.'
-      }
+      actionItem: 'Think of one recent moment where you reacted poorly with your child. Use the four-step repair framework to have a genuine repair conversation today.'
     }
   },
 ];
@@ -1320,18 +1066,7 @@ Once the child feels heard: "What do you think you could do?" or "What would hel
 
 > "When people talk, listen completely. Most people never listen." -- Ernest Hemingway`,
       keyTakeaway: 'Active listening -- reflecting, validating, and being fully present -- is more powerful than any advice you could give. Children who feel heard stop acting out because the underlying need has been met.',
-      actionItem: 'Today, when your child tells you something, resist the urge to advise or fix. Instead, reflect back what they said and validate their feeling. Notice how the conversation changes.',
-      quiz: {
-        question: 'According to research, what was the result of parents practicing reflective listening with their children?',
-        options: [
-          'Children became more dependent on parents for solutions',
-          'Children had 40% fewer behavioral problems',
-          'Children talked less because they felt understood',
-          'There was no measurable difference in behavior'
-        ],
-        correct: 1,
-        explanation: 'Reflective listening -- mirroring and validating children\'s emotions without jumping to advice -- reduced behavioral problems by 40% compared to advice-giving approaches.'
-      }
+      actionItem: 'Today, when your child tells you something, resist the urge to advise or fix. Instead, reflect back what they said and validate their feeling. Notice how the conversation changes.'
     }
   },
   {
@@ -1381,18 +1116,7 @@ A 2013 study in the *Journal of Applied Developmental Psychology* tested these t
 
 > "The way we talk to our children becomes their inner voice." -- Peggy O\'Mara`,
       keyTakeaway: 'The five Faber-Mazlish communication skills -- acknowledge feelings, give in fantasy, describe without criticizing, give information, and use brevity -- transform adversarial dynamics into cooperative partnerships.',
-      actionItem: 'Choose one of the five skills and practice it exclusively for 3 days. The easiest to start with is "Describe What You See" -- replace one criticism per day with a neutral description.',
-      quiz: {
-        question: 'In the Faber-Mazlish framework, why is "Describe What You See" more effective than direct criticism?',
-        options: [
-          'Children cannot understand criticism until age 10',
-          'Description invites cooperation while criticism invites defensiveness',
-          'Children respond better to visual cues than verbal ones',
-          'Describing is easier for parents to remember'
-        ],
-        correct: 1,
-        explanation: 'When you describe the problem ("I see a wet towel on the bed") instead of attacking the person, children do not need to be defensive and are far more likely to cooperate.'
-      }
+      actionItem: 'Choose one of the five skills and practice it exclusively for 3 days. The easiest to start with is "Describe What You See" -- replace one criticism per day with a neutral description.'
     }
   },
   {
@@ -1450,18 +1174,7 @@ A 2012 study by **Yoon** in *Early Childhood Research Quarterly* found that chil
 
 > "Speak to your children as if they are the wisest, kindest, most beautiful humans on earth, for what they believe is what they will become." -- Brooke Hampton`,
       keyTakeaway: 'Effective communication requires matching your language to your child\'s cognitive stage. Reasoning with toddlers and commanding teenagers both fail because they do not match the brain\'s current capabilities.',
-      actionItem: 'Identify your child\'s Piagetian stage. This week, adjust one habitual communication pattern to match their actual cognitive level.',
-      quiz: {
-        question: 'According to research, what happens when you give a child under 5 a multi-step instruction?',
-        options: [
-          'They remember the first instruction only',
-          'They remember all instructions if repeated twice',
-          'They retain only the LAST instruction given',
-          'They perform the instructions in random order'
-        ],
-        correct: 2,
-        explanation: 'Young children\'s working memory is limited. When given multiple instructions, children under 5 typically retain only the last one. Give one instruction at a time.'
-      }
+      actionItem: 'Identify your child\'s Piagetian stage. This week, adjust one habitual communication pattern to match their actual cognitive level.'
     }
   },
   {
@@ -1519,18 +1232,7 @@ A 2012 study by **Yoon** in *Early Childhood Research Quarterly* found that chil
 
 > "We want our children to do the right thing because it feels right to them, not because they are calculating whether it will earn our approval." -- Alfie Kohn`,
       keyTakeaway: 'Evaluative praise ("Good job!") can undermine intrinsic motivation and create a fixed mindset. Descriptive acknowledgment and process praise build genuine confidence, persistence, and internal drive.',
-      actionItem: 'For one full day, replace every "Good job!" with a descriptive observation or a question. Notice how your child\'s response changes.',
-      quiz: {
-        question: 'In Carol Dweck\'s research, what happened to children praised for intelligence after they failed a difficult puzzle?',
-        options: [
-          'Their performance improved by 30%',
-          'They showed no change in performance',
-          'Their performance dropped by 20%',
-          'They became more willing to take on challenges'
-        ],
-        correct: 2,
-        explanation: 'Children praised for intelligence showed a 20% drop in performance after failure. They developed a fixed mindset -- believing ability is innate and failure means they are not smart enough.'
-      }
+      actionItem: 'For one full day, replace every "Good job!" with a descriptive observation or a question. Notice how your child\'s response changes.'
     }
   },
   {
@@ -1590,18 +1292,7 @@ Every parent faces moments when they must explain something painful. The instinc
 
 > "Children can handle the truth. What they cannot handle is the feeling that they are being deceived by the people they trust most."`,
       keyTakeaway: 'Children handle difficult truths better than silence or deception. The TALK framework (Timing, Ask first, Listen and label, Keep it simple) provides a reliable structure for any hard conversation.',
-      actionItem: 'Think of one difficult topic you have been avoiding with your child. Use the TALK framework to plan how you would address it. Write out your opening sentence.',
-      quiz: {
-        question: 'According to MIT research, what happens when parents avoid discussing difficult topics with children?',
-        options: [
-          'Children feel protected and show lower anxiety',
-          'Children show HIGHER anxiety because they fill gaps with imagination',
-          'Children forget about the issue within a few days',
-          'Children develop better coping from independent processing'
-        ],
-        correct: 1,
-        explanation: 'Research shows that avoidance increases child anxiety. Children sense when something is wrong, and without honest information, they fill the gap with their imagination -- which generates scenarios worse than reality.'
-      }
+      actionItem: 'Think of one difficult topic you have been avoiding with your child. Use the TALK framework to plan how you would address it. Write out your opening sentence.'
     }
   },
   {
@@ -1732,46 +1423,6 @@ Communication withdrawal is normal. But seek support if:
       actionItem: 'Try one new reconnection strategy this week: a side-by-side activity, a written note, or replacing "How was school?" with a creative alternative.',
     }
   },
-  {
-    id: 'par-024',
-    title: 'Level 3 Assessment: Communication Mastery',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 150,
-    content: {
-      overview: 'Test your understanding of active listening, the Faber-Mazlish framework, age-appropriate communication, and praise strategies.',
-      mainContent: `## Level 3 Review: Communication with Children
-
-### Key Frameworks Recap
-
-**Active Listening**: Full attention, reflect/paraphrase, validate without fixing, open-ended questions. 5 minutes of focused listening per day strengthens relationships.
-
-**Faber-Mazlish Five Skills**: Acknowledge feelings, give in fantasy, describe what you see, give information, say it with a word.
-
-**Age-Appropriate Communication**: Match language to Piaget\'s stages. One instruction at a time for under-5s. Consultative approach for teens.
-
-**Praise vs. Acknowledgment**: Person praise creates fixed mindset. Process praise builds growth mindset. Descriptive acknowledgment builds intrinsic motivation.
-
-**Difficult Conversations**: TALK framework -- Timing, Ask first, Listen and label, Keep it simple. Silence increases anxiety more than honest conversation.
-
-**Reconnection**: Side-by-side activities, 8-second wait, written communication, indirect questions. Connection is a daily deposit.
-
-> "The single most important thing you can do as a parent is listen -- truly listen -- to what your child is trying to tell you, even when they are not using words."`,
-      keyTakeaway: 'Effective communication with children requires matching your approach to their developmental level, validating emotions before problem-solving, and prioritizing connection over correction.',
-      actionItem: 'Identify your weakest communication skill from this level. Create a 7-day practice plan.',
-      quiz: {
-        question: 'According to the Faber-Mazlish framework, what should you do INSTEAD of criticizing a child for a messy room?',
-        options: [
-          'Ignore the mess and hope they clean it eventually',
-          'Describe what you see without judgment: "I see clothes on the floor and books on the bed"',
-          'Offer a reward for cleaning up',
-          'Ask them how they feel about the mess'
-        ],
-        correct: 1,
-        explanation: 'The "Describe What You See" skill invites cooperation without triggering defensiveness. Neutral observations give the child information needed to act without attacking their character.'
-      }
-    }
-  },
 ];
 
 
@@ -1826,18 +1477,7 @@ The word "discipline" comes from Latin *disciplina*, meaning **teaching**. **Alf
 
 > "Where did we ever get the crazy idea that in order to make children do better, first we have to make them feel worse?" -- Jane Nelsen`,
       keyTakeaway: 'Fifty years of research shows that punishment achieves short-term compliance at the cost of increased aggression, damaged relationships, and decreased self-regulation. Effective discipline means teaching, not punishing.',
-      actionItem: 'For one week, notice every impulse to punish. Write down what happened, what you wanted the child to learn, and whether punishment would actually teach that lesson.',
-      quiz: {
-        question: 'According to the 2016 meta-analysis of 160,000 children, what did 50 years of research show about spanking?',
-        options: [
-          'Moderate spanking improves behavior when combined with warmth',
-          'Spanking is effective for children under 5 but not older children',
-          'Spanking increases aggression and shows zero evidence of improving long-term behavior',
-          'The results were mixed and no clear conclusion could be drawn'
-        ],
-        correct: 2,
-        explanation: 'The largest meta-analysis on spanking found it consistently increases aggression and antisocial behavior while showing no evidence of improving long-term behavior.'
-      }
+      actionItem: 'For one week, notice every impulse to punish. Write down what happened, what you wanted the child to learn, and whether punishment would actually teach that lesson.'
     }
   },
   {
@@ -1902,18 +1542,7 @@ Cline and Fay combine **empathy + consequence**:
 
 > "Experience is the best teacher. Let it teach your child, with you there to empathize." -- Foster Cline`,
       keyTakeaway: 'Natural consequences let reality teach. Logical consequences must be related, respectful, and reasonable -- delivered with empathy, not anger.',
-      actionItem: 'Identify one recurring battle. Design a natural or logical consequence that is related, respectful, and reasonable. Practice delivering it with empathy first.',
-      quiz: {
-        question: 'What are the Three R\'s that make a logical consequence effective according to Jane Nelsen?',
-        options: [
-          'Rapid, Rigid, and Repetitive',
-          'Related, Respectful, and Reasonable',
-          'Reflective, Responsive, and Restorative',
-          'Rules-based, Reinforced, and Reliable'
-        ],
-        correct: 1,
-        explanation: 'Nelsen\'s Three R\'s ensure consequences are Related (connected to the behavior), Respectful (no humiliation), and Reasonable (proportionate). When all three are present, consequences teach rather than punish.'
-      }
+      actionItem: 'Identify one recurring battle. Design a natural or logical consequence that is related, respectful, and reasonable. Practice delivering it with empathy first.'
     }
   },
   {
@@ -1972,18 +1601,7 @@ A 2008 study in the *Journal of Consulting and Clinical Psychology* found CPS wa
 
 > "Behind every challenging behavior is an unsolved problem and a lagging skill." -- Dr. Ross Greene`,
       keyTakeaway: 'Collaborative Problem-Solving works because it addresses root causes -- lagging skills -- rather than trying to motivate compliance. Children who feel heard become partners in solving problems.',
-      actionItem: 'Choose one recurring conflict. Use the three-step CPS process: empathize with their concern, share yours, then invite them to brainstorm a solution.',
-      quiz: {
-        question: 'What is the core philosophy behind Dr. Ross Greene\'s model?',
-        options: [
-          'Kids do well if they want to -- motivation is key',
-          'Kids do well if they can -- challenging behavior reflects lagging skills',
-          'Kids do well if parents are strict enough',
-          'Kids do well if they are rewarded consistently'
-        ],
-        correct: 1,
-        explanation: 'Greene\'s foundational belief is that struggling children lack skills, not motivation. This reframes "won\'t" as "can\'t" and shifts the solution to collaborative skill-building.'
-      }
+      actionItem: 'Choose one recurring conflict. Use the three-step CPS process: empathize with their concern, share yours, then invite them to brainstorm a solution.'
     }
   },
   {
@@ -2042,18 +1660,7 @@ Many parents cave not because the boundary was wrong, but because they cannot to
 
 > "Hold the limit, hold the child." -- Dr. Becky Kennedy`,
       keyTakeaway: 'Empathy and firm boundaries are partners, not opposites. "I believe you AND the answer is still no" validates the child while teaching that limits are a normal, loving part of life.',
-      actionItem: 'Identify one boundary you often cave on. Practice holding it using the empathy-limit formula this week.',
-      quiz: {
-        question: 'Why should parents use "AND" instead of "BUT" when setting boundaries?',
-        options: [
-          '"AND" is grammatically correct while "BUT" is not',
-          '"BUT" negates everything before it, while "AND" holds both truths simultaneously',
-          '"AND" is softer and children respond to gentle language',
-          'There is no real difference'
-        ],
-        correct: 1,
-        explanation: '"I know you want it BUT we cannot buy it" erases the empathy. "I know you want it AND we are not buying it today" validates the feeling while maintaining the limit -- both truths coexist.'
-      }
+      actionItem: 'Identify one boundary you often cave on. Practice holding it using the empathy-limit formula this week.'
     }
   },
   {
@@ -2119,18 +1726,7 @@ Some children genuinely need solitude to regulate. The difference:
 
 > "A child who is misbehaving is a child who is struggling. Move toward them, not away." -- Dr. Mona Delahooke`,
       keyTakeaway: 'Time-ins -- moving toward a child during distress rather than isolating them -- provide the co-regulation needed for the brain to calm down and learn. Regulate first, teach later.',
-      actionItem: 'Set up a "calm corner" in your home with your child this week. Practice using it together when calm so it is familiar when needed.',
-      quiz: {
-        question: 'According to Eisenberger et al. (2003), what happens in the brain during social exclusion?',
-        options: [
-          'The prefrontal cortex becomes more active',
-          'The same brain regions activate as during physical pain',
-          'The hippocampus stores the lesson effectively',
-          'Mirror neurons shut down'
-        ],
-        correct: 1,
-        explanation: 'Social exclusion activates the anterior cingulate cortex -- the same region activated by physical pain. A time-out can be experienced as genuinely painful rejection.'
-      }
+      actionItem: 'Set up a "calm corner" in your home with your child this week. Practice using it together when calm so it is familiar when needed.'
     }
   },
   {
@@ -2229,58 +1825,7 @@ For each scenario: Did I stay calm? (+1) Validate feeling? (+1) Hold boundary? (
 **3-4**: Good foundation, keep practicing
 **1-2**: Review frameworks and try again`,
       keyTakeaway: 'Positive discipline in real life requires integrating multiple skills: staying calm, validating, holding limits, and teaching. Practice with realistic scenarios builds mental muscle.',
-      actionItem: 'Choose the scenario most similar to a current challenge. Practice your response out loud before the situation arises again.',
-      quiz: {
-        question: 'When your 6-year-old hits their sibling, what should be your FIRST action?',
-        options: [
-          'Demand the 6-year-old apologize immediately',
-          'Send the 6-year-old to time-out',
-          'Attend to the hurt child first, then address the hitter calmly',
-          'Take the toy away from both children'
-        ],
-        correct: 2,
-        explanation: 'Attend to the hurt child first (modeling empathy), then calmly address the child who hit. This teaches that hurting others has relational consequences without shaming.'
-      }
-    }
-  },
-  {
-    id: 'par-032',
-    title: 'Level 4 Assessment: Positive Discipline',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 150,
-    content: {
-      overview: 'Test your understanding of positive discipline principles, consequences, collaborative problem-solving, and empathetic boundaries.',
-      mainContent: `## Level 4 Review: Positive Discipline
-
-### Core Concepts
-
-**Why Punishment Backfires**: 50 years of research -- spanking increases aggression. Dreikurs\'s Four R\'s: resentment, revenge, rebellion, retreat. Discipline means teaching.
-
-**Natural and Logical Consequences**: Let reality teach when safe. Logical consequences: related, respectful, reasonable. Deliver with empathy first.
-
-**Collaborative Problem-Solving**: "Kids do well if they can." Three steps: empathy, adult concern, invitation to solve together.
-
-**Boundaries with Empathy**: "I believe you AND the answer is still no." Follow through consistently. Child\'s disappointment is not your failure.
-
-**Time-Ins**: Move toward, not away. Social exclusion activates pain circuits. Regulate first, teach later.
-
-**Montessori Discipline**: Prepared environment prevents problems. Freedom within limits. Observe before intervening.
-
-> "Discipline is helping a child solve a problem. Punishment is making a child suffer for having a problem." -- L.R. Knost`,
-      keyTakeaway: 'Positive discipline replaces punishment with teaching, isolation with connection, and power struggles with collaboration. Children disciplined with empathy and firm limits develop better self-regulation.',
-      actionItem: 'Choose the strategy that most challenges your habits. Commit to using it for 30 days and track power struggles per week.',
-      quiz: {
-        question: 'In Dr. Ross Greene\'s Collaborative Problem-Solving, what is the correct order of the three steps?',
-        options: [
-          'State your concern, impose a consequence, explain why',
-          'Set the rule, enforce the rule, debrief afterward',
-          'Empathize with child\'s concern, share adult concern, invite collaboration',
-          'Identify behavior, assign responsibility, agree on punishment'
-        ],
-        correct: 2,
-        explanation: 'Greene\'s steps: (1) Empathy -- understand child\'s concern, (2) Define adult concern, (3) Invite collaboration. The sequence matters because children cannot problem-solve until heard.'
-      }
+      actionItem: 'Choose the scenario most similar to a current challenge. Practice your response out loud before the situation arises again.'
     }
   },
 ];
@@ -2347,18 +1892,7 @@ Here is the uncomfortable truth: **you cannot build resilience in a child you pr
 
 > "The single most common factor for children who develop resilience is at least one stable, committed relationship with a supportive parent, caregiver, or other adult." -- Center on the Developing Child, Harvard`,
       keyTakeaway: 'Resilience is not toughness -- it is the capacity to adapt and recover, built on three pillars: supportive relationships, a sense of mastery, and adaptive skills. You cannot build it by protecting children from all adversity.',
-      actionItem: 'Identify one area where you may be overprotecting your child from manageable adversity. This week, step back and let them struggle with it (while remaining emotionally available).',
-      quiz: {
-        question: 'According to Emmy Werner\'s Kauai study, what was the MOST important protective factor for high-risk children who became resilient adults?',
-        options: [
-          'High intelligence',
-          'Financial stability in adolescence',
-          'At least one stable, caring adult in their life',
-          'An easy temperament from birth'
-        ],
-        correct: 2,
-        explanation: 'Werner\'s 40-year study found that the single most important protective factor was having at least one stable, caring adult -- not necessarily a parent -- who provided consistent support and belief in the child.'
-      }
+      actionItem: 'Identify one area where you may be overprotecting your child from manageable adversity. This week, step back and let them struggle with it (while remaining emotionally available).'
     }
   },
   {
@@ -2431,18 +1965,7 @@ A 2019 study by **Yeager et al.** published in *Nature* -- one of the largest ed
 
 > "Becoming is better than being." -- Carol Dweck`,
       keyTakeaway: 'Growth mindset is transmitted through parental language: praise effort and strategy, not talent. Add "yet" to every "I cannot." Model learning from your own failures.',
-      actionItem: 'For one week, add "yet" to every fixed-mindset statement your child makes. Track how their language -- and willingness to try hard things -- shifts.',
-      quiz: {
-        question: 'According to Dweck\'s research, what is the most effective way to praise a child to foster growth mindset?',
-        options: [
-          '"You are so talented!"',
-          '"You are the smartest kid in class!"',
-          '"I noticed you tried a new strategy when the first one did not work"',
-          '"Great job! You are a natural!"'
-        ],
-        correct: 2,
-        explanation: 'Praising effective effort and strategy ("I noticed you tried a new approach") builds growth mindset. Praising traits ("You are so smart/talented") creates fixed mindset and fear of failure.'
-      }
+      actionItem: 'For one week, add "yet" to every fixed-mindset statement your child makes. Track how their language -- and willingness to try hard things -- shifts.'
     }
   },
   {
@@ -2512,18 +2035,7 @@ The goal: by age 18, your child should be able to handle most aspects of adult l
 
 > "Prepare the child for the road, not the road for the child." -- Common parenting wisdom`,
       keyTakeaway: 'Overprotection creates fragile, anxious children who lack coping skills. Strategic stepping back -- allowing age-appropriate struggle while remaining emotionally available -- builds the competence and resilience children need.',
-      actionItem: 'Identify one thing you currently do FOR your child that they could learn to do THEMSELVES. This week, teach them the skill and step back. Tolerate imperfection.',
-      quiz: {
-        question: 'According to Schiffrin et al. (2013), what did college students with helicopter parents report?',
-        options: [
-          'Higher academic achievement and life satisfaction',
-          'Better social skills and independence',
-          'Higher depression, lower life satisfaction, and poorer coping',
-          'No significant differences from other students'
-        ],
-        correct: 2,
-        explanation: 'Students with helicopter parents reported higher depression, lower life satisfaction, lower autonomy, and poorer coping skills -- despite their parents\' best intentions to help them succeed.'
-      }
+      actionItem: 'Identify one thing you currently do FOR your child that they could learn to do THEMSELVES. This week, teach them the skill and step back. Tolerate imperfection.'
     }
   },
   {
@@ -2589,18 +2101,7 @@ Duckworth is careful to note: grit does not mean forcing children to persist at 
 
 > "Grit is not just working incredibly hard. It is working incredibly hard on something that you love, and that matters to you, for a very long time." -- Angela Duckworth`,
       keyTakeaway: 'Grit -- passion plus perseverance -- predicts success better than talent or IQ. It develops through interest exploration, deliberate practice, purpose, and hope. The Hard Thing Rule provides a practical family framework.',
-      actionItem: 'Implement the Hard Thing Rule in your family this month. Each family member (including you) picks one challenging activity to commit to.',
-      quiz: {
-        question: 'In Duckworth\'s grit formula, why does effort count twice?',
-        options: [
-          'Because effort is always more important than rest',
-          'Because effort builds skill (Talent x Effort = Skill), and skill applied with effort produces achievement',
-          'Because IQ only matters half as much as effort',
-          'Because talent is irrelevant to success'
-        ],
-        correct: 1,
-        explanation: 'Effort counts twice because: Talent x Effort = Skill, and then Skill x Effort = Achievement. A moderately talented person who works consistently will outperform a highly talented person who gives up.'
-      }
+      actionItem: 'Implement the Hard Thing Rule in your family this month. Each family member (including you) picks one challenging activity to commit to.'
     }
   },
   {
@@ -2692,18 +2193,7 @@ After any setback, loss, or mistake:
 4. Plan forward: "What will you do differently next time?"
 5. Reconnect to their strength: "Remember when you struggled with ___ and eventually got it?"`,
       keyTakeaway: 'Coping skills must be explicitly taught and practiced during calm moments, not during crises. The STOP method, age-appropriate strategies, and guided problem-solving conversations build the toolkit children need to face challenges independently.',
-      actionItem: 'Teach your child the STOP method this week. Practice it together with a low-stakes scenario first, so it becomes automatic for high-stakes moments.',
-      quiz: {
-        question: 'According to Borkovec et al., what was the result of implementing scheduled "worry time" for anxious individuals?',
-        options: [
-          'Anxiety increased because they focused more on worries',
-          'Anxiety decreased by approximately 35%',
-          'There was no significant change in anxiety levels',
-          'Sleep quality improved but anxiety stayed the same'
-        ],
-        correct: 1,
-        explanation: 'Scheduled worry time -- confining worry to a specific 10-minute daily window -- reduced anxiety by 35%. This technique gives the brain permission to let go of worries outside the designated time.'
-      }
+      actionItem: 'Teach your child the STOP method this week. Practice it together with a low-stakes scenario first, so it becomes automatic for high-stakes moments.'
     }
   },
   {
@@ -2858,48 +2348,6 @@ In an era of overscheduling, protecting play time requires intentionality:
       actionItem: 'This week, schedule 30 minutes of completely unstructured play each day -- and join in for at least 10 minutes of playful, silly interaction with your child.',
     }
   },
-  {
-    id: 'par-040',
-    title: 'Level 5 Assessment: Building Resilience',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 150,
-    content: {
-      overview: 'Test your understanding of resilience science, growth mindset, grit, anti-fragility, and the role of play in building strong children.',
-      mainContent: `## Level 5 Review: Building Resilience
-
-### Key Concepts
-
-**Resilience**: "Ordinary magic" -- the capacity to adapt when protective factors are present. Three building blocks: supportive relationships, sense of mastery, adaptive skills. Werner\'s Kauai study: one caring adult is the key factor.
-
-**Growth Mindset**: Praise effort and strategy, not talent. Add "yet" to fixed statements. Model learning from failure. Avoid false growth mindset (toxic positivity).
-
-**Overprotection**: Helicopter/snowplow parenting creates fragile children. Higher depression, lower autonomy, poorer coping. Scaffolding model: gradually decrease support as competence grows.
-
-**Grit**: Passion + perseverance. Effort counts twice. Hard Thing Rule for families. Develops through interest, practice, purpose, and hope.
-
-**Coping Skills**: Teach STOP method. Age-appropriate strategies. Guided problem-solving conversations. Scheduled worry time reduces anxiety 35%.
-
-**Anti-Fragility**: Getting stronger FROM stress, not despite it. Inoculation stress, progressive autonomy, normalized failure.
-
-**Play**: Free play declined 50% since 1955; childhood anxiety increased 500%. Play teaches emotional regulation, negotiation, risk assessment. Laughter reduces cortisol 39%.
-
-> "The goal is not to raise children who never fall. The goal is to raise children who know how to get back up."`,
-      keyTakeaway: 'True resilience is built through supportive relationships, age-appropriate challenges, growth mindset language, explicit coping skills, and plenty of unstructured play. Overprotection is the greatest enemy of resilience.',
-      actionItem: 'Create a "Resilience Plan" for your family: one relationship-building habit, one challenge to embrace, one coping skill to teach, and one play time to protect.',
-      quiz: {
-        question: 'What is the key difference between resilience and anti-fragility?',
-        options: [
-          'Resilience is for children; anti-fragility is for adults',
-          'Resilience means bouncing back to baseline; anti-fragility means getting STRONGER from stress',
-          'Resilience requires support; anti-fragility requires independence',
-          'There is no meaningful difference between the two concepts'
-        ],
-        correct: 1,
-        explanation: 'Resilience means returning to the original state after adversity (like a rubber ball). Anti-fragility means actually growing stronger because of the adversity (like muscles after exercise). Children\'s development is designed to be anti-fragile.'
-      }
-    }
-  },
 ];
 
 
@@ -2974,18 +2422,7 @@ Based on the cumulative research:
 
 > "The question is not \'how much screen time?\' but \'what is screen time replacing?\'" -- Adapted from AAP guidelines`,
       keyTakeaway: 'Screen time research shows that content quality and what screens replace matter more than total minutes. Moderate, intentional use is fine; passive, excessive use that displaces sleep, play, and connection is the real concern.',
-      actionItem: 'Audit your family\'s screen use for one day. Track: what is being watched/used, for how long, and what it is replacing. Use this data to create an intentional family media plan.',
-      quiz: {
-        question: 'According to Andrew Przybylski\'s study of 120,000 teenagers, what was the relationship between screen time and wellbeing?',
-        options: [
-          'Any screen time was harmful to wellbeing',
-          'More screen time always meant better wellbeing',
-          'Moderate use (1-2 hours) was associated with slightly HIGHER wellbeing than no use',
-          'Screen time had no measurable effect on wellbeing'
-        ],
-        correct: 2,
-        explanation: 'Przybylski found a "Goldilocks effect" -- moderate screen use was associated with slightly higher wellbeing than no use at all. Negative effects only appeared at very high usage (4+ hours on weekdays). The type of use mattered more than the amount.'
-      }
+      actionItem: 'Audit your family\'s screen use for one day. Track: what is being watched/used, for how long, and what it is replacing. Use this data to create an intentional family media plan.'
     }
   },
   {
@@ -3052,18 +2489,7 @@ The consensus among researchers is shifting:
 
 > "We have changed childhood so fundamentally that we are now running a vast, uncontrolled experiment on our children." -- Jonathan Haidt`,
       keyTakeaway: 'Social media uniquely harms adolescents because their reward-seeking brain is hypersensitive while their self-regulation system is immature. Delaying social media access and establishing clear family tech agreements are the most protective strategies.',
-      actionItem: 'Have an age-appropriate conversation with your child about how social media algorithms work. If they do not have social media yet, discuss when and how your family will approach it.',
-      quiz: {
-        question: 'According to Jonathan Haidt, around what year did teen depression and anxiety begin rising sharply, and what correlated with this increase?',
-        options: [
-          '2005, when Facebook became widely available',
-          '2008, during the financial crisis',
-          '2012, when smartphone ownership crossed 50% among teens',
-          '2020, during the pandemic'
-        ],
-        correct: 2,
-        explanation: 'Haidt\'s research shows that teen mental health indicators began deteriorating around 2012 -- the year smartphone ownership crossed 50% among American teens and social media became the dominant social platform for adolescents.'
-      }
+      actionItem: 'Have an age-appropriate conversation with your child about how social media algorithms work. If they do not have social media yet, discuss when and how your family will approach it.'
     }
   },
   {
@@ -3146,18 +2572,7 @@ Create a written agreement covering:
 
 > "The goal is not to spy on your children online. The goal is to raise children who do not need to be spied on." -- Adapted from digital safety literature`,
       keyTakeaway: 'Online safety is built through ongoing conversations, progressive trust, and collaborative agreements -- not surveillance or fear. The goal is raising children with digital judgment, not children who hide their online lives.',
-      actionItem: 'Create (or update) a family tech agreement this week. Involve your children in the process. Cover when, where, what, and privacy expectations.',
-      quiz: {
-        question: 'According to the Cyberbullying Research Center, what percentage of students ages 12-17 have experienced cyberbullying?',
-        options: [
-          'About 10%',
-          'About 37%',
-          'About 60%',
-          'About 85%'
-        ],
-        correct: 1,
-        explanation: 'Hinduja and Patchin report that 37% of students ages 12-17 have experienced cyberbullying, but only 1 in 10 tell a parent or trusted adult -- making open, non-punitive communication essential.'
-      }
+      actionItem: 'Create (or update) a family tech agreement this week. Involve your children in the process. Cover when, where, what, and privacy expectations.'
     }
   },
   {
@@ -3325,18 +2740,7 @@ Technology and children change rapidly. Review your plan every 3 months:
 - Has the child earned more autonomy?
 - Are there new apps or platforms to discuss?`,
       keyTakeaway: 'An effective family media plan starts with values, includes age-appropriate guidelines, creates screen-free zones and times, and holds parents to the same standards. Review and update quarterly.',
-      actionItem: 'Complete Steps 1-5 this week. Hold a family meeting to discuss and finalize the plan. Write it down and post it where everyone can see it.',
-      quiz: {
-        question: 'According to McDaniel and Radesky (2018), what was associated with more child behavioral problems?',
-        options: [
-          'Allowing children to play educational games',
-          'Having a television in the living room',
-          'Parental phone use during parent-child interactions ("technoference")',
-          'Giving children their own tablet before age 5'
-        ],
-        correct: 2,
-        explanation: '"Technoference" -- parental phone use that interrupts parent-child interactions -- was associated with increased behavioral problems in children. Parents modeling healthy tech use is as important as setting rules for children.'
-      }
+      actionItem: 'Complete Steps 1-5 this week. Hold a family meeting to discuss and finalize the plan. Write it down and post it where everyone can see it.'
     }
   },
   {
@@ -3472,60 +2876,7 @@ You cannot predict the future, but you can:
 
 > "The illiterate of the 21st century will not be those who cannot read and write, but those who cannot learn, unlearn, and relearn." -- Alvin Toffler`,
       keyTakeaway: 'The best preparation for an AI-driven future is deeply human: critical thinking, creativity, emotional intelligence, adaptability, and strong character. Teach children how to learn rather than what to know.',
-      actionItem: 'Have a conversation with your child about AI. Ask what they know, what excites them, and what worries them. Use it as an opportunity to discuss critical thinking and the value of human skills.',
-      quiz: {
-        question: 'According to the World Economic Forum and leading educators, which skills will remain most valuable as AI advances?',
-        options: [
-          'Memorization, routine task execution, and data entry',
-          'Critical thinking, creativity, emotional intelligence, and adaptability',
-          'Programming, engineering, and technical skills exclusively',
-          'Speed, efficiency, and the ability to process large amounts of information'
-        ],
-        correct: 1,
-        explanation: 'While technical skills matter, the skills most resistant to AI automation are distinctly human: critical thinking, creativity, emotional intelligence, and adaptability. These are best developed through rich human experiences, not screen time.'
-      }
-    }
-  },
-  {
-    id: 'par-048',
-    title: 'Level 6 Assessment: Digital Age Parenting',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 150,
-    content: {
-      overview: 'Test your understanding of screen time research, social media impacts, online safety, and raising tech-healthy kids.',
-      mainContent: `## Level 6 Review: The Digital Age Parent
-
-### Key Concepts
-
-**Screen Time Research**: Content matters more than time. Goldilocks effect -- moderate use is fine. The displacement effect is the real concern. Screens replacing sleep is the biggest risk.
-
-**Social Media and Teens**: Adolescent brain is maximally attracted to social media rewards, minimally equipped to self-regulate. Teen depression rose sharply around 2012. Delay social media access.
-
-**Online Safety**: Five pillars -- privacy, cyberbullying, predators, content literacy, digital footprint. Ongoing conversations beat one-time talks. Non-punitive responses keep communication open.
-
-**Addictive Design**: Variable reinforcement, infinite scroll, social reciprocity, autoplay. Use environment design, transition warnings, tech-free rituals, and compelling alternatives.
-
-**Family Media Plan**: Start with values, set age-appropriate guidelines, create screen-free zones/times, include parent commitments, review quarterly.
-
-**Digital Wellness**: Build internal regulation through mindful check-ins, body awareness, and the tech check-in practice. Digital sabbaths restore connection.
-
-**Future Skills**: Critical thinking, creativity, emotional intelligence, and adaptability matter most. AI literacy is becoming essential. The best preparation for a tech future is deeply human.
-
-> "Raise children who can think critically about the tools they use, rather than children who are used by those tools."`,
-      keyTakeaway: 'Digital age parenting requires a balanced approach: not panic or permissiveness, but intentional media use, open communication, progressive autonomy, and modeling the relationship with technology you want your children to develop.',
-      actionItem: 'Hold a family meeting this week to create or update your family media plan. Include at least one tech-free ritual and one parent commitment.',
-      quiz: {
-        question: 'According to Uhls et al. (2014), what happened to preteens after just 5 days without screens at outdoor camp?',
-        options: [
-          'They showed withdrawal symptoms similar to addiction',
-          'Their academic test scores improved significantly',
-          'They showed significant improvement in reading nonverbal emotional cues',
-          'They reported feeling more anxious and disconnected'
-        ],
-        correct: 2,
-        explanation: 'After only 5 days without screens, preteens showed significant improvement in reading nonverbal emotional cues -- the social skills that heavy screen use erodes. This suggests the effects of screen overuse are reversible with offline social experience.'
-      }
+      actionItem: 'Have a conversation with your child about AI. Ask what they know, what excites them, and what worries them. Use it as an opportunity to discuss critical thinking and the value of human skills.'
     }
   },
 ];
@@ -3582,18 +2933,7 @@ Parents have something no teacher can replicate: **deep knowledge of the individ
 
 **Carol Dweck\'s** research at Stanford shows that children who believe intelligence is malleable (growth mindset) outperform those who believe it is fixed. The key parental behavior: **praise process, not person**. Say "You worked really hard on that" rather than "You\'re so smart."`,
       keyTakeaway: 'Children learn best when they are emotionally engaged, allowed to struggle productively, and supported by adults who understand their individual learning needs -- something parents are uniquely positioned to provide.',
-      actionItem: 'This week, replace one instance of "You\'re so smart" with specific process praise: "I noticed you kept trying different approaches until you figured it out."',
-      quiz: {
-        question: 'According to Ebbinghaus\'s forgetting curve, how much new information do we typically forget within 24 hours without reinforcement?',
-        options: [
-          'About 30%',
-          'About 50%',
-          'About 70%',
-          'About 90%'
-        ],
-        correct: 2,
-        explanation: 'Ebbinghaus demonstrated that without reinforcement, we forget approximately 70% of new information within 24 hours. This is why spaced repetition and active recall are so important for effective learning.'
-      }
+      actionItem: 'This week, replace one instance of "You\'re so smart" with specific process praise: "I noticed you kept trying different approaches until you figured it out."'
     }
   },
   {
@@ -3650,18 +2990,7 @@ Instead of teaching only one way, offer multiple entry points:
 
 While understanding your child\'s strengths is valuable, **be careful not to create a fixed identity**. Saying "You\'re a math person, not a reading person" can become a self-fulfilling prophecy. Celebrate strengths while gently expanding comfort zones.`,
       keyTakeaway: 'While the simplistic "learning styles" model lacks evidence, children genuinely differ in their cognitive strengths. Parents can support learning by offering multiple entry points to material and recognizing intelligences that traditional schools may overlook.',
-      actionItem: 'Observe your child for a week and note which activities produce the most engagement and flow. Map these observations to Gardner\'s intelligences to better understand their natural profile.',
-      quiz: {
-        question: 'What did Pashler et al.\'s 2008 review find about matching instruction to visual/auditory/kinesthetic learning styles?',
-        options: [
-          'It significantly improved learning outcomes',
-          'It only worked for children under age 7',
-          'No credible evidence that it improves outcomes',
-          'It worked for auditory learners but not visual ones'
-        ],
-        correct: 2,
-        explanation: 'The comprehensive 2008 review by Pashler et al. found no credible evidence that matching instruction to alleged learning styles (visual, auditory, kinesthetic) actually improves learning outcomes, though children do genuinely differ in their cognitive strengths.'
-      }
+      actionItem: 'Observe your child for a week and note which activities produce the most engagement and flow. Map these observations to Gardner\'s intelligences to better understand their natural profile.'
     }
   },
   {
@@ -3723,18 +3052,7 @@ Homework is beneficial when it involves:
 - Modeling lifelong learning through your own reading and curiosity
 - Refusing to let homework destroy the parent-child relationship`,
       keyTakeaway: 'Research shows homework has little academic benefit before middle school and diminishing returns when excessive at any age. Parents serve children best by protecting family time, creating learning-friendly environments, and advocating for appropriate homework policies.',
-      actionItem: 'Track your child\'s homework time this week. If it exceeds the 10-minute-per-grade-level guideline, have a respectful conversation with the teacher about adjustments.',
-      quiz: {
-        question: 'According to Harris Cooper\'s meta-analysis, what is the effect of homework for children in grades K-2?',
-        options: [
-          'Strong positive academic benefit',
-          'Moderate positive benefit if kept short',
-          'No measurable academic benefit',
-          'Negative effect on all measures'
-        ],
-        correct: 2,
-        explanation: 'Cooper\'s comprehensive meta-analysis found no measurable academic benefit of homework for children in kindergarten through second grade. The research supports the 10-minute rule -- 10 minutes per grade level as the optimal amount.'
-      }
+      actionItem: 'Track your child\'s homework time this week. If it exceeds the 10-minute-per-grade-level guideline, have a respectful conversation with the teacher about adjustments.'
     }
   },
   {
@@ -3793,18 +3111,7 @@ If your child\'s school does not nurture curiosity:
 - Connect with teachers about inquiry-based approaches
 - Consider the child\'s questions as the real curriculum at home`,
       keyTakeaway: 'Curiosity is the brain\'s natural learning accelerator, but it is systematically diminished by environments that prioritize answers over questions. Parents can protect curiosity through wonder walks, question jars, interest-led deep dives, and modeling their own sense of wonder.',
-      actionItem: 'Start a family question jar this week. Place it in the kitchen and encourage everyone to drop in questions they wonder about. Pick one each Sunday to research together.',
-      quiz: {
-        question: 'According to Matthias Gruber\'s fMRI research, what happens when the brain is in a curious state?',
-        options: [
-          'The prefrontal cortex shuts down to allow creative thinking',
-          'The brain absorbs even incidental, unrelated information better',
-          'Only visual memory improves while verbal memory declines',
-          'The amygdala becomes more active, increasing emotional responses'
-        ],
-        correct: 1,
-        explanation: 'Gruber\'s 2014 fMRI research showed that when the brain is in a curious state, it absorbs even incidental, unrelated information better -- memory retention improved by 30% for material unrelated to the curiosity trigger. Curiosity primes the entire brain for learning.'
-      }
+      actionItem: 'Start a family question jar this week. Place it in the kitchen and encourage everyone to drop in questions they wonder about. Pick one each Sunday to research together.'
     }
   },
   {
@@ -3882,18 +3189,7 @@ Montessori identified windows of intense learning focus:
 - **Small objects** (1-3 years): Fascinated by tiny things (supports attention to detail)
 - **Social behavior** (2.5-5 years): Learning grace, courtesy, and cooperation`,
       keyTakeaway: 'Montessori\'s core insight is that children learn best in prepared environments that offer freedom within limits, protect concentration, and follow the child\'s natural interests. Any parent can apply these principles at home by creating accessible spaces and allowing children to do meaningful work independently.',
-      actionItem: 'Choose one area of your home to "Montessorify" this week: make it child-accessible, orderly, and beautiful. Start with a low shelf for books or a step stool in the kitchen.',
-      quiz: {
-        question: 'In Montessori philosophy, what should a parent do when they notice their child is deeply concentrated on an activity?',
-        options: [
-          'Praise them enthusiastically to reinforce the behavior',
-          'Offer a snack to keep their energy up',
-          'Protect the concentration and avoid interrupting',
-          'Add more challenging elements to extend the activity'
-        ],
-        correct: 2,
-        explanation: 'Montessori considered deep concentration the foundation of all development. When a child is deeply focused, the parent\'s role is to protect that concentration ruthlessly -- no interruptions for praise, snacks, or questions. Wait until the child naturally disengages.'
-      }
+      actionItem: 'Choose one area of your home to "Montessorify" this week: make it child-accessible, orderly, and beautiful. Start with a low shelf for books or a step stool in the kitchen.'
     }
   },
   {
@@ -3952,18 +3248,7 @@ A 2011 study by **Sullivan and Brown** at the Institute of Education in London t
 
 **Stephen Krashen\'s** "Free Voluntary Reading" research at USC confirmed that access to books and time to read freely are the two most powerful predictors of reading achievement -- more powerful than any reading program or instructional method.`,
       keyTakeaway: 'Reading for pleasure is the single strongest predictor of academic success. Parents build lifelong readers not through reading logs and comprehension quizzes, but by reading aloud daily, flooding the home with books, respecting children\'s choices, and modeling their own reading lives.',
-      actionItem: 'Commit to 20 minutes of read-aloud time each day this week -- even with older children. Let your child choose the book, and resist the urge to quiz them afterward.',
-      quiz: {
-        question: 'According to Sullivan and Brown\'s longitudinal study, what did reading for pleasure predict beyond academic subjects?',
-        options: [
-          'Only vocabulary and spelling improvement',
-          'Significant progress in vocabulary, spelling, and math',
-          'Improvement in social skills but not academics',
-          'Better test scores only in language arts'
-        ],
-        correct: 1,
-        explanation: 'Sullivan and Brown\'s 16-year study of 6,000 children found that reading for pleasure predicted significant progress in vocabulary, spelling, AND math -- demonstrating that reading benefits extend far beyond language skills into all academic domains.'
-      }
+      actionItem: 'Commit to 20 minutes of read-aloud time each day this week -- even with older children. Let your child choose the book, and resist the urge to quiz them afterward.'
     }
   },
   {
@@ -4024,18 +3309,7 @@ Every child struggles with something. But for roughly **15-20% of children**, le
 
 Do not wait and hope. If your gut says something is different about how your child learns, trust that instinct. **Early intervention** is consistently the strongest predictor of positive outcomes across all learning differences. A comprehensive psychoeducational evaluation is the gold standard.`,
       keyTakeaway: 'Learning differences affect 15-20% of children and require parents to become fierce advocates while protecting their child\'s self-concept. The most important intervention is not any program or accommodation -- it is ensuring the child believes they are smart and capable despite the struggle.',
-      actionItem: 'Reflect on your child\'s learning patterns. Write down three specific strengths you observe and share them with your child this week: "I notice you are really good at..."',
-      quiz: {
-        question: 'According to Russell Barkley, how should ADHD be understood?',
-        options: [
-          'As a complete inability to pay attention',
-          'As a self-regulation deficit rather than an attention deficit',
-          'As a behavioral choice that children can control',
-          'As a condition that only affects academic performance'
-        ],
-        correct: 1,
-        explanation: 'Barkley, the leading ADHD researcher, describes ADHD not as an attention deficit but as a self-regulation deficit. Children with ADHD can pay attention -- they struggle to regulate what they attend to, when, and for how long.'
-      }
+      actionItem: 'Reflect on your child\'s learning patterns. Write down three specific strengths you observe and share them with your child this week: "I notice you are really good at..."'
     }
   },
   {
@@ -4114,18 +3388,7 @@ Your learning philosophy should:
 
 The test of a learning philosophy is not whether it sounds good on paper but whether it changes daily behavior. Start with **one change this week** -- perhaps protecting curiosity, starting read-alouds, or changing how you respond to homework struggles.`,
       keyTakeaway: 'A deliberate family learning philosophy transforms education from something that happens to your family into something your family actively shapes. By clarifying beliefs, observing each child\'s unique profile, and establishing intentional practices, you create a learning culture that extends far beyond school.',
-      actionItem: 'Write your Family Learning Philosophy this weekend. Use the four-part framework above, spend at least 30 minutes on it, and share it with your co-parent or a trusted friend for feedback.',
-      quiz: {
-        question: 'Which research finding should inform a family\'s approach to homework for elementary-age children?',
-        options: [
-          'More homework always leads to better academic outcomes',
-          'Harris Cooper\'s 10-minute rule: 10 minutes per grade level is optimal',
-          'Children should complete all assigned homework regardless of time',
-          'Homework is harmful at all ages and should be avoided entirely'
-        ],
-        correct: 1,
-        explanation: 'Harris Cooper\'s extensive meta-analysis supports the 10-minute rule -- approximately 10 minutes of homework per grade level. For elementary children, homework beyond this threshold shows no measurable academic benefit and can create significant family stress.'
-      }
+      actionItem: 'Write your Family Learning Philosophy this weekend. Use the four-part framework above, spend at least 30 minutes on it, and share it with your co-parent or a trusted friend for feedback.'
     }
   },
 ];
@@ -4202,18 +3465,7 @@ Draw a simple map:
 - What happens when one person is stressed?
 - What patterns repeat across generations?`,
       keyTakeaway: 'Family systems theory reveals that your family is an interconnected emotional unit where every member\'s behavior affects everyone else. Understanding roles, boundaries, and patterns allows you to address the system rather than just the symptoms.',
-      actionItem: 'Draw a simple family map showing who is closest to whom, where the alliances are, and what unspoken roles each family member plays. Discuss your observations with your partner.',
-      quiz: {
-        question: 'According to Salvador Minuchin\'s structural family therapy research, what percentage of child behavior problems resolved when the family structure was adjusted?',
-        options: [
-          'About 30%',
-          'About 50%',
-          'About 80%',
-          'About 95%'
-        ],
-        correct: 2,
-        explanation: 'Minuchin found that approximately 80% of child behavior problems resolved when the family structure was adjusted -- without directly addressing the child\'s behavior. This demonstrates the power of the systems approach over individual-focused interventions.'
-      }
+      actionItem: 'Draw a simple family map showing who is closest to whom, where the alliances are, and what unspoken roles each family member plays. Discuss your observations with your partner.'
     }
   },
   {
@@ -4286,18 +3538,7 @@ Create situations where siblings must cooperate:
 
 Normal sibling conflict is mutual, intermittent, and does not involve systematic power imbalance. **Sibling bullying** -- where one child consistently dominates, humiliates, or physically harms another -- affects approximately **30% of families** (Wolke & Skew, 2012) and requires direct parental intervention.`,
       keyTakeaway: 'Sibling rivalry is driven primarily by competition for parental love. The most effective strategies are avoiding comparisons, refusing to take sides in conflicts, providing individual one-on-one time, and creating opportunities for cooperation rather than competition.',
-      actionItem: 'Schedule 15 minutes of undivided one-on-one time with each child this week. Let the child choose the activity. Notice how this affects sibling dynamics over the following days.',
-      quiz: {
-        question: 'What did researcher Hildy Ross find about parental intervention in sibling conflicts?',
-        options: [
-          'It reduces fighting by about 50%',
-          'It is most effective when parents mediate calmly',
-          'It actually increases the frequency of fighting',
-          'It only works when parents consistently side with the younger child'
-        ],
-        correct: 2,
-        explanation: 'Ross found that parental intervention in sibling conflicts actually increases the frequency of fighting because children learn that conflict is an effective way to gain parental attention. Unless there is physical danger, stepping back and expressing confidence in their problem-solving is more effective.'
-      }
+      actionItem: 'Schedule 15 minutes of undivided one-on-one time with each child this week. Let the child choose the activity. Notice how this affects sibling dynamics over the following days.'
     }
   },
   {
@@ -4382,18 +3623,7 @@ Whether together or separated, the co-parenting relationship requires **regular 
 - Annual review of values and expectations
 - Professional support (family therapy, co-parenting counseling) when needed`,
       keyTakeaway: 'The quality of the co-parenting relationship predicts child outcomes more strongly than the romantic relationship. Whether together or separated, parents serve their children best by presenting a united front, managing conflict respectfully, and never placing children in the middle.',
-      actionItem: 'Schedule a 30-minute co-parenting check-in with your partner (or co-parent) this week. Discuss one area where you are aligned and one area where you need to find compromise. Keep it respectful and solution-focused.',
-      quiz: {
-        question: 'According to the Cowans\' research, what is a stronger predictor of child outcomes than the romantic relationship quality?',
-        options: [
-          'Family income level',
-          'The quality of the co-parenting relationship',
-          'The number of children in the family',
-          'The parents\' own childhood experiences'
-        ],
-        correct: 1,
-        explanation: 'Philip and Carolyn Cowan\'s long-running research found that the quality of the co-parenting relationship -- how well parents work together as a parenting team -- is a stronger predictor of child outcomes than the quality of the romantic relationship itself.'
-      }
+      actionItem: 'Schedule a 30-minute co-parenting check-in with your partner (or co-parent) this week. Discuss one area where you are aligned and one area where you need to find compromise. Keep it respectful and solution-focused.'
     }
   },
   {
@@ -4474,18 +3704,7 @@ Place a whiteboard or notepad in a common area where anyone can write agenda ite
 
 **Result**: The solution works because **children are invested in ideas they helped create**.`,
       keyTakeaway: 'Family meetings build cooperation, communication, and democratic skills by giving every family member a genuine voice in problem-solving. The key is consistency, starting with appreciations, focusing on solutions, and truly respecting children\'s contributions.',
-      actionItem: 'Hold your first family meeting this week. Keep it short (15-20 minutes), start with appreciations, address one easy issue, and end with a fun activity. Post the agenda board in your kitchen.',
-      quiz: {
-        question: 'According to Jane Nelsen\'s Positive Discipline framework, what should family meetings always begin with?',
-        options: [
-          'A review of the previous week\'s problems',
-          'Appreciations -- each person thanks or compliments another family member',
-          'Setting ground rules for the discussion',
-          'The parent presenting the agenda for the meeting'
-        ],
-        correct: 1,
-        explanation: 'Nelsen emphasizes that family meetings should always begin with appreciations -- each person thanking or complimenting another family member. This sets a positive tone, reinforces connection, and makes the meeting feel safe rather than punitive.'
-      }
+      actionItem: 'Hold your first family meeting this week. Keep it short (15-20 minutes), start with appreciations, address one easy issue, and end with a fun activity. Post the agenda board in your kitchen.'
     }
   },
   {
@@ -4573,18 +3792,7 @@ Rituals help children navigate transitions: the morning goodbye ritual eases sep
 
 You do not need elaborate traditions. Research shows that the **small, consistent, daily rituals** have more impact than grand annual events. A parent who reads aloud every single night for ten years creates a more powerful ritual than any vacation.`,
       keyTakeaway: 'Family rituals -- from daily bedtime routines to annual traditions -- are among the strongest predictors of childhood wellbeing. They provide security through predictability, build identity through shared stories, and create the emotional scaffolding that supports children through life\'s challenges.',
-      actionItem: 'Identify one daily routine in your family (mealtime, bedtime, morning) and intentionally transform it into a ritual this week by adding a meaningful element: a gratitude practice, a special phrase, or a connection moment.',
-      quiz: {
-        question: 'What did Marshall Duke\'s research at Emory University find about children who know their family stories?',
-        options: [
-          'They performed better in reading but not math',
-          'They had higher self-esteem and a stronger sense of control over their lives',
-          'They were more likely to pursue careers in the arts',
-          'They showed no significant differences from children who did not know family stories'
-        ],
-        correct: 1,
-        explanation: 'Duke found that children who know their family stories -- what he calls the "intergenerational self" -- show higher self-esteem and a stronger sense of control over their lives. Knowing where you come from helps you navigate where you are going.'
-      }
+      actionItem: 'Identify one daily routine in your family (mealtime, bedtime, morning) and intentionally transform it into a ritual this week by adding a meaningful element: a gratitude practice, a special phrase, or a connection moment.'
     }
   },
   {
@@ -4665,18 +3873,7 @@ Stepsiblings are thrown together without the gradual bonding that biological sib
 
 **John Gottman\'s** research on remarriage shows that the couple relationship in a blended family faces more stress than in a first marriage. Prioritizing the partnership is not selfish -- it is the foundation on which the entire new family structure rests.`,
       keyTakeaway: 'Blended families operate by different rules than first families, with insider-outsider dynamics, loyalty conflicts, and a 4-7 year integration timeline. Success requires patience, respecting the stepparent\'s gradual role development, validating children\'s complex emotions, and acknowledging that instant love is a fantasy.',
-      actionItem: 'If you are in a blended family, have an honest conversation with your partner about the insider-outsider dynamic. If not, reflect on how you can support blended families in your community without judgment.',
-      quiz: {
-        question: 'According to James Bray\'s longitudinal research, how long does full integration in a blended family typically take?',
-        options: [
-          '6-12 months',
-          '1-2 years',
-          '4-7 years',
-          '10 or more years'
-        ],
-        correct: 2,
-        explanation: 'Bray\'s research -- the largest longitudinal study of stepfamilies -- found that full integration typically takes 4-7 years. This is much longer than most families expect, and understanding this timeline reduces frustration and unrealistic expectations.'
-      }
+      actionItem: 'If you are in a blended family, have an honest conversation with your partner about the insider-outsider dynamic. If not, reflect on how you can support blended families in your community without judgment.'
     }
   },
   {
@@ -4757,18 +3954,7 @@ Steps to break patterns:
 
 **Dr. Mariel Buque**, in *Break the Cycle* (2024), writes that breaking intergenerational patterns is one of the most profound gifts a parent can give. It requires courage, self-awareness, and often professional support -- but the effects ripple forward through every subsequent generation.`,
       keyTakeaway: 'Emotional patterns transmit across generations through modeling, attachment styles, family narratives, and even biology. The most powerful parenting work is making sense of your own childhood so you can consciously choose which patterns to continue and which to transform.',
-      actionItem: 'Create a simple three-generation genogram this week. Map the emotional patterns, parenting styles, and communication approaches in your family. Identify one pattern you want to consciously change.',
-      quiz: {
-        question: 'According to Siegel and Hartzell in Parenting from the Inside Out, what is the most important parenting work?',
-        options: [
-          'Learning the latest discipline techniques',
-          'Reading parenting books and attending workshops',
-          'Making sense of your own childhood experiences',
-          'Ensuring children have the best educational opportunities'
-        ],
-        correct: 2,
-        explanation: 'Siegel and Hartzell argue that the most important parenting work is not learning techniques but making sense of your own childhood. Parents who have reflected on and integrated their childhood experiences -- even difficult ones -- are significantly more likely to raise securely attached children.'
-      }
+      actionItem: 'Create a simple three-generation genogram this week. Map the emotional patterns, parenting styles, and communication approaches in your family. Identify one pattern you want to consciously change.'
     }
   },
   {
@@ -4867,18 +4053,7 @@ The systems insight is that **you do not need to change everyone**. Change one e
 - Be prepared to adjust -- systems thinking means staying flexible
 - Celebrate small shifts -- systemic change is gradual but profound`,
       keyTakeaway: 'A comprehensive family systems assessment reveals patterns, roles, and dynamics that are invisible in day-to-day life. By mapping your family system, auditing your rituals, and identifying intergenerational patterns, you can make intentional changes that ripple positively through the entire family.',
-      actionItem: 'Complete the full family systems assessment this weekend. Focus especially on the intergenerational audit -- identifying three patterns to keep and three to change. Share your findings with your partner and choose one structural change to implement this month.',
-      quiz: {
-        question: 'In family systems theory, what happens when one family member changes their behavior pattern?',
-        options: [
-          'Nothing -- other members continue their patterns independently',
-          'Only the children are affected because they are more adaptable',
-          'The entire system shifts because all members are interconnected',
-          'Change only occurs if all members agree to change simultaneously'
-        ],
-        correct: 2,
-        explanation: 'Family systems theory holds that because all members are interconnected in an emotional unit, when one person changes their behavior, the entire system shifts in response. This means a parent can create positive change for the whole family by changing their own patterns.'
-      }
+      actionItem: 'Complete the full family systems assessment this weekend. Focus especially on the intergenerational audit -- identifying three patterns to keep and three to change. Share your findings with your partner and choose one structural change to implement this month.'
     }
   },
 ];
@@ -5086,7 +4261,7 @@ These signal unhealthy peer dynamics that need intervention.`,
   {
     id: 'par-068',
     title: 'Social Media & Teen Mental Health',
-    type: 'quiz',
+    type: 'concept',
     duration: 10,
     xpReward: 125,
     content: {
@@ -5133,18 +4308,7 @@ But research shows these benefits plateau quickly -- **30-60 minutes/day capture
 **Age matters:** The American Psychological Association recommends **no social media before age 13**, limited and monitored 13-15, and gradually increasing autonomy 16+.
 
 **Delay, don\'t ban:** Outright bans often backfire. Better to delay as long as possible, then introduce with clear boundaries.`,
-      keyTakeaway: 'Heavy social media use (especially in early adolescence) significantly increases risk of depression, anxiety, and poor body image, particularly for girls. The mechanisms include social comparison, sleep displacement, and algorithmic amplification of harmful content. Delay introduction, limit hours, and monitor usage.',
-      quiz: {
-        question: 'According to Jean Twenge\'s research, what is the strongest risk factor for social media-related depression in teens?',
-        options: [
-          'Heavy use (5+ hours/day) among girls, particularly social comparison',
-          'Using TikTok specifically rather than Instagram',
-          'Posting frequently rather than passively scrolling',
-          'Having more than 500 followers'
-        ],
-        correct: 0,
-        explanation: 'Twenge\'s data shows **heavy social media use (5+ hours/day) triples depression risk for girls**, with social comparison and cyberbullying being the strongest mechanisms. The platform matters less than the intensity of use and how it\'s used (comparing oneself to curated images of others).'
-      }
+      keyTakeaway: 'Heavy social media use (especially in early adolescence) significantly increases risk of depression, anxiety, and poor body image, particularly for girls. The mechanisms include social comparison, sleep displacement, and algorithmic amplification of harmful content. Delay introduction, limit hours, and monitor usage.'
     }
   },
   {
@@ -5827,7 +4991,7 @@ Character takes decades to build. You will not see the payoff in report cards or
   {
     id: 'par-075',
     title: 'Gap Year Wisdom: Should They Take a Break?',
-    type: 'quiz',
+    type: 'concept',
     duration: 10,
     xpReward: 125,
     content: {
@@ -5946,18 +5110,7 @@ Journaling, mentorship, or regular check-ins to process the experience.
 - Require they work or volunteer (not just lounge at home)
 
 **Either way:** Make sure they know college is still the expectation -- just delayed, not abandoned.`,
-      keyTakeaway: 'Research shows structured gap years (with goals, work or service, and deferred college admission) improve college performance, mental health, and career clarity. Unstructured gap years (no plan, avoidance-based) often lead to drift and lost momentum. The key is intentionality and structure.',
-      quiz: {
-        question: 'According to the Gap Year American Study, what is the most consistent benefit of taking a structured gap year before college?',
-        options: [
-          'Higher college GPAs and greater academic engagement compared to peers who went straight through',
-          'Earning enough money to graduate debt-free',
-          'Getting into better colleges after reapplying',
-          'Deciding not to attend college at all and pursuing entrepreneurship'
-        ],
-        correct: 0,
-        explanation: 'Karl Haigler and Rae Nelson\'s research found that students who took structured gap years returned to college with **higher GPAs, greater motivation, and higher graduation rates** compared to peers. The time for maturity, purpose-finding, and real-world experience translated into better academic performance.'
-      }
+      keyTakeaway: 'Research shows structured gap years (with goals, work or service, and deferred college admission) improve college performance, mental health, and career clarity. Unstructured gap years (no plan, avoidance-based) often lead to drift and lost momentum. The key is intentionality and structure.'
     }
   },
   {

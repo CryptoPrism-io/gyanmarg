@@ -4,9 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**Polymind** (Gyanmarg) — Gamified learning platform transforming 45+ ebooks into interactive experiences using spaced repetition, active recall, and interleaving.
+**Polymind** (Gyanmarg) — Learning app that turns 45+ ebooks into short lessons read as swipeable cards. Flow: Library, module, lesson, next lesson.
 
-**Live**: https://ai-polymind.web.app
+**Live**: https://d38xyhaonwcjz3.cloudfront.net
 
 ## Development Commands
 
@@ -21,28 +21,22 @@ npm run lint         # ESLint
 npm run preview      # Preview production build
 ```
 
-**Deployment**: Push to `master` (paths `app/**`, `firebase.json`, `firestore.rules`) triggers GitHub Actions. One build, two targets:
+**Deployment**: Push to `master` (paths `app/**`, `.github/workflows/deploy.yml`) runs `.github/workflows/deploy.yml`. S3 (`gyanmarg-prod`) behind CloudFront (`E1XLQPBNNEVOB8`, https://d38xyhaonwcjz3.cloudfront.net) serves everything: `index.html`, `public/` and the hashed assets. AWS access is keyless OIDC (`gha-gyanmarg-deploy`). Firebase Hosting (`ai-polymind.web.app`) is no longer deployed; Firebase is used for Google sign-in only.
 
-- **Firebase Hosting** (`ai-polymind`) serves `index.html` and `public/` — keyless WIF, no service-account key.
-- **S3 + CloudFront** (`gyanmarg-prod` / `E1XLQPBNNEVOB8`) serves all hashed assets — keyless AWS OIDC.
+- `npm run build` is `tsc -b`, `vite build`, then `scripts/gen-precache.mjs`, which writes `dist/precache.json` and stamps the build version into `dist/sw.js`. A build without that step ships a worker that never caches anything for offline.
+- The build sets `VITE_ASSET_BASE` to the CloudFront URL, and `vite.config.ts` writes built-asset URLs against it through `renderBuiltUrl`. CloudFront is the site's own origin now, so this is same-origin; `public/` files keep root-relative URLs because a service worker only controls the origin it is served from.
+- Hashed assets go up first with a one-year immutable cache, additive (no `--delete`), so a cached `index.html` never points at deleted files. Then `index.html`, `sw.js`, `precache.json` and the other `public/` files go up with `max-age=0,must-revalidate`, and CloudFront invalidates them. `dist/.vite/` (the build manifest) is never uploaded.
+- If assets are ever served from another origin again, CloudFront must return `Access-Control-Allow-Origin` *and* `Vary: Origin` (bucket CORS, the `Managed-CORS-S3Origin` origin request policy, and a cache policy with `Origin` in the key), or ES modules white-screen the app. Check with a real browser that `document.getElementById('root').children.length > 0`, never with `curl`.
 
-The project is on the Firebase **Spark** plan, which caps Hosting transfer per day. The ~105 MB payload (839 webp) would exhaust that in ~180 cold visits, so `vite.config.ts` rewrites built-asset URLs to CloudFront via `renderBuiltUrl` when `VITE_ASSET_BASE` is set. Firebase then serves ~2 KB per visit.
+### Loading and offline
 
-Two things this depends on — don't break them:
-
-- **`public/` must stay same-origin.** A service worker can only control the origin it's served from, so `sw.js` has to come from Firebase; a cross-origin `manifest.json` breaks PWA install. This is why the config uses `renderBuiltUrl` rather than `base`.
-- **CloudFront must return `Access-Control-Allow-Origin` *and* `Vary: Origin`.** ES modules are always fetched with CORS semantics cross-origin, so a missing header white-screens the whole app — React never mounts. This needs **all three** of the following. A response headers policy alone is **not** sufficient: it only emits the header when the request carries `Origin`, so CloudFront happily serves a cached no-CORS copy to a browser that did send one.
-  1. CORS on the bucket — `aws s3api put-bucket-cors --bucket gyanmarg-prod`
-  2. Origin request policy `Managed-CORS-S3Origin` (`88a5eaf4-…`) so `Origin` reaches S3
-  3. A cache policy with `Origin` in the cache key (`gyanmarg-assets-cache-origin-aware`, `1ea49a2f-…`) — this is what produces `Vary: Origin`
-
-  Verify with a **real browser**, never `curl`. `curl -I` with an `Origin` header returned `Access-Control-Allow-Origin: *` while production was white-screened, because curl happened to hit a cache variant that had it. The only trustworthy check is that `document.getElementById('root').children.length > 0`.
-
-Assets are deployed **before** the HTML that references them, and the asset sync is additive (no `--delete`) so a cached `index.html` can't be left pointing at deleted objects.
+- `index.html` holds the loader (`#app-loader`). `src/boot/loader.ts` rotates facts, numbers and quotes from `data/loader-facts.generated.json` and drives the bar. `src/boot/core.ts` loads the core set: the titles index, the route's screen, the first 8 Library covers, and the URL's or last-read module with its cover. The loader closes when the core set is in and React has mounted: at least 1.2 s on a first visit, no minimum once a service worker controls the page, and never later than 6 s.
+- After it closes, `src/boot/background.ts` registers `public/sw.js`, warms every Library cover, and asks the worker to download the rest of the build (`precache.json`, in order: scripts, covers, level images) into the `polymind-assets` cache. Quiz chunks are included only when quiz checks are on. It stops on Save-Data or 2G and resumes on the next visit. Lesson chunks are stored by the worker, never run on the page until opened.
+- A new build ships a new `VERSION` in `sw.js`. The new worker installs once the new boot files are stored, then deletes the old `polymind-shell-*` cache and every cached asset the new `precache.json` does not list.
 
 ## Tech Stack
 
-React 19, TypeScript (strict), Vite 7.2, TailwindCSS 3.4, Zustand 4.5, Framer Motion, React Router DOM 7.1, Lucide React, Firebase (sync stub).
+React 19, TypeScript (strict), Vite 7.2, TailwindCSS 3.4, Zustand 4.5, Framer Motion (visualizations only), React Router DOM 7.1, Lucide React, Firebase (optional sign-in).
 
 ## Architecture
 
@@ -50,48 +44,52 @@ React 19, TypeScript (strict), Vite 7.2, TailwindCSS 3.4, Zustand 4.5, Framer Mo
 
 `@/` → `src/`, `@/components`, `@/features`, `@/store`, `@/data`, `@/types`, `@/hooks`, `@/lib`, `@/styles`
 
-### Component Hierarchy (Atomic Design)
+### Layout
 
-`components/atoms/` → `molecules/` → `organisms/` → `templates/PageLayout`
+- `src/app/` — `App.tsx` (routes and redirects), `Shell.tsx` (the one layout: header with quiet XP and streak, search, settings; the reader gets the full viewport), `SearchDialog.tsx`
+- `src/screens/` — `Library`, `Module`, `Reader`, `Settings`, `PrivacyPolicy`, `TermsOfService`, `NotFound`
+- `src/reader/` — `useCardStack.ts` (lesson to `Card[]`, only through `splitIntoCards` in `lib/lessonCards.ts`), `layouts.ts` (one layout per `ReaderMode`; every mode but reels is a lazy chunk), the eight layouts (`ReelStack`, `PageStack`, `Article`, `Feed`, `Stories`, `Focus`, `Listen`, `SpeedRead`), `EndCard.tsx` (shared end card and auto-next countdown), `slides.tsx`, `QuizCard.tsx`, `lessonSource.ts` (cards for a lesson other than the open one), `plainText.ts` (cards as sentences for Listen and Speed read), `Markdown.tsx`, `Viz.tsx`. Every layout takes the same props (`ReaderLayoutProps`) and ends in the end card's next stop
+- `src/lib/catalog.ts` — lookups over the titles index (`data/pathway-titles.generated.ts`): shelves, lesson places, next stop, resume point
+- `src/boot/` — `loader.ts`, `core.ts`, `background.ts` (see Loading and offline)
 
-### Routing (App.tsx)
+### Routing (src/app/App.tsx)
 
-**Protected** (require onboarding): `/dashboard`, `/pathway`, `/review`, `/challenges`, `/connections`, `/settings`, `/lab`, `/saved`, `/modules`, `/modules/:moduleId`
+One `Shell` layout route wraps every screen. No route is gated, and no route transition remounts the page.
 
-**Public**: `/`, `/science`, `/books`, `/blog`, `/blog/:articleId`, `/how-to`, `/brand-kit`
+- `/` Library, `/m/:moduleId` module, `/m/:moduleId/:lessonId` reader, `/settings`, `/privacy`, `/terms`
+- Redirects: `/pathway/:m/:level/:lesson`, `/lab/:mode/:m/:lesson`, `/preview/:m/:lesson` go to `/m/:m/:lesson`; `/pathway/:m` to `/m/:m`; `/pathway`, `/dashboard`, `/explore` and other retired paths to `/`; `/profile`, `/saved`, `/review` to `/settings`
+- Unknown paths render `screens/NotFound`
 
-### State Management — 5 Zustand Stores
+### State Management
 
-All persisted to localStorage with `gyanmarg-*` prefix:
+Two Zustand stores in `src/state/`, each `version: 1` with a `migrate` that reads every older shape (`state/migrate.ts`). Key names live in `state/keys.ts`.
 
 | Store | Key | Purpose |
 |-------|-----|---------|
-| `userStore` | `gyanmarg-user` | Profile, onboarding, settings, favoriteModules, pendingAchievement |
-| `progressStore` | `gyanmarg-progress` | XP, level, completedLessons, achievements, streaks, streak freezes, bookmarks, starred cards, weekly challenges, pendingLevelUp |
-| `spacedRepetitionStore` | `gyanmarg-spaced-repetition` | SM-2 algorithm: unlockedCards, reviewHistory, easeFactor, intervals |
-| `gameStore` | `gyanmarg-games` | Post-lesson mini-game scores, totalGamesPlayed, totalGameXP |
-| `firebaseSync` | — | Sync trigger stub (`triggerSync()`) |
+| `useProgress` | `gyanmarg-progress` | completed lessons (one list), XP, level, streak, last read, starred cards, bookmarks |
+| `usePrefs` | `gyanmarg-user` | name, favourite modules, `reader` (mode, quizzes, showXp, showStreak, celebrations, autoNext, endless, fontScale) |
+
+`gyanmarg-spaced-repetition-v3` has no store any more (flashcards were removed), but existing users still have it. Never clear or rename it; sync and export still carry it. `node scripts/check-migration.mts` proves the old shapes migrate.
+
+Sync (`src/sync/`) is opt-in from Settings, merges by union, updates the stores in place and never reloads the page.
 
 ### Gamification
 
-- 500 XP per level
-- Achievements with XP rewards (`data/achievements.ts`)
-- Streak tracking with 1 freeze/week
-- Weekly auto-generated challenges
-- LevelUpModal + AchievementUnlock trigger globally via store flags
+- 500 XP per level and a daily streak, shown as quiet numbers the reader can hide in Settings
+- No modals: nothing may interrupt "next lesson"
 
 ## Content System
 
 ### Module Registry: 76 modules, 37 available
 
-Defined in `app/src/data/modules.ts`. Each module has an `isAvailable` flag — `true` means it has full pathway content, `false` shows as "Coming Soon".
+Defined in `app/src/data/modules.ts` (metadata only; lesson content loads per module via `data/pathway-loader.ts` and the `usePathway` hook). Each module has an `isAvailable` flag — `true` means it has full pathway content, `false` shows as "Coming Soon".
 
 **14 Categories**: Mind & Performance, Technology & Code, Wealth & Power, Finance & Markets, Spirit & Body, Synthesis & Mastery, Science & Universe, Creative Arts, Strategy & Systems, History & Culture, Practical Mastery, Relationships & Society, Ancient Wisdom, Bharat Wisdom.
 
 ### Pathway Content Types
 
 ```typescript
-type LessonType = 'intro' | 'concept' | 'exercise' | 'quiz' | 'reflection' | 'challenge';
+type LessonType = 'intro' | 'concept' | 'exercise' | 'reflection' | 'challenge';
 
 interface PathwayLesson {
   id: string;              // e.g., "eq-001", "gita-042"
@@ -104,7 +102,6 @@ interface PathwayLesson {
     mainContent: string;   // markdown
     keyTakeaway: string;
     actionItem?: string;
-    quiz?: QuizQuestion;   // { question, options[], correct (0-indexed), explanation }
   };
 }
 
@@ -124,7 +121,9 @@ interface PathwayLevel {
 1. `data/pathways/{module-id}-lessons.ts` — exports named arrays: `{prefix}LessonsLevel1[]`, `{prefix}LessonsLevel2[]`, etc.
 2. `data/pathways/{module-id}.ts` — imports lesson arrays, exports `PathwayLevel[]` as default
 
-**ID conventions**: Level IDs `{prefix}-level{n}`, Lesson IDs `{prefix}-{nnn}`. Typically 8 lessons/level, 6-8 quizzes per level.
+**ID conventions**: Level IDs `{prefix}-level{n}`, Lesson IDs `{prefix}-{nnn}`. Typically 8 lessons/level. Lessons have no quizzes; `node scripts/strip-quizzes.mts` removes any that generated content brings back.
+
+Quiz checks are optional (Settings, off by default). They live apart from lesson content in `data/quizzes/{module-id}.json`, rebuilt by `scripts/extract-quizzes.mts`, and load lazily through `lib/quizzes.ts` only when the reader turns them on. Options are shuffled with the lesson id as seed, because the source data favours the longest option and never the last.
 
 ### Image System (`lib/moduleImages.ts`)
 
@@ -137,15 +136,25 @@ interface PathwayLevel {
 
 1. **Create** `data/pathways/{module-id}-lessons.ts` — export `PathwayLesson[]` arrays per level
 2. **Create** `data/pathways/{module-id}.ts` — import lessons, export `PathwayLevel[]` default
-3. **Update** `data/pathways/index.ts` — add export
-4. **Update** `data/modules.ts` — import pathway, add module config with `isAvailable: true` and `pathway` prop
-5. **Update** `lib/moduleImages.ts` — import + register module image and all level images
-6. **Create** image files in `assets/ai-images/levels/` and `assets/ai-images/modules/`
+3. **Update** `data/modules.ts` — add module config with `isAvailable: true` (metadata only, no pathway import)
+4. **Update** `data/pathway-loader.ts` — add one `'module-id': () => import('./pathways/...')` line to the registry
+5. **Run** `node scripts/gen-pathway-index.mts` — regenerates `data/pathway-titles.generated.ts` (what the app reads: level and lesson titles, level descriptions, minutes) and `data/pathway-index.generated.ts` (every summary field, for the scripts); `--check` verifies both match the content and fails on a repeated lesson id or a lesson that swallowed the next one
+6. **Run** `node scripts/gen-loader-facts.mts` — regenerates the loader's facts; `--check` fails when they are stale
+7. **Update** `lib/moduleImages.ts` — import + register module image and all level images
+8. **Create** image files in `assets/ai-images/levels/` and `assets/ai-images/modules/`
 
 ## Utility Scripts (`app/scripts/`)
 
 | Script | Purpose |
 |--------|---------|
+| `gen-pathway-index.mts` | Writes the titles index and the full index; `--check` for staleness |
+| `gen-loader-facts.mts` | Writes `data/loader-facts.generated.json` (300 facts, numbers, quotes); `--check` for staleness. Needs Node 22.6+ (type stripping), so run it locally and commit the JSON: CI runs Node 20 and never runs it |
+| `gen-precache.mjs` | Run by `npm run build`: `dist/precache.json` and the stamped `dist/sw.js` |
+| `check-entry-chunk.mjs` | Fails if the entry chunk imports anything but vendor chunks |
+| `check-cards.mts` | Proves splitting lessons into cards loses no text |
+| `check-migration.mts` | Proves stored progress from older versions survives |
+| `smoke-routes.cjs` | Every screen, redirect, a full lesson read in each of the 8 reading modes and quiz checks on and off, at desktop and phone width, against `vite preview` (`--modes` runs only the modes) |
+| `bench-routes.cjs` | Cold-load timing per route on a throttled phone |
 | `generate-ai-images.py` | Generate module/level images via Gemini API |
 | `compress-images.py` | Batch compress images |
 | `convert-to-webp.mjs` | Convert images to WebP |
@@ -153,9 +162,9 @@ interface PathwayLevel {
 
 ## Design System
 
-**Dark theme**: Background `#0A0A0B`, Surface `#111113`, Amber primary `#F59E0B`, Sage success `#22C55E`
+**Dark theme only** (tokens in `src/index.css`): base `rgb(18 17 16)`, elevated `rgb(30 28 26)`, gold accent `#C5A368` / `#E6C183`, sage `#98D3B9`
 
-**Typography**: Outfit (headlines), Inter (body), DM Mono (code)
+**Typography**: Playfair Display (serif headings), Inter (body), Outfit (display)
 
 ## Known Gotchas
 
@@ -168,5 +177,5 @@ interface PathwayLevel {
 - NEVER use dummy/synthetic data without explicit user permission
 - ALWAYS prefer editing existing files over creating new ones
 - Persist all user progress via Zustand stores
-- Maintain the gamification loop (XP, achievements, celebrations)
+- Keep XP and streak as quiet numbers; no celebration modals, gates or paywalls
 - Keep lesson content in `data/pathways/` — never hardcode

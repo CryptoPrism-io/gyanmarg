@@ -49,18 +49,7 @@ Today, the Vedas influence over 1 billion Hindus worldwide and have captivated W
 
 The Vedas ask humanity timeless questions: What is the nature of reality? What is our relationship to the cosmos? How should we live? These questions remain as vital today as they were 3000 years ago.`,
       keyTakeaway: 'The Vedas are humanity oldest continuously preserved texts, transmitted orally for over 2000 years with remarkable precision, forming the foundation of Hindu philosophy and asking questions that remain relevant across millennia.',
-      actionItem: 'Research one Vedic concept that interests you (such as rta, yajna, or dharma) and write a paragraph connecting it to a modern challenge or question in your life.',
-      quiz: {
-        question: 'What makes the Vedic oral tradition historically remarkable?',
-        options: [
-          'It was the first religious tradition ever created',
-          'Texts were transmitted orally for 2000+ years with virtually no variations',
-          'The Vedas were written down immediately after composition',
-          'Only one person memorized the entire corpus'
-        ],
-        correct: 1,
-        explanation: 'The Vedic tradition is remarkable because entire texts totaling hundreds of thousands of syllables were transmitted orally for over 2000 years before writing, using sophisticated memorization techniques that resulted in virtually identical versions across regions—an achievement UNESCO recognized as having no parallel in human civilization.'
-      }
+      actionItem: 'Research one Vedic concept that interests you (such as rta, yajna, or dharma) and write a paragraph connecting it to a modern challenge or question in your life.'
     }
   },
 
@@ -177,18 +166,7 @@ Together, the four Vedas represent different knowledge modes:
 - **Atharva Veda** = Application (how to live)
 
 This comprehensive approach—integrating poetry, music, action, and practical wisdom—offers a model for holistic education that modern systems often lack.`,
-      keyTakeaway: 'The four Vedas form an integrated knowledge system: Rig Veda provides poetic wisdom, Sama Veda adds musical dimension, Yajur Veda specifies ritual action, and Atharva Veda addresses practical daily life—together creating a comprehensive framework for understanding and engaging with reality.',
-      quiz: {
-        question: 'Why was the Atharva Veda called the "Veda of the people" by scholar Wendy Doniger?',
-        options: [
-          'It was written in a simpler language than the other Vedas',
-          'It addressed practical daily concerns like healing, protection, and love rather than just cosmic abstractions',
-          'It was the most popular Veda among ancient Indians',
-          'Common people were allowed to recite it while other Vedas were restricted'
-        ],
-        correct: 1,
-        explanation: 'Doniger called the Atharva Veda the "Veda of the people" because unlike the other three Vedas which focus on cosmic forces and elite ritual, it addresses practical daily struggles—disease, poverty, romantic rejection, protection from enemies—revealing the lived religion of ordinary Vedic people rather than just priestly concerns.'
-      }
+      keyTakeaway: 'The four Vedas form an integrated knowledge system: Rig Veda provides poetic wisdom, Sama Veda adds musical dimension, Yajur Veda specifies ritual action, and Atharva Veda addresses practical daily life—together creating a comprehensive framework for understanding and engaging with reality.'
     }
   },
 
@@ -270,18 +248,7 @@ Contemporary physics increasingly resonates with Vedic insights:
 
 While Vedic cosmology arose from visionary insight rather than mathematical proof, its broad strokes align remarkably with cutting-edge science.`,
       keyTakeaway: 'Vedic cosmology envisioned a multi-dimensional universe operating in vast time cycles measured in billions of years, anticipating modern scientific concepts of deep time, multiple dimensions, and cyclic cosmic processes—a worldview that places human existence in proper cosmic perspective.',
-      actionItem: 'Reflect on how Vedic deep time perspective changes your view of current problems. Write three current worries or anxieties, then reframe each from the perspective of cosmic cycles spanning billions of years. What shifts?',
-      quiz: {
-        question: 'What astounded scientist Carl Sagan about Vedic cosmology?',
-        options: [
-          'The Vedas accurately predicted the speed of light',
-          'A kalpa (4.32 billion years) is remarkably close to Earth actual age (4.54 billion years)',
-          'The Vedas described the solar system structure accurately',
-          'Vedic texts mentioned black holes before modern physics'
-        ],
-        correct: 1,
-        explanation: 'Carl Sagan was astounded that Vedic cosmology conceived of time in kalpas of 4.32 billion years—remarkably close to Earth actual age of 4.54 billion years determined by modern science. He noted that Hinduism was unique among world religions in being dedicated to the idea of cosmic cycles across immense time spans, anticipating modern astronomy understanding of deep time.'
-      }
+      actionItem: 'Reflect on how Vedic deep time perspective changes your view of current problems. Write three current worries or anxieties, then reframe each from the perspective of cosmic cycles spanning billions of years. What shifts?'
     }
   },
 
@@ -479,18 +446,7 @@ Understanding Brahman transforms how we relate to reality:
 4. **Wonder** - Ordinary reality reveals extraordinary depth
 
 When you see a tree, you see not just bark and leaves but Brahman expressing itself as tree. Every moment becomes revelation.`,
-      keyTakeaway: 'Brahman represents ultimate reality—an infinite, eternal, consciousness-bliss that is the ground of all existence. Not a being among beings but being itself, Brahman unifies all apparent diversity, offering a non-dual vision where separateness is apparent and fundamental unity is real.',
-      quiz: {
-        question: 'What does the Rig Veda verse "To what is One, sages give many names" (1.164.46) signify about Vedic theology?',
-        options: [
-          'Different gods exist but one is the most powerful',
-          'The seers realized unity underlying apparent multiplicity, laying groundwork for Brahman doctrine',
-          'Sages should only worship one god instead of many',
-          'All gods are equally powerful and important'
-        ],
-        correct: 1,
-        explanation: 'This verse represents a revolutionary insight: the apparent multiplicity of deities (Indra, Agni, Varuna, etc.) are different names and forms for one underlying reality. This realization that unity underlies diversity laid the philosophical groundwork for the later development of Brahman doctrine—the understanding that one infinite reality manifests as all forms.'
-      }
+      keyTakeaway: 'Brahman represents ultimate reality—an infinite, eternal, consciousness-bliss that is the ground of all existence. Not a being among beings but being itself, Brahman unifies all apparent diversity, offering a non-dual vision where separateness is apparent and fundamental unity is real.'
     }
   },
 
@@ -842,18 +798,7 @@ The Upanishads are called *Vedanta* (Veda-anta = "end of the Vedas") both:
 - **Philosophically** - Represent the culmination of Vedic thought
 
 Vedanta becomes one of six orthodox schools of Hindu philosophy and later develops into three major sub-schools interpreting Upanishadic teaching differently (Advaita, Vishishtadvaita, Dvaita).`,
-      keyTakeaway: 'The Upanishads shift Vedic focus from external ritual to internal realization, introducing revolutionary concepts of Atman-Brahman identity, reincarnation, and liberation through self-knowledge. Composed during the Axial Age, they form the philosophical foundation of Vedanta and have profoundly influenced both Eastern and Western thought.',
-      quiz: {
-        question: 'What does the term Upanishad literally mean, and what does it evoke about the teaching method?',
-        options: [
-          'Secret knowledge that must never be shared with anyone',
-          'Sitting down near a teacher to receive intimate wisdom transmission',
-          'Forest dwelling and abandoning all worldly possessions',
-          'The final and most important Vedic text'
-        ],
-        correct: 1,
-        explanation: 'Upanishad literally means "sitting down near" (upa = near, ni = down, sad = sit), evoking the image of a student sitting close to a teacher in a forest hermitage to receive intimate wisdom transmission. This etymology emphasizes the personal, experiential nature of the teaching—secret not because it is hidden, but because it must be directly realized through proper guidance.'
-      }
+      keyTakeaway: 'The Upanishads shift Vedic focus from external ritual to internal realization, introducing revolutionary concepts of Atman-Brahman identity, reincarnation, and liberation through self-knowledge. Composed during the Axial Age, they form the philosophical foundation of Vedanta and have profoundly influenced both Eastern and Western thought.'
     }
   },
 
@@ -1094,18 +1039,7 @@ The Upanishads recommend specific meditations:
 4. **Witness meditation** (Brihadaranyaka) - Rest as awareness witnessing all experience
 
 These practices shift identification from limited ego to infinite Brahman.`,
-      keyTakeaway: 'The Upanishads reveal Brahman not as distant cosmic principle but as your own deepest reality, accessible through both negation and affirmation. The four great statements (Mahavakyas) point to Atman-Brahman identity, inviting direct realization that individual consciousness and ultimate reality are one—transformation from intellectual knowledge to lived experience.',
-      quiz: {
-        question: 'What is the significance of the Chandogya Upanishad teaching "Tat Tvam Asi" (That Thou Art)?',
-        options: [
-          'It teaches that you should worship Brahman as something separate from yourself',
-          'It identifies individual consciousness (thou) with ultimate reality (that), pointing to Atman-Brahman unity',
-          'It means that you will become Brahman after death if you perform rituals correctly',
-          'It establishes a hierarchy where Brahman is superior to individual souls'
-        ],
-        correct: 1,
-        explanation: '"Tat Tvam Asi" (That Thou Art) is one of the four great statements (Mahavakyas) that directly identifies individual consciousness (tvam/thou) with universal reality (tat/that). This is not a statement about future attainment or worship of something separate, but a present recognition that your deepest self (Atman) is already identical with ultimate reality (Brahman)—you are what you seek.'
-      }
+      keyTakeaway: 'The Upanishads reveal Brahman not as distant cosmic principle but as your own deepest reality, accessible through both negation and affirmation. The four great statements (Mahavakyas) point to Atman-Brahman identity, inviting direct realization that individual consciousness and ultimate reality are one—transformation from intellectual knowledge to lived experience.'
     }
   },
 
@@ -1389,18 +1323,7 @@ Important: Discriminating the sheaths doesn mean rejecting them. The body, energ
 A realized sage still has a body, uses mind, experiences energy, employs intellect, and enjoys bliss—but knows these as instruments of Atman, not as ultimate identity.
 
 Think of clothes: you wear them but know you are not them. Similarly, Atman "wears" the five sheaths while remaining forever free of them.`,
-      keyTakeaway: 'The five koshas represent progressively subtler layers of identification—from physical body to vital energy to mind to intellect to bliss—that conceal the true Self. Through discrimination (viveka) practice of recognizing each sheath as object of awareness rather than subject, one penetrates to Atman, the innermost witnessing consciousness beyond all sheaths.',
-      quiz: {
-        question: 'Why is the Vijnanamaya kosha (intellectual sheath) considered the trickiest in terms of misidentification?',
-        options: [
-          'It is the most difficult to understand intellectually',
-          'It contains the ego sense and witnessing function, making it feel like the true self while still being an object of awareness',
-          'It is the most painful sheath to work with in meditation',
-          'It requires the longest time to transcend through practice'
-        ],
-        correct: 1,
-        explanation: 'The Vijnanamaya kosha is trickiest because it contains the ego (ahamkara) and witnessing function—the sense of being the subject who decides, knows, and observes. This feels very much like the true self, making it easy to stop the inquiry here. However, even this sheath is object of awareness since you can observe your own decision-making and the ego-sense strengthens and weakens, proving it is not the unchanging Atman.'
-      }
+      keyTakeaway: 'The five koshas represent progressively subtler layers of identification—from physical body to vital energy to mind to intellect to bliss—that conceal the true Self. Through discrimination (viveka) practice of recognizing each sheath as object of awareness rather than subject, one penetrates to Atman, the innermost witnessing consciousness beyond all sheaths.'
     }
   },
 
@@ -1671,18 +1594,7 @@ The Katha Upanishad invites reflection:
 4. What prevents you from asking the ultimate questions?
 
 Like Nachiketa, we must choose: the pleasant (preya) or the good (shreya). One leads to temporary satisfaction; the other to permanent fulfillment.`,
-      keyTakeaway: 'The Katha Upanishad narrates young Nachiketa confronting Death and refusing all worldly boons to learn whether the Self survives death. Yama teaches that Atman is eternal, never born or dying, using the chariot metaphor to explain the relationship between Self, body, and mind. This dialogue demonstrates that only those with discrimination and dispassion qualify for the highest knowledge.',
-      quiz: {
-        question: 'What does the chariot metaphor in the Katha Upanishad teach about the relationship between Self, body, mind, and senses?',
-        options: [
-          'The Self is the chariot that carries everything else',
-          'The body is the passenger and the mind is the vehicle',
-          'Atman is the passenger (lord), body is the chariot (vehicle), intellect is the charioteer, mind is the reins, and senses are the horses',
-          'All components are equally important and there is no hierarchy'
-        ],
-        correct: 2,
-        explanation: 'The chariot metaphor establishes a clear hierarchy: Atman (Self) is the passenger/lord, body is the chariot (vehicle), intellect (buddhi) is the charioteer (decision-maker), mind is the reins (control mechanism), senses are the horses (powerful but needing direction), and sense objects are the paths. This teaches that most people let the horses (senses) run wild with a sleeping charioteer, but spiritual practice means awakening discriminative awareness to steer toward the true goal.'
-      }
+      keyTakeaway: 'The Katha Upanishad narrates young Nachiketa confronting Death and refusing all worldly boons to learn whether the Self survives death. Yama teaches that Atman is eternal, never born or dying, using the chariot metaphor to explain the relationship between Self, body, and mind. This dialogue demonstrates that only those with discrimination and dispassion qualify for the highest knowledge.'
     }
   },
 
@@ -1908,18 +1820,7 @@ The crisis also reveals a subtle spiritual trap. Arjuna compassion, while admira
 
 This moment of breakdown becomes the breakthrough point. Only when our conventional supports collapse can we be open to a radically new understanding. Arjuna crisis is the necessary prelude to wisdom.`,
       keyTakeaway: 'Arjuna paralysis shows that moral sensitivity without spiritual wisdom leads to inaction. True compassion requires understanding the deeper nature of reality and duty.',
-      actionItem: 'Reflect on a time when increased awareness of a situation led you to feel paralyzed. What insights or teachings helped you move forward?',
-      quiz: {
-        question: 'What makes Arjuna crisis different from simple cowardice?',
-        options: [
-          'He is afraid of dying in battle',
-          'He lacks confidence in his fighting skills',
-          'His paralysis comes from moral insight and compassion for his kinsmen',
-          'He secretly wants the enemy to win'
-        ],
-        correct: 2,
-        explanation: 'Arjuna crisis stems from deep moral insight about the consequences of violence against his teachers and relatives, not from fear or weakness. His compassion and ethical sensitivity actually cause his paralysis.'
-      }
+      actionItem: 'Reflect on a time when increased awareness of a situation led you to feel paralyzed. What insights or teachings helped you move forward?'
     }
   },
   {
@@ -1952,18 +1853,7 @@ This teaching addresses the deepest human dilemma: how to act meaningfully in a 
 
 The chapter concludes with a portrait of the person of steady wisdom, describing how they sit, walk, and interact with the world while remaining established in Self-knowledge. This is not abstract philosophy but a practical psychology of transformation.`,
       keyTakeaway: 'The eternal Self (Atman) cannot be killed or harmed. Recognizing this truth allows us to act in the world with courage and clarity while remaining unattached to outcomes.',
-      actionItem: 'Spend 10 minutes in meditation focusing on the awareness that witnesses your thoughts and sensations. Notice how this awareness itself remains unchanged.',
-      quiz: {
-        question: 'According to Krishna, what is the relationship between the Self and the body?',
-        options: [
-          'They are identical and inseparable',
-          'The Self is eternal and inhabits the body like a person wears clothes',
-          'The body is more important than the Self',
-          'The Self dies when the body dies'
-        ],
-        correct: 1,
-        explanation: 'Krishna teaches that the eternal Self (Atman) inhabits the body but is distinct from it, just as a person wears and discards clothes. The Self is immortal and unchanging while the body is temporary.'
-      }
+      actionItem: 'Spend 10 minutes in meditation focusing on the awareness that witnesses your thoughts and sensations. Notice how this awareness itself remains unchanged.'
     }
   },
   {
@@ -2031,18 +1921,7 @@ The Gita makes clear that jnana yoga is not mere intellectual speculation. It re
 
 The relationship between karma yoga and jnana yoga is complementary. Action purifies the mind and prepares it for knowledge. Knowledge transforms action and makes it truly free. The ideal is to combine both: to act skillfully in the world while maintaining the witness perspective of jnana.`,
       keyTakeaway: 'Jnana yoga is the path of discriminative wisdom that reveals the eternal Self through self-inquiry and the systematic investigation of what is real versus what is temporary and changing.',
-      actionItem: 'Practice self-inquiry for 15 minutes. Ask yourself "Who is aware?" or "What am I?" and observe what arises without accepting any mental answer as final.',
-      quiz: {
-        question: 'What is the primary practice of jnana yoga?',
-        options: [
-          'Reading as many spiritual books as possible',
-          'Discriminating between the eternal Self and temporary phenomena through self-inquiry',
-          'Memorizing philosophical concepts',
-          'Debating spiritual ideas with others'
-        ],
-        correct: 1,
-        explanation: 'Jnana yoga centers on viveka (discrimination) through practices like self-inquiry and neti-neti, directly investigating what is real versus temporary. It is not intellectual study but lived wisdom through observation and discernment.'
-      }
+      actionItem: 'Practice self-inquiry for 15 minutes. Ask yourself "Who is aware?" or "What am I?" and observe what arises without accepting any mental answer as final.'
     }
   },
   {
@@ -2077,18 +1956,7 @@ Yet the Gita warns against false devotion that is merely emotional or sentimenta
 
 The highest teaching is that the devotee and the beloved are ultimately one. The separation that gives rise to devotion is itself transcended in the final realization. Yet even this realization does not abolish the relationship of love; it transforms it into its perfected form.`,
       keyTakeaway: 'Bhakti yoga is the path of loving devotion that transforms every action into an offering, softens the ego through surrender, and realizes the divine through the power of love.',
-      actionItem: 'Throughout your day today, practice offering each action mentally to whatever you consider highest (God, the universe, humanity, your highest self). Notice how this changes your experience.',
-      quiz: {
-        question: 'What distinguishes pure bhakti from lower forms of devotion?',
-        options: [
-          'The amount of time spent in prayer',
-          'The number of rituals performed',
-          'Love offered without any selfish motive, for its own sake',
-          'Devotion only to a specific form of deity'
-        ],
-        correct: 2,
-        explanation: 'Pure bhakti is characterized by selfless love for the divine without seeking any personal benefit. While Krishna accepts all sincere forms of devotion, the highest form loves God for its own sake, not for relief from suffering or attainment of knowledge.'
-      }
+      actionItem: 'Throughout your day today, practice offering each action mentally to whatever you consider highest (God, the universe, humanity, your highest self). Notice how this changes your experience.'
     }
   },
   {
@@ -2158,18 +2026,7 @@ The text distinguishes between two types of renunciation. One is sannyasa, the r
 
 The practice of nishkama karma gradually purifies the mind, making it fit for meditation and wisdom. As we release our desperate grasping after outcomes, the mind becomes calmer, clearer, and more spacious. In this purified state, self-knowledge can dawn.`,
       keyTakeaway: 'Nishkama karma is acting with full skill and engagement while remaining free from attachment to outcomes. This practice liberates us from anxiety and distortion while paradoxically improving the quality of our action.',
-      actionItem: 'Write a personal commitment to practice nishkama karma in one area of your life. Describe specifically how you will focus on the quality of your action while releasing attachment to outcomes.',
-      quiz: {
-        question: 'How does nishkama karma differ from not caring about the quality of our actions?',
-        options: [
-          'Nishkama karma means doing the minimum required work',
-          'Nishkama karma involves acting with full skill and engagement while releasing attachment to outcomes',
-          'Nishkama karma means never having any goals or intentions',
-          'There is no difference; both mean the same thing'
-        ],
-        correct: 1,
-        explanation: 'Nishkama karma is not indifference or carelessness. It means performing our duty with maximum skill and dedication while remaining free from egoic attachment to results. This actually improves performance by removing anxiety and distortion.'
-      }
+      actionItem: 'Write a personal commitment to practice nishkama karma in one area of your life. Describe specifically how you will focus on the quality of your action while releasing attachment to outcomes.'
     }
   }
 ];
@@ -2248,18 +2105,7 @@ The relationship between karma and grace is subtle. While karma is law-like and 
 
 The modern scientific worldview sees only physical causation. The karma teaching extends causation into the moral and spiritual realms. Our intentions, not just our external actions, create consequences. Our inner states shape our experience. This makes us far more responsible for our lives than a purely materialistic view would suggest.`,
       keyTakeaway: 'Karma is the law of cause and effect in the moral realm. Every action creates consequences that shape our character and circumstances. By acting selflessly and consciously, we can purify past karma and create a better future.',
-      actionItem: 'Review your day yesterday. Identify three actions and trace their consequences, both external and internal. Notice how your intentions shaped the outcomes and your inner state.',
-      quiz: {
-        question: 'What is the relationship between karma and fatalism according to the Gita?',
-        options: [
-          'Karma is fatalistic and we cannot change our destiny',
-          'Karma is not fatalistic; while we cannot change past karma, we control our present actions and create new karma',
-          'Karma means everything is predetermined',
-          'Karma only applies to religious people'
-        ],
-        correct: 1,
-        explanation: 'The Gita teaching on karma is empowering, not fatalistic. While prarabdha karma (consequences of past actions) shapes our circumstances, we have complete freedom in how we respond and what new karma we create through present choices.'
-      }
+      actionItem: 'Review your day yesterday. Identify three actions and trace their consequences, both external and internal. Notice how your intentions shaped the outcomes and your inner state.'
     }
   },
   {
@@ -2333,18 +2179,7 @@ The relationship between moksha and ethics is important. Liberation is not licen
 
 Modern seekers sometimes worry that moksha means a loss of individuality or personality. The tradition addresses this in various ways. Some schools teach complete merger with the absolute. Others teach that individuality persists but is purified and transformed. What definitely ends is the suffering limited separate self, the ego that clings and grasps. What remains or emerges is the divine uniqueness that was always present beneath the layers of conditioning.`,
       keyTakeaway: 'Moksha is liberation from the cycle of samsara through the realization of our true nature as the eternal Self. It is achieved through knowledge, devotion, selfless action, and meditation, and is the ultimate goal of human existence.',
-      actionItem: 'Meditate for 20 minutes on the question: "What remains when all identifications with body, thoughts, emotions, and personality are released?" Rest in that pure awareness.',
-      quiz: {
-        question: 'What is the difference between videha mukti and jivan mukti?',
-        options: [
-          'There is no difference; they are the same thing',
-          'Videha mukti is liberation at death; jivan mukti is liberation while still living in a body',
-          'Videha mukti is for monks only; jivan mukti is for householders',
-          'Jivan mukti is temporary; videha mukti is permanent'
-        ],
-        correct: 1,
-        explanation: 'Videha mukti is liberation that occurs at the death of the body, with no further rebirth. Jivan mukti is liberation while still living; the person continues to act in the world but is free from identification and attachment.'
-      }
+      actionItem: 'Meditate for 20 minutes on the question: "What remains when all identifications with body, thoughts, emotions, and personality are released?" Rest in that pure awareness.'
     }
   },
   {
@@ -2422,18 +2257,7 @@ The spiritual practice of karma yoga specifically cultivates this proper underst
 
 The final teaching is that the highest freedom comes not from controlling external circumstances but from realizing the Self that is beyond all karma. The liberated sage may still experience the consequences of past actions, but they are not bound by them because they know themselves as the eternal witness, untouched by the changes of the phenomenal world.`,
       keyTakeaway: 'Karma is not fatalism. While past actions create present circumstances, we have complete freedom in each moment to choose our response and create new karma. This teaching increases responsibility rather than decreasing it.',
-      actionItem: 'Identify one area where you have been thinking fatalistically. Reframe it in terms of karma: What past choices created this? What present choices can you make? What future do you want to create?',
-      quiz: {
-        question: 'How does the karma teaching differ from fatalism?',
-        options: [
-          'Karma is the same as fatalism; both say everything is predetermined',
-          'Karma acknowledges past consequences but insists on present freedom and responsibility for creating new karma',
-          'Fatalism is more optimistic than karma',
-          'Karma applies only to spiritual matters, fatalism to worldly affairs'
-        ],
-        correct: 1,
-        explanation: 'Karma is empowering, not fatalistic. While it explains present circumstances as consequences of past actions, it insists absolutely on our freedom to choose our present response and create new karma that shapes the future.'
-      }
+      actionItem: 'Identify one area where you have been thinking fatalistically. Reframe it in terms of karma: What past choices created this? What present choices can you make? What future do you want to create?'
     }
   },
   {
@@ -2515,18 +2339,7 @@ The final integration is seeing the unity of all teachings. Dharma, karma, liber
 
 This realization does not end our engagement with life but transforms it. The liberated person continues to act, but now from wholeness rather than from lack, from love rather than from fear, from wisdom rather than from conditioning. Their life becomes a spontaneous expression of dharma, benefiting all beings while requiring no effort.`,
       keyTakeaway: 'Living the wisdom of dharma and karma means discovering your unique path, acting skillfully with detachment from results, learning from consequences, and moving steadily toward the realization of your true nature beyond all karma.',
-      actionItem: 'Create a personal integration document. Write your understanding of your svadharma, your commitment to karma yoga, your spiritual practice plan, and your vision for the integration of wisdom into daily life. Review and revise this quarterly.',
-      quiz: {
-        question: 'What is the relationship between the different yoga paths in an integrated spiritual life?',
-        options: [
-          'You must choose only one path and stick to it exclusively',
-          'The paths contradict each other and cannot be combined',
-          'Karma yoga purifies action, jnana yoga develops wisdom, bhakti yoga opens the heart, and raja yoga trains the mind; all support each other',
-          'Only karma yoga is practical for modern life'
-        ],
-        correct: 2,
-        explanation: 'The Gita teaches that the different yoga paths are complementary, not contradictory. An integrated practice combines selfless action, discriminative wisdom, loving devotion, and meditative discipline, each supporting the others in the journey toward realization.'
-      }
+      actionItem: 'Create a personal integration document. Write your understanding of your svadharma, your commitment to karma yoga, your spiritual practice plan, and your vision for the integration of wisdom into daily life. Review and revise this quarterly.'
     }
   }
 ];
@@ -2562,18 +2375,7 @@ The text acknowledges obstacles (kleshas) honestly, provides specific techniques
 
 Understanding the Yoga Sutras requires patience. They are not meant to be read once and understood intellectually. They are practice manuals, becoming clearer as you deepen your meditation. Each sutra is a seed that flowers through direct experience.`,
       keyTakeaway: 'The Yoga Sutras define yoga as mental stillness, providing a systematic science of consciousness that anyone can verify through practice.',
-      actionItem: 'Read Sutra 1.2 (Yogas chitta vritti nirodha) in three different translations and reflect on how mental fluctuations show up in your daily life.',
-      quiz: {
-        question: 'What does the Sanskrit term "sutra" literally mean?',
-        options: [
-          'Sacred scripture',
-          'Thread',
-          'Meditation technique',
-          'Ancient wisdom'
-        ],
-        correct: 1,
-        explanation: 'Sutra means thread, indicating these are concise threads of wisdom that weave together into a comprehensive teaching when studied deeply.'
-      }
+      actionItem: 'Read Sutra 1.2 (Yogas chitta vritti nirodha) in three different translations and reflect on how mental fluctuations show up in your daily life.'
     }
   },
   {
@@ -2602,18 +2404,7 @@ The fourth chapter, Kaivalya Pada, contains 34 sutras on liberation. This chapte
 
 The progression is masterful: inspiration (Chapter 1), foundation (Chapter 2), potential pitfalls (Chapter 3), and final freedom (Chapter 4). Each chapter builds on the previous, creating a complete map of inner territory that countless practitioners have verified through their own experience.`,
       keyTakeaway: 'The four chapters guide practitioners from vision of the goal through practical methods and potential powers to ultimate liberation, creating a complete roadmap for consciousness transformation.',
-      actionItem: 'Choose one sutra from each of the four chapters and read them sequentially to understand the journey from beginning to end.',
-      quiz: {
-        question: 'Which chapter of the Yoga Sutras focuses specifically on the eight limbs and practical methods?',
-        options: [
-          'Samadhi Pada (Chapter 1)',
-          'Sadhana Pada (Chapter 2)',
-          'Vibhuti Pada (Chapter 3)',
-          'Kaivalya Pada (Chapter 4)'
-        ],
-        correct: 1,
-        explanation: 'The Sadhana Pada (Chapter 2) focuses on practice, introducing the eight limbs and practical techniques for working with the mind and body.'
-      }
+      actionItem: 'Choose one sutra from each of the four chapters and read them sequentially to understand the journey from beginning to end.'
     }
   },
   {
@@ -2646,18 +2437,7 @@ The beautiful implication is that you are already that pure awareness. Yoga does
 
 In daily life, most people are completely identified with mental fluctuations. "I am angry." "I am sad." "I am worried." Yoga training develops witness consciousness that observes: "Anger is present. Sadness is arising. Worry is occurring." This creates space between awareness and mental content, the first step toward nirodha.`,
       keyTakeaway: 'Yoga means the natural settling of mental fluctuations, revealing pure awareness that is always present beneath the surface activity of the mind.',
-      actionItem: 'Spend five minutes today simply observing your thoughts without engaging them, noticing the space of awareness in which thoughts arise and pass.',
-      quiz: {
-        question: 'What does "nirodha" mean in the context of Patanjali Yoga Sutras?',
-        options: [
-          'Forceful suppression of thoughts',
-          'Complete elimination of all mental activity',
-          'Natural cessation or settling of mental fluctuations',
-          'Achievement of supernatural powers'
-        ],
-        correct: 2,
-        explanation: 'Nirodha means natural cessation or settling, like waves naturally calming when wind stops, not forceful suppression which creates inner conflict.'
-      }
+      actionItem: 'Spend five minutes today simply observing your thoughts without engaging them, noticing the space of awareness in which thoughts arise and pass.'
     }
   },
   {
@@ -2692,18 +2472,7 @@ The common mistake is treating the eight limbs as a checklist: master yama, chec
 
 Modern yoga often reduces the eight limbs to asana alone, which is like eating only one ingredient of a meal. The full system addresses ethical life, physical health, energetic balance, mental clarity, and spiritual realization, providing a comprehensive path of human development.`,
       keyTakeaway: 'The eight limbs are interdependent aspects of practice that develop together, creating a complete system from ethical foundations through meditation to absorption.',
-      actionItem: 'Review the eight limbs and honestly assess which ones you practice regularly and which you ignore, then commit to integrating one neglected limb this week.',
-      quiz: {
-        question: 'What are the final three limbs of ashtanga yoga that form the process of samyama?',
-        options: [
-          'Asana, Pranayama, Pratyahara',
-          'Yama, Niyama, Asana',
-          'Dharana, Dhyana, Samadhi',
-          'Pratyahara, Dharana, Dhyana'
-        ],
-        correct: 2,
-        explanation: 'Dharana (concentration), Dhyana (meditation), and Samadhi (absorption) are the final three limbs that form samyama, the complete process of meditative absorption.'
-      }
+      actionItem: 'Review the eight limbs and honestly assess which ones you practice regularly and which you ignore, then commit to integrating one neglected limb this week.'
     }
   },
   {
@@ -2744,18 +2513,7 @@ Ishvara pranidhana means surrender to the divine or dedication of all actions to
 
 Together, the yamas and niyamas transform character, creating the psychological stability necessary for advanced practice. They are not preliminary practices to be completed and left behind but deepening commitments refined throughout the spiritual journey.`,
       keyTakeaway: 'Yamas and niyamas provide ethical and psychological foundations essential for advanced practice, transforming character and creating stability for meditation.',
-      actionItem: 'Choose one yama or niyama to focus on this week, observing how it shows up in your thoughts, words, and actions throughout each day.',
-      quiz: {
-        question: 'Which yama is considered foundational to all others according to classical yoga teaching?',
-        options: [
-          'Satya (truthfulness)',
-          'Ahimsa (non-violence)',
-          'Asteya (non-stealing)',
-          'Aparigraha (non-possessiveness)'
-        ],
-        correct: 1,
-        explanation: 'Ahimsa (non-violence) is considered foundational because when truly practiced, it naturally includes and supports all other yamas.'
-      }
+      actionItem: 'Choose one yama or niyama to focus on this week, observing how it shows up in your thoughts, words, and actions throughout each day.'
     }
   },
   {
@@ -2794,18 +2552,7 @@ The beautiful synergy is that asana prepares for pranayama, and pranayama prepar
 
 In practice, you discover that body, breath, and mind are not separate. Changing posture affects breathing. Changing breath affects thoughts. Changing thoughts affects posture. The eight limbs work together because human beings are integrated wholes, not collections of parts.`,
       keyTakeaway: 'Asana creates a steady, comfortable seat while pranayama harnesses breath to influence mind, together forming an integrated preparation for meditation.',
-      actionItem: 'Practice sitting in a comfortable cross-legged or chair position for ten minutes daily, observing when comfort becomes discomfort and how breath responds.',
-      quiz: {
-        question: 'How does Patanjali define proper asana in the Yoga Sutras?',
-        options: [
-          'Complex and challenging poses that build strength',
-          'Flowing sequences synchronized with breath',
-          'Steady and comfortable posture',
-          'Standing poses that improve balance'
-        ],
-        correct: 2,
-        explanation: 'Patanjali defines asana simply as steady and comfortable posture (sthira sukham asanam), emphasizing stability for meditation rather than complex physical achievement.'
-      }
+      actionItem: 'Practice sitting in a comfortable cross-legged or chair position for ten minutes daily, observing when comfort becomes discomfort and how breath responds.'
     }
   },
   {
@@ -2844,18 +2591,7 @@ The relationship between pratyahara and dharana is intimate. Without sense withd
 
 In daily life, you can practice these throughout the day. Pratyahara when you need to focus on a task, withdrawing from phone notifications and environmental noise. Dharana when you bring full attention to one thing at a time, whether eating, listening, or working. These are not just formal meditation practices but life skills.`,
       keyTakeaway: 'Pratyahara withdraws senses inward while dharana focuses attention on a single point, creating the bridge from external disciplines to internal meditation.',
-      actionItem: 'Practice pratyahara for five minutes by closing your eyes and systematically withdrawing attention from each sense, then practice dharana by counting ten breaths without distraction.',
-      quiz: {
-        question: 'According to traditional yoga texts, how long does unbroken concentration need to last to qualify as one dharana?',
-        options: [
-          'One minute',
-          'Twelve seconds',
-          'Five minutes',
-          'One hour'
-        ],
-        correct: 1,
-        explanation: 'Traditional texts state that twelve seconds of complete, unbroken concentration equals one dharana, though this is an ideal measure that takes significant practice to achieve.'
-      }
+      actionItem: 'Practice pratyahara for five minutes by closing your eyes and systematically withdrawing attention from each sense, then practice dharana by counting ten breaths without distraction.'
     }
   },
   {
@@ -2896,18 +2632,7 @@ Understanding the kleshas is liberating because it reframes your struggles. You 
 
 The journey from dharana through dhyana to samadhi, while navigating the kleshas, represents the inner work of yoga. It is not glamorous or dramatic but requires patient, persistent practice over years. Yet those who undertake this journey discover treasures that no external achievement can match.`,
       keyTakeaway: 'Dhyana is effortless meditative flow, samadhi is complete absorption, and the five kleshas are fundamental obstacles that practice gradually weakens and meditation ultimately destroys.',
-      actionItem: 'Identify which of the five kleshas shows up most strongly in your life this week and observe how it operates without trying to fix it.',
-      quiz: {
-        question: 'What is the root klesha from which all other obstacles arise according to Patanjali?',
-        options: [
-          'Asmita (egoism)',
-          'Raga (attachment)',
-          'Avidya (ignorance)',
-          'Abhinivesha (fear of death)'
-        ],
-        correct: 2,
-        explanation: 'Avidya (ignorance or misperception of reality) is the root affliction from which all other kleshas, including egoism, attachment, aversion, and fear of death, arise.'
-      }
+      actionItem: 'Identify which of the five kleshas shows up most strongly in your life this week and observe how it operates without trying to fix it.'
     }
   }
 ];
@@ -2949,18 +2674,7 @@ In modern times, Vedanta addresses the existential crisis of materialism. If you
 
 The study of Vedanta is challenging because it requires letting go of deeply held assumptions about identity, reality, and existence. Yet thousands have walked this path, reporting transformative insights that revolutionize their relationship with life, death, and everything in between.`,
       keyTakeaway: 'Vedanta is the culmination of Vedic wisdom, addressing fundamental questions about consciousness and reality through systematic inquiry rather than belief.',
-      actionItem: 'Contemplate the question "Who am I?" for five minutes, setting aside all labels, roles, and identities to inquire into the nature of awareness itself.',
-      quiz: {
-        question: 'What are the three foundational texts of Vedanta philosophy called?',
-        options: [
-          'The four Vedas',
-          'The Yoga Sutras',
-          'The prasthana trayi (Upanishads, Brahma Sutras, Bhagavad Gita)',
-          'The Puranas'
-        ],
-        correct: 2,
-        explanation: 'The prasthana trayi (triple foundation) consists of the Upanishads, Brahma Sutras, and Bhagavad Gita, which all Vedanta schools accept as authoritative texts.'
-      }
+      actionItem: 'Contemplate the question "Who am I?" for five minutes, setting aside all labels, roles, and identities to inquire into the nature of awareness itself.'
     }
   },
   {
@@ -2997,18 +2711,7 @@ The impact of Shankara's thought extends far beyond India. Aldous Huxley, Erwin 
 
 Yet Advaita is demanding. It does not offer the comfort of a personal God to whom you can pray. It places full responsibility on the seeker to recognize their own infinite nature. This stark message attracts some and repels others, which may be why devotional schools emerged as alternatives.`,
       keyTakeaway: 'Shankara established Advaita Vedanta, teaching that Brahman alone exists and individual identity with the absolute is already true but obscured by ignorance.',
-      actionItem: 'Practice neti neti (not this, not this) meditation: systematically negate all identifications until you rest in the awareness that witnesses all phenomena.',
-      quiz: {
-        question: 'What is the Advaita Vedanta position on the relationship between Atman and Brahman?',
-        options: [
-          'They are eternally distinct',
-          'They are completely identical',
-          'They are similar but not the same',
-          'They are unrelated concepts'
-        ],
-        correct: 1,
-        explanation: 'Advaita (non-dualism) teaches complete identity between Atman (individual self) and Brahman (ultimate reality), with apparent separation due to ignorance.'
-      }
+      actionItem: 'Practice neti neti (not this, not this) meditation: systematically negate all identifications until you rest in the awareness that witnesses all phenomena.'
     }
   },
   {
@@ -3047,18 +2750,7 @@ In the modern context, Vishishtadvaita offers a middle way between materialism a
 
 The key insight is that different paths suit different seekers. Shankara opens the door to those with predominantly intellectual temperament. Ramanuja opens the door to those with predominantly devotional temperament. Both lead to liberation, though they describe the destination differently.`,
       keyTakeaway: 'Ramanuja taught qualified non-dualism, affirming the reality of souls and world as the body of Brahman, making devotion rather than knowledge the highest path.',
-      actionItem: 'Spend ten minutes in devotional practice, whether prayer, chanting, or simply expressing gratitude to the divine however you conceive it.',
-      quiz: {
-        question: 'What is the meaning of Vishishtadvaita?',
-        options: [
-          'Complete dualism',
-          'Absolute non-dualism',
-          'Qualified non-dualism',
-          'Devotional worship'
-        ],
-        correct: 2,
-        explanation: 'Vishishtadvaita means qualified non-dualism, teaching that while Brahman is the sole reality, distinctions within Brahman (souls and matter) are also real.'
-      }
+      actionItem: 'Spend ten minutes in devotional practice, whether prayer, chanting, or simply expressing gratitude to the divine however you conceive it.'
     }
   },
   {
@@ -3097,18 +2789,7 @@ The practical difference is significant. An Advaita practitioner meditates to re
 
 The three schools of Vedanta demonstrate that even working from identical scriptural sources, brilliant minds can reach different conclusions. This does not mean truth is relative but that reality may be so vast that different perspectives capture different aspects. Perhaps the personal God and the impersonal absolute are two faces of one mystery beyond human concepts.`,
       keyTakeaway: 'Madhva established Dvaita Vedanta, teaching eternal distinction between God, souls, and matter, making devotional relationship rather than identity the goal.',
-      actionItem: 'Reflect on your own spiritual inclination: are you drawn to non-dual identity, qualified unity, or devotional relationship? There is no wrong answer.',
-      quiz: {
-        question: 'How many fundamental distinctions (pancha-bheda) does Madhva identify in Dvaita Vedanta?',
-        options: [
-          'Three',
-          'Five',
-          'Seven',
-          'Ten'
-        ],
-        correct: 1,
-        explanation: 'Madhva teaches five eternal distinctions (pancha-bheda): between God and soul, God and matter, soul and matter, between souls, and between material objects.'
-      }
+      actionItem: 'Reflect on your own spiritual inclination: are you drawn to non-dual identity, qualified unity, or devotional relationship? There is no wrong answer.'
     }
   },
   {
@@ -3147,18 +2828,7 @@ Ramana Maharshi offered a direct approach: instead of analyzing maya philosophic
 
 The ultimate teaching is that maya is not your enemy but a creative power to be understood and transcended. It is the veil that makes the game of life possible, the limitation that enables experience. Honoring maya while seeing through it is the art of enlightened living.`,
       keyTakeaway: 'Maya is the creative power through which Brahman appears as the diverse world, neither completely real nor unreal, to be understood and transcended rather than simply denied.',
-      actionItem: 'Notice today how solid and permanent things seem, then reflect that at the quantum level everything is mostly empty space and probability waves. What does this reveal about perception?',
-      quiz: {
-        question: 'What are the two powers of maya according to Advaita Vedanta?',
-        options: [
-          'Creation and destruction',
-          'Avarana (concealing) and vikshepa (projecting)',
-          'Knowledge and ignorance',
-          'Attraction and repulsion'
-        ],
-        correct: 1,
-        explanation: 'Maya has two powers: avarana shakti (concealing the true nature of Brahman) and vikshepa shakti (projecting the appearance of multiplicity).'
-      }
+      actionItem: 'Notice today how solid and permanent things seem, then reflect that at the quantum level everything is mostly empty space and probability waves. What does this reveal about perception?'
     }
   },
   {
@@ -3201,18 +2871,7 @@ The fruit of viveka is freedom. When you know yourself as the eternal witness ra
 
 Shankara warns that intellectual understanding of viveka is not enough. It must become a constant companion, applied moment by moment until it becomes spontaneous. Like learning a musical instrument, initial effort gives way to natural skill through persistent practice.`,
       keyTakeaway: 'Viveka is the constant discrimination between eternal and temporary, real and unreal, self and not-self, leading to recognition of pure consciousness as your essential nature.',
-      actionItem: 'Throughout the day, practice asking "Is this permanent or changing?" about every experience, thought, and emotion you encounter.',
-      quiz: {
-        question: 'What is the meaning of the Vedantic practice of neti neti?',
-        options: [
-          'Yes, yes (affirmation)',
-          'Not this, not this (negation)',
-          'Maybe, maybe (doubt)',
-          'All, all (inclusion)'
-        ],
-        correct: 1,
-        explanation: 'Neti neti means not this, not this, the practice of systematically negating all objects of awareness to reveal the pure subject, consciousness itself.'
-      }
+      actionItem: 'Throughout the day, practice asking "Is this permanent or changing?" about every experience, thought, and emotion you encounter.'
     }
   },
   {
@@ -3255,18 +2914,7 @@ Vairagya does not mean passivity toward injustice or suffering in the world. You
 
 The culmination of vairagya is recognizing that you lack nothing. You are already complete, already whole, already at peace. External acquisitions may bring temporary pleasure but add nothing to your essential being. This recognition is not belief but direct experience cultivated through practice.`,
       keyTakeaway: 'Vairagya is freedom from compulsive attachment born from seeing clearly that temporary objects cannot provide lasting satisfaction, enabling full engagement without clinging.',
-      actionItem: 'Practice renouncing one small comfort this week (coffee, social media, complaining) and observe how happiness is independent of that external condition.',
-      quiz: {
-        question: 'What is the relationship between viveka and vairagya in Vedantic practice?',
-        options: [
-          'They are unrelated practices',
-          'Vairagya must come before viveka',
-          'Viveka (discrimination) naturally leads to vairagya (dispassion)',
-          'They are identical concepts'
-        ],
-        correct: 2,
-        explanation: 'Viveka (discrimination) naturally leads to vairagya (dispassion) because when you clearly see the temporary nature of objects, attachment naturally loosens without force.'
-      }
+      actionItem: 'Practice renouncing one small comfort this week (coffee, social media, complaining) and observe how happiness is independent of that external condition.'
     }
   },
   {
@@ -3344,18 +2992,7 @@ The epic's conclusion raises profound questions. Rama's treatment of Sita after 
 
 The Ramayana's influence extends far beyond India, with versions in Thai (Ramakien), Indonesian (Kakawin Ramayana), and throughout Southeast Asia. Each culture adapts the core story while preserving its essential teaching: dharma requires sacrifice, and righteousness sometimes demands painful choices.`,
       keyTakeaway: 'The Ramayana teaches that dharma is not abstract morality but lived integrity, often requiring personal sacrifice for the greater good.',
-      actionItem: 'Reflect on a situation where you chose duty over personal desire. What guided your decision? How did it align with your deepest values?',
-      quiz: {
-        question: 'What is the central ethical teaching of the Ramayana according to Devdutt Pattanaik?',
-        options: [
-          'Good always triumphs over evil',
-          'The establishment of dharma over adharma, where adharma is subtle',
-          'Kings must always obey their promises regardless of consequences',
-          'Devotion to God guarantees worldly success'
-        ],
-        correct: 1,
-        explanation: 'Pattanaik emphasizes that the Ramayana is about dharma versus adharma rather than a simple good versus evil narrative. Adharma is subtle and requires discernment to recognize.'
-      }
+      actionItem: 'Reflect on a situation where you chose duty over personal desire. What guided your decision? How did it align with your deepest values?'
     }
   },
   {
@@ -3433,18 +3070,7 @@ For contemporary seekers, Sita offers a complex model. She honors relationship b
 
 The question Sita poses: How do we maintain inner sovereignty while honoring outer obligations? When does endurance become complicity? Where is the boundary between devotion and self-abandonment?`,
       keyTakeaway: 'Sita demonstrates that true feminine strength lies in maintaining inner sovereignty and dignity, even within severe external constraints.',
-      actionItem: 'Consider a situation where social expectations conflicted with your inner truth. How did you navigate this tension?',
-      quiz: {
-        question: 'What does Sita demonstrate through her final choice to return to Earth Mother?',
-        options: [
-          'Despair and defeat in the face of injustice',
-          'Self-respect and refusal to endlessly prove her worth',
-          'Anger and revenge against Rama',
-          'Desire to escape worldly responsibilities'
-        ],
-        correct: 1,
-        explanation: 'Sita refuses to prove herself repeatedly to a doubting public, instead asserting her dignity by choosing to return to Earth Mother—an act of self-respect rather than defeat.'
-      }
+      actionItem: 'Consider a situation where social expectations conflicted with your inner truth. How did you navigate this tension?'
     }
   },
   {
@@ -3526,18 +3152,7 @@ After the war, the Pandavas rule, but their victory is hollow. Nearly everyone t
 
 The Mahabharata offers no easy answers, only profound questions about how to act when all choices carry moral cost.`,
       keyTakeaway: 'The Mahabharata teaches that dharma is contextual and complex, requiring wisdom to navigate situations where all choices involve moral compromise.',
-      actionItem: 'Recall a decision where every option had significant downsides. How did you choose? What principle guided you through moral ambiguity?',
-      quiz: {
-        question: 'What makes the Mahabharata fundamentally different from the Ramayana in its treatment of dharma?',
-        options: [
-          'The Mahabharata features gods while the Ramayana does not',
-          'The Mahabharata presents moral complexity and ambiguity rather than clear right and wrong',
-          'The Mahabharata is longer and therefore more detailed',
-          'The Mahabharata focuses on war while the Ramayana focuses on peace'
-        ],
-        correct: 1,
-        explanation: 'Unlike the Ramayana clear dharma versus adharma narrative, the Mahabharata operates in moral gray zones, presenting complex situations without simple answers.'
-      }
+      actionItem: 'Recall a decision where every option had significant downsides. How did you choose? What principle guided you through moral ambiguity?'
     }
   },
   {
@@ -3629,18 +3244,7 @@ The dice game reveals several devastating truths about dharma in society:
 
 For contemporary seekers, the dice game poses urgent questions: When does institutional loyalty become moral failure? What is our obligation when we witness injustice but have competing commitments? Can process and procedure ever justify terrible outcomes? When must we break the rules to serve dharma?`,
       keyTakeaway: 'The dice game reveals that dharma can fail when social structures prioritize procedure over justice and when good people choose silence over action.',
-      actionItem: 'Consider a situation where you witnessed injustice but felt constrained by social expectations or institutional rules. What would dharma have demanded? What did you choose?',
-      quiz: {
-        question: 'What is the fundamental legal and moral question Draupadi poses to the assembly?',
-        options: [
-          'Why did Yudhishthira gamble when he knew he would lose?',
-          'If Yudhishthira lost himself first, did he have authority to stake her afterward?',
-          'How can the elders allow this humiliation to proceed?',
-          'Why does Krishna not intervene to stop the violation?'
-        ],
-        correct: 1,
-        explanation: 'Draupadi questions whether Yudhishthira, having enslaved himself, retained legal authority to wager her—a question that exposes the assembly logical and moral contradictions.'
-      }
+      actionItem: 'Consider a situation where you witnessed injustice but felt constrained by social expectations or institutional rules. What would dharma have demanded? What did you choose?'
     }
   },
   {
@@ -3761,18 +3365,7 @@ The relationship between mind and body is central. Ayurveda recognizes that ment
 
 For contemporary seekers, Ayurveda offers a framework for self-knowledge and self-care that is both ancient and immediately practical. It asks: What is your unique nature? How can you honor it? What rhythms support your wellbeing?`,
       keyTakeaway: 'Ayurveda teaches that health is maintaining your unique constitutional balance through diet, lifestyle, and harmony with natural rhythms.',
-      actionItem: 'Begin observing your natural tendencies. Do you tend toward irregularity and anxiety (Vata), heat and intensity (Pitta), or stability and slowness (Kapha)?',
-      quiz: {
-        question: 'What is the fundamental principle of health according to Ayurveda?',
-        options: [
-          'Eliminating all disease-causing bacteria and viruses',
-          'Maintaining one natural constitutional balance (prakriti)',
-          'Achieving the same ideal state that works for everyone',
-          'Treating symptoms as they arise with herbal remedies'
-        ],
-        correct: 1,
-        explanation: 'Ayurveda defines health as maintaining one unique constitutional balance (prakriti), recognizing that each person has different optimal states rather than a one-size-fits-all ideal.'
-      }
+      actionItem: 'Begin observing your natural tendencies. Do you tend toward irregularity and anxiety (Vata), heat and intensity (Pitta), or stability and slowness (Kapha)?'
     }
   },
   {
@@ -3870,18 +3463,7 @@ Dr. David Frawley summarizes: "Understanding your doshic nature is like receivin
 
 For modern practitioners, the doshas provide a framework for self-understanding that is both precise and forgiving. You are not broken; you simply need to honor your nature and make choices that support your unique constitution.`,
       keyTakeaway: 'The three doshas—Vata (movement), Pitta (transformation), and Kapha (structure)—govern all bodily functions, each requiring balance through opposite qualities.',
-      actionItem: 'Observe which dosha seems most prominent in your nature. Notice how your energy, digestion, and emotions change with weather, seasons, and daily rhythms.',
-      quiz: {
-        question: 'According to Ayurvedic principle, how should a person balance an aggravated dosha?',
-        options: [
-          'By increasing foods and activities that match the dosha qualities',
-          'By using opposite qualities to the aggravated dosha',
-          'By eliminating that dosha completely from the constitution',
-          'By taking the same approach regardless of which dosha is imbalanced'
-        ],
-        correct: 1,
-        explanation: 'Ayurveda teaches that like increases like, so balance comes through opposite qualities. For example, aggravated Vata (cold, dry, mobile) is balanced with warm, moist, grounding interventions.'
-      }
+      actionItem: 'Observe which dosha seems most prominent in your nature. Notice how your energy, digestion, and emotions change with weather, seasons, and daily rhythms.'
     }
   },
   {
@@ -4056,18 +3638,7 @@ Dr. Frawley notes: "The daily routine is not a prison but a framework that creat
 
 For modern practitioners, dinacharya offers a way to resist the chaos of contemporary life. It creates islands of order, points of return, practices that ground and center regardless of external circumstances.`,
       keyTakeaway: 'Dinacharya aligns daily activities with natural doshic rhythms, using routine as medicine to prevent imbalance and support wellbeing.',
-      actionItem: 'Choose one element of dinacharya to implement this week: morning tongue scraping, oil pulling, regular meal times, or an earlier bedtime. Notice the effects.',
-      quiz: {
-        question: 'Why is noon considered the optimal time for the largest meal in Ayurveda?',
-        options: [
-          'Because it breaks up the workday conveniently',
-          'Because Pitta dosha and digestive fire (agni) are strongest when the sun is highest',
-          'Because eating earlier prevents late-night hunger',
-          'Because Vata time requires heavy food for grounding'
-        ],
-        correct: 1,
-        explanation: 'Pitta dosha governs transformation and is strongest during 10 AM-2 PM when the sun is highest, making digestive fire (agni) most powerful and capable of processing the main meal.'
-      }
+      actionItem: 'Choose one element of dinacharya to implement this week: morning tongue scraping, oil pulling, regular meal times, or an earlier bedtime. Notice the effects.'
     }
   },
   {
@@ -4300,18 +3871,7 @@ This is why many cultures serve dessert last—the sweet taste at the end signal
 
 For contemporary practitioners, the six-taste framework transforms how we approach meals. Instead of counting calories or macros, we ensure balanced tastes, trusting that this ancient wisdom creates natural satisfaction and nutrition.`,
       keyTakeaway: 'The six tastes provide a complete nutritional framework, with each taste affecting both body and mind in specific ways requiring balance.',
-      actionItem: 'At your next meal, identify which of the six tastes are present. Notice which might be missing. Does adding the missing taste increase satisfaction?',
-      quiz: {
-        question: 'Which three tastes should a Kapha person emphasize to balance their constitution?',
-        options: [
-          'Sweet, sour, and salty to provide nourishment',
-          'Pungent, bitter, and astringent to stimulate and lighten',
-          'Sweet, bitter, and astringent to cool and calm',
-          'All six tastes equally in every meal'
-        ],
-        correct: 1,
-        explanation: 'Kapha heavy, slow, and cool qualities are balanced by pungent, bitter, and astringent tastes, which are light, stimulating, and drying.'
-      }
+      actionItem: 'At your next meal, identify which of the six tastes are present. Notice which might be missing. Does adding the missing taste increase satisfaction?'
     }
   },
   {
@@ -4536,18 +4096,7 @@ Dr. B.V. Raman, one of the 20th century great Jyotishis, wrote: "Astrology is a 
 
 For contemporary seekers, Jyotisha offers a framework for understanding personal patterns, timing, and the intricate relationship between individual and cosmos. It asks: How do celestial patterns reflect in your life? Can you work consciously with these rhythms rather than being unconsciously driven by them?`,
       keyTakeaway: 'Jyotisha combines sophisticated astronomy with practical astrology, revealing karmic patterns and cosmic rhythms to support conscious navigation of life.',
-      actionItem: 'Research your Vedic birth chart (available through many online calculators). Note your Moon sign and nakshatra. Read about their qualities and see if they resonate with your nature.',
-      quiz: {
-        question: 'What is the fundamental philosophical difference between Vedic astrology understanding of planetary influences and deterministic fate?',
-        options: [
-          'Vedic astrology claims planets control everything with no human agency',
-          'The chart shows karmic tendencies that can be worked with consciously, not fixed fate',
-          'Vedic astrology denies any planetary influence on human life',
-          'Only remedial measures can change outcomes, consciousness makes no difference'
-        ],
-        correct: 1,
-        explanation: 'Jyotisha views the birth chart as showing karmic patterns and tendencies, not fixed fate. Consciousness and free will can work with these patterns rather than being mechanically controlled by them.'
-      }
+      actionItem: 'Research your Vedic birth chart (available through many online calculators). Note your Moon sign and nakshatra. Read about their qualities and see if they resonate with your nature.'
     }
   }
 ];
@@ -4580,18 +4129,7 @@ His impact on Western spirituality was profound. He influenced Nikola Tesla, who
 
 Vivekananda also revitalized Hindu confidence during colonial rule, showing that Vedic philosophy could engage with Western thought as an equal. His message of strength, universality, and practical spirituality continues to inspire millions worldwide.`,
       keyTakeaway: 'Vivekananda made Vedic wisdom accessible to the modern world by emphasizing universal truth, practical application, and the scientific spirit of verification through direct experience.',
-      actionItem: 'Choose one of the four yogas that resonates with your temperament and commit to practicing it for the next week. Notice how it manifests divinity in your daily life.',
-      quiz: {
-        question: 'What was Vivekananda\'s revolutionary teaching about the relationship between different religions?',
-        options: [
-          'Hinduism is superior to all other religions',
-          'All religions are different paths to the same truth',
-          'Only Vedanta leads to ultimate realization',
-          'Religion should be abandoned for science'
-        ],
-        correct: 1,
-        explanation: 'Vivekananda taught that all religions are different paths to the same ultimate truth, promoting religious universalism and mutual respect rather than exclusivism.'
-      }
+      actionItem: 'Choose one of the four yogas that resonates with your temperament and commit to practicing it for the next week. Notice how it manifests divinity in your daily life.'
     }
   },
   {
@@ -4649,18 +4187,7 @@ His teaching aligns with the most radical non-dualism of Advaita Vedanta. There 
 
 Modern spiritual teachers including Nisargadatta Maharaj, Mooji, and Rupert Spira continue this lineage of direct self-inquiry. Scientific researchers study the phenomenology of self-awareness in light of his teachings. Ramana represents the timeless core of Vedic realization: know yourself as pure consciousness.`,
       keyTakeaway: 'Ramana Maharshi taught that the Self is not something to be attained but recognized. Through self-inquiry—asking "Who am I?"—false identifications dissolve and pure awareness shines forth.',
-      actionItem: 'Practice self-inquiry today: whenever a strong emotion or thought arises, pause and ask yourself "To whom is this occurring? Who is the I that experiences this?" Trace the I-thought to its source.',
-      quiz: {
-        question: 'What is the core practice of Ramana Maharshi\'s teaching?',
-        options: [
-          'Elaborate rituals and mantras',
-          'Studying ancient philosophical texts',
-          'Self-inquiry by asking "Who am I?"',
-          'Devotional worship of deities'
-        ],
-        correct: 2,
-        explanation: 'Ramana Maharshi taught self-inquiry (Atma-vichara) as the most direct path: tracing the I-thought to its source through the question "Who am I?" until only pure consciousness remains.'
-      }
+      actionItem: 'Practice self-inquiry today: whenever a strong emotion or thought arises, pause and ask yourself "To whom is this occurring? Who is the I that experiences this?" Trace the I-thought to its source.'
     }
   },
   {
@@ -4751,18 +4278,7 @@ Western seekers discovered Nisargadatta in the 1970s, drawn by the uncompromisin
 
 The core of his teaching remains startlingly simple: investigate the sense "I Am." Remain with it before any thought qualifies it. In that pure presence, the false dissolves and what remains is what you have always been—not a person who becomes enlightened, but the light of consciousness itself.`,
       keyTakeaway: 'Nisargadatta taught that you are not the person you imagine yourself to be but the impersonal awareness in which all experience appears. Dwell in the sense of "I Am" before any qualification and recognize your absolute nature.',
-      actionItem: 'Throughout today, return repeatedly to the bare sense of existence—I Am—before adding any thoughts about who or what you are. Notice the difference between pure being and the stories added to it.',
-      quiz: {
-        question: 'What did Nisargadatta Maharaj identify as the core practice for recognizing your true nature?',
-        options: [
-          'Performing elaborate rituals daily',
-          'Dwelling in the sense of "I Am" before any qualification',
-          'Reading ancient scriptures extensively',
-          'Achieving supernatural powers'
-        ],
-        correct: 1,
-        explanation: 'Nisargadatta taught dwelling in the bare sense of "I Am"—the feeling of existence before any thought qualifies it as this or that—as the direct way to recognize your absolute nature.'
-      }
+      actionItem: 'Throughout today, return repeatedly to the bare sense of existence—I Am—before adding any thoughts about who or what you are. Notice the difference between pure being and the stories added to it.'
     }
   },
   {
@@ -4826,18 +4342,7 @@ Perhaps the measure of authentic transmission is transformation. Does the teachi
 
 The modern Vedantic challenge is this: can ancient wisdom address contemporary issues—ecological crisis, technological disruption, existential meaninglessness—while maintaining its transformative power? The teachers we studied suggest yes, if we preserve the core while adapting the form, if we test through experience rather than accept through belief, and if we remember that the goal is not knowledge about the Self but direct recognition as the Self.`,
       keyTakeaway: 'Modern Vedanta in the West ranges from authentic transmission that transforms lives to diluted popularization. The measure of authenticity is whether teaching produces actual liberation, not merely new concepts or temporary experiences.',
-      actionItem: 'Evaluate your own relationship to Vedic wisdom: Are you collecting concepts or undergoing transformation? List three ways you will deepen authentic practice versus consuming more spiritual content.',
-      quiz: {
-        question: 'What is the primary challenge in transmitting Vedic wisdom to Western culture?',
-        options: [
-          'Westerners cannot understand Sanskrit words',
-          'Preserving transformative depth while adapting cultural form',
-          'Finding enough teachers to spread the message',
-          'Convincing people to abandon their religions'
-        ],
-        correct: 1,
-        explanation: 'The central challenge is maintaining the transformative power and philosophical depth of Vedic wisdom while adapting language and presentation to Western culture, avoiding both rigid orthodoxy and superficial dilution.'
-      }
+      actionItem: 'Evaluate your own relationship to Vedic wisdom: Are you collecting concepts or undergoing transformation? List three ways you will deepen authentic practice versus consuming more spiritual content.'
     }
   }
 ];
@@ -4948,18 +4453,7 @@ Integration is essential. Meditation is not escape from life but training for li
 
 The ultimate instruction, given by many traditions, is elegant in its simplicity: rest as awareness itself. Not awareness of something, but awareness aware of itself. This is not a technique to perform but recognition of what you already are.`,
       keyTakeaway: 'Meditation systematically trains attention to reveal the consciousness underlying all experience. Whether through breath awareness or mantra, consistent practice removes mental obscurations and allows recognition of your true nature.',
-      actionItem: 'Establish a meditation practice starting tomorrow: 20 minutes, same time and place each day. Use breath awareness or mentally repeat Om. When mind wanders, gently return without judgment. Continue for 7 days minimum.',
-      quiz: {
-        question: 'What is the primary purpose of returning attention to the breath when mind wanders during meditation?',
-        options: [
-          'To punish yourself for lack of concentration',
-          'To build the muscle of awareness through repeated gentle return',
-          'To stop all thinking permanently',
-          'To achieve supernatural powers'
-        ],
-        correct: 1,
-        explanation: 'The repeated gentle return of attention when mind wanders is the essence of meditation practice—it builds the capacity for awareness and gradually reveals the consciousness that witnesses thought.'
-      }
+      actionItem: 'Establish a meditation practice starting tomorrow: 20 minutes, same time and place each day. Use breath awareness or mentally repeat Om. When mind wanders, gently return without judgment. Continue for 7 days minimum.'
     }
   },
   {
@@ -5082,18 +4576,7 @@ The ultimate test of truth claims is not scriptural authority but direct verific
 
 As we face global challenges—ecological crisis, nuclear threat, technological disruption—the perennial wisdom shared across traditions offers guidance: all life is interconnected, love is the highest reality, and the transformation of consciousness is humanity\'s most urgent task.`,
       keyTakeaway: 'The perennial philosophy recognizes that diverse spiritual traditions point to the same ultimate truth using different languages and forms. Deep commitment to one path, while respecting all paths, allows both authentic realization and universal understanding.',
-      actionItem: 'Study one teaching from a tradition different from your primary practice—Christian mysticism, Sufism, Buddhism, Taoism, or indigenous wisdom. Find the parallel to a Vedic teaching you have learned and write about the convergence.',
-      quiz: {
-        question: 'What does the perennial philosophy teach about the relationship between different spiritual traditions?',
-        options: [
-          'Only one tradition contains the complete truth',
-          'All traditions are equally wrong and should be abandoned',
-          'Different traditions point to the same ultimate truth through different forms',
-          'Traditions should be mixed together for best results'
-        ],
-        correct: 2,
-        explanation: 'The perennial philosophy recognizes that diverse spiritual traditions, despite different languages and practices, point toward the same ultimate truth—as the Rig Veda states: "Truth is one; sages call it by many names."'
-      }
+      actionItem: 'Study one teaching from a tradition different from your primary practice—Christian mysticism, Sufism, Buddhism, Taoism, or indigenous wisdom. Find the parallel to a Vedic teaching you have learned and write about the convergence.'
     }
   },
   {
@@ -5181,18 +4664,7 @@ The final teaching is silence. Beyond all words, concepts, and practices, there 
 
 As the Isha Upanishad concludes: "That is full; this is full. From fullness, fullness emerges. Taking fullness from fullness, fullness alone remains." Om Shanti Shanti Shanti—peace, peace, peace.`,
       keyTakeaway: 'Sanatana Dharma is the eternal truth underlying all existence—not a religion but the nature of reality itself. Living it means aligning your unique expression with cosmic intelligence, integrating all dimensions of life in service of ultimate freedom.',
-      actionItem: 'Complete your Vedic wisdom journey by sitting in silent meditation for 30 minutes. Let go of all techniques, all seeking, all becoming. Simply rest as the awareness you have always been. This is Sanatana Dharma—the eternal truth realized now.',
-      quiz: {
-        question: 'What does Sanatana Dharma ultimately point to?',
-        options: [
-          'A set of Hindu religious beliefs',
-          'The eternal truth underlying all existence, beyond time and culture',
-          'Ancient Indian cultural practices',
-          'A spiritual organization or institution'
-        ],
-        correct: 1,
-        explanation: 'Sanatana Dharma means eternal truth or law—the timeless principles underlying reality itself, discovered not invented, transcending culture and religion while manifesting through infinite particular forms.'
-      }
+      actionItem: 'Complete your Vedic wisdom journey by sitting in silent meditation for 30 minutes. Let go of all techniques, all seeking, all becoming. Simply rest as the awareness you have always been. This is Sanatana Dharma—the eternal truth realized now.'
     }
   }
 ];

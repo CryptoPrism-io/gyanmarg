@@ -230,48 +230,6 @@ Mechanics Problem Solving provides essential insights for mastering physics & en
       actionItem: 'Practice applying mechanics problem solving concepts to real-world problems.',
     }
   },
-  {
-    id: 'phys-008',
-    title: 'Classical Mechanics Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master classical mechanics quiz through clear explanations and practical examples.',
-      mainContent: `# Classical Mechanics Quiz
-
-## Introduction
-
-This lesson explores classical mechanics quiz and its significance in physics & engineering.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Problem-solving strategies
-
-## Deep Dive
-
-Understanding classical mechanics quiz requires both theoretical knowledge and practical application.
-
-## Summary
-
-Classical Mechanics Quiz provides essential insights for mastering physics & engineering.`,
-      keyTakeaway: 'Understanding classical mechanics quiz is crucial for advancing in physics & engineering.',
-      quiz: {
-        question: 'What is the most important concept in classical mechanics quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing formulas',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
-    }
-  },
 ];
 
 export const physLessonsLevel2: PathwayLesson[] = [
@@ -497,48 +455,6 @@ Understanding thermodynamics exercise requires both theoretical knowledge and pr
 Thermodynamics Exercise provides essential insights for mastering physics & engineering.`,
       keyTakeaway: 'Understanding thermodynamics exercise is crucial for advancing in physics & engineering.',
       actionItem: 'Practice applying thermodynamics exercise concepts to real-world problems.',
-    }
-  },
-  {
-    id: 'phys-016',
-    title: 'Thermodynamics Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master thermodynamics quiz through clear explanations and practical examples.',
-      mainContent: `# Thermodynamics Quiz
-
-## Introduction
-
-This lesson explores thermodynamics quiz and its significance in physics & engineering.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Problem-solving strategies
-
-## Deep Dive
-
-Understanding thermodynamics quiz requires both theoretical knowledge and practical application.
-
-## Summary
-
-Thermodynamics Quiz provides essential insights for mastering physics & engineering.`,
-      keyTakeaway: 'Understanding thermodynamics quiz is crucial for advancing in physics & engineering.',
-      quiz: {
-        question: 'What is the most important concept in thermodynamics quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing formulas',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
     }
   },
 ];
@@ -768,48 +684,6 @@ Wave Mechanics Exercise provides essential insights for mastering physics & engi
       actionItem: 'Practice applying wave mechanics exercise concepts to real-world problems.',
     }
   },
-  {
-    id: 'phys-024',
-    title: 'Waves Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master waves quiz through clear explanations and practical examples.',
-      mainContent: `# Waves Quiz
-
-## Introduction
-
-This lesson explores waves quiz and its significance in physics & engineering.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Problem-solving strategies
-
-## Deep Dive
-
-Understanding waves quiz requires both theoretical knowledge and practical application.
-
-## Summary
-
-Waves Quiz provides essential insights for mastering physics & engineering.`,
-      keyTakeaway: 'Understanding waves quiz is crucial for advancing in physics & engineering.',
-      quiz: {
-        question: 'What is the most important concept in waves quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing formulas',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
-    }
-  },
 ];
 
 export const physLessonsLevel4: PathwayLesson[] = [
@@ -1035,48 +909,6 @@ Understanding electromagnetism exercise requires both theoretical knowledge and 
 Electromagnetism Exercise provides essential insights for mastering physics & engineering.`,
       keyTakeaway: 'Understanding electromagnetism exercise is crucial for advancing in physics & engineering.',
       actionItem: 'Practice applying electromagnetism exercise concepts to real-world problems.',
-    }
-  },
-  {
-    id: 'phys-032',
-    title: 'Electromagnetism Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master electromagnetism quiz through clear explanations and practical examples.',
-      mainContent: `# Electromagnetism Quiz
-
-## Introduction
-
-This lesson explores electromagnetism quiz and its significance in physics & engineering.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Problem-solving strategies
-
-## Deep Dive
-
-Understanding electromagnetism quiz requires both theoretical knowledge and practical application.
-
-## Summary
-
-Electromagnetism Quiz provides essential insights for mastering physics & engineering.`,
-      keyTakeaway: 'Understanding electromagnetism quiz is crucial for advancing in physics & engineering.',
-      quiz: {
-        question: 'What is the most important concept in electromagnetism quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing formulas',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
     }
   },
 ];
@@ -1306,48 +1138,6 @@ Modern Physics Exercise provides essential insights for mastering physics & engi
       actionItem: 'Practice applying modern physics exercise concepts to real-world problems.',
     }
   },
-  {
-    id: 'phys-040',
-    title: 'Modern Physics Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master modern physics quiz through clear explanations and practical examples.',
-      mainContent: `# Modern Physics Quiz
-
-## Introduction
-
-This lesson explores modern physics quiz and its significance in physics & engineering.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Problem-solving strategies
-
-## Deep Dive
-
-Understanding modern physics quiz requires both theoretical knowledge and practical application.
-
-## Summary
-
-Modern Physics Quiz provides essential insights for mastering physics & engineering.`,
-      keyTakeaway: 'Understanding modern physics quiz is crucial for advancing in physics & engineering.',
-      quiz: {
-        question: 'What is the most important concept in modern physics quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing formulas',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
-    }
-  },
 ];
 
 export const physLessonsLevel6: PathwayLesson[] = [
@@ -1573,48 +1363,6 @@ Understanding engineering design exercise requires both theoretical knowledge an
 Engineering Design Exercise provides essential insights for mastering physics & engineering.`,
       keyTakeaway: 'Understanding engineering design exercise is crucial for advancing in physics & engineering.',
       actionItem: 'Practice applying engineering design exercise concepts to real-world problems.',
-    }
-  },
-  {
-    id: 'phys-048',
-    title: 'Engineering Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master engineering quiz through clear explanations and practical examples.',
-      mainContent: `# Engineering Quiz
-
-## Introduction
-
-This lesson explores engineering quiz and its significance in physics & engineering.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Problem-solving strategies
-
-## Deep Dive
-
-Understanding engineering quiz requires both theoretical knowledge and practical application.
-
-## Summary
-
-Engineering Quiz provides essential insights for mastering physics & engineering.`,
-      keyTakeaway: 'Understanding engineering quiz is crucial for advancing in physics & engineering.',
-      quiz: {
-        question: 'What is the most important concept in engineering quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing formulas',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
     }
   },
 ];
@@ -1844,48 +1592,6 @@ Engineering Application Exercise provides essential insights for mastering physi
       actionItem: 'Practice applying engineering application exercise concepts to real-world problems.',
     }
   },
-  {
-    id: 'phys-056',
-    title: 'Applied Engineering Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Master applied engineering quiz through clear explanations and practical examples.',
-      mainContent: `# Applied Engineering Quiz
-
-## Introduction
-
-This lesson explores applied engineering quiz and its significance in physics & engineering.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Problem-solving strategies
-
-## Deep Dive
-
-Understanding applied engineering quiz requires both theoretical knowledge and practical application.
-
-## Summary
-
-Applied Engineering Quiz provides essential insights for mastering physics & engineering.`,
-      keyTakeaway: 'Understanding applied engineering quiz is crucial for advancing in physics & engineering.',
-      quiz: {
-        question: 'What is the most important concept in applied engineering quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing formulas',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
-    }
-  },
 ];
 
 export const physLessonsLevel8: PathwayLesson[] = [
@@ -2079,48 +1785,6 @@ Understanding future of physics requires both theoretical knowledge and practica
 Future of Physics provides essential insights for mastering physics & engineering.`,
       keyTakeaway: 'Understanding future of physics is crucial for advancing in physics & engineering.',
       actionItem: 'Practice applying future of physics concepts to real-world problems.',
-    }
-  },
-  {
-    id: 'phys-063',
-    title: 'Physics Mastery Quiz',
-    type: 'quiz',
-    duration: 15,
-    xpReward: 120,
-    content: {
-      overview: 'Master physics mastery quiz through clear explanations and practical examples.',
-      mainContent: `# Physics Mastery Quiz
-
-## Introduction
-
-This lesson explores physics mastery quiz and its significance in physics & engineering.
-
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Problem-solving strategies
-
-## Deep Dive
-
-Understanding physics mastery quiz requires both theoretical knowledge and practical application.
-
-## Summary
-
-Physics Mastery Quiz provides essential insights for mastering physics & engineering.`,
-      keyTakeaway: 'Understanding physics mastery quiz is crucial for advancing in physics & engineering.',
-      quiz: {
-        question: 'What is the most important concept in physics mastery quiz?',
-        options: [
-          'Understanding the fundamentals',
-          'Memorizing formulas',
-          'Skipping the basics',
-          'Avoiding practice'
-        ],
-        correct: 0,
-        explanation: 'Understanding fundamentals provides the foundation for all advanced topics.'
-      }
     }
   },
   {

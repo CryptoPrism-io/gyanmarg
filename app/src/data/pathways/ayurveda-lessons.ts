@@ -63,13 +63,7 @@ Ayurveda rests on three foundational pillars of health:
 
 By the end of this module, you will have a personalized wellness protocol built on 5,000 years of pattern recognition -- enhanced by modern research. You will understand your unique body type, know which foods fuel you versus drain you, and have daily routines calibrated to your biology.`,
       keyTakeaway: 'Ayurveda is the original personalized medicine system -- it starts by asking "what type of person are you?" rather than applying generic health advice to everyone.',
-      actionItem: 'Write down three health or wellness practices you currently follow. Next to each, note whether it was recommended to you personally or whether you adopted it from generic advice (a podcast, article, or trend). This self-audit reveals how personalized your current approach actually is.',
-      quiz: {
-        question: 'What does "Ayurveda" literally translate to?',
-        options: ['The science of herbs', 'The science of life', 'The art of healing', 'The path of wellness'],
-        correct: 1,
-        explanation: 'Ayurveda comes from two Sanskrit words: "ayus" meaning life and "veda" meaning knowledge or science, making it literally "the science of life."'
-      }
+      actionItem: 'Write down three health or wellness practices you currently follow. Next to each, note whether it was recommended to you personally or whether you adopted it from generic advice (a podcast, article, or trend). This self-audit reveals how personalized your current approach actually is.'
     }
   },
   {
@@ -137,13 +131,7 @@ Understanding the elements helps you decode why certain environments, foods, or 
 
 This is the principle of **"like increases like, opposites balance."** It is the single most useful rule in Ayurveda.`,
       keyTakeaway: 'The five elements (ether, air, fire, water, earth) are a classification framework that helps you understand why certain foods, activities, and environments affect you the way they do -- like increases like, opposites balance.',
-      actionItem: 'Look at the weather today and notice how it affects your mood and energy. If it is cold and windy (air + ether dominant), do you feel more restless? If it is hot (fire dominant), are you more irritable? Start building awareness of how external elements influence your internal state.',
-      quiz: {
-        question: 'Which two elements combine to form the Pitta dosha?',
-        options: ['Ether and Air', 'Fire and Water', 'Water and Earth', 'Air and Fire'],
-        correct: 1,
-        explanation: 'Pitta is formed by the combination of Fire (Tejas) and Water (Jala) elements. Fire provides the transformative quality while Water provides the liquid medium, which is why Pitta governs digestion and metabolism.'
-      }
+      actionItem: 'Look at the weather today and notice how it affects your mood and energy. If it is cold and windy (air + ether dominant), do you feel more restless? If it is hot (fire dominant), are you more irritable? Start building awareness of how external elements influence your internal state.'
     }
   },
   {
@@ -207,13 +195,7 @@ This framework works for everything:
 
 The gunas turn you from a passive consumer of health advice into an **active problem-solver** who can self-correct in real time.`,
       keyTakeaway: 'The 20 gunas give you a quality-based decision framework: identify what you are experiencing, name its qualities, then apply the opposite qualities to restore balance.',
-      actionItem: 'Right now, describe how you feel using three quality words from the guna pairs (e.g., heavy, dull, cold OR light, sharp, hot). Then identify one action that applies the opposite quality. Do that action today.',
-      quiz: {
-        question: 'According to Ayurveda\'s master rule, how do you restore balance?',
-        options: ['By increasing the dominant quality', 'By applying opposite qualities', 'By fasting for 24 hours', 'By taking herbal supplements'],
-        correct: 1,
-        explanation: 'The foundational principle of Ayurveda is "like increases like, opposites create balance." If you are experiencing excess of one quality (e.g., dryness), you apply its opposite (oiliness) to restore equilibrium.'
-      }
+      actionItem: 'Right now, describe how you feel using three quality words from the guna pairs (e.g., heavy, dull, cold OR light, sharp, hot). Then identify one action that applies the opposite quality. Do that action today.'
     }
   },
   {
@@ -286,13 +268,7 @@ Simple daily practices to strengthen digestive fire:
 4. **Avoid ice-cold drinks** with meals -- they dampen digestive fire
 5. **Leave 4-5 hours between meals** to let Agni complete its work`,
       keyTakeaway: 'Agni (digestive fire) is the foundation of all health in Ayurveda -- and modern gut science confirms that digestion drives immunity, mental clarity, and metabolic health. Identify your Agni type to choose the right dietary strategy.',
-      actionItem: 'Tomorrow morning, check your tongue in the mirror before brushing. A thick white coating indicates Ama (toxin accumulation) from weak Agni. Start drinking a glass of warm water with a squeeze of lemon each morning for one week and observe changes.',
-      quiz: {
-        question: 'Which type of Agni is associated with irregular appetite, gas, and bloating?',
-        options: ['Sama Agni', 'Tikshna Agni', 'Vishama Agni', 'Manda Agni'],
-        correct: 2,
-        explanation: 'Vishama Agni (irregular fire) is caused by Vata imbalance and manifests as unpredictable appetite, gas, bloating, and constipation. The fix involves regular meal timing and warm cooked foods.'
-      }
+      actionItem: 'Tomorrow morning, check your tongue in the mirror before brushing. A thick white coating indicates Ama (toxin accumulation) from weak Agni. Start drinking a glass of warm water with a squeeze of lemon each morning for one week and observe changes.'
     }
   },
   {
@@ -380,13 +356,7 @@ Beyond the doshas, Ayurveda describes three subtle essences that represent the *
 
 When all three are strong, you experience what Ayurveda calls **svastha** -- a state of being "established in the self" -- which we might simply call thriving.`,
       keyTakeaway: 'Ojas (immunity), Tejas (metabolic intelligence), and Prana (life force) are the three refined products of healthy living. Building them through diet, sleep, breathwork, and stress management creates deep, lasting vitality.',
-      actionItem: 'Rate your current Ojas, Tejas, and Prana on a scale of 1-10 based on the signs listed. Identify which is weakest and choose one practice to strengthen it this week (e.g., if Prana is low, commit to 5 minutes of conscious breathing daily).',
-      quiz: {
-        question: 'Which vital essence is most closely associated with immune resilience and emotional stability?',
-        options: ['Prana', 'Tejas', 'Ojas', 'Agni'],
-        correct: 2,
-        explanation: 'Ojas is the vital essence that governs immunity, vitality, and emotional stability. It is the refined product of Water and Earth elements and represents your deep biological resilience reserve.'
-      }
+      actionItem: 'Rate your current Ojas, Tejas, and Prana on a scale of 1-10 based on the signs listed. Identify which is weakest and choose one practice to strengthen it this week (e.g., if Prana is low, commit to 5 minutes of conscious breathing daily).'
     }
   },
   {
@@ -463,13 +433,7 @@ This framework explains several modern health puzzles:
 2. **Why chronic stress kills libido**: Stress depletes Ojas and burns through the dhatu cascade, with reproductive tissue (the last in line) suffering first
 3. **Why athletes need more recovery**: Heavy exercise demands rapid tissue rebuilding across multiple dhatus`,
       keyTakeaway: 'The seven dhatus form a nutritional cascade where each tissue layer feeds the next. Problems at early levels (poor hydration, bad nutrition) create downstream effects across the entire body -- explaining why basic health foundations matter more than supplements or quick fixes.',
-      actionItem: 'Assess your first dhatu: Are you drinking enough water? Track your water intake today and aim for 8 glasses of room-temperature or warm water. Notice how hydration affects your skin, energy, and mood over the next three days.',
-      quiz: {
-        question: 'In the seven dhatu cascade, which tissue layer is nourished LAST?',
-        options: ['Asthi (Bone)', 'Majja (Nerve/Marrow)', 'Shukra/Artava (Reproductive)', 'Meda (Fat)'],
-        correct: 2,
-        explanation: 'Shukra/Artava (reproductive tissue) is the seventh and final dhatu in the cascade. This is why reproductive health issues often signal deeper nutritional or metabolic problems -- the reproductive tissue is the last to receive nourishment.'
-      }
+      actionItem: 'Assess your first dhatu: Are you drinking enough water? Track your water intake today and aim for 8 glasses of room-temperature or warm water. Notice how hydration affects your skin, energy, and mood over the next three days.'
     }
   },
   {
@@ -546,13 +510,7 @@ Poor diet/lifestyle -> Weak Agni -> Ama (toxins) -> Ama clogs Srotas -> Symptoms
 
 This means that maintaining channel health through proper digestion and elimination is the most powerful preventive strategy available.`,
       keyTakeaway: 'The 16 srotas are your body\'s transportation channels for nutrients, waste, and information. Most chronic disease begins when these channels become blocked by poor digestion and accumulated toxins -- making channel health the foundation of disease prevention.',
-      actionItem: 'Do a "channel check" tonight: Are your elimination channels working well? Note your bowel regularity, urination frequency, and whether you sweat during exercise. If any elimination channel seems sluggish, increase warm water intake and add a 15-minute walk after dinner.',
-      quiz: {
-        question: 'According to Ayurveda, what is the typical sequence that leads to disease?',
-        options: ['Genetic predisposition leads to symptoms', 'Weak Agni creates Ama which blocks Srotas leading to disease', 'Emotional stress directly causes organ failure', 'Aging naturally degrades all body systems'],
-        correct: 1,
-        explanation: 'Ayurveda teaches that disease follows a predictable sequence: poor diet/lifestyle weakens Agni (digestive fire), which creates Ama (toxins), which then blocks the Srotas (channels), leading to symptoms and eventually disease.'
-      }
+      actionItem: 'Do a "channel check" tonight: Are your elimination channels working well? Note your bowel regularity, urination frequency, and whether you sweat during exercise. If any elimination channel seems sluggish, increase warm water intake and add a 15-minute walk after dinner.'
     }
   },
   {
@@ -644,13 +602,7 @@ Based on your scores, focus in this order:
 
 Keep these scores. We will revisit them at the end of this module to measure your progress.`,
       keyTakeaway: 'Establishing your baseline across Agni, Ama, vital essences, and channel health gives you clear priorities for your personalized Ayurvedic wellness journey -- always start with reducing Ama and strengthening Agni.',
-      actionItem: 'Complete all four assessments honestly and write down your scores. Identify your single highest-priority area (highest Ama, lowest Agni, weakest essence, or most sluggish channel) and commit to addressing it first as we move through this module.',
-      quiz: {
-        question: 'According to the priority sequence, what should you address FIRST if your Ama score is high?',
-        options: ['Build Ojas through rich foods', 'Focus on Ama reduction through warm water, lighter diet, and movement', 'Start an intense exercise program', 'Take herbal supplements for immunity'],
-        correct: 1,
-        explanation: 'When Ama (toxins) is high, the first priority is always Ama reduction -- warm water, lighter diet, and movement. Trying to build strength or take supplements when channels are clogged with Ama is counterproductive.'
-      }
+      actionItem: 'Complete all four assessments honestly and write down your scores. Identify your single highest-priority area (highest Ama, lowest Agni, weakest essence, or most sluggish channel) and commit to addressing it first as we move through this module.'
     }
   },
 ];
@@ -726,13 +678,7 @@ Everyone has all three doshas, but in unique proportions. Your profile is typica
 
 Over the next seven lessons, you will learn each dosha in detail and begin identifying your own unique constitution.`,
       keyTakeaway: 'The three doshas (Vata, Pitta, Kapha) are functional principles -- movement, transformation, and stability -- that create your unique biological blueprint. Understanding your dominant dosha(s) explains why generic health advice fails and personalized protocols succeed.',
-      actionItem: 'Look at the Dosha Clock and compare it to your current daily schedule. Are you eating your biggest meal during Pitta time (10AM-2PM)? Are you sleeping by 10PM (before the Pitta night cycle)? Note one alignment and one misalignment.',
-      quiz: {
-        question: 'During which time period is Pitta dosha dominant, making it the ideal time for your largest meal?',
-        options: ['6-10 AM', '10 AM - 2 PM', '2-6 PM', '6-10 PM'],
-        correct: 1,
-        explanation: 'Pitta dosha is dominant from 10 AM to 2 PM, when your digestive fire is strongest. This aligns with circadian biology research showing peak metabolic activity around midday, making lunch the ideal time for your largest meal.'
-      }
+      actionItem: 'Look at the Dosha Clock and compare it to your current daily schedule. Are you eating your biggest meal during Pitta time (10AM-2PM)? Are you sleeping by 10PM (before the Pitta night cycle)? Note one alignment and one misalignment.'
     }
   },
   {
@@ -818,13 +764,7 @@ Since Vata\'s qualities are cold, dry, light, mobile, and rough, balance comes f
 5. **Grounding practices**: Walking barefoot, weight training, slow yoga
 6. **Warm beverages**: Ginger tea, warm spiced milk, avoid iced drinks`,
       keyTakeaway: 'Vata dosha governs movement and creativity but is the most easily disrupted dosha in modern life. The antidote is warmth, routine, grounding foods, and reduced stimulation -- stability is medicine for Vata.',
-      actionItem: 'If you recognize Vata traits in yourself, try this tonight: give yourself a warm sesame oil foot massage before bed. Rub warm oil into the soles of your feet, put on old socks, and notice how deeply you sleep. This single Vata-calming practice has been used for thousands of years.',
-      quiz: {
-        question: 'What is the most important lifestyle factor for balancing Vata dosha?',
-        options: ['Intense exercise', 'Consistent daily routine', 'Raw food diet', 'Cold water therapy'],
-        correct: 1,
-        explanation: 'Routine is the single most important Vata-balancing factor. Since Vata\'s nature is mobile and irregular, fixed schedules for eating, sleeping, and activities provide the stability and groundedness that Vata needs.'
-      }
+      actionItem: 'If you recognize Vata traits in yourself, try this tonight: give yourself a warm sesame oil foot massage before bed. Rub warm oil into the soles of your feet, put on old socks, and notice how deeply you sleep. This single Vata-calming practice has been used for thousands of years.'
     }
   },
   {
@@ -915,13 +855,7 @@ Since Pitta\'s qualities are hot, sharp, light, oily, and spreading, balance com
 6. **Coconut oil massage**: Cooling alternative to sesame oil
 7. **Avoid excess spice, alcohol, and caffeine**: These are fire on fire`,
       keyTakeaway: 'Pitta dosha governs transformation, intellect, and metabolism. Its greatest gift is sharp focus and leadership, but when fire burns too hot it manifests as anger, inflammation, and burnout. The antidote is cooling, moderation, and learning that not everything is a competition.',
-      actionItem: 'If you recognize Pitta traits in yourself, try this today: eat a cooling snack mid-afternoon (cucumber slices, watermelon, or coconut water) and take a 10-minute walk outside without your phone. Notice how the combination of cooling food and nature calms your inner fire.',
-      quiz: {
-        question: 'What is a key physical sign of Pitta imbalance?',
-        options: ['Constipation and dry skin', 'Acid reflux and skin rashes', 'Weight gain and congestion', 'Joint cracking and insomnia'],
-        correct: 1,
-        explanation: 'Pitta imbalance manifests as excess heat and acidity -- acid reflux, heartburn, skin rashes, inflammation, and excessive sweating are classic signs of Pitta burning too hot.'
-      }
+      actionItem: 'If you recognize Pitta traits in yourself, try this today: eat a cooling snack mid-afternoon (cucumber slices, watermelon, or coconut water) and take a 10-minute walk outside without your phone. Notice how the combination of cooling food and nature calms your inner fire.'
     }
   },
   {
@@ -1013,13 +947,7 @@ Since Kapha\'s qualities are heavy, cold, wet, stable, and dull, balance comes f
 6. **Dry brushing before shower**: Stimulates lymphatic system and breaks stagnation
 7. **Reduce sugar and dairy**: These increase Kapha\'s heavy, sticky quality`,
       keyTakeaway: 'Kapha dosha provides structure, stability, and endurance -- the essential foundation of lasting health. But when Kapha accumulates, stability becomes stagnation. The antidote is warmth, movement, stimulation, and embracing change.',
-      actionItem: 'If you recognize Kapha traits in yourself, set your alarm 30 minutes earlier tomorrow and do 10 minutes of vigorous activity immediately upon waking (jumping jacks, brisk walk, or dancing). Notice how starting the day with movement transforms your entire energy level.',
-      quiz: {
-        question: 'Which lifestyle practice is MOST beneficial for balancing Kapha dosha?',
-        options: ['Long naps in the afternoon', 'Vigorous exercise with sweating', 'Cold, raw food diet', 'Sleeping past 8 AM on weekends'],
-        correct: 1,
-        explanation: 'Vigorous exercise that produces sweating is the most powerful Kapha-balancing practice. It counteracts Kapha\'s heavy, cold, stable qualities with lightness, heat, and movement. Kapha types thrive on physical challenge.'
-      }
+      actionItem: 'If you recognize Kapha traits in yourself, set your alarm 30 minutes earlier tomorrow and do 10 minutes of vigorous activity immediately upon waking (jumping jacks, brisk walk, or dancing). Notice how starting the day with movement transforms your entire energy level.'
     }
   },
   {
@@ -1115,13 +1043,7 @@ Dual types need to adjust seasonally:
 - **Autumn/Winter**: Focus on balancing whichever dosha includes Vata (warming, grounding)
 - **Spring**: Focus on balancing whichever dosha includes Kapha (lightening, drying)`,
       keyTakeaway: 'Most people are dual-dosha types, and each combination has unique strengths and challenges. The key is understanding which dosha needs attention in which season, and creating protocols that address both dominant forces without aggravating either.',
-      actionItem: 'Based on what you have learned about all three doshas, write down which two feel most like you. Note three physical traits and three mental traits that match. This preliminary self-typing will be refined in Level 3 with a formal assessment.',
-      quiz: {
-        question: 'Which dual-dosha combination is most prone to burnout from pushing too hard without adequate self-care?',
-        options: ['Pitta-Kapha', 'Vata-Kapha', 'Vata-Pitta', 'Tridoshic'],
-        correct: 2,
-        explanation: 'Vata-Pitta types combine Pitta\'s intense drive with Vata\'s irregularity and tendency to skip self-care. This creates people who push hard (Pitta) but inconsistently nourish themselves (Vata), making burnout a signature risk.'
-      }
+      actionItem: 'Based on what you have learned about all three doshas, write down which two feel most like you. Note three physical traits and three mental traits that match. This preliminary self-typing will be refined in Level 3 with a formal assessment.'
     }
   },
   {
@@ -1193,13 +1115,7 @@ To identify your Vikruti, ask: "What has changed recently?"
 - Skin changes? (Dry = Vata, Inflamed = Pitta, Oily/congested = Kapha)
 - Sleep changes? (Light/interrupted = Vata, Hot/waking at 2AM = Pitta, Excessive = Kapha)`,
       keyTakeaway: 'Prakriti is your permanent constitution (the climate); Vikruti is your current state of balance or imbalance (today\'s weather). Always treat Vikruti first -- what your body needs now -- then maintain balance relative to your Prakriti.',
-      actionItem: 'Make two columns on a piece of paper: "Always Been This Way" (Prakriti clues) and "Changed Recently" (Vikruti clues). List physical, digestive, emotional, and sleep characteristics in each column. This helps you distinguish your constitutional baseline from current imbalances.',
-      quiz: {
-        question: 'A Kapha-constitution person is currently experiencing anxiety, dry skin, and insomnia. What should be treated first?',
-        options: ['Kapha, because that is their Prakriti', 'Vata, because those are Vata imbalance symptoms (Vikruti)', 'Pitta, because anxiety involves fire', 'All three doshas equally'],
-        correct: 1,
-        explanation: 'Always treat the current imbalance (Vikruti) first. Anxiety, dry skin, and insomnia are classic Vata excess symptoms, regardless of the person\'s Prakriti. Once Vata is balanced, then maintain overall health according to their Kapha constitution.'
-      }
+      actionItem: 'Make two columns on a piece of paper: "Always Been This Way" (Prakriti clues) and "Changed Recently" (Vikruti clues). List physical, digestive, emotional, and sleep characteristics in each column. This helps you distinguish your constitutional baseline from current imbalances.'
     }
   },
   {
@@ -1277,13 +1193,7 @@ Modern seasonal eating trends echo Ayurvedic Ritucharya. Nature provides what yo
 
 When you eat seasonally, you are automatically applying dosha-balancing principles. Farmers\' markets are Ayurvedic pharmacies in disguise.`,
       keyTakeaway: 'Each season accumulates and then aggravates a specific dosha. By adjusting your diet and lifestyle BEFORE the aggravation phase, you can prevent seasonal imbalances -- this is proactive health management, not reactive symptom treatment.',
-      actionItem: 'Identify what season it is right now and which dosha is dominant. Then make one dietary adjustment aligned with the seasonal protocol: add warming foods in winter, lighter foods in spring, or cooling foods in summer. Just one change, starting today.',
-      quiz: {
-        question: 'Why are spring allergies and congestion so common, according to Ayurveda?',
-        options: ['Pollen counts increase in spring', 'Kapha accumulated during winter melts and releases as the weather warms', 'Pitta aggravation from increasing heat', 'Vata imbalance from changing weather patterns'],
-        correct: 1,
-        explanation: 'Kapha accumulates during the cold, heavy winter months (through comfort food, less activity, and cold weather). When spring warmth arrives, this accumulated Kapha liquefies and releases, manifesting as congestion, allergies, and spring colds.'
-      }
+      actionItem: 'Identify what season it is right now and which dosha is dominant. Then make one dietary adjustment aligned with the seasonal protocol: add warming foods in winter, lighter foods in spring, or cooling foods in summer. Just one change, starting today.'
     }
   },
   {
@@ -1375,13 +1285,7 @@ The goal is to make this body-reading automatic. Within a few weeks of morning d
 
 This is **self-sovereignty over your health** -- the ability to self-correct before small imbalances become big problems.`,
       keyTakeaway: 'Reading your body\'s daily signals -- tongue, bowels, energy, skin, mood -- tells you which dosha needs attention right now. This daily diagnostic habit turns you from a passive patient into an active health manager who catches imbalances early.',
-      actionItem: 'Tomorrow morning, before brushing your teeth, do the full morning diagnostic: check your tongue, assess your bowel movement, and rate your energy pattern. Write down which dosha seems most elevated. Do this for seven consecutive days to see your patterns.',
-      quiz: {
-        question: 'You wake up with a thick white coating on your tongue, feel heavy and sluggish, and have no appetite for breakfast. Which dosha is most likely elevated?',
-        options: ['Vata', 'Pitta', 'Kapha', 'All three equally'],
-        correct: 2,
-        explanation: 'Thick white tongue coating, heaviness, sluggishness, and low appetite are classic signs of Kapha excess. The treatment involves lighter foods, warm spices, movement, and possibly skipping breakfast in favor of warm ginger tea.'
-      }
+      actionItem: 'Tomorrow morning, before brushing your teeth, do the full morning diagnostic: check your tongue, assess your bowel movement, and rate your energy pattern. Write down which dosha seems most elevated. Do this for seven consecutive days to see your patterns.'
     }
   },
 ];
@@ -1477,13 +1381,7 @@ This is the most stable indicator of Prakriti because your skeletal structure ra
 **Pitta**: Hates heat, loves cool. Runs warm. Sleeps with minimal covers.
 **Kapha**: Tolerates cold better than others but dislikes damp cold. Moderate temperature sensitivity.`,
       keyTakeaway: 'Your Prakriti is determined by lifetime patterns in body frame, skin, hair, digestion, sleep, and temperature preference -- not by how you feel today. Honest self-assessment across these categories reveals your constitutional blueprint.',
-      actionItem: 'Go through each assessment category (frame, skin, hair, digestion, sleep, temperature) and mark which dosha dominates in each. Tally your results. Your top two scores indicate your likely Prakriti dual-dosha type.',
-      quiz: {
-        question: 'When determining your Prakriti (birth constitution), which approach is correct?',
-        options: ['Base it on how you feel right now', 'Consider lifetime patterns and traits that have always been true', 'Choose the dosha you most admire', 'Focus only on your current diet and lifestyle'],
-        correct: 1,
-        explanation: 'Prakriti is your birth constitution -- it reflects patterns that have been consistent throughout your life. Current symptoms reflect Vikruti (current imbalance), not Prakriti. Always look at lifetime patterns for constitutional assessment.'
-      }
+      actionItem: 'Go through each assessment category (frame, skin, hair, digestion, sleep, temperature) and mark which dosha dominates in each. Tally your results. Your top two scores indicate your likely Prakriti dual-dosha type.'
     }
   },
   {
@@ -1566,13 +1464,7 @@ Your physical and mental dosha profiles may differ. Someone might have:
 
 This creates a Kapha-Pitta body with a Pitta-Kapha mind -- a useful distinction for creating truly personalized protocols.`,
       keyTakeaway: 'Your psychological Prakriti -- learning style, stress response, decision-making, social patterns, and emotional baseline -- is just as important as your physical type. The combination of physical and mental dosha profiles creates a nuanced, truly personalized health blueprint.',
-      actionItem: 'Identify your stress response pattern -- do you get anxious (Vata), angry (Pitta), or withdrawn (Kapha) under pressure? Knowing this gives you a personalized stress management protocol: grounding for Vata, cooling for Pitta, activation for Kapha.',
-      quiz: {
-        question: 'A person who learns slowly but remembers information permanently, and processes emotions deeply over long periods, most likely has which mental dosha dominance?',
-        options: ['Vata', 'Pitta', 'Kapha', 'Tridoshic'],
-        correct: 2,
-        explanation: 'Kapha mental constitution is characterized by slow but permanent learning, deep and long-lasting emotional processing, patience, and loyalty. While Kapha learners take longer to absorb new information, they retain it indefinitely.'
-      }
+      actionItem: 'Identify your stress response pattern -- do you get anxious (Vata), angry (Pitta), or withdrawn (Kapha) under pressure? Knowing this gives you a personalized stress management protocol: grounding for Vata, cooling for Pitta, activation for Kapha.'
     }
   },
   {
@@ -1666,13 +1558,7 @@ Count your V, P, and K answers:
 If one score is dominant (15+ with others below 10), you may be a single-dosha type.
 If all three are within 3 points of each other, you may be tridoshic.`,
       keyTakeaway: 'A comprehensive Prakriti questionnaire covering body, digestion, and mind gives you a reliable dual-dosha profile. The key is answering based on lifetime patterns, not current states, and having someone who knows you well verify your answers.',
-      actionItem: 'Complete the full 30-question assessment and calculate your scores. Then ask a close friend or family member to answer the same questions about you. Compare results -- discrepancies often reveal blind spots in self-perception.',
-      quiz: {
-        question: 'If your Prakriti scores are V=12, P=11, K=7, what is your likely constitutional type?',
-        options: ['Vata', 'Vata-Pitta', 'Pitta-Kapha', 'Tridoshic'],
-        correct: 1,
-        explanation: 'With Vata (12) and Pitta (11) as your two highest scores and Kapha (7) significantly lower, you are a Vata-Pitta type. The higher score (Vata) is listed first, indicating it is slightly more dominant in your constitution.'
-      }
+      actionItem: 'Complete the full 30-question assessment and calculate your scores. Then ask a close friend or family member to answer the same questions about you. Compare results -- discrepancies often reveal blind spots in self-perception.'
     }
   },
   {
@@ -1759,13 +1645,7 @@ Your physical traits might not all point to the same dosha -- that is normal and
 - **Vata face + Pitta eyes + Kapha body**: Predominantly Kapha with Vata-Pitta influences in the head region
 - **Pitta skin + Kapha frame + Vata nails**: Complex constitution that might need different strategies for different body areas`,
       keyTakeaway: 'Body reading through tongue, nails, face, and skin assessment provides objective data about your constitution that complements questionnaire-based assessment. The tongue is especially useful as a daily diagnostic tool showing both Prakriti and current Vikruti.',
-      actionItem: 'Stand in front of a mirror right now and do the quick five-point assessment: face shape, eye quality, lip type, skin quality, and tongue examination. Note which dosha dominates each feature. Does this confirm or challenge your questionnaire results?',
-      quiz: {
-        question: 'What does a thick white coating on the tongue indicate in Ayurvedic tongue diagnosis?',
-        options: ['Healthy digestion', 'Pitta excess and inflammation', 'Ama accumulation and Kapha excess', 'Vata depletion'],
-        correct: 2,
-        explanation: 'A thick white coating on the tongue indicates Ama (toxic residue) accumulation, typically associated with Kapha excess and sluggish digestion. It signals that the digestive fire (Agni) is not strong enough to fully process food.'
-      }
+      actionItem: 'Stand in front of a mirror right now and do the quick five-point assessment: face shape, eye quality, lip type, skin quality, and tongue examination. Note which dosha dominates each feature. Does this confirm or challenge your questionnaire results?'
     }
   },
   {
@@ -1855,13 +1735,7 @@ Now that you know your Prakriti, let us translate it into the most practical app
 
 Follow your Prakriti diet 80% of the time. The remaining 20% gives you flexibility for social meals, seasonal treats, and occasional cravings. Rigid perfection creates more stress (which is worse for you than the "wrong" food).`,
       keyTakeaway: 'Your Prakriti determines which foods nourish you and which deplete you. Vata needs warm, moist, grounding foods; Pitta needs cool, moderate, calming foods; Kapha needs light, warm, stimulating foods. Follow your constitutional diet 80% of the time for sustainable results.',
-      actionItem: 'Based on your Prakriti assessment, identify three foods you currently eat regularly that may be aggravating your dominant dosha. Replace one of them this week with a constitution-appropriate alternative.',
-      quiz: {
-        question: 'Which dietary approach is most appropriate for a Kapha-dominant person?',
-        options: ['Heavy, nourishing, warm meals with lots of ghee', 'Light, warm, spiced meals with minimal fats', 'Cool, sweet, calming foods with lots of dairy', 'Raw, cold salads and smoothies'],
-        correct: 1,
-        explanation: 'Kapha types need light, warm, spiced meals with minimal fats. Heavy, oily foods increase Kapha\'s already heavy quality, while light and warming foods with pungent spices help counteract sluggish metabolism and congestion.'
-      }
+      actionItem: 'Based on your Prakriti assessment, identify three foods you currently eat regularly that may be aggravating your dominant dosha. Replace one of them this week with a constitution-appropriate alternative.'
     }
   },
   {
@@ -1954,13 +1828,7 @@ Classical Ayurveda has a simple test for proper exercise intensity: **exercise u
 
 This aligns with modern research showing that moderate exercise boosts immunity while excessive exercise temporarily suppresses it.`,
       keyTakeaway: 'Your constitution determines your ideal exercise type and intensity. Vata needs gentle and grounding, Pitta needs moderate and cooling, Kapha needs vigorous and stimulating. The Ayurvedic test: stop when you break a light sweat and begin mouth-breathing.',
-      actionItem: 'Evaluate your current exercise routine against your Prakriti. If you are Vata doing intense HIIT, or Kapha doing only gentle yoga, consider adjusting. Try one constitution-appropriate exercise session this week and compare how you feel afterward.',
-      quiz: {
-        question: 'Why should Vata-dominant individuals avoid marathon training and excessive HIIT?',
-        options: ['It is too boring for their creative nature', 'Excessive endurance exercise depletes Vata types, increasing dryness, anxiety, and tissue wasting', 'Vata types lack the flexibility needed', 'It conflicts with their social schedule'],
-        correct: 1,
-        explanation: 'Vata types are already light, dry, and mobile. Excessive endurance exercise amplifies these qualities, leading to tissue depletion, increased anxiety, joint problems, insomnia, and immune suppression -- the opposite of what exercise should do.'
-      }
+      actionItem: 'Evaluate your current exercise routine against your Prakriti. If you are Vata doing intense HIIT, or Kapha doing only gentle yoga, consider adjusting. Try one constitution-appropriate exercise session this week and compare how you feel afterward.'
     }
   },
   {
@@ -2032,13 +1900,7 @@ Sleep is one of the three pillars of health in Ayurveda (along with food and ene
 
 5. **Consistent timing**: Same bedtime and wake time every day, including weekends. Circadian rhythm research strongly supports this.`,
       keyTakeaway: 'Sleep protocols must match your constitution: Vata needs warmth, grounding, and early bedtime; Pitta needs cooling and must sleep before the 10 PM second wind; Kapha needs to wake early and resist oversleeping. All types benefit from sleeping before 10 PM and consistent timing.',
-      actionItem: 'Identify your biggest sleep challenge based on your Prakriti. Tonight, implement ONE protocol recommendation specific to your dosha. Track your sleep quality for three nights and note any improvement.',
-      quiz: {
-        question: 'Why is it critical for Kapha types to wake before 6 AM?',
-        options: ['To get more done during the day', 'Because Kapha time (6-10 AM) increases heaviness and sleep inertia, making it progressively harder to wake', 'To avoid traffic during commute', 'Because the sun provides vitamin D early'],
-        correct: 1,
-        explanation: 'The period from 6-10 AM is Kapha time, characterized by heavy, stable, dull qualities. Sleeping through this period amplifies Kapha qualities, making you feel increasingly groggy and heavy. Waking before 6 AM, during the lighter Vata time, makes rising easier.'
-      }
+      actionItem: 'Identify your biggest sleep challenge based on your Prakriti. Tonight, implement ONE protocol recommendation specific to your dosha. Track your sleep quality for three nights and note any improvement.'
     }
   },
   {
@@ -2147,13 +2009,7 @@ Based on your Prakriti, choose 5 daily practices:
 
 This dashboard is your **operating manual for your unique body**. No generic health podcast, no trending diet, no influencer can replace the specificity of your own constitutional blueprint.`,
       keyTakeaway: 'Your personalized wellness dashboard is a one-page synthesis of your constitution, optimal diet, exercise prescription, sleep protocol, warning signs, and daily non-negotiables. It transforms Ayurvedic knowledge from theory into a practical daily operating system.',
-      actionItem: 'Create your complete wellness dashboard using the template above. Fill in every section based on what you have learned in this level. Post it somewhere visible and commit to following your five daily non-negotiables for the next two weeks.',
-      quiz: {
-        question: 'How often should you update your wellness dashboard to account for changes in your Vikruti?',
-        options: ['Never -- Prakriti never changes', 'Daily, based on mood', 'Monthly for Vikruti adjustments, seasonally for major shifts', 'Only when you get sick'],
-        correct: 2,
-        explanation: 'While your Prakriti (constitution) stays constant, your Vikruti (current balance) changes based on diet, lifestyle, stress, and season. Monthly reviews help catch imbalances early, and seasonal updates align your protocol with natural dosha cycles.'
-      }
+      actionItem: 'Create your complete wellness dashboard using the template above. Fill in every section based on what you have learned in this level. Post it somewhere visible and commit to following your five daily non-negotiables for the next two weeks.'
     }
   },
 ];
@@ -2280,18 +2136,7 @@ Signs your wake time isn't working:
 
 These suggest circadian misalignment, not just "being a night person."`,
       keyTakeaway: 'Waking during Vata time (4-6 AM) aligns with your body\'s natural lightness. Even shifting 30 minutes earlier can dramatically improve morning energy.',
-      actionItem: 'Set your alarm 15 minutes earlier tomorrow. Notice how you feel compared to your usual wake time.',
-      quiz: {
-        question: 'Why do you often feel groggier when sleeping in past 6 AM?',
-        options: [
-          'You\'re waking during Kapha time when the body is naturally heavy and stable',
-          'You\'re getting too much sleep and your body is confused',
-          'Your cortisol levels are too low in the morning',
-          'You\'re entering REM sleep cycles that make you disoriented'
-        ],
-        correct: 0,
-        explanation: 'After 6 AM, Kapha dosha dominates with heavy, grounded qualities. Waking during this period means fighting against your body\'s natural inclination to stay stable and slow, which is why you feel groggier even with more sleep.'
-      }
+      actionItem: 'Set your alarm 15 minutes earlier tomorrow. Notice how you feel compared to your usual wake time.'
     }
   },
   {
@@ -2499,7 +2344,7 @@ Track energy, digestion, sleep, and hunger patterns. You might be shocked how mu
   {
     id: 'ayur-029',
     title: 'Seasonal Living: Ritucharya',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -2614,18 +2459,7 @@ You don't need to live in a forest to practice seasonal living:
 
 Pay attention: you probably naturally want hearty stews in January and fresh salads in July. Ayurvedic seasonal living simply makes these instincts conscious and refined.`,
       keyTakeaway: 'Different seasons naturally aggravate different doshas. Adjusting your diet, routine, and lifestyle with seasonal changes prevents imbalance and optimizes health.',
-      actionItem: 'Identify the current season\'s dominant dosha where you live. List three specific adjustments you can make this week to balance that dosha.',
-      quiz: {
-        question: 'Why does Ayurveda recommend making spring your time for vigorous exercise and lighter eating?',
-        options: [
-          'Spring is Kapha season with heavy, sluggish qualities that need to be countered with movement and lighter foods',
-          'Spring weather is mild and perfect for outdoor activities',
-          'Your body naturally has more energy after winter hibernation',
-          'Spring vegetables are lower in calories and better for weight loss'
-        ],
-        correct: 0,
-        explanation: 'Spring accumulates Kapha dosha -- heavy, wet, sluggish qualities. Vigorous exercise, dry brushing, lighter eating, and reducing oils/dairy help prevent Kapha accumulation (congestion, weight gain, lethargy) during this season.'
-      }
+      actionItem: 'Identify the current season\'s dominant dosha where you live. List three specific adjustments you can make this week to balance that dosha.'
     }
   },
   {
@@ -2879,18 +2713,7 @@ Beyond physical benefits, abhyanga is meditation. You're literally touching ever
 
 The practice asks: Can you offer yourself the same tender care you'd give a beloved child? That's the real transformation.`,
       keyTakeaway: 'Daily self-massage (abhyanga) with warm oil regulates the nervous system, supports detoxification, and nourishes all tissues. Even 5 minutes of head and foot massage makes a difference.',
-      actionItem: 'Try a 5-minute foot massage tonight before bed. Warm 2 tablespoons of sesame or coconut oil and massage each foot thoroughly. Notice how you sleep.',
-      quiz: {
-        question: 'Why does Ayurveda recommend sesame oil for Vata dosha abhyanga?',
-        options: [
-          'Sesame oil is warming and grounding, which balances Vata\'s cold and mobile qualities',
-          'Sesame oil is the most affordable and accessible option',
-          'Sesame oil has the highest vitamin E content for skin health',
-          'Sesame oil absorbs fastest so you don\'t have to wait before showering'
-        ],
-        correct: 0,
-        explanation: 'Vata dosha is cold, dry, light, and mobile. Sesame oil is warming, heavy, and grounding -- opposite qualities that bring Vata back into balance. Like increases like; opposites balance. This is fundamental Ayurvedic principle.'
-      }
+      actionItem: 'Try a 5-minute foot massage tonight before bed. Warm 2 tablespoons of sesame or coconut oil and massage each foot thoroughly. Notice how you sleep.'
     }
   },
   {
@@ -3325,18 +3148,7 @@ At your next meal, identify all six tastes:
 
 Notice: When all six tastes are present, you feel satisfied with less food. Your body has received the signal: "I have everything I need."`,
       keyTakeaway: 'Including all six tastes in every meal ensures complete nutrition, satisfies cravings, and balances doshas -- no macro tracking required.',
-      actionItem: 'At your next meal, consciously identify which tastes are present. Add a missing taste (squeeze of lemon, pinch of herbs, leafy greens) and notice if satisfaction increases.',
-      quiz: {
-        question: 'Why does Ayurveda recommend reducing pungent taste for someone experiencing acid reflux and irritability?',
-        options: [
-          'Pungent taste increases Pitta (fire element), which is already excessive in acid reflux and irritability',
-          'Pungent foods are harder to digest and create more stomach acid',
-          'Pungent taste stimulates the vagus nerve which worsens reflux',
-          'Spicy foods directly damage the esophageal lining'
-        ],
-        correct: 0,
-        explanation: 'Pungent taste is made of Fire + Air elements and increases Pitta dosha. Acid reflux and irritability are signs of Pitta excess (too much heat). Adding more pungent taste adds more fire, worsening the imbalance. Like increases like; opposites balance.'
-      }
+      actionItem: 'At your next meal, consciously identify which tastes are present. Add a missing taste (squeeze of lemon, pinch of herbs, leafy greens) and notice if satisfaction increases.'
     }
   },
   {
@@ -3630,7 +3442,7 @@ Listen to your body. It will tell you what works.`,
   {
     id: 'ayur-037',
     title: 'Agni: Strengthening Your Digestive Fire',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -3804,18 +3616,7 @@ If your agni is very weak, try this for 1 week:
 
 This week is medicine. Your agni will thank you.`,
       keyTakeaway: 'Strong digestive fire (agni) is the foundation of health. Kindle agni with warm foods, ginger before meals, digestive spices, proper meal timing, and mindful eating.',
-      actionItem: 'Tomorrow, chew a thin slice of fresh ginger with a pinch of salt 10 minutes before lunch. Notice how your digestion responds.',
-      quiz: {
-        question: 'Why does Ayurveda warn against drinking ice-cold water with meals?',
-        options: [
-          'Cold literally douses digestive fire (agni), weakening enzyme production and slowing digestion',
-          'Cold water dilutes stomach acid which makes digestion less efficient',
-          'Cold water causes the stomach to contract and slows motility',
-          'Cold water is absorbed too quickly and doesn\'t stay in the stomach long enough'
-        ],
-        correct: 0,
-        explanation: 'Agni is literally fire -- the heat and enzymatic activity that transforms food. Cold drinks literally lower the temperature of your digestive tract, reducing enzyme activity and slowing digestion. Warm or room temperature water supports agni; ice-cold drinks weaken it.'
-      }
+      actionItem: 'Tomorrow, chew a thin slice of fresh ginger with a pinch of salt 10 minutes before lunch. Notice how your digestion responds.'
     }
   },
   {
@@ -4192,18 +3993,7 @@ Boil 5-10 minutes, strain, sip throughout day (especially between meals).
 
 With these items, you can address 90% of common imbalances before needing pharmaceutical intervention.`,
       keyTakeaway: 'Your kitchen is your first pharmacy. Daily use of ginger, turmeric, cumin, coriander, fennel, and ghee prevents and addresses most common imbalances.',
-      actionItem: 'Buy ingredients and make CCF tea tomorrow. Sip 3-4 cups throughout the day between meals for one week. Notice effects on digestion and cravings.',
-      quiz: {
-        question: 'Why must turmeric be combined with black pepper and fat for maximum benefit?',
-        options: [
-          'Black pepper increases turmeric absorption by 2000%, and fat allows absorption of fat-soluble turmeric compounds',
-          'Black pepper and fat speed up digestion so turmeric passes through faster',
-          'Black pepper neutralizes turmeric\'s heating properties while fat cools the system',
-          'Black pepper activates liver enzymes while fat protects the stomach lining'
-        ],
-        correct: 0,
-        explanation: 'Curcumin (turmeric\'s active compound) is poorly absorbed on its own. Piperine in black pepper inhibits enzymes that break down curcumin, increasing bioavailability by 2000%. Additionally, curcumin is fat-soluble, so consuming with fat (ghee, oil, milk) allows absorption.'
-      }
+      actionItem: 'Buy ingredients and make CCF tea tomorrow. Sip 3-4 cups throughout the day between meals for one week. Notice effects on digestion and cravings.'
     }
   },
   {
@@ -4767,18 +4557,7 @@ Herbs work best when combined with:
 
 Adaptogens aren't a replacement for addressing root causes of stress. They're support while you build resilience.`,
       keyTakeaway: 'Adaptogens help your body regulate stress responses rather than overstimulate or sedate. Choose based on your dosha and needs: Ashwagandha (calming), Rhodiola (energizing), Tulsi (balancing), Shatavari (cooling), Brahmi (cognitive).',
-      actionItem: 'Choose one adaptogen that matches your current primary need. Purchase from a reputable source and commit to taking it daily for 4 weeks. Track your stress levels, energy, and sleep quality.',
-      quiz: {
-        question: 'Why is Ashwagandha recommended for Vata imbalance but Rhodiola for Kapha imbalance?',
-        options: [
-          'Ashwagandha is calming and grounding (balances Vata\'s mobile, anxious nature), while Rhodiola is stimulating (balances Kapha\'s sluggish nature)',
-          'Ashwagandha works on the nervous system while Rhodiola works on metabolism',
-          'Ashwagandha is heating while Rhodiola is cooling',
-          'Ashwagandha is better for evening use while Rhodiola is better for morning use'
-        ],
-        correct: 0,
-        explanation: 'Vata dosha is characterized by anxiety, depletion, and scattered energy -- needing calming, grounding support (Ashwagandha). Kapha dosha is characterized by sluggishness, low motivation, and heaviness -- needing stimulating, energizing support (Rhodiola). Match the herb\'s qualities to opposite dosha needs.'
-      }
+      actionItem: 'Choose one adaptogen that matches your current primary need. Purchase from a reputable source and commit to taking it daily for 4 weeks. Track your stress levels, energy, and sleep quality.'
     }
   },
   {
@@ -5169,24 +4948,13 @@ We all accumulate ama (toxins). Triphala gently, safely, consistently clears acc
 
 It's daily insurance for your digestive and detox systems.`,
       keyTakeaway: 'Triphala (three fruits) is Ayurveda\'s most balanced formula -- gently detoxifying, nourishing, and regulating elimination without harsh effects. Take 1/2-1 tsp nightly for long-term wellness.',
-      actionItem: 'Purchase organic Triphala powder or tablets from a reputable source. Start with 1/2 tsp or 1 tablet before bed tonight. Commit to 30 days and track your morning elimination and energy.',
-      quiz: {
-        question: 'Why is Triphala considered unique in balancing all three doshas when most herbs affect one or two?',
-        options: [
-          'The three fruits individually balance each dosha (Haritaki-Vata, Bibhitaki-Kapha, Amalaki-Pitta), so combined they balance all three',
-          'The fermentation process creates compounds that affect all doshas equally',
-          'Triphala is neutral in temperature so it doesn\'t aggravate any dosha',
-          'The astringent taste affects all three doshas simultaneously'
-        ],
-        correct: 0,
-        explanation: 'Each of the three fruits has a primary affinity for one dosha: Haritaki balances Vata, Bibhitaki balances Kapha, and Amalaki balances Pitta. When combined in proper ratios, they synergistically balance all three doshas -- which is rare in Ayurvedic formulas.'
-      }
+      actionItem: 'Purchase organic Triphala powder or tablets from a reputable source. Start with 1/2 tsp or 1 tablet before bed tonight. Commit to 30 days and track your morning elimination and energy.'
     }
   },
   {
     id: 'ayur-045',
     title: 'Building Your Herbal Protocol',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -5415,18 +5183,7 @@ Review every 4 weeks:
 
 The best protocol is the one you'll actually follow. Start simple, be consistent, track results.`,
       keyTakeaway: 'Combine herbs strategically to address root causes and symptoms together. Start with 2-3 herbs, take for minimum 4 weeks, and track results before adjusting.',
-      actionItem: 'Based on your current primary health goal, design a simple 2-3 herb protocol using the samples as templates. Write out dosages, timing, and duration. Start tomorrow.',
-      quiz: {
-        question: 'Why should you cycle off herbs after 3-6 months of continuous use?',
-        options: [
-          'Taking breaks prevents tolerance, allows your body to reset, and helps you reassess which herbs are still needed',
-          'Herbs lose their effectiveness after 6 months and need to be replaced with different ones',
-          'Your body becomes dependent on herbs and can\'t function without breaks',
-          'Cycling prevents toxicity buildup from long-term herbal use'
-        ],
-        correct: 0,
-        explanation: 'Cycling off herbs for 1-2 weeks after several months allows your body to reset and prevents potential tolerance. It also helps you assess what improvements have become stable versus what still needs support. This isn\'t about dependency or toxicity -- it\'s about intelligent, responsive use.'
-      }
+      actionItem: 'Based on your current primary health goal, design a simple 2-3 herb protocol using the samples as templates. Write out dosages, timing, and duration. Start tomorrow.'
     }
   },
   {
@@ -7008,7 +6765,7 @@ Each year, aim for:
   {
     id: 'ayur-053',
     title: 'Rejuvenation: Rebuilding After Cleansing',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -7261,18 +7018,7 @@ After your next cleanse, commit to:
 
 **The goal isn't to cleanse and return to old patterns. It's to cleanse, rebuild, and establish a new baseline of health.**`,
       keyTakeaway: 'Post-cleanse rejuvenation (equal or longer duration than cleanse) is crucial. Gradually reintroduce foods, take rasayana herbs (Ashwagandha, Shatavari), rest adequately, and build ojas.',
-      actionItem: 'Create your post-cleanse rejuvenation protocol: List foods for Days 1-2, 3-4, and 5-7. Choose 1-2 rasayana herbs. Calculate duration based on cleanse length. Commit to it.',
-      quiz: {
-        question: 'Why should the rejuvenation phase match or exceed the duration of the cleanse?',
-        options: [
-          'Because after cleansing, channels are clear and receptive, requiring time to properly rebuild tissues with nourishing foods and herbs',
-          'Because cleansing is stressful and you need equal rest time to recover',
-          'Because your metabolism is slow after cleansing and needs time to speed up again',
-          'Because you need time to detox from the detox process itself'
-        ],
-        correct: 0,
-        explanation: 'After cleansing clears channels and resets digestion, your tissues are maximally receptive to nourishment -- like clean soil ready for planting. Proper rebuilding takes time to absorb rasayana herbs and foods deeply into tissues, building ojas and locking in benefits. Rushing back to normal patterns wastes this receptive window.'
-      }
+      actionItem: 'Create your post-cleanse rejuvenation protocol: List foods for Days 1-2, 3-4, and 5-7. Choose 1-2 rasayana herbs. Calculate duration based on cleanse length. Commit to it.'
     }
   },
 
@@ -8104,18 +7850,7 @@ Quality control is essential. Authentic Rasa Shastra medicines should come from 
 Patient safety requires proper diagnosis and dosing by a qualified Vaidya (Ayurvedic physician). These medicines aren't for casual self-treatment. The practitioner considers your constitution, current imbalances, digestive strength, and disease stage before prescribing. They also monitor for side effects and adjust treatment as needed.
 
 Common safety protocols include taking these medicines with appropriate Anupana (carriers like honey, ghee, or milk), limiting course duration, and having periodic blood tests if using long-term. Pregnant women, children under 12, and people with kidney disease typically avoid mineral medicines or use them only under close supervision.`,
-      keyTakeaway: 'Proper preparation through multiple purification and incineration cycles converts toxic minerals into safe nanoparticle medicines -- but only when prepared by experts following classical texts exactly.',
-      quiz: {
-        question: 'What is the main purpose of the Marana (incineration) process in Rasa Shastra?',
-        options: [
-          'To increase the weight of the mineral medicine',
-          'To convert metals into oxide nanoparticle form for safe therapeutic use',
-          'To add herbal properties to the mineral',
-          'To make the medicine taste better'
-        ],
-        correct: 1,
-        explanation: 'Marana converts metals into extremely fine oxide form (nanoparticles), making them safe, absorbable, and therapeutically active at very small doses.'
-      }
+      keyTakeaway: 'Proper preparation through multiple purification and incineration cycles converts toxic minerals into safe nanoparticle medicines -- but only when prepared by experts following classical texts exactly.'
     }
   },
   {
@@ -8166,24 +7901,13 @@ Classical Rasayana formulations include Chyawanprash (a complex herbal jam named
 The mechanism of action is multifaceted. Rasayanas improve digestion and nutrient absorption (Agni Dipana), enhance cellular nutrition (Dhatu Poshana), optimize tissue metabolism (Dhatu Sammhana), increase ojas (vital essence), reduce oxidative stress, modulate immunity, and support endocrine balance. Modern research confirms many Rasayana herbs have adaptogenic, antioxidant, immunomodulatory, and neuroprotective properties.
 
 Rasayana is not a quick fix but a sustained practice. Traditional recommendations suggest minimum 3-6 month courses, ideally repeated annually. The benefits accumulate over time -- the first month might improve energy and digestion, while deeper anti-aging effects emerge over 6-12 months of consistent use.`,
-      keyTakeaway: 'Rasayana therapy systematically rejuvenates all body tissues through specialized formulations and practices, enhancing longevity, immunity, mental clarity, and vitality when taken properly over extended periods.',
-      quiz: {
-        question: 'What is the primary difference between Kutipraveshika and Vatatapika Rasayana approaches?',
-        options: [
-          'Kutipraveshika uses only herbal medicines while Vatatapika uses minerals',
-          'Kutipraveshika requires complete isolation for intensive therapy while Vatatapika fits into normal daily life',
-          'Kutipraveshika is for Vata types only while Vatatapika is for all doshas',
-          'Kutipraveshika is done in summer while Vatatapika is done in winter'
-        ],
-        correct: 1,
-        explanation: 'Kutipraveshika involves 1-3 months of complete isolation in a special environment for intensive rejuvenation, while Vatatapika allows Rasayana practice compatible with normal activities.'
-      }
+      keyTakeaway: 'Rasayana therapy systematically rejuvenates all body tissues through specialized formulations and practices, enhancing longevity, immunity, mental clarity, and vitality when taken properly over extended periods.'
     }
   },
   {
     id: 'ayur-061',
     title: 'Practical Rasayana Protocol',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -8203,18 +7927,7 @@ Lifestyle supports include moderate exercise (not exhaustive), adequate sleep (i
 Duration varies by formula and purpose -- general health maintenance might use 3-month courses repeated annually, while specific conditions or significant anti-aging goals might require 6-12 months continuously. Age matters too: Classical texts suggest Rasayana is most beneficial starting around age 40 when natural decline begins, though people of any age can benefit if indicated.
 
 Signs of successful Rasayana include improved energy without stimulation, better stress resilience, enhanced mental clarity and memory, improved digestion, lustrous skin and hair, reduced minor illnesses, and a general sense of vitality and well-being. These changes emerge gradually over weeks and months.`,
-      keyTakeaway: 'Effective Rasayana requires proper preparation (cleansing first), seasonal timing (spring or early winter), empty stomach dosing, supportive diet and lifestyle, and sustained commitment for several months to achieve deep rejuvenation.',
-      quiz: {
-        question: 'Why is Panchakarma or cleansing recommended before starting Rasayana therapy?',
-        options: [
-          'To make the Rasayana medicines taste better',
-          'To lose weight before beginning the treatment',
-          'To remove accumulated toxins that would block the rejuvenative effects',
-          'To increase appetite so you can eat more nourishing foods'
-        ],
-        correct: 2,
-        explanation: 'Cleansing removes ama (toxins) that would prevent the Rasayana formulations from properly nourishing tissues -- like cleaning a sponge before filling it with clean water.'
-      }
+      keyTakeaway: 'Effective Rasayana requires proper preparation (cleansing first), seasonal timing (spring or early winter), empty stomach dosing, supportive diet and lifestyle, and sustained commitment for several months to achieve deep rejuvenation.'
     }
   },
   {
@@ -8265,18 +7978,7 @@ Dosage is remarkably small due to the nanoparticle form -- typically 15-125 mg o
 Cost is obviously a factor -- genuine Swarna Bhasma from reputable sources is expensive (think hundreds of dollars for a month's supply), reflecting the gold content and extensive preparation time. Unfortunately, this creates incentive for adulteration. Only purchase from established Ayurvedic pharmacies with proper credentials and testing documentation.
 
 The contraindications are few but important: avoid during acute infections, in people with gold allergies (rare), and in pregnancy unless specifically indicated. As with all Rasa Shastra medicines, it should only be taken under the guidance of a qualified Ayurvedic physician who can assess your individual needs and monitor effects.`,
-      keyTakeaway: 'Gold bhasma is the supreme Rasayana, offering powerful anti-aging, cardiac, nervous system, and immune benefits due to its unique nanoparticle properties -- but requires expert preparation and professional guidance.',
-      quiz: {
-        question: 'What makes gold bhasma particularly powerful compared to herbal rasayanas?',
-        options: [
-          'It costs more so people believe it works better',
-          'It contains gold nanoparticles that have potent antioxidant, anti-inflammatory, and immune-modulating effects',
-          'It can be taken in larger doses than herbs',
-          'It works immediately while herbs take months'
-        ],
-        correct: 1,
-        explanation: 'Properly prepared gold bhasma contains 15-45 nanometer gold particles that have exceptional biological activity, affecting cellular processes that herbal medicines cannot reach as effectively.'
-      }
+      keyTakeaway: 'Gold bhasma is the supreme Rasayana, offering powerful anti-aging, cardiac, nervous system, and immune benefits due to its unique nanoparticle properties -- but requires expert preparation and professional guidance.'
     }
   },
   {
@@ -8369,18 +8071,7 @@ Sleep patterns reveal and influence the Gunas. Sleeping during Sattvic hours (10
 Speech and thought patterns reflect your Guna balance and reinforce it. Sattvic speech is truthful, kind, necessary, and spoken at the right time. It uplifts, clarifies, or serves. Rajasic speech is harsh, argumentative, boastful, or excessive. Tamasic speech is lies, gossip, or remaining silent when you should speak. Notice your speech patterns throughout the day -- they're both indicator and lever for shifting the Gunas.
 
 Pranayama (breath practices) directly affects mental qualities. Nadi Shodhana (alternate nostril breathing) is highly Sattvic, creating balance and calm. Bhramari (humming bee breath) is Sattvic and especially good for anxiety. Bhastrika (bellows breath) is Rajasic -- energizing but potentially agitating if overused. Simply breathing slowly, deeply, and consciously through the nose promotes Sattva over erratic mouth breathing.`,
-      keyTakeaway: 'Sattva increases through consistent practices: fresh whole foods eaten mindfully, regular routine with early waking, uplifting company and media, quality sleep in proper hours, truthful speech, and conscious breathing.',
-      quiz: {
-        question: 'Why does waking before sunrise specifically increase Sattva?',
-        options: [
-          'Because it allows more hours in the day to accomplish tasks',
-          'Because sunrise hours are naturally Sattvic (pure and clear) in quality, and waking then aligns your consciousness with this quality',
-          'Because it proves you have strong willpower',
-          'Because it helps you avoid traffic'
-        ],
-        correct: 1,
-        explanation: 'The pre-dawn hours (around 4-6 AM) are called Brahma Muhurta and are naturally Sattvic -- quiet, pure, and conducive to clarity. Waking then attunes your mind to this quality, while waking later in the heavier Kapha time increases Tamas.'
-      }
+      keyTakeaway: 'Sattva increases through consistent practices: fresh whole foods eaten mindfully, regular routine with early waking, uplifting company and media, quality sleep in proper hours, truthful speech, and conscious breathing.'
     }
   },
   {
@@ -8443,24 +8134,13 @@ The causes of Kapha mental imbalance include sedentary lifestyle, excessive slee
 Treatment for Kapha mental imbalance emphasizes stimulation and movement. Key strategies include vigorous exercise daily, limiting sleep to 6-7 hours with no daytime naps, light stimulating foods with pungent spices, avoiding excessive sweets and dairy, social engagement, learning new things, variety in routine, strong pranayama like Bhastrika, and herbs like Brahmi, Vacha, and Guggulu.
 
 Many people have mixed patterns -- perhaps Vata anxiety with Kapha depression, or Pitta burnout leading to Vata anxiety. The treatment then addresses the most prominent dosha first, then rebalances the others. Working with a knowledgeable practitioner helps navigate these combinations.`,
-      keyTakeaway: 'Mental imbalances follow dosha patterns: Vata creates anxiety and restlessness (treat with grounding), Pitta creates anger and burnout (treat with cooling), Kapha creates depression and stagnation (treat with stimulation).',
-      quiz: {
-        question: 'A person experiencing depression with low motivation, excessive sleep, and resistance to change is showing which type of mental imbalance?',
-        options: [
-          'Vata mental imbalance requiring more grounding and routine',
-          'Pitta mental imbalance requiring more cooling and rest',
-          'Kapha mental imbalance requiring more stimulation and movement',
-          'Equal imbalance of all three doshas'
-        ],
-        correct: 2,
-        explanation: 'These symptoms -- depression, low motivation, excessive sleep, resistance to change -- are classic Kapha mental imbalance, requiring treatment that stimulates and mobilizes through exercise, reduced sleep, lighter foods, and activating practices.'
-      }
+      keyTakeaway: 'Mental imbalances follow dosha patterns: Vata creates anxiety and restlessness (treat with grounding), Pitta creates anger and burnout (treat with cooling), Kapha creates depression and stagnation (treat with stimulation).'
     }
   },
   {
     id: 'ayur-069',
     title: 'Herbs for Mental Wellness',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -8484,18 +8164,7 @@ Vacha (Acorus calamus) is a powerful brain tonic with heating, penetrating prope
 Saffron (Crocus sativus) is expensive but remarkably effective for mood disorders. Multiple studies show saffron is as effective as pharmaceutical antidepressants for mild to moderate depression, without the side effects. It's cooling and beneficial for all doshas. The typical dose is quite small -- just 30 mg of stigma twice daily. Quality matters enormously with saffron due to common adulteration.
 
 These herbs are often combined in classical formulations. Saraswatarishta is a fermented preparation combining Brahmi with other herbs for comprehensive mental support. Brahmi Ghrita is Brahmi infused into ghee, enhancing absorption and delivery to brain tissue. These combinations are more effective than single herbs for complex mental health conditions.`,
-      keyTakeaway: 'Medhya Rasayanas like Brahmi, Ashwagandha, Shankhapushpi, and Jatamansi nourish and strengthen the mind, enhancing cognition and emotional stability through sustained use rather than symptom suppression.',
-      quiz: {
-        question: 'Which herb would be most appropriate for someone with Pitta-type mental imbalance (anger, irritability, burnout)?',
-        options: [
-          'Vacha, because its heating properties stimulate mental clarity',
-          'Ashwagandha, because it is warming and nourishing',
-          'Brahmi or Gotu Kola, because they are cooling and calming while enhancing cognitive function',
-          'Tulsi, because it is warming and stimulating'
-        ],
-        correct: 2,
-        explanation: 'Pitta mental imbalances need cooling, calming herbs. Brahmi and Gotu Kola are both cooling and excellent for reducing mental heat while supporting clarity and cognition. Warming herbs like Ashwagandha or Tulsi would aggravate Pitta.'
-      }
+      keyTakeaway: 'Medhya Rasayanas like Brahmi, Ashwagandha, Shankhapushpi, and Jatamansi nourish and strengthen the mind, enhancing cognition and emotional stability through sustained use rather than symptom suppression.'
     }
   },
   {
@@ -8558,18 +8227,7 @@ Mental practices preserve Ojas. Cultivating contentment (Santosha), practicing s
 The connection to spiritual practice is significant. Meditation, prayer, chanting, and ritual are traditionally considered Ojas-building because they reduce mental agitation and connect you to something larger than ego. This explains why spiritual communities that practice intensively often have members with exceptional health and longevity despite simple lifestyles.
 
 Understanding Ojas reframes health priorities. It's not just about absence of disease but about cultivating positive vitality. Every choice either builds or depletes this precious essence. Over years and decades, these choices determine whether you age with grace and vitality or increasing fragility and disease.`,
-      keyTakeaway: 'Ojas is the subtle essence governing immunity, mental stability, and vitality. Building it through nourishing diet, adequate sleep, stress management, moderate lifestyle, and spiritual practice creates unshakeable resilience.',
-      quiz: {
-        question: 'Which lifestyle pattern would most rapidly deplete Ojas?',
-        options: [
-          'Regular meditation practice and early bedtime',
-          'Eating fresh, home-cooked meals at regular times',
-          'Chronic stress, poor sleep, excessive sexual activity, and substance use',
-          'Moderate exercise and spending time in nature'
-        ],
-        correct: 2,
-        explanation: 'Ojas is rapidly depleted by chronic stress, inadequate sleep, excessive sexual activity, substance abuse, and processed foods -- essentially the typical modern lifestyle. Building Ojas requires the opposite pattern.'
-      }
+      keyTakeaway: 'Ojas is the subtle essence governing immunity, mental stability, and vitality. Building it through nourishing diet, adequate sleep, stress management, moderate lifestyle, and spiritual practice creates unshakeable resilience.'
     }
   },
   {
@@ -8678,18 +8336,7 @@ The concept of individual constitution determining optimal diet and lifestyle is
 However, not everything traditional checks out. Some classical treatments have been found unsafe or ineffective. Some herb combinations show no benefits in trials. Improperly prepared mineral medicines have caused heavy metal poisoning. The science is helping separate effective traditional wisdom from outdated or unsafe practices.
 
 The strongest research backs: many single herbs (turmeric, ashwagandha, brahmi, guduchi, triphala), dietary principles (fresh whole foods, regular meals, personalized to individual), lifestyle practices (regular routine, adequate sleep, stress management, oil massage), and mind-body practices (meditation, yoga, pranayama). This evidence base grows stronger yearly.`,
-      keyTakeaway: 'Modern research increasingly validates Ayurvedic principles and practices, confirming benefits of many herbs, dietary approaches, daily routines, and mind-body practices while helping identify unsafe or ineffective traditional treatments.',
-      quiz: {
-        question: 'What has modern research revealed about the mechanism behind Ashwagandha\'s anti-anxiety effects?',
-        options: [
-          'It contains sedative chemicals that make you drowsy',
-          'It modulates GABA receptors and regulates the HPA-axis, reducing cortisol',
-          'It has no measurable mechanism; effects are placebo',
-          'It blocks all stress hormones completely'
-        ],
-        correct: 1,
-        explanation: 'Research shows Ashwagandha works through GABA receptor modulation and regulation of the hypothalamic-pituitary-adrenal axis, reducing cortisol levels -- validating traditional use for stress and anxiety with identified biological mechanisms.'
-      }
+      keyTakeaway: 'Modern research increasingly validates Ayurvedic principles and practices, confirming benefits of many herbs, dietary approaches, daily routines, and mind-body practices while helping identify unsafe or ineffective traditional treatments.'
     }
   },
   {
@@ -8760,24 +8407,13 @@ The mental health crisis (depression, anxiety, suicide rates) is understood in A
 Ayurvedic mental health treatment is inherently holistic: addressing physical imbalances through diet and herbs, increasing Sattva through lifestyle changes, clearing mental ama through therapeutic processing, rebuilding Ojas, and incorporating spiritual practice to provide meaning beyond ego. This is far more comprehensive than neurotransmitter manipulation alone.
 
 The key insight is that modern health crises are not primarily genetic or random bad luck but predictable consequences of living in ways that violate human physiology and psychology. The solution isn't better pills but better alignment with natural law -- which is exactly what Ayurveda provides. The challenge is that individual healing requires bucking cultural norms that create illness.`,
-      keyTakeaway: 'Modern epidemics (obesity, diabetes, anxiety, autoimmune disease, burnout) are predictable results of lifestyle misalignment with natural law. Ayurvedic approaches address root causes through comprehensive rebalancing that conventional medicine alone cannot provide.',
-      quiz: {
-        question: 'From an Ayurvedic perspective, why is the anxiety epidemic primarily a Vata imbalance crisis?',
-        options: [
-          'Because anxiety is a genetic disorder that happens randomly',
-          'Because modern life patterns -- excessive movement, irregular routine, overstimulation, social disconnection -- are precisely what aggravates Vata',
-          'Because people today are weaker than people in the past',
-          'Because anxiety medications deplete Vata'
-        ],
-        correct: 1,
-        explanation: 'Modern lifestyle is intensely Vata-aggravating: constant movement and multitasking, irregular meal and sleep times, sensory overload from screens, and social disconnection -- all classical causes of Vata imbalance, which manifests as anxiety, worry, and mental instability.'
-      }
+      keyTakeaway: 'Modern epidemics (obesity, diabetes, anxiety, autoimmune disease, burnout) are predictable results of lifestyle misalignment with natural law. Ayurvedic approaches address root causes through comprehensive rebalancing that conventional medicine alone cannot provide.'
     }
   },
   {
     id: 'ayur-077',
     title: 'Finding Qualified Ayurvedic Practitioners',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -8809,18 +8445,7 @@ Ask questions freely. A qualified practitioner welcomes informed patients and wi
 Consider a practitioner's integration with conventional medicine. Do they communicate with patients' doctors when appropriate? Do they understand when conventional intervention is necessary? Do they understand drug-herb interactions? Competent practitioners know both Ayurveda's strengths and its limitations.
 
 Trust your intuition. Beyond credentials, does this person seem genuinely interested in your wellbeing or primarily in making money? Do they create pressure or allow you to make decisions at your own pace? Do their recommendations feel aligned with supporting your health or do they seem excessive? Your gut sense often detects what credentials alone can't reveal.`,
-      keyTakeaway: 'Qualified Ayurvedic practitioners have substantial formal training, perform thorough consultations including proper diagnostic assessment, personalize treatments, communicate clearly, acknowledge limitations, and integrate appropriately with conventional care.',
-      quiz: {
-        question: 'What is a major red flag when consulting with an Ayurvedic practitioner?',
-        options: [
-          'They spend 60-90 minutes taking detailed history and performing examination',
-          'They recommend continuing your prescribed medications while adding Ayurvedic support',
-          'They claim to definitively cure serious diseases like cancer or HIV and pressure you to stop all conventional treatments',
-          'They explain their dosha assessment and reasoning in ways you can understand'
-        ],
-        correct: 2,
-        explanation: 'Claiming to cure serious diseases and pressuring patients to stop conventional treatment is a major red flag indicating either dangerous incompetence or fraud. Qualified practitioners acknowledge limitations and support integration with necessary conventional care.'
-      }
+      keyTakeaway: 'Qualified Ayurvedic practitioners have substantial formal training, perform thorough consultations including proper diagnostic assessment, personalize treatments, communicate clearly, acknowledge limitations, and integrate appropriately with conventional care.'
     }
   },
   {
@@ -8895,18 +8520,7 @@ Community and culture matter for sustaining lifestyle changes. Finding others wh
 The ultimate goal of Ayurvedic lifestyle is not just physical health but Swastha -- complete wellbeing of body, mind, and spirit that allows you to fulfill your life purpose. Health becomes means to larger ends: serving others, creating beauty, seeking truth, evolving consciousness, loving fully. This is why Ayurveda is classified as Upaveda (subsidiary Veda) of the Atharvaveda -- it's spiritual teaching in the guise of health science.
 
 When you live Ayurvedically, health stops being something you have to constantly manage and becomes something you embody. You're not thinking "I should do my routine" with discipline; you're doing it because it's how you live. This is the difference between trying to be healthy and being healthy -- not as a fixed state but as a dynamic process of continuous alignment.`,
-      keyTakeaway: 'Ayurveda works best as a comprehensive lifestyle approach -- daily routine, constitutional diet, seasonal adjustment, stress management, mindfulness -- that prevents disease and optimizes life, not as a collection of treatments for specific symptoms.',
-      quiz: {
-        question: 'Why is the lifestyle approach to Ayurveda more effective than using it only as medicine for specific problems?',
-        options: [
-          'Because lifestyle changes are easier than taking herbs',
-          'Because lifestyle changes address root causes and create health as natural consequence, while symptom-focused treatment leaves underlying patterns that recreate disease',
-          'Because Ayurvedic medicines do not actually work',
-          'Because doctors recommend lifestyle changes more than herbs'
-        ],
-        correct: 1,
-        explanation: 'Lifestyle approach addresses root causes (diet, routine, stress, alignment with natural law) that create disease, so health emerges naturally. Symptom-focused treatment without lifestyle change leaves the patterns that caused illness, leading to recurrence.'
-      }
+      keyTakeaway: 'Ayurveda works best as a comprehensive lifestyle approach -- daily routine, constitutional diet, seasonal adjustment, stress management, mindfulness -- that prevents disease and optimizes life, not as a collection of treatments for specific symptoms.'
     }
   },
   {

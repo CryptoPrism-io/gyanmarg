@@ -1,0 +1,596 @@
+{
+ "ws-002": {
+  "question": "According to Joseph Campbell, what does the 'cave you fear to enter' represent?",
+  "options": [
+   "The source of your greatest growth and reward",
+   "A literal dangerous place to avoid",
+   "The ordinary world before adventure begins",
+   "The final battle with the antagonist"
+  ],
+  "correct": 0,
+  "explanation": "Campbell taught that the thing we fear most—our greatest challenge—often holds the treasure we seek, whether that's wisdom, strength, or transformation."
+ },
+ "ws-004": {
+  "question": "What did William Faulkner say was the only thing worth writing about?",
+  "options": [
+   "The human heart in conflict with itself",
+   "The triumph of good over evil",
+   "The beauty of the natural world",
+   "The corruption of modern society"
+  ],
+  "correct": 0,
+  "explanation": "Faulkner believed the most compelling stories come from internal psychological conflict—the human heart at war with itself."
+ },
+ "ws-005": {
+  "question": "What is Hemingway's 'Iceberg Principle' in writing?",
+  "options": [
+   "Most of the story's meaning should be implied beneath the surface",
+   "Stories should be cold and emotionless like ice",
+   "Only the most important facts should be included",
+   "Writing should be as clear as crystal"
+  ],
+  "correct": 0,
+  "explanation": "Hemingway believed in omitting obvious emotions and letting readers infer deeper meaning from what's shown, like an iceberg with seven-eighths hidden underwater."
+ },
+ "ws-006": {
+  "question": "What did Kurt Vonnegut advise about where to start a story?",
+  "options": [
+   "Start as close to the end as possible",
+   "Start with detailed character descriptions",
+   "Start with the protagonist's childhood",
+   "Start with a dramatic weather description"
+  ],
+  "correct": 0,
+  "explanation": "Vonnegut advocated starting stories late in the action, cutting unnecessary setup and jumping straight to the compelling conflict."
+ },
+ "ws-007": {
+  "question": "According to Elmore Leonard, what dialogue tag should you almost always use?",
+  "options": [
+   "'Said' without adverbs",
+   "'Exclaimed' for emphasis",
+   "'Shouted' and 'whispered' for variety",
+   "No dialogue tags at all"
+  ],
+  "correct": 0,
+  "explanation": "Leonard believed 'said' is invisible to readers and keeps focus on the dialogue itself, while fancier tags and adverbs distract from the words."
+ },
+ "ws-008": {
+  "question": "What should happen at the midpoint of a three-act story?",
+  "options": [
+   "A major revelation, victory, or setback that raises stakes and spins the story in a new direction",
+   "The final climactic battle between protagonist and antagonist",
+   "The first time the protagonist and antagonist meet",
+   "A quiet moment of reflection before the action resumes"
+  ],
+  "correct": 0,
+  "explanation": "The midpoint should flip something significant—a false victory, major betrayal, or revelation—that raises stakes and prevents the middle from sagging."
+ },
+ "ws-010": {
+  "question": "A character flinches whenever someone raises their voice, avoids conflict at all costs, and always sits nearest the exit. A writer reveals in chapter 15 that they grew up with an abusive parent. What backstory technique is being used?",
+  "options": [
+   "Behavioral clues revealed gradually, with full backstory delayed until the reader needs it",
+   "Info-dumping through internal monologue",
+   "Flashback sequences inserted at regular intervals",
+   "Having another character explain the backstory in dialogue"
+  ],
+  "correct": 0,
+  "explanation": "The writer plants behavioral clues (flinching, conflict avoidance, sitting near exits) that create a question in the reader's mind, then reveals the full backstory only when it's most impactful to the plot."
+ },
+ "ws-011": {
+  "question": "Walter White starts as a sympathetic chemistry teacher and ends as a ruthless drug lord. What type of character arc does this represent?",
+  "options": [
+   "Flat arc—he was always a villain hiding behind a mask",
+   "Positive change arc—he became more powerful and successful",
+   "Negative change arc—he surrendered to a false belief under pressure",
+   "No arc—the show is purely plot-driven"
+  ],
+  "correct": 2,
+  "explanation": "Walter White follows a classic negative change arc (tragedy). He had legitimate grievances, but pressure and temptation led him to embrace the false belief that power and ego matter more than family and morality."
+ },
+ "ws-013": {
+  "question": "You’re writing a protagonist who is a brilliant surgeon. Which approach creates the most compelling character complexity?",
+  "options": [
+   "She saves lives at work but emotionally destroys everyone close to her because she can’t stop diagnosing people’s weaknesses",
+   "She is excellent at surgery and also excellent at cooking, painting, and martial arts",
+   "She has a fear of spiders that has nothing to do with the medical thriller plot",
+   "She is kind to patients and kind to her family with no internal conflicts"
+  ],
+  "correct": 0,
+  "explanation": "The best flaws create contradiction (healer who harms) and drive plot (her diagnostic compulsion destroys relationships she needs). Skills without tension (option B), irrelevant fears (C), and no conflict (D) don’t generate story."
+ },
+ "ws-015": {
+  "question": "Two characters in your novel are having dinner. Character A is a retired professor; Character B is a streetwise teenager. Which dialogue exchange best demonstrates distinct character voices?",
+  "options": [
+   "A: \"The flavor profile is remarkably nuanced—reminds me of a trattoria in Umbria.\" B: \"Dude, just say it’s good. Why you gotta make everything a lecture?\"",
+   "A: \"This food is good.\" B: \"Yes, I agree, this food is good too.\"",
+   "A: \"Yum, this slaps!\" B: \"Indeed, the cuisine is most satisfactory.\"",
+   "A: \"The food is adequate.\" B: \"The food is adequate as well.\""
+  ],
+  "correct": 0,
+  "explanation": "Option A shows distinct voices through vocabulary (\"flavor profile\" vs. \"dude\"), sentence structure (complex vs. casual), and worldview (cultural reference vs. directness). The other options either lack distinction or reverse expected patterns without justification."
+ },
+ "ws-016": {
+  "question": "You’ve built a character bible for a protagonist whose wound is being abandoned by their father. Which story setup best uses this wound as a plot engine?",
+  "options": [
+   "The character must trust a mentor figure who keeps disappearing without explanation—forcing them to confront their abandonment pattern",
+   "The character goes on a cooking competition show to prove they’re the best chef",
+   "The character solves a murder mystery that has no connection to family or trust",
+   "The character lives happily with a supportive partner and faces no relationship challenges"
+  ],
+  "correct": 0,
+  "explanation": "The best plots force characters to confront their wound. A disappearing mentor directly triggers abandonment fears, creating internal conflict that drives both character arc and plot. The other options don’t connect the wound to the story’s central challenge."
+ },
+ "ws-018": {
+  "question": "Your protagonist tries to convince her boss to fund her project (Goal), her rival undermines her in the meeting (Conflict), and the boss shelves the project entirely (Disaster). What should come next using the Scene & Sequel method?",
+  "options": [
+   "A Sequel: her emotional reaction, followed by weighing her options, followed by a new decision that launches the next scene",
+   "Another Scene immediately: she storms into the rival’s office for a confrontation",
+   "A flashback explaining why the project matters to her",
+   "A time skip to three months later when the project is mysteriously approved"
+  ],
+  "correct": 0,
+  "explanation": "After a Scene’s disaster, the Sequel provides essential emotional processing (reaction), analysis of options (dilemma), and a new choice (decision) that drives the next Scene. Skipping the Sequel makes the character feel robotic; jumping ahead breaks the narrative chain."
+ },
+ "ws-019": {
+  "question": "You’re writing a thriller scene where the protagonist enters a house not knowing a killer is hiding inside. The reader has seen the killer enter earlier. What storytelling technique is creating the tension?",
+  "options": [
+   "Dramatic irony—the reader knows more than the character, making every innocent action feel dangerous",
+   "Foreshadowing—the writer has hinted that something bad will happen eventually",
+   "Flashback—the reader remembers a previous scene with the killer",
+   "Unreliable narration—the protagonist is lying to the reader"
+  ],
+  "correct": 0,
+  "explanation": "This is classic dramatic irony—Hitchcock’s \"bomb under the table.\" The reader’s superior knowledge transforms every mundane action (hanging up a coat, pouring water) into an agonizing moment of suspense."
+ },
+ "ws-021": {
+  "question": "You’re writing the opening chapter of a mystery novel. Which approach best serves the genre while hooking the reader?",
+  "options": [
+   "Open with the detective discovering a body in an unexpected location, raising immediate questions about who, why, and how",
+   "Begin with three pages of the detective’s childhood to explain why they became a detective",
+   "Start with a detailed description of the city where the story takes place",
+   "Open with the detective waking up, making coffee, and driving to work before anything happens"
+  ],
+  "correct": 0,
+  "explanation": "A mystery opening should deliver on the genre promise immediately—a body, a question, a puzzle. Backstory, setting descriptions, and routine scenes can wait until the reader is already invested in the central mystery."
+ },
+ "ws-023": {
+  "question": "In Casablanca, Rick sends Ilsa away with her husband instead of keeping her. What makes this a powerful climax rather than simply a plot twist?",
+  "options": [
+   "It forces Rick to sacrifice what he wants (Ilsa) to become who he needs to be (an idealist who fights for the greater good)",
+   "It surprises the audience because they expected a happy romantic ending",
+   "It sets up a potential sequel where Rick and Ilsa might reunite",
+   "It proves that Rick never really loved Ilsa in the first place"
+  ],
+  "correct": 0,
+  "explanation": "The power of Casablanca’s ending lies in the convergence of external sacrifice and internal transformation. Rick’s choice isn’t just a plot event—it’s the completion of his character arc from cynicism back to idealism, proving that great climaxes are about character, not surprise."
+ },
+ "ws-024": {
+  "question": "You’ve outlined a thriller where the protagonist faces three obstacles in Act 2, but beta readers say the middle feels repetitive. Applying the Plot Architecture principles, what’s the most likely structural problem?",
+  "options": [
+   "The obstacles are similar in type and cost—they need to escalate in stakes and force different character responses",
+   "There aren’t enough obstacles—you need at least ten in Act 2",
+   "The obstacles are too different—they should all relate to the same type of challenge",
+   "The middle needs more flashbacks to break up the repetition"
+  ],
+  "correct": 0,
+  "explanation": "Repetitive middles usually result from obstacles that don’t escalate in cost or type. Each obstacle should demand more from the protagonist than the last and force them to respond differently, revealing new dimensions of character while driving the transformation arc forward."
+ },
+ "ws-026": {
+  "question": "A writer uses five consecutive sentences of nearly identical length and structure. What effect does this create?",
+  "options": [
+   "A droning, monotonous rhythm that loses the reader’s attention—variation is needed to create music",
+   "A powerful, rhythmic effect similar to poetry",
+   "A fast-paced, thriller-like reading experience",
+   "No noticeable effect—readers don’t perceive sentence rhythm"
+  ],
+  "correct": 0,
+  "explanation": "As Gary Provost’s famous passage demonstrates, several sentences of identical length create a monotonous drone. The ear demands variety. Rhythmic prose requires mixing short and long sentences, fragments and flowing phrases, to create the musicality readers feel even when reading silently."
+ },
+ "ws-027": {
+  "question": "A writer describes a character as \"walking slowly through the dark, cold room.\" Which revision best demonstrates strong word choice?",
+  "options": [
+   "\"She shuffled through the room, darkness pressing against the windows, cold seeping through the floorboards\"",
+   "\"She ambulated in a leisurely fashion through the tenebrous, frigid chamber\"",
+   "\"She was walking through the room that was dark and also cold\"",
+   "\"She walked slowly, very slowly, through the extremely dark, incredibly cold room\""
+  ],
+  "correct": 0,
+  "explanation": "\"Shuffled\" replaces \"walked slowly\" with a single precise verb. \"Darkness pressing\" and \"cold seeping\" replace adjectives with active imagery. The other options either inflate vocabulary unnecessarily (B), add weak constructions (C), or pile on intensifiers (D)."
+ },
+ "ws-029": {
+  "question": "Two descriptions of the same kitchen: (A) \"Sunlight warmed the wooden table; coffee steamed beside a sleeping cat.\" (B) \"Sunlight glared off the table; the coffee had gone cold; the cat’s food was untouched.\" What primarily creates the different moods?",
+  "options": [
+   "Detail selection—both describe the same room, but the writer chose different details to create warmth vs. unease",
+   "Sentence length—the second description uses longer sentences",
+   "Figurative language—the first uses more metaphors",
+   "Point of view—the two descriptions are from different characters"
+  ],
+  "correct": 0,
+  "explanation": "The mood shifts entirely through detail selection. \"Warmed\" vs. \"glared,\" \"steamed\" vs. \"gone cold,\" \"sleeping cat\" vs. \"untouched food\"—the writer chose which observations to include, and each choice steered the emotional atmosphere in a specific direction."
+ },
+ "ws-031": {
+  "question": "You’ve imitated Hemingway’s minimalist style and it felt constrictive and unnatural. You imitated Morrison’s maximalist style and it felt liberating and exciting. What does this suggest about your developing voice?",
+  "options": [
+   "Your natural voice likely tends toward rich, layered prose—and you should explore maximalist techniques while developing discipline in editing",
+   "You should force yourself to write only in minimalist style to fix your weakness",
+   "You should abandon minimalism entirely since it doesn’t suit you",
+   "Your voice is identical to Morrison’s and you should copy her directly"
+  ],
+  "correct": 0,
+  "explanation": "Imitation exercises reveal your natural tendencies. Finding maximalism liberating suggests your voice leans rich and layered—but the best writers develop range in both directions. The goal is to expand your toolkit while leaning into your strengths, not to copy anyone or abandon useful techniques."
+ },
+ "ws-032": {
+  "question": "After completing your Style Profile, you realize you default to long, flowing sentences with visual imagery and a warm tone. A thriller scene you’re writing feels sluggish. What’s the best approach?",
+  "options": [
+   "Keep your warm voice but shift to shorter sentences, active verbs, and tactile/auditory imagery for this specific scene—style should serve the moment",
+   "Completely abandon your natural style and write like Lee Child for the entire novel",
+   "Keep your natural flowing style exactly as-is since it’s your voice",
+   "Avoid writing thrillers since they don’t match your style"
+  ],
+  "correct": 0,
+  "explanation": "A mature writer adapts technique to serve the scene while maintaining their core voice. Short sentences and sensory urgency can coexist with your warm, flowing voice—the key is conscious adjustment, not wholesale abandonment of your style or rigid refusal to adapt."
+ },
+ "ws-034": {
+  "question": "In a scene, a character says \"I’m happy for you, really\" while compulsively straightening objects on a table and avoiding eye contact. What creates the subtext?",
+  "options": [
+   "The contradiction between the spoken words (\"happy\") and the physical behavior (compulsive straightening, avoiding eye contact) reveals the character’s true feelings",
+   "The word \"really\" is the subtext because it emphasizes the sincerity",
+   "The objects on the table are symbolic metaphors for the character’s emotions",
+   "The character is lying and the reader has no way to tell"
+  ],
+  "correct": 0,
+  "explanation": "Subtext emerges from the gap between words and actions. The character claims happiness, but their body—compulsive behavior (anxiety), avoiding eye contact (dishonesty or pain)—tells a different story. The reader reads both channels and perceives the truth beneath the surface."
+ },
+ "ws-035": {
+  "question": "Which dialogue exchange best demonstrates effective use of action beats instead of tags?",
+  "options": [
+   "Marcus drummed his fingers on the table. \"We need to talk.\" Elena picked lint from her sleeve. \"Do we?\"",
+   "\"We need to talk,\" Marcus interjected impatiently. \"Do we?\" Elena responded dismissively.",
+   "\"We need to talk,\" he said. \"Do we?\" she said.",
+   "\"We need to talk,\" Marcus drummed-his-fingers-said. \"Do we?\" Elena lint-picked-replied."
+  ],
+  "correct": 0,
+  "explanation": "Option A uses action beats (drumming fingers, picking lint) to simultaneously identify speakers, reveal character (impatience vs. dismissiveness), and create visual texture—all without a single dialogue tag. The actions show what adverbs in option B would tell."
+ },
+ "ws-037": {
+  "question": "A character asks \"Where were you last night?\" and the other responds \"Why are you going through my phone?\" What dialogue conflict technique is being used?",
+  "options": [
+   "The Redirect—answering a question with a different question to seize control of the conversation and avoid being on the defensive",
+   "The Ultimatum—forcing the other character to make a choice",
+   "The Strategic Concession—giving ground to gain leverage",
+   "Open Conflict—both characters directly stating their opposition"
+  ],
+  "correct": 0,
+  "explanation": "The Redirect (answering a question with a question) is a power move that shifts the conversation’s focus and puts the original questioner on the defensive. Instead of answering where they were, the character challenges the questioner’s behavior, seizing conversational control."
+ },
+ "ws-039": {
+  "question": "A character says: \"I’m angry because you forgot my birthday and it makes me feel like you don’t care.\" What dialogue disease is this, and what’s the cure?",
+  "options": [
+   "On-the-nose dialogue—the character is stating emotions directly instead of expressing them through subtext, behavior, and indirect speech",
+   "Info-dumping—the character is sharing too much backstory about birthdays",
+   "Floating dialogue—the scene needs more action beats",
+   "Identical voices—the character sounds the same as everyone else"
+  ],
+  "correct": 0,
+  "explanation": "This is textbook on-the-nose dialogue—the character explicitly names their emotion (\"angry\"), identifies the cause (\"forgot my birthday\"), and states the implication (\"you don’t care\"). The cure is pushing emotion into subtext: let the anger show through clipped speech, sarcasm, or pointed references, not direct declaration."
+ },
+ "ws-040": {
+  "question": "You’ve written a pure-dialogue scene between two characters. A reader says they can’t tell who’s speaking by line 5. What’s the most effective fix?",
+  "options": [
+   "Give each character a distinct vocabulary level, sentence rhythm, and conversational strategy that makes their voice immediately recognizable",
+   "Add \"he said\" and \"she said\" tags to every line",
+   "Have one character always speak in ALL CAPS",
+   "Add narration explaining who’s speaking at the start of each line"
+  ],
+  "correct": 0,
+  "explanation": "In pure dialogue, speaker identification comes from voice distinction—different vocabulary, sentence patterns, and conversational tactics. Tags and narration are crutches the exercise is designed to eliminate. Distinct voices solve the problem at the root level."
+ },
+ "ws-042": {
+  "question": "A writer describes a character entering a room with three paragraphs of visual detail before any action begins. What would be the most effective revision?",
+  "options": [
+   "Weave sensory details into the character's actions throughout the scene, using telling details rather than exhaustive description",
+   "Add more visual details to make the description even more complete",
+   "Cut all description and start with dialogue instead",
+   "Move the description to the end of the scene"
+  ],
+  "correct": 0,
+  "explanation": "Layering sensory details into action maintains narrative momentum while building the world. Readers absorb setting best when it arrives naturally through character experience, not in static blocks."
+ },
+ "ws-043": {
+  "question": "A writer wants to set their novel in a city they've never visited. What approach best creates authentic sense of place?",
+  "options": [
+   "Skip research and rely on imagination",
+   "Copy descriptions from travel guides",
+   "Research extensively for facts, then filter through a character's subjective experience",
+   "Change the setting to a city they know"
+  ],
+  "correct": 2,
+  "explanation": "Combining factual research with imaginative empathy creates the lived-in quality that distinguishes fiction from travel writing."
+ },
+ "ws-044": {
+  "question": "A writer wants to create creeping dread as a character enters their childhood home. Which technique combination is most effective?",
+  "options": [
+   "Long, flowing sentences with Latinate vocabulary",
+   "Writing \"The house was scary and he felt afraid\"",
+   "Short sentences with Anglo-Saxon diction, selective detail (stopped clock, dust on photo), and one contrasting warm memory",
+   "Exhaustive room-by-room description"
+  ],
+  "correct": 2,
+  "explanation": "Effective dread combines clipped rhythm, heavy diction, carefully selected atmospheric details, and contrast. One warm memory makes present emptiness more painful."
+ },
+ "ws-046": {
+  "question": "A thriller writer wants to maximize tension in a deadline scene. Which temporal technique is most effective?",
+  "options": [
+   "Set the scene across several weeks",
+   "Use real-time narration with a ticking clock as obstacles mount",
+   "Set the scene in a timeless, dreamlike state",
+   "Skip the journey and start after arrival"
+  ],
+  "correct": 1,
+  "explanation": "Real-time narration with a ticking clock creates maximum urgency because readers experience time at the same rate as the character."
+ },
+ "ws-047": {
+  "question": "A writer wants to show a controlling perfectionist whose life is unraveling. Which environmental detail conveys both traits?",
+  "options": [
+   "A messy room with clothes everywhere",
+   "A pristine living room with one shelf where books are arranged by color -- except the last three are jammed in sideways, spines cracked",
+   "A character thinking \"I need to be more organized\"",
+   "A tidy desk with a motivational poster"
+  ],
+  "correct": 1,
+  "explanation": "The pristine room with one shelf in disarray shows both perfectionism (everything else controlled) and unraveling (breakdown leaking through). One image does the work of paragraphs of psychological narration."
+ },
+ "ws-048": {
+  "question": "You've written a scene during a thunderstorm, but a beta reader says the setting feels like \"wallpaper.\" What's the most likely problem?",
+  "options": [
+   "The storm was described in the opening but then forgotten as characters took over",
+   "The storm wasn't dramatic enough",
+   "The reader doesn't like weather descriptions",
+   "The scene needed more dialogue"
+  ],
+  "correct": 0,
+  "explanation": "The most common \"wallpaper setting\" problem is establishing the environment once then abandoning it. A storm mentioned in paragraph one but ignored afterward isn't a setting -- it's a label."
+ },
+ "ws-050": {
+  "question": "A writer's reverse outline reveals three consecutive scenes where the protagonist reflects on their relationship problems. What's the best revision approach?",
+  "options": [
+   "Polish all three scenes with better prose",
+   "Combine the best elements into one scene and cut the other two",
+   "Add action sequences between them to improve pacing",
+   "Move all three to the end of the story"
+  ],
+  "correct": 1,
+  "explanation": "Three consecutive reflective scenes indicate structural redundancy. Combining the best elements into one scene eliminates repetition while preserving the important emotional content."
+ },
+ "ws-051": {
+  "question": "Which revision of this sentence is most effective? Original: \"She noticed that she felt a growing sense of unease as she looked out and saw the dark clouds gathering slowly on the distant horizon.\"",
+  "options": [
+   "She noticed dark clouds gathering on the horizon and felt uneasy.",
+   "Dark clouds massed on the horizon.",
+   "She felt very uneasy when she noticed the slowly gathering dark storm clouds far away on the distant horizon line.",
+   "Looking out, she noticed that she was feeling a sense of growing unease about the clouds."
+  ],
+  "correct": 1,
+  "explanation": "\"Dark clouds massed on the horizon\" cuts filter words (\"noticed,\" \"felt\"), redundant modifiers (\"slowly,\" \"distant\"), and stage directions (\"looked out\"), trusting the reader to feel the unease from the image itself."
+ },
+ "ws-052": {
+  "question": "Which revision best demonstrates the \"power position\" principle of placing the most important element at the end?",
+  "options": [
+   "\"She was surprised to find, after all those years, that the letter was still there.\"",
+   "\"The letter was still there, she found, surprisingly, after all those years.\"",
+   "\"After all those years, she opened the drawer. The letter was still there.\"",
+   "\"Surprisingly, after all those years, the letter she found was still there in the drawer.\""
+  ],
+  "correct": 2,
+  "explanation": "The two-sentence version places \"still there\" at the power position of the final sentence, after the dramatic pause of the period. The short second sentence creates emphasis through contrast with the longer first sentence."
+ },
+ "ws-053": {
+  "question": "Three out of four beta readers say they lost interest in the middle of your novel. One suggests adding more action scenes. What's the best response?",
+  "options": [
+   "Add action scenes as suggested",
+   "Ignore the feedback since one reader didn't have the problem",
+   "Acknowledge the pacing problem (three readers agree) but diagnose the cause yourself rather than following one reader's suggested fix",
+   "Rewrite the entire middle section from scratch"
+  ],
+  "correct": 2,
+  "explanation": "Three readers flagging the same problem confirms it's real. But readers diagnose problems better than they prescribe solutions. The author should analyze WHY the middle sags (stakes drop? subplot bloat?) and apply their own craft knowledge to fix it."
+ },
+ "ws-054": {
+  "question": "In a developmental edit, you notice your protagonist's character arc resolves in chapter 15 of 20. The last five chapters deal with plot logistics. What's the problem?",
+  "options": [
+   "The plot logistics are important and should stay",
+   "The character arc should resolve later, or the story should end sooner -- emotional resolution and plot resolution should align near the climax",
+   "Add a new character arc for the last five chapters",
+   "The character arc should resolve earlier to give the reader time to process"
+  ],
+  "correct": 1,
+  "explanation": "When the character arc resolves before the plot, the remaining chapters feel anticlimactic. Emotional and plot resolution should converge near the climax. Either restructure so the arc resolves later, or trim the ending."
+ },
+ "ws-055": {
+  "question": "You've revised your manuscript twelve times and find yourself changing sentences back to earlier versions. What should you do?",
+  "options": [
+   "Keep revising until it's perfect",
+   "Recognize that you've likely reached the point of diminishing returns and declare the manuscript done",
+   "Start the entire project over from scratch",
+   "Hire a professional editor to do three more revision passes"
+  ],
+  "correct": 1,
+  "explanation": "Changing things back to previous versions is a clear signal of over-revision. At this point, further revision makes the prose different but not better. Declare it done and move to the next phase (querying, submission, or publication)."
+ },
+ "ws-056": {
+  "question": "You start revising and immediately begin polishing sentences in chapter one. A revision coach would say you're making what mistake?",
+  "options": [
+   "You should always start revision with structural analysis, not line editing -- you might polish sentences in scenes that need to be cut entirely",
+   "You should start with the last chapter instead",
+   "Line editing should always come first",
+   "You should only revise once, not in phases"
+  ],
+  "correct": 0,
+  "explanation": "Starting with line editing before structural revision wastes effort. If structural analysis reveals that a scene should be cut or combined, all your careful line editing is lost. Always move from large-scale to small-scale revision."
+ },
+ "ws-058": {
+  "question": "A writer's prose is beautifully crafted but beta readers say the plot moves too slowly. What's the best approach?",
+  "options": [
+   "Abandon literary ambitions and write a pure genre novel",
+   "Ignore the feedback -- literary fiction is supposed to be slow",
+   "Study upmarket fiction to learn how to maintain literary prose quality while improving plot momentum",
+   "Cut all descriptive passages to speed up the pacing"
+  ],
+  "correct": 2,
+  "explanation": "The upmarket approach blends literary quality with commercial pacing. Writers like Donna Tartt and Kazuo Ishiguro prove that beautiful prose and compelling plots are not mutually exclusive."
+ },
+ "ws-060": {
+  "question": "A writer has a story idea about a single moment of revelation between two characters. Which form is likely the best fit?",
+  "options": [
+   "A novel, because more pages means more impact",
+   "A short story or flash fiction, because the single-moment epiphany is the form's greatest strength",
+   "A screenplay, because visual media handles revelation better",
+   "A series of novels to build up to the moment"
+  ],
+  "correct": 1,
+  "explanation": "The single moment of revelation -- what Joyce called the \"epiphany\" -- is the short story's specialty. Expanding it to novel length would dilute the concentrated impact. Compression amplifies resonance."
+ },
+ "ws-061": {
+  "question": "A writer's first book in a planned trilogy ends on a cliffhanger with no plot resolution. Beta readers are frustrated. What's the core problem?",
+  "options": [
+   "Cliffhangers are always bad",
+   "The first book isn't functioning as a complete story -- it needs its own resolved arc even while setting up the trilogy",
+   "The writer should publish all three books simultaneously",
+   "Beta readers just need to be more patient"
+  ],
+  "correct": 1,
+  "explanation": "Each book must work as a complete story. A cliffhanger ending is fine if the book's internal conflict has been resolved while a larger arc question remains open. Pure cliffhangers with no resolution feel like reading an incomplete novel."
+ },
+ "ws-063": {
+  "question": "A prose writer adapts their novel into a screenplay and realizes a key emotional revelation in chapter 5 relies entirely on internal monologue. How should they handle this?",
+  "options": [
+   "Add voiceover narration to preserve the internal monologue",
+   "Find a visual or behavioral way to externalize the emotion -- a gesture, an action, a reaction shot, or a piece of dialogue that reveals the internal state",
+   "Cut the revelation entirely since film can't do interiority",
+   "Write the internal monologue as on-screen text"
+  ],
+  "correct": 1,
+  "explanation": "Great screenwriting externalizes internal states through behavior, action, and dialogue. Finding the visual equivalent of an emotional revelation is a core adaptation skill -- and often strengthens the scene in the prose version too."
+ },
+ "ws-064": {
+  "question": "After writing the same story as literary fiction, a thriller, and a romance, a writer notices their thriller version is the weakest. What does this suggest?",
+  "options": [
+   "They should never write thrillers",
+   "They need to read more thrillers to internalize the genre's conventions, pacing, and reader expectations",
+   "Thrillers are a lesser genre that doesn't suit literary writers",
+   "They should combine all three versions into one story"
+  ],
+  "correct": 1,
+  "explanation": "Weakness in a genre typically means insufficient familiarity with its conventions. Reading widely in the genre -- absorbing its pacing, stakes, and reader expectations -- is the most effective remedy. Every genre is a learnable craft."
+ },
+ "ws-066": {
+  "question": "A query letter begins: \"What would you do if you discovered your entire life was a lie? My novel explores themes of identity, truth, and the nature of reality.\" What's wrong with this opening?",
+  "options": [
+   "It uses a rhetorical question and vague thematic language instead of specific character, conflict, and stakes",
+   "It's too short",
+   "It should mention the word count first",
+   "Nothing -- this is a strong opening"
+  ],
+  "correct": 0,
+  "explanation": "Rhetorical questions and abstract themes are the two most common query mistakes. Agents want specific characters with specific problems. \"Elena discovers her birth certificate is forged\" is infinitely more compelling than \"What if your life was a lie?\""
+ },
+ "ws-068": {
+  "question": "A self-published author's first book has sold only 50 copies in three months despite good reviews. What's the most strategic next step?",
+  "options": [
+   "Give up on self-publishing and try traditional publishing",
+   "Spend $5,000 on Facebook advertising",
+   "Write and publish the second book in the series, then use the first book as a discounted or free reader magnet to drive series sales",
+   "Rewrite the first book entirely"
+  ],
+  "correct": 2,
+  "explanation": "Self-publishing income is built on series and backlist. A single book rarely generates significant sales. Writing book two and using book one as a loss leader is the proven strategy for building momentum."
+ },
+ "ws-070": {
+  "question": "A debut novelist receives a $15,000 advance. Their book earns $10,000 in royalties in the first year. How much additional royalty income do they receive?",
+  "options": [
+   "$10,000",
+   "$25,000",
+   "$0 -- the book hasn't earned out its advance yet",
+   "$5,000"
+  ],
+  "correct": 2,
+  "explanation": "Advances are paid against future royalties. The author doesn't receive additional royalties until the book earns more than the $15,000 advance. With only $10,000 in royalties, they still have $5,000 to earn out before seeing additional payments."
+ },
+ "ws-071": {
+  "question": "A writer's career plan focuses entirely on \"get published by a Big Five publisher within two years.\" What's the problem with this plan?",
+  "options": [
+   "Two years is too short",
+   "It's an outcome goal dependent on factors the writer can't control -- a better plan focuses on process goals (completing manuscripts, building craft, making submissions) that the writer controls directly",
+   "Big Five publishers don't accept new authors",
+   "The plan should focus on self-publishing instead"
+  ],
+  "correct": 1,
+  "explanation": "Outcome goals (publication, awards, sales) depend on external factors. Process goals (daily writing, revision passes, submissions made) are within the writer's control. A good plan uses process goals as milestones toward outcome aspirations."
+ },
+ "ws-072": {
+  "question": "A writer has completed their manuscript, written a query letter, and researched agents. They've been \"about to submit\" for three months. What's most likely holding them back?",
+  "options": [
+   "The manuscript isn't ready yet",
+   "Fear of rejection -- the psychological barrier of submission is real, and the only cure is action",
+   "They need to do more research first",
+   "They should wait for a better time to submit"
+  ],
+  "correct": 1,
+  "explanation": "When preparation is complete but action doesn't follow, fear of rejection is almost always the cause. There is no \"perfect time\" to submit. The only way to overcome submission anxiety is to submit. The first query is the hardest; it gets easier with practice."
+ },
+ "ws-074": {
+  "question": "A writer has been stuck on chapter 10 for three weeks. They know the story well and have written 50,000 words already. They sit at the desk daily but can't make progress on this specific scene. What type of block is this most likely?",
+  "options": [
+   "Burnout block -- they need to rest",
+   "Direction or structural block -- something about this scene or the story's path may be wrong, and their creative instinct is refusing to continue",
+   "Perfectionism block -- they need to lower their standards",
+   "Life block -- external circumstances are the problem"
+  ],
+  "correct": 1,
+  "explanation": "When an experienced writer who has been productive gets stuck on a specific scene, it often signals a structural problem. The creative subconscious recognizes that something is wrong before the conscious mind does. Stepping back to re-examine the scene, the preceding scenes, or the story direction often reveals the issue."
+ },
+ "ws-075": {
+  "question": "A writer feels creatively drained and hasn't had a good idea in weeks. They're spending all their time writing and revising. What stage of the creative process are they likely neglecting?",
+  "options": [
+   "Verification -- they need to revise more carefully",
+   "Preparation and incubation -- they need to read, experience, and give their subconscious time to process without constant active work",
+   "Illumination -- they need to try harder to have ideas",
+   "They're not neglecting any stage -- creativity just runs out"
+  ],
+  "correct": 1,
+  "explanation": "Creative depletion usually means the preparation well is empty (not enough input) or incubation time is insufficient (too much active work, no mental downtime). Reading, experiencing, and resting are not procrastination -- they're essential stages of the creative process."
+ },
+ "ws-077": {
+  "question": "A writer reads exclusively within their own genre. A mentor suggests reading more widely. Why?",
+  "options": [
+   "To find new genres to write in",
+   "Each genre teaches specific craft skills -- thrillers teach pacing, literary fiction teaches prose, romance teaches emotional arcs -- and cross-genre reading creates a more versatile writer",
+   "Reading within your genre is lazy",
+   "Wide reading impresses agents"
+  ],
+  "correct": 1,
+  "explanation": "Different genres excel at different craft elements. A literary fiction writer who reads thrillers learns about pacing and stakes. A thriller writer who reads literary fiction learns about prose quality and character depth. Cross-genre reading creates versatility."
+ },
+ "ws-079": {
+  "question": "A mid-career writer who has published several successful books in the same genre feels increasingly bored with their work. What's the healthiest response?",
+  "options": [
+   "Keep writing the same genre since it's proven successful",
+   "Quit writing entirely",
+   "Allow creative evolution -- explore new genres, forms, or themes to reignite passion, even if it means taking commercial risks",
+   "Write faster to push through the boredom"
+  ],
+  "correct": 2,
+  "explanation": "Boredom in mid-career often signals the need for creative evolution. The writers with the longest, most vital careers are those who take creative risks and evolve their work, even when it means leaving a comfortable success formula."
+ },
+ "ws-080": {
+  "question": "A writer finishes a comprehensive writing course and feels overwhelmed by all the techniques and rules they've learned. What's the most important thing to remember?",
+  "options": [
+   "Master every technique before writing anything",
+   "Forget everything you learned and just write from instinct",
+   "Craft knowledge becomes instinct through practice -- write consistently, and the techniques will integrate into your natural process over time",
+   "Focus only on the one technique that feels most natural"
+  ],
+  "correct": 2,
+  "explanation": "Craft knowledge is like learning to drive -- at first, you consciously think about every action. With practice, it becomes automatic. The techniques integrate into your writing instinct through the daily practice of writing. Trust the process and keep showing up."
+ }
+}

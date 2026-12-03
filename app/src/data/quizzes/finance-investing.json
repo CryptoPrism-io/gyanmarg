@@ -1,0 +1,794 @@
+{
+ "fi-009": {
+  "question": "Which of the following is generally considered the primary benefit of diversifying investments across different asset classes?",
+  "options": [
+   "To reduce overall portfolio risk for a given level of expected return.",
+   "To guarantee higher returns than investing in a single asset class.",
+   "To eliminate all investment risk from a portfolio.",
+   "To simplify the investment management process."
+  ],
+  "correct": 0,
+  "explanation": "Diversification across asset classes, as highlighted by Modern Portfolio Theory, aims to reduce portfolio volatility and risk by combining assets that don't move in perfect lockstep, rather than guaranteeing higher returns or eliminating all risk. It also adds complexity, not simplicity."
+ },
+ "fi-010": {
+  "question": "What is the primary difference between common stock and preferred stock?",
+  "options": [
+   "Common stock generally has voting rights, while preferred stock typically does not but offers fixed dividends and priority in liquidation.",
+   "Preferred stock offers higher capital appreciation potential, while common stock is more stable.",
+   "Common stock is traded on the NYSE, while preferred stock is only traded on the NASDAQ.",
+   "Preferred stock holders are guaranteed to make a profit, unlike common stock holders."
+  ],
+  "correct": 0,
+  "explanation": "Common stock typically grants voting rights and offers greater growth potential, while preferred stock usually lacks voting rights but provides fixed dividend payments and a higher claim on company assets in the event of liquidation. Neither stock type guarantees profit."
+ },
+ "fi-011": {
+  "question": "What is the relationship between bond prices and interest rates?",
+  "options": [
+   "They have an inverse relationship: when interest rates rise, bond prices generally fall, and vice-versa.",
+   "They have a direct relationship: when interest rates rise, bond prices generally rise, and vice-versa.",
+   "There is no direct relationship between bond prices and interest rates.",
+   "Bond prices are only affected by the issuer's credit rating, not interest rates."
+  ],
+  "correct": 0,
+  "explanation": "Bond prices and interest rates (or yields) have an inverse relationship. When prevailing interest rates rise, existing bonds with lower coupon rates become less attractive, causing their market prices to fall to increase their effective yield. Conversely, falling interest rates cause bond prices to rise."
+ },
+ "fi-012": {
+  "question": "Which of the following is a key characteristic of Real Estate Investment Trusts (REITs)?",
+  "options": [
+   "They are publicly traded companies that own or finance income-producing real estate and are required to distribute most of their income as dividends.",
+   "They are private funds that require high minimum investments and are illiquid.",
+   "They directly manage individual rental properties on behalf of investors.",
+   "They primarily invest in undeveloped land for speculative purposes."
+  ],
+  "correct": 0,
+  "explanation": "REITs are publicly traded companies that invest in real estate, offering liquidity to investors. A key regulatory requirement for REITs is to distribute at least 90% of their taxable income to shareholders annually in the form of dividends, making them attractive for income-seeking investors."
+ },
+ "fi-013": {
+  "question": "What is a primary advantage of investing in an index fund or ETF compared to an actively managed mutual fund?",
+  "options": [
+   "Lower expense ratios due to their passive management strategy.",
+   "Guaranteed higher returns than the market index they track.",
+   "The ability to consistently outperform the market through active stock picking.",
+   "They only invest in high-growth companies, ensuring rapid capital appreciation."
+  ],
+  "correct": 0,
+  "explanation": "Index funds and ETFs typically have significantly lower expense ratios because they simply aim to replicate the performance of a market index rather than employing expensive research teams for active stock picking. They do not guarantee higher returns or specific growth rates, and their goal is to match, not consistently outperform, the market."
+ },
+ "fi-014": {
+  "question": "What is a primary way individual investors typically gain exposure to commodity markets without physically owning the raw materials?",
+  "options": [
+   "Through futures contracts, which are agreements to buy or sell a commodity at a future date and price.",
+   "By purchasing shares of companies that consume commodities, rather than producing them.",
+   "By investing in municipal bonds that fund commodity infrastructure projects.",
+   "Through direct ownership of large quantities of physical commodities in warehouses."
+  ],
+  "correct": 0,
+  "explanation": "Individual investors most commonly gain exposure to commodities through financial instruments like futures contracts, commodity ETFs, or mutual funds that invest in commodity-linked derivatives. Direct physical ownership is usually impractical due to storage and logistical challenges."
+ },
+ "fi-015": {
+  "question": "According to research on asset allocation, what is generally considered the most important determinant of a portfolio's long-term returns?",
+  "options": [
+   "The strategic allocation of investments across different asset classes.",
+   "The ability to consistently pick individual stocks that outperform the market.",
+   "Timing the market by buying low and selling high.",
+   "Investing exclusively in high-growth, speculative assets."
+  ],
+  "correct": 0,
+  "explanation": "Research by Brinson, Hood, and Beebower, among others, indicates that asset allocation—the decision of how to distribute investments among different asset classes—is the primary driver of long-term portfolio returns and risk, far more than individual security selection or market timing."
+ },
+ "fi-016": {
+  "question": "What does a wide bid-ask spread for a security generally indicate?",
+  "options": [
+   "Lower liquidity and potentially higher transaction costs for investors.",
+   "Higher liquidity and lower transaction costs for investors.",
+   "That the security is exclusively traded in the primary market.",
+   "That the security's price is guaranteed to rise in the near future."
+  ],
+  "correct": 0,
+  "explanation": "A wide bid-ask spread typically indicates lower liquidity for a security, meaning there are fewer buyers and sellers, or less volume at various price points. This results in higher transaction costs for investors, as they pay more when buying (at the ask) and receive less when selling (at the bid)."
+ },
+ "fi-017": {
+  "question": "What is the primary goal of fundamental analysis?",
+  "options": [
+   "To determine a security's intrinsic value",
+   "To predict future stock prices based on historical patterns",
+   "To analyze market sentiment and trading volumes",
+   "To identify short-term price fluctuations for quick gains"
+  ],
+  "correct": 0,
+  "explanation": "The primary goal of fundamental analysis is to determine a security's intrinsic value by examining a company's financial health, management, and economic outlook. This helps investors make informed decisions about whether a stock is undervalued or overvalued, rather than relying on market speculation."
+ },
+ "fi-018": {
+  "question": "What does \"Net Income\" on an income statement represent?",
+  "options": [
+   "The total cash generated by the company's operations",
+   "The company's profit after all expenses, including taxes and interest, have been deducted",
+   "The total revenue before any expenses are considered",
+   "The amount of money the company has in its bank accounts"
+  ],
+  "correct": 1,
+  "explanation": "Net Income, often called the \"bottom line,\" represents the company's total profit after all expenses, including operating costs, interest, and taxes, have been deducted from its revenues. It's a key measure of a company's profitability over an accounting period."
+ },
+ "fi-019": {
+  "question": "Which of the following best describes the fundamental accounting equation?",
+  "options": [
+   "Revenue - Expenses = Net Income",
+   "Assets = Liabilities + Shareholder's Equity",
+   "Cash Flow from Operations + Cash Flow from Investing + Cash Flow from Financing = Net Change in Cash",
+   "Gross Profit - Operating Expenses = Operating Income"
+  ],
+  "correct": 1,
+  "explanation": "The fundamental accounting equation is Assets = Liabilities + Shareholder's Equity. This equation forms the basis of the balance sheet, ensuring that a company's resources (assets) are always equal to the claims against those resources (liabilities and equity)."
+ },
+ "fi-020": {
+  "question": "Which section of the cash flow statement would show the cash used by a company to purchase new machinery?",
+  "options": [
+   "Cash Flow from Operating Activities",
+   "Cash Flow from Investing Activities",
+   "Cash Flow from Financing Activities",
+   "Net Income"
+  ],
+  "correct": 1,
+  "explanation": "The purchase of new machinery is considered an investment in long-term assets, and thus, the cash outflow for this activity would be reported under Cash Flow from Investing Activities (CFI). This section reflects a company's capital expenditures and other investment decisions."
+ },
+ "fi-021": {
+  "question": "A company has Current Assets of $200M and Current Liabilities of $100M. What is its Current Ratio, and what does it primarily indicate?",
+  "options": [
+   "0.5; High solvency",
+   "2.0; Strong liquidity",
+   "2.0; High profitability",
+   "0.5; Poor efficiency"
+  ],
+  "correct": 1,
+  "explanation": "The Current Ratio is calculated as Current Assets / Current Liabilities. In this case, $200M / $100M = 2.0. This ratio primarily indicates a company's liquidity, or its ability to meet its short-term financial obligations. A ratio of 2.0 generally suggests strong liquidity."
+ },
+ "fi-022": {
+  "question": "Which of the following would be considered a strong indicator of a company having a competitive moat based on \"network effects\"?",
+  "options": [
+   "Owning numerous valuable patents for its technology",
+   "Having significantly lower production costs than its rivals",
+   "Its product becoming more valuable as more people use it",
+   "Customers facing high costs or inconvenience when switching to a competitor"
+  ],
+  "correct": 2,
+  "explanation": "Network effects occur when the value of a product or service increases as more people use it. This creates a strong competitive moat because new users are incentivized to join the largest network, making it difficult for new competitors to gain traction, even with a superior product."
+ },
+ "fi-023": {
+  "question": "Which valuation method relies on projecting a company's future free cash flows and discounting them back to the present?",
+  "options": [
+   "Dividend Discount Model (DDM)",
+   "Price-to-Earnings (P/E) Ratio",
+   "Discounted Cash Flow (DCF) Analysis",
+   "Current Ratio Analysis"
+  ],
+  "correct": 2,
+  "explanation": "Discounted Cash Flow (DCF) analysis is a primary method for estimating intrinsic value by projecting a company's future free cash flows and then discounting them back to their present value. This method aims to determine the value of an investment based on its expected future cash generation."
+ },
+ "fi-024": {
+  "question": "Based on the GreenTech Innovations Inc. (GTI) challenge scenario, what is a notable positive qualitative factor and a potential quantitative concern?",
+  "options": [
+   "Positive: Strong cash flow from operations; Concern: High long-term debt.",
+   "Positive: Strong brand and patents (moat); Concern: High inventory relative to current assets.",
+   "Positive: High Net Income growth; Concern: Negative cash flow from financing.",
+   "Positive: Low Current Liabilities; Concern: Rapidly rising Revenue."
+  ],
+  "correct": 1,
+  "explanation": "GTI boasts a strong brand and patents, which are competitive moats protecting its business. Quantitatively, its inventory ($80M) makes up a significant portion of its current assets ($150M), which could be a concern for liquidity if inventory isn't turning over quickly, especially in a fast-changing tech sector. While long-term debt is present, the immediate concern from the given data is the inventory composition of current assets."
+ },
+ "fi-025": {
+  "question": "Which economist is credited with introducing Modern Portfolio Theory (MPT) in 1952?",
+  "options": [
+   "Harry Markowitz",
+   "William F. Sharpe",
+   "Eugene Fama",
+   "Robert Shiller"
+  ],
+  "correct": 0,
+  "explanation": "Harry Markowitz published his seminal paper 'Portfolio Selection' in 1952, laying the mathematical foundation for Modern Portfolio Theory. His work demonstrated how diversification could optimize a portfolio's risk-return profile."
+ },
+ "fi-026": {
+  "question": "What does a portfolio on the Efficient Frontier represent?",
+  "options": [
+   "The highest possible expected return for a given level of risk, or the lowest possible risk for a given expected return.",
+   "A portfolio consisting only of risk-free assets.",
+   "A portfolio that has historically outperformed the market average.",
+   "The maximum risk an investor is willing to take for any return."
+  ],
+  "correct": 0,
+  "explanation": "The Efficient Frontier represents portfolios that are optimized, meaning they provide the best possible return for a specific level of risk, or the lowest possible risk for a specific level of return. Any portfolio below this frontier is considered suboptimal."
+ },
+ "fi-027": {
+  "question": "What does a correlation coefficient of +1 between two assets imply?",
+  "options": [
+   "Their returns move perfectly in the same direction, offering no diversification benefit.",
+   "Their returns move perfectly in opposite directions, offering maximum diversification.",
+   "Their returns have no linear relationship, providing moderate diversification.",
+   "One asset's return causes the other asset's return."
+  ],
+  "correct": 0,
+  "explanation": "A correlation coefficient of +1 indicates perfect positive correlation, meaning the returns of the two assets move in lockstep. In this scenario, combining them offers no reduction in portfolio risk through diversification because their movements are identical."
+ },
+ "fi-028": {
+  "question": "According to studies like Brinson, Hood, and Beebower (1986), what is the most significant determinant of a portfolio's long-term performance?",
+  "options": [
+   "Asset allocation strategy",
+   "Individual stock selection",
+   "Market timing",
+   "Fund manager's skill"
+  ],
+  "correct": 0,
+  "explanation": "The Brinson, Hood, and Beebower study, among others, famously concluded that asset allocation accounts for the vast majority of a portfolio's return variability and overall performance, overshadowing individual security selection or market timing."
+ },
+ "fi-029": {
+  "question": "Which of the following is the primary benefit of including assets with low or negative correlation in a diversified portfolio?",
+  "options": [
+   "It reduces the overall volatility and risk of the portfolio.",
+   "It guarantees higher returns than a concentrated portfolio.",
+   "It allows for more frequent trading and market timing.",
+   "It eliminates all systematic market risk."
+  ],
+  "correct": 0,
+  "explanation": "The primary benefit of combining assets with low or negative correlation is the reduction of overall portfolio volatility and risk. Their differing movements tend to offset each other, smoothing out portfolio returns without necessarily sacrificing expected return. It does not eliminate systematic risk, which is market-wide risk."
+ },
+ "fi-030": {
+  "question": "What is the primary purpose of rebalancing a portfolio?",
+  "options": [
+   "To restore the portfolio to its target asset allocation and maintain its intended risk level.",
+   "To actively time the market by buying low and selling high based on short-term forecasts.",
+   "To always increase the allocation to the best-performing assets.",
+   "To minimize transaction costs by avoiding frequent trades."
+  ],
+  "correct": 0,
+  "explanation": "Rebalancing is primarily done to bring a portfolio back to its predetermined target asset allocation. This ensures that the portfolio's risk profile remains consistent with the investor's goals and prevents any single asset class from dominating due to strong performance, which could increase overall risk."
+ },
+ "fi-031": {
+  "question": "Which behavioral bias describes an investor's tendency to feel the pain of a loss more acutely than the pleasure of an equivalent gain?",
+  "options": [
+   "Loss Aversion",
+   "Confirmation Bias",
+   "Herding Behavior",
+   "Anchoring"
+  ],
+  "correct": 0,
+  "explanation": "Loss aversion is a well-documented cognitive bias where individuals prefer avoiding losses to acquiring equivalent gains. This can lead investors to hold onto losing investments too long or sell winning investments too soon, deviating from their rational investment plan."
+ },
+ "fi-032": {
+  "question": "For Sarah, a 40-year-old with a moderate-to-aggressive risk tolerance and a 25-year time horizon, which strategic asset allocation would generally be most appropriate for long-term growth with managed risk?",
+  "options": [
+   "75% Stocks / 20% Bonds / 5% Alternatives",
+   "30% Stocks / 65% Bonds / 5% Cash",
+   "95% Stocks / 5% Cash",
+   "50% Stocks / 50% Bonds"
+  ],
+  "correct": 0,
+  "explanation": "Given Sarah's 25-year time horizon and moderate-to-aggressive risk tolerance, a higher allocation to stocks (around 70-80%) is generally appropriate for long-term growth. The remaining allocation to bonds and alternatives provides diversification and risk management, making 75% Stocks / 20% Bonds / 5% Alternatives a suitable balance for her profile."
+ },
+ "fi-033": {
+  "question": "What is the primary goal of financial valuation for an investor?",
+  "options": [
+   "To estimate a company's intrinsic value to identify investment opportunities.",
+   "To predict short-term stock price movements accurately.",
+   "To determine the market's current sentiment towards a company.",
+   "To calculate the company's historical earnings per share."
+  ],
+  "correct": 0,
+  "explanation": "The primary goal of financial valuation is to estimate a company's intrinsic value. This allows investors to compare that value to the current market price and identify potential undervalued or overvalued investment opportunities, rather than merely speculating on price movements or market sentiment."
+ },
+ "fi-034": {
+  "question": "What is the primary reason for discounting future cash flows in a DCF model?",
+  "options": [
+   "To account for the time value of money, meaning money today is worth more than the same amount in the future.",
+   "To adjust for inflation, making future cash flows comparable to present-day values.",
+   "To subtract taxes from the projected earnings.",
+   "To ensure the model always produces a positive valuation."
+  ],
+  "correct": 0,
+  "explanation": "The primary reason for discounting future cash flows is to account for the time value of money. A dollar received today is worth more than a dollar received in the future because it can be invested and earn a return over time. The discount rate reflects this opportunity cost and the risk associated with receiving future cash flows."
+ },
+ "fi-035": {
+  "question": "Which of the following is a key advantage of using Comparable Company Analysis (CCA) over a Discounted Cash Flow (DCF) model?",
+  "options": [
+   "CCA is more reflective of current market sentiment and observable data.",
+   "CCA provides a more precise intrinsic value independent of market fluctuations.",
+   "CCA is less sensitive to assumptions about future growth rates.",
+   "CCA is always more accurate for companies with negative free cash flows."
+  ],
+  "correct": 0,
+  "explanation": "CCA's main advantage is its reliance on observable market data and current market sentiment, making it a quick and intuitive method. DCF, while theoretically robust, is more sensitive to subjective assumptions about future growth and discount rates, and aims for an intrinsic value independent of market sentiment."
+ },
+ "fi-036": {
+  "question": "For which type of company is the Dividend Discount Model (DDM) generally *least* appropriate?",
+  "options": [
+   "A high-growth technology startup that reinvests all earnings and pays no dividends.",
+   "A mature utility company with a long history of stable, increasing dividend payments.",
+   "A consumer staples company with predictable earnings and a consistent dividend policy.",
+   "A real estate investment trust (REIT) that legally must distribute a high percentage of its earnings as dividends."
+  ],
+  "correct": 0,
+  "explanation": "The DDM is least appropriate for companies that do not pay dividends, like many high-growth technology startups that reinvest all their earnings back into the business. The model relies on the expectation of future dividend payments to derive its valuation."
+ },
+ "fi-037": {
+  "question": "You are valuing a mature, stable manufacturing company that consistently pays dividends and has minimal growth prospects. Which valuation method would likely be the *most* straightforward and appropriate as a primary approach?",
+  "options": [
+   "Dividend Discount Model (DDM)",
+   "Discounted Cash Flow (DCF) with highly variable growth rates.",
+   "Price-to-Sales (P/S) ratio, as earnings are highly volatile.",
+   "Sum-of-Parts (SOTP) valuation, as it's a complex conglomerate."
+  ],
+  "correct": 0,
+  "explanation": "For a mature, stable company with consistent dividend payments and minimal growth, the Dividend Discount Model (DDM), particularly the Gordon Growth Model, is often the most straightforward and appropriate primary valuation method. Its core assumptions align well with such a company's profile."
+ },
+ "fi-038": {
+  "question": "According to Benjamin Graham, what is the primary purpose of applying a \"margin of safety\" in investing?",
+  "options": [
+   "To provide a buffer against potential errors in valuation and unforeseen events.",
+   "To ensure the investor always buys stocks that are growing rapidly.",
+   "To maximize the number of different stocks in a portfolio.",
+   "To guarantee a specific percentage return on investment."
+  ],
+  "correct": 0,
+  "explanation": "The margin of safety, a core principle of value investing championed by Benjamin Graham, serves as a protective buffer. It accounts for potential errors in an investor's intrinsic value calculation and provides a cushion against future adverse business developments, thereby reducing the risk of permanent capital loss."
+ },
+ "fi-039": {
+  "question": "Which statement best describes the \"art\" aspect of financial valuation?",
+  "options": [
+   "It involves making informed judgments and assumptions about future business performance and market conditions.",
+   "It refers to the creativity involved in designing visually appealing financial reports.",
+   "It means that valuation is purely based on intuition and gut feelings.",
+   "It is about choosing the most complex mathematical formulas for calculation."
+  ],
+  "correct": 0,
+  "explanation": "The \"art\" of financial valuation lies in the necessity of making informed judgments and reasonable assumptions about uncertain future events, such as growth rates, profit margins, and discount rates. While the calculations are scientific, the inputs require a qualitative understanding of the business and its environment."
+ },
+ "fi-040": {
+  "question": "For \"InnovateTech Solutions,\" a high-growth software company with fluctuating FCF and no dividends, which combination of primary and secondary valuation methods would be most appropriate?",
+  "options": [
+   "Primary: DCF, Secondary: CCA (using EV/Sales or EV/EBITDA).",
+   "Primary: Dividend Discount Model, Secondary: Sum-of-Parts.",
+   "Primary: CCA (using P/E ratio), Secondary: DCF.",
+   "Primary: Asset-based valuation, Secondary: DDM."
+  ],
+  "correct": 0,
+  "explanation": "For a high-growth, non-dividend-paying company like InnovateTech, DCF is excellent for capturing future growth, despite FCF fluctuations requiring careful forecasting. CCA, especially using EV/Sales or EV/EBITDA (due to high R&D and fluctuating net income), provides a market-based sanity check. DDM is unsuitable due to no dividends, and asset-based valuation is less relevant for a software company's primary value drivers."
+ },
+ "fi-041": {
+  "question": "Which of the following best describes the primary focus of Behavioral Finance?",
+  "options": [
+   "To understand how psychological factors influence financial decision-making and market behavior.",
+   "To prove that all financial decisions are inherently rational and optimal.",
+   "To develop complex mathematical models for predicting stock prices with perfect accuracy.",
+   "To advocate for strict government regulation of financial markets to prevent irrational behavior."
+  ],
+  "correct": 0,
+  "explanation": "Behavioral Finance focuses on integrating psychological insights into economic theory to explain why individuals and markets often deviate from purely rational behavior. It acknowledges the role of emotions, cognitive biases, and heuristics."
+ },
+ "fi-042": {
+  "question": "According to the concept of loss aversion, how do people typically perceive the psychological impact of a financial loss compared to an equivalent gain?",
+  "options": [
+   "The pain of a loss is felt roughly twice as intensely as the pleasure of an equivalent gain.",
+   "The pleasure of a gain is felt roughly twice as intensely as the pain of an equivalent loss.",
+   "The psychological impact of gains and losses is generally equal.",
+   "Losses are completely ignored, while gains are highly celebrated."
+  ],
+  "correct": 0,
+  "explanation": "Loss aversion, a core tenet of Prospect Theory, states that the psychological impact of a loss is significantly greater than the pleasure derived from an equivalent gain. Research suggests the pain of a loss can be about twice as strong as the joy of a gain."
+ },
+ "fi-043": {
+  "question": "Which of the following is a common consequence of overconfidence bias in investing?",
+  "options": [
+   "Increased trading activity leading to lower net returns.",
+   "A tendency to diversify portfolios excessively across many asset classes.",
+   "A disciplined approach to buying assets at undervalued prices.",
+   "An ability to consistently predict market turning points accurately."
+  ],
+  "correct": 0,
+  "explanation": "Overconfidence bias often leads investors to believe they possess superior knowledge or skill, prompting them to trade more frequently. This usually results in lower net returns due to increased transaction costs and poor timing, as evidenced by studies from Barber and Odean."
+ },
+ "fi-044": {
+  "question": "An investor bought shares of Company X at $50. The stock is now trading at $70, but they are hesitant to sell, believing it \"should\" reach $100 because an analyst once projected that target. This behavior is most indicative of which two biases?",
+  "options": [
+   "Anchoring and Overconfidence Bias.",
+   "Disposition Effect and Herd Mentality.",
+   "Loss Aversion and Mental Accounting.",
+   "Narrative Economics and Status Quo Bias."
+  ],
+  "correct": 0,
+  "explanation": "The investor is anchoring to the purchase price ($50) and the analyst's target ($100), influencing their decision to hold. Overconfidence might also play a role if they believe their own assessment of the stock's potential is superior, or they can time the market to reach $100."
+ },
+ "fi-045": {
+  "question": "An individual receives an unexpected $1,000 bonus at work. Instead of using it to pay down their high-interest credit card debt, they decide to spend it on a new entertainment system. This behavior is most consistent with which behavioral bias?",
+  "options": [
+   "Mental Accounting.",
+   "Loss Aversion.",
+   "Overconfidence Bias.",
+   "Anchoring."
+  ],
+  "correct": 0,
+  "explanation": "This scenario is a classic example of mental accounting. The individual is treating the bonus as \"windfall\" money (a separate mental account) that can be spent on enjoyment, rather than as fungible money that could be optimally used to reduce high-interest debt, which would be the rational choice."
+ },
+ "fi-046": {
+  "question": "Which of the following best describes the psychological challenge of successful contrarian investing?",
+  "options": [
+   "Resisting the urge to follow the crowd and maintaining conviction in an independent analysis, often when the market disagrees.",
+   "Consistently predicting which narratives will become dominant and profiting from their spread.",
+   "Identifying the most popular stocks to buy during a bull market to maximize short-term gains.",
+   "Relying solely on historical price data to make investment decisions, ignoring all current market sentiment."
+  ],
+  "correct": 0,
+  "explanation": "Contrarian investing requires significant psychological discipline to go against prevailing market sentiment. This means resisting herd mentality, enduring periods when the market seems to prove you wrong, and sticking to your independent, often unpopular, analysis."
+ },
+ "fi-047": {
+  "question": "Which of the following is NOT an effective strategy for mitigating the impact of behavioral biases in investing?",
+  "options": [
+   "Increasing trading frequency based on gut feelings and recent market news.",
+   "Establishing clear, objective rules for buying and selling investments.",
+   "Maintaining a well-diversified portfolio and a long-term investment horizon.",
+   "Conducting independent research and actively seeking disconfirming evidence for investment theses."
+  ],
+  "correct": 0,
+  "explanation": "Increasing trading frequency based on gut feelings and recent news is often a symptom of biases like overconfidence and herd mentality, and it typically leads to worse outcomes due to transaction costs and poor timing. Effective strategies involve discipline, objective rules, and a long-term perspective."
+ },
+ "fi-048": {
+  "question": "In the QuantumLeap scenario, an investor who bought at $20 and now sees it at $65 might be tempted to hold, believing it \"must go higher\" due to the positive media and influencer hype, and feeling they'd miss out if they sold. Which combination of biases is most strongly at play here?",
+  "options": [
+   "Herd Mentality, Overconfidence Bias, and Anchoring.",
+   "Loss Aversion, Mental Accounting, and Disposition Effect.",
+   "Status Quo Bias, Availability Heuristic, and Confirmation Bias.",
+   "Regret Aversion, Framing Effect, and Sunk Cost Fallacy."
+  ],
+  "correct": 0,
+  "explanation": "The positive media and influencer hype suggest Herd Mentality. Believing it \"must go higher\" indicates Overconfidence Bias. The initial purchase price of $20 and the current price of $65 act as anchors, and the fear of missing out if they sold points to a combination of herd mentality and overconfidence in the stock's upward trajectory."
+ },
+ "fi-049": {
+  "question": "Which of the following best describes the \"par value\" of a bond?",
+  "options": [
+   "The amount the bondholder will receive back when the bond matures",
+   "The annual interest payment made by the issuer",
+   "The total value of all outstanding bonds from a single issuer",
+   "The price at which the bond is currently trading in the market"
+  ],
+  "correct": 0,
+  "explanation": "The par value, also known as face value, is the principal amount that the bond issuer promises to repay to the bondholder at the bond's maturity date. It is distinct from the market price, which can fluctuate."
+ },
+ "fi-050": {
+  "question": "What is the primary relationship between bond prices and interest rates?",
+  "options": [
+   "They move inversely; when interest rates rise, bond prices fall.",
+   "They move directly; when interest rates rise, bond prices rise.",
+   "There is no direct relationship between bond prices and interest rates.",
+   "Bond prices are only affected by the issuer's credit rating, not interest rates."
+  ],
+  "correct": 0,
+  "explanation": "Bond prices and interest rates have an inverse relationship. When market interest rates increase, the present value of a bond's fixed future cash flows decreases, causing its price to fall. Conversely, falling interest rates lead to higher bond prices."
+ },
+ "fi-051": {
+  "question": "According to historical observations, what does an \"inverted yield curve\" often signal?",
+  "options": [
+   "Expectations of a strong economic expansion and rising inflation.",
+   "Expectations of an impending economic recession or slowdown.",
+   "A period of stable interest rates and moderate economic growth.",
+   "Increased demand for long-term bonds due to higher liquidity."
+  ],
+  "correct": 1,
+  "explanation": "An inverted yield curve, where short-term bond yields are higher than long-term yields, has historically been a reliable predictor of economic recessions. It suggests that investors expect interest rates to fall in the future as central banks try to stimulate a slowing economy."
+ },
+ "fi-052": {
+  "question": "If a bond has a modified duration of 7, and market interest rates increase by 0.5% (50 basis points), what is the approximate percentage change in the bond's price?",
+  "options": [
+   "A decrease of approximately 3.5%",
+   "An increase of approximately 3.5%",
+   "A decrease of approximately 0.5%",
+   "An increase of approximately 7%"
+  ],
+  "correct": 0,
+  "explanation": "The approximate percentage change in bond price is calculated as -Modified Duration × Change in Yield. Here, -7 × 0.005 = -0.035, or a 3.5% decrease. Duration indicates an inverse relationship, so an increase in rates leads to a price decrease."
+ },
+ "fi-053": {
+  "question": "Which bond strategy involves investing in a series of bonds with staggered maturities, reinvesting principal from maturing bonds into new long-term bonds?",
+  "options": [
+   "Bond Laddering",
+   "Barbell Strategy",
+   "Immunization Strategy",
+   "Bullet Strategy"
+  ],
+  "correct": 0,
+  "explanation": "Bond laddering is a strategy where an investor purchases bonds with different maturity dates. As the shortest-term bonds mature, the principal is reinvested into new bonds at the longest end of the maturity spectrum, providing regular cash flow and averaging out interest rate exposure."
+ },
+ "fi-054": {
+  "question": "What is the primary purpose of credit rating agencies like S&P and Moody's?",
+  "options": [
+   "To assess the likelihood of a bond issuer defaulting on its debt obligations.",
+   "To set the coupon rate for newly issued corporate bonds.",
+   "To determine the market price of a bond in secondary markets.",
+   "To provide investment advice on whether to buy or sell specific bonds."
+  ],
+  "correct": 0,
+  "explanation": "Credit rating agencies evaluate the financial strength and creditworthiness of bond issuers. Their primary purpose is to provide an independent assessment of the likelihood that an issuer will be able to meet its debt obligations, helping investors gauge credit risk."
+ },
+ "fi-055": {
+  "question": "What is the primary advantage of investing in municipal bonds for many investors?",
+  "options": [
+   "Their interest income is typically exempt from federal income tax.",
+   "They offer higher yields than comparable corporate bonds.",
+   "They are backed by the full faith and credit of the U.S. government.",
+   "They are fully protected against inflation through principal adjustments."
+  ],
+  "correct": 0,
+  "explanation": "The most significant advantage of municipal bonds is that their interest income is generally exempt from federal income tax, and often from state and local taxes if the investor resides in the issuing state. This makes them particularly attractive to investors in higher tax brackets."
+ },
+ "fi-056": {
+  "question": "Given an expectation of rising interest rates and a potential recession, which of the following actions would generally be most appropriate for a conservative bond portfolio?",
+  "options": [
+   "Decrease the portfolio's overall duration and increase allocation to high-quality government bonds.",
+   "Increase the portfolio's overall duration and increase allocation to high-yield corporate bonds.",
+   "Maintain current duration but shift entirely into long-term municipal bonds.",
+   "Sell all bonds and invest solely in short-term equities."
+  ],
+  "correct": 0,
+  "explanation": "In a rising interest rate environment, decreasing duration reduces interest rate risk, protecting capital. During a potential recession, increasing allocation to high-quality government bonds (like Treasuries) enhances credit safety and capital preservation, aligning with a conservative investor's objectives. High-yield bonds would be too risky, and increasing duration would expose the portfolio to greater losses."
+ },
+ "fi-057": {
+  "question": "Which of the following is a primary benefit of international diversification in an investment portfolio?",
+  "options": [
+   "Reduced overall portfolio volatility due to lower correlation with domestic markets",
+   "Guaranteed higher returns compared to domestic investments",
+   "Elimination of all political and economic risks",
+   "Simplified tax reporting and regulatory compliance"
+  ],
+  "correct": 0,
+  "explanation": "International diversification primarily helps reduce overall portfolio volatility by investing in markets that may not move in perfect lockstep with domestic markets. It does not guarantee higher returns or eliminate all risks, and often adds complexity to tax and regulatory matters."
+ },
+ "fi-058": {
+  "question": "According to modern portfolio theory, what is a key advantage of international diversification for an investor?",
+  "options": [
+   "It guarantees higher investment returns in all market conditions.",
+   "It reduces portfolio volatility by investing in assets with lower correlations.",
+   "It eliminates the need for active portfolio management.",
+   "It simplifies the process of tax compliance for foreign earnings."
+  ],
+  "correct": 1,
+  "explanation": "International diversification primarily helps to reduce overall portfolio volatility by combining assets whose returns are not perfectly correlated. It does not guarantee higher returns, eliminate the need for active management, or simplify tax compliance."
+ },
+ "fi-059": {
+  "question": "Which of the following is a characteristic typically associated with investing in emerging markets?",
+  "options": [
+   "Guaranteed stable returns due to rapid economic growth",
+   "Lower political risk and more predictable regulatory environments",
+   "Higher potential for economic volatility and currency fluctuations",
+   "Exclusively large, highly liquid companies with established track records"
+  ],
+  "correct": 2,
+  "explanation": "Emerging markets are known for their potential for economic volatility and significant currency fluctuations due to less mature economies and financial systems. They do not guarantee stable returns, often have higher political risk, and can include smaller, less liquid companies."
+ },
+ "fi-060": {
+  "question": "If a U.S. investor buys shares in a Japanese company, and the Japanese Yen depreciates against the U.S. Dollar, what is the likely impact on the investor's return in U.S. Dollars?",
+  "options": [
+   "The return will be higher than the return in Japanese Yen.",
+   "The return will be unaffected, as currency movements only impact local investors.",
+   "The return will be lower than the return in Japanese Yen.",
+   "The return will be exactly the same as the return in Japanese Yen."
+  ],
+  "correct": 2,
+  "explanation": "If the Japanese Yen depreciates against the U.S. Dollar, the U.S. investor's Yen-denominated returns will be worth less when converted back to U.S. Dollars, thus lowering the overall return in the investor's home currency."
+ },
+ "fi-061": {
+  "question": "What is the primary purpose of an American Depositary Receipt (ADR)?",
+  "options": [
+   "To allow U.S. companies to raise capital in foreign markets.",
+   "To enable U.S. investors to trade shares of foreign companies on U.S. exchanges.",
+   "To provide a direct investment in foreign government bonds.",
+   "To hedge against currency fluctuations for international investments."
+  ],
+  "correct": 1,
+  "explanation": "ADRs are designed to facilitate U.S. investors' access to foreign companies by allowing them to buy and sell shares on U.S. stock exchanges, denominated in U.S. dollars. They simplify the process of international equity investing."
+ },
+ "fi-062": {
+  "question": "Which of the following factors is a primary consideration when assessing a country's sovereign risk?",
+  "options": [
+   "The average age of its population.",
+   "The number of publicly traded companies within its borders.",
+   "Its government debt levels relative to its Gross Domestic Product (GDP).",
+   "The popularity of its national sports teams."
+  ],
+  "correct": 2,
+  "explanation": "A country's government debt levels relative to its GDP are a critical indicator of its fiscal health and ability to service its debts, making it a primary factor in sovereign risk assessment. High debt burdens often signal increased risk."
+ },
+ "fi-063": {
+  "question": "What is a defining characteristic of \"frontier markets\" compared to \"emerging markets\"?",
+  "options": [
+   "They offer lower potential returns and less risk.",
+   "They are more developed, with larger market capitalizations and higher liquidity.",
+   "They are smaller, less developed, and generally have higher risks and lower liquidity.",
+   "They primarily focus on commodity exports and have stable political environments."
+  ],
+  "correct": 2,
+  "explanation": "Frontier markets are typically smaller, less developed, and less accessible than emerging markets. They generally exhibit higher risks, lower liquidity, and less mature regulatory frameworks, representing an earlier stage of economic development."
+ },
+ "fi-064": {
+  "question": "A U.S. investor wants to diversify their portfolio globally but is concerned about high volatility. Which allocation strategy would best balance risk and return for international equities?",
+  "options": [
+   "Allocate 80% to frontier markets for maximum growth potential.",
+   "Allocate 70% to developed international markets and 30% to emerging markets, with partial currency hedging for emerging market exposure.",
+   "Allocate 100% to currency-hedged ETFs in a single developed country.",
+   "Allocate 50% to emerging markets and 50% to commodities, ignoring currency risk."
+  ],
+  "correct": 1,
+  "explanation": "Allocating a larger portion to developed international markets provides diversification with relatively lower volatility. A smaller allocation to emerging markets offers growth, and partial currency hedging helps mitigate the higher currency risk associated with these markets, balancing risk and return for a moderate investor."
+ },
+ "fi-065": {
+  "question": "Which of the following best describes the primary characteristic of advanced investment strategies?",
+  "options": [
+   "They focus exclusively on long-term, passive index investing.",
+   "They always guarantee higher returns with lower risk than traditional methods.",
+   "They often involve specialized knowledge, higher complexity, and potentially greater risks for specific objectives.",
+   "They are primarily designed for small retail investors with limited capital."
+  ],
+  "correct": 2,
+  "explanation": "Advanced strategies are characterized by their complexity, the specialized knowledge required, and often higher risk profiles, which are undertaken to achieve specific objectives like hedging or exploiting market inefficiencies. They are not typically for passive investing or guaranteed returns."
+ },
+ "fi-066": {
+  "question": "What is the primary purpose of buying a protective put option?",
+  "options": [
+   "To profit from an anticipated increase in the stock's price.",
+   "To generate income by selling options contracts.",
+   "To limit potential losses on an owned stock position during a market downturn.",
+   "To acquire the right to buy a stock at a lower price in the future."
+  ],
+  "correct": 2,
+  "explanation": "A protective put acts as an insurance policy. By buying it, an investor gains the right to sell their shares at a predetermined strike price, thus limiting their potential loss if the stock's market price falls significantly."
+ },
+ "fi-067": {
+  "question": "What is the maximum potential loss for an investor in a short selling position?",
+  "options": [
+   "The initial amount invested in buying the shares.",
+   "The total value of the shares at the time they were borrowed.",
+   "Theoretically unlimited, as the stock price can rise indefinitely.",
+   "Limited to the amount of margin deposited with the broker."
+  ],
+  "correct": 2,
+  "explanation": "In a short selling position, an investor profits if the stock price falls. However, if the stock price rises, the investor must eventually buy back the shares at a higher price to return them. Since there's no theoretical upper limit to how high a stock's price can go, the potential loss on a short position is unlimited."
+ },
+ "fi-068": {
+  "question": "What is the primary risk associated with a \"margin call\"?",
+  "options": [
+   "The broker will automatically close all your positions for a profit.",
+   "You are required to deposit additional funds or securities, or your broker may liquidate your assets.",
+   "The interest rate on your margin loan will significantly decrease.",
+   "Your portfolio will become over-diversified, reducing returns."
+  ],
+  "correct": 1,
+  "explanation": "A margin call occurs when the equity in your margin account falls below the maintenance margin requirement. To rectify this, you must deposit more funds or securities. If you fail to do so, your broker has the right to sell your holdings to cover the loan, potentially at a loss to you."
+ },
+ "fi-069": {
+  "question": "What is the biggest risk for an investor engaging in merger arbitrage?",
+  "options": [
+   "The acquiring company's stock price significantly increases after the announcement.",
+   "The target company's stock price falls below its pre-announcement level.",
+   "The merger or acquisition deal ultimately fails to close.",
+   "The regulatory bodies approve the merger too quickly."
+  ],
+  "correct": 2,
+  "explanation": "The primary risk in merger arbitrage is that the announced deal falls through. If the merger fails, the target company's stock price, which had risen on the expectation of the acquisition, will likely drop significantly, resulting in losses for the arbitrageur who bought at the higher, post-announcement price."
+ },
+ "fi-070": {
+  "question": "Which of the following is a primary characteristic of distressed debt investing?",
+  "options": [
+   "Investing solely in highly-rated government bonds for safety and liquidity.",
+   "Purchasing the equity of stable, dividend-paying companies for long-term growth.",
+   "Acquiring the debt of financially troubled companies at a discount, hoping for a recovery or restructuring.",
+   "Short selling the stocks of companies with strong financial fundamentals."
+  ],
+  "correct": 2,
+  "explanation": "Distressed debt investing specifically targets the debt of companies in financial distress or bankruptcy. The goal is to profit from the debt's recovery to a higher value or its conversion into equity during a successful restructuring process, often after acquiring it at a significant discount."
+ },
+ "fi-071": {
+  "question": "What is a key difference between Venture Capital (VC) and traditional Private Equity (PE)?",
+  "options": [
+   "VC focuses on mature, established companies, while PE targets early-stage startups.",
+   "VC typically invests in public companies, while PE invests in private companies.",
+   "VC funds early-stage, high-growth potential companies, whereas PE often acquires more mature businesses, sometimes through leveraged buyouts.",
+   "PE aims for short-term gains, while VC has a very short investment horizon."
+  ],
+  "correct": 2,
+  "explanation": "Venture Capital specializes in providing funding to young, high-potential startups, seeking significant growth. Private Equity, conversely, typically focuses on acquiring more mature, established companies, often using significant debt in leveraged buyouts to improve operations and resell for a profit."
+ },
+ "fi-072": {
+  "question": "What is a primary benefit of constructing a multi-strategy investment portfolio?",
+  "options": [
+   "It guarantees consistently higher returns than any single strategy.",
+   "It simplifies portfolio management by reducing the number of active decisions.",
+   "It aims to generate more consistent, risk-adjusted returns by diversifying across different, often uncorrelated, investment approaches.",
+   "It primarily focuses on maximizing short-term speculative gains."
+  ],
+  "correct": 2,
+  "explanation": "A multi-strategy portfolio seeks to blend various investment approaches that may perform well under different market conditions. By diversifying across these strategies, the goal is to reduce overall portfolio volatility and achieve more stable, risk-adjusted returns rather than relying on the performance of a single strategy."
+ },
+ "fi-073": {
+  "question": "Which of the following best describes the primary focus of wealth management?",
+  "options": [
+   "A holistic approach to preserving, growing, and transferring wealth across generations.",
+   "Solely maximizing short-term investment returns through aggressive trading strategies.",
+   "Focusing exclusively on debt reduction and budgeting for immediate financial stability.",
+   "Primarily concerned with daily cash flow management and personal spending habits."
+  ],
+  "correct": 0,
+  "explanation": "Wealth management is a comprehensive discipline that goes beyond just accumulation. It involves strategies for long-term preservation, growth, and the efficient transfer of wealth, integrating various financial planning aspects."
+ },
+ "fi-074": {
+  "question": "Which investment strategy involves selling investments at a loss to offset capital gains and potentially a limited amount of ordinary income?",
+  "options": [
+   "Tax-loss harvesting",
+   "Dividend reinvestment",
+   "Dollar-cost averaging",
+   "Market timing"
+  ],
+  "correct": 0,
+  "explanation": "Tax-loss harvesting is the specific strategy of selling losing investments to realize capital losses, which can then be used to offset capital gains and a limited amount of ordinary income, thereby reducing your tax burden."
+ },
+ "fi-075": {
+  "question": "According to William Bengen's \"4% rule,\" what percentage of your initial portfolio value (adjusted for inflation) can typically be withdrawn annually with a high probability of lasting 30 years?",
+  "options": [
+   "4%",
+   "6%",
+   "2%",
+   "8%"
+  ],
+  "correct": 0,
+  "explanation": "The \"4% rule,\" developed by William Bengen, suggests that withdrawing 4% of your initial portfolio (inflation-adjusted annually) provides a high likelihood of your funds lasting 30 years in retirement. It's a widely used guideline, though its applicability can vary with market conditions."
+ },
+ "fi-076": {
+  "question": "What is the primary benefit of a Revocable Living Trust compared to a Will?",
+  "options": [
+   "It allows assets to bypass the probate process, offering privacy and quicker distribution.",
+   "It offers stronger asset protection from creditors and cannot be changed once established.",
+   "It exclusively manages charitable donations after your death without any tax implications.",
+   "It only applies to real estate properties and has no bearing on financial assets."
+  ],
+  "correct": 0,
+  "explanation": "A Revocable Living Trust allows assets placed within it to avoid probate, which is a public and often lengthy legal process. This leads to greater privacy and typically faster distribution of assets to beneficiaries compared to a will."
+ },
+ "fi-077": {
+  "question": "Which of the following is NOT typically a core component of an Investment Policy Statement (IPS)?",
+  "options": [
+   "Detailed daily stock trading instructions",
+   "Investment objectives and risk tolerance",
+   "Asset allocation targets and rebalancing policy",
+   "Investment constraints such as liquidity needs and time horizon"
+  ],
+  "correct": 0,
+  "explanation": "An IPS focuses on strategic, long-term decisions like objectives, risk, asset allocation, and constraints. It does not typically include detailed daily trading instructions, as it's a high-level guiding document."
+ },
+ "fi-078": {
+  "question": "What type of insurance is often cited as one of the most overlooked, yet critical, forms of protection for income earners?",
+  "options": [
+   "Disability insurance",
+   "Homeowner's insurance",
+   "Car insurance",
+   "Travel insurance"
+  ],
+  "correct": 0,
+  "explanation": "Disability insurance is frequently overlooked but is crucial for income earners. It replaces a portion of your income if you become unable to work due to illness or injury, protecting your ability to meet financial obligations and save for the future."
+ },
+ "fi-079": {
+  "question": "According to the concept of a \"Circle of Competence,\" what should an investor primarily focus on?",
+  "options": [
+   "Investing only in areas and businesses they deeply understand.",
+   "Diversifying across as many different industries as possible, regardless of understanding.",
+   "Following the latest market trends and popular investment fads.",
+   "Relying solely on external financial advisors for all investment decisions."
+  ],
+  "correct": 0,
+  "explanation": "The \"Circle of Competence,\" popularized by Warren Buffett, suggests that investors should primarily focus on investing in businesses and areas they thoroughly understand. This helps in making more informed decisions and avoiding undue risks in unfamiliar territory."
+ },
+ "fi-080": {
+  "question": "Which principle emphasizes that all aspects of wealth management (tax, retirement, estate, investment, risk) should be considered together, rather than in isolation?",
+  "options": [
+   "Holistic integration",
+   "Asset isolation",
+   "Segmented planning",
+   "Specialized optimization"
+  ],
+  "correct": 0,
+  "explanation": "Holistic integration is the principle that emphasizes considering all aspects of wealth management—tax, retirement, estate, investment, and risk—together as interconnected components to create a cohesive and effective overall financial strategy."
+ }
+}

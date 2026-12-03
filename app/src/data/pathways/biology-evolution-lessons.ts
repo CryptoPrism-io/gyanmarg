@@ -90,31 +90,6 @@ Remarkably, you share about 60% of your genes with fruit flies and 85% with mice
     },
   },
   {
-    id: "bio-004",
-    title: "Quiz: Natural Selection Fundamentals",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of how natural selection drives evolutionary change.",
-      mainContent: `## Knowledge Check
-
-Verify your grasp of the mechanisms that power evolution.`,
-      keyTakeaway: "Natural selection acts on existing variation, favoring traits that increase reproductive success in current environments.",
-      quiz: {
-        question: "Which statement best explains why natural selection cannot produce features that would be useful in the future but provide no current advantage?",
-        options: [
-          "Natural selection only acts on existing traits that affect current survival and reproduction, with no foresight for future needs",
-          "Evolution is too slow to predict environmental changes",
-          "DNA mutations only occur randomly and cannot anticipate future requirements",
-          "Species lack the intelligence to plan for future adaptations",
-        ],
-        correct: 0,
-        explanation: "Natural selection is not a forward-looking process. It can only favor traits that provide a reproductive advantage right now. Traits that might be useful in a future environment provide no current benefit and thus will not be selected for. This is why organisms sometimes go extinct when environments change too rapidly — they have not evolved 'for' those changes.",
-      },
-    },
-  },
-  {
     id: "bio-005",
     title: "The Tree of Life",
     type: "concept",
@@ -142,31 +117,6 @@ Fossil records, comparative anatomy, and DNA sequencing all converge on the same
     },
   },
   {
-    id: "bio-006",
-    title: "Quiz: Genetics and Heredity",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your knowledge of DNA, genes, and molecular biology.",
-      mainContent: `## Knowledge Check
-
-Assess your understanding of the molecular basis of life and heredity.`,
-      keyTakeaway: "DNA's structure enables both the storage of genetic information and the variation needed for evolution.",
-      quiz: {
-        question: "Why is the universality of the genetic code considered strong evidence for common ancestry of all life?",
-        options: [
-          "All life uses the same DNA triplets to code for the same amino acids, suggesting inheritance from a single ancestor",
-          "DNA is the most efficient molecule for storing information",
-          "The genetic code is the only possible chemical system for heredity",
-          "All organisms need the same proteins to survive",
-        ],
-        correct: 0,
-        explanation: "The genetic code is not the only possible code — there are many theoretical alternatives. The fact that all life on Earth (from bacteria to humans) uses the exact same code suggests we all inherited it from a single common ancestor. If life arose independently multiple times, we would expect different genetic codes.",
-      },
-    },
-  },
-  {
     id: "bio-007",
     title: "Evolution in Action: Adaptation and Speciation",
     type: "concept",
@@ -191,31 +141,6 @@ Evolution is not just ancient history — it happens all around us, continuously
 Humans are still evolving. Lactose tolerance in adults evolved within the last 10,000 years in populations that domesticated cattle. High-altitude populations in Tibet evolved genetic adaptations for low oxygen within 3,000 years. Evolution never stops.`,
       keyTakeaway: "Evolution is not just a historical process but an ongoing force that shapes life continuously, observable in real-time from bacteria to humans.",
       actionItem: "Research the Italian wall lizards introduced to Pod Mrčaru island. In just 36 years (about 30 generations), they evolved different head shapes, jaw muscles, and even new digestive structures.",
-    },
-  },
-  {
-    id: "bio-008",
-    title: "Quiz: Evolutionary Evidence",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of the evidence supporting evolutionary theory.",
-      mainContent: `## Knowledge Check
-
-Verify your grasp of how we know evolution occurs and shapes the diversity of life.`,
-      keyTakeaway: "Multiple independent lines of evidence — from fossils to DNA to observed changes — all confirm that evolution is a fact.",
-      quiz: {
-        question: "What do vestigial structures (like whale hip bones or human wisdom teeth) reveal about evolution?",
-        options: [
-          "They are remnants of features that were functional in ancestors but have lost most or all function in descendants",
-          "They prove that evolution produces imperfect organisms",
-          "They show that organisms contain backup structures for future use",
-          "They demonstrate that all organisms are still evolving new features",
-        ],
-        correct: 0,
-        explanation: "Vestigial structures are evolutionary leftovers. Whales evolved from land mammals that walked on four legs — their hip bones are remnants of that ancestry. Humans have a tailbone (coccyx) because our ancestors had tails. These structures make no sense from a design perspective but are exactly what we would expect from evolution, which modifies existing structures rather than starting from scratch.",
-      },
     },
   },
 ];
@@ -254,17 +179,6 @@ Throughout this level, we'll explore the intricate structures within cells, unra
 **Key Concept**: Cells are the basic structural, functional, and biological unit of all known organisms, and genetics is the study of how traits are inherited through the information encoded in DNA.`,
       keyTakeaway: 'Cells are the fundamental units of life, and genetics explains the inheritance and variation of traits through the blueprint of DNA.',
       actionItem: 'Take a moment to observe any living thing around you – a plant, a pet, or even your own hand. Reflect on the millions of cells working in harmony to make it function.',
-      quiz: {
-        question: 'Who was the first scientist to coin the term "cell" after observing cork under a microscope?',
-        options: [
-          'Robert Hooke',
-          'Anton van Leeuwenhoek',
-          'Gregor Mendel',
-          'Charles Darwin',
-        ],
-        correct: 0,
-        explanation: 'Robert Hooke first observed and named "cells" in cork in 1665. Anton van Leeuwenhoek later observed living cells, while Mendel is known for genetics and Darwin for evolution.',
-      },
     },
   },
   {
@@ -301,17 +215,6 @@ The evolutionary origin of eukaryotic cells, particularly their organelles like 
 **Key Concept**: Prokaryotic cells are simpler, lacking a nucleus and membrane-bound organelles, while eukaryotic cells are complex, featuring a true nucleus and specialized organelles that enable advanced cellular functions.`,
       keyTakeaway: 'Prokaryotes are simple, ancient cells without a nucleus, while eukaryotes are complex, modern cells with a nucleus and specialized organelles.',
       actionItem: 'Research a specific example of a prokaryotic organism (e.g., *E. coli*) and a eukaryotic organism (e.g., a human liver cell). List three distinct features of each.',
-      quiz: {
-        question: 'Which of the following is a key distinguishing feature of eukaryotic cells compared to prokaryotic cells?',
-        options: [
-          'Presence of a cell wall',
-          'Presence of a membrane-bound nucleus',
-          'Presence of ribosomes',
-          'Presence of a circular chromosome',
-        ],
-        correct: 1,
-        explanation: 'Eukaryotic cells are defined by the presence of a true, membrane-bound nucleus that houses their genetic material. Prokaryotes lack this feature, although they can have cell walls, ribosomes, and circular chromosomes.',
-      },
     },
   },
   {
@@ -359,17 +262,6 @@ This elegant system ensures that the precise instructions in DNA are faithfully 
 **Key Concept**: The Central Dogma describes the flow of genetic information from DNA (blueprint) to RNA (messenger) to proteins (functional molecules) through the processes of transcription and translation.`,
       keyTakeaway: 'The Central Dogma explains that genetic information flows from DNA to RNA via transcription, and then from RNA to protein via translation.',
       actionItem: 'Draw a simple diagram illustrating the Central Dogma, labeling DNA, mRNA, protein, and the processes of transcription and translation.',
-      quiz: {
-        question: 'According to the Central Dogma of molecular biology, what is the correct flow of genetic information?',
-        options: [
-          'RNA → DNA → Protein',
-          'Protein → RNA → DNA',
-          'DNA → RNA → Protein',
-          'DNA → Protein → RNA',
-        ],
-        correct: 2,
-        explanation: 'The Central Dogma, proposed by Francis Crick, states that genetic information flows from DNA to RNA through transcription, and then from RNA to protein through translation. This is the fundamental pathway for gene expression.',
-      },
     },
   },
   {
@@ -404,17 +296,6 @@ Understanding DNA replication and the genetic code is crucial for comprehending 
 **Key Concept**: DNA replication is the semi-conservative process of accurately copying DNA, while the genetic code is the universal, triplet-based rulebook for translating mRNA sequences into specific amino acid chains to form proteins.`,
       keyTakeaway: 'DNA replication accurately duplicates genetic material, and the genetic code translates the nucleotide sequence of mRNA into the amino acid sequence of proteins.',
       actionItem: 'Using a genetic code chart (easily found online), find the amino acids coded by the mRNA sequences: UAC, GCA, UGG, and UGA. Note which one is a stop codon.',
-      quiz: {
-        question: 'Which characteristic of the genetic code means that multiple codons can specify the same amino acid?',
-        options: [
-          'Universal',
-          'Unambiguous',
-          'Triplet',
-          'Degenerate',
-        ],
-        correct: 3,
-        explanation: 'The genetic code is "degenerate" (or redundant), meaning that most amino acids are specified by more than one codon. This provides some robustness against point mutations in the DNA.',
-      },
     },
   },
   {
@@ -482,17 +363,6 @@ This exercise demonstrates the incredible precision required to convert genetic 
 **Key Concept**: Transcription accurately converts a DNA template into an mRNA sequence, which is then precisely translated by ribosomes into a specific amino acid chain (protein) according to the genetic code.`,
       keyTakeaway: 'Transcription copies DNA into mRNA, and translation decodes mRNA codons into a specific sequence of amino acids to build a protein.',
       actionItem: 'Given a new DNA template strand: 3\'- G G A T C G A A A C T G -5\', first transcribe it into mRNA, then translate the mRNA into its corresponding amino acid sequence using a genetic code chart.',
-      quiz: {
-        question: 'If a DNA template strand reads 3\'- A T G C C A -5\', what would be the corresponding mRNA sequence?',
-        options: [
-          '5\'- U A C G G U -3\'',
-          '5\'- T A C G G T -3\'',
-          '3\'- U A C G G U -5\'',
-          '5\'- A T G C C A -3\'',
-        ],
-        correct: 0,
-        explanation: 'When transcribing DNA to mRNA, A pairs with U, T pairs with A, C pairs with G, and G pairs with C. Also, the mRNA strand is synthesized in the 5\' to 3\' direction, antiparallel to the DNA template. So, 3\'-ATGCCA-5\' DNA becomes 5\'-UACGGU-3\' mRNA.',
-      },
     },
   },
   {
@@ -536,17 +406,6 @@ The discovery of the mechanism of meiosis by Theodor Boveri and Walter Sutton in
 **Key Concept**: Mitosis produces two genetically identical diploid daughter cells for growth and repair, while meiosis produces four genetically diverse haploid daughter cells (gametes) for sexual reproduction.`,
       keyTakeaway: 'Mitosis creates identical somatic cells for growth, while meiosis creates genetically diverse haploid gametes for sexual reproduction.',
       actionItem: 'Create a simple Venn diagram comparing mitosis and meiosis, listing at least three unique features for each and two shared features.',
-      quiz: {
-        question: 'Which type of cell division results in two genetically identical diploid daughter cells?',
-        options: [
-          'Meiosis I',
-          'Meiosis II',
-          'Mitosis',
-          'Binary Fission',
-        ],
-        correct: 2,
-        explanation: 'Mitosis is the process of cell division that produces two daughter cells that are genetically identical to the parent cell and are diploid (contain a full set of chromosomes). Meiosis produces haploid, genetically diverse cells, and binary fission is prokaryotic cell division.',
-      },
     },
   },
   {
@@ -583,17 +442,6 @@ The universality of the genetic code and the fundamental similarities in cellula
 **Key Takeaway**: Understanding cell biology and genetics is crucial for advancements in medicine, agriculture, and biotechnology, and provides fundamental insights into the mechanisms of evolution and the interconnectedness of all life.`,
       keyTakeaway: 'The study of cell biology and genetics provides critical insights and tools for understanding health, developing medical treatments, advancing agriculture, and explaining evolution.',
       actionItem: 'Consider a recent news story or scientific breakthrough related to genetics (e.g., CRISPR gene editing, a new cancer therapy, or a discovery about inherited traits). How does it relate to the concepts you\'ve learned in this level?',
-      quiz: {
-        question: 'Which of the following is a direct application of our understanding of DNA, RNA, and protein synthesis in modern medicine?',
-        options: [
-          'Developing new methods for constructing buildings',
-          'Predicting weather patterns',
-          'Creating mRNA vaccines for infectious diseases',
-          'Designing more efficient automobile engines',
-        ],
-        correct: 2,
-        explanation: 'mRNA vaccines directly utilize our understanding of how mRNA carries genetic instructions for protein synthesis. The vaccine introduces mRNA that codes for a viral protein, prompting the body\'s cells to produce that protein and trigger an immune response.',
-      },
     },
   },
   {
@@ -654,17 +502,6 @@ This exercise demonstrates how a single change at the molecular level can cascad
 **Key Concept**: Cellular malfunctions often stem from interconnected issues, where a genetic mutation can impair protein function, affecting organelle health and ultimately disrupting fundamental processes like cell division.`,
       keyTakeaway: 'Diagnosing cellular malfunctions requires integrating knowledge of cell structure, genetic information flow, and cell division processes to trace problems from the molecular to the cellular level.',
       actionItem: 'Design a hypothetical "fix" for the malfunctioning cell in the challenge scenario. What genetic engineering technique or drug therapy might you propose, and why?',
-      quiz: {
-        question: 'In the challenge scenario, the cells are stuck in metaphase during division and have uneven chromosome distribution. Which cellular component is most likely malfunctioning?',
-        options: [
-          'Ribosomes',
-          'Mitochondria',
-          'Cell wall',
-          'Spindle fibers',
-        ],
-        correct: 3,
-        explanation: 'The spindle fibers are responsible for attaching to chromosomes and aligning them at the metaphase plate, then pulling sister chromatids apart during anaphase. Malfunctions in spindle fibers directly lead to metaphase arrest and uneven chromosome distribution during cell division.',
-      },
     },
   },
 ];
@@ -706,17 +543,6 @@ In 1858, Darwin received a manuscript from Alfred Russel Wallace, a naturalist w
 This introduction sets the stage for understanding the core mechanisms of natural selection and its profound implications for the diversity of life on Earth.`,
       keyTakeaway: 'Charles Darwin and Alfred Russel Wallace independently developed the theory of evolution by natural selection, proposing that species change over time through a process of differential survival and reproduction.',
       actionItem: 'Think about a common animal or plant in your local environment. What variations do you notice among individuals of that species? How might these variations be advantageous or disadvantageous?',
-      quiz: {
-        question: 'Which two naturalists independently conceived the theory of evolution by natural selection?',
-        options: [
-          'Charles Darwin and Alfred Russel Wallace',
-          'Jean-Baptiste Lamarck and Charles Lyell',
-          'Thomas Malthus and Charles Darwin',
-          'Alfred Russel Wallace and Gregor Mendel',
-        ],
-        correct: 0,
-        explanation: 'Charles Darwin and Alfred Russel Wallace both independently developed the theory of evolution by natural selection. Darwin published his extensive work, \'On the Origin of Species,\' after receiving Wallace\'s manuscript.',
-      },
     },
   },
   {
@@ -754,17 +580,6 @@ Because of the struggle for existence, individuals with traits that are better s
 **Key Takeaway**: Natural selection acts on existing variation, favoring individuals with heritable traits that enhance their survival and reproductive success in a given environment, leading to evolutionary change over generations.`,
       keyTakeaway: 'Natural selection operates through four key principles: variation, inheritance, overproduction of offspring, and differential survival and reproduction based on advantageous traits.',
       actionItem: 'Choose an animal you\'re familiar with (e.g., a bird, a fish, an insect). Describe one specific trait that varies within its population. Then, imagine an environmental change and explain how that variation might lead to differential survival and reproduction, illustrating one of the four pillars.',
-      quiz: {
-        question: 'Which of the following is NOT a core principle of natural selection?',
-        options: [
-          'All offspring produced by a species survive to adulthood.',
-          'Individuals within a population exhibit variation in their traits.',
-          'Some variations are heritable and can be passed to offspring.',
-          'Individuals with advantageous traits are more likely to survive and reproduce.',
-        ],
-        correct: 0,
-        explanation: 'A core principle of natural selection is that species produce more offspring than can survive (overproduction), leading to competition. Therefore, not all offspring survive to adulthood; instead, there\'s differential survival.',
-      },
     },
   },
   {
@@ -799,17 +614,6 @@ Consider an example: a small, camouflaged mouse that successfully hides from pre
 Understanding adaptation and fitness helps us appreciate the intricate ways in which life forms are shaped by their environments, constantly evolving in response to ecological pressures.`,
       keyTakeaway: 'Adaptations are heritable traits that increase an organism\'s evolutionary fitness, defined as its relative ability to survive and produce viable offspring, in its specific environment.',
       actionItem: 'Observe an animal or plant in your surroundings. Identify at least two of its features (morphological, physiological, or behavioral). For each feature, explain how it might be an adaptation that increases the organism\'s fitness in its specific habitat.',
-      quiz: {
-        question: 'What is the most accurate definition of "evolutionary fitness" in biology?',
-        options: [
-          'The ability of an organism to survive the longest in its habitat.',
-          'The physical strength and speed of an organism compared to others.',
-          'An organism\'s relative ability to survive and produce viable offspring.',
-          'The size and complexity of an organism\'s brain and nervous system.',
-        ],
-        correct: 2,
-        explanation: 'Evolutionary fitness is measured by an organism\'s reproductive success relative to others in its population. It\'s about passing on genes effectively, not just individual longevity or physical prowess.',
-      },
     },
   },
   {
@@ -865,17 +669,6 @@ This mode occurs when new species arise within the same geographic area as the p
 Understanding speciation helps us appreciate the immense biodiversity on Earth and the ongoing dynamic nature of life.`,
       keyTakeaway: 'Speciation is the process of new species forming, primarily driven by reproductive isolation (geographic or non-geographic barriers) that prevents gene flow between diverging populations.',
       actionItem: 'Imagine a large lake inhabited by a single species of fish. Describe a scenario where allopatric speciation could occur, and then a different scenario where sympatric speciation might occur, leading to two new fish species.',
-      quiz: {
-        question: 'Which of the following is an example of a prezygotic reproductive barrier?',
-        options: [
-          'Hybrid offspring fail to develop past the embryonic stage.',
-          'Male and female gametes from different species are incompatible.',
-          'First-generation hybrids are fertile, but their offspring are sterile.',
-          'Hybrid offspring are sterile, like a mule.',
-        ],
-        correct: 1,
-        explanation: 'Gametic isolation, where sperm and egg are incompatible, is a prezygotic barrier because it prevents fertilization from occurring in the first place. The other options describe postzygotic barriers, which occur after fertilization.',
-      },
     },
   },
   {
@@ -937,17 +730,6 @@ Consider the following hypothetical phylogenetic tree:
 **Key Takeaway**: Phylogenetic trees visually represent the evolutionary history and relationships among organisms, with nodes indicating common ancestors and branches showing evolutionary lineages. Understanding their structure is essential for studying evolution.`,
       keyTakeaway: 'Phylogenetic trees illustrate evolutionary relationships, with nodes representing common ancestors and branches showing lineages; the closer the common ancestor, the more closely related the species.',
       actionItem: 'Draw a simple phylogenetic tree representing the evolutionary relationships among a cat, a dog, a wolf, and a fox. Label the root, nodes, and tips. Identify sister taxa and at least one clade in your tree.',
-      quiz: {
-        question: 'In a phylogenetic tree, what does a "node" typically represent?',
-        options: [
-          'An extinct species that left no descendants.',
-          'The most recent common ancestor of the diverging lineages.',
-          'A physical barrier that caused speciation.',
-          'The oldest living species in the tree.',
-        ],
-        correct: 1,
-        explanation: 'A node (or branch point) on a phylogenetic tree signifies the most recent common ancestor from which two or more evolutionary lineages diverged. It represents a speciation event.',
-      },
     },
   },
   {
@@ -987,17 +769,6 @@ This involves individuals of one sex (usually females) being choosy in selecting
 These two forms of evolution demonstrate the diverse ways in which life adapts and diversifies, not solely driven by survival but also by the imperative to reproduce.`,
       keyTakeaway: 'Convergent evolution creates similar traits in unrelated species facing similar environments, while sexual selection drives traits that increase mating success, often through intrasexual competition or intersexual mate choice.',
       actionItem: 'Find an example of an animal with an elaborate trait (e.g., bright feathers, large antlers, complex calls). Research whether this trait is primarily a result of convergent evolution, sexual selection, or both. Explain your reasoning.',
-      quiz: {
-        question: 'Which of the following is the best example of convergent evolution?',
-        options: [
-          'The different beak shapes of finches on the Galapagos Islands, adapted to various food sources.',
-          'The similar streamlined body shapes of sharks, dolphins, and extinct ichthyosaurs.',
-          'The increasing resistance of bacteria to antibiotics over time.',
-          'The elaborate tail feathers of a male peacock used to attract mates.',
-        ],
-        correct: 1,
-        explanation: 'The streamlined bodies of sharks (fish), dolphins (mammals), and ichthyosaurs (reptiles) are analogous structures that evolved independently due to similar aquatic environments, which is a classic example of convergent evolution. The other options describe adaptation, natural selection, and sexual selection, respectively.',
-      },
     },
   },
   {
@@ -1043,17 +814,6 @@ Plants have evolved various defenses against herbivores, such as spines, thorns,
 Reflecting on these arms races reveals the dynamic and interconnected nature of life, where species are constantly shaping each other's evolutionary trajectories.`,
       keyTakeaway: 'Evolutionary arms races are antagonistic co-evolutionary interactions where species continuously evolve adaptations and counter-adaptations in response to each other, like in predator-prey or host-parasite relationships.',
       actionItem: 'Consider the increasing prevalence of antibiotic-resistant bacteria. How does this phenomenon fit the definition of an "evolutionary arms race"? What are the implications for human health, and what steps might be taken to influence this particular race?',
-      quiz: {
-        question: 'Which scenario best describes an "evolutionary arms race"?',
-        options: [
-          'Two unrelated species evolving similar traits due to similar environmental pressures.',
-          'A predator population evolving better hunting skills, leading to prey evolving better escape mechanisms.',
-          'A plant species developing a new flower color to attract a specific pollinator species.',
-          'Individuals of a species competing for access to mates through elaborate displays.',
-        ],
-        correct: 1,
-        explanation: 'An evolutionary arms race involves an antagonistic relationship where adaptations in one species (like a predator\'s hunting skills) drive counter-adaptations in another (like a prey\'s escape mechanisms), leading to continuous escalation. Convergent evolution, mutualism, and sexual selection describe other evolutionary processes.',
-      },
     },
   },
   {
@@ -1102,17 +862,6 @@ Based on the principles of evolution and natural selection you've learned, consi
 This challenge requires you to synthesize multiple concepts from this level. There isn't one single "right" answer, but rather a logical application of evolutionary principles to predict outcomes. Good luck!`,
       keyTakeaway: 'The diverse selective pressures on Volcania, including varied food sources, predators, and parasites, will drive natural selection, potentially leading to adaptation, sympatric speciation, evolutionary arms races, and shifts in sexual selection among the Seed-Eater birds.',
       actionItem: 'Write a detailed response (1-2 paragraphs per question) outlining your hypotheses for each of the four questions in the "The Island of Divergence: A Challenge" scenario. Be sure to use specific evolutionary terms learned in this level.',
-      quiz: {
-        question: 'In the Volcania scenario, if the coastal Seed-Eaters develop very strong, thick beaks for cracking nuts, and the forest Seed-Eaters develop slender, probing beaks for insects, what primary evolutionary process is at play?',
-        options: [
-          'Sexual selection, as beak size is a mating display.',
-          'Convergent evolution, as they are evolving similar traits.',
-          'Natural selection, adapting to different food resources.',
-          'An evolutionary arms race with the nuts and insects.',
-        ],
-        correct: 2,
-        explanation: 'The development of different beak types in response to distinct food resources (hard nuts vs. insects) is a classic example of natural selection driving adaptation to specific ecological niches. This leads to specialized traits that enhance survival and reproduction in those environments.',
-      },
     },
   },
 ];
@@ -1148,17 +897,6 @@ One of the foundational concepts is **descent with modification**, first propose
 This level will delve into specific ancestral species, their unique characteristics, and the environmental pressures that drove their evolution. We will explore how our ancestors adapted to changing climates, developed new technologies, and eventually spread across the globe, laying the groundwork for the diverse human societies we see today.`,
       keyTakeaway: 'Human evolution is a long, complex process studied through fossils, artifacts, and genetics, revealing our shared ancestry with other primates and the unique adaptations that define humanity.',
       actionItem: 'Reflect on what you already know or believe about human origins. What questions do you hope to have answered by the end of this level?',
-      quiz: {
-        question: 'Which scientific discipline primarily focuses on the study of human evolution?',
-        options: [
-          'Paleoanthropology',
-          'Archaeology',
-          'Genetics',
-          'Primatology',
-        ],
-        correct: 0,
-        explanation: 'Paleoanthropology is the specific scientific discipline dedicated to the study of human evolution, combining aspects of archaeology, genetics, and primatology to understand our ancestral past.',
-      },
     },
   },
   {
@@ -1184,17 +922,6 @@ Among the earliest potential hominins are species like ***Sahelanthropus tchaden
 These early ancestors were not fully committed to bipedalism as modern humans are, but their adaptations laid the groundwork for the successful hominin lineage that would follow. Their ability to move on two legs, even if occasionally, provided a selective advantage that would eventually lead to more efficient and obligate bipedalism in later species.`,
       keyTakeaway: 'Bipedalism was the earliest defining trait of hominins, emerging around 6-7 million years ago in Africa, with species like *Ardipithecus* demonstrating early forms of upright walking.',
       actionItem: 'Research one of the early hominins mentioned (*Sahelanthropus*, *Orrorin*, or *Ardipithecus*) and identify one specific piece of fossil evidence (e.g., bone structure) that supports the claim of bipedalism.',
-      quiz: {
-        question: 'Which of the following is considered the earliest defining characteristic that distinguished hominins from other primates?',
-        options: [
-          'Large brain size',
-          'Complex tool use',
-          'Bipedalism',
-          'Control of fire',
-        ],
-        correct: 2,
-        explanation: 'Bipedalism, or walking upright on two legs, is recognized as the earliest defining characteristic of hominins, preceding significant increases in brain size, complex tool use, or the control of fire.',
-      },
     },
   },
   {
@@ -1222,17 +949,6 @@ The *Australopithecus* genus also includes the robust australopithecines, often 
 The *Australopithecus* species represent a critical stage where hominins became established bipeds, diversified, and adapted to various ecological niches in Africa, setting the stage for the emergence of our own genus, *Homo*.`,
       keyTakeaway: 'The genus *Australopithecus*, including "Lucy" and the Laetoli footprints, solidified bipedalism as a core hominin trait and showed early dietary diversification, paving the way for the *Homo* genus.',
       actionItem: 'Imagine you are a paleoanthropologist examining the Laetoli footprints. What specific features in the footprints would you look for to confirm bipedal locomotion, and how do they compare to a chimpanzee\'s foot print?',
-      quiz: {
-        question: 'What crucial evidence for *Australopithecus afarensis* bipedalism was discovered at Laetoli, Tanzania?',
-        options: [
-          'A complete skeletal fossil nicknamed "Lucy"',
-          'Stone tools indicating complex manufacturing',
-          'Fossilized footprints showing upright walking',
-          'Evidence of controlled fire usage',
-        ],
-        correct: 2,
-        explanation: 'The Laetoli footprints are fossilized tracks left by *Australopithecus afarensis* individuals walking through volcanic ash, providing direct and undeniable evidence of their bipedal locomotion.',
-      },
     },
   },
   {
@@ -1260,17 +976,6 @@ The control of **fire** is another critical development often attributed to *Hom
 The success of *Homo erectus* laid the foundation for subsequent human evolution, demonstrating remarkable adaptability and innovation that allowed them to thrive in diverse environments and spread across continents. Their legacy is evident in the fossil record and the archaeological sites they left behind, scattered across the Old World.`,
       keyTakeaway: '*Homo erectus* was a highly successful hominin, known for its advanced Acheulean tools, potential control of fire, and being the first species to migrate extensively out of Africa, transforming early human presence globally.',
       actionItem: 'Consider the impact of controlled fire on *Homo erectus* society. List three distinct ways fire could have changed their daily lives, diet, and social interactions.',
-      quiz: {
-        question: 'Which of the following achievements is most closely associated with *Homo erectus*?',
-        options: [
-          'The first undisputed evidence of symbolic art',
-          'The development of the Acheulean handaxe and migration out of Africa',
-          'The earliest evidence of fully obligate bipedalism',
-          'The first use of Oldowan pebble tools',
-        ],
-        correct: 1,
-        explanation: '*Homo erectus* is strongly associated with the innovation of Acheulean handaxes and was the first hominin species to successfully migrate out of Africa, spreading across Asia and Europe.',
-      },
     },
   },
   {
@@ -1300,17 +1005,6 @@ These migrations weren't single, rapid events but rather a series of movements i
 Understanding these migrations helps us appreciate the deep interconnectedness of all human populations and the incredible resilience and adaptability of our species.`,
       keyTakeaway: 'The "Out of Africa" model, supported by genetic and fossil evidence, details the global migration of *Homo sapiens* from Africa starting about 70,000 years ago, leading to the colonization of all continents.',
       actionItem: 'Draw a world map and trace the major migration routes of *Homo sapiens* out of Africa, marking approximate dates for key regions like Australia, Europe, and the Americas. Use different colors to represent different waves or routes.',
-      quiz: {
-        question: 'Which type of genetic evidence has been most crucial in supporting the "Out of Africa" model for *Homo sapiens* migration?',
-        options: [
-          'Nuclear DNA analysis of all 23 chromosome pairs',
-          'Mitochondrial DNA (mtDNA) and Y-chromosome DNA analysis',
-          'Analysis of ancient plant DNA found near human settlements',
-          'Comparative studies of primate gene sequences',
-        ],
-        correct: 1,
-        explanation: 'Mitochondrial DNA (mtDNA) and Y-chromosome DNA are inherited uniparentally, making them excellent markers for tracing direct maternal and paternal lineages back to a common African ancestor, providing strong support for the "Out of Africa" model.',
-      },
     },
   },
   {
@@ -1338,17 +1032,6 @@ The eventual disappearance of Neanderthals around 40,000 years ago, shortly afte
 These ancient cousins offer a rich understanding of human diversity and the complex evolutionary landscape that existed before *Homo sapiens* became the sole surviving hominin species. Their legacy lives on not just in the fossil record, but within our own DNA.`,
       keyTakeaway: 'Neanderthals and Denisovans were distinct hominin populations in Eurasia that developed advanced cultures and interbred with *Homo sapiens*, contributing to the genetic diversity of modern humans before their eventual disappearance.',
       actionItem: 'Imagine you are a geneticist explaining to a friend why non-African humans have Neanderthal DNA. How would you explain the process of interbreeding and the implications for our understanding of human history?',
-      quiz: {
-        question: 'What is a key difference between Neanderthal tool technology (Mousterian) and the earlier Acheulean tools of *Homo erectus*?',
-        options: [
-          'Mousterian tools were exclusively made from bone, not stone.',
-          'Mousterian tools were simpler, consisting only of unmodified flakes.',
-          'Mousterian tools utilized the Levallois technique to produce more refined, sharp flakes.',
-          'Acheulean tools were used for hunting, while Mousterian tools were only for gathering.',
-        ],
-        correct: 2,
-        explanation: 'Mousterian tools, associated with Neanderthals, represent an advancement over Acheulean tools by employing the Levallois technique, which allowed for the controlled production of sharper, more standardized flakes from a prepared stone core.',
-      },
     },
   },
   {
@@ -1381,17 +1064,6 @@ This feedback loop means that a larger brain enabled better tool-making and more
 Understanding this intricate relationship helps us appreciate that humanity's success is not solely due to biological superiority, but also our unparalleled capacity for learning, innovation, and cultural transmission.`,
       keyTakeaway: 'The human brain, tool use, and culture co-evolved in a positive feedback loop, where advancements in one area stimulated growth in the others, leading to the unique cognitive and social complexity of *Homo sapiens*.',
       actionItem: 'Think about a modern human skill (e.g., building a smartphone, writing a novel, playing a complex musical instrument). How does this skill demonstrate the intertwined nature of brain function, tool use (or technology), and cultural transmission?',
-      quiz: {
-        question: 'Which of the following best describes the relationship between human brain evolution, tool use, and culture?',
-        options: [
-          'Brain evolution primarily drove tool use, with culture being a separate, later development.',
-          'Tool use developed independently, and then facilitated brain growth and cultural spread.',
-          'They co-evolved in a feedback loop, each influencing and accelerating the development of the others.',
-          'Culture was the initial driver, leading to the need for larger brains and complex tools.',
-        ],
-        correct: 2,
-        explanation: 'The human brain, tool use, and culture are understood to have co-evolved in a complex feedback loop. Advancements in one area created selective pressures and opportunities that drove development in the others, leading to the rapid and unique trajectory of human evolution.',
-      },
     },
   },
   {
@@ -1423,17 +1095,6 @@ We've journeyed through millions of years, from our earliest bipedal ancestors t
 The study of human evolution is not merely an academic exercise; it's a profound exploration of our identity, our past, and our potential future. By understanding the forces that shaped us, we gain insight into the incredible adaptability of life and our unique place within it.`,
       keyTakeaway: 'Human evolution is an ongoing process, increasingly influenced by rapid cultural and technological advancements that shape our environment and potentially our biological future, alongside traditional biological selection.',
       actionItem: 'Consider one major technological advancement (e.g., advanced medicine, space travel, AI). How might this technology influence the future biological or cultural evolution of humans in the next 1000 years?',
-      quiz: {
-        question: 'Which of the following best describes the primary way human evolution is thought to be occurring today?',
-        options: [
-          'Mainly through large-scale biological mutations driven by environmental pollution.',
-          'Solely through the natural selection of physical traits, similar to early hominins.',
-          'Through a combination of ongoing biological adaptations and rapid cultural/technological evolution.',
-          'Human evolution has largely ceased due to modern medicine and global interconnectedness.',
-        ],
-        correct: 2,
-        explanation: 'Human evolution continues through ongoing, albeit sometimes subtle, biological adaptations, but it is increasingly and profoundly influenced by rapid cultural and technological evolution, which allows us to adapt to and modify our environment at an accelerated pace.',
-      },
     },
   },
 ];
@@ -1473,17 +1134,6 @@ Ecology emphasizes the interconnectedness of all life. No organism exists in iso
 This level will delve deeper into these interactions, exploring how energy moves through food webs, how vital nutrients are recycled, and how different environments support diverse forms of life.`,
       keyTakeaway: 'Ecosystems are dynamic systems where living organisms interact with their non-living environment, and ecology is the scientific study of these complex interrelationships.',
       actionItem: 'Take a moment to observe a local park, garden, or even a window box. Identify at least three biotic factors and three abiotic factors interacting within that small "ecosystem."',
-      quiz: {
-        question: 'Which of the following best defines an ecosystem?',
-        options: [
-          'A community of living organisms interacting with their non-living physical environment.',
-          'A group of organisms of the same species living in a specific area.',
-          'The study of how humans impact the environment.',
-          'All the plants and animals in a particular geographic region.',
-        ],
-        correct: 0,
-        explanation: 'An ecosystem encompasses both the biotic (living) and abiotic (non-living) components of an environment and their complex interactions. It\'s more than just the organisms; it\'s the complete system.',
-      },
     },
   },
   {
@@ -1521,17 +1171,6 @@ This significant energy loss explains why there are fewer organisms at higher tr
 **Key Takeaway**: Energy flows through ecosystems from producers to various levels of consumers, with approximately 90% of energy lost at each trophic transfer, limiting the length of food chains and the biomass at higher trophic levels.`,
       keyTakeaway: 'Explore the fundamental concepts of ecosystems, their components, and the science of ecology, understanding how life interacts with its environment.',
       actionItem: 'Draw a food web for a local ecosystem you are familiar with (e.g., a garden, a pond, or a forest). Identify at least three trophic levels and show how different organisms are interconnected.',
-      quiz: {
-        question: 'According to the 10% Rule, what happens to the majority of energy transferred between trophic levels?',
-        options: [
-          'It is lost as heat during metabolic processes and inefficient consumption.',
-          'It is stored indefinitely in the consumer\'s biomass.',
-          'It is directly converted back into sunlight.',
-          'It is recycled back to the producers at the base of the food web.',
-        ],
-        correct: 0,
-        explanation: 'The 10% Rule states that only about 10% of energy is transferred to the next trophic level, with the vast majority (around 90%) being lost as heat during metabolic activities or remaining in unconsumed/undigested parts of the organism.',
-      },
     },
   },
   {
@@ -1579,17 +1218,6 @@ Human activities, such as deforestation, burning fossil fuels, and excessive use
 **Key Takeaway**: Biogeochemical cycles, including the carbon, nitrogen, and water cycles, continuously move essential elements through Earth's living and non-living components, making them available for life and susceptible to human impact.`,
       keyTakeaway: 'Understand how energy moves through ecosystems via food chains and complex food webs, and the implications of energy transfer efficiency.',
       actionItem: 'Research how a specific human activity (e.g., agriculture, industrial pollution, deforestation) impacts either the carbon or nitrogen cycle in your local region or globally. Jot down 2-3 key findings.',
-      quiz: {
-        question: 'Which process in the nitrogen cycle converts atmospheric nitrogen gas (N2) into a form usable by most organisms?',
-        options: [
-          'Nitrogen fixation',
-          'Denitrification',
-          'Nitrification',
-          'Assimilation',
-        ],
-        correct: 0,
-        explanation: 'Nitrogen fixation is the crucial step where atmospheric N2, which is unusable by most life, is converted into ammonia or ammonium by specialized bacteria, making it available for plants to absorb.',
-      },
     },
   },
   {
@@ -1631,17 +1259,6 @@ Understanding biomes helps us appreciate the vast diversity of life on Earth and
 **Key Takeaway**: Biomes are large-scale ecological regions defined by characteristic climate (temperature and precipitation) and dominant vegetation, shaping the unique communities of life found across terrestrial and aquatic environments.`,
       keyTakeaway: 'Explore the vital biogeochemical cycles of carbon, nitrogen, and water, understanding how these essential nutrients move through living and non-living components of Earth.',
       actionItem: 'Choose two distinct biomes (e.g., tropical rainforest and desert, or tundra and temperate forest). Research and list three key adaptations that plants or animals have developed to survive the specific conditions of each biome.',
-      quiz: {
-        question: 'Which terrestrial biome is characterized by permafrost, extremely cold temperatures, and low-growing vegetation like mosses and lichens?',
-        options: [
-          'Tundra',
-          'Taiga',
-          'Savanna',
-          'Temperate Grassland',
-        ],
-        correct: 0,
-        explanation: 'The Tundra biome is uniquely defined by its permanently frozen subsoil (permafrost), extremely cold conditions, and a short growing season that only supports low-growing plants.',
-      },
     },
   },
   {
@@ -1681,17 +1298,6 @@ Understanding both keystone species and ecological succession is crucial for con
 **Key Takeaway**: Keystone species have a disproportionately large impact on their ecosystems, while ecological succession describes the dynamic process of community change and development following disturbances, either on new land (primary) or disturbed land with existing soil (secondary).`,
       keyTakeaway: 'Discover the major terrestrial and aquatic biomes, understanding how climate and geography shape distinct ecological communities across the globe.',
       actionItem: 'Imagine a forest fire has cleared a large area of a temperate forest. Describe the likely stages of secondary succession that would occur over the next 100 years, including the types of organisms you would expect to see at each stage.',
-      quiz: {
-        question: 'What is the primary difference between primary and secondary ecological succession?',
-        options: [
-          'Primary succession begins on newly formed land without soil, while secondary succession occurs in areas where soil remains after a disturbance.',
-          'Primary succession involves only plants, while secondary succession involves both plants and animals.',
-          'Primary succession leads to a climax community, while secondary succession does not.',
-          'Secondary succession is a much slower process than primary succession.',
-        ],
-        correct: 0,
-        explanation: 'Primary succession starts from bare ground (e.g., volcanic rock) where no soil exists, requiring pioneer species to create soil. Secondary succession occurs in areas where a disturbance has removed vegetation but left the soil intact, allowing for faster recolonization.',
-      },
     },
   },
   {
@@ -1730,17 +1336,6 @@ The degradation of biodiversity through habitat loss, pollution, climate change,
 **Key Takeaway**: Biodiversity, encompassing genetic, species, and ecosystem diversity, is fundamental to ecosystem health and provides essential ecosystem services—provisioning, regulating, cultural, and supporting—that are critical for human well-being.`,
       keyTakeaway: 'Investigate the critical roles of keystone species in maintaining ecosystem stability and the dynamic process of ecological succession after disturbances.',
       actionItem: 'Identify a natural area near you (a park, forest, river, or even a large garden). List at least one example of each of the four types of ecosystem services (provisioning, regulating, cultural, supporting) that this area provides to its surroundings or to people.',
-      quiz: {
-        question: 'Which of the following is an example of a "regulating service" provided by an ecosystem?',
-        options: [
-          'Pollination of crops by insects',
-          'Timber for construction',
-          'A scenic view for tourism',
-          'The formation of new soil',
-        ],
-        correct: 0,
-        explanation: 'Regulating services are benefits obtained from the regulation of ecosystem processes. Pollination by insects directly regulates the production of many crops, making it a key regulating service. Timber is a provisioning service, a scenic view is cultural, and soil formation is a supporting service.',
-      },
     },
   },
   {
@@ -1778,17 +1373,6 @@ The future of Earth's ecosystems, and indeed our own species, depends on our col
 **Key Takeaway**: Human activities profoundly impact ecosystems through habitat destruction, pollution, climate change, overexploitation, and invasive species, necessitating urgent global conservation efforts and a shift towards sustainable practices to protect biodiversity and ecosystem services.`,
       keyTakeaway: 'Explore the concept of biodiversity, its various levels, and the invaluable services that healthy ecosystems provide to human well-being.',
       actionItem: 'Research a current environmental issue or conservation project in your country or region. How does it relate to the concepts of human impact and biodiversity discussed in this lesson? Consider writing a short paragraph about what you learned.',
-      quiz: {
-        question: 'Which of the following is considered the leading cause of biodiversity loss globally?',
-        options: [
-          'Habitat loss and fragmentation',
-          'Pollution from industrial activities',
-          'Climate change and global warming',
-          'Introduction of invasive species',
-        ],
-        correct: 0,
-        explanation: 'While all options contribute significantly to biodiversity loss, habitat loss and fragmentation, driven by land conversion for human use, is widely recognized as the primary driver globally. It directly eliminates the physical spaces where species can live and thrive.',
-      },
     },
   },
   {
@@ -1833,17 +1417,6 @@ This exercise demonstrates that real-world ecological challenges are multifacete
 **Key Takeaway**: Complex ecological challenges like wetland degradation require a holistic analysis of interconnected factors—including nutrient cycles, food webs, ecosystem services, and human impacts—to develop effective and sustainable conservation and restoration solutions.`,
       keyTakeaway: 'Reflect on the profound impacts human activities have on global ecosystems and consider the importance of conservation strategies for a sustainable future.',
       actionItem: 'Based on the challenge scenario, draft a short proposal (3-5 sentences) outlining three specific actions that could be taken to address the issues in the coastal wetland, justifying each action with an ecological principle learned in this level.',
-      quiz: {
-        question: 'In the coastal wetland scenario, the increased algal blooms leading to "dead zones" are most likely linked to a disruption in which biogeochemical cycle?',
-        options: [
-          'The Nitrogen Cycle, due to excess nutrient runoff.',
-          'The Carbon Cycle, due to increased CO2 absorption.',
-          'The Water Cycle, due to excessive evaporation.',
-          'The Phosphorus Cycle, primarily from atmospheric deposition.',
-        ],
-        correct: 0,
-        explanation: 'Algal blooms, or eutrophication, are commonly caused by an excess of nutrients, particularly nitrogen and phosphorus, entering aquatic systems, often from agricultural runoff or sewage. This over-enrichment stimulates rapid algal growth, which then decomposes and depletes oxygen, creating "dead zones." The Nitrogen Cycle is a primary suspect here.',
-      },
     },
   },
 ];
@@ -1888,17 +1461,6 @@ Understanding these molecular mechanisms has revolutionized medicine, agricultur
 Molecular biology provides the tools to dissect complex biological systems, offering a granular view of how life operates and how we might intervene to correct errors or enhance natural processes.`,
       keyTakeaway: 'Molecular biology studies life at the molecular level, focusing on DNA, RNA, and proteins, with the Central Dogma describing the fundamental flow of genetic information.',
       actionItem: 'Reflect on how the understanding of DNA, RNA, and proteins might impact a disease you know about, like cancer or a genetic disorder.',
-      quiz: {
-        question: 'Which of the following processes is NOT typically described by the Central Dogma of Molecular Biology?',
-        options: [
-          'DNA replication',
-          'Transcription (DNA to RNA)',
-          'Translation (RNA to protein)',
-          'Protein to DNA synthesis',
-        ],
-        correct: 3,
-        explanation: 'The Central Dogma describes the flow from DNA to RNA to protein. While DNA replicates itself, and RNA can be reverse-transcribed into DNA in specific cases, the synthesis of DNA directly from a protein template is not part of the Central Dogma.',
-      },
     },
   },
   {
@@ -1938,17 +1500,6 @@ The newly synthesized polypeptide then folds into its unique three-dimensional s
 **Key Concept**: Transcription converts DNA into mRNA, and translation uses mRNA to synthesize proteins, following the rules of the genetic code.`,
       keyTakeaway: 'Gene expression involves transcription (DNA to RNA in the nucleus) and translation (RNA to protein on ribosomes in the cytoplasm), guided by the genetic code.',
       actionItem: 'Research a specific genetic mutation (e.g., in cystic fibrosis or sickle cell anemia) and describe how it might affect the transcription or translation process, leading to a non-functional protein.',
-      quiz: {
-        question: 'What is the primary role of tRNA during translation?',
-        options: [
-          'To carry the genetic code from the nucleus to the ribosome.',
-          'To synthesize new ribosomal RNA molecules.',
-          'To transport specific amino acids to the ribosome for protein synthesis.',
-          'To unwind the DNA helix during transcription.',
-        ],
-        correct: 2,
-        explanation: 'tRNA (transfer RNA) molecules are crucial for translation. Each tRNA molecule has an anticodon that matches an mRNA codon and carries the corresponding amino acid, delivering it to the ribosome to be added to the growing polypeptide chain.',
-      },
     },
   },
   {
@@ -1983,17 +1534,6 @@ Remarkably, some epigenetic marks can be inherited across generations, a phenome
 **Key Concept**: Epigenetic mechanisms like DNA methylation and histone modification regulate gene expression without changing the DNA sequence, often influenced by environmental factors.`,
       keyTakeaway: 'Epigenetics explains how gene expression is regulated by chemical modifications to DNA and histones, which can be influenced by environment and even inherited, without altering the DNA sequence itself.',
       actionItem: 'Consider a lifestyle choice (e.g., diet, exercise, smoking). Research how it might lead to specific epigenetic changes in the body and what health implications these changes could have.',
-      quiz: {
-        question: 'Which of the following is a primary mechanism of epigenetic regulation?',
-        options: [
-          'Deletion of a gene from the DNA sequence.',
-          'Substitution of one nucleotide for another within a gene.',
-          'Addition of methyl groups to DNA bases, often silencing gene expression.',
-          'Reversal of the Central Dogma, synthesizing DNA from protein.',
-        ],
-        correct: 2,
-        explanation: 'DNA methylation, specifically the addition of methyl groups to cytosine bases, is a key epigenetic mechanism. This modification does not change the DNA sequence but can significantly alter gene expression, often leading to gene silencing.',
-      },
     },
   },
   {
@@ -2040,17 +1580,6 @@ However, this powerful technology also raises significant ethical questions, par
 **Key Concept**: CRISPR-Cas9 uses a guide RNA to direct the Cas9 enzyme to a specific DNA sequence, allowing for precise cutting and editing of the genome.`,
       keyTakeaway: 'CRISPR-Cas9 is a groundbreaking gene-editing tool that uses a guide RNA and Cas9 enzyme to precisely target and modify DNA, offering immense potential for disease treatment and research but also posing ethical dilemmas.',
       actionItem: 'Imagine you are a scientist considering using CRISPR to correct a genetic mutation causing a severe inherited disease. What ethical considerations would be paramount in your research design and why?',
-      quiz: {
-        question: 'What is the primary function of the Cas9 enzyme in CRISPR gene editing?',
-        options: [
-          'To synthesize new DNA strands from an RNA template.',
-          'To bind to the promoter region of a gene and initiate transcription.',
-          'To cut DNA at a specific location guided by an RNA molecule.',
-          'To package DNA into nucleosomes within the cell nucleus.',
-        ],
-        correct: 2,
-        explanation: 'The Cas9 enzyme is a nuclease, meaning it cuts DNA. In CRISPR gene editing, it is guided by a specific guide RNA molecule to a precise location in the genome, where it creates a double-strand break, initiating the editing process.',
-      },
     },
   },
   {
@@ -2088,17 +1617,6 @@ However, advances in vector technology, gene-editing tools like CRISPR, and a de
 **Key Concept**: Gene therapy aims to treat diseases by delivering functional genes into a patient's cells, often using modified viral vectors, either ex vivo or in vivo.`,
       keyTakeaway: 'Gene therapy involves introducing functional genes into a patient\'s cells, typically via modified viral vectors, to correct genetic defects and treat diseases, with ongoing advancements addressing previous challenges.',
       actionItem: 'Research a specific disease (e.g., cystic fibrosis, Huntington\'s disease, or a specific cancer) that is a target for gene therapy. Describe the genetic basis of the disease and how a gene therapy approach might aim to correct it, including the type of vector that might be used.',
-      quiz: {
-        question: 'What is a common challenge associated with using viral vectors in gene therapy?',
-        options: [
-          'The inability of viruses to enter human cells.',
-          'The risk of the patient\'s immune system rejecting the viral vector.',
-          'The difficulty in obtaining sufficient quantities of viral vectors.',
-          'The requirement for viruses to replicate within the patient\'s cells to deliver the gene.',
-        ],
-        correct: 1,
-        explanation: 'A significant challenge in gene therapy is the patient\'s immune system. It can recognize the viral vector as foreign and mount an immune response, neutralizing the therapy or causing inflammation. Researchers are working on developing less immunogenic vectors and strategies to suppress immune responses.',
-      },
     },
   },
   {
@@ -2152,17 +1670,6 @@ Together, genomics, proteomics, and bioinformatics are driving a revolution in o
 **Key Concept**: Genomics studies entire genomes, proteomics studies entire proteomes, and bioinformatics provides the computational tools to analyze and interpret the vast datasets generated by these 'omics' fields.`,
       keyTakeaway: 'Genomics, proteomics, and bioinformatics are interconnected fields that analyze entire sets of DNA, proteins, and biological data, respectively, providing comprehensive insights into biological systems and driving advancements in medicine and research.',
       actionItem: 'Imagine a scenario where a patient has an undiagnosed rare disease. How might a combination of genomics (sequencing their DNA) and bioinformatics (analyzing the sequence) help in identifying the genetic cause?',
-      quiz: {
-        question: 'What is the primary difference between genomics and proteomics?',
-        options: [
-          'Genomics studies individual genes, while proteomics studies individual proteins.',
-          'Genomics focuses on DNA replication, while proteomics focuses on protein folding.',
-          'Genomics is the study of an organism\'s entire set of DNA, while proteomics is the study of its entire set of proteins.',
-          'Genomics uses computational tools, while proteomics relies solely on laboratory experiments.',
-        ],
-        correct: 2,
-        explanation: 'Genomics is the large-scale study of the genome, the complete set of an organism\'s DNA. Proteomics, on the other hand, is the large-scale study of the proteome, the complete set of proteins expressed by a cell or organism at a given time. Both involve large-scale analysis but focus on different molecular components.',
-      },
     },
   },
   {
@@ -2201,17 +1708,6 @@ The integration of molecular biology discoveries into clinical practice is rapid
 **Key Concept**: Personalized medicine uses an individual's unique genetic and molecular profile to tailor disease prevention and treatment, driven by advancements in genomics, proteomics, and bioinformatics.`,
       keyTakeaway: 'Personalized medicine leverages an individual\'s genetic and molecular data to customize healthcare, offering targeted therapies and predictive insights, but also requiring careful consideration of ethical and societal implications.',
       actionItem: 'Reflect on the ethical implications of genetic discrimination. If an insurance company had access to your full genetic profile, what potential concerns might arise regarding coverage or premiums? How could society protect against this?',
-      quiz: {
-        question: 'Which molecular biology field is most directly involved in understanding how an individual\'s genes affect their response to drugs?',
-        options: [
-          'Proteomics',
-          'Bioinformatics',
-          'Epigenetics',
-          'Pharmacogenomics',
-        ],
-        correct: 3,
-        explanation: 'Pharmacogenomics is the specific field that studies how an individual\'s genetic makeup influences their response to drugs. It aims to predict drug efficacy and potential adverse effects based on genetic variations, a key component of personalized medicine.',
-      },
     },
   },
   {
@@ -2240,17 +1736,6 @@ Your task is to propose a comprehensive molecular strategy to treat this patient
 This challenge requires you to synthesize your understanding of gene expression, gene therapy, epigenetics, and potentially CRISPR, along with the principles of personalized medicine, to devise a multi-pronged therapeutic strategy. There's no single 'right' answer, but rather a demonstration of your ability to apply these powerful concepts creatively and critically.`,
       keyTakeaway: 'This challenge requires integrating knowledge of gene expression, epigenetics, CRISPR, and personalized medicine to propose a multi-faceted therapeutic strategy for a complex genetic disorder.',
       actionItem: 'Formulate a detailed response to the challenge questions, outlining a comprehensive molecular strategy for treating the patient. Consider the advantages and disadvantages of each proposed intervention.',
-      quiz: {
-        question: 'In the challenge scenario, if the primary goal is to directly correct the point mutation in Gene X, which technology would offer the most precise approach?',
-        options: [
-          'Traditional viral gene therapy for Gene X replacement.',
-          'Pharmacogenomics to find an existing drug that bypasses the mutation.',
-          'CRISPR-Cas9 gene editing to directly alter the DNA sequence of Gene X.',
-          'Epigenetic modulation to increase expression of Gene Y.',
-        ],
-        correct: 2,
-        explanation: 'CRISPR-Cas9 gene editing is specifically designed for precise alterations of DNA sequences. While gene therapy could introduce a functional copy of Gene X, and epigenetic modulation could increase Gene Y, only CRISPR offers the capability to directly correct the specific point mutation within the patient\'s own Gene X.',
-      },
     },
   },
 ];
@@ -2286,17 +1771,6 @@ Then there are **viruses**, which blur the lines of what we define as 'life.' La
 This level will equip you with the knowledge to understand their biology, their ecological roles, and their direct impact on human health, from the beneficial bacteria in our gut to the global challenges posed by pandemics and antibiotic resistance.`,
       keyTakeaway: 'Microbiology explores the diverse and essential world of unseen organisms—bacteria, archaea, fungi, and viruses—that profoundly influence all aspects of life on Earth.',
       actionItem: 'Take a moment to think about three places you might encounter microbes in your daily life (e.g., in food, on surfaces, in your body) and consider their potential roles.',
-      quiz: {
-        question: 'Who is credited with first observing microorganisms, opening the door to the field of microbiology?',
-        options: [
-          'Antonie van Leeuwenhoek',
-          'Louis Pasteur',
-          'Robert Koch',
-          'Alexander Fleming',
-        ],
-        correct: 0,
-        explanation: 'Antonie van Leeuwenhoek, a Dutch draper and scientist, was the first to observe and describe single-celled organisms, which he called "animalcules," using his self-made microscopes in the 17th century.',
-      },
     },
   },
   {
@@ -2324,17 +1798,6 @@ Both bacteria and archaea are crucial for global biogeochemical cycles, breaking
 Understanding these microscopic powerhouses is fundamental to comprehending the intricate web of life on Earth and exploring potential biotechnological applications.`,
       keyTakeaway: 'Bacteria and archaea are distinct prokaryotic domains, with bacteria characterized by peptidoglycan cell walls and diverse metabolisms, while archaea lack peptidoglycan and often thrive in extreme environments.',
       actionItem: 'Research a specific type of extremophile archaeon (e.g., a thermophile, halophile, or methanogen) and describe the unique adaptations that allow it to survive in its harsh environment.',
-      quiz: {
-        question: 'Which of the following is a key distinguishing feature of bacterial cell walls that is absent in archaea?',
-        options: [
-          'Cellulose',
-          'Chitin',
-          'Peptidoglycan',
-          'Lipopolysaccharide',
-        ],
-        correct: 2,
-        explanation: 'Bacterial cell walls are characterized by the presence of peptidoglycan, a polymer unique to bacteria. Archaea have cell walls made of various other materials, but not peptidoglycan, which is a major reason for their classification into separate domains.',
-      },
     },
   },
   {
@@ -2367,17 +1830,6 @@ The medical significance of fungi extends beyond disease. In 1928, **Alexander F
 Their unique biology and ecological versatility make fungi a cornerstone of Earth's ecosystems, often working behind the scenes to sustain life.`,
       keyTakeaway: 'Fungi are eukaryotic organisms characterized by absorptive nutrition and chitin cell walls, crucial for decomposition, forming vital symbiotic relationships, and impacting human health as pathogens and sources of medicine.',
       actionItem: 'The next time you encounter a mushroom, mold on old food, or even yeast in bread, reflect on its role in the fungal kingdom and its ecological or practical significance.',
-      quiz: {
-        question: 'What is the primary mode of nutrition for fungi?',
-        options: [
-          'Photosynthesis',
-          'Ingestion of food particles',
-          'Absorptive heterotrophy',
-          'Chemosynthesis',
-        ],
-        correct: 2,
-        explanation: 'Fungi are absorptive heterotrophs. They secrete digestive enzymes externally onto their food source, breaking down complex organic molecules, and then absorb the resulting smaller nutrient molecules.',
-      },
     },
   },
   {
@@ -2416,17 +1868,6 @@ Beyond disease, viruses also play significant ecological roles. They are abundan
 Their unique nature presents ongoing challenges and opportunities in medicine and biological research.`,
       keyTakeaway: 'Viruses are non-cellular infectious agents that must hijack host cells to replicate, consisting of genetic material within a protein capsid, and are responsible for a wide range of diseases.',
       actionItem: 'Research a specific viral disease (e.g., influenza, HIV, polio) and identify its primary mode of transmission, its target cells in the body, and common prevention strategies.',
-      quiz: {
-        question: 'Which of the following is a defining characteristic of viruses?',
-        options: [
-          'They possess their own ribosomes for protein synthesis.',
-          'They are free-living, single-celled organisms.',
-          'They are obligate intracellular parasites.',
-          'They have cell walls made of peptidoglycan.',
-        ],
-        correct: 2,
-        explanation: 'Viruses are obligate intracellular parasites, meaning they cannot replicate or carry out metabolic processes independently. They must infect a host cell and utilize its machinery to produce new viral particles.',
-      },
     },
   },
   {
@@ -2460,17 +1901,6 @@ Maintaining a healthy, diverse microbiome is increasingly recognized as fundamen
 Understanding and nurturing our microbial partners is a frontier in personalized medicine and health.`,
       keyTakeaway: 'The human microbiome, a diverse community of microbes residing within and on our bodies, is essential for digestion, immune function, and overall health, with its balance influenced by diet and lifestyle.',
       actionItem: 'Reflect on your daily habits. What are three things you do (or could do) that might positively or negatively impact your microbiome? Brainstorm one small change you could make to better support your microbial partners.',
-      quiz: {
-        question: 'Which of the following is NOT a primary role of the human gut microbiome?',
-        options: [
-          'Digesting complex carbohydrates',
-          'Synthesizing essential vitamins',
-          'Producing insulin to regulate blood sugar',
-          'Training the immune system',
-        ],
-        correct: 2,
-        explanation: 'While the gut microbiome is crucial for many physiological processes, the production of insulin to regulate blood sugar is a function of the pancreas, not the gut microbes. They do, however, play a role in nutrient absorption that can indirectly affect blood sugar.',
-      },
     },
   },
   {
@@ -2509,17 +1939,6 @@ Effective public health responses, including surveillance, rapid diagnostics, va
 These challenges underscore the constant co-evolutionary battle between humans and microbes, demanding vigilance and innovation.`,
       keyTakeaway: 'Antibiotic resistance, driven by natural selection and misuse, makes bacterial infections increasingly difficult to treat, while pandemics are global disease outbreaks fueled by factors like zoonotic spillover and rapid global travel.',
       actionItem: 'Research a specific "superbug" (e.g., MRSA, VRE, CRE) and identify the primary mechanisms by which it has developed resistance and the challenges it poses to healthcare.',
-      quiz: {
-        question: 'Which of the following is NOT a significant factor contributing to the rise of antibiotic resistance?',
-        options: [
-          'Over-prescription of antibiotics for viral infections.',
-          'Horizontal gene transfer between bacteria.',
-          'Bacteria developing resistance through photosynthesis.',
-          'Antibiotic use in livestock farming.',
-        ],
-        correct: 2,
-        explanation: 'Antibiotic resistance is primarily driven by natural selection, genetic mutations, and gene transfer, not by photosynthesis. Photosynthesis is a metabolic process used by some organisms to produce energy from light, unrelated to antibiotic resistance mechanisms.',
-      },
     },
   },
   {
@@ -2562,17 +1981,6 @@ Reflecting on the challenges posed by antibiotic resistance and pandemics, it be
 Understanding our immune system empowers us to make informed decisions about health and appreciate the biological marvel that protects us daily.`,
       keyTakeaway: 'The immune system comprises innate and adaptive branches that cooperatively defend against pathogens, with innate immunity providing immediate, non-specific protection, and adaptive immunity offering specific, memory-based responses, effectively leveraged by vaccination.',
       actionItem: 'Consider the last time you had a minor cut or cold. Which aspects of your innate immune system (e.g., inflammation, fever, phagocytes) do you think were active in fighting off potential infection or illness?',
-      quiz: {
-        question: 'Which component of the immune system provides specific, memory-based protection against previously encountered pathogens?',
-        options: [
-          'Skin and mucous membranes',
-          'Phagocytic cells like macrophages',
-          'Adaptive (acquired) immunity',
-          'The inflammatory response',
-        ],
-        correct: 2,
-        explanation: 'Adaptive (acquired) immunity, primarily involving T cells and B cells, is characterized by its specificity to particular pathogens and its ability to develop immunological memory, leading to a faster and stronger response upon subsequent exposure.',
-      },
     },
   },
   {
@@ -2605,17 +2013,6 @@ The overarching theme is one of dynamic interaction and co-evolution. Microbes a
 The challenge now is to apply this integrated knowledge to understand and address the complex microbial challenges of our interconnected world.`,
       keyTakeaway: 'The microbial world, encompassing bacteria, archaea, fungi, and viruses, is fundamental to life and human health, yet presents ongoing challenges like antibiotic resistance and pandemics, requiring a comprehensive understanding and adaptive strategies.',
       actionItem: 'Imagine you are a public health official. Design a brief (3-5 bullet points) public awareness campaign addressing either antibiotic resistance or pandemic preparedness, synthesizing key facts and actionable advice from this level.',
-      quiz: {
-        question: 'Which statement best synthesizes the relationship between humans, microbes, and global health challenges discussed in this level?',
-        options: [
-          'Microbes are universally harmful and the primary target of our immune system, which can always overcome them.',
-          'Humans are entirely independent of microbes, and all microbial interactions lead to disease.',
-          'Microbes are essential for life and human health, but their rapid evolution, combined with human actions, creates significant challenges like antibiotic resistance and pandemics.',
-          'Antibiotic resistance and pandemics are primarily caused by human genetic mutations, not microbial evolution.',
-        ],
-        correct: 2,
-        explanation: 'This option correctly captures the dual nature of microbes (beneficial and harmful), their evolutionary capacity, and the role of human actions in exacerbating challenges like antibiotic resistance and pandemics. It highlights the complex, interconnected relationship.',
-      },
     },
   },
 ];
@@ -2649,17 +2046,6 @@ Understanding neuroscience is crucial not only for unraveling the mysteries of c
 **Key Concept**: Neuroscience is an interdisciplinary field that investigates the structure, function, development, genetics, biochemistry, physiology, pharmacology, and pathology of the nervous system, aiming to understand the biological basis of behavior and cognition.`,
       keyTakeaway: 'Neuroscience and behavior explore how the physical brain gives rise to our mental experiences and actions, from individual neurons to complex behaviors.',
       actionItem: 'Think about a common human behavior, like smiling. Consider all the different biological systems (muscles, nerves, brain areas) that must be coordinated for this simple action to occur.',
-      quiz: {
-        question: 'Which historical figure is often called the "father of modern neuroscience" for his detailed mapping of neurons?',
-        options: [
-          'Santiago Ramón y Cajal',
-          'Luigi Galvani',
-          'Charles Darwin',
-          'Ivan Pavlov',
-        ],
-        correct: 0,
-        explanation: 'Santiago Ramón y Cajal was a Spanish neuroscientist who made groundbreaking contributions to the understanding of the nervous system\'s structure, establishing the neuron doctrine which states that the brain is composed of individual cells called neurons.',
-      },
     },
   },
   {
@@ -2691,17 +2077,6 @@ Beyond neurons, **glial cells** (e.g., astrocytes, microglia, oligodendrocytes, 
 **Key Concept**: Neurons are specialized cells that transmit electrochemical signals via dendrites, a cell body, and an axon, generating all-or-none action potentials to communicate information throughout the nervous system.`,
       keyTakeaway: 'Neurons are the basic units of the nervous system, transmitting information through electrical signals called action potentials, facilitated by their unique structure.',
       actionItem: 'Imagine you are describing a neuron to someone who has never seen one. How would you use an analogy (e.g., a tree, a wire) to explain its parts and how it sends messages?',
-      quiz: {
-        question: 'Which part of a neuron is primarily responsible for receiving incoming signals from other neurons?',
-        options: [
-          'Dendrites',
-          'Axon',
-          'Soma',
-          'Myelin sheath',
-        ],
-        correct: 0,
-        explanation: 'Dendrites are the branch-like extensions of a neuron that receive chemical signals from the axon terminals of other neurons, initiating the process of information transfer within the nervous system.',
-      },
     },
   },
   {
@@ -2741,17 +2116,6 @@ The precise balance and interplay of these chemical conversations at billions of
 **Key Concept**: Synaptic transmission involves the release of neurotransmitters from a presynaptic neuron that bind to receptors on a postsynaptic neuron, generating either excitatory or inhibitory potentials to propagate or modulate neural signals.`,
       keyTakeaway: 'Neurons communicate chemically across synapses using neurotransmitters, which bind to receptors on the postsynaptic neuron to either excite or inhibit its activity.',
       actionItem: 'Choose one common neurotransmitter (e.g., dopamine, serotonin) and research a specific medication that targets its system (e.g., an antidepressant). Explain how the medication likely works at the synaptic level.',
-      quiz: {
-        question: 'What is the primary event that triggers the release of neurotransmitters from the presynaptic neuron?',
-        options: [
-          'Influx of calcium ions',
-          'Binding of neurotransmitters to receptors',
-          'Repolarization of the postsynaptic membrane',
-          'Enzymatic degradation in the synaptic cleft',
-        ],
-        correct: 0,
-        explanation: 'When an action potential arrives at the presynaptic terminal, it opens voltage-gated calcium channels. The influx of calcium ions into the presynaptic terminal is the crucial signal that causes synaptic vesicles to fuse with the membrane and release neurotransmitters.',
-      },
     },
   },
   {
@@ -2782,17 +2146,6 @@ While these regions have specialized roles, it's critical to remember that the b
 **Key Concept**: The brain is organized into distinct regions, such as the cerebral cortex lobes, limbic system, and brainstem, each specialized for particular functions but working in concert to produce complex cognition and behavior.`,
       keyTakeaway: 'Specific brain regions are specialized for different functions, but they operate together in interconnected networks to produce our thoughts, emotions, and actions.',
       actionItem: 'Think about a specific skill you possess (e.g., playing a musical instrument, riding a bicycle). Identify at least three different brain regions that would be actively involved in performing that skill.',
-      quiz: {
-        question: 'Which brain region is primarily associated with vital functions like heart rate, breathing, and blood pressure?',
-        options: [
-          'Medulla oblongata',
-          'Hippocampus',
-          'Frontal lobe',
-          'Cerebellum',
-        ],
-        correct: 0,
-        explanation: 'The medulla oblongata, located in the brainstem, controls essential autonomic functions necessary for survival, such as regulating heart rate, breathing, and blood pressure, making it a critical component of the nervous system.',
-      },
     },
   },
   {
@@ -2828,17 +2181,6 @@ Retrieval of memories involves reactivating the neural patterns initially formed
 **Key Concept**: Memory is a dynamic process involving sensory, short-term, and long-term systems, with different brain regions and synaptic plasticity (like LTP) facilitating the encoding, consolidation, and retrieval of distinct types of information.`,
       keyTakeaway: 'Memory involves encoding, storing, and retrieving information through different systems (sensory, short-term, long-term) and relies on synaptic changes and specific brain regions like the hippocampus for consolidation.',
       actionItem: 'The "method of loci" (memory palace) is a powerful mnemonic technique. Create a mental "journey" through a familiar place (e.g., your house) and assign 5-7 items you need to remember to specific locations along that path. Practice mentally walking through your "palace" to retrieve the items.',
-      quiz: {
-        question: 'Which brain structure is critically involved in the consolidation of new declarative memories?',
-        options: [
-          'Hippocampus',
-          'Cerebellum',
-          'Amygdala',
-          'Brainstem',
-        ],
-        correct: 0,
-        explanation: 'The hippocampus is a vital component of the limbic system, essential for transforming new experiences and facts from short-term memory into long-term declarative memories. Damage to this area, as seen in patient H.M., severely impairs the ability to form new memories.',
-      },
     },
   },
   {
@@ -2869,17 +2211,6 @@ These sleep-wake cycles, along with other physiological processes like hormone r
 **Key Concept**: Consciousness is the subjective experience of awareness, profoundly influenced by the essential, cyclical states of sleep and the internal biological clocks (circadian rhythms) that regulate our physiology and cognition.`,
       keyTakeaway: 'Consciousness, sleep, and circadian rhythms are interconnected biological processes, with sleep being vital for physical and mental restoration and regulated by the brain\'s internal clock.',
       actionItem: 'Keep a sleep diary for three consecutive nights. Record your bedtime, wake-up time, estimated sleep duration, and how rested you feel upon waking. Note any factors that might have influenced your sleep (e.g., late-night screen time, caffeine).',
-      quiz: {
-        question: 'Which brain structure is considered the "master clock" that regulates circadian rhythms?',
-        options: [
-          'Suprachiasmatic nucleus (SCN)',
-          'Amygdala',
-          'Cerebellum',
-          'Frontal cortex',
-        ],
-        correct: 0,
-        explanation: 'The suprachiasmatic nucleus (SCN), located in the hypothalamus, acts as the body\'s master clock, receiving light input from the eyes and orchestrating various circadian rhythms, including the sleep-wake cycle, hormone release, and body temperature.',
-      },
     },
   },
   {
@@ -2909,17 +2240,6 @@ Reflecting on these concepts helps us understand why certain behaviors are unive
 **Key Concept**: Behavior is shaped by a combination of innate, evolutionarily advantageous predispositions and learned responses, reflecting adaptive strategies that have enhanced survival and reproduction over millions of years.`,
       keyTakeaway: 'Behavior is a complex interplay of innate drives and learned responses, shaped by evolutionary pressures that favor traits enhancing survival and reproduction.',
       actionItem: 'Observe an animal (a pet, a bird in your yard, or a nature documentary) and identify at least two behaviors that appear to be innate (e.g., a specific mating ritual, a fear response) and two that appear to be learned (e.g., a trick, avoiding a specific fence). Speculate on the evolutionary purpose of the innate behaviors.',
-      quiz: {
-        question: 'Who coined the term "fixed action pattern" and conducted influential studies on innate behaviors like egg retrieval in geese?',
-        options: [
-          'Konrad Lorenz',
-          'Ivan Pavlov',
-          'B.F. Skinner',
-          'Sigmund Freud',
-        ],
-        correct: 0,
-        explanation: 'Konrad Lorenz was a prominent ethologist who extensively studied innate behaviors in animals, including the concept of fixed action patterns, which are highly stereotyped, unlearned behavioral sequences triggered by specific stimuli.',
-      },
     },
   },
   {
@@ -2950,17 +2270,6 @@ This challenge demonstrates how individual neurons firing action potentials, spe
 **Key Concept**: Complex behaviors are the result of an integrated network of neural processes, involving rapid sensory processing, specialized brain regions (like the amygdala for fear), motor control, memory formation, and evolutionary adaptations that have shaped our responses for survival.`,
       keyTakeaway: 'Understanding complex behaviors requires integrating knowledge of neuron function, brain region specialization, memory processes, and evolutionary adaptations that shape our responses to the environment.',
       actionItem: 'Imagine you are explaining the biological basis of a common human behavior (e.g., blushing when embarrassed, the feeling of hunger, the joy of listening to music) to a friend. Incorporate at least three specific concepts from this level (e.g., neurotransmitters, specific brain regions, evolutionary purpose, memory type) into your explanation.',
-      quiz: {
-        question: 'In a sudden "fight or flight" response, which brain structure is primarily responsible for the rapid, initial emotional processing of a threat?',
-        options: [
-          'Amygdala',
-          'Cerebellum',
-          'Hippocampus',
-          'Occipital Lobe',
-        ],
-        correct: 0,
-        explanation: 'The amygdala, a key part of the limbic system, plays a crucial role in processing emotions, particularly fear. It receives rapid sensory input via a "low road" pathway, allowing for an immediate, often unconscious, emotional response to potential threats, initiating the "fight or flight" cascade.',
-      },
     },
   },
 ];
@@ -2994,17 +2303,6 @@ Building upon genetic engineering, **synthetic biology** emerged in the early 21
 This level will delve into the tools, applications, and profound implications of these powerful scientific disciplines.`,
       keyTakeaway: 'Biotechnology uses biological systems for specific purposes, while synthetic biology applies engineering principles to design and construct new biological components and systems.',
       actionItem: 'Research a common biotechnology product (e.g., a specific medicine, a type of GMO crop, or an industrial enzyme) and find out how it\'s made and what problem it solves.',
-      quiz: {
-        question: 'What is the primary distinction between traditional biotechnology and modern genetic engineering?',
-        options: [
-          'Modern genetic engineering involves direct manipulation of DNA, while traditional biotechnology relies on indirect methods like selective breeding or fermentation.',
-          'Traditional biotechnology focuses on microbes, while modern genetic engineering only works with plants and animals.',
-          'Modern genetic engineering is much older than traditional biotechnology.',
-          'Traditional biotechnology uses advanced laboratory equipment, whereas modern genetic engineering does not.',
-        ],
-        correct: 0,
-        explanation: 'Modern genetic engineering, pioneered in the 1970s, directly alters an organism\'s genetic material (DNA). Traditional biotechnology, on the other hand, involves older, less precise methods like selective breeding or using microorganisms for fermentation, without direct manipulation of genes.',
-      },
     },
   },
   {
@@ -3028,17 +2326,6 @@ The field saw another revolution with the development of **CRISPR-Cas9** (Cluste
 These tools have transformed our ability to understand, modify, and even design biological systems, paving the way for advancements in medicine, agriculture, and fundamental biological research.`,
       keyTakeaway: 'Genetic engineering utilizes tools like restriction enzymes to cut DNA, DNA ligase to join it, and plasmids for delivery, with CRISPR-Cas9 representing a revolutionary leap in precise gene editing.',
       actionItem: 'Explore an online interactive simulation of how CRISPR-Cas9 works. Try to identify the roles of the guide RNA and the Cas9 enzyme in targeting and cutting DNA.',
-      quiz: {
-        question: 'Which genetic engineering tool is often referred to as "molecular scissors" due to its ability to cut DNA at specific recognition sequences?',
-        options: [
-          'Restriction enzyme',
-          'DNA ligase',
-          'Plasmid',
-          'Cas9 protein (without guide RNA)',
-        ],
-        correct: 0,
-        explanation: 'Restriction enzymes are specific enzymes that recognize particular DNA sequences and cut the DNA at or near those sites, effectively acting as "molecular scissors." DNA ligase joins DNA fragments, and plasmids are vectors for carrying DNA.',
-      },
     },
   },
   {
@@ -3062,17 +2349,6 @@ However, GMOs have been a subject of intense public and scientific debate. Conce
 Regulatory bodies worldwide, such as the FDA, EPA, and USDA in the United States, rigorously assess GM products for safety before they are approved for commercialization. Understanding the science behind GMOs, their potential benefits, and their associated risks is crucial for informed public discourse and policy-making.`,
       keyTakeaway: 'GMOs are organisms with altered genetic material, primarily used in agriculture to enhance traits like pest resistance and nutrition, but they face ongoing debates regarding environmental impact, food safety, and ethical concerns.',
       actionItem: 'Read a scientific article or report from a reputable source (e.g., National Academies of Sciences) about the safety of GMOs, and then find an article from an organization expressing concerns. Compare their arguments.',
-      quiz: {
-        question: 'Which of the following is a primary benefit of genetically modified Bt corn?',
-        options: [
-          'It produces a protein that is toxic to certain insect pests, reducing the need for chemical insecticides.',
-          'It is resistant to drought, allowing it to grow in arid regions without irrigation.',
-          'It has an enhanced nutritional profile, specifically higher levels of Vitamin A.',
-          'It can fix nitrogen from the atmosphere, reducing the need for nitrogen fertilizers.',
-        ],
-        correct: 0,
-        explanation: 'Bt corn contains a gene from *Bacillus thuringiensis* that produces a protein effective against insect pests, thus reducing the reliance on chemical insecticides. Golden Rice has enhanced Vitamin A, and drought resistance is a different GM trait.',
-      },
     },
   },
   {
@@ -3102,17 +2378,6 @@ This systematic approach allows synthetic biologists to tackle complex challenge
 By applying engineering principles, synthetic biology is transforming our ability to interact with and control living systems, promising a future where biological systems can be programmed with precision.`,
       keyTakeaway: 'Synthetic biology applies engineering principles to biology, using standardized biological parts and a design-build-test-learn cycle to create novel biological functions and systems.',
       actionItem: 'Imagine you want to engineer a bacterium to change color when it detects a specific pollutant. Outline the "design-build-test" steps you would take, considering what biological "parts" you might need.',
-      quiz: {
-        question: 'What is the primary purpose of "BioBricks" in synthetic biology?',
-        options: [
-          'To serve as standardized, interchangeable DNA sequences with specific biological functions, facilitating the assembly of complex genetic circuits.',
-          'To provide a physical structure for growing bacteria in a laboratory.',
-          'To generate random mutations in DNA for evolutionary studies.',
-          'To measure the metabolic output of engineered organisms.',
-        ],
-        correct: 0,
-        explanation: 'BioBricks are standardized DNA parts designed for easy assembly, allowing synthetic biologists to combine different genetic elements with predictable functions, much like LEGO bricks. This modularity is key to designing and building new biological systems.',
-      },
     },
   },
   {
@@ -3144,17 +2409,6 @@ One early breakthrough was by Leonard Adleman in 1994, who demonstrated that DNA
 Both biofuels and biocomputing illustrate the transformative potential of synthetic biology to create innovative solutions by reprogramming living systems.`,
       keyTakeaway: 'Synthetic biology enables the creation of advanced biofuels by engineering microorganisms for efficient fuel production and facilitates biocomputing by designing biological systems to perform computational tasks.',
       actionItem: 'Research a specific example of either a synthetic biology-engineered biofuel (e.g., algae-derived jet fuel, yeast-produced farnesene) or a biocomputing application (e.g., a bacterial logic gate). Describe how the biological system is engineered and what problem it aims to solve.',
-      quiz: {
-        question: 'What is a key advantage of using synthetic biology to produce advanced biofuels, compared to traditional biofuels like corn ethanol?',
-        options: [
-          'Synthetic biology can engineer organisms to produce fuels that are chemically identical to gasoline or diesel, and can potentially utilize non-food biomass.',
-          'Synthetic biology biofuels are significantly cheaper to produce at scale right now.',
-          'Synthetic biology biofuels do not require any land for production.',
-          'Synthetic biology biofuels produce no carbon emissions when burned.',
-        ],
-        correct: 0,
-        explanation: 'Synthetic biology aims to engineer microorganisms to produce a wider range of fuels, often with higher energy density, and can utilize feedstocks that do not compete with food crops (like waste biomass or algae). While costs are still a challenge, the potential for non-food feedstocks and advanced fuel types is a major advantage.',
-      },
     },
   },
   {
@@ -3178,17 +2432,6 @@ Another ambitious goal is the creation of **synthetic genomes** and entirely syn
 These advancements in xenobiology challenge our fundamental understanding of life and hold the promise of creating organisms with unprecedented capabilities, but also raise significant ethical and safety considerations regarding their potential impact on existing ecosystems.`,
       keyTakeaway: 'Xenobiology explores creating novel life forms with alternative biochemistry, including expanding the genetic alphabet with unnatural base pairs and synthesizing entire functional genomes to create synthetic cells.',
       actionItem: 'Consider the implications of an organism with an expanded genetic alphabet that can produce proteins with entirely new amino acids. How might this impact medicine, materials science, or even our understanding of evolution?',
-      quiz: {
-        question: 'What is the primary aim of expanding the genetic alphabet in xenobiology?',
-        options: [
-          'To encode new, unnatural amino acids, leading to proteins with novel functions and properties.',
-          'To make DNA replication more efficient and faster in synthetic organisms.',
-          'To create bacteria that are resistant to all known antibiotics.',
-          'To simplify the process of gene editing using CRISPR-Cas9.',
-        ],
-        correct: 0,
-        explanation: 'By adding unnatural base pairs to the genetic alphabet, researchers aim to expand the number of possible codons, which in turn allows for the incorporation of new amino acids into proteins. This could lead to proteins with functions not found in nature, opening up new possibilities for therapeutics and materials.',
-      },
     },
   },
   {
@@ -3214,17 +2457,6 @@ Moreover, ethical discussions extend to issues of **access and equity**. Who ben
 Responsible innovation in biotechnology demands not only scientific rigor but also a deep ethical reflection, involving scientists, policymakers, ethicists, and the broader public in shaping its future.`,
       keyTakeaway: 'Biotechnology raises significant ethical concerns, including the implications of heritable human gene editing, environmental risks of engineered organisms, and issues of biosecurity and equitable access.',
       actionItem: 'Choose one ethical dilemma discussed (e.g., germline editing, biosecurity, or equitable access to biotech innovations) and write a short paragraph outlining your thoughts on the most important considerations for society to address.',
-      quiz: {
-        question: 'What is the primary ethical concern associated with "germline gene editing" in humans?',
-        options: [
-          'Germline edits are heritable, meaning they would be passed down to future generations, raising concerns about unforeseen long-term consequences and societal implications.',
-          'Germline editing is currently too expensive to be widely accessible, making it impractical.',
-          'Germline editing only affects non-reproductive cells, so its impact is limited to the individual.',
-          'Germline editing uses outdated technology that is less precise than somatic gene editing.',
-        ],
-        correct: 0,
-        explanation: 'The main concern with germline gene editing is its heritability. Changes made to germline cells (sperm, eggs, or embryos) would be passed on to all subsequent generations, introducing permanent alterations into the human gene pool with potentially unpredictable and irreversible consequences for future humans and society.',
-      },
     },
   },
   {
@@ -3255,17 +2487,6 @@ Throughout this level, we've explored the incredible power of biotechnology and 
 This exercise encourages you to think critically, integrate concepts from across the level, and consider the practical and ethical dimensions of applying cutting-edge biotechnology. There's no single 'right' answer, but rather an opportunity to demonstrate your understanding of the potential and pitfalls of engineering life.`,
       keyTakeaway: 'Designing a biotechnology solution requires integrating knowledge of genetic engineering and synthetic biology tools, considering practical implementation, and critically evaluating ethical and safety implications for responsible innovation.',
       actionItem: 'Outline your hypothetical bio-solution for the coral reef challenge, addressing all five points listed in the main content. Be specific about the biological mechanisms and the ethical considerations.',
-      quiz: {
-        question: 'When designing a synthetic biology solution for an environmental problem, what is a crucial initial step before implementing any genetic modifications?',
-        options: [
-          'Thoroughly identifying the specific biological problem or bottleneck that the engineered system needs to address.',
-          'Immediately synthesizing the longest possible DNA sequence for the desired function.',
-          'Ignoring all potential ethical concerns to speed up the development process.',
-          'Focusing solely on cost-effectiveness without considering biological feasibility.',
-        ],
-        correct: 0,
-        explanation: 'A crucial initial step is thorough problem identification. Understanding the specific biological mechanisms contributing to the environmental problem allows for targeted and effective design of an engineered solution, ensuring that the chosen biological approach is relevant and impactful.',
-      },
     },
   },
 ];
@@ -3303,17 +2524,6 @@ This level isn't just about learning facts; it's about engaging with the profoun
 Join us as we explore how biology, technology, and philosophy converge to define the future of life on Earth and beyond.`,
       keyTakeaway: 'The future of life involves humanity\'s increasing ability to genetically engineer organisms, search for extraterrestrial life, and contemplate post-biological forms of existence, raising significant scientific and ethical questions.',
       actionItem: 'Reflect on a single species that has gone extinct in your lifetime or recent memory. If de-extinction were possible, would you support bringing it back? Why or why not?',
-      quiz: {
-        question: 'Which of the following topics will NOT be a primary focus of "The Future of Life" level?',
-        options: [
-          'De-extinction and genetic engineering',
-          'The search for extraterrestrial life (astrobiology)',
-          'The origins of life on early Earth',
-          'Artificial life and post-biological evolution',
-        ],
-        correct: 2,
-        explanation: 'While the origins of life on early Earth are fundamental to biology, this level specifically focuses on the *future* trajectory of life, including human intervention, extraterrestrial life, and advanced forms of existence. The other options are core themes.',
-      },
     },
   },
   {
@@ -3341,17 +2551,6 @@ The potential benefits are enormous, from sustainable manufacturing to advanced 
 **Key Concept**: De-extinction uses ancient DNA and reproductive technologies to resurrect extinct species, while synthetic biology creates designer organisms with novel functions, both raising profound scientific, ecological, and ethical questions.`,
       keyTakeaway: 'De-extinction and designer organisms leverage genetic engineering to revive extinct species or create new life forms with specific traits, presenting both incredible opportunities and complex ethical dilemmas.',
       actionItem: 'Research a de-extinction project (e.g., woolly mammoth, passenger pigeon, thylacine). Identify one major scientific challenge and one major ethical concern associated with it. Formulate your own opinion on whether the project should proceed.',
-      quiz: {
-        question: 'Which of the following is a primary ethical concern regarding de-extinction efforts?',
-        options: [
-          'The lack of suitable surrogate mothers for extinct species.',
-          'The potential for resurrected species to introduce new diseases to existing ecosystems.',
-          'The cost of de-extinction being too high compared to traditional conservation.',
-          'The difficulty in obtaining complete and undamaged ancient DNA.',
-        ],
-        correct: 1,
-        explanation: 'While all options present challenges, the potential for resurrected species to introduce new diseases or disrupt existing ecosystems is a significant ethical and ecological concern. The other options are primarily technical or resource-based challenges.',
-      },
     },
   },
   {
@@ -3379,17 +2578,6 @@ The **SETI (Search for Extraterrestrial Intelligence)** program represents anoth
 **Key Concept**: Astrobiology seeks extraterrestrial life by identifying potential habitats (like Mars, Europa, exoplanets) and searching for biosignatures in their atmospheres or geological records, drawing insights from Earth's extremophiles.`,
       keyTakeaway: 'Astrobiology is the interdisciplinary science dedicated to finding life beyond Earth, focusing on identifying exoplanets and solar system bodies with liquid water, and detecting atmospheric biosignatures as evidence of extraterrestrial life.',
       actionItem: 'Research one specific exoplanet (e.g., TRAPPIST-1e, Proxima Centauri b) or solar system moon (e.g., Europa, Titan) considered a prime candidate for life. Describe why it\'s considered promising and what challenges life might face there.',
-      quiz: {
-        question: 'Which of the following is considered a potential biosignature that astrobiologists search for in exoplanet atmospheres?',
-        options: [
-          'High concentrations of helium.',
-          'Significant amounts of water vapor in cold, dry environments.',
-          'Unusual ratios of oxygen and methane, suggesting biological activity.',
-          'The presence of carbon dioxide alone.',
-        ],
-        correct: 2,
-        explanation: 'While water vapor and carbon dioxide are important, a *disequilibrium* of gases like oxygen and methane is a stronger biosignature. This specific combination is often produced by living organisms on Earth and is difficult to explain by non-biological processes alone.',
-      },
     },
   },
   {
@@ -3424,17 +2612,6 @@ While panspermia doesn't explain the ultimate origin of life, it offers a mechan
 **Key Concept**: Panspermia proposes that life, or its building blocks, can travel between celestial bodies, with lithopanspermia suggesting microbial survival within ejected rocks, potentially linking life across the cosmos.`,
       keyTakeaway: 'Panspermia is the hypothesis that life exists throughout the universe and is distributed by cosmic dust, asteroids, meteoroids, and comets, with evidence from extremophiles and meteorites supporting the idea of interplanetary life.',
       actionItem: 'Imagine you are designing an experiment to test the survival of microorganisms during interplanetary travel. What specific conditions would you simulate (e.g., radiation, vacuum, temperature fluctuations), and what type of organism would you choose for your study? Explain your reasoning.',
-      quiz: {
-        question: 'Which form of panspermia suggests that microorganisms could survive a journey through space embedded within rocks ejected by asteroid impacts?',
-        options: [
-          'Directed panspermia',
-          'Radiopanspermia',
-          'Lithopanspermia',
-          'Pseudopanspermia',
-        ],
-        correct: 2,
-        explanation: 'Lithopanspermia specifically describes the transfer of microbial life within rock fragments, such as those ejected from a planet by a large impact. Directed panspermia implies intentional seeding, while the others are not recognized scientific terms for this mechanism.',
-      },
     },
   },
   {
@@ -3473,17 +2650,6 @@ This exercise challenges you to think like an astrobiologist, combining your kno
 **Key Concept**: Designing a biosignature detector requires understanding potential exoplanet environments, predicting the types of life they might host, and identifying unique atmospheric gases or features that strongly indicate biological activity while minimizing false positives.`,
       keyTakeaway: 'Effectively designing a biosignature detector for an exoplanet requires analyzing its environmental conditions to predict potential life forms and their unique chemical outputs, while also considering non-biological sources of those chemicals.',
       actionItem: 'Based on the Aqua-Prime scenario, outline 2-3 specific biosignatures you would prioritize detecting and explain why. Briefly describe how you would try to rule out non-biological sources for each.',
-      quiz: {
-        question: 'For the exoplanet Aqua-Prime, an ocean world with potential volcanic activity, which gas combination would be a particularly strong indicator of biological activity if detected in its atmosphere?',
-        options: [
-          'High levels of nitrogen and water vapor.',
-          'Significant amounts of sulfur dioxide and carbon dioxide.',
-          'A persistent combination of methane and oxygen in disequilibrium.',
-          'Trace amounts of noble gases like argon and neon.',
-        ],
-        correct: 2,
-        explanation: 'While nitrogen and water are atmospheric components, and sulfur dioxide/carbon dioxide can come from volcanoes, a persistent disequilibrium of methane and oxygen is a very strong biosignature. Both are reactive gases, and their co-existence at significant levels usually requires constant biological production to replenish them.',
-      },
     },
   },
   {
@@ -3514,17 +2680,6 @@ The implications of these advancements are profound. What ethical frameworks wil
 **Key Concept**: Artificial life and synthetic biology explore building and designing life-like systems, while post-biological evolution envisions life transcending its biological form through advanced technology like AI, transhumanism, and digital consciousness.`,
       keyTakeaway: 'Artificial life and synthetic biology aim to create or redesign life, leading to the concept of post-biological evolution where life might transcend its organic form through advanced AI, transhumanism, or digital consciousness.',
       actionItem: 'Reflect on the idea of "digital immortality." If it were possible to upload your consciousness, would you do it? What benefits and drawbacks do you foresee for yourself and for society if such technology became widespread?',
-      quiz: {
-        question: 'What was a significant achievement of Craig Venter\'s team in the field of synthetic biology in 2010?',
-        options: [
-          'They successfully de-extincted the woolly mammoth.',
-          'They created the first synthetic cell with a completely synthetic genome.',
-          'They discovered a new form of extraterrestrial life on Mars.',
-          'They developed the first commercially viable biofuel from engineered algae.',
-        ],
-        correct: 1,
-        explanation: 'Craig Venter\'s team achieved a major milestone by creating *Mycoplasma laboratorium*, a cell "booted up" with a completely synthetic genome, demonstrating the ability to design and build a living organism from scratch. This was a foundational step in synthetic biology.',
-      },
     },
   },
   {
@@ -3554,17 +2709,6 @@ Ultimately, the future of life is not solely a scientific or technological chall
 **Key Takeaway**: Humanity's increasing power to shape life through de-extinction, genetic engineering, and the creation of artificial life demands rigorous ethical reflection on ecological impacts, societal equity, potential harms, and our fundamental responsibilities to all forms of life.`,
       keyTakeaway: 'Explore the concepts of artificial life (alife), synthetic biology, and post-biological evolution, examining how technology could redefine and extend the boundaries of life.',
       actionItem: 'Consider the ethical implications of "designer babies" created using CRISPR technology. Write down two arguments in favor of allowing it for disease prevention and two arguments against it for trait enhancement, explaining your reasoning for each.',
-      quiz: {
-        question: 'Which of the following is a primary ethical concern regarding the use of CRISPR-Cas9 for human germline editing?',
-        options: [
-          'The technology is too expensive for widespread use.',
-          'It only works on a limited number of genetic diseases.',
-          'The potential for unintended genetic consequences and the creation of "designer babies" with enhanced traits.',
-          'The difficulty in obtaining sufficient quantities of DNA for editing.',
-        ],
-        correct: 2,
-        explanation: 'While cost and limitations are practical concerns, the ethical debate around germline editing primarily focuses on the irreversible changes to the human gene pool and the slippery slope towards non-medical enhancements, often termed "designer babies," which raise profound societal and ethical questions.',
-      },
     },
   },
   {
@@ -3606,17 +2750,6 @@ This challenge requires you to integrate concepts from all lessons in this level
 **Key Concept**: Successfully seeding life on a distant exoplanet requires a holistic approach, combining de-extinction for biodiversity, designer organisms for terraforming and adaptation, and post-biological strategies like genetic enhancement and AI guidance for long-term survival and evolution.`,
       keyTakeaway: 'The Cosmic Ark Challenge requires integrating knowledge of de-extinction, designer organisms, and post-biological evolution to create a self-sustaining and evolving biosphere on a new planet, considering both biological and technological adaptations for long-term survival.',
       actionItem: 'For the Cosmic Ark Challenge, choose one extinct Earth species you would de-extinct for Elysium and one designer organism you would create. Explain their specific roles and why they are crucial for establishing the new biosphere.',
-      quiz: {
-        question: 'In the Cosmic Ark Challenge, if you were to design a designer organism specifically for atmospheric modification on Elysium (high CO2, low O2), what would be its most crucial engineered capability?',
-        options: [
-          'Enhanced ability to fix nitrogen from the atmosphere.',
-          'Superior photosynthetic efficiency, perhaps utilizing different light spectra.',
-          'Extreme resistance to high radiation levels.',
-          'The ability to break down complex inorganic compounds.',
-        ],
-        correct: 1,
-        explanation: 'To modify an atmosphere with high CO2 and low O2, an organism with superior photosynthetic efficiency would be most crucial. Photosynthesis consumes CO2 and releases O2, directly addressing the atmospheric imbalance. While other capabilities are useful, this directly tackles the primary atmospheric challenge.',
-      },
     },
   },
 ];

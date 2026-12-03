@@ -55,18 +55,7 @@ Ferrazzi argues that the most successful networkers share one trait: **they do n
 
 Most professionals treat networking as a transaction: attend an event, collect business cards, send a pitch. This approach fails because it violates the fundamental psychology of trust. **Robert Cialdini** demonstrated that trust is built through consistent giving, not through impressive credentials or polished pitches.`,
       keyTakeaway: "Your network compounds like interest -- the relationships you build today create exponential returns over decades. Invest in people the way you invest in skills.",
-      actionItem: "List 5 people who have positively influenced your career. For each one, identify what they gave you and what you could offer them in return this week.",
-      quiz: {
-        question: "According to Ronald Burt\\'s research, what explained up to 65% of the variance in career advancement?",
-        options: [
-          "Network diversity",
-          "Educational credentials",
-          "Technical skill level",
-          "Years of experience"
-        ],
-        correct: 0,
-        explanation: "Burt\\'s research at the University of Chicago across 600+ managers found that network diversity -- spanning multiple departments, functions, and perspectives -- explained up to 65% of the variance in career advancement."
-      }
+      actionItem: "List 5 people who have positively influenced your career. For each one, identify what they gave you and what you could offer them in return this week."
     }
   },
   {
@@ -123,18 +112,7 @@ Grant popularized the concept of the **five-minute favor**: look for opportuniti
 
 In organizations studied by Grant, when givers comprised at least **20% of a team**, the entire team\\'s performance improved. Giving creates a culture of generalized reciprocity where information flows more freely and collaboration increases.`,
       keyTakeaway: "Strategic givers outperform everyone by giving generously within clear boundaries. The key is not giving less, but giving smarter -- focusing your generosity where it creates the most value.",
-      actionItem: "Identify your default reciprocity style (giver, taker, or matcher). Then perform three five-minute favors today: make an introduction, share a resource, or offer feedback.",
-      quiz: {
-        question: "According to Adam Grant\\'s research, who occupies BOTH the top and bottom of success metrics?",
-        options: [
-          "Matchers",
-          "Takers",
-          "Givers",
-          "Networkers"
-        ],
-        correct: 2,
-        explanation: "Grant\\'s research found that givers occupy both extremes. Strategic givers who maintain boundaries rise to the top, while selfless givers without boundaries fall to the bottom due to burnout and exploitation."
-      }
+      actionItem: "Identify your default reciprocity style (giver, taker, or matcher). Then perform three five-minute favors today: make an introduction, share a resource, or offer feedback."
     }
   },
   {
@@ -188,18 +166,7 @@ Better venues include **small dinners**, **collaborative projects**, **shared ho
 
 > "The richest people in the world look for and build networks. Everyone else looks for work." -- Robert Kiyosaki`,
       keyTakeaway: "Traditional networking is broken. Replace quantity with depth, desperation with preparation, and events with genuine relationship building over time.",
-      actionItem: "Identify which of these five myths has most held you back. Write down one specific behavior change you will make this week to counteract it.",
-      quiz: {
-        question: "What is Dunbar\\'s Number -- the approximate limit of meaningful relationships a human can maintain?",
-        options: [
-          "50",
-          "150",
-          "500",
-          "1000"
-        ],
-        correct: 1,
-        explanation: "Robin Dunbar\\'s research at Oxford University found that humans can maintain approximately 150 meaningful relationships, known as Dunbar\\'s Number. This is why quality trumps quantity in networking."
-      }
+      actionItem: "Identify which of these five myths has most held you back. Write down one specific behavior change you will make this week to counteract it."
     }
   },
   {
@@ -323,18 +290,7 @@ The most powerful networkers operate at the transformational level. They look fo
 
 > "You can make more friends in two months by becoming interested in other people than you can in two years by trying to get other people interested in you." -- Dale Carnegie`,
       keyTakeaway: "The shift from transactional to relational networking is not just a strategy -- it is backed by neuroscience. Genuine interest triggers oxytocin and trust, while inauthenticity triggers threat responses.",
-      actionItem: "In your next three conversations today, practice Carnegie\\'s first principle: become genuinely curious about the other person. Ask at least two follow-up questions based on what they share.",
-      quiz: {
-        question: "According to Paul Zak\\'s research, genuine interest triggers the release of which hormone that increases trust?",
-        options: [
-          "Cortisol",
-          "Dopamine",
-          "Oxytocin",
-          "Serotonin"
-        ],
-        correct: 2,
-        explanation: "Paul Zak\\'s research at Claremont Graduate University found that oxytocin -- the bonding hormone -- is released when someone shows genuine interest in us, increasing trust, generosity, and willingness to cooperate by up to 80%."
-      }
+      actionItem: "In your next three conversations today, practice Carnegie\\'s first principle: become genuinely curious about the other person. Ask at least two follow-up questions based on what they share."
     }
   },
   {
@@ -401,18 +357,7 @@ For your top 10 target relationships, create a RAP:
 
 > "If you do not know where you are going, every road will get you nowhere." -- Henry Kissinger`,
       keyTakeaway: "Networking without goals is socializing. Use Hoffman\\'s ABZ framework to align your relationship building with your career strategy across multiple scenarios.",
-      actionItem: "Write your Plan A, B, and Z networking goals. For each plan, identify two specific people you need to connect with and one community you should join.",
-      quiz: {
-        question: "In Reid Hoffman\\'s ABZ planning framework, what does Plan Z represent?",
-        options: [
-          "Your most ambitious career goal",
-          "Your current career path",
-          "Your fallback plan if everything goes wrong",
-          "Your five-year networking vision"
-        ],
-        correct: 2,
-        explanation: "In Hoffman\\'s ABZ framework, Plan Z is your fallback -- the safety-net relationships and resources that would support you if your primary plans failed. It provides the security to take calculated risks."
-      }
+      actionItem: "Write your Plan A, B, and Z networking goals. For each plan, identify two specific people you need to connect with and one community you should join."
     }
   },
   {
@@ -470,77 +415,6 @@ Research by **Wayne Baker** at the University of Michigan showed that people who
 > "No one has ever become poor by giving." -- Anne Frank`,
       keyTakeaway: "Generosity in networking is not just morally right -- it is strategically optimal. A structured giving practice builds social capital that compounds over time.",
       actionItem: "Start the 7-Day Generosity Challenge today. Complete Day 1 by making three introductions between people in your network who should know each other."
-    }
-  },
-  {
-    id: "net-008",
-    title: "Mindset Mastery Quiz",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of the networking mindset principles covered in Level 1.",
-      mainContent: `## Level 1 Checkpoint: The Networking Mindset
-
-You have covered the foundational principles that separate effective networkers from everyone else. Let us review the key concepts before moving forward.
-
-### Core Principles Recap
-
-**1. Relationships as Currency**
-- Network diversity explains up to 65% of career advancement variance (Burt)
-- Relationship capital compounds exponentially over time
-- The most successful networkers do not keep score (Ferrazzi)
-
-**2. The Reciprocity Styles**
-- Givers, Takers, and Matchers represent three distinct approaches
-- Strategic givers outperform all other styles (Grant)
-- The five-minute favor creates maximum value with minimum cost
-- Boundaries distinguish successful givers from exploited ones
-
-**3. Networking Myths Debunked**
-- Quality beats quantity (Dunbar\\'s Number: ~150)
-- Introverts can be exceptional networkers
-- Build relationships before you need them
-- Traditional events are not the best networking venue
-- Senior people are more willing to help than you think
-
-**4. The Network Audit**
-- Map three tiers: inner circle, key contacts, broader network
-- Assess diversity across industry, seniority, geography, function
-- Conduct an energy audit (energizers vs. de-energizers)
-- Identify gaps aligned with professional goals
-
-**5. Mindset Shift**
-- Move from transactional to relational to transformational
-- Carnegie\\'s six principles are validated by neuroscience
-- Genuine interest triggers oxytocin and trust
-- Abundance mindset vs. scarcity mindset
-
-**6. Strategic Goal Setting**
-- Hoffman\\'s ABZ framework ties networking to career strategy
-- SMART networking goals replace vague intentions
-- Quarterly OKRs provide structure and accountability
-
-### Key Metrics to Track
-
-As you progress through this module, keep these metrics in mind:
-- Number of meaningful conversations per week
-- Introductions made per month
-- Depth of relationships (acquaintance to ally progression)
-- Network diversity score (industries, functions, seniority levels)`,
-      keyTakeaway: "The networking mindset is built on generosity, strategy, and genuine curiosity about others. Master these foundations before moving to tactics.",
-      actionItem: "Review your network audit and generosity challenge results. Identify the one mindset shift that would have the biggest impact on your networking effectiveness.",
-      quiz: {
-        question: "Which networking approach does Keith Ferrazzi advocate as the foundation of effective relationship building?",
-        options: [
-          "Collecting as many business cards as possible at events",
-          "Giving freely without keeping score",
-          "Only networking with people above your level",
-          "Maintaining a strict quid-pro-quo exchange system"
-        ],
-        correct: 1,
-        explanation: "Ferrazzi\\'s core philosophy in Never Eat Alone is that the most successful networkers give freely without keeping score, trusting that returns will come from unexpected directions through generalized reciprocity."
-      }
     }
   }
 ];
@@ -604,18 +478,7 @@ Research by **Herminia Ibarra** at London Business School warns against fabricat
 
 > "Your brand is a story unfolding across all customer touch points." -- Jonah Sachs`,
       keyTakeaway: "Your personal brand is not a marketing gimmick -- it is the mental shortcut others use to decide whether to connect you, refer you, or hire you. A clear brand makes you referable.",
-      actionItem: "Ask three trusted contacts to complete this sentence about you: 'You should meet [your name] because they...' Compare their answers to identify your current brand perception.",
-      quiz: {
-        question: "According to Dorie Clark\\'s research, professionals with a clearly articulated personal brand receive how many more inbound opportunities?",
-        options: [
-          "2x more",
-          "3x more",
-          "5x more",
-          "10x more"
-        ],
-        correct: 1,
-        explanation: "Clark\\'s research found that professionals with clear personal brands receive 3x more inbound opportunities including job offers, speaking invitations, and partnership proposals."
-      }
+      actionItem: "Ask three trusted contacts to complete this sentence about you: 'You should meet [your name] because they...' Compare their answers to identify your current brand perception."
     }
   },
   {
@@ -683,18 +546,7 @@ Avoid these common value proposition mistakes:
 
 > "If you cannot explain it simply, you do not understand it well enough." -- Albert Einstein`,
       keyTakeaway: "A strong value proposition makes you referable by answering three questions: what do you offer, who do you serve, and why are you different? Specificity beats generality every time.",
-      actionItem: "Write your one-line value statement using the template: I help [audience] achieve [outcome] through [approach]. Test it with three people and refine based on their reactions.",
-      quiz: {
-        question: "Jim Collins\\' Hedgehog Concept identifies your sweet spot at the intersection of which three elements?",
-        options: [
-          "Money, fame, and power",
-          "Passion, best-in-world capability, and economic driver",
-          "Education, experience, and connections",
-          "Skills, location, and industry"
-        ],
-        correct: 1,
-        explanation: "Collins\\' Hedgehog Concept identifies the intersection of what you are passionate about, what you can be best in the world at, and what drives your economic engine as the sweet spot for focus."
-      }
+      actionItem: "Write your one-line value statement using the template: I help [audience] achieve [outcome] through [approach]. Test it with three people and refine based on their reactions."
     }
   },
   {
@@ -835,18 +687,7 @@ Psychologist **Edward Thorndike** discovered the halo effect in 1920: when someo
 
 > "It takes 20 years to build a reputation and five minutes to ruin it." -- Warren Buffett`,
       keyTakeaway: "Credibility is built in layers: social proof, content proof, and results proof. The most effective networking happens when your reputation arrives before you do.",
-      actionItem: "Audit your current credibility stack. Identify which layer is weakest and commit to one action this week to strengthen it -- whether requesting a recommendation, publishing an article, or documenting a case study.",
-      quiz: {
-        question: "What did psychologist Edward Thorndike discover about how people perceive positive traits?",
-        options: [
-          "The recency effect",
-          "The halo effect",
-          "The primacy effect",
-          "The anchoring effect"
-        ],
-        correct: 1,
-        explanation: "Thorndike discovered the halo effect in 1920: when someone perceives one positive trait, they tend to assume other positive traits exist. In networking, a single strong credibility marker creates a positive halo across all perceived qualities."
-      }
+      actionItem: "Audit your current credibility stack. Identify which layer is weakest and commit to one action this week to strengthen it -- whether requesting a recommendation, publishing an article, or documenting a case study."
     }
   },
   {
@@ -992,18 +833,7 @@ The rule of thumb: share struggles you have **already processed and learned from
 
 > "People do not buy goods and services. They buy relations, stories, and magic." -- Seth Godin`,
       keyTakeaway: "Stories synchronize brains through neural coupling, making them the most powerful tool for creating memorable connections. Build a toolkit of four story types and calibrate depth to context.",
-      actionItem: "Write your Origin Story using the STAR-L framework. Keep it under 2 minutes. Practice telling it aloud three times, then share it with a trusted friend for feedback.",
-      quiz: {
-        question: "What is the phenomenon called when a listener\\'s brain activity mirrors the storyteller\\'s during a story?",
-        options: [
-          "Mirror neurons",
-          "Neural coupling",
-          "Cognitive resonance",
-          "Empathic synchronization"
-        ],
-        correct: 1,
-        explanation: "Uri Hasson\\'s research at Princeton discovered neural coupling -- when someone tells a compelling story, the listener\\'s brain activity mirrors the storyteller\\'s, creating a sense of shared experience."
-      }
+      actionItem: "Write your Origin Story using the STAR-L framework. Keep it under 2 minutes. Practice telling it aloud three times, then share it with a trusted friend for feedback."
     }
   },
   {
@@ -1077,71 +907,6 @@ Research in consumer psychology by **Byron Sharp** shows that brand consistency 
 > "Consistency is the hallmark of the unimaginative -- unless it is strategic, in which case it is the hallmark of genius." -- Oscar Wilde (adapted)`,
       keyTakeaway: "Brand consistency across all touchpoints increases recognition by up to 80%. Audit every place your professional identity appears and align them around your core value proposition.",
       actionItem: "Complete the 48-Hour Brand Alignment Challenge. Start by updating your LinkedIn headline and email signature to match your value proposition, then work through the remaining touchpoints."
-    }
-  },
-  {
-    id: "net-016",
-    title: "Personal Brand Checkpoint",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of personal branding concepts and their application to networking effectiveness.",
-      mainContent: `## Level 2 Checkpoint: Your Personal Brand
-
-You have built the foundation of a personal brand that makes you memorable, referable, and attractive to the right connections. Let us review.
-
-### Key Concepts Mastered
-
-**Personal Brand Fundamentals**
-- Your brand is what people say when you are not in the room (Bezos)
-- Three pillars: Expertise, Values, and Style
-- The Referability Test ensures others can articulate your value
-
-**Value Proposition**
-- The Hedgehog Concept: passion + capability + economic driver (Collins)
-- One-line formula: "I help [audience] achieve [outcome] through [approach]"
-- Specificity beats generality -- avoid vague or buzzword-laden positioning
-
-**Elevator Pitch**
-- Three tiers: 10-second hook, 30-second story, 2-minute conversation builder
-- Lead with impact, not job title
-- Always end with a question to demonstrate curiosity
-
-**Credibility Architecture**
-- Three layers: social proof, content proof, results proof
-- The halo effect means one strong marker creates broad positive assumptions
-- Third-party validation outperforms self-promotion
-
-**Digital Presence**
-- 70% of professionals research you online before meeting
-- LinkedIn optimization is the highest-ROI branding activity
-- Cross-platform consistency reinforces your message
-
-**Storytelling**
-- Neural coupling makes stories the most powerful connection tool
-- Four story types: Origin, Expertise, Connection, Vision
-- Calibrate vulnerability to context and relationship depth
-
-### The Brand Maintenance Rhythm
-
-- **Weekly**: Share or create one piece of content aligned with your brand
-- **Monthly**: Review and respond to new recommendations and connections
-- **Quarterly**: Full brand audit across all touchpoints
-- **Annually**: Reassess value proposition against evolving goals`,
-      keyTakeaway: "A strong personal brand is the multiplier that makes every networking interaction more effective. It turns cold outreach into warm reception and makes opportunities find you.",
-      actionItem: "Complete your brand audit checklist and schedule a quarterly review in your calendar to maintain consistency and relevance.",
-      quiz: {
-        question: "What is the most effective formula for a networking elevator pitch opening?",
-        options: [
-          "State your job title and company name",
-          "List your top three achievements",
-          "Lead with the impact you create for a specific audience",
-          "Start with your educational background"
-        ],
-        correct: 2,
-        explanation: "Research shows that leading with impact -- what you do for whom and what outcome you create -- is far more memorable and engaging than stating a job title, which is generic and forgettable."
-      }
     }
   }
 ];
@@ -1375,31 +1140,6 @@ Ask:
 > "A network audit is like a financial audit -- it reveals where you are asset-rich and where you are dangerously exposed." -- Keith Ferrazzi`,
       keyTakeaway: "A systematic network audit reveals the structure, diversity, and gaps in your relationships -- enabling strategic decisions about where to invest time and energy.",
       actionItem: "Complete the 5-step network mapping exercise above. Identify your top 3 structural holes and brainstorm one action to bridge each gap."
-    }
-  },
-  {
-    id: "net-021",
-    title: "Quiz: Network Structure Principles",
-    type: "quiz",
-    duration: 8,
-    xpReward: 80,
-    content: {
-      overview: "Test your understanding of Granovetter's weak ties, Dunbar's number, and Burt's structural holes.",
-      mainContent: `## Knowledge Check
-
-Let us verify you have internalized the key network science concepts from this level.`,
-      keyTakeaway: "Understanding network structure theory is essential to building a strategically valuable professional network.",
-      quiz: {
-        question: "According to Ronald Burt's research, what gives networkers the greatest career advantage?",
-        options: [
-          "Having the most total connections across all platforms",
-          "Bridging structural holes between disconnected groups",
-          "Being at the center of a single tight-knit community",
-          "Maintaining only strong ties with influential people"
-        ],
-        correct: 1,
-        explanation: "Burt's research showed that managers who spanned structural holes (gaps between disconnected groups) received faster promotions, higher pay, and better performance reviews than those with large but redundant networks. Brokerage beats popularity."
-      }
     }
   },
   {
@@ -1883,31 +1623,6 @@ After they answer, **match their depth** with your own answer before asking the 
 > "People do not remember what you said -- they remember how you made them feel. Deep questions make people feel seen." -- Maya Angelou (adapted)`,
       keyTakeaway: "Moving from small talk to meaningful conversation requires escalating vulnerability through depth follow-up questions -- a technique backed by Arthur Aron's intimacy research and Nicholas Epley's findings on conversational enjoyment.",
       actionItem: "At your next networking conversation, after the initial small talk, ask one depth follow-up question from the list above. Notice how the conversation shifts."
-    }
-  },
-  {
-    id: "net-028",
-    title: "Quiz: Introduction and Conversation Mastery",
-    type: "quiz",
-    duration: 8,
-    xpReward: 80,
-    content: {
-      overview: "Test your understanding of first impressions, event approaches, warm intros, and deep conversations.",
-      mainContent: `## Knowledge Check
-
-Let us verify you have absorbed the key tactics for making great first impressions and building real connections.`,
-      keyTakeaway: "Mastering introductions and conversations requires both strategic frameworks and tactical execution.",
-      quiz: {
-        question: "According to the double opt-in introduction method, what should you do BEFORE making an introduction?",
-        options: [
-          "Send a group email CC-ing both parties to save time",
-          "Privately ask one person if they are open to being introduced",
-          "Make the introduction immediately to show initiative",
-          "Wait for both people to explicitly request the connection"
-        ],
-        correct: 1,
-        explanation: "The double opt-in method requires privately asking one person (usually the busier or more senior) if they are open to the introduction BEFORE making it. This protects both parties' time, increases acceptance rates, and preserves your reputation as a thoughtful connector."
-      }
     }
   },
   {
@@ -2489,31 +2204,6 @@ Or organize a **community IRL meetup** yourself (instant social proof + relation
 > "Online communities are like digital coworking spaces -- you show up regularly, help others, and relationships form naturally over time." -- David Spinks, *The Business of Belonging*`,
       keyTakeaway: "Private online communities (Discord, Slack, Reddit) offer high-trust networking through self-selection and repeated interactions -- requiring strategic participation to move from lurker to power user.",
       actionItem: "Join one professional community in your niche this week. Spend 30 minutes lurking, then introduce yourself and answer one question someone asks."
-    }
-  },
-  {
-    id: "net-034",
-    title: "Quiz: Digital Networking Mastery",
-    type: "quiz",
-    duration: 8,
-    xpReward: 80,
-    content: {
-      overview: "Test your knowledge of LinkedIn optimization, content strategy, Twitter tactics, and community engagement.",
-      mainContent: `## Knowledge Check
-
-Let us ensure you have absorbed the core principles of digital networking across platforms.`,
-      keyTakeaway: "Digital networking mastery requires platform-specific tactics and consistent execution across content, engagement, and community participation.",
-      quiz: {
-        question: "According to the Twitter/X networking playbook, what should be your primary content strategy when starting out?",
-        options: [
-          "Post 10 original tweets per day to build visibility quickly",
-          "Focus 70% on thoughtful replies, 20% retweets with commentary, 10% original tweets",
-          "Only retweet others' content to avoid seeming self-promotional",
-          "Tweet controversial hot takes to maximize engagement"
-        ],
-        correct: 1,
-        explanation: "The 70-20-10 rule (70% replies, 20% retweets with commentary, 10% original tweets) prioritizes relationship-building over broadcasting when starting out. Most people reverse this ratio and struggle to gain traction because they are not engaging with others."
-      }
     }
   },
   {
@@ -3332,31 +3022,6 @@ Each person tries to meet 5 new people, then introduces their buddy to their top
     }
   },
   {
-    id: "net-041",
-    title: "Quiz: Event Execution Mastery",
-    type: "quiz",
-    duration: 8,
-    xpReward: 80,
-    content: {
-      overview: "Test your understanding of pre-event research, room-working tactics, host mindset, and conference strategies.",
-      mainContent: `## Knowledge Check
-
-Let us verify you have absorbed the frameworks for maximizing networking events and conferences.`,
-      keyTakeaway: "Event networking mastery requires systematic preparation, tactical execution, and strategic follow-up.",
-      quiz: {
-        question: "According to Judy Robinett's 5+5+5 rule for working a room, what should you do in the first 5 minutes?",
-        options: [
-          "Immediately approach your highest-priority target before they get swarmed",
-          "Survey the room, locate targets, and grab a drink before engaging",
-          "Find a comfortable spot and wait for people to approach you",
-          "Attend the opening session to hear the keynote speaker"
-        ],
-        correct: 1,
-        explanation: "Robinett's 5+5+5 rule advises spending the first 5 minutes doing a perimeter scan to survey the room, locate your targets, and grab a drink. This prevents aimless wandering and allows you to approach strategically once you understand the room dynamics."
-      }
-    }
-  },
-  {
     id: "net-042",
     title: "Hosting Your Own Events",
     type: "concept",
@@ -3622,31 +3287,6 @@ Modern examples:
 The goal is not to create a social club. It's to build a **board of directors for your career**.`,
       keyTakeaway: "Mastermind groups turn networking into systematic peer learning. The right 5-7 people meeting regularly can accelerate your success more than 500 LinkedIn connections.",
       actionItem: "List 6 people who could form your mastermind: peers facing similar challenges, diverse enough to offer fresh perspectives, trustworthy enough to share real struggles."
-    }
-  },
-  {
-    id: "net-045",
-    title: "Quiz: Relationship Deepening Fundamentals",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of vulnerability, mastermind groups, and trust-building strategies.",
-      mainContent: `## Knowledge Check
-
-This quiz covers strategic vulnerability, Napoleon Hill's mastermind principles, and reciprocal trust-building in professional networks.`,
-      keyTakeaway: "Mastering relationship depth requires understanding the science of vulnerability and peer learning structures.",
-      quiz: {
-        question: "According to Brene Brown's research, what is the primary reason strategic vulnerability strengthens professional networks?",
-        options: [
-          "It makes you appear more relatable and less threatening to others",
-          "It creates permission for reciprocal openness, which builds trust faster than time alone",
-          "It signals that you don't care about status, which attracts authentic people",
-          "It demonstrates confidence by showing you have nothing to hide"
-        ],
-        correct: 1,
-        explanation: "Brown's research shows that vulnerability works through reciprocity -- when you share something real, you give others permission to do the same, accelerating trust-building. The effect is not about appearing relatable but about triggering mutual openness."
-      }
     }
   },
   {
@@ -4046,31 +3686,6 @@ Offer to join startup advisory boards. This gives you board experience and start
 Board seats compound. One leads to the next. Start early.`,
       keyTakeaway: "Board seats are network multipliers. They connect you to influential people, build governance skills, and signal credibility. Start with nonprofit or advisory boards and build from there.",
       actionItem: "Identify one nonprofit or startup where you could add value as a board member. Research their board structure and reach out to explore opportunities."
-    }
-  },
-  {
-    id: "net-052",
-    title: "Quiz: Strategic Networking Mastery",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of career transition networking, board seat strategy, and strategic relationship building.",
-      mainContent: `## Knowledge Check
-
-This quiz covers networking for career transitions, board seat strategy, and the three-phase transition network framework.`,
-      keyTakeaway: "Strategic networking requires intentionality -- knowing who to connect with, when, and why, especially during pivotal career moments.",
-      quiz: {
-        question: "According to Herminia Ibarra's research on career transitions, what percentage of successful career changers got their new role through a network connection rather than traditional applications?",
-        options: [
-          "40% -- less than half, showing credentials still matter more",
-          "60% -- a slight majority, but applications remain important",
-          "80% -- the vast majority, making networks critical for transitions",
-          "95% -- nearly all, meaning applications are essentially worthless"
-        ],
-        correct: 2,
-        explanation: "Ibarra found that 80% of successful career changers got their new role through network connections. This is because hiring is risk management, and referrals reduce perceived risk when candidates lack traditional credentials in the new field."
-      }
     }
   },
   {
@@ -4542,31 +4157,6 @@ Communities die from inactivity. **Your job: create a loop that generates activi
 **Choose based on**: Where your members already spend time, what behavior you want (real-time vs. asynchronous), how much control you need.`,
       keyTakeaway: "Online communities thrive through intentional onboarding, engagement loops, minimum viable moderation, consistent activity rhythms, and focusing on active participation over vanity metrics.",
       actionItem: "If you manage (or join) an online community, audit the onboarding experience. Does a new member know what to do in their first 7 days? If not, design a simple welcome flow."
-    }
-  },
-  {
-    id: "net-058",
-    title: "Quiz: Community Building Fundamentals",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of community design principles, online management tactics, and engagement strategies.",
-      mainContent: `## Knowledge Check
-
-This quiz covers community design principles, onboarding strategies, engagement loops, and moderation approaches.`,
-      keyTakeaway: "Building thriving communities requires both strategic design (purpose, norms, rituals) and tactical execution (onboarding, moderation, engagement).",
-      quiz: {
-        question: "According to online community retention research, what percentage of new members are likely to churn if they don't engage within the first 7 days?",
-        options: [
-          "50% -- about half will leave if they don't engage early",
-          "65% -- a significant majority will churn without early engagement",
-          "80% -- the vast majority will leave if the first week doesn't hook them",
-          "95% -- almost all inactive first-week members never return"
-        ],
-        correct: 2,
-        explanation: "Research shows that 80% of new members who don't engage in their first 7 days will churn. This is why great communities focus intensely on onboarding: welcome messages, quick wins, and early connections are critical to long-term retention."
-      }
     }
   },
   {
@@ -5196,31 +4786,6 @@ You don't need to run an organization to practice pay-it-forward.
 **What's one system you could create** to make pay-it-forward generosity easier in your network?`,
       keyTakeaway: "Pay-it-forward systems scale generosity exponentially. Help others without expectation of return, create cultures where generosity is the norm, and watch impact multiply across generations.",
       actionItem: "Identify one person who helped you significantly. Thank them (if you haven't). Then identify one person you can help in a similar way this month. Pay it forward."
-    }
-  },
-  {
-    id: "net-065",
-    title: "Quiz: Network Mastery Principles",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of network compounding, pay-it-forward systems, and long-term relationship investment.",
-      mainContent: `## Knowledge Check
-
-This quiz covers network effects compounding, Metcalfe's Law, pay-it-forward reciprocity systems, and long-term networking ROI.`,
-      keyTakeaway: "Network mastery requires understanding exponential compounding, designing generosity systems, and investing for decades rather than transactions.",
-      quiz: {
-        question: "According to research on networking ROI, when do most significant returns from relationship investments typically materialize?",
-        options: [
-          "Within 1-2 years -- immediate reciprocity is the norm",
-          "Within 3-4 years -- after the relationship is established",
-          "Within 5-15 years -- long after the initial interaction",
-          "After 20+ years -- only late-career relationships pay off"
-        ],
-        correct: 2,
-        explanation: "Research shows that most significant networking returns come 5-15 years after the initial relationship investment. This is why short-term transactional networkers fail while long-term generous networkers succeed -- they have the patience to wait for compound returns."
-      }
     }
   },
   {

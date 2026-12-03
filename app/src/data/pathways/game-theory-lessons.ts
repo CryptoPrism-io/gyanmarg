@@ -125,18 +125,7 @@ A critical assumption in game theory is **common knowledge**: all players know t
 
 Understanding what each player knows—and what they know about what others know—is often more important than the payoffs themselves.`,
       keyTakeaway: `Every strategic situation reduces to players (decision-makers), strategies (available actions), and payoffs (outcomes). The payoff matrix is your most powerful tool for mapping and analyzing any interaction.`,
-      actionItem: `Draw a 2x2 payoff matrix for a negotiation you're currently facing. Identify the two players, two strategies each, and estimate the payoffs for all four outcomes.`,
-      quiz: {
-        question: `In game theory, what does "common knowledge" mean?`,
-        options: [
-          'All players know the rules, know others know, and so on to infinite depth',
-          'All players have read the same textbook about the game',
-          'All players share the same strategy preferences',
-          'All players have the same payoffs'
-        ],
-        correct: 0,
-        explanation: `Common knowledge is a recursive concept: everyone knows the rules, everyone knows that everyone knows, and this chain of knowing extends infinitely. It is a foundational assumption in most classical game theory models.`
-      }
+      actionItem: `Draw a 2x2 payoff matrix for a negotiation you're currently facing. Identify the two players, two strategies each, and estimate the payoffs for all four outcomes.`
     }
   },
   {
@@ -207,18 +196,7 @@ Master strategists look for ways to change the nature of the game:
 3. **Introduce reputation:** Repeated interactions create incentives for cooperation
 4. **Create shared goals:** Align incentives so both parties benefit from the same outcome`,
       keyTakeaway: `Most real-world interactions are positive-sum, not zero-sum. The strategic advantage goes to those who recognize when cooperation creates more value than competition and who can structure interactions to expand the pie rather than fight over fixed slices.`,
-      actionItem: `Think of a current conflict or competition in your life. Ask yourself: "Is this truly zero-sum, or am I treating a positive-sum situation as if it were zero-sum?" Identify one way to expand the pie.`,
-      quiz: {
-        question: `Which of the following is a clear example of a negative-sum game?`,
-        options: [
-          'A chess match between two grandmasters',
-          'A price war where both companies slash margins to unsustainable levels',
-          'Two friends splitting a pizza equally',
-          'An auction where multiple bidders compete for a painting'
-        ],
-        correct: 1,
-        explanation: `A price war is negative-sum because both companies destroy profit margins, and the total value in the market decreases. Chess is zero-sum (one wins, one loses), pizza splitting is zero-sum, and auctions transfer value rather than destroy it.`
-      }
+      actionItem: `Think of a current conflict or competition in your life. Ask yourself: "Is this truly zero-sum, or am I treating a positive-sum situation as if it were zero-sum?" Identify one way to expand the pie.`
     }
   },
   {
@@ -318,18 +296,7 @@ A crucial strategic skill is converting a simultaneous game into a sequential on
 
 By moving first and making your choice visible and irreversible, you can shape the entire game in your favor.`,
       keyTakeaway: `The timing structure of a game—whether players move simultaneously or sequentially—determines the analytical tools you need and the strategies available. In sequential games, backward induction lets you solve the game by thinking from the end to the beginning.`,
-      actionItem: `Identify a negotiation or decision coming up. Determine whether it is simultaneous or sequential. If sequential, map out the game tree and use backward induction to find your best strategy.`,
-      quiz: {
-        question: `What is backward induction in sequential games?`,
-        options: [
-          'Making your first move as quickly as possible',
-          'Starting analysis at the final decision and working backward to the first move',
-          'Copying the strategy your opponent used in the last game',
-          'Reversing your strategy halfway through the game'
-        ],
-        correct: 1,
-        explanation: `Backward induction means starting at the end of the game tree, determining what the last mover would do, then working backward to determine what earlier movers should do given how later movers will respond. It is the fundamental solution technique for sequential games.`
-      }
+      actionItem: `Identify a negotiation or decision coming up. Determine whether it is simultaneous or sequential. If sequential, map out the game tree and use backward induction to find your best strategy.`
     }
   },
   {
@@ -519,18 +486,7 @@ The **Vickrey auction** (second-price sealed-bid) has a beautiful property: **tr
 
 This insight, from Nobel laureate William Vickrey, revolutionized auction design and underpins Google's ad auction system.`,
       keyTakeaway: `A dominant strategy is your best move regardless of what others do. When you find one, play it without hesitation. When your opponent has one, use that certainty to plan your own response. Eliminating dominated strategies systematically simplifies even complex games.`,
-      actionItem: `In your next negotiation or competitive decision, ask: "Do I have a dominant strategy—one option that's best no matter what the other side does?" If yes, commit to it confidently. If not, map out the full payoff matrix to find your best response.`,
-      quiz: {
-        question: `In a Vickrey (second-price sealed-bid) auction, what is the dominant strategy for a bidder?`,
-        options: [
-          'Bid slightly below your true valuation to save money',
-          'Bid exactly your true valuation',
-          'Bid much higher than your true valuation to ensure winning',
-          'Bid the average of all other bids'
-        ],
-        correct: 1,
-        explanation: `In a second-price auction, you pay the second-highest bid, not your own. Bidding your true value is dominant: underbidding risks losing a profitable deal, and overbidding risks winning at a loss. This result was proven by William Vickrey and is fundamental to modern auction theory.`
-      }
+      actionItem: `In your next negotiation or competitive decision, ask: "Do I have a dominant strategy—one option that's best no matter what the other side does?" If yes, commit to it confidently. If not, map out the full payoff matrix to find your best response.`
     }
   },
   {
@@ -608,18 +564,7 @@ You play strategic games constantly:
 - **Online marketplace reviews:** Trust game between buyer and seller
 - **Salary negotiation:** Sequential bargaining with incomplete information`,
       keyTakeaway: `Game theory explains patterns across nuclear strategy, technology standards, sports, auctions, evolution, and everyday decisions. The same mathematical structures appear in radically different contexts. Learning to recognize these patterns gives you a universal strategic framework.`,
-      actionItem: `Pick one real-world situation from today—a news story, a workplace dynamic, or a personal interaction. Classify it as one of the game types you've learned (Prisoner's Dilemma, Chicken, Coordination, or zero-sum). Who are the players, what are the strategies, and what is the likely equilibrium?`,
-      quiz: {
-        question: `Why did VHS win over Betamax despite arguably inferior technical quality?`,
-        options: [
-          'Sony priced Betamax too high for consumers',
-          'JVC licensed VHS widely, creating network effects and a larger ecosystem',
-          'The US government mandated VHS as the standard format',
-          'Betamax tapes had a shorter recording time, making them useless'
-        ],
-        correct: 1,
-        explanation: `JVC's strategy of open licensing created a coordination game advantage: more manufacturers making VHS players meant more content producers releasing on VHS, which attracted more consumers, creating a self-reinforcing cycle. This is a classic example of network effects determining the winner in a standards war.`
-      }
+      actionItem: `Pick one real-world situation from today—a news story, a workplace dynamic, or a personal interaction. Classify it as one of the game types you've learned (Prisoner's Dilemma, Chicken, Coordination, or zero-sum). Who are the players, what are the strategies, and what is the likely equilibrium?`
     }
   },
   {
@@ -705,18 +650,7 @@ As Avinash Dixit and Barry Nalebuff write in *Thinking Strategically*: "Strategi
 
 With these foundations, you're ready for the most famous game in all of game theory: **The Prisoner's Dilemma**. You'll learn why rational individuals often fail to cooperate even when cooperation benefits everyone, and—more importantly—how cooperation *can* emerge through repeated interaction, reputation, and strategic commitment.`,
       keyTakeaway: `Strategic thinking is a five-step discipline: define the game, classify it, find the equilibrium, assess its desirability, and act. The most valuable skill is not calculating precise payoffs but seeing the structural patterns that repeat across every domain of life.`,
-      actionItem: `Apply the five-step strategic thinking framework to a real decision you're facing this week. Write down the players, strategies, payoffs, timing, and your best strategic response. Keep this as a template for future strategic analyses.`,
-      quiz: {
-        question: `According to the strategic thinking framework, what should you do after finding the equilibrium of a game?`,
-        options: [
-          'Immediately play your equilibrium strategy without further analysis',
-          `Assess whether the equilibrium is desirable, and if not, try to change the game's structure`,
-          'Assume the equilibrium is always the best possible outcome',
-          'Ignore the equilibrium and rely on intuition instead'
-        ],
-        correct: 1,
-        explanation: `The equilibrium is a prediction of what will happen, not necessarily the best outcome. In Prisoner's Dilemma structures, the equilibrium is often suboptimal for everyone. A skilled strategist assesses whether the equilibrium is desirable and looks for ways to restructure the game—through contracts, reputation, or changing incentives—to reach a better outcome.`
-      }
+      actionItem: `Apply the five-step strategic thinking framework to a real decision you're facing this week. Write down the players, strategies, payoffs, timing, and your best strategic response. Keep this as a template for future strategic analyses.`
     }
   }
 ];
@@ -884,18 +818,7 @@ Axelrod identified four properties of successful strategies:
 
 **The Deeper Lesson:** You don't need to be clever, devious, or complex to succeed in repeated interactions. You need to be **clear, fair, and consistent**.`,
       keyTakeaway: `When strategic interactions repeat with uncertain endings, cooperation becomes possible because players can reward cooperation and punish defection over time. Axelrod's tournaments showed that simple, nice, retaliatory, and forgiving strategies like Tit-for-Tat outperform complex or aggressive ones.`,
-      actionItem: `Think of a relationship—professional or personal—where you interact repeatedly. Are you playing a strategy that is nice (starting cooperatively), retaliatory (not tolerating exploitation), forgiving (returning to cooperation after conflict), and clear (predictable in your responses)? Identify one adjustment you could make.`,
-      quiz: {
-        question: `In Axelrod's Prisoner's Dilemma tournaments, which strategy won both times?`,
-        options: [
-          'Always Cooperate—being nice unconditionally',
-          'Always Defect—never trusting anyone',
-          `Tit-for-Tat—cooperate first, then mirror the opponent's last move`,
-          'Random—choosing cooperate or defect with 50/50 probability'
-        ],
-        correct: 2,
-        explanation: `Tit-for-Tat, submitted by Anatol Rapoport, won both of Axelrod's tournaments. It starts by cooperating and then mirrors the opponent's previous move. Its success came from being nice (never defecting first), retaliatory (punishing defection immediately), forgiving (returning to cooperation), and clear (easy for opponents to understand).`
-      }
+      actionItem: `Think of a relationship—professional or personal—where you interact repeatedly. Are you playing a strategy that is nice (starting cooperatively), retaliatory (not tolerating exploitation), forgiving (returning to cooperation after conflict), and clear (predictable in your responses)? Identify one adjustment you could make.`
     }
   },
   {
@@ -1082,18 +1005,7 @@ Modern life increasingly features one-shot interactions with strangers (online t
 
 Understanding these mechanisms lets you design systems—teams, organizations, marketplaces—that make cooperation the natural, rational choice.`,
       keyTakeaway: `Cooperation emerges through five mechanisms: direct reciprocity (repeated interactions), indirect reciprocity (reputation), spatial selection (clustering), group selection (inter-group competition), and kin selection (shared identity). Understanding these mechanisms lets you design environments where cooperation is the rational choice.`,
-      actionItem: `For a team or organization you're part of, identify which of the five cooperation mechanisms are currently active and which are weak. Design one concrete intervention to strengthen the weakest mechanism.`,
-      quiz: {
-        question: `According to Martin Nowak, which mechanism of cooperation explains why online rating systems (like eBay or Uber ratings) promote cooperation among strangers?`,
-        options: [
-          'Direct reciprocity—buyers and sellers interact repeatedly',
-          'Indirect reciprocity—reputations visible to third parties incentivize cooperative behavior',
-          'Kin selection—buyers and sellers share genetic traits',
-          'Spatial selection—buyers and sellers are geographically clustered'
-        ],
-        correct: 1,
-        explanation: `Online rating systems are a form of indirect reciprocity: your behavior toward one person is observed by others, creating a reputation that affects how future partners treat you. Even in one-shot transactions, the knowledge that your reputation is public incentivizes cooperation.`
-      }
+      actionItem: `For a team or organization you're part of, identify which of the five cooperation mechanisms are currently active and which are weak. Design one concrete intervention to strengthen the weakest mechanism.`
     }
   },
   {
@@ -1276,18 +1188,7 @@ Open-source software (Linux, Python, Wikipedia) is a fascinating case. These are
 
 This demonstrates that the free rider problem, while real, can be overcome through clever institutional design and the right combination of intrinsic and extrinsic incentives.`,
       keyTakeaway: `The free rider problem undermines public goods provision because individuals can benefit without contributing. Solutions include mandatory contribution (taxation), social norms, excludability mechanisms, conditional contributions, and visible recognition. Understanding these mechanisms lets you design systems where contributing is the rational choice.`,
-      actionItem: `Think about a public good in your organization (shared documentation, code reviews, knowledge sharing, mentoring). Is there a free rider problem? Design one mechanism—inspired by this lesson—to increase contributions.`,
-      quiz: {
-        question: `In Public Goods Game experiments, what happens when participants are allowed to punish free riders at a personal cost?`,
-        options: [
-          'Contributions decrease because punishment creates hostility',
-          'Contributions stabilize at around 80-90% as free riding is deterred',
-          'Nothing changes because punishment is too costly to use',
-          'All participants switch to free riding to avoid being punished'
-        ],
-        correct: 1,
-        explanation: `Experimental evidence consistently shows that the option to punish free riders—even at personal cost—dramatically increases and stabilizes cooperation. People are willing to pay to enforce fairness, and the threat of punishment deters free riding. This is called "altruistic punishment" and is a key mechanism for sustaining cooperation in groups.`
-      }
+      actionItem: `Think about a public good in your organization (shared documentation, code reviews, knowledge sharing, mentoring). Is there a free rider problem? Design one mechanism—inspired by this lesson—to increase contributions.`
     }
   },
   {
@@ -1489,18 +1390,7 @@ Robert Wright argues in *Nonzero* that human history is a story of expanding coo
 
 As game theory pioneer Robert Aumann, who won the Nobel Prize for his work on repeated games, concluded: "War and peace, cooperation and conflict—these are the central issues of our time. Game theory illuminates them all, but the deepest insight is this: in repeated interactions, cooperation is not just possible, it is often inevitable."`,
       keyTakeaway: `Building cooperation requires diagnosing the problem structure, choosing the right mechanism (direct reciprocity, reputation, monitoring, incentive alignment), and avoiding common mistakes like being too nice, too punitive, or blaming people for structural problems. Cooperation is the master strategy of the 21st century—those who build it best will thrive.`,
-      actionItem: `Choose the most important cooperation challenge you currently face. Apply the three-step framework: (1) diagnose the problem, (2) choose the right mechanism, (3) design the incentive architecture. Write a one-page "cooperation plan" and implement one element this week.`,
-      quiz: {
-        question: `What is the most common mistake when trying to build cooperation in a team that has a free rider problem?`,
-        options: [
-          'Being too generous with compensation and bonuses',
-          'Blaming individuals instead of fixing the incentive structure',
-          'Having too many team meetings and check-ins',
-          'Setting deadlines that are too aggressive'
-        ],
-        correct: 1,
-        explanation: `When teams experience free riding, the instinct is to blame individuals. But game theory shows that free riding is a predictable response to incentive structures—if contributing is costly and free riding is invisible, rational people will coast. The solution is to change the structure: make contributions visible, implement peer evaluation, and align individual rewards with team outcomes.`
-      }
+      actionItem: `Choose the most important cooperation challenge you currently face. Apply the three-step framework: (1) diagnose the problem, (2) choose the right mechanism, (3) design the incentive architecture. Write a one-page "cooperation plan" and implement one element this week.`
     }
   }
 ];
@@ -1557,18 +1447,7 @@ Nash proved that **every finite game** (finite players, finite strategies) has a
 
 Nash Equilibrium assumes players are rational and have complete information about the game\'s structure. In reality, people often lack information, make cognitive errors, or have bounded rationality. Behavioral game theory, pioneered by Colin Camerer, studies how real human behavior deviates from NE predictions.`,
       keyTakeaway: 'A Nash Equilibrium is a stable strategy profile where no player can improve their payoff by changing strategy alone. It predicts stable outcomes in strategic interactions, though it does not always predict the most efficient outcome.',
-      actionItem: 'Think of a recurring social situation (e.g., choosing which coffee shop to go to, which route to drive). Identify whether the outcome you observe might be a Nash Equilibrium\u2014would anyone improve by changing their behavior alone?',
-      quiz: {
-        question: 'What defines a Nash Equilibrium?',
-        options: [
-          'All players achieve their maximum possible payoff',
-          'No player can improve their payoff by unilaterally changing strategy',
-          'Players cooperate to reach the best collective outcome',
-          'The game ends in a tie between all players'
-        ],
-        correct: 1,
-        explanation: 'A Nash Equilibrium is defined by the property that no player can do better by switching strategies on their own, given what others are doing. It does not require maximum payoffs or cooperation.'
-      }
+      actionItem: 'Think of a recurring social situation (e.g., choosing which coffee shop to go to, which route to drive). Identify whether the outcome you observe might be a Nash Equilibrium\u2014would anyone improve by changing their behavior alone?'
     }
   },
   {
@@ -1643,18 +1522,7 @@ When a game has multiple Nash Equilibria, game theory alone doesn\'t tell us whi
 - **Don\'t forget to check both players**: A cell is only NE if both are best-responding
 - **Don\'t assume uniqueness**: Many games have multiple equilibria`,
       keyTakeaway: 'The best response method systematically identifies Nash Equilibria by finding each player\u2019s optimal reply to every opponent strategy. Where best responses intersect, you have an equilibrium.',
-      actionItem: 'Draw a 3x3 payoff matrix with made-up numbers. Apply the best response method to find all Nash Equilibria. Verify by checking that no player wants to deviate.',
-      quiz: {
-        question: 'In the Hawk-Dove game above, why is (Dove, Dove) NOT a Nash Equilibrium?',
-        options: [
-          'Both players receive zero payoff',
-          'Either player could switch to Hawk and increase their payoff from 3 to 6',
-          'It requires cooperation which is not possible',
-          'The total payoff is less than in other outcomes'
-        ],
-        correct: 1,
-        explanation: 'At (Dove, Dove), each player gets 3. But if one switches to Hawk while the other stays Dove, the switcher gets 6. Since a unilateral deviation improves payoff, (Dove, Dove) fails the Nash Equilibrium test.'
-      }
+      actionItem: 'Draw a 3x3 payoff matrix with made-up numbers. Apply the best response method to find all Nash Equilibria. Verify by checking that no player wants to deviate.'
     }
   },
   {
@@ -1795,18 +1663,7 @@ This captures real dilemmas:
 
 Mehta, Starmer, and Sugden (1994) asked subjects to coordinate on choices without communication. Results showed remarkably high coordination rates when options had natural salience: 90%+ chose "heads" when coordinating on a coin flip, and most chose "1" when coordinating on a number.`,
       keyTakeaway: 'Coordination games have multiple equilibria where players benefit from matching strategies. Societies solve coordination problems through communication, conventions, focal points, and institutions\u2014mechanisms that make one equilibrium stand out.',
-      actionItem: 'Notice three coordination conventions you follow today (driving side, greeting style, email format). For each, consider: what would happen if you unilaterally deviated? Why does the convention persist?',
-      quiz: {
-        question: 'In the Stag Hunt game, why might players end up at the (Hare, Hare) equilibrium even though (Stag, Stag) is better for everyone?',
-        options: [
-          'Players prefer hunting hares over stags',
-          'Hunting hare is risk-dominant\u2014it guarantees a decent payoff regardless of the other player\u2019s choice',
-          'The Stag Hunt has only one Nash Equilibrium',
-          'Communication always prevents coordination on the inferior equilibrium'
-        ],
-        correct: 1,
-        explanation: 'Hunting hare is risk-dominant because it yields a reasonable payoff (2 or 3) no matter what the other player does. Hunting stag requires trust that the other will cooperate; without that confidence, the safe choice prevails even though mutual stag-hunting would be better.'
-      }
+      actionItem: 'Notice three coordination conventions you follow today (driving side, greeting style, email format). For each, consider: what would happen if you unilaterally deviated? Why does the convention persist?'
     }
   },
   {
@@ -1868,18 +1725,7 @@ The expected payoff for each player in the mixed equilibrium is **6/5 = 1.2**, w
 
 The Battle of the Sexes teaches that **coordination and conflict often coexist**. Even when parties agree on the importance of cooperating, distributional disputes can prevent agreement. This is why international negotiations, business partnerships, and personal relationships require mechanisms to bridge preference gaps.`,
       keyTakeaway: 'The Battle of the Sexes models situations where players want to coordinate but prefer different coordination points. Resolution requires mechanisms like turn-taking, side payments, or correlated signals to bridge the preference gap.',
-      actionItem: 'Recall a recent disagreement where both parties wanted to agree but preferred different options. What mechanism resolved it (compromise, turn-taking, one person conceding)? Could a different mechanism have produced a better outcome?',
-      quiz: {
-        question: 'Why is the mixed strategy equilibrium in the Battle of the Sexes worse for both players than either pure strategy equilibrium?',
-        options: [
-          'Mixed strategies always produce lower payoffs than pure strategies',
-          'Randomizing leads to frequent miscoordination where players end up at different activities',
-          'Players cannot calculate the correct probabilities',
-          'Mixed strategies require players to communicate'
-        ],
-        correct: 1,
-        explanation: 'In the mixed equilibrium, each player randomizes independently, which means they frequently choose different activities and end up apart (payoff 0, 0). The expected payoff of 1.2 is lower than the 2 or 3 achieved when they successfully coordinate on either pure equilibrium.'
-      }
+      actionItem: 'Recall a recent disagreement where both parties wanted to agree but preferred different options. What mechanism resolved it (compromise, turn-taking, one person conceding)? Could a different mechanism have produced a better outcome?'
     }
   },
   {
@@ -1951,18 +1797,7 @@ This means game-theoretic predictions depend on understanding the **shared cultu
 
 Thomas Schelling won the Nobel Prize in Economics in 2005, largely for this work. His insight that **strategic behavior depends on perception, salience, and shared understanding** moved game theory beyond pure mathematics into psychology and sociology. Modern applications include urban planning, interface design (default options as focal points), and conflict resolution.`,
       keyTakeaway: 'Focal (Schelling) points are psychologically prominent options that players gravitate toward when they need to coordinate without communication. They depend on shared cultural knowledge, simplicity, and uniqueness\u2014not mathematical optimality.',
-      actionItem: 'Try this with a friend: separately choose a place to meet in your city without communicating. Compare answers. What made certain locations salient? Reflect on what shared knowledge drove your choices.',
-      quiz: {
-        question: 'Why did most respondents in Schelling\u2019s experiment choose Grand Central Station at noon for a New York City meeting?',
-        options: [
-          'It is the geographically central point of New York City',
-          'It is the most strategically optimal location based on travel time',
-          'It is culturally salient\u2014a prominent landmark that people expect others to also think of',
-          'Schelling told them it was the correct answer'
-        ],
-        correct: 2,
-        explanation: 'Grand Central Station is a focal point because of its cultural prominence\u2014a famous, well-known landmark that people expect others to also consider. Noon is focal because it is the most prominent time of day. Neither is "optimal" in any mathematical sense; they are simply salient.'
-      }
+      actionItem: 'Try this with a friend: separately choose a place to meet in your city without communicating. Compare answers. What made certain locations salient? Reflect on what shared knowledge drove your choices.'
     }
   },
   {
@@ -2098,18 +1933,7 @@ Ask these questions:
 
 Practice this analysis with any recurring social pattern\u2014you will start seeing game theory everywhere.`,
       keyTakeaway: 'Nash Equilibrium explains stable patterns in markets (price competition), transportation (traffic distribution), culture (tipping norms), technology (platform lock-in), and geopolitics (arms races). The key test: would any individual benefit from changing behavior alone?',
-      actionItem: 'Choose one of these five applications and find a real-world example in today\u2019s news. Identify the players, strategies, payoffs, and explain why the current situation is (or is not) a Nash Equilibrium.',
-      quiz: {
-        question: 'Braess\u2019s Paradox demonstrates that:',
-        options: [
-          'Adding more roads always reduces traffic congestion',
-          'Nash Equilibrium always produces the socially optimal outcome',
-          'Adding a new road can increase total travel time when drivers selfishly optimize',
-          'Traffic equilibria require government coordination to exist'
-        ],
-        correct: 2,
-        explanation: 'Braess\u2019s Paradox shows that when each driver chooses their individually optimal route (Nash Equilibrium), adding road capacity can make everyone worse off. The new equilibrium, shaped by selfish routing, can be less efficient than the old one.'
-      }
+      actionItem: 'Choose one of these five applications and find a real-world example in today\u2019s news. Identify the players, strategies, payoffs, and explain why the current situation is (or is not) a Nash Equilibrium.'
     }
   }
 ];
@@ -2195,18 +2019,7 @@ Use game trees when:
 - You want to analyze whether threats and promises are credible
 - The game has multiple stages or rounds`,
       keyTakeaway: 'Extensive form games use decision trees to represent sequential strategic interactions. The order of moves and observability of actions fundamentally change outcomes by revealing which threats are credible and which strategies survive logical analysis.',
-      actionItem: 'Draw a game tree for a negotiation you have experienced: who moved first, what choices were available, how did the other party respond? Map out the decision nodes and payoffs.',
-      quiz: {
-        question: 'What critical information does the extensive form capture that the normal form (matrix) does not?',
-        options: [
-          'The number of players in the game',
-          'The total payoffs available',
-          'The sequential structure and timing of moves',
-          'Whether the game has a Nash Equilibrium'
-        ],
-        correct: 2,
-        explanation: 'The extensive form game tree explicitly shows who moves when, what they know at each decision point, and how the game unfolds over time. The normal form matrix compresses all this temporal information into simultaneous strategy choices, losing the sequential structure.'
-      }
+      actionItem: 'Draw a game tree for a negotiation you have experienced: who moved first, what choices were available, how did the other party respond? Map out the decision nodes and payoffs.'
     }
   },
   {
@@ -2295,18 +2108,7 @@ Despite its limitations, backward induction is most reliable when:
 - Players are sophisticated (experienced, trained)
 - The game\'s structure is transparent to all players`,
       keyTakeaway: 'Backward induction solves sequential games by reasoning from the end to the beginning, revealing what rational players would actually do at each stage. It eliminates non-credible threats but assumes perfect rationality and common knowledge.',
-      actionItem: 'Apply backward induction to a three-round negotiation: if you know the final deadline forces a concession, work backward to determine the optimal first offer. How does knowing the endgame change your opening strategy?',
-      quiz: {
-        question: 'In the Centipede Game, backward induction predicts Player 1 takes immediately. Why is this result considered paradoxical?',
-        options: [
-          'Player 1 should always pass to be fair',
-          'Taking immediately yields (1,0) while cooperation could reach much higher payoffs like (4,3)',
-          'Backward induction cannot be applied to the Centipede Game',
-          'Player 2 would always cooperate in practice'
-        ],
-        correct: 1,
-        explanation: 'The paradox is that sequential rationality leads to the worst possible mutual outcome (1, 0) when far better outcomes (4, 3) are achievable through mutual cooperation. Each player\u2019s individual rationality prevents them from capturing these cooperative gains.'
-      }
+      actionItem: 'Apply backward induction to a three-round negotiation: if you know the final deadline forces a concession, work backward to determine the optimal first offer. How does knowing the endgame change your opening strategy?'
     }
   },
   {
@@ -2450,18 +2252,7 @@ Modern "Ulysses pacts" include:
 
 These self-binding strategies work in games against your own future self\u2014where the "opponent" is your own weakness, impatience, or temptation.`,
       keyTakeaway: 'Commitment strategies gain power by visibly and irreversibly reducing your own options, forcing opponents to take your position seriously. The paradox: constraining yourself expands your strategic influence, but only if the commitment is observable, credible, and irreversible.',
-      actionItem: 'Identify a situation where you have been too flexible in a negotiation. Design a commitment device\u2014a way to credibly limit your own options\u2014that would strengthen your position. It could be a deadline, a public announcement, or a contractual constraint.',
-      quiz: {
-        question: 'Why does removing your own steering wheel work as a strategy in the game of Chicken?',
-        options: [
-          'It makes your car go faster',
-          'It makes the opponent feel sorry for you',
-          'It credibly eliminates your ability to swerve, forcing the opponent to swerve instead',
-          'It signals that you are an experienced driver'
-        ],
-        correct: 2,
-        explanation: 'By visibly and irreversibly removing the option to swerve, you change the game: the opponent now faces a choice between swerving (payoff -1) and crashing (payoff -5). The rational response is to swerve. Your self-imposed constraint becomes strategic power.'
-      }
+      actionItem: 'Identify a situation where you have been too flexible in a negotiation. Design a commitment device\u2014a way to credibly limit your own options\u2014that would strengthen your position. It could be a deadline, a public announcement, or a contractual constraint.'
     }
   },
   {
@@ -2541,18 +2332,7 @@ While most talk is strategically meaningless, some communication does carry weig
 
 The field of **mechanism design** studies how to create rules and institutions that make truthful communication and credible commitments possible\u2014essentially engineering credibility into strategic situations.`,
       keyTakeaway: 'Threats and promises are only strategically meaningful if they are credible\u2014if the player would actually follow through when the time comes. Credibility can be established through changed incentives, delegation, reputation, or emotional commitment, but never through words alone.',
-      actionItem: 'Recall a time someone made a threat or promise that you did not believe. What made it non-credible? Now think about how they could have restructured the situation to make it credible using one of the techniques from this lesson.',
-      quiz: {
-        question: 'A large retailer threatens to match any competitor\u2019s price. When is this threat most credible?',
-        options: [
-          'When the retailer announces it in a press conference',
-          'When the retailer has a contractual most-favored-customer clause requiring price matching',
-          'When the retailer\u2019s CEO says they are "very serious" about it',
-          'When the retailer is the market leader'
-        ],
-        correct: 1,
-        explanation: 'A contractual clause makes the threat self-executing: the retailer MUST match prices or face legal liability to its own customers. This changes the incentive structure so that following through is automatic, not discretionary. Verbal announcements and market position do not create the same binding commitment.'
-      }
+      actionItem: 'Recall a time someone made a threat or promise that you did not believe. What made it non-credible? Now think about how they could have restructured the situation to make it credible using one of the techniques from this lesson.'
     }
   },
   {
@@ -2658,18 +2438,7 @@ SPE inherits backward induction\'s limitations:
 
 Despite these limitations, SPE remains the primary solution concept for sequential games in economics, political science, and business strategy.`,
       keyTakeaway: 'Subgame Perfect Equilibrium refines Nash Equilibrium by requiring that strategies constitute an equilibrium at every point in the game, not just at the start. Found via backward induction, SPE eliminates non-credible threats and gives sharper predictions for sequential games.',
-      actionItem: 'Revisit the market entry example. Think of a real industry where an incumbent has threatened retaliation against new entrants. Is the threat subgame perfect? What would make it credible?',
-      quiz: {
-        question: 'What distinguishes Subgame Perfect Equilibrium from regular Nash Equilibrium?',
-        options: [
-          'SPE requires players to cooperate while Nash allows competition',
-          'SPE eliminates strategies based on non-credible threats by requiring rationality at every decision point',
-          'SPE only applies to simultaneous games while Nash applies to sequential games',
-          'SPE always produces a unique equilibrium while Nash allows multiple'
-        ],
-        correct: 1,
-        explanation: 'SPE strengthens Nash by requiring that strategies be rational (constitute a Nash Equilibrium) in every subgame, not just the overall game. This eliminates equilibria that rely on threats a player would not actually carry out if the relevant situation arose.'
-      }
+      actionItem: 'Revisit the market entry example. Think of a real industry where an incumbent has threatened retaliation against new entrants. Is the threat subgame perfect? What would make it credible?'
     }
   },
   {
@@ -2767,18 +2536,7 @@ The asymmetry in downside risk (repurposed infrastructure vs. missed market) mad
 
 **5. Consider bounded rationality**: Your opponents are human. They use heuristics, make mistakes, and have emotions. Perfect game-theoretic analysis meets imperfect human execution.`,
       keyTakeaway: 'Sequential game theory provides the logic behind strategic thinking in chess, business, and military contexts. The key principles\u2014backward induction, credible commitment, and subgame perfection\u2014apply broadly, but must be tempered by recognition of computational limits and human imperfection.',
-      actionItem: 'Choose a strategic decision you are currently facing. Draw a simple game tree with 2-3 decision points. Apply backward induction: start from the possible outcomes and work backward to determine your best opening move.',
-      quiz: {
-        question: 'Why did Amazon\u2019s launch of AWS represent a strong commitment strategy?',
-        options: [
-          'Amazon threatened to punish competitors who entered cloud computing',
-          'The infrastructure investment served double duty (Amazon.com and AWS), reducing downside risk while creating first-mover advantages',
-          'Amazon waited until competitors entered before launching',
-          'AWS was a simultaneous-move game with no sequential elements'
-        ],
-        correct: 1,
-        explanation: 'Amazon\u2019s existing infrastructure meant AWS launch had limited downside (the servers were already needed for Amazon.com) while creating massive first-mover advantage through learning curves and customer lock-in. This asymmetric risk profile made the commitment credible and strategically powerful.'
-      }
+      actionItem: 'Choose a strategic decision you are currently facing. Draw a simple game tree with 2-3 decision points. Apply backward induction: start from the possible outcomes and work backward to determine your best opening move.'
     }
   },
   {
@@ -2865,18 +2623,7 @@ As Sun Tzu wrote in *The Art of War*: "The victorious strategist only seeks batt
 
 Strategic timing is not about always moving first or always waiting. It is about reading the structure of the game and choosing the moment when action\'s benefits outweigh delay\'s advantages.`,
       keyTakeaway: 'Strategic timing is the art of balancing commitment power (moving early) against informational flexibility (waiting). The right timing depends on preemption value, network effects, uncertainty levels, and the option value of delay. Master strategists read the game\u2019s structure to choose the optimal moment for action.',
-      actionItem: 'Identify one decision you have been postponing. Apply the timing framework: Is uncertainty resolvable soon? Are there preemption risks? What is the option value of waiting versus the cost of delay? Write down your analysis and set a specific deadline for your decision.',
-      quiz: {
-        question: 'According to option theory, why might a firm rationally delay an investment that has a positive expected return?',
-        options: [
-          'Firms are always risk-averse and avoid all investments',
-          'The option to wait has value because it lets the firm invest if conditions improve while avoiding loss if conditions worsen',
-          'Delayed investments always generate higher returns',
-          'Government regulations require waiting periods before investment'
-        ],
-        correct: 1,
-        explanation: 'The option to wait creates an asymmetry: you capture upside if conditions improve (by investing later) while avoiding downside if conditions worsen (by not investing). This option value can make waiting rational even when the immediate expected return is positive.'
-      }
+      actionItem: 'Identify one decision you have been postponing. Apply the timing framework: Is uncertainty resolvable soon? Are there preemption risks? What is the option value of waiting versus the cost of delay? Write down your analysis and set a specific deadline for your decision.'
     }
   }
 ];
@@ -2992,18 +2739,7 @@ The indifference principle isn\'t just abstract math. It tells us:
 - Forgetting that a player\'s optimal mix depends on the opponent\'s payoffs
 - Assuming mixed equilibria are always "fair" 50-50 splits`,
       keyTakeaway: 'In a mixed strategy Nash equilibrium, each player randomizes to make the other player indifferent between their pure strategies. Your optimal mixing probability depends on your opponent\'s payoffs, not your own—a counterintuitive but crucial insight.',
-      actionItem: 'Take the Matching Pennies game and verify that the 50-50 mix is the equilibrium by checking that neither player can improve their expected payoff by changing their mixing probability.',
-      quiz: {
-        question: 'In a mixed strategy Nash equilibrium, what determines Player 1\'s optimal mixing probabilities?',
-        options: [
-          'Player 1\'s own payoffs',
-          'Player 2\'s payoffs',
-          'The average of both players\' payoffs',
-          'The number of available strategies'
-        ],
-        correct: 1,
-        explanation: 'Player 1 mixes to make Player 2 indifferent between their strategies. This means Player 1\'s mixing proportions are determined by Player 2\'s payoffs—a counterintuitive result of the indifference principle.'
-      }
+      actionItem: 'Take the Matching Pennies game and verify that the 50-50 mix is the equilibrium by checking that neither player can improve their expected payoff by changing their mixing probability.'
     }
   },
   {
@@ -3062,18 +2798,7 @@ These sports results support von Neumann\'s minimax theorem: in zero-sum games, 
 
 The sports evidence matters because it validates mixed strategy theory in high-stakes environments. If professionals earning millions behave according to game theory predictions, the theory has strong descriptive power for competitive settings generally.`,
       keyTakeaway: 'Professional athletes in penalty kicks and tennis serves play remarkably close to mixed strategy Nash equilibria, providing compelling empirical evidence that game theory accurately predicts strategic behavior in competitive, high-stakes environments.',
-      actionItem: 'Watch a penalty shootout and track which direction each kicker shoots. After 5+ kicks, check whether there are detectable patterns or whether the sequence appears random.',
-      quiz: {
-        question: 'In Palacios-Huerta\'s study of 1,417 penalty kicks, what was the key finding about kicker behavior?',
-        options: [
-          'Kickers always aimed for the top corners',
-          'Kickers\' actual left-right proportions nearly matched game theory\'s mixed strategy prediction',
-          'Kickers always chose the opposite side from their previous kick',
-          'Goalkeepers were better at predicting kicks than chance would suggest'
-        ],
-        correct: 1,
-        explanation: 'The study found that kickers went left approximately 40% of the time, almost exactly matching the 39% predicted by mixed strategy equilibrium analysis—strong evidence that experienced players intuitively play near-optimal mixed strategies.'
-      }
+      actionItem: 'Watch a penalty shootout and track which direction each kicker shoots. After 5+ kicks, check whether there are detectable patterns or whether the sequence appears random.'
     }
   },
   {
@@ -3146,18 +2871,7 @@ The minimax theorem tells us something profound: **in zero-sum competition, ther
 
 The minimax theorem applies only to **two-player zero-sum games**. Nash\'s equilibrium concept (1950) generalized solutions to all finite games, but lost the guaranteed optimality property. In non-zero-sum games, Nash equilibria can be inefficient, multiple, or counterintuitive—complexities absent from the elegant minimax world.`,
       keyTakeaway: 'Von Neumann\'s minimax theorem guarantees that every finite two-player zero-sum game has a well-defined solution with mixed strategies. Both players can guarantee a specific expected payoff—the game\'s value—through optimal randomization.',
-      actionItem: 'Take the zero-sum game in this lesson and verify the solution: plug p = 3/5 and q = 1/2 back into the expected payoff formulas and confirm both give a value of 1.',
-      quiz: {
-        question: 'What does the minimax theorem guarantee for two-player zero-sum games?',
-        options: [
-          'Both players will always choose the same strategy',
-          'The game always has a pure strategy equilibrium',
-          'Both players have an optimal mixed strategy guaranteeing a specific expected payoff',
-          'The player who moves first always wins'
-        ],
-        correct: 2,
-        explanation: 'The minimax theorem guarantees that in any finite two-player zero-sum game, both players have optimal mixed strategies that guarantee a specific expected payoff (the game\'s value), regardless of what the opponent does.'
-      }
+      actionItem: 'Take the zero-sum game in this lesson and verify the solution: plug p = 3/5 and q = 1/2 back into the expected payoff formulas and confirm both give a value of 1.'
     }
   },
   {
@@ -3295,18 +3009,7 @@ The poker bluffing principle applies broadly:
 
 Philosopher Albert Carr argued in his famous 1968 Harvard Business Review article "Is Business Bluffing Ethical?" that strategic deception in business, like bluffing in poker, is part of the accepted rules of the game. The counterargument: unlike poker, business relationships often require long-term trust. **The game-theoretic insight is about when and how much to bluff, not whether bluffing is always appropriate.**`,
       keyTakeaway: 'Optimal bluffing frequency in poker follows precise mathematical formulas derived from mixed strategy theory. The principle extends to any domain where strategic deception is possible: bluff too little and your strong plays are transparent; bluff too much and you become unbelievable.',
-      actionItem: 'Play 20 hands of poker (or a free poker app) and deliberately practice balanced play: for every two strong bets, include one bluff. Track whether opponents have more difficulty reading your plays compared to your usual style.',
-      quiz: {
-        question: 'If the pot is $100 and your bet size is $50, what is the game-theoretically optimal bluff frequency?',
-        options: [
-          '1/2 (50% of bets should be bluffs)',
-          '1/3 (33% of bets should be bluffs)',
-          '1/4 (25% of bets should be bluffs)',
-          '2/3 (67% of bets should be bluffs)'
-        ],
-        correct: 1,
-        explanation: 'Using the formula B/(B+P) = 50/(50+100) = 50/150 = 1/3. One-third of your bets should be bluffs, creating a 2:1 ratio of value bets to bluffs that makes your opponent indifferent between calling and folding.'
-      }
+      actionItem: 'Play 20 hands of poker (or a free poker app) and deliberately practice balanced play: for every two strong bets, include one bluff. Track whether opponents have more difficulty reading your plays compared to your usual style.'
     }
   },
   {
@@ -3392,18 +3095,7 @@ The higher payoff from Rock means the equilibrium mix shifts: opponents play Pap
 
 Mixed strategies create a **coordination failure**. In the Battle of the Sexes, the mixed equilibrium yields lower payoffs than either pure equilibrium. Players might prefer to coordinate on a pure equilibrium but lack the ability to do so without communication. This insight is crucial for understanding when randomization is truly optimal versus when it\'s a fallback due to coordination failure.`,
       keyTakeaway: 'Finding optimal mixing proportions requires solving indifference equations for each player. The key principles are: eliminate dominated strategies first, determine the support of the equilibrium, and remember that your mix makes your opponent indifferent, not yourself.',
-      actionItem: 'Create a 2x2 payoff matrix representing a strategic situation you face (e.g., prepare intensely vs. casually for two types of meetings). Calculate the mixed strategy equilibrium using the indifference method from this lesson.',
-      quiz: {
-        question: 'In the mixed strategy equilibrium of Rock-Paper-Scissors, why does each player choose each action with probability 1/3?',
-        options: [
-          'Because there are exactly three strategies to choose from',
-          'Because the game is perfectly symmetric, so asymmetric mixing would be exploitable',
-          'Because players lack information about opponent preferences',
-          'Because 1/3 minimizes the number of ties'
-        ],
-        correct: 1,
-        explanation: 'The perfect symmetry of Rock-Paper-Scissors means any deviation from 1/3-1/3-1/3 creates an exploitable pattern. If you play Rock more often, your opponent shifts to Paper. The only unexploitable mix in a symmetric game is the uniform distribution.'
-      }
+      actionItem: 'Create a 2x2 payoff matrix representing a strategic situation you face (e.g., prepare intensely vs. casually for two types of meetings). Calculate the mixed strategy equilibrium using the indifference method from this lesson.'
     }
   },
   {
@@ -3480,18 +3172,7 @@ Applying the poker bluffing principle: if you bluff too rarely, opponents always
 
 Mixed strategies represent a profound philosophical insight: **sometimes the best thing you can do is deliberately give up control.** By binding yourself to a randomization device, you prevent your opponent from exploiting your psychology, biases, or patterns. This idea—that rational agency sometimes means delegating to chance—connects game theory to deep questions about free will, artificial intelligence, and the nature of strategic reasoning.`,
       keyTakeaway: 'Mixed strategy mastery requires integrating multiple skills: checking for dominance, applying the indifference principle, calibrating proportions to payoff asymmetries, and recognizing when randomization is truly optimal versus when coordination or pure strategies are better.',
-      actionItem: 'Solve the Security Game from this lesson completely: calculate the intruder\'s optimal mix, the game value, and verify that neither player can improve by changing their strategy. Then identify a real-world security or competitive situation where similar logic applies.',
-      quiz: {
-        question: 'In the Security Game, why should the guard patrol the North entrance (with $1000 in assets) approximately 71% of the time, not 71.4% of the value-weighted proportion?',
-        options: [
-          'Because the guard is faster at reaching the North entrance',
-          'Because 71% is easier to implement than a precise percentage',
-          'Because the optimal mix is determined by making the intruder indifferent between entrances, yielding exactly 5/7',
-          'Because the South entrance is never targeted'
-        ],
-        correct: 2,
-        explanation: 'The guard\'s optimal mix comes from the indifference condition: 1000(1-p) = 400p, giving p = 5/7 ≈ 71.4%. The guard patrols North more because it has higher-value assets, but the exact proportion comes from game theory\'s indifference principle, not from simple value-weighting.'
-      }
+      actionItem: 'Solve the Security Game from this lesson completely: calculate the intruder\'s optimal mix, the game value, and verify that neither player can improve by changing their strategy. Then identify a real-world security or competitive situation where similar logic applies.'
     }
   }
 ];
@@ -3647,18 +3328,7 @@ Understanding the Folk Theorem helps explain why:
 - **Path dependence matters**: The equilibrium a group settles on depends on history and initial conditions
 - **Leadership and focal points matter**: Someone or something must help coordinate on a good equilibrium among the many possible ones`,
       keyTakeaway: 'The Folk Theorem establishes that in infinitely repeated games with patient players, virtually any mutually beneficial outcome can be sustained as an equilibrium. This simultaneously explains why cooperation is possible without external enforcement and why predicting specific outcomes is difficult.',
-      actionItem: 'Consider a community norm (tipping culture, queuing behavior, greeting customs) and reflect on it as one of many possible equilibria in a repeated social game. Why did this particular equilibrium emerge in your culture but not others?',
-      quiz: {
-        question: 'What does the Folk Theorem state about infinitely repeated games with patient players?',
-        options: [
-          'Only the cooperative outcome can be sustained in equilibrium',
-          'Only the Nash equilibrium of the stage game can be sustained',
-          'Any feasible payoff above each player\'s minmax value can be sustained as an equilibrium',
-          'Players must always cooperate to maximize total payoffs'
-        ],
-        correct: 2,
-        explanation: 'The Folk Theorem states that any feasible payoff giving each player at least their minmax value can be sustained as a Nash equilibrium in the infinitely repeated game when players are sufficiently patient—creating a vast multiplicity of possible equilibria.'
-      }
+      actionItem: 'Consider a community norm (tipping culture, queuing behavior, greeting customs) and reflect on it as one of many possible equilibria in a repeated social game. Why did this particular equilibrium emerge in your culture but not others?'
     }
   },
   {
@@ -3750,18 +3420,7 @@ Which trigger strategy works best depends on:
 - **Observability**: Can you clearly see what the other player did?
 - **Stakes**: Higher stakes justify harsher punishments`,
       keyTakeaway: 'Trigger strategies enforce cooperation by linking future behavior to past actions. The optimal strategy balances deterrence (punishing defection) with forgiveness (recovering from mistakes). Grim trigger maximizes deterrence but is fragile; Tit-for-Tat balances niceness, retaliation, and forgiveness; Win-Stay, Lose-Shift adds self-correction.',
-      actionItem: 'Identify which trigger strategy you naturally use in your most important relationship (business partner, colleague, friend). Is it grim trigger (one strike and you\'re out), TFT (mirror their behavior), or something more forgiving? Consider whether a different strategy might serve you better.',
-      quiz: {
-        question: 'What crucial weakness of Tit-for-Tat does the Win-Stay, Lose-Shift strategy address?',
-        options: [
-          'Tit-for-Tat is too forgiving of defection',
-          'Tit-for-Tat creates echo effects (alternating retaliation) after accidental defections',
-          'Tit-for-Tat cannot sustain any cooperation',
-          'Tit-for-Tat requires too much memory of past interactions'
-        ],
-        correct: 1,
-        explanation: 'Tit-for-Tat creates echo effects: if one player accidentally defects, both players alternate between CD and DC forever. Win-Stay, Lose-Shift self-corrects because mutual defection (both "lost") causes both players to switch back to cooperation.'
-      }
+      actionItem: 'Identify which trigger strategy you naturally use in your most important relationship (business partner, colleague, friend). Is it grim trigger (one strike and you\'re out), TFT (mirror their behavior), or something more forgiving? Consider whether a different strategy might serve you better.'
     }
   },
   {
@@ -3934,18 +3593,7 @@ The Organization of the Petroleum Exporting Countries (founded 1960) is history\
 
 The most successful cartels are the ones you never hear about. Detected cartels represent failures—the cooperation broke down or enforcement caught them. Economists estimate that **undetected price-fixing may be far more common** than the cases that reach antitrust authorities.`,
       keyTakeaway: 'Cartels are real-world repeated Prisoner\'s Dilemmas sustained by the shadow of the future, monitoring, and credible punishment threats. They collapse when new players enter, demand drops, cheating becomes undetectable, or antitrust enforcement changes the payoff structure.',
-      actionItem: 'Research a recent antitrust case (EU, DOJ, or CMA). Identify the repeated game structure: who were the players, what sustained cooperation, what caused the collapse, and what punishment mechanism (legal or market) was applied.',
-      quiz: {
-        question: 'When Saudi Arabia flooded the oil market in 1985-86, crashing prices from $28 to $10/barrel, what game theory concept does this exemplify?',
-        options: [
-          'A mixed strategy equilibrium in a one-shot game',
-          'A grim trigger punishment in a repeated game to discipline cartel cheaters',
-          'A dominant strategy in a sequential game',
-          'A Pareto improvement over the previous outcome'
-        ],
-        correct: 1,
-        explanation: 'Saudi Arabia\'s market flooding was a grim trigger punishment: after years of other OPEC members cheating on production quotas while Saudi Arabia bore the burden of restraint, Saudi Arabia executed its punishment strategy by maximizing production, crashing prices to discipline defectors.'
-      }
+      actionItem: 'Research a recent antitrust case (EU, DOJ, or CMA). Identify the repeated game structure: who were the players, what sustained cooperation, what caused the collapse, and what punishment mechanism (legal or market) was applied.'
     }
   },
   {
@@ -4035,18 +3683,7 @@ Estimate the reputation value of a brand you interact with daily:
 
 For context: Interbrand estimates Apple\'s brand value at **$482 billion** (2023)—representing the present value of future reputation rents.`,
       keyTakeaway: 'Brands are reputation mechanisms that solve the repeated game problem between firms and consumers. The price premium consumers pay for branded products is the firm\'s incentive to maintain quality—it represents the stream of reputation rents that would be lost if quality were compromised.',
-      actionItem: 'Choose a brand you\'re loyal to and identify the specific repeated game elements: what quality commitment keeps you buying, what would make you switch, and how quickly would you punish a quality failure? Compare this to a brand you don\'t trust and analyze what reputation signals differ.',
-      quiz: {
-        question: 'According to repeated game theory, why do consumers rationally pay a premium for branded products over identical generics?',
-        options: [
-          'Because consumers are irrational and swayed by advertising',
-          'Because the premium gives the firm a financial incentive to maintain quality (reputation rent it would lose by cheating)',
-          'Because branded products are always higher quality than generics',
-          'Because government regulations require premium pricing for branded goods'
-        ],
-        correct: 1,
-        explanation: 'The brand premium serves as the firm\'s reputation rent—the ongoing financial return from maintaining quality. If a firm cuts quality, it loses this premium stream. The premium thus aligns the firm\'s incentives with consumer interests in a repeated game framework.'
-      }
+      actionItem: 'Choose a brand you\'re loyal to and identify the specific repeated game elements: what quality commitment keeps you buying, what would make you switch, and how quickly would you punish a quality failure? Compare this to a brand you don\'t trust and analyze what reputation signals differ.'
     }
   },
   {
@@ -4140,18 +3777,7 @@ Technology both enables and threatens trust:
 
 The fundamental game theory remains unchanged: trust is sustained by the shadow of the future, observability of actions, and credible consequences for defection. Technology changes the *mechanisms* but not the *logic*.`,
       keyTakeaway: 'Trust is a cooperative equilibrium sustained by repeated interaction, reciprocity, and the shadow of the future. It builds through graduated vulnerability and consistent follow-through, and it is destroyed by defection spirals, end-game effects, and the monitoring paradox. Understanding trust as a strategic phenomenon allows you to deliberately engineer and maintain it.',
-      actionItem: 'Select your most important professional relationship and map it to the three levels of trust (calculus, knowledge, identification). Identify one specific action you could take this week to deepen the trust level—remembering that consistency in small commitments matters more than grand gestures.',
-      quiz: {
-        question: 'Why can excessive monitoring actually DECREASE cooperative behavior, according to Falk and Kosfeld\'s research?',
-        options: [
-          'Because monitoring is too expensive to implement effectively',
-          'Because monitoring signals distrust, reducing intrinsic motivation and shifting the game from trust-based to incentive-based cooperation',
-          'Because employees become better at hiding defection when monitored',
-          'Because monitoring only works in one-shot games, not repeated games'
-        ],
-        correct: 1,
-        explanation: 'Falk and Kosfeld found that imposing monitoring signals distrust, which reduces agents\' intrinsic motivation to cooperate. It transforms the interaction from a trust game (I cooperate because we trust each other) to an incentive game (I cooperate only because I\'m being watched), typically producing worse outcomes.'
-      }
+      actionItem: 'Select your most important professional relationship and map it to the three levels of trust (calculus, knowledge, identification). Identify one specific action you could take this week to deepen the trust level—remembering that consistency in small commitments matters more than grand gestures.'
     }
   },
   {
@@ -4245,18 +3871,7 @@ In noisy environments, build in forgiveness mechanisms. Win-Stay, Lose-Shift and
 **Law 5: The Reputation Principle**
 Every action is both an immediate payoff and a reputation investment. The long-term reputation return often dominates the short-term payoff.`,
       keyTakeaway: 'Repeated game mastery means recognizing the shadow of the future in every interaction, choosing trigger strategies appropriate to the noise level, investing in reputation as strategic capital, and designing systems that make cooperation self-enforcing through transparency, proportional consequences, and forgiveness.',
-      actionItem: 'Apply the Five Laws of Repeated Game Strategy to one significant professional relationship this week. Assess: (1) How long is the shadow of the future? (2) How transparent are actions? (3) Are consequences proportional? (4) Is there room for forgiveness? (5) Are you investing enough in reputation? Write down one concrete change you will make based on this analysis.',
-      quiz: {
-        question: 'In the Freelancer\'s Dilemma with exactly three known project phases, what does backward induction predict?',
-        options: [
-          'High quality in all three phases because the client pays a premium',
-          'High quality in phases 1-2 and low quality in phase 3',
-          'Low quality in all three phases because the game unravels from the known endpoint',
-          'Random quality levels in each phase following a mixed strategy'
-        ],
-        correct: 2,
-        explanation: 'With a known finite endpoint, backward induction unravels cooperation completely: in phase 3 (the last round), there\'s no future to worry about, so the freelancer delivers low quality. Knowing this, the client won\'t pay premium in phase 3. In phase 2, the freelancer anticipates no premium in phase 3 and delivers low quality. This logic unravels all the way back to phase 1.'
-      }
+      actionItem: 'Apply the Five Laws of Repeated Game Strategy to one significant professional relationship this week. Assess: (1) How long is the shadow of the future? (2) How transparent are actions? (3) Are consequences proportional? (4) Is there room for forgiveness? (5) Are you investing enough in reputation? Write down one concrete change you will make based on this analysis.'
     }
   }
 ];
@@ -4375,13 +3990,7 @@ Remove the Responder\'s ability to reject, and you have the **Dictator Game**. H
 
 The ultimatum game explains why employees quit over "unfair" raises even when the raise is objectively positive, why lowball offers backfire in negotiations, and why perceived fairness matters as much as actual outcomes.`,
       keyTakeaway: 'Humans are not purely self-interested calculators. We have deep fairness instincts that make us willing to sacrifice our own resources to punish unfairness — a behavior that game theory alone cannot explain but evolutionary psychology can.',
-      actionItem: 'Try this thought experiment: someone offers you $10 out of $100 in an ultimatum game. Would you accept or reject? Now imagine the same offer but from $10,000. Notice how your fairness threshold shifts with stakes.',
-      quiz: {
-        question: 'In experimental ultimatum games, what is the typical rejection rate when offers fall below 20% of the total?',
-        options: ['About 10% of respondents reject', 'About 30% of respondents reject', 'About 50% of respondents reject', 'About 90% of respondents reject'],
-        correct: 2,
-        explanation: 'Approximately 50% of respondents reject offers below 20% of the total. This robust finding across cultures demonstrates that humans have strong fairness preferences that override pure self-interest.'
-      }
+      actionItem: 'Try this thought experiment: someone offers you $10 out of $100 in an ultimatum game. Would you accept or reject? Now imagine the same offer but from $10,000. Notice how your fairness threshold shifts with stakes.'
     }
   },
   {
@@ -4452,13 +4061,7 @@ Strikes are the classic example of costly delay. The union and management both l
 
 Research by Kennan and Wilson (1993) found that about 15% of collective bargaining agreements involve a strike, and the key predictor is **asymmetric information** about the employer\'s profitability — exactly what Rubinstein\'s model would predict.`,
       keyTakeaway: 'In extended negotiations, the more patient party captures a larger share of the surplus. Rubinstein\'s model proves mathematically what experienced negotiators know intuitively: never negotiate under time pressure, and never reveal your deadline.',
-      actionItem: 'In your next negotiation, consciously assess the time pressure on each side. Who needs the deal closed faster? That party is at a structural disadvantage. If it\'s you, find ways to reduce your urgency before negotiating.',
-      quiz: {
-        question: 'In Rubinstein\'s alternating offers model, what does a higher discount factor (closer to 1) represent?',
-        options: ['Greater impatience and desire for quick resolution', 'Greater patience and willingness to wait', 'Higher total value of the pie being divided', 'A stronger first-mover advantage'],
-        correct: 1,
-        explanation: 'A discount factor close to 1 means the player loses very little value from waiting (high patience). Rubinstein proved that the more patient player (higher delta) captures a larger share of the surplus in equilibrium.'
-      }
+      actionItem: 'In your next negotiation, consciously assess the time pressure on each side. Who needs the deal closed faster? That party is at a structural disadvantage. If it\'s you, find ways to reduce your urgency before negotiating.'
     }
   },
   {
@@ -4540,13 +4143,7 @@ If BATNAs don\'t overlap, no deal should occur. Forcing a deal outside the ZOPA 
 
 In coalitional bargaining, BATNAs become even more powerful. If three companies are negotiating a joint venture, each company\'s BATNA includes **forming a two-party alliance** with either of the others. This creates complex dynamics where improving your bilateral relationships strengthens your multilateral position.`,
       keyTakeaway: 'BATNA is the single most powerful determinant of negotiation outcomes. Time spent improving your alternatives before a negotiation is more valuable than any amount of tactical preparation at the table.',
-      actionItem: 'Identify a negotiation you\'re currently involved in or anticipating. Write down your actual BATNA (not what you wish it were). Then list three concrete actions you could take this week to strengthen it.',
-      quiz: {
-        question: 'According to Pinkley, Neale, and Bennett\'s research on 300 negotiation simulations, what percentage of outcome variance did BATNA strength predict?',
-        options: ['5-10%', '15-20%', '30-40%', '50-60%'],
-        correct: 2,
-        explanation: 'BATNA strength predicted 30-40% of negotiation outcome variance, making it by far the most influential factor — more than aspirations, first offers, and negotiation tactics combined.'
-      }
+      actionItem: 'Identify a negotiation you\'re currently involved in or anticipating. Write down your actual BATNA (not what you wish it were). Then list three concrete actions you could take this week to strengthen it.'
     }
   },
   {
@@ -4626,13 +4223,7 @@ Understanding fairness preferences changes strategy:
 3. **Transparency:** Visible fairness processes reduce rejection and conflict.
 4. **Cultural awareness:** Fairness norms vary across cultures — what\'s fair in New York may insult in Tokyo.`,
       keyTakeaway: 'Fairness preferences, reciprocity, and even spite are not bugs in human cognition but features shaped by evolution. Understanding these "irrational" motivations is essential for predicting real bargaining outcomes and designing effective negotiation strategies.',
-      actionItem: 'Recall a recent negotiation where emotions influenced the outcome. Classify the emotional response: was it inequity aversion, reciprocity (positive or negative), or competitive spite? Understanding the category helps you manage it next time.',
-      quiz: {
-        question: 'In the Fehr & Schmidt model of inequity aversion, how do the parameters alpha and beta typically compare?',
-        options: ['Alpha equals beta (symmetric aversion)', 'Alpha is less than beta (people dislike being ahead more)', 'Alpha is greater than beta (people dislike being behind more)', 'Both are always zero for rational agents'],
-        correct: 2,
-        explanation: 'Alpha (disadvantageous inequity aversion) is typically larger than beta (advantageous inequity aversion). People dislike being behind more than they dislike being ahead, which explains why underpayment causes more distress than equivalent overpayment.'
-      }
+      actionItem: 'Recall a recent negotiation where emotions influenced the outcome. Classify the emotional response: was it inequity aversion, reciprocity (positive or negative), or competitive spite? Understanding the category helps you manage it next time.'
     }
   },
   {
@@ -4727,13 +4318,7 @@ Salary negotiation isn\'t a one-shot game. You\'ll negotiate raises, promotions,
 - Aggressive tactics that "win" today may cost you in future interactions.
 - The best outcome is one where both sides feel the agreement is fair.`,
       keyTakeaway: 'Salary negotiation is a game of incomplete information where BATNA strength, anchoring, multi-issue expansion, and credible commitment are the primary strategic levers. Expanding the negotiation beyond base salary alone typically increases total value by 20% or more.',
-      actionItem: 'Prepare a "negotiation worksheet" for your next salary discussion: list your BATNA, your aspiration, your reservation price, and at least five non-salary issues you could introduce. Practice stating your first offer out loud until it feels natural.',
-      quiz: {
-        question: 'According to Galinsky and Mussweiler\'s research, what effect does making the first offer in a salary negotiation have?',
-        options: ['It typically results in lower salaries due to anchoring too low', 'It has no significant effect on outcomes', 'It typically results in higher salaries when candidates go first', 'It always backfires because employers feel manipulated'],
-        correct: 2,
-        explanation: 'Research shows that candidates who name a number first tend to achieve higher salaries because the first number serves as a powerful anchor, biasing the final outcome by 30-50%. This contradicts the common advice to "never go first."'
-      }
+      actionItem: 'Prepare a "negotiation worksheet" for your next salary discussion: list your BATNA, your aspiration, your reservation price, and at least five non-salary issues you could introduce. Practice stating your first offer out loud until it feels natural.'
     }
   },
   {
@@ -4818,13 +4403,7 @@ The Shapley value requires knowing the value of every possible coalition — 2^n
 
 Also, the Shapley value assumes transferable utility — that value can be freely redistributed. When it can\'t (e.g., one player values money differently than another), more complex solutions are needed.`,
       keyTakeaway: 'The Shapley value provides a mathematically rigorous answer to "what is each contributor\'s fair share?" by averaging marginal contributions across all possible orderings. It\'s the unique solution satisfying efficiency, symmetry, the dummy player axiom, and additivity.',
-      actionItem: 'Think of a group project or team effort where credit (or costs) needed to be divided. Try computing an informal Shapley value: for each person, ask "what would we have achieved without them?" The difference is their marginal contribution.',
-      quiz: {
-        question: 'What modern technology field uses Shapley values (SHAP) to explain AI model predictions?',
-        options: ['Blockchain consensus mechanisms', 'Machine learning explainability', 'Quantum computing optimization', 'Network security protocols'],
-        correct: 1,
-        explanation: 'SHAP (SHapley Additive exPlanations) applies Shapley values to explain AI/ML predictions by computing each feature\'s contribution across all possible feature combinations, making it the gold standard for model interpretability.'
-      }
+      actionItem: 'Think of a group project or team effort where credit (or costs) needed to be divided. Try computing an informal Shapley value: for each person, ask "what would we have achieved without them?" The difference is their marginal contribution.'
     }
   },
   {
@@ -4921,13 +4500,7 @@ In a five-member board with a simple majority rule, three members can form a win
 
 This matches empirical studies of corporate boards by Becht, Bolton, and Roell (2003), who found that swing voters on boards extract disproportionate compensation and governance concessions.`,
       keyTakeaway: 'Multi-party bargaining introduces coalition dynamics that fundamentally change outcomes. The minimum winning coalition principle, empty core problems, and information brokerage strategies all emerge when three or more parties negotiate, making alliances as important as individual bargaining power.',
-      actionItem: 'Next time you\'re in a group decision (even choosing a restaurant with friends), observe the coalition dynamics. Who allies with whom? Who is the swing vote? How does the person controlling the agenda (the "proposer") influence the outcome?',
-      quiz: {
-        question: 'In Baron and Ferejohn\'s model of legislative bargaining, what share of the budget does the randomly selected proposer typically capture in equilibrium?',
-        options: ['Equal share (1/n of the budget)', 'Roughly 50% of the budget', 'Nearly 100% of the budget', 'The same as everyone else in the minimum winning coalition'],
-        correct: 1,
-        explanation: 'In the Baron-Ferejohn model, the proposer captures roughly 50% of the budget and distributes the remaining 50% among the minimum number of legislators needed for a majority, explaining why agenda control is so valuable in legislative politics.'
-      }
+      actionItem: 'Next time you\'re in a group decision (even choosing a restaurant with friends), observe the coalition dynamics. Who allies with whom? Who is the swing vote? How does the person controlling the agenda (the "proposer") influence the outcome?'
     }
   }
 ];
@@ -5080,13 +4653,7 @@ Auctions date to at least 500 BCE. Herodotus described Babylonian wife auctions 
 
 The Roman Empire auctioned tax collection rights (tax farming), war plunder, and even the entire Roman Empire itself in 193 CE, when the Praetorian Guard sold it to Didius Julianus for 25,000 sesterces per guard.`,
       keyTakeaway: 'The four basic auction types — English, Dutch, first-price sealed-bid, and Vickrey — represent fundamentally different strategic environments. The Vickrey auction\'s genius is making truthful bidding a dominant strategy, eliminating the need for strategic calculation entirely.',
-      actionItem: 'Next time you bid on eBay or in any auction setting, identify which auction type it is. If it\'s a Vickrey-style auction (eBay proxy bidding is approximately this), bid your true maximum. If it\'s first-price, calculate how much to shade your bid based on the number of competitors.',
-      quiz: {
-        question: 'In a Vickrey (second-price sealed-bid) auction, what is the dominant strategy for every bidder?',
-        options: ['Bid half your true valuation to maximize surplus', 'Bid slightly above your true valuation to ensure winning', 'Bid exactly your true valuation', 'Bid based on your estimate of other bidders\' valuations'],
-        correct: 2,
-        explanation: 'In a Vickrey auction, bidding your true valuation is a dominant strategy because you never pay your own bid (you pay the second-highest). Raising your bid can only help you win without increasing your payment, while lowering it can only cause you to lose.'
-      }
+      actionItem: 'Next time you bid on eBay or in any auction setting, identify which auction type it is. If it\'s a Vickrey-style auction (eBay proxy bidding is approximately this), bid your true maximum. If it\'s first-price, calculate how much to shade your bid based on the number of competitors.'
     }
   },
   {
@@ -5166,13 +4733,7 @@ The winner\'s curse extends far beyond formal auctions:
 - **Real estate:** Winning a bidding war on a house often means you valued it more than anyone else — possibly too much.
 - **Venture capital:** The VC firm that "wins" a competitive funding round may have the rosiest projections.`,
       keyTakeaway: 'The winner\'s curse occurs in common-value settings because winning an auction reveals that your estimate was the most optimistic among all bidders. Rational bidders must shade their bids downward to account for this adverse selection, and the adjustment should increase with the number of competitors.',
-      actionItem: 'Think about a recent "auction" you won — a competitive purchase, a bidding war, or even competing for a deal. Ask yourself: did winning reveal that I was the most optimistic? Could I have gotten a better outcome by being more patient?',
-      quiz: {
-        question: 'As the number of bidders in a common-value auction increases, how should a rational bidder adjust their bid?',
-        options: ['Bid more aggressively to stay competitive', 'Keep the bid constant since the item\'s value hasn\'t changed', 'Bid more conservatively to account for the stronger winner\'s curse', 'Drop out of the auction entirely'],
-        correct: 2,
-        explanation: 'With more bidders, the winner\'s estimate is a more extreme overestimate (it\'s the maximum of more random draws). A rational bidder must shade their bid further downward as competition increases, which is counterintuitive since most people bid more aggressively with more competitors.'
-      }
+      actionItem: 'Think about a recent "auction" you won — a competitive purchase, a bidding war, or even competing for a deal. Ask yourself: did winning reveal that I was the most optimistic? Could I have gotten a better outcome by being more patient?'
     }
   },
   {
@@ -5269,13 +4830,7 @@ This is the same logic behind:
 
 The mechanism designer must choose: maximize revenue or maximize welfare?`,
       keyTakeaway: 'Revenue equivalence shows standard auctions yield identical revenue under ideal conditions, but real-world violations (risk aversion, correlated values, asymmetry) create meaningful differences. Myerson\'s optimal auction — essentially a Vickrey auction with an optimal reserve price — can increase revenue by 25% or more but sacrifices efficiency.',
-      actionItem: 'If you\'re ever selling something (even on eBay or Facebook Marketplace), set a reserve price at roughly 50% of your estimated maximum buyer valuation. You\'ll occasionally fail to sell, but your expected revenue across many sales will be significantly higher.',
-      quiz: {
-        question: 'According to Myerson\'s optimal auction theory, what is the key modification that maximizes seller revenue beyond a standard auction?',
-        options: ['Using a Dutch auction format instead of English', 'Adding a well-chosen reserve price', 'Increasing the number of bidders', 'Requiring bidders to pay an entry fee'],
-        correct: 1,
-        explanation: 'Myerson proved that the revenue-maximizing auction is essentially a second-price auction with an optimally set reserve price. This reserve price can increase expected revenue by 25% or more, though at the cost of sometimes failing to sell the item.'
-      }
+      actionItem: 'If you\'re ever selling something (even on eBay or Facebook Marketplace), set a reserve price at roughly 50% of your estimated maximum buyer valuation. You\'ll occasionally fail to sell, but your expected revenue across many sales will be significantly higher.'
     }
   },
   {
@@ -5364,13 +4919,7 @@ Roth identifies three features of well-functioning markets:
 
 Markets fail when any of these break down. Unraveling (early offers), congestion (too many options, too little time), and strategic manipulation all destroy market performance.`,
       keyTakeaway: 'Market design transforms game theory from abstract mathematics into practical engineering that redesigns real institutions. The key insight is that well-designed markets must be thick, uncongested, and safe for honest participation — principles that have saved lives through kidney exchanges and raised billions through spectrum auctions.',
-      actionItem: 'Evaluate a "market" you participate in (job market, dating, housing) against Roth\'s three criteria: Is it thick enough? Is there congestion? Is it safe to be honest? If one criterion fails, that identifies the core problem and suggests the solution direction.',
-      quiz: {
-        question: 'What key property does the Gale-Shapley Deferred Acceptance Algorithm guarantee for students in the National Resident Matching Program?',
-        options: ['Students always get their first choice', 'The matching is stable and truth-telling is a dominant strategy for students', 'Every hospital fills all its positions', 'The algorithm always terminates in exactly n rounds for n students'],
-        correct: 1,
-        explanation: 'The Gale-Shapley algorithm produces a stable matching (no student-program pair would prefer each other over their current matches) and is strategy-proof for the proposing side — students have no incentive to misreport their preferences.'
-      }
+      actionItem: 'Evaluate a "market" you participate in (job market, dating, housing) against Roth\'s three criteria: Is it thick enough? Is there congestion? Is it safe to be honest? If one criterion fails, that identifies the core problem and suggests the solution direction.'
     }
   },
   {
@@ -5460,13 +5009,7 @@ Allan Gibbard (1973) and Mark Satterthwaite (1975) proved that for voting with t
 
 This is why mechanism designers focus on restricted domains (like auctions with monetary transfers) where incentive compatibility is achievable, rather than general social choice where it\'s impossible.`,
       keyTakeaway: 'The VCG mechanism achieves incentive compatibility by charging each participant the externality they impose on others, making truth-telling a dominant strategy. While VCG has practical limitations (budget imbalance, collusion vulnerability), the principle of "pay your externality" underlies the most successful mechanism designs in practice.',
-      actionItem: 'Design a simple VCG mechanism for a real decision: ask three friends how much they\'d pay for a shared Netflix account. If the total exceeds the cost, subscribe and charge each person their pivotal externality. Notice how this eliminates free-riding incentives.',
-      quiz: {
-        question: 'In the VCG mechanism, what determines each participant\'s payment?',
-        options: ['Their reported valuation of the item or project', 'The externality (harm or benefit) their participation imposes on others', 'An equal share of the total cost', 'The average of all participants\' reported valuations'],
-        correct: 1,
-        explanation: 'In VCG, each participant pays the externality they impose on others — specifically, the difference between others\' total welfare without the participant versus with them. This makes truth-telling dominant because payments depend on others\' reports, not your own.'
-      }
+      actionItem: 'Design a simple VCG mechanism for a real decision: ask three friends how much they\'d pay for a shared Netflix account. If the total exceeds the cost, subscribe and charge each person their pivotal externality. Notice how this eliminates free-riding incentives.'
     }
   },
   {
@@ -5538,13 +5081,7 @@ Several themes recur:
 
 Every Nobel-winning contribution in game theory addresses the same fundamental question: **How can self-interested agents with private information be guided toward socially beneficial outcomes?** The answer — through carefully designed rules, incentives, and institutions — is mechanism design\'s lasting contribution to human welfare.`,
       keyTakeaway: 'Game theory\'s Nobel Prizes trace an arc from pure mathematical foundations (Nash, Shapley) through behavioral refinements (Selten, Schelling, Aumann) to practical mechanism design (Hurwicz, Myerson, Roth, Milgrom). The field\'s greatest achievement is moving from describing strategic behavior to engineering better institutions.',
-      actionItem: 'Choose one Nobel laureate\'s work that resonates with your life or career. Read their Nobel lecture (available free at nobelprize.org). These lectures are written for broad audiences and distill decades of research into accessible narratives.',
-      quiz: {
-        question: 'Which Nobel laureate demonstrated that game theory could be applied to redesign real-world markets like kidney exchanges and school choice systems?',
-        options: ['John Nash', 'Roger Myerson', 'Alvin Roth', 'Paul Milgrom'],
-        correct: 2,
-        explanation: 'Alvin Roth, who shared the 2012 Nobel Prize with Lloyd Shapley, pioneered market design — applying matching theory to redesign kidney exchanges, school choice systems, and medical residency matching, demonstrating that game theory can engineer better real-world institutions.'
-      }
+      actionItem: 'Choose one Nobel laureate\'s work that resonates with your life or career. Read their Nobel lecture (available free at nobelprize.org). These lectures are written for broad audiences and distill decades of research into accessible narratives.'
     }
   },
   {
@@ -5731,18 +5268,7 @@ Before 1970, economists assumed markets were "efficient" — prices reflected al
 
 All three shared the 2001 Nobel Prize in Economics — for demonstrating that information asymmetry is not a market footnote but a market fundamental.`,
       keyTakeaway: 'When one party in a transaction knows more than the other, markets can fail catastrophically through adverse selection. Understanding this dynamic is essential for designing institutions, contracts, and platforms that facilitate trust.',
-      actionItem: 'Identify a market you participate in (buying used goods, hiring freelancers, choosing insurance) where information asymmetry exists. What mechanisms are in place to reduce it? Are they working?',
-      quiz: {
-        question: 'In Akerlof\'s "Market for Lemons," what happens when buyers cannot distinguish good cars from bad ones?',
-        options: [
-          'Prices rise to reflect the best quality available',
-          'Good cars drive out bad cars through competition',
-          'Bad cars drive out good cars as sellers of good cars exit the market',
-          'Buyers and sellers reach a fair compromise price'
-        ],
-        correct: 2,
-        explanation: 'When buyers can\'t observe quality, they offer average prices. Sellers of good cars (peaches) find these prices too low and exit. This leaves only lemons, a process called adverse selection where bad products drive out good ones.'
-      }
+      actionItem: 'Identify a market you participate in (buying used goods, hiring freelancers, choosing insurance) where information asymmetry exists. What mechanisms are in place to reduce it? Are they working?'
     }
   },
   {
@@ -5894,18 +5420,7 @@ This is why successful dating apps invest heavily in verification, photo authent
 
 Understanding adverse selection gives you a powerful lens: whenever a market seems to be failing — attracting the wrong participants, declining in quality, or collapsing entirely — check whether information asymmetry is creating a self-selection death spiral.`,
       keyTakeaway: 'Adverse selection is a self-reinforcing spiral where informed parties self-select against uninformed parties, progressively worsening the transaction pool. Markets, institutions, and policies must actively combat this tendency or risk collapse.',
-      actionItem: 'Consider a market you\'ve participated in that seemed to "go downhill" — perhaps a neighborhood, online community, or service provider. Could adverse selection explain the decline?',
-      quiz: {
-        question: 'Why might a bank refuse to lend at any interest rate, even very high ones?',
-        options: [
-          'Higher rates always reduce bank profits',
-          'Higher rates attract riskier borrowers through adverse selection, increasing default risk',
-          'Banks prefer to hold cash reserves rather than lend',
-          'Government regulations prevent banks from charging high rates'
-        ],
-        correct: 1,
-        explanation: 'Stiglitz and Weiss (1981) showed that raising interest rates can worsen a bank\'s loan portfolio through adverse selection — safe borrowers exit while risky borrowers accept high rates. This is why credit rationing (refusing to lend) can be rational.'
-      }
+      actionItem: 'Consider a market you\'ve participated in that seemed to "go downhill" — perhaps a neighborhood, online community, or service provider. Could adverse selection explain the decline?'
     }
   },
   {
@@ -5983,18 +5498,7 @@ Sometimes signals fail:
 
 When everyone has a bachelor\'s degree, a master\'s becomes the new signal. When everyone has a master\'s, a PhD or elite institution becomes the differentiator. This escalation is a predictable consequence of signaling theory.`,
       keyTakeaway: 'Credible signals must be costly, and the cost must differ based on the sender\'s true quality. This principle explains everything from college degrees to peacock tails — and understanding it helps you evaluate which signals to invest in and which to see through.',
-      actionItem: 'List three signals you\'ve sent recently (in your career, relationships, or purchases). For each, ask: is the cost genuinely correlated with the quality I\'m trying to demonstrate? Are there cheaper ways to credibly communicate the same information?',
-      quiz: {
-        question: 'What makes a signal credible according to Spence\'s signaling theory?',
-        options: [
-          'The signal must be widely recognized and socially accepted',
-          'The signal must be costly, with costs that differ based on the sender\'s true type',
-          'The signal must be approved by a regulatory authority',
-          'The signal must be impossible for low-quality types to produce'
-        ],
-        correct: 1,
-        explanation: 'Spence showed that credible signals work because they\'re differentially costly — cheap for high-quality senders and expensive for low-quality ones. This cost difference, called the single-crossing condition, is what makes the signal informative.'
-      }
+      actionItem: 'List three signals you\'ve sent recently (in your career, relationships, or purchases). For each, ask: is the cost genuinely correlated with the quality I\'m trying to demonstrate? Are there cheaper ways to credibly communicate the same information?'
     }
   },
   {
@@ -6072,18 +5576,7 @@ Screening has costs:
 
 Despite these limitations, screening mechanisms are everywhere because information asymmetry is everywhere. Every time you see a business offering a tiered menu of products — basic, standard, premium — you\'re witnessing screening theory in action.`,
       keyTakeaway: 'Screening lets uninformed parties design choice menus that cause informed parties to self-select, revealing their hidden types. This principle explains tiered pricing, insurance deductibles, employment contracts, and software versioning.',
-      actionItem: 'Next time you see a tiered pricing menu (basic/standard/premium), analyze it through the screening lens: what type of customer is each tier designed to attract? What features serve as screening instruments rather than genuine value adds?',
-      quiz: {
-        question: 'How does an insurance company use screening to distinguish safe from risky drivers?',
-        options: [
-          'By requiring all customers to take a driving test',
-          'By offering a menu of plans where different risk types self-select into different options',
-          'By asking customers to honestly report their driving history',
-          'By hiring private investigators to observe driving behavior'
-        ],
-        correct: 1,
-        explanation: 'Screening works by designing a menu of options (e.g., high-deductible vs. low-deductible plans) such that different types of customers reveal their private information through their choices. Safe drivers self-select into high-deductible plans because they rarely claim.'
-      }
+      actionItem: 'Next time you see a tiered pricing menu (basic/standard/premium), analyze it through the screening lens: what type of customer is each tier designed to attract? What features serve as screening instruments rather than genuine value adds?'
     }
   },
   {
@@ -6183,18 +5676,7 @@ Some agency problems resist solution:
 
 In these cases, awareness is your best defense. Understanding the principal-agent framework lets you recognize when your "agent" might not be acting in your interest — and design better arrangements accordingly.`,
       keyTakeaway: 'The principal-agent problem arises whenever someone acts on your behalf with different interests and better information. The solution space includes incentive design, monitoring, reputation mechanisms, and organizational structure — but perfect alignment is often impossible.',
-      actionItem: 'Identify one principal-agent relationship in your life where you are the principal. What specific mechanisms could you implement to better align your agent\'s incentives with your interests?',
-      quiz: {
-        question: 'According to Holmstrom\'s multi-tasking theory, what happens when teachers are evaluated solely on student test scores?',
-        options: [
-          'Teaching quality improves across all dimensions',
-          'Teachers focus on test preparation while neglecting unmeasurable tasks like critical thinking',
-          'Teachers refuse to participate in standardized testing',
-          'Student performance improves uniformly across all subjects'
-        ],
-        correct: 1,
-        explanation: 'Holmstrom showed that strong incentives on measurable tasks (test scores) cause agents to neglect unmeasurable but important tasks (critical thinking, creativity). This is why high-powered incentives can reduce overall performance in multi-task environments.'
-      }
+      actionItem: 'Identify one principal-agent relationship in your life where you are the principal. What specific mechanisms could you implement to better align your agent\'s incentives with your interests?'
     }
   },
   {
@@ -6388,18 +5870,7 @@ Choose your most important upcoming "market" — a job search, fundraise, gradua
 
 Write this plan down. Revisit it monthly. Treat your professional development as a deliberate signaling investment, not an unconscious accumulation of credentials.`,
       keyTakeaway: 'Your career is a signaling game. The most effective professionals invest in signals that are genuinely correlated with quality, difficult to fake, and visible to the right audience. Credential inflation means the bar constantly rises — strategic signal design is essential.',
-      actionItem: 'Audit your professional signals: resume, LinkedIn, portfolio, network. Identify one signal that\'s cheap and low-value, and replace it with investment in one signal that\'s costly and high-value.',
-      quiz: {
-        question: 'What is counter-signaling, and when does it work?',
-        options: [
-          'Sending false signals to deceive competitors — it works in any situation',
-          'High-quality individuals deliberately underperforming to lower expectations',
-          'Top-quality individuals skipping signals because their quality is evident through other means',
-          'Sending the opposite signal to confuse the market'
-        ],
-        correct: 2,
-        explanation: 'Counter-signaling occurs when the highest-quality types don\'t bother signaling because their quality is apparent through other channels. It works only when observers can distinguish "too good to signal" from "unable to signal" — typically via context or reputation.'
-      }
+      actionItem: 'Audit your professional signals: resume, LinkedIn, portfolio, network. Identify one signal that\'s cheap and low-value, and replace it with investment in one signal that\'s costly and high-value.'
     }
   }
 ];
@@ -6484,18 +5955,7 @@ A business strategy that generates visible success gets imitated (cultural repro
 
 In each case, the "replicator" is not a gene but a behavior or idea — and evolutionary game theory provides the analytical framework.`,
       keyTakeaway: 'Evolutionary game theory explains how strategies spread and stabilize in populations without requiring rational calculation. The concept of Evolutionarily Stable Strategy (ESS) identifies strategies so well-adapted to their environment that no alternative can invade — a powerful framework for understanding norms, conventions, and competitive dynamics.',
-      actionItem: 'Identify a norm or convention in your industry or community that seems "stable" — everyone follows it and deviating is costly. Analyze it as an ESS: why can\'t a mutant strategy invade? Under what conditions might it become vulnerable?',
-      quiz: {
-        question: 'What makes a strategy "evolutionarily stable" (ESS)?',
-        options: [
-          'It generates the highest possible payoff for every individual',
-          'It is the strategy preferred by the strongest members of the population',
-          'Once adopted by most of the population, no rare mutant strategy can invade and spread',
-          'It remains unchanged regardless of environmental conditions'
-        ],
-        correct: 2,
-        explanation: 'An ESS is a strategy that, when prevalent in a population, cannot be displaced by any rare alternative strategy. It\'s stable not because it\'s universally "best" but because it\'s resistant to invasion — the strategic equivalent of an ecological niche holder.'
-      }
+      actionItem: 'Identify a norm or convention in your industry or community that seems "stable" — everyone follows it and deviating is costly. Analyze it as an ESS: why can\'t a mutant strategy invade? Under what conditions might it become vulnerable?'
     }
   },
   {
@@ -6581,18 +6041,7 @@ This means:
 - Use "Bourgeois" conventions (first-mover rights, established norms) to resolve disputes cheaply
 - Recognize that a world of all Hawks is unsustainable — mixed strategies and conventions emerge naturally`,
       keyTakeaway: 'The Hawk-Dove game shows that pure aggression is not evolutionarily stable when fighting is costly. Populations naturally evolve mixed strategies, and conventions like property rights emerge as efficient ways to avoid destructive conflict.',
-      actionItem: 'Think of a competitive situation in your life (professional, social, or personal). Map it to the Hawk-Dove framework: what is V (the resource value)? What is C (the conflict cost)? Does this analysis suggest you should be more aggressive, more conciliatory, or adopt a conditional "Bourgeois" strategy?',
-      quiz: {
-        question: 'In the Hawk-Dove game, when the cost of fighting (C) exceeds the resource value (V), what is the evolutionarily stable outcome?',
-        options: [
-          'All players become Hawks because aggression always wins',
-          'All players become Doves to avoid fighting costs',
-          'A mixed population with the fraction of Hawks equal to V/C',
-          'Players randomly alternate between Hawk and Dove each round'
-        ],
-        correct: 2,
-        explanation: 'When C > V, neither pure Hawks nor pure Doves form a stable population. The ESS is a mixed equilibrium where the proportion of Hawks equals V/C. This elegantly predicts that aggression increases when resources become more valuable relative to fighting costs.'
-      }
+      actionItem: 'Think of a competitive situation in your life (professional, social, or personal). Map it to the Hawk-Dove framework: what is V (the resource value)? What is C (the conflict cost)? Does this analysis suggest you should be more aggressive, more conciliatory, or adopt a conditional "Bourgeois" strategy?'
     }
   },
   {
@@ -6784,18 +6233,7 @@ Understanding cultural evolution means understanding that:
 3. **Culture is a competitive advantage** — groups with cooperation-supporting norms outperform
 4. **Strategic behavior is learned** — your strategic instincts were shaped by your cultural environment`,
       keyTakeaway: 'Human cooperation evolved through gene-culture coevolution: cultural group selection, norm internalization, and costly punishment combined to create societies capable of large-scale cooperation among strangers. Understanding this process reveals that norms and institutions are not constraints on strategic behavior but evolved solutions to strategic problems.',
-      actionItem: 'Examine a norm in your workplace or community that supports cooperation (honesty norms, fairness expectations, reputation mechanisms). How would behavior change if this norm disappeared? What maintains it — internalized values, monitoring, punishment, or some combination?',
-      quiz: {
-        question: 'In Fehr and Gachter\'s public goods experiment, what happened when players had the option to punish free-riders?',
-        options: [
-          'Contributions dropped because players feared being punished',
-          'Punishment was never used because it was too costly',
-          'Contributions remained high (50-95%) because altruistic punishment deterred free-riding',
-          'Only wealthy players punished, creating inequality'
-        ],
-        correct: 2,
-        explanation: 'Fehr and Gachter showed that the option to punish free-riders — even at a personal cost — sustained high cooperation levels (50-95% of endowment contributed). Without punishment, contributions collapsed to near zero. This demonstrates that altruistic punishment is a key mechanism sustaining human cooperation.'
-      }
+      actionItem: 'Examine a norm in your workplace or community that supports cooperation (honesty norms, fairness expectations, reputation mechanisms). How would behavior change if this norm disappeared? What maintains it — internalized values, monitoring, punishment, or some combination?'
     }
   },
   {
@@ -6899,18 +6337,7 @@ Apply these metrics to an ecosystem you participate in. Where does it score well
 3. **Watch for mutant strategies.** The biggest threat isn\'t your current competitor — it\'s the strategy you haven\'t seen yet that will redefine the game.
 4. **Invest in ecosystem health.** Healthy ecosystems attract more participants, create more value, and resist disruption better than extractive ones.`,
       keyTakeaway: 'Business competition is an evolutionary ecosystem where strategies cooperate, compete, and co-evolve. Success requires thinking beyond individual firm strategy to ecosystem health, platform dynamics, and the constant threat of disruptive mutant strategies.',
-      actionItem: 'Map the ecosystem around your career or business. Identify the platform owners, complementors, cooperators, and competitors. Where do you fit? Could a "mutant strategy" disrupt your current position?',
-      quiz: {
-        question: 'In platform competition, why do winner-take-all dynamics often emerge?',
-        options: [
-          'Government regulations favor the largest platform',
-          'Network effects create above-average payoffs for the leading platform, and replicator dynamics amplify the advantage',
-          'Users are contractually locked into the first platform they join',
-          'Platforms merge until only one remains'
-        ],
-        correct: 1,
-        explanation: 'Network effects mean that larger platforms deliver more value to each user. Under replicator dynamics, above-average strategies grow and below-average strategies shrink. This creates a self-reinforcing cycle where the leading platform\'s advantage compounds until competitors are driven to near-zero frequency.'
-      }
+      actionItem: 'Map the ecosystem around your career or business. Identify the platform owners, complementors, cooperators, and competitors. Where do you fit? Could a "mutant strategy" disrupt your current position?'
     }
   },
   {
@@ -7153,18 +6580,7 @@ Game theory is not a one-shot calculation but an ongoing practice:
 
 Write this analysis down. Revisit it in one week. Did your strategic choice play out as expected? What would you do differently?`,
       keyTakeaway: 'Game theory is most powerful as a systematic thinking framework: identify the game, match it to an archetype, choose the appropriate strategy, adjust for human psychology, and iterate based on outcomes. This five-step process transforms abstract theory into practical strategic advantage.',
-      actionItem: 'Complete the five-step strategic analysis for your most important current situation. Write it down, execute your chosen strategy this week, and review the results. Make this analytical process a habit.',
-      quiz: {
-        question: 'You\'re in a situation where both you and a colleague want to lead a project. If you both push hard, the conflict will damage the project. If one backs down, the other leads successfully. Which game archetype is this?',
-        options: [
-          'Prisoner\'s Dilemma — you both want to cooperate but can\'t trust each other',
-          'Stag Hunt — you both benefit from coordinating on the same leader',
-          'Chicken/Hawk-Dove — mutual aggression is costly, but backing down means losing the lead',
-          'Coordination Game — you need to pick the same project approach'
-        ],
-        correct: 2,
-        explanation: 'This is a Chicken/Hawk-Dove game: each player wants the other to back down (yielding the leadership), but mutual escalation (both pushing hard) is the worst outcome for both. The strategic tools include establishing precedent, finding face-saving compromises, and calculating whether the "resource" is worth the conflict cost.'
-      }
+      actionItem: 'Complete the five-step strategic analysis for your most important current situation. Write it down, execute your chosen strategy this week, and review the results. Make this analytical process a habit.'
     }
   },
   {
@@ -7256,18 +6672,7 @@ But mastery comes not from completing a course but from applying its lessons. Ev
 
 Go play the game wisely.`,
       keyTakeaway: 'Game theory is ultimately a philosophy of interdependence: your outcomes depend on others, information shapes behavior, incentives drive action, and cooperation emerges from well-designed interactions. The ten principles synthesized here transform abstract theory into a strategic approach to life itself.',
-      actionItem: 'Write your own "Strategic Manifesto" — a one-page document summarizing the game theory principles most relevant to your life and career. Post it where you\'ll see it daily. Review and revise it monthly as your strategic practice deepens.',
-      quiz: {
-        question: 'Which of the following best captures the meta-strategic insight from game theory?',
-        options: [
-          'Always defect first to establish dominance',
-          'The optimal strategy is always a Nash Equilibrium',
-          'You can choose which games to play — seek positive-sum games and design cooperation-supporting environments',
-          'Game theory provides exact predictions for all human interactions'
-        ],
-        correct: 2,
-        explanation: 'The deepest strategic insight is meta-strategic: rather than optimizing within a given game, you can choose which games to play, change the rules, and design environments that make cooperation easier. This "game selection" and "game design" approach transcends any single game\'s optimal strategy.'
-      }
+      actionItem: 'Write your own "Strategic Manifesto" — a one-page document summarizing the game theory principles most relevant to your life and career. Post it where you\'ll see it daily. Review and revise it monthly as your strategic practice deepens.'
     }
   }
 ];

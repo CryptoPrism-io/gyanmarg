@@ -44,18 +44,7 @@ There are over 200 Upanishads, but tradition highlights 10-13 as the principal o
 
 By the end, you will have a personal philosophy toolkit built from the oldest wisdom tradition on earth.`,
       keyTakeaway: 'The Upanishads are not religious dogma but records of radical self-inquiry. Their method of turning attention inward to investigate consciousness is the ancestor of modern mindfulness, cognitive therapy, and executive self-coaching.',
-      actionItem: 'Spend 5 minutes today sitting quietly and asking yourself: "What is it that I really want to know?" Do not answer immediately. Let the question sit. Notice what arises without grabbing onto any single answer.',
-      quiz: {
-        question: 'What does the word "Upanishad" literally mean?',
-        options: [
-          'Sacred scripture',
-          'Sitting near (a teacher)',
-          'The final truth',
-          'Hidden knowledge'
-        ],
-        correct: 1,
-        explanation: 'Upanishad literally means "sitting near" or "sitting close to" a teacher. This reflects the intimate, dialogic nature of the teachings, passed from guru to student through direct inquiry rather than lecture.'
-      }
+      actionItem: 'Spend 5 minutes today sitting quietly and asking yourself: "What is it that I really want to know?" Do not answer immediately. Let the question sit. Notice what arises without grabbing onto any single answer.'
     }
   },
 
@@ -97,18 +86,7 @@ Most learning today is all shravana and no nididhyasana. You consume endlessly b
 
 Charlie Munger uses a similar approach with his mental models: absorb, reason across disciplines, then let the models become part of your default thinking. The Upanishads formalized this process millennia ago.`,
       keyTakeaway: 'The three-step Upanishadic method of Shravana (deep listening), Manana (reflective reasoning), and Nididhyasana (contemplative integration) is a complete learning system that modern education has largely forgotten.',
-      actionItem: 'Choose one idea you encountered recently. Spend 3 minutes in Shravana (re-read it without judgment), 3 minutes in Manana (question and stress-test it), and 3 minutes in Nididhyasana (sit quietly and let the insight settle). Notice the difference from your usual reading style.',
-      quiz: {
-        question: 'What is the third step of the Upanishadic inquiry method, and why is it critical?',
-        options: [
-          'Pranayama -- breath control anchors intellectual understanding',
-          'Nididhyasana -- contemplative integration turns knowledge into lived transformation',
-          'Dharana -- concentration enables memorization of teachings',
-          'Samadhi -- trance states bypass the need for rational thought'
-        ],
-        correct: 1,
-        explanation: 'Nididhyasana (contemplative integration) is the step that transforms intellectual understanding into embodied wisdom. Without it, knowledge remains conceptual. Neuroscience confirms that repeated contemplation rewires neural pathways, making insights part of your default perception.'
-      }
+      actionItem: 'Choose one idea you encountered recently. Spend 3 minutes in Shravana (re-read it without judgment), 3 minutes in Manana (question and stress-test it), and 3 minutes in Nididhyasana (sit quietly and let the insight settle). Notice the difference from your usual reading style.'
     }
   },
 
@@ -148,18 +126,7 @@ Neuroscientist Anil Seth describes consciousness as a "controlled hallucination.
 
 Default Mode Network research shows that when self-referential thinking quiets down (during meditation or flow states), people report feeling more connected, more real, more present. The Upanishads would say: that is because you have temporarily stopped mistaking the wave for the ocean.`,
       keyTakeaway: 'Atman (your deepest self) is Brahman (ultimate reality). This is not a belief to accept but an investigation to conduct. When you stop identifying with thoughts, emotions, and roles, what remains is the awareness itself, and that awareness is not separate from the fabric of reality.',
-      actionItem: 'Try the "peeling" exercise: Close your eyes for 3 minutes. Observe your body sensations (you are aware of them, so you are not just them). Observe your thoughts (you can watch them, so you are not just them). Observe your emotions (they come and go, so you are not just them). What is left? Sit with whatever you find.',
-      quiz: {
-        question: 'What is the core relationship between Atman and Brahman according to the Upanishads?',
-        options: [
-          'Atman is a small part of Brahman, like a piece of a puzzle',
-          'Atman and Brahman are identical, your deepest self IS ultimate reality',
-          'Atman serves Brahman as a devotee serves a deity',
-          'Atman is an illusion and only Brahman is real'
-        ],
-        correct: 1,
-        explanation: 'The Upanishads declare that Atman (the innermost self) IS Brahman (ultimate reality). They are not parts of each other or in a hierarchical relationship. They are identical, like the space inside a pot and the space outside it are the same space.'
-      }
+      actionItem: 'Try the "peeling" exercise: Close your eyes for 3 minutes. Observe your body sensations (you are aware of them, so you are not just them). Observe your thoughts (you can watch them, so you are not just them). Observe your emotions (they come and go, so you are not just them). What is left? Sit with whatever you find.'
     }
   },
 
@@ -202,18 +169,7 @@ In practical terms, viveka looks like this:
 
 Ray Dalio calls this "radical transparency with yourself." Cognitive Behavioral Therapy calls it "cognitive restructuring." The Upanishads call it piercing Maya. Same move, different labels.`,
       keyTakeaway: 'Maya is not "the world is an illusion" but "your perception of the world is incomplete and often distorted." Recognizing Maya is the first step toward clearer thinking, better decisions, and freedom from reactive patterns.',
-      actionItem: 'Catch Maya in action today. When you notice a strong emotional reaction to something, pause and ask: "What is actually happening here versus what story is my mind constructing?" Write down the difference between the raw facts and your interpretation. Do this at least once.',
-      quiz: {
-        question: 'What is the most accurate modern understanding of the Upanishadic concept of Maya?',
-        options: [
-          'The physical world does not exist and is a complete illusion',
-          'Only spiritual reality matters and material reality should be rejected',
-          'Our perception of reality is filtered and often distorted, creating a gap between what is and what we see',
-          'Maya is a supernatural force that deliberately deceives humans'
-        ],
-        correct: 2,
-        explanation: 'Maya is best understood as the gap between reality as it is and reality as we perceive it. Our brains construct experience through filters, biases, and models. Maya is not about the world being unreal but about our perception being incomplete, which aligns with modern neuroscience and cognitive psychology.'
-      }
+      actionItem: 'Catch Maya in action today. When you notice a strong emotional reaction to something, pause and ask: "What is actually happening here versus what story is my mind constructing?" Write down the difference between the raw facts and your interpretation. Do this at least once.'
     }
   },
 
@@ -259,18 +215,7 @@ The most direct and bold statement. Not "I believe in Brahman" or "I worship Bra
 
 Do not try to "believe" these statements. Instead, use them as lenses. When you feel anxious, try on "Tat Tvam Asi" -- what would change if the peace you are seeking is already present? When you feel insignificant, try on "Aham Brahmasmi" -- what if your deepest nature is the same as the nature of everything? Notice what shifts.`,
       keyTakeaway: 'The four Mahavakyas are not beliefs to adopt but lenses to try on. Each one reframes your relationship to consciousness, identity, and reality in ways that have direct implications for confidence, decision-making, and inner peace.',
-      actionItem: 'Pick one Mahavakya that resonates with you today. Write it on a sticky note and place it where you will see it. Each time you notice it, pause for 10 seconds and ask: "What would be different right now if this were true?" Track what shifts in your experience over the day.',
-      quiz: {
-        question: 'What does "Tat Tvam Asi" mean and what is its practical implication?',
-        options: [
-          '"God is great" -- it encourages devotional worship of a higher power',
-          '"You Are That" -- the peace and fulfillment you seek externally is already your nature',
-          '"Know thyself" -- it encourages psychological self-analysis',
-          '"All is one" -- it means individual differences do not matter'
-        ],
-        correct: 1,
-        explanation: '"Tat Tvam Asi" means "You Are That" and comes from the Chandogya Upanishad. Its practical implication is that the wholeness, peace, and fulfillment you seek through external achievements is already your essential nature. This aligns with hedonic adaptation research showing that external gains produce only temporary satisfaction.'
-      }
+      actionItem: 'Pick one Mahavakya that resonates with you today. Write it on a sticky note and place it where you will see it. Each time you notice it, pause for 10 seconds and ask: "What would be different right now if this were true?" Track what shifts in your experience over the day.'
     }
   },
 
@@ -309,18 +254,7 @@ You do not need to find a single enlightened master. The Upanishadic principle a
 
 The Upanishads themselves are records of these guru-student conversations. Every teaching emerges from a question asked with genuine urgency.`,
       keyTakeaway: 'The Upanishadic guru-student model is not about passive absorption but active provocation. The best mentorship happens when you arrive with genuine questions, seek challenges rather than validation, and commit to passing wisdom forward.',
-      actionItem: 'Identify one area where you are stuck. Before seeking advice, write down what you have already tried and what assumptions you are operating under. Then formulate one question that gets at the root of your confusion, not a surface question, but one that challenges your own thinking. Bring this question to a mentor, peer, or even journal about it.',
-      quiz: {
-        question: 'According to the Upanishadic model, what must a student bring to the guru?',
-        options: [
-          'Offerings of food and wealth',
-          'Complete surrender and blind obedience',
-          'Genuine burning questions born from personal struggle',
-          'A formal letter of introduction from another teacher'
-        ],
-        correct: 2,
-        explanation: 'The Mundaka Upanishad says the student must approach "samit-pani" (with fuel in hand), symbolizing genuine burning questions born from personal struggle. The guru-student relationship only works when the student has first exhausted their own thinking and arrives with real urgency to understand.'
-      }
+      actionItem: 'Identify one area where you are stuck. Before seeking advice, write down what you have already tried and what assumptions you are operating under. Then formulate one question that gets at the root of your confusion, not a surface question, but one that challenges your own thinking. Bring this question to a mentor, peer, or even journal about it.'
     }
   },
 
@@ -366,18 +300,7 @@ The ideal the Upanishads paint is someone who has mastered both. Think of it as 
 
 This is why leaders like Ray Dalio, who practice meditation alongside financial analysis, often outperform pure technicians. They have integrated both forms of knowledge.`,
       keyTakeaway: 'The Upanishads distinguish between lower knowledge (information and skills) and higher knowledge (self-realization). Most modern learning over-indexes on information while neglecting the self-knowledge that gives all other knowledge meaning and direction.',
-      actionItem: 'Do a 24-hour knowledge audit. Track everything you learn or consume tomorrow: podcasts, articles, books, conversations. Categorize each as apara vidya (information/skills) or para vidya (self-knowledge/reflection). Calculate the ratio. Then ask: is this ratio serving who I want to become?',
-      quiz: {
-        question: 'Why does the Mundaka Upanishad describe someone with only apara vidya as "carrying a raft on their head"?',
-        options: [
-          'Because factual knowledge is inherently worthless and should be discarded',
-          'Because knowledge tools are useful for crossing obstacles but become burdens when clung to without self-knowledge',
-          'Because academic learning prevents spiritual progress',
-          'Because the raft symbolizes the body which must be transcended'
-        ],
-        correct: 1,
-        explanation: 'The raft metaphor means that apara vidya (factual, practical knowledge) is genuinely useful, like a raft for crossing a river. But without para vidya (self-knowledge), people cling to accumulated information as an identity, turning useful tools into burdens. The point is not to reject worldly knowledge but to not mistake it for the deeper understanding it was meant to serve.'
-      }
+      actionItem: 'Do a 24-hour knowledge audit. Track everything you learn or consume tomorrow: podcasts, articles, books, conversations. Categorize each as apara vidya (information/skills) or para vidya (self-knowledge/reflection). Calculate the ratio. Then ask: is this ratio serving who I want to become?'
     }
   },
 
@@ -433,18 +356,7 @@ You will not see fireworks. Upanishadic practice works like compound interest: i
 
 These are the real metrics of wisdom.`,
       keyTakeaway: 'Upanishadic wisdom becomes practical through consistent daily inquiry: a morning practice of reception, questioning, and integration, plus real-time awareness checks throughout the day. The goal is not instant enlightenment but gradual reduction in reactivity and increase in clarity.',
-      actionItem: 'Start tomorrow morning with the 15-minute inquiry practice outlined above. Set it as a non-negotiable for 7 days. At the end of the week, rate your reactivity, clarity, and presence on a 1-10 scale. Keep this as your baseline.',
-      quiz: {
-        question: 'What is the purpose of the "Viveka Pause" technique described in this lesson?',
-        options: [
-          'To practice deep breathing for stress relief',
-          'To train real-time discrimination between reality and your mental story about reality',
-          'To memorize the four Mahavakyas through repetition',
-          'To clear the mind completely of all thoughts'
-        ],
-        correct: 1,
-        explanation: 'The Viveka Pause trains discrimination (viveka) in real-time by asking "Am I reacting to reality or to my story about reality?" This helps catch the moment when Maya (misperception) begins to drive your reactions, creating space for more conscious responses. Over time, this awareness becomes automatic.'
-      }
+      actionItem: 'Start tomorrow morning with the 15-minute inquiry practice outlined above. Set it as a non-negotiable for 7 days. At the end of the week, rate your reactivity, clarity, and presence on a 1-10 scale. Keep this as your baseline.'
     }
   },
 ];
@@ -497,18 +409,7 @@ The sweet spot is what the Isha Upanishad calls "vidya and avidya together," com
 
 This is the difference between a driven executive who meditates and a monk who has quit on life. The Isha Upanishad wants you to be the executive who meditates.`,
       keyTakeaway: 'The Isha Upanishad teaches engaged detachment: pursue excellence fully but do not let outcomes define your identity. This is not passive indifference but active presence, the same principle underlying flow states and peak performance.',
-      actionItem: 'Choose one activity today that you usually perform with heavy attachment to the outcome (a meeting, a workout, a creative project). Do it with full engagement but deliberately release your grip on the result. Notice: does letting go of the outcome actually improve your performance?',
-      quiz: {
-        question: 'What does the Isha Upanishad mean by "tena tyaktena bhunjitha"?',
-        options: [
-          'Renounce all worldly pleasures to achieve spiritual freedom',
-          'Enjoy everything more fully by releasing psychological attachment to outcomes',
-          'Give away your possessions to become enlightened',
-          'Sacrifice personal desires for the greater good of society'
-        ],
-        correct: 1,
-        explanation: '"Tena tyaktena bhunjitha" means "enjoy through renunciation," not abandoning the world but releasing the psychological grip that outcomes have on your identity. This paradoxically enhances enjoyment and presence, the same principle that underlies flow states.'
-      }
+      actionItem: 'Choose one activity today that you usually perform with heavy attachment to the outcome (a meeting, a workout, a creative project). Do it with full engagement but deliberately release your grip on the result. Notice: does letting go of the outcome actually improve your performance?'
     }
   },
 
@@ -555,18 +456,7 @@ Here is how to shift from ego-involved to task-involved mode:
 
 This is not detachment. It is liberation. You become free to do your best work because you are no longer working under threat.`,
       keyTakeaway: 'The Isha Upanishad teaches that action without ego-attachment is not about caring less but about caring differently. When your identity is not riding on the outcome, your brain operates at a higher level and your work actually improves.',
-      actionItem: 'Before your most important task today, write down: "My intention is to bring full attention to this work. The result does not define my worth." Notice how this reframe changes your internal state during the task. After completing it, evaluate your effort quality rather than the outcome.',
-      quiz: {
-        question: 'How does the Isha Upanishad suggest we should approach work and action?',
-        options: [
-          'Minimize all action to reduce karmic attachment',
-          'Work only on spiritual activities and abandon worldly tasks',
-          'Perform action with full engagement while releasing attachment to outcomes',
-          'Work as hard as possible to achieve maximum results'
-        ],
-        correct: 2,
-        explanation: 'The Isha Upanishad teaches that the path is through action, not avoidance. But the quality of your relationship to work matters: full engagement without ego-attachment. This creates better performance and less suffering, which aligns with modern research on growth mindset and flow states.'
-      }
+      actionItem: 'Before your most important task today, write down: "My intention is to bring full attention to this work. The result does not define my worth." Notice how this reframe changes your internal state during the task. After completing it, evaluate your effort quality rather than the outcome.'
     }
   },
 
@@ -614,18 +504,7 @@ The Upanishad says that sorrow disappears for someone who sees this unity. Why? 
 
 This does not mean you stop feeling. You stop suffering over the feeling.`,
       keyTakeaway: 'Seeing yourself in all beings is not sentimental mysticism but a practical perceptual shift. It naturally produces empathy, dissolves tribalism, enhances leadership, and reduces the sorrow that comes from perceived separation.',
-      actionItem: 'In your next three conversations today, take a 2-second pause before responding and silently recognize: "The awareness behind their eyes is the same awareness behind mine." Do not say it aloud. Just hold it internally. Notice how this shifts the quality of the interaction.',
-      quiz: {
-        question: 'According to the Isha Upanishad, why does sorrow disappear for someone who sees unity in all beings?',
-        options: [
-          'Because they suppress their emotions through spiritual discipline',
-          'Because most sorrow comes from perceived separation, and recognizing unity dissolves that perception',
-          'Because they become indifferent to what happens in the world',
-          'Because they escape the physical world into a spiritual realm'
-        ],
-        correct: 1,
-        explanation: 'The Isha Upanishad teaches that sorrow is rooted in perceived separation -- from others, from the present moment, from wholeness. When you recognize the same awareness in all beings, the root cause of sorrow (the illusion of separation) is addressed. This does not eliminate feelings but removes the layer of suffering added by the perception of being fundamentally alone.'
-      }
+      actionItem: 'In your next three conversations today, take a 2-second pause before responding and silently recognize: "The awareness behind their eyes is the same awareness behind mine." Do not say it aloud. Just hold it internally. Notice how this shifts the quality of the interaction.'
     }
   },
 
@@ -671,18 +550,7 @@ Try this: look at any object. Now try to look at the looking itself. You cannot 
 
 Neuroscientist Christof Koch, who has spent decades studying consciousness, has acknowledged that consciousness may be fundamental rather than emergent. The Kena Upanishad would say: you are on the right track. Now stop studying consciousness as an object and recognize it as your own nature.`,
       keyTakeaway: 'The Kena Upanishad reveals that the power behind perception, thought, and action is not personal but universal. Recognizing this does not diminish you; it frees you from the exhausting pressure of believing you generate everything from scratch.',
-      actionItem: 'Right now, look at something. Then ask: "What is the seeing itself?" You can see objects, but can you see the seeing? Sit with this inquiry for 3 minutes. When you notice thoughts arising about it, ask: "What is aware of these thoughts?" Practice this daily to develop what psychologists call "meta-awareness."',
-      quiz: {
-        question: 'In the Kena Upanishad parable, why could the gods of fire and wind not affect the blade of grass?',
-        options: [
-          'Because the blade of grass was made of an indestructible material',
-          'Because their powers were borrowed from Brahman, not truly their own',
-          'Because they were being punished for pride',
-          'Because the blade of grass was an illusion created by Maya'
-        ],
-        correct: 1,
-        explanation: 'The parable illustrates that the powers the gods claimed as their own were actually expressions of Brahman. When Brahman withdrew, their powers failed. The practical teaching: your talents and abilities are expressions of a deeper reality, not personal possessions. Recognizing this reduces ego-pressure while maintaining full engagement.'
-      }
+      actionItem: 'Right now, look at something. Then ask: "What is the seeing itself?" You can see objects, but can you see the seeing? Sit with this inquiry for 3 minutes. When you notice thoughts arising about it, ask: "What is aware of these thoughts?" Practice this daily to develop what psychologists call "meta-awareness."'
     }
   },
 
@@ -732,18 +600,7 @@ Think of it this way: you can study music theory exhaustively, but the experienc
 
 In your work, relationships, and self-understanding, practice this: after analyzing any situation thoroughly, pause and ask, "What am I missing that I cannot see from my current vantage point?" That question keeps you humble, curious, and open to insights that pure analysis would miss.`,
       keyTakeaway: 'Recognizing the limits of conceptual knowledge is itself a higher form of knowing. This "learned ignorance" improves decision-making, deepens learning, reduces arrogance, and keeps you genuinely curious.',
-      actionItem: 'In your next meeting or conversation, practice saying "I do not know, but here is how I would find out" at least once, even if you have a partial answer. Notice the reaction from others and the internal shift in yourself. Track how this changes the quality of the conversation.',
-      quiz: {
-        question: 'What does the Kena Upanishad mean by "if you think you know Brahman well, you know very little"?',
-        options: [
-          'That studying philosophy is pointless because truth cannot be known',
-          'That conceptual understanding of ultimate reality is inherently limited, and recognizing this limit is itself a deeper knowing',
-          'That only gurus can know Brahman and students should not try',
-          'That Brahman deliberately hides from human understanding'
-        ],
-        correct: 1,
-        explanation: 'The Kena Upanishad teaches that ultimate reality (Brahman/consciousness) cannot be fully captured by concepts because concepts work through distinctions, and consciousness has no opposite. Recognizing this limit is not ignorance but a deeper form of understanding, similar to the physicist acknowledging uncertainty as fundamental to reality.'
-      }
+      actionItem: 'In your next meeting or conversation, practice saying "I do not know, but here is how I would find out" at least once, even if you have a partial answer. Notice the reaction from others and the internal shift in yourself. Track how this changes the quality of the conversation.'
     }
   },
 
@@ -845,18 +702,7 @@ This silence IS the teaching. When every concept falls away, what remains is not
 
 In your daily life, practice this: after making a decision, sit with it silently for 60 seconds. Do not justify it. Do not analyze it further. Let the silence confirm or question your choice. Often, the clarity you need emerges not from more thinking but from the space after thinking stops.`,
       keyTakeaway: 'The Kena Upanishad\'s "not this" method is the ancient ancestor of elimination thinking, inversion, and via negativa. In career, relationships, and self-knowledge, defining what something is NOT often reveals truth more accurately than positive definition.',
-      actionItem: 'Apply Kena elimination thinking to one area of your life today. Choose a decision you are facing and instead of asking "What should I do?", list everything you should definitely NOT do. Write down at least 5 eliminations. Notice how much clearer the remaining options become.',
-      quiz: {
-        question: 'How does the Kena Upanishad\'s "not this" method translate into modern problem-solving?',
-        options: [
-          'It teaches that all problems are unsolvable and should be accepted',
-          'It promotes pessimistic thinking to lower expectations',
-          'It uses elimination thinking to reveal truth by removing what is false, similar to Munger\'s inversion principle',
-          'It encourages ignoring problems until they resolve themselves'
-        ],
-        correct: 2,
-        explanation: 'The Kena Upanishad\'s "not this" (neti) approach is a powerful method of defining reality by eliminating what it is not. This maps directly to modern strategies like Munger\'s inversion, Buffett\'s avoidance-based investing, and the via negativa in philosophy. By removing false options, clearer truth emerges naturally.'
-      }
+      actionItem: 'Apply Kena elimination thinking to one area of your life today. Choose a decision you are facing and instead of asking "What should I do?", list everything you should definitely NOT do. Write down at least 5 eliminations. Notice how much clearer the remaining options become.'
     }
   },
 
@@ -914,18 +760,7 @@ For the next 7 days, practice the daily protocol above. Keep a simple journal:
 
 After 7 days, you will have data, not beliefs. And data is the foundation for lasting change.`,
       keyTakeaway: 'The Isha-Kena synthesis creates a third mode of living beyond autopilot and anxiety: engaged awareness, where you are fully present in action while maintaining awareness of the awareness behind it. This produces calmer decision-making, better listening, and freedom within daily life.',
-      actionItem: 'Begin the 7-day Isha-Kena challenge today. Set a morning alarm 10 minutes earlier for Kena inquiry. Choose one work task for Isha-mode engagement. Keep a 1-sentence evening journal. Commit to 7 days and evaluate with data, not opinion.',
-      quiz: {
-        question: 'What is "engaged awareness" as described in the Isha-Kena synthesis?',
-        options: [
-          'Intense concentration on one task to the exclusion of everything else',
-          'Being fully present in action while simultaneously aware of the awareness behind the action',
-          'Constantly analyzing your performance to optimize results',
-          'Meditating throughout the day while avoiding worldly activities'
-        ],
-        correct: 1,
-        explanation: 'Engaged awareness combines Isha\'s teaching on full engagement without attachment with Kena\'s teaching on recognizing the awareness behind all perception. It is a third mode beyond autopilot and anxiety, where you are in the game AND watching the game from above, leading to calmer, more effective action.'
-      }
+      actionItem: 'Begin the 7-day Isha-Kena challenge today. Set a morning alarm 10 minutes earlier for Kena inquiry. Choose one work task for Isha-mode engagement. Keep a 1-sentence evening journal. Commit to 7 days and evaluate with data, not opinion.'
     }
   },
 ];
@@ -980,18 +815,7 @@ Here is the remarkable part: Death did not want to answer the third question. Ya
 
 This is the moment the Katha Upanishad becomes timeless. It asks you: when offered everything you think you want, would you still pursue what you truly need to know?`,
       keyTakeaway: 'Nachiketa\'s story teaches three principles for modern life: question performative rituals (are you actually doing important work or just looking busy?), face your deepest fears directly rather than avoiding them, and maintain the hierarchy of needs -- sort relationships and competence before pursuing ultimate questions.',
-      actionItem: 'Do your own Nachiketa audit. Ask: (1) What ritual am I performing that lacks genuine substance? (2) What is the "Death" I am avoiding instead of confronting? (3) If I could ask one question and get a true answer, what would it be? Write all three answers down.',
-      quiz: {
-        question: 'Why did Nachiketa refuse Yama\'s offers of wealth, long life, and pleasures?',
-        options: [
-          'Because he was too young to appreciate material pleasures',
-          'Because he recognized that all transient things wear out the senses, and he wanted knowledge of the eternal self',
-          'Because he was angry at his father and wanted to prove a point',
-          'Because Vedic tradition required him to refuse all gifts from gods'
-        ],
-        correct: 1,
-        explanation: 'Nachiketa recognized that wealth, pleasures, and even long life are temporary. They "wear out the energy of the senses." He wanted the one thing Death could offer that was beyond death: knowledge of whether the self continues. This represents choosing lasting wisdom over temporary gratification.'
-      }
+      actionItem: 'Do your own Nachiketa audit. Ask: (1) What ritual am I performing that lacks genuine substance? (2) What is the "Death" I am avoiding instead of confronting? (3) If I could ask one question and get a true answer, what would it be? Write all three answers down.'
     }
   },
 
@@ -1043,18 +867,7 @@ When facing any decision, use this three-step process:
 
 The Katha Upanishad adds a nuance. Shreyas is not just about worldly discipline. At its deepest level, shreyas means choosing self-knowledge over self-deception. Choosing to face uncomfortable truths about yourself rather than maintaining comfortable illusions. This is the ultimate fork: do you want to feel good about yourself, or do you want to know yourself? Sometimes those overlap. Often, they do not.`,
       keyTakeaway: 'Every decision contains a fork between shreyas (the truly good, which serves long-term growth) and preyas (the merely pleasant, which provides immediate comfort). Consistently choosing shreyas, even in small daily decisions, is the compound interest of wisdom.',
-      actionItem: 'For the next 24 hours, before every choice (what to eat, what to work on, how to respond to someone), consciously identify the shreyas and preyas options. You do not have to choose shreyas every time. Just practice seeing the fork clearly. Keep a tally of how many times you chose each. Awareness alone shifts the ratio.',
-      quiz: {
-        question: 'How does the shreyas vs. preyas distinction differ from simple "discipline vs. laziness"?',
-        options: [
-          'It does not differ; shreyas just means being disciplined',
-          'Shreyas includes the deeper dimension of choosing self-knowledge over self-deception, not just hard work over comfort',
-          'Preyas is always wrong and shreyas is always right',
-          'Shreyas only applies to spiritual matters, not daily decisions'
-        ],
-        correct: 1,
-        explanation: 'While shreyas includes discipline, it goes deeper. At its core, shreyas means choosing truth over comfort, including uncomfortable truths about yourself. Preyas is not just laziness; it includes choosing comfortable self-deception over honest self-assessment. This applies to every level of life, from diet to identity.'
-      }
+      actionItem: 'For the next 24 hours, before every choice (what to eat, what to work on, how to respond to someone), consciously identify the shreyas and preyas options. You do not have to choose shreyas every time. Just practice seeing the fork clearly. Keep a tally of how many times you chose each. Awareness alone shifts the ratio.'
     }
   },
 
@@ -1103,18 +916,7 @@ The Upanishad says that someone who keeps the senses under control (not suppress
 
 Plato used a nearly identical metaphor in the Phaedrus: a charioteer (reason) managing two horses (noble and base impulses). Freud\'s id, ego, and superego map similarly. Daniel Kahneman\'s System 1 (fast, automatic, horse-like) and System 2 (slow, deliberate, charioteer-like) echo the same architecture. The Katha Upanishad got there first.`,
       keyTakeaway: 'The chariot metaphor is a functional model of your psyche: you are the awareness (passenger), not your body or thoughts (chariot). Your intellect (driver) must actively guide your senses (horses) through your attention (reins). When this system is aligned, purposeful living follows naturally.',
-      actionItem: 'For one hour today, practice being the passenger, not the chariot. When emotions arise, note: "The chariot is experiencing frustration. I (the passenger) am observing it." When senses pull you toward distraction, note: "The horses want to run toward that. Let me check with the driver." This simple reframe builds the meta-awareness that the Katha Upanishad describes as the foundation of mastery.',
-      quiz: {
-        question: 'In the Katha Upanishad\'s chariot metaphor, what do the reins represent?',
-        options: [
-          'The physical body that carries the soul',
-          'The ego that creates personal identity',
-          'The mind (manas) that connects intellect to the senses',
-          'The breath that sustains life force'
-        ],
-        correct: 2,
-        explanation: 'The reins represent manas (mind/attention), which translates the charioteer\'s (intellect\'s) intentions to the horses (senses). When the reins are slack, the senses run wild. When they are too tight, the system becomes rigid. The ideal is firm but flexible guidance, which translates to modern attention management.'
-      }
+      actionItem: 'For one hour today, practice being the passenger, not the chariot. When emotions arise, note: "The chariot is experiencing frustration. I (the passenger) am observing it." When senses pull you toward distraction, note: "The horses want to run toward that. Let me check with the driver." This simple reframe builds the meta-awareness that the Katha Upanishad describes as the foundation of mastery.'
     }
   },
 
@@ -1166,18 +968,7 @@ The Katha Upanishad does not use death to create despair. It uses death to creat
 
 As Yama tells Nachiketa: the wise choose the eternal over the temporary. But you can only make that choice when you face the temporary nature of everything squarely.`,
       keyTakeaway: 'Death awareness is not morbid but clarifying. When you genuinely contemplate mortality, priorities sharpen, procrastination decreases, and daily engagement becomes more meaningful. The Katha Upanishad uses death not to create despair but to ignite purposeful living.',
-      actionItem: 'Do the Eulogy Exercise today. Write 3-5 sentences you want someone to say about you at your funeral. Then honestly assess: does your current daily behavior align with that eulogy? Identify one specific gap and take one action today to close it.',
-      quiz: {
-        question: 'According to both the Katha Upanishad and modern psychology, how does death awareness affect daily behavior?',
-        options: [
-          'It creates anxiety and depression that paralyzes decision-making',
-          'It shifts motivation from external approval to intrinsic meaning, clarifying priorities and reducing procrastination',
-          'It makes people withdraw from worldly engagement to prepare for the afterlife',
-          'It has no measurable effect on behavior or decision-making'
-        ],
-        correct: 1,
-        explanation: 'Research confirms what the Katha Upanishad teaches: genuine death awareness increases intrinsic motivation, clarifies priorities, and reduces time wasted on things that do not matter. It does not produce despair but purposeful engagement, a shift from "what will others think?" to "what truly matters?"'
-      }
+      actionItem: 'Do the Eulogy Exercise today. Write 3-5 sentences you want someone to say about you at your funeral. Then honestly assess: does your current daily behavior align with that eulogy? Identify one specific gap and take one action today to close it.'
     }
   },
 
@@ -1230,18 +1021,7 @@ Nelson Mandela spent 27 years in prison and emerged without bitterness. He said,
 
 The Katha Upanishad does not promise physical immortality. It points to something more useful: the recognition that your deepest identity is not the fragile, temporary self you defend all day long. When you stop defending the indefensible (the ego) and rest in the indestructible (awareness), fear loses its foundation. You still feel it. But it no longer runs your life.`,
       keyTakeaway: 'The Katha Upanishad\'s teaching on the deathless Self is practically useful even without metaphysical belief: when you recognize that awareness itself remains unchanged while everything else transforms, the existential fear beneath ordinary anxiety loses its grip.',
-      actionItem: 'Identify one fear that has been limiting you. Write it down. Then ask: "Is the awareness that observes this fear itself afraid?" Sit with the distinction for 3 minutes. Notice: the fear exists within awareness, but awareness itself is not fearful. From that recognition, take one small action that the fear has been preventing.',
-      quiz: {
-        question: 'What is the psychological significance of the Katha Upanishad\'s teaching that "the Self is not born, nor does it die"?',
-        options: [
-          'It proves that reincarnation is a scientific fact',
-          'It means that physical death is impossible and should not be feared',
-          'It points to the recognition that awareness remains unchanged while everything else transforms, reducing existential fear',
-          'It means that the ego is permanent and should be protected at all costs'
-        ],
-        correct: 2,
-        explanation: 'The psychological teaching is that your deepest identity (awareness itself) remains constant while body, beliefs, and personality change. This is verifiable in your own experience: the awareness you had as a child is the same awareness you have now. Recognizing this reduces the existential fear that comes from identifying with temporary things.'
-      }
+      actionItem: 'Identify one fear that has been limiting you. Write it down. Then ask: "Is the awareness that observes this fear itself afraid?" Sit with the distinction for 3 minutes. Notice: the fear exists within awareness, but awareness itself is not fearful. From that recognition, take one small action that the fear has been preventing.'
     }
   },
 
@@ -1304,18 +1084,7 @@ Ask yourself:
 
 The Katha Upanishad says the path is narrow. But narrow paths lead to summits. Wide paths lead to valleys.`,
       keyTakeaway: 'The razor\'s edge is about precision, not pain. Genuine self-knowledge requires sharp discrimination between truth and comfort, attention and distraction, identity and role. This precision transforms vague self-improvement into targeted self-knowledge.',
-      actionItem: 'Identify one area where you have been using a "sledgehammer" approach (a vague intention like "be more productive" or "be happier"). Rewrite it with surgical precision: what exactly needs to change, what is the specific distinction you are failing to make, and what is the precise next action? Write the blunt version and the precise version side by side.',
-      quiz: {
-        question: 'What does the Katha Upanishad mean by comparing the path to a "razor\'s edge"?',
-        options: [
-          'The spiritual path is dangerous and most people will be harmed by attempting it',
-          'Only pain and suffering lead to genuine growth',
-          'The path requires precision and sharp discrimination rather than brute effort',
-          'You must cut yourself off from all worldly pleasures'
-        ],
-        correct: 2,
-        explanation: 'The razor\'s edge metaphor is about precision, not danger. The path of self-knowledge requires sharp discrimination (viveka) between truth and comfort, genuine insight and comfortable belief. It is narrow not because it is painful but because it demands accuracy that blunt, generic self-improvement approaches cannot provide.'
-      }
+      actionItem: 'Identify one area where you have been using a "sledgehammer" approach (a vague intention like "be more productive" or "be happier"). Rewrite it with surgical precision: what exactly needs to change, what is the specific distinction you are failing to make, and what is the precise next action? Write the blunt version and the precise version side by side.'
     }
   },
 
@@ -1365,18 +1134,7 @@ This is why self-knowledge is the last frontier. You can study everything in the
 
 The Katha Upanishad\'s invitation is not to seek the Self somewhere exotic but to recognize it as what you have always been, hidden in plain sight, closer than your own breath.`,
       keyTakeaway: 'Consciousness has no fixed size because it is not a physical object. It is the space in which all concepts of size appear. Recognizing this dissolves feelings of smallness and overwhelm, replacing them with the stable recognition that awareness is always larger than whatever appears within it.',
-      actionItem: 'When you feel overwhelmed today, try this: pause and notice that you are aware of the overwhelm. The awareness is larger than the feeling. Say to yourself: "I contain this feeling. It does not contain me." Notice if the overwhelm shifts when you move from being inside the feeling to recognizing the space around it.',
-      quiz: {
-        question: 'What does the Katha Upanishad mean by describing the Self as "smaller than the smallest, greater than the greatest"?',
-        options: [
-          'The Self can physically shrink and expand like a shape-shifter',
-          'Consciousness has no fixed size because it is not a spatial object; it is the space in which all concepts of size appear',
-          'The Self exists only in subatomic particles and cosmic structures',
-          'This is a poetic contradiction with no practical meaning'
-        ],
-        correct: 1,
-        explanation: 'Consciousness is not located in space; rather, space and all concepts of size appear within consciousness. You can be aware of a grain of sand and the Milky Way equally effortlessly because awareness is not a container with fixed dimensions. This recognition dissolves the limiting belief that "I am too small" for any challenge.'
-      }
+      actionItem: 'When you feel overwhelmed today, try this: pause and notice that you are aware of the overwhelm. The awareness is larger than the feeling. Say to yourself: "I contain this feeling. It does not contain me." Notice if the overwhelm shifts when you move from being inside the feeling to recognizing the space around it.'
     }
   },
 
@@ -1442,18 +1200,7 @@ The Katha Upanishad does not promise that this path is easy. Yama explicitly say
 
 Nachiketa chose knowing over having. The Katha Upanishad asks you to make the same choice, one day at a time.`,
       keyTakeaway: 'The Katha Upanishad synthesizes into seven practical rules: question hollow rituals, see the shreyas-preyas fork, drive your psyche consciously, use death as a compass, rest in deathless awareness, walk with precision, and remember your true scale. Together, they create a life informed by mortality and grounded in the eternal.',
-      actionItem: 'Adopt one Nachiketa Rule for a full week. Do not try all seven at once. Choose the one that addresses your biggest current challenge. Practice it daily and review on Sunday. Next week, add a second rule. Build gradually. The compound effect will be evident within a month.',
-      quiz: {
-        question: 'What is the core purpose of the "death as compass" practice from the Katha Upanishad?',
-        options: [
-          'To create fear-based motivation for productivity',
-          'To prepare ritually for the afterlife',
-          'To clarify what truly matters each day by acknowledging the finite nature of time',
-          'To detach completely from worldly activities and relationships'
-        ],
-        correct: 2,
-        explanation: 'Using death as a compass is not about fear or morbidity. It is about clarity. When you acknowledge that time is finite, trivial concerns fall away and genuine priorities surface. This practice, used by figures from Marcus Aurelius to Steve Jobs, is rooted in the Katha Upanishad\'s teaching that death awareness sharpens rather than diminishes engagement with life.'
-      }
+      actionItem: 'Adopt one Nachiketa Rule for a full week. Do not try all seven at once. Choose the one that addresses your biggest current challenge. Practice it daily and review on Sunday. Next week, add a second rule. Build gradually. The compound effect will be evident within a month.'
     }
   },
 ];
@@ -1590,18 +1337,7 @@ The identification with the limited self.
 One arrow. One target. Perfect aim.
       `,
       keyTakeaway: 'Transformation requires focused depth, not scattered breadth. Choose one primary practice and let everything else support it.',
-      actionItem: 'Identify your "one arrow" -- the single practice or question that all your other learning should support. Write it down.',
-      quiz: {
-        question: 'According to the Mundaka Upanishad, what does "sharpening the arrow by meditation" represent?',
-        options: [
-          'Focusing attention into a laser-like beam of inquiry',
-          'Learning more meditation techniques',
-          'Reading texts repeatedly until memorized',
-          'Practicing archery as a form of moving meditation'
-        ],
-        correct: 0,
-        explanation: 'The sharpening represents the process of refining and focusing your attention through sustained practice, turning scattered awareness into a precise instrument of inquiry.'
-      }
+      actionItem: 'Identify your "one arrow" -- the single practice or question that all your other learning should support. Write it down.'
     }
   },
 
@@ -1778,25 +1514,14 @@ The intermediate asks: "What is happiness?"
 The advanced asks: "Who is asking?"
       `,
       keyTakeaway: 'The question you ask determines the answer you find. Most people are asking the wrong questions.',
-      actionItem: 'Write down the biggest question you\'re wrestling with. Now ask: "Is this the real question, or is it avoiding something deeper?"',
-      quiz: {
-        question: 'Why did Pippalada make the six students wait a year before answering their questions?',
-        options: [
-          'Because the quality of questions depends on the maturity of the questioner',
-          'To test their patience and commitment to learning',
-          'Because he needed time to research the answers',
-          'To ensure they memorized the preliminary texts first'
-        ],
-        correct: 0,
-        explanation: 'The year of disciplined living was meant to mature the students, raising their consciousness to a level where they could ask (and understand) truly profound questions. Premature answers to immature questions are useless.'
-      }
+      actionItem: 'Write down the biggest question you\'re wrestling with. Now ask: "Is this the real question, or is it avoiding something deeper?"'
     }
   },
 
   {
     id: 'upan-029',
     title: 'The Five Pranas: Your Energy Operating System',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -1889,18 +1614,7 @@ Spend 2 minutes on each:
 This isn't mystical. You're consciously engaging with your nervous system's natural functions.
       `,
       keyTakeaway: 'The five pranas are a functional model for understanding and optimizing your energy system. Each one has a role; each can be balanced.',
-      actionItem: 'Do the five-prana breath practice tonight before bed. Notice which one feels most blocked or most alive.',
-      quiz: {
-        question: 'Which prana is responsible for digesting and integrating experiences, both physical and emotional?',
-        options: [
-          'Samana -- the balancing energy centered at the navel',
-          'Prana -- the inward-moving energy of intake',
-          'Udana -- the upward-moving energy of expression',
-          'Vyana -- the all-pervading energy of circulation'
-        ],
-        correct: 0,
-        explanation: 'Samana is the metabolic fire that processes and integrates everything you take in. When samana is weak, experiences pile up undigested, leading to confusion and overwhelm.'
-      }
+      actionItem: 'Do the five-prana breath practice tonight before bed. Notice which one feels most blocked or most alive.'
     }
   },
 
@@ -2118,18 +1832,7 @@ When you know that directly, you're free.
 Everything else? Just decoration on the prison cell.
       `,
       keyTakeaway: 'Knowledge that makes you MORE (more credentialed, more special) tends to bind. Knowledge that makes you CLEARER (more aware, more free) liberates.',
-      actionItem: 'Review what you\'re currently learning. For each thing, ask honestly: "Is this making me more, or making me clearer?"',
-      quiz: {
-        question: 'According to the Mundaka\'s distinction, which type of knowledge is considered liberating?',
-        options: [
-          'Knowledge that dissolves the false self and removes limitations',
-          'Knowledge that adds credentials and expertise to your identity',
-          'Knowledge that makes you feel more advanced than others',
-          'Knowledge that requires constant validation from teachers'
-        ],
-        correct: 0,
-        explanation: 'Liberating knowledge doesn\'t add to your identity; it subtracts the false self. It makes you clearer and freer, not more credentialed or special. It needs no external validation because it\'s self-evident.'
-      }
+      actionItem: 'Review what you\'re currently learning. For each thing, ask honestly: "Is this making me more, or making me clearer?"'
     }
   },
 
@@ -2462,18 +2165,7 @@ Birth → Growth → Death → The gap before rebirth.
 OM is the sonic representation of this universal rhythm.
       `,
       keyTakeaway: 'OM isn\'t arbitrary mysticism. It\'s a phenomenological map: A (waking), U (dreaming), M (deep sleep), Silence (pure awareness). Try it and see.',
-      actionItem: 'Chant OM three times tonight before bed. Pay attention to the felt sense of each component. Notice if you can detect the four states.',
-      quiz: {
-        question: 'In the Mandukya Upanishad\'s map, what does the silence after OM represent?',
-        options: [
-          'Turiya -- the unchanging awareness that witnesses all three states',
-          'The absence of consciousness during deep sleep',
-          'The pause needed before chanting again',
-          'The gap between death and rebirth'
-        ],
-        correct: 0,
-        explanation: 'The silence after OM represents turiya, the "fourth" state -- which is not actually a state but the unchanging background awareness in which waking, dreaming, and deep sleep all arise and dissolve.'
-      }
+      actionItem: 'Chant OM three times tonight before bed. Pay attention to the felt sense of each component. Notice if you can detect the four states.'
     }
   },
 
@@ -2733,25 +2425,14 @@ When you're "lucid" in waking life, you KNOW you're not this person. You're the 
 **Same realization. Different state.**
       `,
       keyTakeaway: 'Lucid dreaming trains the same faculty of awareness needed to "wake up" in waking life. If you can recognize a dream as a dream, you can recognize thoughts as thoughts.',
-      actionItem: 'Start tonight: Do 5 reality checks tomorrow ("Am I dreaming?"), and write down any dreams you remember in the morning.',
-      quiz: {
-        question: 'According to the Mandukya perspective, what is the deeper purpose of lucid dreaming?',
-        options: [
-          'Training consciousness to recognize itself in any state',
-          'Learning to fly and have adventures while asleep',
-          'Improving sleep quality and REM cycle efficiency',
-          'Communicating with the subconscious mind'
-        ],
-        correct: 0,
-        explanation: 'While lucid dreaming has many applications, the Mandukya framework views it as training for the fundamental recognition: consciousness becoming aware of consciousness itself. If you can wake up within a dream, you can wake up within waking life.'
-      }
+      actionItem: 'Start tonight: Do 5 reality checks tomorrow ("Am I dreaming?"), and write down any dreams you remember in the morning.'
     }
   },
 
   {
     id: 'upan-037',
     title: 'The Witness: Observing Without Identifying',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -2894,18 +2575,7 @@ You're still human. You still experience everything.
 But you're **free within the experience.**
       `,
       keyTakeaway: 'You are not the contents of consciousness -- thoughts, emotions, sensations. You are the awareness witnessing all contents. This isn\'t philosophy; it\'s direct observation.',
-      actionItem: 'Set 5 random reminders today. Each time one goes off, pause and ask: "What am I aware of? Who\'s aware of it?"',
-      quiz: {
-        question: 'What is the fundamental distinction between being identified vs being the witness?',
-        options: [
-          'Witness = "I\'m aware of anxiety" vs Identified = "I am anxious"',
-          'Witness = "I don\'t care" vs Identified = "I care too much"',
-          'Witness = "I observe from outside" vs Identified = "I\'m inside experience"',
-          'Witness = "I suppress emotion" vs Identified = "I express emotion"'
-        ],
-        correct: 0,
-        explanation: 'The witness recognizes awareness OF experience ("I\'m aware of anxiety"), while identification believes awareness IS the experience ("I am anxious"). This subtle shift -- from being to observing -- creates space and freedom without suppressing or detaching from experience.'
-      }
+      actionItem: 'Set 5 random reminders today. Each time one goes off, pause and ask: "What am I aware of? Who\'s aware of it?"'
     }
   },
 
@@ -3247,18 +2917,7 @@ That's turiya.
 You're now CONSCIOUSLY NAVIGATING consciousness instead of being tossed around by it.
       `,
       keyTakeaway: 'Each state of consciousness can be optimized: waking (full presence), dreaming (conscious narrative), deep sleep (true rest), turiya (stable witness).',
-      actionItem: 'Choose one state that needs the most work. Implement one hack for that state this week.',
-      quiz: {
-        question: 'What is the key difference between destructive dreaming and creative dreaming in the dream state (Taijasa)?',
-        options: [
-          'Creative dreaming serves you (planning, imagining); destructive dreaming loops uselessly (replaying, catastrophizing)',
-          'Creative dreaming happens at night; destructive dreaming happens during the day',
-          'Creative dreaming uses visualization; destructive dreaming uses words',
-          'Creative dreaming feels good; destructive dreaming feels bad'
-        ],
-        correct: 0,
-        explanation: 'The distinction isn\'t about feeling or timing -- it\'s about utility. Creative dreaming (planning, imagining, problem-solving) serves your growth. Destructive dreaming (rumination, catastrophizing, endless replay) just burns energy without producing insight.'
-      }
+      actionItem: 'Choose one state that needs the most work. Implement one hack for that state this week.'
     }
   },
 
@@ -3752,18 +3411,7 @@ They become transparent -- you can work with the deeper layers (mind, wisdom, bl
 **The goal: "A body and energy system that supports awakening, not one that constantly screams for attention."**
       `,
       keyTakeaway: 'Optimize body (food, movement, sleep) and energy (breath, rhythm, hygiene) not for perfection, but to create a stable vehicle for consciousness.',
-      actionItem: 'This week, pick ONE: Morning energizing breath (3 min) OR evening wind-down breath (5 min). Do it daily.',
-      quiz: {
-        question: 'According to the Taittiriya\'s three-fold food classification, what characterizes Sattvic food?',
-        options: [
-          'Fresh, whole, minimally processed -- creates sustained energy and mental clarity',
-          'Spicy, salty, stimulating -- creates high energy and alertness',
-          'Heavy, fried, processed -- creates comfort and satisfaction',
-          'Raw, cold, uncooked -- creates lightness and detoxification'
-        ],
-        correct: 0,
-        explanation: 'Sattvic food is fresh, whole, and minimally processed. It nourishes without overstimulating (rajasic) or dulling (tamasic). The test: how do you feel 2 hours after eating? Sattvic food creates sustained energy and clarity, not a spike-and-crash or sluggishness.'
-      }
+      actionItem: 'This week, pick ONE: Morning energizing breath (3 min) OR evening wind-down breath (5 min). Do it daily.'
     }
   },
 
@@ -4116,25 +3764,14 @@ Do this for 30 days.
 **Result:** The Manomaya Kosha becomes transparent. You still have thoughts and emotions, but you\'re no longer controlled by them.
       `,
       keyTakeaway: 'You are not your thoughts, emotions, or conditioning. You have them. By observing without identifying, the mind-emotional layer loses its grip.',
-      actionItem: 'Tomorrow, use the 7-step emotion protocol at least once. When strong emotion arises: Pause, Name, Locate, Feel, Breathe, Wait, Choose.',
-      quiz: {
-        question: 'What is the key difference between suppressing an emotion and witnessing it Upanishadically?',
-        options: [
-          'Witnessing means feeling the emotion fully while maintaining awareness that you are not the emotion',
-          'Suppressing means hiding it from others; witnessing means expressing it fully',
-          'Witnessing means analyzing why you feel it; suppressing means ignoring it',
-          'Suppressing is unconscious; witnessing is thinking about the emotion'
-        ],
-        correct: 0,
-        explanation: 'The Upanishadic approach is neither suppression (blocking the energy) nor indulgence (becoming the energy). It\'s feeling the emotion completely in the body while maintaining witness awareness -- you feel it, but you\'re not it. This allows the emotion to move through without control or damage.'
-      }
+      actionItem: 'Tomorrow, use the 7-step emotion protocol at least once. When strong emotion arises: Pause, Name, Locate, Feel, Breathe, Wait, Choose.'
     }
   },
 
   {
     id: 'upan-045',
     title: 'Layer 4 & 5: Wisdom and Bliss Bodies',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -4349,18 +3986,7 @@ Over time, you\'ll spend more time there. Less time identified with body, energy
 **That\'s the journey from surface to depth.**
       `,
       keyTakeaway: 'Wisdom (Vijnanamaya) is intelligence prior to thought. Bliss (Anandamaya) is peace without cause. Both are always present, just subtle and easily overlooked.',
-      actionItem: 'Tomorrow, once ask "What do I already know?" and wait. Once, stop for 5 minutes wanting nothing. Notice what emerges.',
-      quiz: {
-        question: 'According to the Taittiriya, what is the key difference between Vijnanamaya (wisdom body) and Manomaya (mind body)?',
-        options: [
-          'Vijnanamaya knows directly without thinking; Manomaya thinks and analyzes to reach conclusions',
-          'Vijnanamaya is emotional intelligence; Manomaya is logical intelligence',
-          'Vijnanamaya is learned wisdom from books; Manomaya is innate common sense',
-          'Vijnanamaya is active during meditation; Manomaya is active during work'
-        ],
-        correct: 0,
-        explanation: 'Vijnanamaya is direct knowing -- intuition, insight, and discernment that arises without mental process. Manomaya is the thinking mind that analyzes step-by-step. Wisdom knows; mind figures out. Both are valuable, but wisdom is deeper and often more accurate.'
-      }
+      actionItem: 'Tomorrow, once ask "What do I already know?" and wait. Once, stop for 5 minutes wanting nothing. Notice what emerges.'
     }
   },
 
@@ -4718,18 +4344,7 @@ You rest in peace (bliss is always accessible).
 **That\'s wholeness.**
       `,
       keyTakeaway: 'True well-being requires balancing all five koshas. Modern wellness is usually partial. The Upanishadic approach is whole-systems health.',
-      actionItem: 'Do the Five-Layer Check-In this Sunday. Rate each layer 1-10. Identify which needs attention. Choose one practice for that layer.',
-      quiz: {
-        question: 'What is the core problem with most modern wellness approaches from the Pancha Kosha perspective?',
-        options: [
-          'They optimize one or two layers while ignoring others, creating imbalance',
-          'They focus too much on ancient wisdom and not enough on modern science',
-          'They require too much time and most people can\'t maintain the practices',
-          'They emphasize spiritual development before physical health'
-        ],
-        correct: 0,
-        explanation: 'Modern wellness is usually partial: fitness culture focuses on body, therapy on mind, biohacking on body/energy. The Upanishadic framework insists all five layers need care. You can\'t meditate away poor nutrition, and you can\'t exercise away mental chaos. Wholeness requires whole-systems attention.'
-      }
+      actionItem: 'Do the Five-Layer Check-In this Sunday. Rate each layer 1-10. Identify which needs attention. Choose one practice for that layer.'
     }
   },
 
@@ -5268,18 +4883,7 @@ Surrender like nothing depends on you.
 **That\'s the dance.**
       `,
       keyTakeaway: 'Awakening requires both effort (practice, preparation) and grace (the Self revealing itself). Effort clears the ground; grace is the flowering. Balance both.',
-      actionItem: 'This week: Practice diligently (effort), but end each day with surrender (grace). Say: "I\'ve done what I can. The rest is not mine to control."',
-      quiz: {
-        question: 'According to the Shvetashvatara, what is the relationship between effort and grace?',
-        options: [
-          'Effort prepares the ground by clearing obstacles; grace is the Self revealing itself when conditions are right',
-          'Effort alone achieves awakening if sustained long enough',
-          'Grace alone grants awakening randomly to chosen individuals',
-          'Effort and grace are opposing forces you must choose between'
-        ],
-        correct: 0,
-        explanation: 'The Upanishad teaches they work together: effort (practice, discipline) creates the conditions by removing obstacles, but grace (the Self\'s self-revelation) is what actually awakens. It\'s like learning to swim -- effort trains the body, but there\'s a moment of "getting it" that can\'t be forced. Neither alone is sufficient; both together create awakening.'
-      }
+      actionItem: 'This week: Practice diligently (effort), but end each day with surrender (grace). Say: "I\'ve done what I can. The rest is not mine to control."'
     }
   }
 
@@ -5670,18 +5274,7 @@ You will hit a point where the investigation loops back. You cannot get behind t
 
 **That is what Yajnavalkya means by "the knower cannot be known as an object."**`,
       keyTakeaway: 'Yajnavalkya\'s core teaching: the self cannot be known as an object because it is always the subject doing the knowing. You cannot observe the observer. This is not a limitation -- it is the clue that what you are is not a thing but the awareness in which all things appear.',
-      actionItem: 'Try the witness practice described above right now. Spend 3 minutes investigating: "Who is aware of this thought? Can I be aware of that awareness? Who is aware of THAT?" Notice when you hit the edge where the investigator cannot be turned into an object.',
-      quiz: {
-        question: 'What is Yajnavalkya\'s central claim about the nature of the self in the Brihadaranyaka Upanishad?',
-        options: [
-          'The self is a subtle object that can be known through intense meditation',
-          'The self cannot be known as an object because it is always the subject doing the knowing -- you cannot observe the observer',
-          'The self does not exist -- it is an illusion created by the mind',
-          'The self is identical to the body and brain'
-        ],
-        correct: 1,
-        explanation: 'Yajnavalkya teaches that the self cannot be made an object of knowledge because it is always the subject, the knower. Every time you try to observe yourself, there is an observer behind the observation. This is not a limit -- it reveals that what you are is not a thing but the awareness in which all experience appears.'
-      }
+      actionItem: 'Try the witness practice described above right now. Spend 3 minutes investigating: "Who is aware of this thought? Can I be aware of that awareness? Who is aware of THAT?" Notice when you hit the edge where the investigator cannot be turned into an object.'
     }
   },
 
@@ -5920,25 +5513,14 @@ She recognizes that if wealth cannot give her what she truly wants, it is a dist
 
 You do not have to renounce wealth. But you do have to ask: **Am I using wealth as a tool, or am I enslaved by the pursuit of it?**`,
       keyTakeaway: 'Maitreyi\'s question -- "Will wealth make me immortal?" -- cuts through all superficial goals. Yajnavalkya\'s answer: Nothing external (wealth, relationships, achievements) can satisfy the deepest need because that need is for self-knowledge. Pursue externals from wholeness, not from lack, and never mistake them for the ultimate goal.',
-      actionItem: 'Write down your top three current goals. For each, ask Maitreyi\'s question: "If I achieve this, will it give me what I am actually seeking, or will it be another temporary satisfaction that leaves the deeper question unresolved?" Be brutally honest.',
-      quiz: {
-        question: 'What is the core of Yajnavalkya\'s teaching to Maitreyi about wealth and relationships?',
-        options: [
-          'Wealth and relationships are distractions and should be renounced entirely',
-          'Wealth is the foundation of happiness and should be the primary focus',
-          'Wealth and relationships have instrumental value but cannot satisfy the deepest need -- only self-knowledge can do that. Pursue them from wholeness, not from lack.',
-          'Relationships matter more than wealth, so always prioritize people over possessions'
-        ],
-        correct: 2,
-        explanation: 'Yajnavalkya does not say to renounce wealth or relationships. He says they are valuable but instrumental. They cannot give you what you ultimately seek -- freedom from the fear of loss and the recognition of your true nature. Self-knowledge is the only non-instrumental good. Everything else is pursued for its sake.'
-      }
+      actionItem: 'Write down your top three current goals. For each, ask Maitreyi\'s question: "If I achieve this, will it give me what I am actually seeking, or will it be another temporary satisfaction that leaves the deeper question unresolved?" Be brutally honest.'
     }
   },
 
   {
     id: 'upan-061',
     title: 'Ayam Atma Brahma: This Self Is Ultimate Reality',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -6029,18 +5611,7 @@ The Upanishad does not demand faith. It invites investigation:
 
 That investigation is the work. The conclusion will arise naturally if you look honestly.`,
       keyTakeaway: 'The Brihadaranyaka\'s central claim -- "This self (Atman) is the ultimate reality (Brahman)" -- is not a belief system. It is a pointer to direct recognition: the awareness you are is not separate from the ground of all existence. This is not solipsism. It is recognizing shared essence across all beings.',
-      actionItem: 'Spend 5 minutes investigating your sense of "I am." Not "I am a person with X qualities." Just the raw feeling of existing. Ask: Has this "I am" changed over time? Can you find a boundary to it? Does it belong to the body or is the body an appearance IN it?',
-      quiz: {
-        question: 'What does the Brihadaranyaka mean by "Ayam Atma Brahma" (This self is the ultimate reality)?',
-        options: [
-          'Your individual ego is God and everything else is an illusion you are creating',
-          'The awareness you are (Atman) is not separate from the ground of existence (Brahman) -- it is the same consciousness appearing as all beings',
-          'You will become one with God after death if you live morally',
-          'There is no self -- everything is an illusion'
-        ],
-        correct: 1,
-        explanation: 'Atman = Brahman means the awareness that is your essence is the same awareness that is the essence of all beings. This is not solipsism (only I exist) or nihilism (nothing exists). It is recognizing that consciousness is not a product of individual bodies but the field in which all forms arise. You are not a separate wave -- you are the ocean appearing as wave.'
-      }
+      actionItem: 'Spend 5 minutes investigating your sense of "I am." Not "I am a person with X qualities." Just the raw feeling of existing. Ask: Has this "I am" changed over time? Can you find a boundary to it? Does it belong to the body or is the body an appearance IN it?'
     }
   },
 
@@ -6317,18 +5888,7 @@ In business, this is called "subtraction as innovation":
 
 The Brihadaranyaka applied this to consciousness 3,000 years before Basecamp.`,
       keyTakeaway: 'Neti Neti is not just meditation -- it is a decision-making framework. For any complex choice, eliminate what is definitely NOT right (false reasons, misalignments, non-essentials). What remains after elimination is closer to the truth. Subtraction is almost always more powerful than addition, but humans are biased toward adding. Train yourself to subtract.',
-      actionItem: 'Choose one area of your life that feels cluttered or unclear (career, relationships, schedule, possessions). Apply Neti Neti: Write down everything currently in that area. Then systematically eliminate what is NOT essential. Do not add anything. Only subtract. See what remains.',
-      quiz: {
-        question: 'How does the Brihadaranyaka\'s Neti Neti method apply to modern decision-making?',
-        options: [
-          'It teaches you to make detailed pros-cons lists for every decision',
-          'It is a subtraction framework: eliminate what is definitely NOT right (false reasons, misalignments, non-essentials) and what remains is closer to the truth',
-          'It tells you to avoid making decisions and just go with the flow',
-          'It replaces logic with intuition as the primary decision-making tool'
-        ],
-        correct: 1,
-        explanation: 'Neti Neti as a decision framework means eliminating what is definitely wrong rather than trying to define what is definitely right. Remove false reasons, misalignments, and non-essentials. What remains after systematic elimination is usually the clear path forward. This is inversion thinking -- the same principle Charlie Munger uses.'
-      }
+      actionItem: 'Choose one area of your life that feels cluttered or unclear (career, relationships, schedule, possessions). Apply Neti Neti: Write down everything currently in that area. Then systematically eliminate what is NOT essential. Do not add anything. Only subtract. See what remains.'
     }
   },
 
@@ -6514,18 +6074,7 @@ These aren\'t poetic flourishes. They\'re precise cognitive tools to break your 
 Chandogya is rooted in the **Sama Veda** — the book of melodies and chants. Why does this matter? Because sound and rhythm are direct routes to consciousness that bypass intellectual resistance. The teaching isn\'t just conceptual; it\'s *musical*.
       `,
       keyTakeaway: 'The Chandogya doesn\'t offer information about reality — it offers direct recognition of what you already are.',
-      actionItem: 'Read the overview of Chandogya Upanishad online (Wikipedia or sacred-texts.com). Notice which dialogues resonate most with your current life questions.',
-      quiz: {
-          question: 'What is the core teaching of the Chandogya Upanishad?',
-          options: [
-            'You must work hard to achieve enlightenment',
-            'Tat Tvam Asi — You Are That (the universal consciousness)',
-            'Meditation is the only path to truth',
-            'The world is an illusion to be rejected'
-          ],
-          correct: 1,
-          explanation: '"Tat Tvam Asi" (You Are That) is repeated nine times in the Chandogya, each time revealing that individual consciousness IS universal consciousness — not separate, not inferior, but identical.'
-        }
+      actionItem: 'Read the overview of Chandogya Upanishad online (Wikipedia or sacred-texts.com). Notice which dialogues resonate most with your current life questions.'
     }
   },
   {
@@ -6575,18 +6124,7 @@ Each analogy targets a different mental block. Seeds show potential. Salt shows 
 Default Mode Network research shows that when you\'re not focused on a task, your brain defaults to a sense of unified awareness. The "separate self" is the exception, not the rule. Uddalaka knew this 3,000 years before fMRI machines.
       `,
       keyTakeaway: 'All your diverse experiences — career, relationships, creativity — are expressions of one unified consciousness, like honey made from a thousand flowers.',
-      actionItem: 'Identify three seemingly unrelated skills or interests you have. Write down how they might all be expressions of the same underlying intelligence pattern.',
-      quiz: {
-          question: 'What is the main point of the honey doctrine?',
-          options: [
-            'Bees are sacred creatures in Vedic philosophy',
-            'Diverse experiences trace back to one unified source consciousness',
-            'You should collect knowledge like bees collect nectar',
-            'Individual identity is completely destroyed in enlightenment'
-          ],
-          correct: 1,
-          explanation: 'The honey doctrine shows how many flowers (experiences) become one honey (consciousness) while still containing all essences. It\'s unity AND diversity, not unity destroying diversity.'
-        }
+      actionItem: 'Identify three seemingly unrelated skills or interests you have. Write down how they might all be expressions of the same underlying intelligence pattern.'
     }
   },
   {
@@ -6655,18 +6193,7 @@ Uddalaka says "Tat Tvam Asi" **nine times** to Shvetaketu, each with a different
 You don\'t meditate to achieve "Tat Tvam Asi." You recognize it\'s already true, which might inspire meditation as celebration rather than striving.
       `,
       keyTakeaway: 'Tat Tvam Asi isn\'t a goal to achieve — it\'s a fact to recognize about what you already are.',
-      actionItem: 'For 5 minutes today, notice the awareness that\'s noticing your thoughts. Don\'t try to change anything. Just recognize: "This awareness IS what the Upanishads call That.',
-      quiz: {
-          question: 'Why does Uddalaka repeat "Tat Tvam Asi" nine times?',
-          options: [
-            'Nine is a sacred number in Hinduism',
-            'Repetition was needed for oral memorization',
-            'Each repetition preemptively dissolves a different mental objection',
-            'He wanted to emphasize the importance of the teaching'
-          ],
-          correct: 2,
-          explanation: 'The nine repetitions aren\'t for emphasis or sacredness — each comes after a different analogy that dismantles a specific misunderstanding. It\'s systematic deconstruction of false beliefs about self.'
-        }
+      actionItem: 'For 5 minutes today, notice the awareness that\'s noticing your thoughts. Don\'t try to change anything. Just recognize: "This awareness IS what the Upanishads call That.'
     }
   },
   {
@@ -6738,18 +6265,7 @@ Throughout today, randomly pause and ask: "Can I separate awareness from this mo
 You\'ll find it\'s impossible. Awareness is the salt in every drop of your experience.
       `,
       keyTakeaway: 'You can\'t locate consciousness anywhere specific, yet it pervades every moment of experience — like salt dissolved in water.',
-      actionItem: 'Set 3 phone reminders today. When they go off, pause and ask: "Where exactly is the awareness noticing this moment?" Notice you can\'t find it, yet it\'s undeniably present.',
-      quiz: {
-          question: 'What is the key insight of the salt-in-water analogy?',
-          options: [
-            'Consciousness can be extracted and purified like salt',
-            'Consciousness pervades all experience invisibly but completely',
-            'You should meditate to dissolve your ego like salt',
-            'The physical world is salty and should be avoided'
-          ],
-          correct: 1,
-          explanation: 'The salt can\'t be seen or located, yet it\'s in every drop of water. Similarly, consciousness can\'t be pointed to or found in a specific location, yet it\'s the medium in which all experience appears.'
-        }
+      actionItem: 'Set 3 phone reminders today. When they go off, pause and ask: "Where exactly is the awareness noticing this moment?" Notice you can\'t find it, yet it\'s undeniably present.'
     }
   },
   {
@@ -6828,54 +6344,7 @@ The teaching isn\'t to escape the fires (you can\'t — you\'re embodied). It\'s
 When you do this, the fires don\'t bind you. They become tools for creative expression rather than karmic traps.
       `,
       keyTakeaway: 'Your life cycles through five "fires" of karma: intention → momentum → action → habit → identity → new intentions. Conscious navigation is liberation.',
-      actionItem: 'Map a current habit (good or bad) through the five fires. Where did it start (intention)? How did it gain momentum? When did it become automatic? How has it shaped your identity?',
-      quiz: {
-          question: 'What is the modern equivalent of the "five fires" model?',
-          options: [
-            'The five stages of grief',
-            'A feedback loop: intention → action → habit → identity → new intentions',
-            'The five elements of nature',
-            'The five senses through which we experience reality'
-          ],
-          correct: 1,
-          explanation: 'The five fires describe how consciousness cycles through different states, creating karmic patterns. In modern terms: your intentions become actions, actions become habits, habits form identity, and identity shapes new intentions.'
-        }
-    }
-  },
-  {
-    id: 'upan-054',
-    title: 'Chandogya Knowledge Check',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Time to test your understanding of the Chandogya Upanishad\'s revolutionary teachings. These aren\'t trivia questions — they\'re designed to reveal whether you\'ve grasped the practical implications.',
-      mainContent: `
-## What This Quiz Tests
-
-- Recognition of "Tat Tvam Asi" beyond intellectual knowledge
-- Understanding the honey doctrine and its applications
-- Ability to apply the salt-in-water method to your own awareness
-- Comprehension of the five fires model for behavior change
-
-## Why This Matters
-
-Upanishadic knowledge isn\'t academic. If you can\'t apply these frameworks to your career, relationships, and personal growth, you haven\'t actually learned them — you\'ve just memorized words.
-
-Take your time. Each question has implications for how you navigate your life.
-      `,
-      keyTakeaway: 'Knowledge of the Chandogya is measured by transformation, not information retention.',
-      quiz: {
-          question: 'A colleague takes credit for your idea in a meeting. Using "Tat Tvam Asi," what\'s the most aligned response?',
-          options: [
-            'Aggressively call them out — your ego deserves protection',
-            'Do nothing — it\'s all an illusion anyway (spiritual bypassing)',
-            'Recognize the same consciousness in both of you, then address the behavior clearly without personal attack',
-            'Meditate on it for a week before deciding'
-          ],
-          correct: 2,
-          explanation: '"Tat Tvam Asi" doesn\'t mean ignoring harmful behavior. It means recognizing shared consciousness while still setting boundaries. You can address the action without demonizing the person — because you see yourself in them.'
-        }
+      actionItem: 'Map a current habit (good or bad) through the five fires. Where did it start (intention)? How did it gain momentum? When did it become automatic? How has it shaped your identity?'
     }
   },
   {
@@ -6943,18 +6412,7 @@ Chanting "Tat Tvam Asi" = becoming the territory
 Sound is embodied philosophy. The Sama Veda students didn\'t debate consciousness — they **vibrated** as consciousness until the distinction collapsed.
       `,
       keyTakeaway: 'Sound is a direct technology for consciousness recognition, bypassing intellectual resistance through rhythm, vibration, and embodied practice.',
-      actionItem: 'Find a recording of "Om" chanting (YouTube: "Chandogya Udgitha"). Listen with headphones for 5 minutes. Notice what happens to your thoughts and nervous system.',
-      quiz: {
-          question: 'Why does the Chandogya emphasize sound and chanting over written philosophy?',
-          options: [
-            'Because most people were illiterate in ancient India',
-            'Because sound bypasses analytical mind and creates embodied knowledge through vibration',
-            'Because the Sama Veda priests wanted to maintain ritual control',
-            'Because music is more entertaining than dry philosophy'
-          ],
-          correct: 1,
-          explanation: 'Sound accesses consciousness directly through rhythm, breath, and vibration — bypassing intellectual resistance. You don\'t "understand" Om; you BECOME the vibration, making the teaching experiential rather than conceptual.'
-        }
+      actionItem: 'Find a recording of "Om" chanting (YouTube: "Chandogya Udgitha"). Listen with headphones for 5 minutes. Notice what happens to your thoughts and nervous system.'
     }
   },
   {
@@ -7043,18 +6501,7 @@ Eventually, "Tat Tvam Asi" stops being a teaching you apply and becomes **how yo
 That\'s when the Chandogya stops being philosophy and becomes your operating system.
       `,
       keyTakeaway: 'Recognizing the same consciousness in others isn\'t a belief — it\'s a perceptual skill that transforms every relationship you have.',
-      actionItem: 'Start the 48-hour challenge NOW. Set a phone reminder every 4 hours that says: "Same consciousness, different costume." Approach your next 10 interactions from this frame.',
-      quiz: {
-          question: 'What\'s the practical outcome of seeing "Tat Tvam Asi" in relationships?',
-          options: [
-            'You become a doormat who never stands up for yourself',
-            'Conflicts shift from ego defense to collaborative truth-exploration',
-            'You lose all sense of personal boundaries',
-            'You become enlightened and stop having any disagreements'
-          ],
-          correct: 1,
-          explanation: 'Recognizing shared consciousness doesn\'t erase differences or conflicts. It shifts the frame from "me vs. you" to "us exploring reality from different angles." You can still disagree strongly while seeing the same awareness in both positions.'
-        }
+      actionItem: 'Start the 48-hour challenge NOW. Set a phone reminder every 4 hours that says: "Same consciousness, different costume." Approach your next 10 interactions from this frame.'
     }
   }
 ];
@@ -7157,18 +6604,7 @@ This isn\'t about achieving enlightenment. It\'s about:
 Do this daily for 30 days, and you\'ll have more emotional resilience than 99% of people. Not through belief, but through **neuroplastic conditioning**.
       `,
       keyTakeaway: 'Shvetashvatara yoga isn\'t mysticism — it\'s a systematic technique for nervous system regulation and attention control, validated by modern neuroscience.',
-      actionItem: 'Do the 10-minute Shvetashvatara meditation right now. Set a timer. Don\'t read ahead until you\'ve actually done it. Track which "element" sensations you experience.',
-      quiz: {
-          question: 'Why does the Shvetashvatara specify keeping "three upper parts straight"?',
-          options: [
-            'It\'s a symbolic gesture of respect to the gods',
-            'Straight posture optimizes breathing, nerve function, and energy flow through biomechanics',
-            'Ancient Indians believed crooked posture was sinful',
-            'It makes you look more impressive while meditating'
-          ],
-          correct: 1,
-          explanation: 'Aligning chest, neck, and head isn\'t spiritual — it\'s biomechanical efficiency. This posture allows full diaphragm expansion, prevents vagus nerve compression, and optimizes spinal energy conduction.'
-        }
+      actionItem: 'Do the 10-minute Shvetashvatara meditation right now. Set a timer. Don\'t read ahead until you\'ve actually done it. Track which "element" sensations you experience.'
     }
   },
   {
@@ -7278,18 +6714,7 @@ The Gunas aren\'t mystical. They map to:
 The Shvetashvatara Upanishad gave you a **polyvagal theory framework** 2,500 years early.
       `,
       keyTakeaway: 'The three Gunas are energy state diagnostics: Tamas (inertia), Rajas (hyperactivity), Sattva (clarity). Conscious navigation beats unconscious cycling.',
-      actionItem: 'Do the Guna Audit right now. Score yourself on all three. Then pick ONE toolkit intervention to shift toward Sattva today. Track the result tonight.',
-      quiz: {
-          question: 'What is the correct understanding of Maya?',
-          options: [
-            'The world is a fake illusion that should be rejected',
-            'Maya is the creative power of consciousness to express in infinite forms',
-            'Maya is a goddess who tricks people',
-            'Maya means you should avoid all worldly involvement'
-          ],
-          correct: 1,
-          explanation: 'Maya isn\'t "illusion" meaning fake — it\'s the creative capacity of consciousness to manifest as diverse forms. Like water expressing as ice, steam, or liquid. All real, all temporary, all the same underlying essence.'
-        }
+      actionItem: 'Do the Guna Audit right now. Score yourself on all three. Then pick ONE toolkit intervention to shift toward Sattva today. Track the result tonight.'
     }
   },
   {
@@ -7371,52 +6796,7 @@ But what gets dismantled isn\'t YOU — it\'s the false image you\'ve been defen
 What remains is **Kaivalya**: absolute independence, because nothing can threaten what you actually are.
       `,
       keyTakeaway: 'Kaivalya (absolute independence) isn\'t achieved through isolation, but through recognizing you were never the limited self you thought you were.',
-      actionItem: 'For 5 minutes, sit and ask repeatedly: "Who is aware of this thought? Who is aware of that sensation?" Notice you can\'t find a "who" — only awareness itself.',
-      quiz: {
-          question: 'What does Kaivalya actually mean?',
-          options: [
-            'Living alone in a cave to avoid worldly distractions',
-            'Absolute independence from the illusion of being a separate, limited self',
-            'Achieving supernatural powers through meditation',
-            'Renouncing all relationships and responsibilities'
-          ],
-          correct: 1,
-          explanation: 'Kaivalya is freedom from the false belief that you\'re a separate entity. You can have relationships, career, family — the independence is from the LIMITED SELF-CONCEPT, not from people or the world.'
-        }
-    }
-  },
-  {
-    id: 'upan-070',
-    title: 'Shvetashvatara & Kaivalya Knowledge Check',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Test your grasp of these two powerful Upanishads. Can you apply the Shvetashvatara\'s yoga technique? Can you recognize Kaivalya in your own experience? Let\'s find out.',
-      mainContent: `
-## What This Quiz Measures
-
-- Practical understanding of Shvetashvatara meditation technique
-- Ability to diagnose and shift Guna states
-- Recognition of Kaivalya beyond intellectual concepts
-- Integration of both texts into daily decision-making
-
-## The Standard
-
-Don\'t just answer correctly — notice if the teaching has shifted how you actually perceive your experience. That\'s the real test.
-      `,
-      keyTakeaway: 'Knowledge without transformation is just entertainment. These questions reveal whether the teachings have become lived experience.',
-      quiz: {
-          question: 'You\'re in a stressful meeting, feeling anxious and scattered. Using Shvetashvatara\'s method, what\'s the fastest intervention?',
-          options: [
-            'Internally chant Om while straightening your posture and deepening your breath',
-            'Leave the meeting to meditate for an hour',
-            'Visualize the five elements arising in your body',
-            'Recite all of Shvetashvatara Upanishad from memory'
-          ],
-          correct: 0,
-          explanation: 'The Shvetashvatara technique is portable: align posture (activates vagus nerve), use Om as mental anchor (focuses scattered attention), regulate breath (shifts nervous system). This can be done silently in any setting.'
-        }
+      actionItem: 'For 5 minutes, sit and ask repeatedly: "Who is aware of this thought? Who is aware of that sensation?" Notice you can\'t find a "who" — only awareness itself.'
     }
   },
   {
@@ -7501,18 +6881,7 @@ Your thoughts, identity, achievements — all temporary extensions of what you a
 When you know this, you create freely. Because you\'re not defending a web. You\'re expressing the infinite creativity of consciousness itself.
       `,
       keyTakeaway: 'Like a spider spinning and reabsorbing its web, consciousness creates your life from itself. You are the spider, not the web — free to create, inhabit, and release without loss of self.',
-      actionItem: 'Identify one thing you\'re clinging to (an identity, a project, a belief). Write: "I am the spider, not the web. If this dissolves, I remain." Notice what shifts emotionally.',
-      quiz: {
-          question: 'What is the core insight of the spider analogy?',
-          options: [
-            'Spiders are sacred creatures in Upanishadic philosophy',
-            'You should be as patient and hardworking as a spider',
-            'Consciousness creates experience from itself (like a spider spins web from its body) and can reabsorb it without loss',
-            'Life is a trap like a spider\'s web'
-          ],
-          correct: 2,
-          explanation: 'The spider doesn\'t import material — the web IS its essence temporarily extended. Consciousness doesn\'t "get" experiences from outside — it expresses AS experiences. And when they dissolve, nothing is lost; they return to the source.'
-        }
+      actionItem: 'Identify one thing you\'re clinging to (an identity, a project, a belief). Write: "I am the spider, not the web. If this dissolves, I remain." Notice what shifts emotionally.'
     }
   },
   {
@@ -7626,18 +6995,7 @@ If the ratio has shifted even 10% toward awareness, the roadmap worked.
 And you keep going. Because Kaivalya isn\'t a destination. It\'s the recognition that you\'ve always been free.
       `,
       keyTakeaway: 'Liberation isn\'t achieved through one insight — it\'s systematically integrated through consistent practice over 90 days, customized to your life.',
-      actionItem: 'Create your 90-day roadmap NOW. Open a new document. Fill in: (1) Your biggest current challenge, (2) Which Guna dominates your baseline, (3) Three daily practices from this level you\'ll commit to. Share it with one person for accountability.',
-      quiz: {
-          question: 'What\'s the purpose of tracking your daily practice?',
-          options: [
-            'To prove you\'re a disciplined person',
-            'To feel guilty when you miss a day',
-            'For pattern recognition — noticing which practices shift which Gunas under what conditions',
-            'To compete with others on meditation streaks'
-          ],
-          correct: 2,
-          explanation: 'Tracking isn\'t about perfectionism or comparison. It reveals patterns: "I\'m always Tamasic on Sundays" or "Meditation after exercise creates more Sattva than before." This data helps you customize your approach.'
-        }
+      actionItem: 'Create your 90-day roadmap NOW. Open a new document. Fill in: (1) Your biggest current challenge, (2) Which Guna dominates your baseline, (3) Three daily practices from this level you\'ll commit to. Share it with one person for accountability.'
     }
   }
 ];
@@ -7739,18 +7097,7 @@ Recognizing the shared roots helps: Buddhism, Jainism, Sikhism, and Vedanta aren
 **Week 3**: Notice: Did one frame work better for you? Why? That tells you something about your current attachments.
       `,
       keyTakeaway: 'Buddhism, Jainism, and Sikhism arose in dialogue with Upanishads — sometimes agreeing, sometimes diverging. Understanding the connections deepens all traditions.',
-      actionItem: 'Choose one teaching from Buddhism (no-self), Jainism (ahimsa), or Sikhism (Ik Onkar) that complements your Upanishadic practice. Research it for 20 minutes. How does it add to your understanding?',
-      quiz: {
-          question: 'What is the core difference between Upanishadic "Atman" and Buddhist "Anatta"?',
-          options: [
-            'Upanishads affirm a true self (pure awareness); Buddhism denies any fixed self whatsoever',
-            'Upanishads are atheist; Buddhism is theist',
-            'There is no difference — they teach the same thing',
-            'Upanishads are for monks; Buddhism is for laypeople'
-          ],
-          correct: 0,
-          explanation: 'Upanishads say "Atman (true self as awareness) = Brahman." Buddhism says "Anatta — no fixed self exists." They may point to the same reality using opposite language (affirm vs. deny), but the framing is genuinely different.'
-        }
+      actionItem: 'Choose one teaching from Buddhism (no-self), Jainism (ahimsa), or Sikhism (Ik Onkar) that complements your Upanishadic practice. Research it for 20 minutes. How does it add to your understanding?'
     }
   },
   {
@@ -7851,18 +7198,7 @@ Quoted Bhagavad Gita at the first atomic bomb test, and kept Upanishads on his d
 **The result**: Western philosophy got new tools. Not to replace Greek/Christian traditions, but to complete them.
       `,
       keyTakeaway: 'The Upanishads revolutionized Western philosophy, influencing Schopenhauer, Emerson, Huxley, and even quantum physicists who saw parallels between non-dualism and modern science.',
-      actionItem: 'Read one essay by Emerson ("The Over-Soul" or "Self-Reliance") or Schopenhauer\'s chapter on the Upanishads in "The World as Will and Representation." Notice the direct Upanishadic echoes.',
-      quiz: {
-          question: 'Why did Schopenhauer call the Upanishads "the consolation of my life"?',
-          options: [
-            'They were easy to read and relaxing',
-            'They confirmed and completed his philosophy that life is suffering rooted in illusory separation, offering the solution of recognizing unified consciousness',
-            'He wanted to seem exotic and intellectual',
-            'They proved Christianity wrong'
-          ],
-          correct: 1,
-          explanation: 'Schopenhauer already believed life is suffering due to blind Will (desire). The Upanishads showed him WHY (Maya/illusion of separation) and the SOLUTION (recognizing Atman = Brahman). They completed his system.'
-        }
+      actionItem: 'Read one essay by Emerson ("The Over-Soul" or "Self-Reliance") or Schopenhauer\'s chapter on the Upanishads in "The World as Will and Representation." Notice the direct Upanishadic echoes.'
     }
   },
   {
@@ -7993,18 +7329,7 @@ When you\'ve dis-identified from all five koshas, what remains?
 That\'s not a sixth kosha. That\'s what you\'ve always been.
       `,
       keyTakeaway: 'The five koshas are diagnostic layers: body, energy, mind, witness, bliss. You are none of them — you\'re the awareness in which all five appear.',
-      actionItem: 'Do the Kosha Audit right now. Score each layer 0-10. Identify your highest score. For 7 days, practice dis-identifying from that layer using the investigation prompts above.',
-      quiz: {
-          question: 'You\'re devastated because you gained weight. Which kosha are you over-identified with?',
-          options: [
-            'Pranamaya (energy sheath)',
-            'Annamaya (body sheath)',
-            'Manomaya (mental sheath)',
-            'Anandamaya (bliss sheath)'
-          ],
-          correct: 1,
-          explanation: 'Devastation over physical changes (weight, appearance, aging) indicates over-identification with Annamaya kosha (the body). The solution: "I have a body, but I am not ONLY the body. Awareness remains regardless of physical changes."'
-        }
+      actionItem: 'Do the Kosha Audit right now. Score each layer 0-10. Identify your highest score. For 7 days, practice dis-identifying from that layer using the investigation prompts above.'
     }
   },
   {
@@ -8113,54 +7438,7 @@ That\'s not a sixth kosha. That\'s what you\'ve always been.
 The Upanishads gave us the map. Neuroscience is confirming we read it correctly.
       `,
       keyTakeaway: 'Modern neuroscience validates Upanishadic meditation: reduced mind-wandering (DMN), increased focus (prefrontal cortex), decreased fear (amygdala), and measurable non-dual states (gamma waves).',
-      actionItem: 'Read one neuroscience study on meditation (search PubMed or Google Scholar for "meditation fMRI" or "mindfulness brain changes"). Notice how it confirms Upanishadic predictions made 3,000 years ago.',
-      quiz: {
-          question: 'What brain change occurs when you consistently practice Upanishadic meditation?',
-          options: [
-            'Your brain shrinks overall',
-            'Prefrontal cortex thickens (better focus), amygdala shrinks (less fear), DMN quiets (less mind-wandering)',
-            'You grow new neurons in the hippocampus only',
-            'No measurable changes occur'
-          ],
-          correct: 1,
-          explanation: 'Meditation creates measurable neuroplastic changes: thicker prefrontal cortex (attention/emotional regulation), smaller amygdala (reduced reactivity), and quieter Default Mode Network (less self-referential thought). These map directly to Upanishadic claims.'
-        }
-    }
-  },
-  {
-    id: 'upan-078',
-    title: 'Integration & Modern Relevance — Knowledge Check',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Final knowledge check: Can you connect Upanishadic wisdom to Buddhism, Western philosophy, psychology, and neuroscience? Can you apply the five koshas diagnostically? Let\'s test integration, not memorization.',
-      mainContent: `
-## What This Quiz Measures
-
-- Ability to compare Upanishads with Buddhism, Jainism, and Sikhism
-- Understanding how Western philosophers integrated Upanishadic ideas
-- Practical use of the five koshas for self-assessment
-- Recognition of neuroscience validating ancient practice
-
-## The Real Test
-
-Beyond correct answers: Has this level shifted how you see yourself in relation to other traditions, modern science, and your own psychological patterns?
-
-If yes, the Upanishads have become more than history. They\'ve become operational knowledge.
-      `,
-      keyTakeaway: 'True integration means using Upanishadic frameworks across domains — religion, philosophy, psychology, neuroscience — not just within one tradition.',
-      quiz: {
-          question: 'Your friend practices Buddhism and says "There is no self." You practice Upanishads and say "I am the Self (Atman)." Are you contradicting each other?',
-          options: [
-            'Yes — Buddhism and Upanishads are incompatible',
-            'Not necessarily — Buddhism denies the separate ego-self; Upanishads affirm pure awareness. Both dissolve the illusion of being a separate person.',
-            'Yes — one must be wrong',
-            'They\'re saying the exact same thing with no difference'
-          ],
-          correct: 1,
-          explanation: 'Buddhism\'s "no-self" targets the ego/personality. Upanishads\' "true Self" points to pure awareness beyond ego. Both dissolve the separate person — one by negation ("not this"), one by affirmation ("THIS is what you are"). Different fingers, same moon.'
-        }
+      actionItem: 'Read one neuroscience study on meditation (search PubMed or Google Scholar for "meditation fMRI" or "mindfulness brain changes"). Notice how it confirms Upanishadic predictions made 3,000 years ago.'
     }
   },
   {
@@ -8285,18 +7563,7 @@ If yes to 1 and 2, your synthesis is working. If yes to 3, you\'re integrating, 
 That\'s the Upanishadic spirit: **direct experience over secondhand belief**, always.
       `,
       keyTakeaway: 'The Upanishads are tools, not dogma. Your personal synthesis — which Mahavakya resonates, which practice works, which struggle remains — is your living philosophy.',
-      actionItem: 'Do the full reflection exercise NOW. Write your answers to all four prompts. This is your capstone for the entire Upanishads module. Don\'t skip it.',
-      quiz: {
-          question: 'What is the purpose of creating a personal Upanishadic synthesis?',
-          options: [
-            'To prove you studied the material thoroughly',
-            'To create an explicit, testable operating system for your life based on direct experience, not secondhand belief',
-            'To write something impressive to share on social media',
-            'To memorize the Upanishads better'
-          ],
-          correct: 1,
-          explanation: 'A personal synthesis makes your understanding EXPLICIT so you can live it, test it, and refine it. The Upanishads aren\'t meant to be believed — they\'re meant to be verified through direct experience and integrated into daily life.'
-        }
+      actionItem: 'Do the full reflection exercise NOW. Write your answers to all four prompts. This is your capstone for the entire Upanishads module. Don\'t skip it.'
     }
   },
   {
@@ -8426,18 +7693,7 @@ Not because you have all the answers. But because you can transmit the QUESTION 
 Answer that, and every Upanishad confirms: "Tat Tvam Asi — You Are That."
       `,
       keyTakeaway: 'The ultimate test: Can you write a modern wisdom dialogue that shifts someone\'s perspective? If yes, the Upanishads have moved from knowledge to embodied transmission.',
-      actionItem: 'Write your 500-800 word Upanishadic dialogue. Choose a real modern question. Use the structure: seeker asks → teacher reframes → analogy/experiment → insight → practice. Share it with one person who has that question.',
-      quiz: {
-          question: 'What makes a dialogue "Upanishadic" versus just philosophical conversation?',
-          options: [
-            'Using Sanskrit words and ancient language',
-            'Being very long and complex',
-            'Pointing the seeker to direct recognition of awareness through analogy and experiment, not just giving information',
-            'Quoting the original Upanishads frequently'
-          ],
-          correct: 2,
-          explanation: 'The Upanishadic METHOD is direct recognition via dialogue, analogy (salt in water, spider web), and experiential investigation ("Who is aware?"). It\'s not about language or length — it\'s about shifting from conceptual understanding to lived recognition.'
-        }
+      actionItem: 'Write your 500-800 word Upanishadic dialogue. Choose a real modern question. Use the structure: seeker asks → teacher reframes → analogy/experiment → insight → practice. Share it with one person who has that question.'
     }
   }
 ];

@@ -69,18 +69,7 @@ The most overlooked element is **feedback**. A study by the Harvard Business Rev
 3. **Close the loop** with confirmation questions
 4. **Anticipate receiver biases** and pre-address them`,
       keyTakeaway: 'Communication is not just about what you say -- it is a system of sender, message, channel, receiver, feedback, and noise. Mastering each component, especially channel selection and feedback loops, dramatically reduces misunderstanding.',
-      actionItem: 'Pick one important message you need to send today. Before sending it, write down: (1) your intent, (2) the best channel, (3) potential noise, and (4) how you will confirm the receiver understood.',
-      quiz: {
-        question: 'According to Mehrabian\'s actual research, when do listeners rely more on tone and facial expression than words?',
-        options: [
-          'When the speaker\'s words and tone are inconsistent',
-          'In all forms of communication at all times',
-          'Only during public speeches and presentations',
-          'When the listener is distracted by noise'
-        ],
-        correct: 0,
-        explanation: 'Mehrabian\'s 1971 study specifically found that tone and expression dominate word content only when there is inconsistency between verbal and nonverbal signals — not in all communication as commonly misquoted.'
-      }
+      actionItem: 'Pick one important message you need to send today. Before sending it, write down: (1) your intent, (2) the best channel, (3) potential noise, and (4) how you will confirm the receiver understood.'
     }
   },
   {
@@ -149,18 +138,7 @@ The balance of ethos, pathos, and logos should shift based on your audience:
 - **Expert audience** → Logos-heavy with strong evidence; ethos through peer credibility
 - **General audience** → Blend all three with pathos-driven storytelling anchored by data`,
       keyTakeaway: 'Aristotle\'s three appeals — ethos (credibility), pathos (emotion), and logos (logic) — remain the foundational framework for persuasion. The most effective communicators blend all three, adjusting the balance to their audience.',
-      actionItem: 'Think of a recent conversation where you tried to persuade someone. Identify which of the three appeals you used most. Now rewrite your key argument incorporating all three appeals in two to three sentences.',
-      quiz: {
-        question: 'Which of Aristotle\'s three appeals did he consider often the most powerful because it is based on trust?',
-        options: [
-          'Ethos — the character and credibility appeal',
-          'Pathos — the emotional appeal',
-          'Logos — the logical and evidence appeal',
-          'Kairos — the timing appeal'
-        ],
-        correct: 0,
-        explanation: 'Aristotle argued that ethos (character/credibility) is often the most effective appeal because audiences are most easily persuaded by speakers they trust and respect.'
-      }
+      actionItem: 'Think of a recent conversation where you tried to persuade someone. Identify which of the three appeals you used most. Now rewrite your key argument incorporating all three appeals in two to three sentences.'
     }
   },
   {
@@ -227,18 +205,7 @@ Worchel, Lee, and Adewole (1975) demonstrated that cookies from a nearly empty j
 
 Cialdini himself emphasizes that these principles should be used **ethically** — to guide people toward decisions that genuinely benefit them. Using these tools to manipulate or deceive erodes trust and, ultimately, your ethos.`,
       keyTakeaway: 'Cialdini\'s six principles — reciprocity, commitment, social proof, authority, liking, and scarcity — are cognitive shortcuts the brain uses to make decisions. Ethical use of these principles makes your communication dramatically more persuasive.',
-      actionItem: 'Review the last email or message where you made a request. Identify which (if any) of Cialdini\'s six principles you used. Now rewrite the message to incorporate at least two additional principles.',
-      quiz: {
-        question: 'In the hotel towel study, what type of sign was most effective at increasing towel reuse?',
-        options: [
-          'A sign referencing what guests in the same room had done (localized social proof)',
-          'A sign with an environmental appeal about saving the planet',
-          'A sign with a picture of the hotel manager asking for compliance',
-          'A sign offering a discount for reusing towels'
-        ],
-        correct: 0,
-        explanation: 'The most effective sign used localized social proof — stating that "75% of guests who stayed in this room reused their towels." Specific, localized social proof outperformed both generic social proof and environmental appeals by 33%.'
-      }
+      actionItem: 'Review the last email or message where you made a request. Identify which (if any) of Cialdini\'s six principles you used. Now rewrite the message to incorporate at least two additional principles.'
     }
   },
   {
@@ -378,18 +345,7 @@ The primacy effect applies equally to written communication:
 
 Avoid opening with: your name, your resume, an apology, or a complaint about the weather. These waste the most psychologically powerful seconds of your entire presentation.`,
       keyTakeaway: 'First impressions form within 100 milliseconds and take eight positive encounters to override. By engineering your physical presence, vocal quality, opening words, and written openings, you can harness the primacy effect instead of being victimized by it.',
-      actionItem: 'Record yourself introducing yourself for 30 seconds (use your phone). Watch it back and evaluate: posture, eye contact, vocal tone, and opening words. Identify one specific improvement and practice it three times.',
-      quiz: {
-        question: 'According to the Willis and Todorov (2006) Princeton study, how quickly do people form first impressions of trustworthiness?',
-        options: [
-          'Within 100 milliseconds',
-          'Within 5 seconds',
-          'Within 30 seconds',
-          'Within 2 minutes'
-        ],
-        correct: 0,
-        explanation: 'Willis and Todorov\'s 2006 research demonstrated that people form judgments about trustworthiness, competence, and likeability within just 100 milliseconds of seeing a face — and longer evaluation time only increased confidence, not accuracy.'
-      }
+      actionItem: 'Record yourself introducing yourself for 30 seconds (use your phone). Watch it back and evaluate: posture, eye contact, vocal tone, and opening words. Identify one specific improvement and practice it three times.'
     }
   },
   {
@@ -530,18 +486,7 @@ When emotions run high, the amygdala can "hijack" rational thinking — what Gol
 
 > "When dealing with people, remember you are not dealing with creatures of logic, but creatures of emotion." — Dale Carnegie`,
       keyTakeaway: 'Every conversation operates on a content layer and an emotional layer. Mastering the three types of empathy — cognitive, emotional, and compassionate — and learning to read and respond to emotional cues gives you a decisive communication advantage.',
-      actionItem: 'In your next three conversations today, practice the FLEX model: (1) identify the emotion present before responding, (2) reflect back what you hear, (3) express your point authentically, (4) check if the emotional temperature shifted. Write down what you notice.',
-      quiz: {
-        question: 'According to the UCLA neuroimaging study by Lieberman et al. (2007), what happens when you put feelings into words (affect labeling)?',
-        options: [
-          'Amygdala activation is reduced by up to 50%',
-          'The prefrontal cortex shuts down temporarily',
-          'Stress hormones increase for approximately 30 seconds',
-          'Emotional empathy disappears for several minutes'
-        ],
-        correct: 0,
-        explanation: 'Lieberman\'s neuroimaging study found that affect labeling — putting feelings into words — reduced amygdala activation by up to 50%. This is why naming an emotion, either your own or someone else\'s, helps de-escalate emotionally charged situations.'
-      }
+      actionItem: 'In your next three conversations today, practice the FLEX model: (1) identify the emotion present before responding, (2) reflect back what you hear, (3) express your point authentically, (4) check if the emotional temperature shifted. Write down what you notice.'
     }
   },
   {
@@ -652,18 +597,7 @@ She won the contract. The CMO later told her: "You were the only one who showed 
 | All logos, no pathos | Rational but uninspiring | Add a story or vivid consequence |
 | All pathos, no logos | Emotional but unsubstantiated | Back every claim with evidence |`,
       keyTakeaway: 'The Persuasion Stack provides a repeatable, five-layer framework — audience understanding, credibility, emotional connection, evidence, and call to action — that integrates all the persuasion principles from this level into a practical tool you can use immediately.',
-      actionItem: 'Build a complete Persuasion Stack for a real challenge you are facing this week. Write out all five layers. Then deliver or send your persuasive message within 48 hours and note the response you receive.',
-      quiz: {
-        question: 'In the Persuasion Stack framework, what is the foundational layer (Layer 1) that everything else is built upon?',
-        options: [
-          'Audience Understanding — knowing who they are and what they need',
-          'Credibility & Trust — establishing why they should listen to you',
-          'Evidence & Logic — proving your case with data',
-          'Call to Action — telling them exactly what to do next'
-        ],
-        correct: 0,
-        explanation: 'Audience Understanding is the foundation of the Persuasion Stack because every other layer — credibility, emotional connection, evidence, and call to action — must be tailored to the specific audience. Without knowing your audience, even the best evidence and most compelling story will miss the mark.'
-      }
+      actionItem: 'Build a complete Persuasion Stack for a real challenge you are facing this week. Write out all five layers. Then deliver or send your persuasive message within 48 hours and note the response you receive.'
     }
   }
 ];
@@ -742,18 +676,7 @@ Before presenting any argument, ask yourself:
 - "Am I reasoning from a general rule to a specific case?" → Deduction. Make sure your premises are unassailable.
 - "Am I reasoning from specific examples to a general claim?" → Induction. Make sure your sample is large, representative, and free of cherry-picking.`,
       keyTakeaway: 'Deductive reasoning provides certainty when premises are true; inductive reasoning provides probability based on evidence. The strongest arguments combine both — using induction to establish facts and deduction to draw conclusions — while being transparent about which type you are using.',
-      actionItem: 'Take a position you recently argued for and identify whether you used deduction, induction, or both. If you used only one, rewrite the argument using the other type of reasoning as well. Notice how combining them strengthens your case.',
-      quiz: {
-        question: 'What is the key difference between deductive and inductive reasoning?',
-        options: [
-          'Deduction guarantees conclusions from true premises; induction provides probable conclusions from observations',
-          'Deduction uses emotions; induction uses logic',
-          'Deduction is always more persuasive than induction',
-          'Induction starts from general rules; deduction starts from specific examples'
-        ],
-        correct: 0,
-        explanation: 'Deductive reasoning moves from general premises to specific conclusions and guarantees truth if the premises are true and the form is valid. Inductive reasoning moves from specific observations to general conclusions and can only provide probable (not certain) conclusions.'
-      }
+      actionItem: 'Take a position you recently argued for and identify whether you used deduction, induction, or both. If you used only one, rewrite the argument using the other type of reasoning as well. Notice how combining them strengthens your case.'
     }
   },
   {
@@ -849,18 +772,7 @@ When you hear an argument that *feels* convincing but something seems off, ask t
 2. Does the conclusion logically follow from the premises?
 3. Are there alternative explanations being ignored?`,
       keyTakeaway: 'Logical fallacies are reasoning errors that sound convincing but crumble under scrutiny. By memorizing the twelve most common fallacies and practicing the three detection questions, you become both a sharper thinker and a more credible communicator.',
-      actionItem: 'Over the next 48 hours, identify at least three logical fallacies in the wild — in news articles, social media, meetings, or advertisements. Write down the fallacy type, the exact statement, and how you would counter it.',
-      quiz: {
-        question: 'Which logical fallacy involves misrepresenting someone\'s argument to make it easier to attack?',
-        options: [
-          'Straw Man',
-          'Ad Hominem',
-          'Red Herring',
-          'False Dichotomy'
-        ],
-        correct: 0,
-        explanation: 'The Straw Man fallacy involves distorting or misrepresenting someone\'s argument into a weaker version that is easier to attack, rather than engaging with the actual position. It is distinct from Ad Hominem (attacking the person) or Red Herring (introducing an irrelevant topic).'
-      }
+      actionItem: 'Over the next 48 hours, identify at least three logical fallacies in the wild — in news articles, social media, meetings, or advertisements. Write down the fallacy type, the exact statement, and how you would counter it.'
     }
   },
   {
@@ -958,18 +870,7 @@ The Toulmin Model makes your reasoning **transparent**. It forces you to ask:
 
 Most weak arguments fail at the warrant level — the evidence does not actually connect to the claim, or the connection requires assumptions the speaker has not examined.`,
       keyTakeaway: 'The Toulmin Model breaks every argument into six parts — claim, grounds, warrant, backing, qualifier, and rebuttal. The most commonly neglected and most vulnerable component is the warrant: the logical bridge between your evidence and your conclusion.',
-      actionItem: 'Take the strongest argument you have made recently at work or in a personal decision. Map it to the six Toulmin components. Identify which parts were missing or implicit. Rewrite the argument with all six components made explicit.',
-      quiz: {
-        question: 'In the Toulmin Model, what is the "warrant"?',
-        options: [
-          'The logical bridge connecting evidence (grounds) to the claim',
-          'The evidence and data supporting the claim',
-          'The conditions under which the claim might not hold',
-          'The degree of certainty attached to the claim'
-        ],
-        correct: 0,
-        explanation: 'The warrant is the often-unstated logical assumption that connects the grounds (evidence) to the claim (conclusion). It answers the question: "Why does this evidence support this conclusion?" It is the most vulnerable part of an argument because it is frequently left implicit.'
-      }
+      actionItem: 'Take the strongest argument you have made recently at work or in a personal decision. Map it to the six Toulmin components. Identify which parts were missing or implicit. Rewrite the argument with all six components made explicit.'
     }
   },
   {
@@ -1140,18 +1041,7 @@ Now you must engage with *this* version. Your response might be: "I acknowledge 
 
 Even when you are not in a debate, steel-manning is a powerful **thinking tool**. Before making any major decision, steel-man the alternative. Before committing to a strategy, steel-man the opposite strategy. This practice, which investor **Charlie Munger** calls "inversion," consistently leads to better outcomes because it forces you to confront the best reasons you might be wrong.`,
       keyTakeaway: 'Steel-manning — presenting your opponent\'s argument in its strongest form before responding — builds your credibility, tests whether your own position holds up, lowers the other person\'s defenses, and produces more robust counter-arguments than attacking a straw man ever could.',
-      actionItem: 'Think of a disagreement you are currently in — at work, with a friend, or about a public issue. Write out the strongest possible version of the other person\'s position (3-5 sentences). Show it to them and ask if you captured it fairly. Then and only then, write your response.',
-      quiz: {
-        question: 'According to the research cited, how much more credible were debaters who acknowledged the strongest version of opposing arguments compared to those who attacked weakened versions?',
-        options: [
-          '31% more credible',
-          '10% more credible',
-          '55% more credible',
-          'No significant difference was found'
-        ],
-        correct: 0,
-        explanation: 'A study in Argumentation and Advocacy (2007) found that debaters who steel-manned — acknowledged and engaged with the strongest version of opposing arguments — were rated 31% more credible than those who attacked weakened (straw man) versions.'
-      }
+      actionItem: 'Think of a disagreement you are currently in — at work, with a friend, or about a public issue. Write out the strongest possible version of the other person\'s position (3-5 sentences). Show it to them and ask if you captured it fairly. Then and only then, write your response.'
     }
   },
   {
@@ -1360,18 +1250,7 @@ Choose a position you hold on a current debate at work or in your personal life.
 - At least 2 objections with rebuttals
 - Label whether your reasons are convergent or linked`,
       keyTakeaway: 'Argument maps are visual diagrams that make the structure of complex reasoning visible — revealing unsupported claims, unanswered objections, and weak links. Research shows that argument mapping improves critical thinking skills twice as fast as traditional logic training.',
-      actionItem: 'Take a significant decision you are currently facing. Draw an argument map on paper or a whiteboard with the claim at top, at least three reasons with evidence, and two objections with rebuttals. Use this map to identify the weakest point in your reasoning and strengthen it before acting.',
-      quiz: {
-        question: 'What is the difference between convergent and linked reasons in argument mapping?',
-        options: [
-          'Convergent reasons independently support a claim; linked reasons must work together and both are required',
-          'Convergent reasons are stronger; linked reasons are weaker',
-          'Convergent reasons use data; linked reasons use stories',
-          'There is no meaningful difference between them'
-        ],
-        correct: 0,
-        explanation: 'Convergent reasons each independently support a claim — if one is disproven, the others still stand. Linked reasons must work together to support the claim — if either is disproven, the support collapses. This distinction is critical for knowing how to attack and defend arguments.'
-      }
+      actionItem: 'Take a significant decision you are currently facing. Draw an argument map on paper or a whiteboard with the claim at top, at least three reasons with evidence, and two objections with rebuttals. Use this map to identify the weakest point in your reasoning and strengthen it before acting.'
     }
   },
   {
@@ -1483,18 +1362,7 @@ Before any important argument, verify:
 - [ ] My delivery follows a clear structure with a specific CTA
 - [ ] I have response strategies prepared for live pushback`,
       keyTakeaway: 'Constructing a persuasive real-world argument follows seven steps: crystallize the claim, gather three-source evidence, build Toulmin structure, steel-man the opposition, check for fallacies, structure your delivery, and prepare for live pushback. This repeatable process transforms ad hoc opinions into structured, defensible positions.',
-      actionItem: 'Choose a real argument you need to make in the next week — a proposal, a recommendation, a difficult conversation. Walk through all seven steps and write out each one. Deliver the argument using the structure in Step 6, and afterwards evaluate: which step was weakest? Strengthen it for next time.',
-      quiz: {
-        question: 'In the seven-step argument construction process, what is the "Three-Source Rule" in Step 2?',
-        options: [
-          'Gather evidence from at least three independent sources or types — quantitative, qualitative, and experiential',
-          'Cite at least three famous authors in your argument',
-          'Present your argument to three different people before finalizing it',
-          'Use three different logical fallacies to strengthen your case'
-        ],
-        correct: 0,
-        explanation: 'The Three-Source Rule requires gathering evidence from at least three independent sources or types — typically one quantitative (data/statistics), one qualitative (case study/expert testimony), and one experiential (personal or team experience). This protects against cherry-picking and creates a more robust evidence base.'
-      }
+      actionItem: 'Choose a real argument you need to make in the next week — a proposal, a recommendation, a difficult conversation. Walk through all seven steps and write out each one. Deliver the argument using the structure in Step 6, and afterwards evaluate: which step was weakest? Strengthen it for next time.'
     }
   }
 ];
@@ -1576,17 +1444,6 @@ Whether you\'re writing an email, delivering a quarterly review, or pitching an 
 When you answer these four questions, you have a story -- not just information.`,
       keyTakeaway: 'Every powerful story follows a three-act structure (setup, confrontation, resolution) containing five essential elements: character, setting, conflict, transformation, and stakes. This architecture mirrors how the human brain processes and retains narrative information.',
       actionItem: 'Take a recent presentation or email you wrote and identify the five story elements. Which ones are missing? Rewrite the opening paragraph to include a clear character, conflict, and stakes.',
-      quiz: {
-        question: 'According to Aristotle\'s three-act model, what is the primary purpose of Act II (Confrontation)?',
-        options: [
-          'Introduce the main character and establish the setting',
-          'Escalate tension by introducing obstacles and deepening complexity',
-          'Deliver the climax and reveal the transformation',
-          'Provide background exposition and context'
-        ],
-        correct: 1,
-        explanation: 'Act II (Confrontation) is where tension escalates through obstacles and complications. Act I handles setup and introductions, while Act III delivers the climax and resolution.'
-      },
     },
   },
   {
@@ -1659,17 +1516,6 @@ The critical shift in business storytelling is this: **you are not the hero of y
 Take your next presentation and map it to the Hero\'s Journey. Who is the hero (your audience)? What is their ordinary world? What call to adventure are you presenting? What mentor gift (your idea/product) do you offer? What transformation awaits?`,
       keyTakeaway: 'The Hero\'s Journey -- humanity\'s oldest story structure -- is a powerful framework for business communication when you position your audience as the hero and yourself as the mentor guide who provides the tools for transformation.',
       actionItem: 'Map your company\'s core value proposition onto the Hero\'s Journey. Write a one-paragraph version that casts your customer as the hero, your product/service as the mentor\'s gift, and the outcome as the reward after the ordeal.',
-      quiz: {
-        question: 'In the business adaptation of the Hero\'s Journey, who should be cast as the hero?',
-        options: [
-          'The CEO or company founder',
-          'The product or service being sold',
-          'The customer or audience',
-          'The sales team delivering the pitch'
-        ],
-        correct: 2,
-        explanation: 'Donald Miller and Nancy Duarte both emphasize that the customer or audience should be the hero. The company or presenter plays the role of the Mentor -- the guide who provides tools for the hero\'s transformation.'
-      },
     },
   },
   {
@@ -1803,17 +1649,6 @@ Finding titles tell the audience what to see in the data before they even look a
 Data stories that drive action always include a human element. Before showing a chart about customer churn, tell the story of one customer who left. Before presenting safety data, describe one incident. The human brain processes individual stories and aggregate data through different neural pathways -- you need both to create both understanding *and* motivation.`,
       keyTakeaway: 'Data storytelling combines quantitative evidence, clear visuals, and narrative context to transform numbers into decisions. Always answer "So what?", use finding titles instead of description titles, and anchor your data with a human story.',
       actionItem: 'Take a data presentation you\'ve recently given or received. Rewrite three chart titles as "finding titles" that communicate the insight, not just the category. Then write a one-paragraph narrative that connects the data to a specific human story.',
-      quiz: {
-        question: 'What does Cole Nussbaumer Knaflic identify as the three elements of data storytelling?',
-        options: [
-          'Charts, tables, and footnotes',
-          'Data, visuals, and narrative',
-          'Hypothesis, evidence, and conclusion',
-          'Numbers, percentages, and averages'
-        ],
-        correct: 1,
-        explanation: 'Knaflic defines data storytelling as the intersection of data (the evidence), visuals (charts and graphs that make patterns visible), and narrative (the story that gives data meaning and context). All three are required for effective data communication.'
-      },
     },
   },
   {
@@ -1901,17 +1736,6 @@ Avoid these common opening mistakes:
 Write three different opening hooks for the same presentation topic using three different techniques from the list above. Time yourself delivering each one -- aim for 15-30 seconds per hook. Notice which one *feels* most natural and which one creates the strongest emotional response.`,
       keyTakeaway: 'You have 30 seconds to capture your audience\'s attention. Seven proven hooks -- startling statistics, provocative questions, bold claims, vivid anecdotes, historical parallels, "imagine" scenarios, and strategic silence -- give you reliable ways to open with impact every time.',
       actionItem: 'Choose a presentation you\'ll give in the next month. Write opening hooks using at least three of the seven techniques. Test each by delivering it to a colleague and asking which one made them most curious to hear more.',
-      quiz: {
-        question: 'According to Dr. John Medina\'s research in Brain Rules, approximately how long do audiences take to decide whether a speaker is worth their attention?',
-        options: [
-          '5 seconds',
-          '30 seconds',
-          '2 minutes',
-          '5 minutes'
-        ],
-        correct: 1,
-        explanation: 'Dr. John Medina\'s research found that audiences make their attention decision within the first 30 seconds. In corporate settings, research by Dorie Clark suggests senior executives may form judgments even faster -- within 15 seconds.'
-      },
     },
   },
   {
@@ -1998,17 +1822,6 @@ You don\'t need to be a novelist to use emotional arcs. Here\'s how to apply ten
 Every "but" introduces tension. Every "therefore" provides cause-and-effect momentum. Together, they create the emotional oscillation that keeps audiences riveted.`,
       keyTakeaway: 'Effective communication follows deliberate emotional arcs -- oscillating between tension ("what is") and release ("what could be"). This rhythm triggers a neurochemical cycle of cortisol (attention) and dopamine (reward) that sustains engagement and dramatically increases message retention.',
       actionItem: 'Take a flat business narrative you\'ve recently delivered and rewrite it using the Sparkline technique. Identify three "what is" moments and three "what could be" moments, then arrange them in alternating sequence with escalating intensity.',
-      quiz: {
-        question: 'Which emotional arc did the University of Vermont researchers find to be the most commercially successful in storytelling?',
-        options: [
-          'Rags to Riches (steady rise)',
-          'Man in a Hole (fall then recovery)',
-          'Cinderella (rise, fall, rise)',
-          'Icarus (rise then fall)'
-        ],
-        correct: 2,
-        explanation: 'The Cinderella arc (rise, fall, rise) was found to be the most commercially successful emotional arc. Its combination of initial hope, devastating setback, and ultimate triumph creates the strongest emotional engagement in audiences.'
-      },
     },
   },
   {
@@ -2093,17 +1906,6 @@ If you can\'t articulate your throughline, you\'re not ready to give the talk.
 5. Write a closing that circles back to the opening`,
       keyTakeaway: 'The TED talk structure -- hook, context, core idea (throughline), turn, and landing -- is a proven architecture for 18-minute presentations. The key discipline is reducing your entire talk to a single idea expressible in 15 words or fewer.',
       actionItem: 'Write a TED-style throughline for an idea you\'re passionate about in 15 words or fewer. Then outline the five-part structure: your hook, context, three supporting points, the turn, and your closing. Time yourself delivering just the hook and closing -- together they should take under 3 minutes.',
-      quiz: {
-        question: 'According to Chris Anderson\'s TED coaching methodology, what is a "throughline"?',
-        options: [
-          'The opening hook that captures attention in the first 30 seconds',
-          'The single core idea that threads through the entire talk, expressible in 15 words or fewer',
-          'The transition between the data section and the storytelling section',
-          'The closing call to action that summarizes the key points'
-        ],
-        correct: 1,
-        explanation: 'Chris Anderson defines the throughline as the single core idea that connects every element of the talk, expressible in a sentence of 15 words or fewer. It is the organizing principle that determines what belongs in the talk and what must be cut.'
-      },
     },
   },
   {
@@ -2188,17 +1990,6 @@ Start with just **ten stories** -- one per category. Write the Story Card for ea
 Your stories already exist. Your experiences are already rich with meaning. The story bank simply ensures you can access them when it matters most.`,
       keyTakeaway: 'A Story Bank is a curated collection of personal stories organized into ten categories (origin, failure, mentor, customer, values, turning point, against the odds, discovery, connection, humor) with rehearsed openings and bridges, ready for immediate deployment in any communication situation.',
       actionItem: 'Create your first Story Bank with one story per category (ten total). For each, write a Story Card with the title, category, trigger situations, opening hook, key beats, bridge to message, and duration. Practice telling your three strongest stories out loud to a friend or colleague this week.',
-      quiz: {
-        question: 'What is Matthew Dicks\' "Homework for Life" practice?',
-        options: [
-          'Writing a 500-word essay about a childhood memory every week',
-          'Spending five minutes every evening noting the most storyworthy moment of the day',
-          'Recording a two-minute video diary before bed each night',
-          'Reading one chapter of a storytelling book every day for a year'
-        ],
-        correct: 1,
-        explanation: 'Matthew Dicks\' "Homework for Life" involves spending five minutes each evening writing down the most storyworthy moment of the day. After 30 days, he found he had accumulated more stories than he\'d identified in the previous five years of his life.'
-      },
     },
   },
 ];
@@ -2282,17 +2073,6 @@ This ritual transforms nervous energy into **commanding presence** by activating
 > "The most powerful person in the room is the one who is most comfortable with silence." -- Amy Cuddy`,
       keyTakeaway: 'Stage presence is built on three pillars: grounded stillness (planted feet, open posture, minimal fidgeting), spatial command (deliberate movement mapped to content), and the strategic use of pauses. Research shows gravitas accounts for 67% of executive presence, and it is communicated primarily through body language and silence.',
       actionItem: 'Practice the "home base" stance for five minutes while watching yourself in a mirror or recording video. Plant your feet, open your chest, and practice speaking three sentences with a deliberate two-second pause after each one. Notice how stillness changes the weight of your words.',
-      quiz: {
-        question: 'According to Sylvia Ann Hewlett\'s research on executive presence, which pillar has the greatest impact?',
-        options: [
-          'Communication skills (speaking, eye contact, reading the room)',
-          'Appearance (grooming and physical presentation)',
-          'Gravitas (confidence, composure, decisiveness)',
-          'Technical expertise (domain knowledge and credentials)'
-        ],
-        correct: 2,
-        explanation: 'Hewlett\'s research with 4,000 professionals found that gravitas -- confidence, composure under pressure, and decisiveness -- accounts for 67% of executive presence. Communication accounts for 28%, and appearance only 5%.'
-      },
     },
   },
   {
@@ -2377,17 +2157,6 @@ You can do the same. Take your next presentation script and mark it with:
 - **Rushing**: Speaking faster when nervous. Consciously slow down -- you\'re always speaking faster than you think.`,
       keyTakeaway: 'Vocal variety operates across four dimensions: pace (speed of delivery), pitch (high/low register), power (volume), and pause (strategic silence). Mastering all four transforms monotone delivery into a dynamic instrument that holds attention, conveys emotion, and projects authority.',
       actionItem: 'Record yourself reading a one-minute passage in your normal speaking voice. Then re-record it three times: once emphasizing pace variation, once emphasizing pitch variation, and once emphasizing volume variation. Compare all four recordings and notice which dimension makes the biggest difference.',
-      quiz: {
-        question: 'According to Duke University research, what characteristic of a CEO\'s voice correlated with managing larger companies?',
-        options: [
-          'Speaking at a faster pace',
-          'Using more vocal variety overall',
-          'Having a lower-pitched voice',
-          'Speaking at higher volume'
-        ],
-        correct: 2,
-        explanation: 'Duke University research (2013) found that CEOs with lower-pitched voices managed larger companies and earned more. Lower pitch conveys authority, confidence, and gravitas -- qualities associated with leadership.'
-      },
     },
   },
   {
@@ -2560,17 +2329,6 @@ The most effective long-term treatment for speaking anxiety is **graduated expos
 Each successful exposure rewires the amygdala, teaching it that public speaking is not a survival threat.`,
       keyTakeaway: 'Speaking anxiety peaks in the first 2-5 minutes and then naturally subsides. The most effective strategy is reappraisal -- relabeling anxiety as excitement (they share identical physiology). Combine this with the physiological sigh, preparation of openings and closings (not full scripts), and graduated exposure for long-term desensitization.',
       actionItem: 'Before your next presentation or meeting where you\'ll speak, use the five-minute pre-performance protocol. Afterward, rate your anxiety on a 1-10 scale at the start and at the 5-minute mark. Track this over five speaking events to observe your desensitization curve.',
-      quiz: {
-        question: 'What did Alison Wood Brooks\' Harvard research find was more effective than trying to "calm down" before a high-pressure speaking situation?',
-        options: [
-          'Practicing deep meditation for 20 minutes',
-          'Reappraising the anxiety as excitement by saying "I am excited"',
-          'Avoiding thinking about the audience entirely',
-          'Memorizing the entire speech word for word'
-        ],
-        correct: 1,
-        explanation: 'Brooks found that reappraising anxiety as excitement ("I am excited") was more effective than trying to calm down because anxiety and excitement share nearly identical physiological signatures. Shifting the cognitive label is easier than changing the body\'s arousal state.'
-      },
     },
   },
   {
@@ -2672,17 +2430,6 @@ Sometimes you genuinely don\'t know the answer. The worst response is to fake it
 Admitting what you don\'t know -- confidently and with a plan -- builds more trust than a fumbled guess ever could.`,
       keyTakeaway: 'Impromptu speaking mastery comes from internalizing frameworks -- PREP, What/So What/Now What, Problem-Solution-Benefit, Past-Present-Future, and the Story Pivot -- that organize your thoughts in real time. Combined with a two-second pause before responding, these structures make "thinking on your feet" a trainable skill, not a talent.',
       actionItem: 'This week, practice one framework per day in your normal conversations. Monday: use PREP when answering a question in a meeting. Tuesday: use What/So What/Now What for a status update. Continue through the week. By Friday, notice which framework feels most natural.',
-      quiz: {
-        question: 'In Matt Abrahams\' PREP framework for impromptu speaking, what does the acronym stand for?',
-        options: [
-          'Problem, Resolution, Evidence, Plan',
-          'Point, Reason, Example, Point',
-          'Prepare, Rehearse, Execute, Present',
-          'Position, Rationale, Elaboration, Proposal'
-        ],
-        correct: 1,
-        explanation: 'PREP stands for Point (state your position), Reason (give one reason why), Example (provide a specific example), Point (restate your position). It\'s a 30-60 second structure ideal for meetings, interviews, and Q&A situations.'
-      },
     },
   },
   {
@@ -2784,17 +2531,6 @@ Before finalizing your deck, apply this test to every single slide:
 5. Is the **text** six words or fewer?`,
       keyTakeaway: 'Effective slides amplify your message rather than competing with it. Follow the Assertion-Evidence model (sentence headlines with supporting visuals), limit each slide to one idea, replace bullet points with images, and remember that if your slides work without you, they\'re a document, not a presentation.',
       actionItem: 'Take your most recent slide deck and apply the Slide Audit Test to every slide. Redesign the three worst offenders using the Assertion-Evidence model: change each title to a complete assertion sentence and replace bullet points with a single supporting visual.',
-      quiz: {
-        question: 'What did research on the Assertion-Evidence slide model find compared to traditional bullet-point slides?',
-        options: [
-          'No significant difference in audience retention',
-          'Audience retention improved by up to 23%',
-          'Audiences preferred bullet points for technical content',
-          'Presenters spoke 30% faster with visual slides'
-        ],
-        correct: 1,
-        explanation: 'Research by Dr. Michael Alley at Penn State found that the Assertion-Evidence model (sentence headlines with visual evidence) improved audience retention by up to 23% compared to traditional bullet-point slides.'
-      },
     },
   },
   {
@@ -2874,17 +2610,6 @@ Great speakers continuously **read the room** and adjust:
 The ability to sense audience energy and respond in real time is the hallmark of a truly masterful speaker.`,
       keyTakeaway: 'Twelve engagement techniques -- from shows of hands and think-pair-share to live polling and collective challenges -- transform passive audiences into active participants. Plan interaction points every 5-7 minutes, and continuously read the room to deploy the right technique at the right moment.',
       actionItem: 'Map your next presentation with at least four engagement touchpoints using the Engagement Map format. Practice the transitions into and out of each interactive moment -- the smoothness of these transitions determines whether engagement feels natural or awkward.',
-      quiz: {
-        question: 'What did Dr. Eric Mazur\'s research at Harvard find about interactive lectures compared to traditional lectures?',
-        options: [
-          'Students preferred traditional lectures but learned the same amount',
-          'Interactive lectures took twice as long to cover the same material',
-          'Students in interactive lectures scored two standard deviations higher on tests',
-          'There was no measurable difference in learning outcomes'
-        ],
-        correct: 2,
-        explanation: 'Dr. Eric Mazur found that students in interactive lectures scored two standard deviations higher on tests than students in traditional lectures -- a dramatic improvement that applies equally to business presentations and workshops.'
-      },
     },
   },
   {
@@ -2988,17 +2713,6 @@ Jobs\' Stanford commencement closed with: "Stay Hungry. Stay Foolish." Three wor
 These ten principles are not historical curiosities. They are **active tools** that work in boardrooms, classrooms, stages, and video calls. The greatest speakers didn\'t break the rules of communication -- they mastered them.`,
       keyTakeaway: 'The greatest speakers in history -- Churchill, King, and Jobs -- mastered timeless principles: the rule of three, simple diction, anaphora, the Sparkline oscillation, concrete imagery, escalating reveals, essential distillation, live demonstration, and memorable closings. These are not talents but learnable techniques that work in any speaking context.',
       actionItem: 'Choose one speech from each master (Churchill\'s "We Shall Fight on the Beaches," King\'s "I Have a Dream," and Jobs\' 2005 Stanford commencement). Watch or read each one and annotate it, identifying every instance of the techniques described in this lesson. Then apply your three favorite techniques to your next presentation.',
-      quiz: {
-        question: 'What rhetorical device did Martin Luther King Jr. use when he repeated "I have a dream that..." eight times in his famous speech?',
-        options: [
-          'Tricolon (the Rule of Three)',
-          'Anaphora (repetition of a phrase at the beginning of successive clauses)',
-          'Epistrophe (repetition at the end of successive clauses)',
-          'Chiasmus (reversed word order in parallel phrases)'
-        ],
-        correct: 1,
-        explanation: 'King\'s repetition of "I have a dream that..." at the beginning of successive clauses is called anaphora. This rhetorical device creates rhythm, builds emotional momentum, and ensures the core message is absorbed even if the audience misses individual words.'
-      },
     },
   },
 ];
@@ -3094,17 +2808,6 @@ Before sending any email, ask yourself: *Can the reader understand what I need a
 Professional email isn\'t about following rigid rules -- it\'s about **respecting the reader\'s time** while ensuring your message achieves its purpose.`,
       keyTakeaway: 'Effective emails have five elements: a specific subject line, a direct opening, an inverted-pyramid body with formatting, one clear call to action, and a brief close. Every element exists to reduce friction between your message and the reader\'s response.',
       actionItem: 'Find three emails you sent in the past week. Rewrite their subject lines using the front-loaded action format. Then check each body: does it pass the "reply within 5 seconds" test?',
-      quiz: {
-        question: 'According to the Boomerang research standard for email subject lines, what is the recommended maximum character count to avoid mobile truncation?',
-        options: [
-          '50 characters',
-          '100 characters',
-          '75 characters',
-          '30 characters'
-        ],
-        correct: 0,
-        explanation: 'Subject lines should stay under 50 characters because mobile devices truncate beyond this length, and a large percentage of emails are now read on mobile first.'
-      },
     },
   },
   {
@@ -3183,17 +2886,6 @@ Amazon\'s six-page memo format has become legendary in business culture. The key
 Whether you adopt this exact format or not, the underlying principle is universal: **writing is thinking made visible**. If your writing is muddled, your thinking is muddled.`,
       keyTakeaway: 'Business writing that commands respect rests on four pillars: clarity (say exactly what you mean), structure (architect before you write using frameworks like SCR), authority (state recommendations backed by evidence), and brevity (every sentence earns its place).',
       actionItem: 'Take a recent business document you wrote -- an email, report, or proposal. Apply the Situation-Complication-Resolution framework to restructure the opening. Then run the "So What?" test on every paragraph and cut anything that fails.',
-      quiz: {
-        question: 'What is the Situation-Complication-Resolution (SCR) framework primarily associated with?',
-        options: [
-          'Amazon\'s six-page memo culture',
-          'Barbara Minto\'s Pyramid Principle used at McKinsey',
-          'Hemingway\'s writing methodology',
-          'Harvard Business Review\'s editorial style'
-        ],
-        correct: 1,
-        explanation: 'The SCR framework comes from Barbara Minto\'s Pyramid Principle, which became the standard for structured business writing at McKinsey and other major consulting firms.'
-      },
     },
   },
   {
@@ -3281,17 +2973,6 @@ Decision-makers rarely read proposals linearly. They scan. Design for scanning:
 A proposal that looks easy to read *is* easy to approve.`,
       keyTakeaway: 'Winning proposals mirror the reader\'s problem first, quantify the stakes of inaction, then present your solution as the natural bridge to their desired future state. The structure moves from their pain to your proof, with pricing anchored against the cost of doing nothing.',
       actionItem: 'Write a one-page mini-proposal for something you want approved at work or in a personal project. Use the seven-part structure: problem, impact, solution, methodology, evidence, investment, and next steps. Focus especially on the problem statement -- can you articulate the reader\'s pain better than they would?',
-      quiz: {
-        question: 'According to the persuasive proposal framework, what should the FIRST section of a proposal focus on?',
-        options: [
-          'Your solution and its features',
-          'The reader\'s problem, articulated precisely',
-          'Your credentials and past experience',
-          'Pricing and investment details'
-        ],
-        correct: 1,
-        explanation: 'The first section should be a Problem Statement (The Mirror) that articulates the reader\'s pain better than they could themselves. This builds trust immediately and positions everything that follows as a natural resolution.'
-      },
     },
   },
   {
@@ -3377,17 +3058,6 @@ Winston Churchill\'s famous wartime memo to his staff: **"Report to me on one sh
 Brevity is not the absence of effort. It is the *result* of it.`,
       keyTakeaway: 'Brevity is intellectual rigor made visible. Hemingway\'s iceberg theory, combined with practical techniques like the three-pass compression method, transforms bloated writing into powerful prose. Short sentences, simple words, no adverbs, and ruthless cutting are the tools of the craft.',
       actionItem: 'Take a recent email or document you wrote (at least 300 words). Apply the three-pass compression technique: first cut redundancy, then cut qualifiers, then cut any sentence that doesn\'t advance understanding. Measure the word count reduction -- aim for at least 30%.',
-      quiz: {
-        question: 'According to cognitive scientist Nelson Cowan\'s research, how many chunks of information can working memory hold at one time?',
-        options: [
-          'About seven (plus or minus two)',
-          'About four',
-          'About twelve',
-          'About two'
-        ],
-        correct: 1,
-        explanation: 'Cowan\'s 2001 research revised the older estimate of 7 plus/minus 2 (Miller, 1956) down to approximately four chunks. This is why brevity matters -- every unnecessary word competes for extremely limited cognitive space.'
-      },
     },
   },
   {
@@ -3466,17 +3136,6 @@ Take any complex topic you\'re working on and write it as a five-sentence execut
 The discipline of executive summary writing doesn\'t just make you a better writer. It makes you a better **thinker**. The inability to summarize is almost always a symptom of unclear thinking, not insufficient writing skill.`,
       keyTakeaway: 'An executive summary is a standalone decision document, not an introduction. Use the BLUF (Bottom Line Up Front) method: state your conclusion first, support it with data, and end with a specific ask. Five sentences should cover context, problem, recommendation, evidence, and required action.',
       actionItem: 'Choose a project or initiative you\'re involved in. Write a five-sentence executive summary using the exact format outlined: Context, Problem, Recommendation, Evidence, Ask. Read it aloud and ensure it takes under 30 seconds. Then apply the "airplane test" -- could someone make a decision from this alone?',
-      quiz: {
-        question: 'What does BLUF stand for in professional communication?',
-        options: [
-          'Bottom Line Up Front',
-          'Brief Layout of Underlying Facts',
-          'Business Language for Universal Formatting',
-          'Baseline Logic of Unified Feedback'
-        ],
-        correct: 0,
-        explanation: 'BLUF stands for Bottom Line Up Front, a communication technique borrowed from military writing that puts the conclusion or recommendation at the very beginning so the reader never has to hunt for the main point.'
-      },
     },
   },
   {
@@ -3659,17 +3318,6 @@ Practical steps to become a ruthless editor:
 > "Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away." -- Antoine de Saint-Exupery`,
       keyTakeaway: 'Ruthless editing operates on four levels: structural (sections), paragraph (groups of sentences), sentence (individual sentences), and word (individual word choices). The 24-hour rule, reverse outline technique, and a target of 30-50% reduction transform mediocre first drafts into powerful final documents.',
       actionItem: 'Take a piece of writing you\'ve done recently (500+ words). Apply the four-level editing process in order: structural, paragraph, sentence, word. Track how many words you cut at each level. Your goal is a 30% total reduction without losing any meaning.',
-      quiz: {
-        question: 'In the four-level editing process, what is the correct order of editing passes?',
-        options: [
-          'Word, Sentence, Paragraph, Structural',
-          'Structural, Paragraph, Sentence, Word',
-          'Sentence, Word, Structural, Paragraph',
-          'Paragraph, Sentence, Word, Structural'
-        ],
-        correct: 1,
-        explanation: 'The four-level editing process works from macro to micro: Structural (the architect), Paragraph (the surgeon), Sentence (the jeweler), and Word (the minimalist). Starting at the structural level prevents you from polishing sentences that might get cut entirely.'
-      },
     },
   },
   {
@@ -3770,17 +3418,6 @@ After completing all tasks, write a brief reflection:
 The goal of this mastery lab isn\'t perfection -- it\'s **integration**. Real-world writing doesn\'t happen in isolated skill drills. It requires you to simultaneously deploy clarity, brevity, structure, persuasion, and tone in every single piece you write. The more you practice this integration, the more automatic it becomes.`,
       keyTakeaway: 'Written communication mastery comes from integrating all skills simultaneously: email craft, business writing structure, persuasive framing, Hemingway-level brevity, executive summary discipline, tone calibration, and ruthless editing. Practice the integration through realistic scenarios that require deploying every tool in your arsenal.',
       actionItem: 'Complete all four tasks in the mastery lab using a real project or initiative from your professional life. Set a timer for 45 minutes total. After the self-edit pass, share your work with a trusted colleague and ask for honest feedback on clarity, brevity, and persuasiveness.',
-      quiz: {
-        question: 'In the mastery lab scenario, what is the ROI calculation for the proposed AI triage system in the first year?',
-        options: [
-          'Costs $200K, saves $900K -- a net gain of $700K',
-          'Costs $900K, saves $1.2M -- a net gain of $300K',
-          'Costs $200K, saves $1.2M -- a net gain of $1M',
-          'Costs $350K, saves $900K -- a net gain of $550K'
-        ],
-        correct: 0,
-        explanation: 'The AI triage system costs $200K to deploy but saves $900K in the first year, resulting in a net gain of $700K. This represents a 350% ROI -- exactly the kind of quantified impact that makes proposals persuasive.'
-      },
     },
   },
 ];
@@ -3868,17 +3505,6 @@ Consider this scenario: Your direct report has been consistently missing deadlin
 This approach confronts the problem while preserving the relationship.`,
       keyTakeaway: 'Crucial conversations occur when stakes are high, opinions differ, and emotions run strong -- exactly when our brains sabotage us through amygdala hijack. The Patterson framework keeps dialogue open through seven principles: start with heart, learn to look, make it safe, master your stories, STATE your path, explore others\' paths, and move to action.',
       actionItem: 'Identify one crucial conversation you\'ve been avoiding. Write down: (1) What do I really want for myself, the other person, and the relationship? (2) What are the observable facts (not my interpretations)? (3) What story am I telling myself about the situation? This preparation alone will transform how you enter the conversation.',
-      quiz: {
-        question: 'According to the Crucial Conversations framework, what are the three conditions that make a conversation "crucial"?',
-        options: [
-          'High stakes, varying opinions, and strong emotions',
-          'Multiple participants, formal setting, and written agenda',
-          'Authority imbalance, time pressure, and unclear goals',
-          'Public setting, career implications, and past conflict'
-        ],
-        correct: 0,
-        explanation: 'Patterson et al. define a crucial conversation by three simultaneous conditions: stakes are high, opinions vary, and emotions run strong. It\'s the combination of all three that makes these conversations so challenging and so important.'
-      },
     },
   },
   {
@@ -3966,17 +3592,6 @@ When someone hears blame or criticism, the amygdala activates and they shift int
 This doesn\'t mean NVC is passive or weak. Rosenberg used it to mediate between warring factions. It\'s a framework for being **radically honest** while remaining **radically compassionate** -- simultaneously.`,
       keyTakeaway: 'Nonviolent Communication follows four steps: Observation (what happened, without judgment), Feeling (your genuine emotion, without blame), Need (the universal human need underneath), and Request (a specific, positive, actionable ask). This structure bypasses the brain\'s threat response and activates empathy, making honest communication possible even in intense conflict.',
       actionItem: 'Think of a recent situation where you felt frustrated with someone. Write out the NVC four-step statement: "When I [observation], I feel [feeling] because I need [need]. Would you be willing to [request]?" Check each component: Is the observation free of evaluation? Is the feeling a genuine emotion (not a faux feeling)? Is the need universal? Is the request specific and positive?',
-      quiz: {
-        question: 'Which of the following is an example of a "faux feeling" in NVC -- a thought disguised as a feeling that contains implicit blame?',
-        options: [
-          'I feel anxious',
-          'I feel manipulated',
-          'I feel sad',
-          'I feel overwhelmed'
-        ],
-        correct: 1,
-        explanation: '"I feel manipulated" is a faux feeling because it implies the other person is manipulating you -- it contains a judgment about their behavior. A genuine NVC feeling would be "I feel confused and wary," which describes your internal state without accusing the other person.'
-      },
     },
   },
   {
@@ -4070,17 +3685,6 @@ Replace the internal monologue "How dare they" with "How interesting -- what mig
 Defensiveness is not weakness -- it\'s a deeply human response. But learning to **notice it, name it, and navigate through it** is one of the most powerful communication skills you can develop.`,
       keyTakeaway: 'Defensiveness is the ego\'s immune response that destroys productive dialogue. De-escalate others by acknowledging their perspective, separating identity from behavior, using "I" statements, and asking genuine questions. Manage your own defensiveness through the 6-second pause and the curiosity shift -- replacing "How dare they" with "What might be true?"',
       actionItem: 'For the next week, practice the 6-second pause whenever you feel defensiveness rising. After each instance, journal: (1) What was the trigger? (2) What story did my brain create? (3) What would have been my default response? (4) What did I choose instead? Track patterns to identify your most common defensive triggers.',
-      quiz: {
-        question: 'According to John Gottman\'s research, what are the "Four Horsemen of the Apocalypse" that predict relationship failure with 93.6% accuracy?',
-        options: [
-          'Anger, sadness, fear, and disgust',
-          'Criticism, contempt, defensiveness, and stonewalling',
-          'Avoidance, aggression, manipulation, and dishonesty',
-          'Blame, shame, denial, and withdrawal'
-        ],
-        correct: 1,
-        explanation: 'Gottman identified criticism, contempt, defensiveness, and stonewalling as the four communication patterns that predict relationship failure with 93.6% accuracy. Defensiveness is particularly destructive because it escalates every conflict rather than resolving it.'
-      },
     },
   },
   {
@@ -4166,17 +3770,6 @@ Apply SBI + Feedforward to these situations:
 For each, write out the full Situation, Behavior, Impact, and a Feedforward suggestion.`,
       keyTakeaway: 'Effective feedback uses the SBI model (Situation-Behavior-Impact) to stay specific and observable, then pivots to Feedforward for actionable next steps. Deliver within 24 hours but not within 7 seconds, always in private for corrections, and aim for Radical Candor -- the intersection of honest challenge and genuine care.',
       actionItem: 'This week, deliver one piece of corrective feedback and one piece of positive feedback using the full SBI + Feedforward format. Write out the script beforehand. After each conversation, reflect: Did the recipient seem defensive or open? What would you adjust next time?',
-      quiz: {
-        question: 'In Kim Scott\'s Radical Candor framework, what is "Ruinous Empathy"?',
-        options: [
-          'Giving harsh feedback without caring about the person',
-          'Caring about the person but failing to give honest feedback',
-          'Neither caring nor being honest in feedback',
-          'Being overly detailed in positive feedback'
-        ],
-        correct: 1,
-        explanation: 'Ruinous Empathy occurs when you care personally about someone but fail to challenge them directly -- essentially withholding honest feedback to avoid discomfort. It\'s the most common feedback failure because it feels kind but actually deprives people of the information they need to grow.'
-      },
     },
   },
   {
@@ -4259,17 +3852,6 @@ Three powerful feedback-seeking questions:
 Seeking feedback regularly also normalizes the practice, reducing the emotional charge for both parties. When feedback is a routine conversation rather than a rare event, it stops feeling like a verdict and starts feeling like coaching.`,
       keyTakeaway: 'Receiving criticism skillfully matters more than giving it skillfully. The three triggers that block feedback are truth ("it\'s wrong"), relationship ("not from you"), and identity ("this threatens who I am"). Use the EARN framework (Explore, Acknowledge, Reflect, Navigate) and remember: your "second score" -- how well you handle the feedback -- often matters more than the feedback itself.',
       actionItem: 'This week, proactively seek feedback from two people using the question: "What\'s one thing I could do differently that would make the biggest impact?" Notice your internal triggers as you hear their answers. Practice the 6-second pause before responding, then use the EARN framework.',
-      quiz: {
-        question: 'According to Sheila Heen\'s research, what is the "second score" in receiving feedback?',
-        options: [
-          'The numerical rating you receive on a performance review',
-          'How well you handle receiving the feedback itself',
-          'The follow-up feedback you receive after making changes',
-          'The peer comparison score relative to colleagues'
-        ],
-        correct: 1,
-        explanation: 'The "second score" is how well you handle receiving the feedback. Even if the content (first score) is painful, responding with curiosity, grace, and engagement earns tremendous respect and often matters more than the original performance issue.'
-      },
     },
   },
   {
@@ -4452,17 +4034,6 @@ After any workplace confrontation:
 4. **Reflect privately** on what worked and what you would do differently`,
       keyTakeaway: 'Effective workplace confrontation combines specific scripts with universal principles: lead with facts not interpretations, own your story as perspective not truth, invite the other person\'s viewpoint, and always present alternatives rather than ultimatums. Follow up every confrontation with written documentation and acknowledgment of positive changes.',
       actionItem: 'Choose one workplace confrontation you\'ve been avoiding. Select the most relevant script template from this lesson and customize it with your specific facts, feelings, and requests. Practice saying it aloud three times. Then schedule the conversation within the next five business days.',
-      quiz: {
-        question: 'When pushing back on an unreasonable deadline, what is the recommended approach according to the workplace confrontation scripts?',
-        options: [
-          'Simply say no and explain why the deadline is impossible',
-          'Accept the deadline but document your concerns in an email',
-          'Present alternatives with clear trade-offs instead of just refusing',
-          'Escalate to your manager\'s supervisor immediately'
-        ],
-        correct: 2,
-        explanation: 'The recommended approach is to never just say "no" to a deadline. Instead, present alternatives with clear trade-offs (e.g., reduced scope on time vs. full scope with more resources). This positions you as a problem-solver rather than a blocker while maintaining professional boundaries.'
-      },
     },
   },
   {
@@ -4559,17 +4130,6 @@ The conversations you\'re most afraid to have are almost always the ones your re
 > "Courage starts with showing up and letting ourselves be seen." -- Brene Brown`,
       keyTakeaway: 'Personal difficult conversations carry higher stakes because the Identity Conversation ("What does this say about who I am?") dominates. Use Gottman\'s "dreams within conflict" for money talks, lead with love when setting parental boundaries, practice repair attempts with partners, and give children age-appropriate honesty. Vulnerability, not composure, creates connection.',
       actionItem: 'Identify the one personal difficult conversation you\'ve been avoiding the longest. Write down: (1) What is the "What Happened?" conversation? (2) What are the feelings underneath? (3) What identity is at stake for you? (4) What identity is at stake for the other person? Then draft an opening statement using NVC format. You don\'t have to have the conversation today -- but preparing for it is the first act of courage.',
-      quiz: {
-        question: 'According to John Gottman\'s research, what percentage of relationship conflicts are "perpetual" -- meaning they never get fully resolved?',
-        options: [
-          '25%',
-          '50%',
-          '69%',
-          '85%'
-        ],
-        correct: 2,
-        explanation: 'Gottman found that 69% of relationship conflicts are perpetual, rooted in fundamental personality or value differences that don\'t have a "solution." The goal with these conflicts isn\'t resolution but understanding and dialogue, which is why the "dreams within conflict" approach focuses on understanding what each position represents rather than finding a compromise.'
-      },
     },
   },
 ];
@@ -4649,17 +4209,6 @@ The journey from Level 2 to Level 5 requires three shifts:
 Each of the following lessons in this level will give you concrete techniques for climbing this ladder.`,
       keyTakeaway: 'Most people listen at Levels 2-3 (pretend or selective listening). True empathic listening at Level 5 creates neural coupling between brains and produces measurably better outcomes in medicine, negotiation, and leadership.',
       actionItem: 'In your next three conversations today, consciously notice which level of listening you are operating at. Each time you catch yourself at Level 2 or 3, deliberately shift your attention back to the speaker\'s words and emotions.',
-      quiz: {
-        question: 'According to the research discussed, what is the approximate retention rate of the average listener?',
-        options: [
-          '75-90% of what they hear',
-          '50-75% of what they hear',
-          '25-50% of what they hear',
-          '10-25% of what they hear'
-        ],
-        correct: 2,
-        explanation: 'Research from the International Listening Association shows the average person retains only about 25-50% of what they hear, and retention drops further when emotions are involved.'
-      },
     },
   },
   {
@@ -4733,17 +4282,6 @@ Examples:
 **Hostage negotiators** consider reflection their primary tool. The FBI\'s Crisis Negotiation Unit spends more training time on reflective listening than on any other technique.`,
       keyTakeaway: 'Reflective listening — paraphrasing content, reflecting feelings, and summarizing — is the most empirically validated communication skill. It reduces emotional intensity by up to 50% and invites 26% more meaningful disclosure.',
       actionItem: 'In your next important conversation, use the formula "It sounds like you\'re [feeling] because [reason]" at least twice. Notice how the speaker responds — do they relax, go deeper, or correct your understanding?',
-      quiz: {
-        question: 'According to Matthew Lieberman\'s UCLA research, what happens when you label an emotion during reflective listening?',
-        options: [
-          'The emotion\'s intensity can be reduced by up to 50%',
-          'The speaker becomes more defensive',
-          'The emotion doubles in intensity',
-          'There is no measurable neurological effect'
-        ],
-        correct: 0,
-        explanation: 'Lieberman\'s research on "affect labeling" found that simply naming an emotion — whether your own or someone else\'s — reduces its intensity by up to 50% by calming the amygdala\'s threat response.'
-      },
     },
   },
   {
@@ -4820,17 +4358,6 @@ The real power emerges when you chain these techniques:
 This sequence — mirror, silence, label, silence — can extract more truthful information in 30 seconds than 30 minutes of direct questioning.`,
       keyTakeaway: 'Mirroring (repeating 1-3 key words) and labeling (naming emotions with "It seems like...") are the two most powerful FBI negotiation techniques, and they work because they trigger deep neurological bonding and emotional de-escalation.',
       actionItem: 'Practice mirroring in three conversations today. When someone finishes a sentence, repeat the last 2-3 words with a curious tone, then stay silent. Observe how much additional information flows without you asking a single question.',
-      quiz: {
-        question: 'In Chris Voss\'s labeling technique, why does he recommend starting with "It seems like..." rather than "I think you feel..."?',
-        options: [
-          'Starting with "I" makes the label feel like your subjective perception rather than an objective observation',
-          'Starting with "I" is grammatically incorrect in English',
-          'Starting with "It" makes the speaker feel less intelligent',
-          'There is no difference between the two approaches'
-        ],
-        correct: 0,
-        explanation: 'Voss avoids starting labels with "I" because it shifts focus to the listener\'s perception rather than the speaker\'s experience. "It seems like..." feels more objective and less confrontational, making the speaker more likely to accept or elaborate on the label.'
-      },
     },
   },
   {
@@ -4980,17 +4507,6 @@ Avoid these patterns:
 - **Therapy questions**: "And how does that make you feel?" — can feel patronizing outside a therapeutic context`,
       keyTakeaway: 'The hierarchy of questions moves from closed (least powerful) to generative (most powerful). Calibrated questions beginning with "How" and "What" are the most effective for negotiations and difficult conversations, while "Why" triggers defensiveness.',
       actionItem: 'Prepare three calibrated questions for your next meeting or difficult conversation using the format "How..." or "What...". After the conversation, note which question produced the most valuable response and why.',
-      quiz: {
-        question: 'According to Chris Voss, why should you avoid "Why" questions in tense conversations?',
-        options: [
-          'They trigger defensiveness because they feel like accusations',
-          'They are grammatically weaker than "How" questions',
-          'They always produce longer answers than necessary',
-          'They are too easy for the other person to answer'
-        ],
-        correct: 0,
-        explanation: 'Voss avoids "Why" questions in tense situations because they trigger defensiveness — "Why did you do that?" feels like an accusation. "What led you to that decision?" gathers the same information without the implied judgment.'
-      },
     },
   },
   {
@@ -5109,17 +4625,6 @@ To improve your listening body language:
 4. **Remove barriers**: Close the laptop, put the phone face-down, turn away from screens — physical removal of distractions signals commitment to the conversation`,
       keyTakeaway: 'Your body language either reinforces or undermines your listening. The SOLER framework (Squarely face, Open posture, Lean forward, Eye contact, Relaxed) provides a reliable baseline, while micro-behaviors like slow nodding and mirroring deepen the signal of genuine attention.',
       actionItem: 'In your next face-to-face or video conversation, consciously adopt the full SOLER posture for the entire conversation. Afterward, ask the other person: "Did you feel heard?" Compare their answer to conversations where you didn\'t use SOLER deliberately.',
-      quiz: {
-        question: 'According to the SOLER framework developed by Gerard Egan, what does the "L" stand for?',
-        options: [
-          'Look at the speaker\'s hands',
-          'Lean slightly forward toward the speaker',
-          'Lower your voice when responding',
-          'Listen without interrupting for 30 seconds'
-        ],
-        correct: 1,
-        explanation: 'In Egan\'s SOLER framework, the "L" stands for Lean slightly forward, which signals interest and active involvement in the conversation. It physically communicates that you are engaged and drawn toward what the speaker is sharing.'
-      },
     },
   },
   {
@@ -5189,17 +4694,6 @@ Rogers discovered a profound paradox: **the more you accept people as they are, 
 > "The curious paradox is that when I accept myself just as I am, then I can change." — Carl Rogers`,
       keyTakeaway: 'Carl Rogers\' three core conditions — unconditional positive regard, congruence, and empathic understanding — account for 30% of therapeutic outcomes and transform any conversation. The paradox: accepting people as they are is what creates the space for genuine change.',
       actionItem: 'Choose one conversation today where you practice full unconditional positive regard: listen without judging, evaluating, advising, or mentally composing your rebuttal. Simply accept and understand. Write down afterward how it felt — both for you and for the other person.',
-      quiz: {
-        question: 'What is the "curious paradox" that Carl Rogers identified about acceptance and change?',
-        options: [
-          'The more you accept people as they are, the more they change',
-          'The more you criticize people, the faster they improve',
-          'Acceptance prevents all meaningful change',
-          'Change only happens through confrontation and pressure'
-        ],
-        correct: 0,
-        explanation: 'Rogers discovered that unconditional acceptance — not criticism or pressure — creates the psychological safety necessary for people to honestly examine themselves and make lasting changes. He called it "the curious paradox."'
-      },
     },
   },
 ];
@@ -5276,17 +4770,6 @@ This practice develops what cognitive scientists call **argument mapping** — t
 The deepest value of debate is not winning arguments — it is **intellectual flexibility**. Because debaters must often argue positions they personally disagree with, they develop the capacity to genuinely understand multiple perspectives. This is called **argument repertoire** — the ability to construct and evaluate arguments from positions different from your own.`,
       keyTakeaway: 'Formal debate follows a structured architecture of constructive speeches, cross-examination, and rebuttals centered on a clear resolution. The practice develops critical thinking at a rate equivalent to an additional year of university education.',
       actionItem: 'Take a topic you have a strong opinion on and write out three arguments for the *opposite* side. Make them as strong as you can. Notice what this exercise does to your understanding of the issue.',
-      quiz: {
-        question: 'In formal debate, who typically carries the "burden of proof"?',
-        options: [
-          'The Proposition / Affirmative side must demonstrate that change is warranted',
-          'The Opposition / Negative side must prove the status quo is perfect',
-          'Both sides share the burden equally',
-          'The audience decides who bears the burden'
-        ],
-        correct: 0,
-        explanation: 'In most debate formats, the Proposition (Affirmative) carries the burden of proof — they must demonstrate that the status quo should change. The Opposition can win by showing this burden has not been met.'
-      },
     },
   },
   {
@@ -5356,17 +4839,6 @@ Today, the Socratic Method is used in:
 - **Psychotherapy**: Cognitive Behavioral Therapy (CBT) uses Socratic questioning to help patients examine distorted thinking`,
       keyTakeaway: 'The Socratic Method is not about winning arguments — it is about collaborative inquiry through systematic questioning that exposes assumptions, reveals contradictions, and produces aporia: the productive confusion that is the beginning of genuine understanding.',
       actionItem: 'Choose a belief you hold strongly and apply the six types of Socratic questions to yourself: What do I mean? What am I assuming? How do I know? How might someone disagree? What follows if I\'m wrong? Why does this matter to me?',
-      quiz: {
-        question: 'What is "aporia" in the Socratic method?',
-        options: [
-          'The state of productive confusion when existing beliefs are shown to be inadequate',
-          'A logical fallacy in Greek rhetoric',
-          'The final stage of winning a debate',
-          'A technique for memorizing philosophical arguments'
-        ],
-        correct: 0,
-        explanation: 'Aporia is the state of genuine puzzlement that arises when Socratic questioning reveals that your existing beliefs contain contradictions or are inadequate. Socrates considered this productive confusion to be the beginning of real thinking, not a failure.'
-      },
     },
   },
   {
@@ -5442,17 +4914,6 @@ Western dialectics is paralleled in Eastern philosophy:
 These traditions suggest that dialectical thinking is not a Western invention but a **universal human capacity** for navigating paradox.`,
       keyTakeaway: 'Dialectical thinking — moving from thesis through antithesis to synthesis — is not about splitting the difference between opposites. It is about creating a qualitatively higher understanding (Aufhebung) that cancels the opposition, preserves what is true in each side, and elevates the conversation.',
       actionItem: 'Choose a current disagreement in your life (personal or professional). Write out the thesis and antithesis as strongly as you can. Then attempt a genuine synthesis — not a compromise, but a higher-order resolution that integrates the truth of both positions.',
-      quiz: {
-        question: 'What does the German term "Aufhebung" simultaneously mean in Hegel\'s dialectical framework?',
-        options: [
-          'To cancel, to preserve, and to elevate',
-          'To argue, to win, and to celebrate',
-          'To analyze, to categorize, and to conclude',
-          'To question, to doubt, and to believe'
-        ],
-        correct: 0,
-        explanation: 'Aufhebung is Hegel\'s key term that captures three simultaneous meanings: to cancel (the opposition is dissolved), to preserve (what is true in each side is retained), and to elevate (understanding is raised to a higher level). This triple meaning captures the essence of dialectical synthesis.'
-      },
     },
   },
   {
@@ -5523,17 +4984,6 @@ During Audience Q&A, audience members can make brief speeches from the floor. Th
 Unlike some competitive debate formats that reward speed or technical jargon, Oxford-style rewards **clarity, persuasiveness, and intellectual honesty** — the same skills that matter in boardrooms, courtrooms, and living rooms. The audience-vote mechanism is ruthless: it does not care how clever you sounded. It only measures whether you actually moved minds.`,
       keyTakeaway: 'Oxford-style debate is unique because it measures actual persuasion through pre/post audience voting. The techniques that genuinely change minds include concrete examples, acknowledging opponents\' strong points, speaking to the undecided, and reframing the core question.',
       actionItem: 'Watch one Intelligence Squared Oxford-style debate online (available free on YouTube). Before you watch, vote on the motion yourself. After watching, note whether your view changed — and identify which specific moment or technique moved you.',
-      quiz: {
-        question: 'In Oxford-style debate, how is the winner determined?',
-        options: [
-          'Which side moved the most audience votes between the pre-debate and post-debate polls',
-          'Which side gets the most total votes in the final poll',
-          'A panel of expert judges scores each speaker',
-          'The moderator decides based on argument quality'
-        ],
-        correct: 0,
-        explanation: 'Oxford-style debate uniquely measures persuasion by comparing pre-debate and post-debate audience votes. The winning side is whichever moved the most minds — gained the most votes — regardless of which side has the most total votes at the end.'
-      },
     },
   },
   {
@@ -5611,17 +5061,6 @@ Effective cross-examination is **not about humiliation or trickery**. It is abou
 **Francis Wellman**, author of *The Art of Cross-Examination* (1903), wrote: "More cross-examinations are suicidal than homicidal." Meaning: more questioners destroy their own case through poor cross-examination than destroy their opponent\'s case through good cross-examination. Discipline, preparation, and knowing when to stop are more important than brilliance.`,
       keyTakeaway: 'Cross-examination is the art of using strategic questions — especially closed leading questions arranged in a logical funnel — to expose weaknesses in an opponent\'s argument. The most important rule: never ask a question you don\'t know the answer to.',
       actionItem: 'Take a position you disagree with and prepare a five-question cross-examination funnel that logically leads to a contradiction. Start broad and narrow down. Practice delivering the questions aloud — the pacing and confidence matter as much as the logic.',
-      quiz: {
-        question: 'According to Irving Younger\'s rules, why should you avoid asking "why" during cross-examination?',
-        options: [
-          'It hands the opponent an open microphone to explain and justify their position',
-          'It is considered grammatically weak in formal debate',
-          'Judges penalize debaters for using "why" questions',
-          'It always produces longer debates than necessary'
-        ],
-        correct: 0,
-        explanation: 'Younger warned against asking "why" during cross-examination because it gives the opponent an open-ended opportunity to explain, justify, and reinforce their position — exactly the opposite of what the questioner wants. Cross-examination should use closed, leading questions that control the narrative.'
-      },
     },
   },
   {
@@ -5770,17 +5209,6 @@ Five concrete practices:
 5. **Separate identity from ideas**: Your beliefs are things you *have*, not things you *are*. Changing a belief is updating, not dying.`,
       keyTakeaway: 'Intellectual humility — the genuine willingness to be wrong and to update beliefs — is the most distinguishing trait of superforecasters, the foundation of steel-manning, and the quality that separates genuine dialecticians from people who merely want to win arguments.',
       actionItem: 'Conduct a "belief audit": Write down three strongly held beliefs. For each one, write down specifically what evidence or argument would cause you to change your mind. If you cannot identify anything, that belief may be held more by identity than by evidence.',
-      quiz: {
-        question: 'According to Philip Tetlock\'s research in "Superforecasting," what was the most distinguishing trait of the best forecasters?',
-        options: [
-          'Intellectual humility — constantly updating beliefs in response to new evidence',
-          'High IQ and advanced mathematical ability',
-          'Strong conviction and refusal to change their initial predictions',
-          'Deep expertise in a single specialized domain'
-        ],
-        correct: 0,
-        explanation: 'Tetlock\'s research found that "superforecasters" — those who made the most accurate predictions — were distinguished primarily by intellectual humility. They treated their beliefs as hypotheses to be tested, constantly updated them in response to new evidence, and avoided overconfidence.'
-      },
     },
   },
   {
@@ -5867,17 +5295,6 @@ The dialectical skills you have developed in this level are not academic exercis
 > "It is the mark of an educated mind to be able to entertain a thought without accepting it." — Aristotle`,
       keyTakeaway: 'The ultimate purpose of debate is not victory but collective truth-seeking. When formal structure, Socratic questioning, dialectical thinking, cross-examination, rebuttal, and intellectual humility work together, argument becomes a dialectical spiral that produces understanding neither party could have reached alone.',
       actionItem: 'Find a person who holds a view you strongly disagree with. Have a 20-minute dialectical conversation using all the skills from this level: structured arguments, Socratic questions, steel-manning, cross-examination, rebuttal, and intellectual humility. Your goal is not to win but to produce a synthesis neither of you had before the conversation began.',
-      quiz: {
-        question: 'What is the "Principle of Charity" in philosophical argumentation?',
-        options: [
-          'Always interpret your opponent\'s arguments in their strongest and most reasonable form',
-          'Always donate time to helping opponents improve their arguments',
-          'Always let your opponent speak first as a sign of respect',
-          'Always concede at least one point to show generosity'
-        ],
-        correct: 0,
-        explanation: 'The Principle of Charity states that you should always interpret your interlocutor\'s arguments in the strongest and most reasonable way possible. If an argument can be read as either weak or strong, assume the strong interpretation. This keeps dialectic productive and focused on the best version of each position.'
-      },
     },
   },
 ];
@@ -5959,17 +5376,6 @@ Understanding framing isn\'t about manipulating others. It\'s about recognizing 
 When you understand framing, you gain two powers: the ability to present your ideas more effectively, and the ability to detect when others are framing information to influence you.`,
       keyTakeaway: 'Framing effects demonstrate that how information is presented shapes decisions as much as the information itself. Every message is already framed -- the communicator\'s job is to frame consciously and ethically rather than accidentally.',
       actionItem: 'Take a decision you need to communicate this week and write it in three different frames: a gain frame, a loss frame, and a neutral frame. Notice how each version feels different and which one best serves your audience.',
-      quiz: {
-        question: 'In Kahneman and Tversky\'s Asian Disease Problem, why did most people prefer the certain option in the gain frame but the risky option in the loss frame?',
-        options: [
-          'People are always risk-averse regardless of framing',
-          'Prospect theory: people are risk-averse for gains but risk-seeking for losses',
-          'The loss frame contained more information than the gain frame',
-          'Participants in the loss frame condition were less educated'
-        ],
-        correct: 1,
-        explanation: 'Prospect theory, developed by Kahneman and Tversky, demonstrates that people tend to be risk-averse when evaluating potential gains (preferring certainty) but risk-seeking when evaluating potential losses (preferring to gamble). This asymmetry is a fundamental feature of human decision-making.'
-      },
     },
   },
   {
@@ -6034,17 +5440,6 @@ Anchoring is unavoidable -- every conversation starts somewhere. The ethical que
 > "The first offer isn\'t just a number. It\'s a frame for the entire negotiation." -- Adam Galinsky`,
       keyTakeaway: 'Anchoring causes the first piece of information encountered to disproportionately shape all subsequent judgments. In communication, whoever sets the anchor often controls the conversation -- making it essential to anchor intentionally and recognize when others anchor you.',
       actionItem: 'In your next negotiation or proposal, deliberately set the anchor. Prepare your opening number or framing statement in advance, and observe how it shapes the subsequent discussion.',
-      quiz: {
-        question: 'Why is making the first offer in a negotiation generally advantageous?',
-        options: [
-          'It shows dominance and intimidates the other party',
-          'The first number serves as an anchor that all subsequent offers adjust around',
-          'It prevents the other party from doing research',
-          'First offers are always accepted without counter-offers'
-        ],
-        correct: 1,
-        explanation: 'Research by Adam Galinsky and others demonstrates that the first offer sets a psychological anchor. All subsequent counter-offers and adjustments tend to orbit around that initial number, giving the first mover a systematic advantage of roughly 10-15% closer to their target outcome.'
-      },
     },
   },
   {
@@ -6129,17 +5524,6 @@ Priming is ethical communication when it:
 The difference lies in **intent** and **transparency**. Setting a collaborative tone before a partnership discussion is alignment. Creating artificial fear before selling an unnecessary product is exploitation.`,
       keyTakeaway: 'Priming operates below conscious awareness, shaping how audiences think, feel, and respond based on subtle environmental and linguistic cues encountered before the main message. Ethical communicators use priming to align context with their genuine message, not to exploit cognitive vulnerabilities.',
       actionItem: 'Before your next important conversation or presentation, spend five minutes deliberately designing the "pre-suasion" context: the words, environment, and sequence that will prime your audience to receive your message in the way you intend.',
-      quiz: {
-        question: 'What is Robert Cialdini\'s concept of "pre-suasion"?',
-        options: [
-          'A technique for speaking very quickly to overwhelm the listener',
-          'The practice of arranging what happens before a message to increase its effectiveness',
-          'A method of repeating key phrases until the audience agrees',
-          'The use of complex vocabulary to appear more authoritative'
-        ],
-        correct: 1,
-        explanation: 'Pre-suasion, as defined by Robert Cialdini, is the practice of strategically arranging what an audience encounters before a message in order to make them more receptive to it. It leverages priming effects to direct attention toward aspects that favor the communicator\'s message.'
-      },
     },
   },
   {
@@ -6230,17 +5614,6 @@ Thaler and Sunstein insist that ethical nudging must be:
 > "A nudge is any factor that significantly alters the behavior of Humans, even though it would be ignored by Econs." -- Richard Thaler, *Nudge*`,
       keyTakeaway: 'Choice architecture -- how options are structured, ordered, and defaulted -- is one of the most powerful tools in a communicator\'s toolkit. The most effective nudge is the default: whatever requires the least effort is what most people will choose.',
       actionItem: 'Review a recent proposal, email, or presentation where you offered options. Redesign the choice architecture: set your preferred outcome as the default, reduce friction for the desired action, and add one clearly inferior option to trigger the decoy effect.',
-      quiz: {
-        question: 'What happened to organ donation consent rates when countries switched from opt-in to opt-out systems?',
-        options: [
-          'They decreased because people felt their autonomy was threatened',
-          'They stayed roughly the same since people\'s opinions didn\'t change',
-          'They jumped from roughly 15% to over 90% because defaults are powerful',
-          'They increased by about 5-10%, a modest improvement'
-        ],
-        correct: 2,
-        explanation: 'When organ donation systems switched from opt-in (you must actively choose to donate) to opt-out (you must actively choose not to donate), consent rates jumped from approximately 15% to over 90%. This dramatic shift occurred not because people changed their minds, but because the default changed -- illustrating the extraordinary power of default settings in choice architecture.'
-      },
     },
   },
   {
@@ -6405,17 +5778,6 @@ When consuming news, apply the **CRAAP Test** (developed by librarians at Califo
 > "The illiterate of the 21st century will not be those who cannot read and write, but those who cannot learn, unlearn, and relearn." -- Alvin Toffler`,
       keyTakeaway: 'Media literacy is the systematic skill of analyzing persuasive messages by examining their source, motivation, evidence, logic, and omissions. In a world of 6,000+ daily persuasion attempts, this skill is not optional -- it is essential for maintaining intellectual autonomy.',
       actionItem: 'Apply the SMELL test to five different messages today: one advertisement, one news headline, one social media post, one email, and one piece of workplace communication. Write a one-sentence analysis of each.',
-      quiz: {
-        question: 'What does the "L" (Left Out) in the SMELL test ask you to consider?',
-        options: [
-          'Whether the language is too simple for the audience',
-          'Whether the logical structure follows proper deductive reasoning',
-          'What information or perspective is missing from the message',
-          'Whether the message has been left out of mainstream media'
-        ],
-        correct: 2,
-        explanation: 'The second "L" in SMELL stands for "Left Out" and asks you to consider what information, context, or alternative perspectives are missing from the message. What a message excludes is often as revealing as what it includes, and identifying these omissions is a critical media literacy skill.'
-      },
     },
   },
   {
@@ -6499,17 +5861,6 @@ Write down your answers to these four questions:
 The power of communication skill is real. How you wield it defines your character.`,
       keyTakeaway: 'The boundary between ethical influence and manipulation lies in transparency, audience autonomy, and who primarily benefits. Every communicator needs a personal ethical framework -- articulated in advance -- because the temptation to rationalize manipulation increases with skill.',
       actionItem: 'Write your personal Communication Ethics Framework by answering the four questions in this lesson: your hard boundaries, preconditions for persuasion, accountability structure, and correction protocol. Keep it to one page and revisit it quarterly.',
-      quiz: {
-        question: 'Which of the following best describes the "Transparency Test" for ethical communication?',
-        options: [
-          'The message should be written in simple, transparent language',
-          'The audience should be able to see the communicator\'s face',
-          'The technique should still work if the audience knew it was being used',
-          'All data sources should be publicly cited in the message'
-        ],
-        correct: 2,
-        explanation: 'The Transparency Test asks: would this technique still be effective if the audience knew you were using it? Ethical influence techniques like good storytelling, logical arguments, and genuine enthusiasm survive transparency. Deceptive techniques like false scarcity and hidden manipulation fail the transparency test because their effectiveness depends on the audience not knowing about them.'
-      },
     },
   },
   {
@@ -6609,17 +5960,6 @@ As you combine influence techniques, remember these principles:
 Design a complete Influence Architecture for a real communication challenge you face. Use the Persuasion Canvas template above. Apply at least four of the techniques from this level (framing, anchoring, priming, nudging, choice architecture). Run it through all six ethical tests from the previous lesson. Then execute it and observe the results.`,
       keyTakeaway: 'The most effective persuasion isn\'t a single technique but an integrated system where values alignment, environmental priming, choice architecture, message design, and reinforcement mechanisms work together coherently. The Persuasion Canvas provides a systematic planning tool for designing ethical influence systems.',
       actionItem: 'Complete the Persuasion Canvas for a real communication challenge you face this week. Fill in every row, paying special attention to the Ethics Check. Execute your plan within the next seven days and journal the results.',
-      quiz: {
-        question: 'In the Influence Architecture Model, what is the purpose of the "Foundation" layer?',
-        options: [
-          'To set up the physical environment where communication will happen',
-          'To identify the audience\'s existing values that align with your message',
-          'To establish your credibility and authority on the topic',
-          'To present data and evidence supporting your argument'
-        ],
-        correct: 1,
-        explanation: 'The Foundation layer of the Influence Architecture Model involves identifying the values your audience already holds that genuinely align with your message. This creates an authentic connection between your proposal and what matters to your audience, ensuring that all subsequent influence techniques build on a base of genuine shared interest rather than manufactured agreement.'
-      },
     },
   },
 ];
@@ -6734,17 +6074,6 @@ This micro-practice approach, compounded over weeks and months, builds the autom
 > "We are what we repeatedly do. Excellence, then, is not an act, but a habit." -- Will Durant (summarizing Aristotle)`,
       keyTakeaway: 'An effective communication toolkit isn\'t just a collection of techniques -- it\'s a system for rapidly assessing situations and selecting the right approach. The Communication Toolkit Matrix, Rapid Assessment Protocol, and 3-3-3 daily practice provide the structure to turn knowledge into consistent performance.',
       actionItem: 'Complete the Skill Inventory by identifying your strongest skill, growth edge, and blind spot in each of the five clusters. Then commit to the 3-3-3 daily practice for the next two weeks, tracking your progress in a simple journal.',
-      quiz: {
-        question: 'According to the Communication Toolkit Matrix, which approach is best for a high-stakes, high-complexity situation?',
-        options: [
-          'Efficient Communication -- be brief and clear',
-          'Precision Communication -- focus on one clear message',
-          'Strategic Communication -- use influence architecture, framing, and narrative',
-          'Collaborative Communication -- listen and facilitate'
-        ],
-        correct: 2,
-        explanation: 'High-stakes, high-complexity situations require Strategic Communication, which draws on the full range of advanced tools: Influence Architecture, stakeholder mapping, framing, choice architecture, and narrative design. These situations have too many variables and too much at stake for simpler approaches.'
-      },
     },
   },
   {
@@ -6836,17 +6165,6 @@ The key is consistency, not intensity. Five minutes of daily deliberate practice
 > "Habits are the compound interest of self-improvement." -- James Clear, *Atomic Habits*`,
       keyTakeaway: 'Communication mastery comes from small, consistent daily practices -- not occasional intensive efforts. The five-part Communication Practice Stack (observe, write, speak, listen, reflect) takes only 15 minutes per day but compounds dramatically over months, transforming communication from a weakness into a defining strength.',
       actionItem: 'Design your personal Communication Practice Stack. Choose one specific activity from each of the five categories, identify the habit stack trigger for each, and commit to the routine for 14 consecutive days. Mark your streak on a calendar.',
-      quiz: {
-        question: 'According to Anders Ericsson\'s research on deliberate practice, what matters most for skill development?',
-        options: [
-          'Total hours spent practicing, with 10,000 hours as the threshold',
-          'Natural talent combined with at least some practice',
-          'Quality of practice -- focused effort on specific weaknesses with immediate feedback',
-          'The age at which practice begins, with earlier always being better'
-        ],
-        correct: 2,
-        explanation: 'Ericsson\'s actual research emphasizes that deliberate practice -- focused effort on specific weaknesses with immediate feedback -- produces improvement roughly 10 times faster than mindless repetition. The popular "10,000-hour rule" is a simplification that misses this crucial quality dimension.'
-      },
     },
   },
   {
@@ -7034,17 +6352,6 @@ A common objection to style flexing: "Isn\'t this being fake?" The answer is no.
 > "Speak to be understood, not to impress." -- Epictetus (adapted)`,
       keyTakeaway: 'Communication style flexibility -- the ability to adapt your approach to match your audience\'s preferences -- is one of the strongest predictors of leadership effectiveness. The DISC framework provides a practical system for diagnosing styles in real time and adjusting without sacrificing authenticity.',
       actionItem: 'Identify the dominant DISC style of three people you regularly communicate with. This week, consciously adapt your communication approach to match their preferences. Note the differences in response and engagement.',
-      quiz: {
-        question: 'When presenting a proposal to someone with an Analytical (C) communication style, which approach is most effective?',
-        options: [
-          'Lead with an inspiring vision and personal stories',
-          'Be direct, give the bottom line, and ask for a quick decision',
-          'Provide detailed data, evidence, and time to review before deciding',
-          'Focus on how the proposal will affect team relationships and harmony'
-        ],
-        correct: 2,
-        explanation: 'Analytical (C) communicators value accuracy, logic, quality, and thoroughness. They respond best to detailed data and evidence, precise language, and time to process and review before making a decision. Rushing them or relying on emotional appeals without supporting data will frustrate and alienate them.'
-      },
     },
   },
   {
@@ -7135,17 +6442,6 @@ Executive presence isn\'t something you turn on for big moments. It\'s a consist
 > "Presence is not about personality. It is about the space you create for others to show up fully, by showing up fully yourself." -- Sylvia Ann Hewlett`,
       keyTakeaway: 'Executive presence is 67% gravitas, 28% communication skill, and 5% appearance -- and all three are trainable. The foundation is the paradoxical combination of confidence and warmth, expressed through decisiveness, emotional regulation, concise communication, and the courage to speak difficult truths.',
       actionItem: 'For the next week, focus on eliminating one hedging behavior from your communication: "just," "kind of," "I think maybe," or apologizing unnecessarily. Track how many times you catch yourself, and notice how removing these qualifiers changes how people respond to you.',
-      quiz: {
-        question: 'According to Sylvia Ann Hewlett\'s research, which pillar accounts for the largest portion of executive presence?',
-        options: [
-          'Appearance -- looking the part of a leader',
-          'Communication -- speaking clearly and persuasively',
-          'Gravitas -- substance, confidence, and decisiveness under pressure',
-          'Network -- having connections to powerful people'
-        ],
-        correct: 2,
-        explanation: 'Hewlett\'s research with over 4,000 professionals found that gravitas accounts for 67% of executive presence. Gravitas includes decisiveness under uncertainty, emotional regulation under pressure, and the willingness to share difficult truths. Communication accounts for 28%, and appearance just 5%.'
-      },
     },
   },
   {
@@ -7251,17 +6547,6 @@ Inconsistency between online and offline communication creates a trust gap. Peop
 > "Your brand is what people say about you when you\'re not in the room." -- Jeff Bezos`,
       keyTakeaway: 'Your personal brand is built through the consistency of your daily communication patterns, not through occasional big moments. The Communication Brand Canvas helps you design an intentional identity that aligns your signature story, communication principles, and consistent behaviors with the reputation you want to build.',
       actionItem: 'Complete the Communication Brand Canvas and write your Signature Story (90 seconds or less). Ask three trusted colleagues to describe your communication style in three words each, and compare their answers to your desired brand. Identify one gap to close this month.',
-      quiz: {
-        question: 'According to the lesson, what is the most important factor in building a strong personal communication brand?',
-        options: [
-          'Having a dramatic, inspiring origin story',
-          'Being the most eloquent speaker in the room',
-          'Consistency of communication behaviors over time',
-          'Maintaining a strong social media presence'
-        ],
-        correct: 2,
-        explanation: 'Research on impression formation shows that consistent communication behaviors over time create stronger brands than occasional brilliance. Repeated small signals outweigh grand gestures, and consistency between high-stakes and low-stakes moments builds the trust that defines a powerful personal brand.'
-      },
     },
   },
   {
@@ -7459,17 +6744,6 @@ You now have the knowledge, the frameworks, and the practice system. What remain
 Welcome to the lifelong practice of communication mastery.`,
       keyTakeaway: 'The 30-Day Communication Challenge systematically practices every skill from the entire module -- from active listening and clarity through influence and framing to executive presence and personal brand. Mastery comes not from knowing these skills but from practicing them daily until they become automatic.',
       actionItem: 'Start the 30-Day Communication Challenge tomorrow. Set up your tracking system today (a simple spreadsheet, journal, or habit app). Share your commitment with one accountability partner who will check in with you weekly. Day 1 begins with pure listening.',
-      quiz: {
-        question: 'What is the recommended ongoing practice routine after completing the 30-Day Communication Challenge?',
-        options: [
-          'Repeat the entire 30-day challenge every quarter',
-          'The 3-3-3 routine: 3 minutes of intention, 3 deliberate practices, 3 minutes of reflection daily',
-          'Read one communication book per month to maintain knowledge',
-          'Attend a professional communication workshop annually'
-        ],
-        correct: 1,
-        explanation: 'The recommended ongoing practice is the 3-3-3 maintenance routine: 3 minutes of morning intention-setting (choosing one skill to focus on), 3 deliberate practices during the day (consciously applying the chosen skill), and 3 minutes of evening reflection (what worked, what didn\'t, what to try tomorrow). This sustainable daily practice keeps skills sharp without requiring the intensity of the full challenge.'
-      },
     },
   },
 ];

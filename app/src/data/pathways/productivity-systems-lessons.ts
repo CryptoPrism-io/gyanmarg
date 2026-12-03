@@ -129,18 +129,7 @@ This ritual creates **trusted system integrity**. Your brain releases control be
 
 > "You can do anything, but not everything." — David Allen`,
       keyTakeaway: "GTD provides the complete system for managing complexity: capture everything, clarify rigorously, organize systematically, review weekly, execute with confidence.",
-      actionItem: "Do a complete mind sweep: spend 30 minutes writing down every commitment, project, and idea in your head. Don't organize yet—just capture everything.",
-      quiz: {
-        question: "In the GTD methodology, what is the two-minute rule?",
-        options: [
-          "If an action takes less than two minutes, do it immediately rather than organizing it",
-          "Review your task list for two minutes every hour",
-          "Spend only two minutes per email response",
-          "Take a two-minute break between tasks"
-        ],
-        correct: 0,
-        explanation: "The two-minute rule states that if an actionable item takes less than two minutes to complete, you should do it immediately rather than adding it to a list. This is more efficient than the overhead of organizing, tracking, and later re-engaging with the task."
-      }
+      actionItem: "Do a complete mind sweep: spend 30 minutes writing down every commitment, project, and idea in your head. Don't organize yet—just capture everything."
     }
   },
   {
@@ -217,18 +206,7 @@ This **psychological closure** prevents evening work anxiety and maintains work-
 
 > "The bad news is time flies. The good news is you're the pilot." — Michael Altshuler`,
       keyTakeaway: "Time blocking transforms productivity from reactive fire-fighting to intentional execution by treating attention as a scarce resource requiring budgeting.",
-      actionItem: "Design your ideal week template. Block all recurring activities first (meetings, deep work, exercise, sleep). Leave 20% unscheduled for flexibility and unexpected items.",
-      quiz: {
-        question: "What is Parkinson's Law, and how does time blocking leverage it?",
-        options: [
-          "Work expands to fill available time; fixed blocks create healthy constraints that prevent expansion",
-          "People procrastinate until deadlines; blocking creates artificial deadlines",
-          "Multitasking reduces productivity; blocking prevents task-switching",
-          "Urgent tasks crowd out important ones; blocking protects important work"
-        ],
-        correct: 0,
-        explanation: "Parkinson's Law states that work expands to fill the time allocated for it. Time blocking leverages this by creating fixed containers for tasks, preventing the natural expansion that occurs with unlimited time. A 1-hour block forces focus that an open-ended 'finish this today' doesn't."
-      }
+      actionItem: "Design your ideal week template. Block all recurring activities first (meetings, deep work, exercise, sleep). Leave 20% unscheduled for flexibility and unexpected items."
     }
   },
   {
@@ -398,18 +376,7 @@ Both require deep work.
 
 > "The ability to perform deep work is becoming increasingly rare at exactly the same time it is becoming increasingly valuable." — Cal Newport`,
       keyTakeaway: "Deep work—focused, distraction-free concentration on cognitively demanding tasks—is the superpower of the knowledge economy, producing exceptional results in less time.",
-      actionItem: "Schedule one 90-minute deep work block tomorrow. Eliminate all distractions: phone off, notifications disabled, door closed. Track what you accomplish versus typical working time.",
-      quiz: {
-        question: "According to Cal Newport, what defines deep work?",
-        options: [
-          "Professional activities in distraction-free concentration that push cognitive limits",
-          "Working long hours to complete difficult projects",
-          "Any important work that advances career goals",
-          "Tasks requiring specialized expertise or credentials"
-        ],
-        correct: 0,
-        explanation: "Deep work is specifically defined as professional activities performed in a state of distraction-free concentration that push your cognitive capabilities to their limit. It's not just about difficulty or importance, but about sustained, undistracted focus on cognitively demanding work."
-      }
+      actionItem: "Schedule one 90-minute deep work block tomorrow. Eliminate all distractions: phone off, notifications disabled, door closed. Track what you accomplish versus typical working time."
     }
   },
   {
@@ -511,18 +478,7 @@ Physical desk AND digital desktop.
 
 > "For every minute spent organizing, an hour is earned." — Benjamin Franklin`,
       keyTakeaway: "Automated workflows remove friction from productive behavior and create friction for distractions, making good work the path of least resistance.",
-      actionItem: "Set up three email filters today: one for newsletters, one for receipts, one for notifications. Then switch to checking email only 3x daily for one week. Track the time saved.",
-      quiz: {
-        question: "What does James Clear mean by 'You fall to the level of your systems'?",
-        options: [
-          "Your actual behavior is determined by automated processes, not motivation or goals",
-          "Poor organizational systems cause productivity to decline",
-          "Complex systems are harder to maintain than simple ones",
-          "System failures explain most productivity problems"
-        ],
-        correct: 0,
-        explanation: "Clear's point is that motivation and goals are unreliable—you'll ultimately perform at whatever level your systems automate. Good systems make productive behavior automatic; bad systems (or no systems) make you dependent on willpower, which inevitably fails."
-      }
+      actionItem: "Set up three email filters today: one for newsletters, one for receipts, one for notifications. Then switch to checking email only 3x daily for one week. Track the time saved."
     }
   },
   {
@@ -736,18 +692,7 @@ Your system should support your life, not become your life.
 
 > "The things which are most important don't always scream the loudest." — Bob Hawke`,
       keyTakeaway: "Effective productivity systems are personally designed based on your reality, constraints, and goals—not copied from someone else's template.",
-      actionItem: "Complete a one-week honest audit tracking: time usage, energy levels, what worked, and what didn't. Use this data to design your minimum viable productivity system.",
-      quiz: {
-        question: "Why do most people fail to maintain productivity systems they learn from books?",
-        options: [
-          "They copy systems designed for different work structures, personalities, and goals instead of personalizing",
-          "They lack the discipline to follow through on commitments",
-          "The systems are too complex and time-consuming",
-          "They don't read the books carefully enough"
-        ],
-        correct: 0,
-        explanation: "The core problem isn't discipline or complexity—it's misalignment. A system designed for a freelance writer won't work for a corporate manager. Effective systems must be personalized to your actual work structure, energy patterns, constraints, and goals."
-      }
+      actionItem: "Complete a one-week honest audit tracking: time usage, energy levels, what worked, and what didn't. Use this data to design your minimum viable productivity system."
     }
   }
 ];
@@ -789,17 +734,6 @@ By externalizing your commitments and decisions, GTD helps you make conscious ch
 Getting started with GTD can feel like a significant undertaking, but the benefits of a clear mind and a reliable system are immense. This level will guide you through each phase, helping you build your own robust GTD system, step by step.`,
       keyTakeaway: 'Getting Things Done (GTD) is a five-phase methodology by David Allen that helps you manage all commitments by externalizing them from your mind into a trusted system, reducing stress and improving focus.',
       actionItem: 'Take five minutes to write down any three tasks, ideas, or commitments that are currently occupying space in your mind. Don\'t worry about organizing them yet, just get them out.',
-      quiz: {
-        question: 'What is the fundamental premise of David Allen\'s Getting Things Done (GTD) methodology?',
-        options: [
-          'Our minds are for having ideas, not for holding them.',
-          'The most important tasks should always be done first.',
-          'Multitasking is an effective way to increase productivity.',
-          'All tasks must be completed within a 24-hour period.',
-        ],
-        correct: 0,
-        explanation: 'David Allen emphasizes that our minds are best used for creative thinking and problem-solving, not as storage devices for all our commitments. GTD provides a system to externalize these "open loops" so the mind can be clear.',
-      },
     },
   },
   {
@@ -836,17 +770,6 @@ By mastering the art of capture, you create a psychological "parking lot" for al
 **Key Takeaway**: The Capture phase of GTD involves rigorously collecting every thought, task, and commitment into a trusted, external inbox to clear your mind and prevent cognitive overload.`,
       keyTakeaway: 'Discover the foundational principles of Getting Things Done (GTD), a renowned productivity methodology by David Allen, designed to bring clarity and control to your work and life.',
       actionItem: 'Identify at least two different "inboxes" you can use for capturing (e.g., email, a physical notebook, a digital note app). Then, spend 10 minutes doing a brain dump, capturing everything that has your attention into one of these inboxes.',
-      quiz: {
-        question: 'According to GTD, what is the primary purpose of the "Capture" phase?',
-        options: [
-          'To prioritize tasks based on urgency and importance.',
-          'To organize tasks into specific project folders.',
-          'To get everything that has your attention out of your head and into a trusted collection tool.',
-          'To immediately complete any task that takes less than two minutes.',
-        ],
-        correct: 2,
-        explanation: 'The Capture phase is solely about externalizing all "open loops" from your mind into an inbox. This clears mental space, allowing you to process and organize them later without the burden of remembering everything.',
-      },
     },
   },
   {
@@ -880,17 +803,6 @@ By consistently applying this clarification process, you transform a chaotic col
 **Key Concept**: The Clarify phase involves processing each captured item through a decision tree: determine if it's actionable, define the desired outcome, and identify the very next physical action, utilizing the "Two-Minute Rule" for quick tasks.`,
       keyTakeaway: 'Learn the crucial first step of GTD: capturing everything that has your attention into a trusted ',
       actionItem: 'Take 5 items from your captured list (from the previous lesson\'s action item). For each item, ask yourself: "What is it?" and "Is it actionable?" If actionable, determine the "desired outcome" and the "very next physical action." If not actionable, decide if it\'s trash, reference, or someday/maybe.',
-      quiz: {
-        question: 'During the GTD Clarify phase, what is the critical question to ask about an actionable item?',
-        options: [
-          'Who can I delegate this task to?',
-          'What is the very next physical action required?',
-          'How much time will this project take to complete?',
-          'When is the deadline for this task?',
-        ],
-        correct: 1,
-        explanation: 'The Clarify phase focuses on defining the immediate, concrete next physical action needed for an item. This ensures that you always know precisely what to do to move a project forward, rather than having vague, overwhelming tasks.',
-      },
     },
   },
   {
@@ -926,17 +838,6 @@ The beauty of context-based lists, as highlighted by cognitive psychology, is th
 **Key Concept**: The Organize phase of GTD involves categorizing clarified items into specific lists (Projects, Next Actions by Context, Calendar, Waiting For, Someday/Maybe, Reference) to ensure they are easily accessible and actionable based on your current environment and resources.`,
       keyTakeaway: 'Dive into the GTD Clarify phase, where you process captured items to determine their meaning, actionability, and the very next physical action required.',
       actionItem: 'Create at least three context-based next action lists (e.g., @Computer, @Calls, @Home). Then, take 5-10 next actions you\'ve clarified and assign them to the appropriate context lists. Try to think of actions you can genuinely do in those contexts.',
-      quiz: {
-        question: 'In GTD\'s Organize phase, what is the primary benefit of using context-based next action lists?',
-        options: [
-          'It allows you to prioritize tasks based on their urgency.',
-          'It ensures you only work on tasks that are personally fulfilling.',
-          'It helps you quickly identify what actions you can take given your current location, tools, or resources.',
-          'It reduces the number of overall tasks you have to manage.',
-        ],
-        correct: 2,
-        explanation: 'Context-based lists (e.g., @Office, @Calls) allow you to see only the tasks that are relevant and possible to complete in your current situation, minimizing decision fatigue and maximizing efficiency by matching actions to your environment.',
-      },
     },
   },
   {
@@ -973,17 +874,6 @@ The concept of Inbox Zero, popularized by Merlin Mann, aligns perfectly with GTD
 **Key Takeaway**: Achieving Inbox Zero with GTD involves systematically processing each email by asking "Is it actionable?", applying the Two-Minute Rule, and then deleting, archiving, deferring to a next action list (with context), delegating, or calendaring the item.`,
       keyTakeaway: 'Effectively organizing clarified actions and projects using GTD\'s reference, project, and context lists ensures nothing falls through the cracks.',
       actionItem: 'Choose one email inbox (personal or work) and commit 15-20 minutes to applying the GTD Inbox Zero workflow. Process as many emails as you can, one by one, deciding if each is trash, reference, someday/maybe, or an actionable next step (and then adding it to your task manager or calendar).',
-      quiz: {
-        question: 'When processing an email using GTD for Inbox Zero, what should you do if the next action will take less than two minutes?',
-        options: [
-          'Add it to your "Someday/Maybe" list.',
-          'Delegate it to a colleague immediately.',
-          'Do it immediately, then delete or archive the email.',
-          'Move it to a "To Be Processed Later" folder.',
-        ],
-        correct: 2,
-        explanation: 'The "Two-Minute Rule" in GTD states that if a task takes less than two minutes, you should do it right away. This prevents small tasks from accumulating and reduces the overhead of organizing them for later.',
-      },
     },
   },
   {
@@ -1025,17 +915,6 @@ The Weekly Review is not just about keeping your system tidy; it's about buildin
 **Key Takeaway**: The GTD Weekly Review is a crucial, dedicated time to clear all inboxes, update all lists, and gain perspective on your projects and commitments, ensuring system integrity and aligning your daily actions with your broader goals.`,
       keyTakeaway: 'The GTD Weekly Review is essential for maintaining system integrity, clearing inboxes, updating lists, and aligning daily actions with broader goals.',
       actionItem: 'Schedule a recurring 60-90 minute block in your calendar for a "Weekly Review." Even if you don\'t have a full GTD system yet, commit to using that time next week to clear your email inbox, review your calendar, and jot down any open loops on a single piece of paper.',
-      quiz: {
-        question: 'According to David Allen, why is the Weekly Review considered the "critical success factor" for GTD?',
-        options: [
-          'It\'s the only time you should ever capture new ideas.',
-          'It allows you to delegate all tasks to others for the upcoming week.',
-          'It ensures system integrity, keeps lists current, and provides crucial perspective for the week ahead.',
-          'It helps you avoid doing any actual work for a full day each week.',
-        ],
-        correct: 2,
-        explanation: 'The Weekly Review is vital because it\'s the dedicated time to reset, update all parts of your GTD system, and gain a higher-level perspective. This process builds trust in the system, preventing overwhelm and ensuring you\'re always working on the right things.',
-      },
     },
   },
   {
@@ -1071,17 +950,6 @@ Reflecting on these principles helps reinforce the profound shift GTD offers: fr
 **Key Takeaway**: GTD offers a path to "mind like water" by reducing stress, improving focus, and increasing confidence through a trusted system that externalizes commitments, though it requires consistent effort and overcoming common challenges like initial overwhelm and maintaining consistency.`,
       keyTakeaway: 'Uncover the immense power of the GTD Weekly Review, the essential practice for maintaining system integrity, gaining perspective, and ensuring your actions align with your goals.',
       actionItem: 'Identify one specific area of your life (e.g., email, personal projects, household chores) where you currently feel overwhelmed. Briefly describe how applying one or more GTD principles (Capture, Clarify, Organize) could help you gain clarity and reduce stress in that area.',
-      quiz: {
-        question: 'What does David Allen\'s concept of "mind like water" primarily refer to in the context of GTD?',
-        options: [
-          'The ability to multitask effectively without stress.',
-          'A state of mental clarity and calm, where your mind is free from the burden of remembering tasks and commitments.',
-          'The practice of meditating daily to improve focus.',
-          'The complete absence of any tasks or responsibilities.',
-        ],
-        correct: 1,
-        explanation: 'The "mind like water" state is achieved when all commitments are externalized into a trusted GTD system. This frees the mind from constant remembering and worrying, allowing for clear, undistorted responses to challenges, much like water responds to an object dropped into it.',
-      },
     },
   },
   {
@@ -1119,17 +987,6 @@ A healthy balance of these three ensures your system remains dynamic and respons
 **Key Takeaway**: The Engage phase of GTD is about confidently choosing and executing actions from your organized lists using the Four Criteria Model (Context, Time, Energy, Priority) to ensure you're always working on the most appropriate task for any given moment.`,
       keyTakeaway: 'Reflect on the transformative impact of the GTD methodology on mental clarity, stress reduction, and effective action, and consider common challenges and strategies for long-term success.',
       actionItem: 'Look at your next action lists. Identify your current context (e.g., @Computer). Then, consider your available time and energy. From the tasks that fit, choose 3-5 next actions and commit to completing them within a set timeframe (e.g., the next hour or two).',
-      quiz: {
-        question: 'According to GTD\'s "Four Criteria Model" for choosing actions in the moment, which factor should you consider first?',
-        options: [
-          'The deadline for the task.',
-          'Your available energy level.',
-          'The context you are currently in (e.g., @Office, @Calls).',
-          'How long the task will take to complete.',
-        ],
-        correct: 2,
-        explanation: 'The first criterion in the GTD model is Context. You can only perform actions that are possible given your current location, tools, and resources. It serves as the primary filter for what is even feasible to do right now.',
-      },
     },
   },
 ];
@@ -1165,17 +1022,6 @@ Furthermore, we'll examine the power of **batching similar tasks** to improve ef
 By the end of this level, you'll have a robust toolkit to design a schedule that supports your productivity, reduces stress, and helps you achieve your professional and personal aspirations. The journey begins now.`,
       keyTakeaway: 'Proactive time management transforms productivity from reactive chaos to intentional control, using structured techniques to align effort with goals.',
       actionItem: 'For the next 24 hours, briefly observe how you spend your time without judgment. Just notice where your attention goes.',
-      quiz: {
-        question: 'Which of the following is a key benefit of proactive time management strategies?',
-        options: [
-          'It helps reduce context switching and increases focused work.',
-          'It guarantees you will never miss a deadline again.',
-          'It eliminates the need for any form of planning or scheduling.',
-          'It allows you to work fewer hours while achieving the same results effortlessly.',
-        ],
-        correct: 0,
-        explanation: 'Proactive time management, through techniques like time blocking and task batching, is designed to reduce the mental overhead of switching between different types of tasks (context switching), thereby increasing focus and efficiency. It doesn\'t guarantee perfect adherence or effortless results, but rather provides a framework for intentional effort.',
-      },
     },
   },
   {
@@ -1203,17 +1049,6 @@ The core principle of time blocking is to decide *in advance* what you're going 
 **Fixed vs. Flexible Blocks**: Some individuals prefer **fixed blocks** for routines like 'Deep Work Session' or 'Meeting Prep,' while others use **flexible blocks** that can be easily rearranged if an urgent matter arises. The key is to find a system that works for your specific role and workflow. Remember, the goal is not rigid adherence to a perfect schedule, but rather intentional allocation of your time. As Newport often states, "A time-block schedule is not a prison, it's a plan." It's a living document that guides your focus and helps you make conscious choices about how you spend your hours.`,
       keyTakeaway: 'Time blocking is a proactive scheduling method that dedicates specific time slots to tasks, enhancing focus, reducing distractions, and improving task completion.',
       actionItem: 'Open your calendar and block out a 60-minute slot for your most important task (MIT) for tomorrow. Treat it like a firm appointment.',
-      quiz: {
-        question: 'What is the primary benefit of time blocking as a productivity strategy?',
-        options: [
-          'It completely eliminates the need for a to-do list.',
-          'It reduces context switching and improves focused work on specific tasks.',
-          'It allows you to finish all your work in half the usual time.',
-          'It automatically prioritizes tasks for you without any input.',
-        ],
-        correct: 1,
-        explanation: 'The main advantage of time blocking is its ability to reduce context switching by dedicating specific time slots to individual tasks or types of work. This allows for deeper concentration and greater efficiency, as the brain isn\'t constantly reorienting itself between different cognitive demands.',
-      },
     },
   },
   {
@@ -1247,17 +1082,6 @@ The psychological basis of the Pomodoro Technique lies in its ability to manage 
 While the traditional pomodoro is 25 minutes, the exact duration can be adjusted to suit your personal attention span and the nature of your work. Some prefer 45-minute work periods with 10-minute breaks, especially for deep work. The key is consistency and sticking to the structure. Tools range from simple kitchen timers to dedicated apps like Forest or Focus Keeper, which often include tracking and gamification features. Incorporating the Pomodoro Technique into your time-blocked schedule can create a powerful synergy, ensuring both structure and focused execution.`,
       keyTakeaway: 'The Pomodoro Technique uses timed intervals of focused work (e.g., 25 mins) followed by short breaks to improve concentration, combat procrastination, and prevent mental fatigue.',
       actionItem: 'Choose a task you\'ve been putting off. Set a timer for 25 minutes and work on it with no distractions. When the timer rings, take a 5-minute break.',
-      quiz: {
-        question: 'What is the standard duration of a single "pomodoro" work interval in the Pomodoro Technique?',
-        options: [
-          '45 minutes',
-          '25 minutes',
-          '60 minutes',
-          '15 minutes',
-        ],
-        correct: 1,
-        explanation: 'The standard and most commonly recommended duration for a single "pomodoro" work interval, as established by Francesco Cirillo, is 25 minutes. This is followed by a short 5-minute break, and a longer break after four pomodoros.',
-      },
     },
   },
   {
@@ -1291,17 +1115,6 @@ By batching, you minimize these switching costs. You set up your environment onc
 Consider the example of email. Instead of checking your inbox every few minutes, causing constant interruptions, you could check and respond to emails just 2-3 times a day for dedicated 20-30 minute blocks. This small change can dramatically free up mental space and attention for more important work. Task batching is a cornerstone of efficient workflow, allowing you to leverage momentum and achieve more with less mental effort.`,
       keyTakeaway: 'Batching similar tasks minimizes context switching, reduces cognitive load, and leverages mental flow to significantly improve efficiency and productivity.',
       actionItem: 'Review your typical workday. Identify at least two categories of tasks (e.g., emails, administrative, creative) that you currently do sporadically but could batch together into dedicated time slots.',
-      quiz: {
-        question: 'What is the primary reason task batching is an effective productivity strategy?',
-        options: [
-          'It allows you to completely avoid doing unpleasant tasks.',
-          'It reduces the mental overhead associated with context switching.',
-          'It automatically delegates tasks to other team members.',
-          'It ensures all tasks are completed faster than estimated.',
-        ],
-        correct: 1,
-        explanation: 'Task batching is effective primarily because it minimizes "context switching." By grouping similar tasks, you reduce the mental effort and time lost when your brain has to reorient itself to a new type of task, allowing you to maintain a state of focus and efficiency for longer periods.',
-      },
     },
   },
   {
@@ -1339,17 +1152,6 @@ Meetings are often cited as one of the biggest time sinks in the modern workplac
 By proactively managing your calendar and implementing these meeting optimization strategies, you can significantly reduce wasted time, increase your focused output, and foster a more productive work culture.`,
       keyTakeaway: 'Proactive calendar management and optimized meeting practices are crucial for reclaiming time, enhancing focus, and increasing organizational efficiency.',
       actionItem: 'Review your calendar for the upcoming week. Identify one meeting you can influence to be more optimized (e.g., suggest an agenda, fewer attendees) and block out at least one 90-minute "focus time" slot for yourself.',
-      quiz: {
-        question: 'Which of the following is a best practice for optimizing meeting productivity?',
-        options: [
-          'Invite as many people as possible to ensure everyone is informed.',
-          'Let the discussion flow naturally without a strict agenda or time limit.',
-          'Start and end meetings on time with a clear purpose and assigned action items.',
-          'Only schedule meetings for topics that could easily be communicated via email.',
-        ],
-        correct: 2,
-        explanation: 'Optimizing meeting productivity involves starting and ending on time, having a clear purpose and agenda distributed beforehand, and assigning clear action items with owners and deadlines. Inviting too many people or lacking structure often leads to unproductive discussions, while some topics are better suited for asynchronous communication like email.',
-      },
     },
   },
   {
@@ -1397,17 +1199,6 @@ A **scheduling philosophy** is your personal set of principles and guidelines fo
 Your scheduling philosophy isn't a one-size-fits-all solution; it's a dynamic framework that evolves with your role and life circumstances. By understanding your true time usage through auditing and intentionally crafting your personal philosophy, you move from merely reacting to your schedule to proactively designing a life of purpose and productivity. This intentionality ensures that your time serves your goals, rather than the other way around.`,
       keyTakeaway: 'Time auditing provides crucial data for crafting a personalized scheduling philosophy that aligns with your priorities, energy levels, and professional goals.',
       actionItem: 'For the next 24-48 hours, keep a detailed log of how you spend your time in 30-minute increments. Note down specific activities, not just "work."',
-      quiz: {
-        question: 'What is the primary purpose of conducting a time audit?',
-        options: [
-          'To prove that you are working more hours than anyone else.',
-          'To identify exactly where your time is being spent and uncover inefficiencies.',
-          'To automatically generate a perfect schedule for the following week.',
-          'To justify taking more breaks throughout the workday.',
-        ],
-        correct: 1,
-        explanation: 'A time audit\'s main goal is to provide an accurate, data-driven understanding of how you actually spend your time. This insight is critical for identifying time sinks, understanding energy patterns, and making informed decisions to optimize your schedule and workflow, rather than simply justifying behaviors or creating an automatic schedule.',
-      },
     },
   },
   {
@@ -1445,17 +1236,6 @@ Protecting deep work isn't passive; it requires intentional effort and strategic
 Reflect on your own work habits. What are your biggest barriers to deep work? Is it constant notifications, an open-door policy, or a personal habit of checking social media? Identifying these obstacles is the first step toward building an environment that fosters sustained, high-quality focus. By prioritizing and protecting your deep work time, you invest in your most valuable assets: your cognitive capacity and your ability to create meaningful impact.`,
       keyTakeaway: 'Protecting dedicated blocks for deep work is essential for producing high-quality output, fostering innovation, and achieving significant professional growth in a distracted world.',
       actionItem: 'Identify your single biggest distraction that prevents you from doing deep work (e.g., phone notifications, email alerts). Brainstorm one concrete action you can take *today* to mitigate that distraction during your next focus session.',
-      quiz: {
-        question: 'According to Cal Newport, what is the defining characteristic of "deep work"?',
-        options: [
-          'It involves multi-tasking across several important projects simultaneously.',
-          'It is performed in a state of distraction-free concentration, pushing cognitive limits.',
-          'It refers to any work done after regular office hours.',
-          'It is exclusively creative work, not analytical or administrative tasks.',
-        ],
-        correct: 1,
-        explanation: 'Cal Newport defines deep work as professional activities performed in a state of distraction-free concentration that push one\'s cognitive capabilities to their limit. This intense focus allows for the creation of new value and the improvement of skills, distinguishing it from shallow work or distracted multitasking.',
-      },
     },
   },
   {
@@ -1485,17 +1265,6 @@ The goal isn't to rigidly adhere to every rule but to build a flexible system th
 Think of your integrated system as an operating system for your professional life. It provides structure, reduces cognitive load, and empowers you to make intentional choices about how you invest your time. This level's lessons have provided you with the tools; now it's time to become the architect of your own exceptionally productive days. Experiment, adapt, and discover the powerful synergy that comes from intelligently combining these proven productivity strategies.`,
       keyTakeaway: 'Effective productivity comes from strategically integrating multiple time management techniques, such as time blocking, Pomodoro, and task batching, tailored to your workflow and goals.',
       actionItem: 'Plan your entire next workday using time blocks. Incorporate at least two Pomodoro sessions for deep work, and create one dedicated block for batching emails or administrative tasks.',
-      quiz: {
-        question: 'When integrating time management techniques, what is the most effective approach for handling emails and other communications?',
-        options: [
-          'Respond to emails immediately as they arrive to avoid backlogs.',
-          'Dedicate specific, batched time blocks in your schedule for processing communications.',
-          'Ignore all emails until the end of the day to maximize focus.',
-          'Delegate all email responses to a team member.',
-        ],
-        correct: 1,
-        explanation: 'The most effective approach for handling emails and communications when integrating time management techniques is to dedicate specific, batched time blocks for these tasks. This minimizes context switching, allows for focused deep work during other periods, and prevents constant interruptions that erode productivity.',
-      },
     },
   },
 ];
@@ -1531,17 +1300,6 @@ We'll explore scientific principles and practical strategies to help you underst
 By mastering energy and attention management, you'll not only accomplish more but also experience greater well-being, creativity, and enjoyment in your work and life. Get ready to transform your approach to productivity from the inside out.`,
       keyTakeaway: 'Effective productivity stems from intelligently managing your personal energy and attention, not just your time.',
       actionItem: 'Reflect on a recent time you felt highly productive. What were your energy and attention levels like?',
-      quiz: {
-        question: 'What is the primary shift in focus when moving from traditional time management to energy and attention management?',
-        options: [
-          'From optimizing task duration to optimizing personal biological resources.',
-          'From creating to-do lists to delegating more tasks.',
-          'From scheduling meetings to eliminating distractions.',
-          'From prioritizing tasks to working longer hours.',
-        ],
-        correct: 0,
-        explanation: 'The core shift is recognizing that our personal energy and attention levels are variable resources that need optimization, rather than just focusing on how to allocate fixed units of time. This allows for sustained, high-quality output.',
-      },
     },
   },
   {
@@ -1575,17 +1333,6 @@ Understanding your chronotype is crucial because it allows you to schedule your 
 By identifying and honoring your chronotype, you can optimize your daily schedule to work *with* your biology, not against it, leading to higher quality work and greater overall well-being.`,
       keyTakeaway: 'Identifying your chronotype allows you to strategically schedule tasks during your natural peak energy windows for enhanced productivity and reduced strain.',
       actionItem: 'Observe your natural energy levels over the next few days. When do you feel most alert and focused without caffeine? When do you naturally feel tired?',
-      quiz: {
-        question: 'According to Dr. Michael Breus\'s chronotype model, which chronotype is typically most productive in the late afternoon and evening?',
-        options: [
-          'Lion',
-          'Bear',
-          'Wolf',
-          'Dolphin',
-        ],
-        correct: 2,
-        explanation: 'Wolves are the "night owls" who often struggle with early mornings but experience their peak alertness and creativity in the late afternoon and evening. Lions are morning people, Bears follow the sun, and Dolphins have irregular patterns.',
-      },
     },
   },
   {
@@ -1616,17 +1363,6 @@ Ignoring these natural cycles can lead to decreased focus, increased errors, and
 By respecting your ultradian rhythms, you can maintain high energy and attention throughout your workday, leading to more sustainable productivity and preventing the dreaded afternoon slump.`,
       keyTakeaway: 'Working in 60-90 minute focused blocks followed by 15-20 minute restorative breaks aligns with your natural ultradian rhythms, optimizing sustained attention and preventing burnout.',
       actionItem: 'For your next demanding task, try working for 75-90 minutes with complete focus, then take a full 15-minute break away from your workspace.',
-      quiz: {
-        question: 'What is the recommended duration for a focused work block when applying the principles of ultradian rhythms?',
-        options: [
-          '25 minutes',
-          '3-4 hours',
-          '60-90 minutes',
-          'A full workday without breaks',
-        ],
-        correct: 2,
-        explanation: 'Ultradian rhythms suggest that our natural peak focus cycles last between 90-120 minutes. Therefore, working in focused blocks of 60-90 minutes followed by restorative breaks is ideal for sustained performance, as advocated by researchers like Dr. Ernest Rossi.',
-      },
     },
   },
   {
@@ -1661,17 +1397,6 @@ In our fast-paced world, sleep is often seen as a luxury or a negotiable commodi
 Investing in your sleep is one of the most powerful productivity hacks available. It's not lost time; it's essential recovery that directly translates into clearer thinking, better decisions, and more effective work.`,
       keyTakeaway: 'Prioritizing 7-9 hours of quality sleep nightly is crucial for peak cognitive function, emotional resilience, and sustainable productivity.',
       actionItem: 'Identify one sleep hygiene habit you can improve this week (e.g., consistent bedtime, no screens 1 hour before bed, cooler room).',
-      quiz: {
-        question: 'Which of the following cognitive functions is most significantly impaired by chronic sleep deprivation?',
-        options: [
-          'Long-term memory recall',
-          'The ability to learn new languages',
-          'Attention span and decision-making',
-          'Physical strength and endurance',
-        ],
-        correct: 2,
-        explanation: 'Chronic sleep deprivation profoundly impacts attention span, decision-making, problem-solving, and reaction time. While it can affect other areas, its immediate and significant impact on focus and executive functions is well-documented by sleep researchers like Matthew Walker.',
-      },
     },
   },
   {
@@ -1715,17 +1440,6 @@ Traditional time management often assumes all hours are equal, but an energy aud
 This exercise is a powerful tool for self-awareness and intentional design. By understanding your energy economy, you can make informed choices that lead to greater well-being and more sustainable productivity.`,
       keyTakeaway: 'Conducting an energy audit helps you identify personal energy boosters and drains, enabling you to strategically optimize your daily schedule for sustained vitality.',
       actionItem: 'Start a 3-day energy audit. For each activity, rate your energy level before and after, and note if it was an energy booster or drain.',
-      quiz: {
-        question: 'What is the primary purpose of conducting a personal energy audit?',
-        options: [
-          'To calculate the exact caloric expenditure of daily activities.',
-          'To identify which activities consistently increase or decrease your personal energy levels.',
-          'To determine the optimal time for taking naps during the workday.',
-          'To compare your energy levels to those of your peers and colleagues.',
-        ],
-        correct: 1,
-        explanation: 'The main goal of an energy audit is to gain self-awareness about what activities replenish (boosters) and deplete (vampires) your energy. This insight allows you to make informed decisions about scheduling and lifestyle to optimize your overall vitality and productivity.',
-      },
     },
   },
   {
@@ -1771,17 +1485,6 @@ Physical activity isn't just for your body; it's a powerful tool for optimizing 
 By treating your body as the integrated system it is, you unlock a powerful synergy that elevates your mental performance and makes sustained productivity not just possible, but enjoyable.`,
       keyTakeaway: 'Strategic nutrition (whole foods, hydration) and consistent exercise (aerobic, strength) are fundamental for enhancing cognitive function, sustained focus, and overall productivity.',
       actionItem: 'Incorporate one "brain food" (e.g., berries, walnuts, salmon) into your next meal, and take a 15-minute brisk walk today.',
-      quiz: {
-        question: 'How does regular exercise primarily benefit cognitive function and productivity?',
-        options: [
-          'By significantly reducing the need for sleep.',
-          'By increasing blood flow to the brain and promoting the growth of new brain cells (neurogenesis).',
-          'By allowing you to burn more calories, thus increasing overall energy output.',
-          'By directly enhancing willpower and self-discipline without other biological changes.',
-        ],
-        correct: 1,
-        explanation: 'Regular exercise improves cognitive function by increasing blood flow to the brain, delivering more oxygen and nutrients. It also stimulates the production of BDNF, which supports neurogenesis (the growth of new brain cells), enhancing memory and learning, as highlighted by Dr. John Ratey\'s research.',
-      },
     },
   },
   {
@@ -1822,17 +1525,6 @@ Recovery is not just about stopping work; it's about engaging in activities that
 By integrating these practices, you're not just managing your energy; you're cultivating a sustainable foundation for a productive and fulfilling life.`,
       keyTakeaway: 'Proactive stress management and deliberate active recovery are vital for building resilience, preventing burnout, and sustaining high-level performance over time.',
       actionItem: 'Identify one common stressor in your life. Then, choose one active recovery practice (e.g., a 10-minute walk, 5 minutes of deep breathing, reading a physical book) you can implement today to counter it.',
-      quiz: {
-        question: 'What is the primary difference between passive and active recovery?',
-        options: [
-          'Passive recovery involves sleeping, while active recovery involves napping.',
-          'Passive recovery focuses on distraction, while active recovery deliberately restores mental and physical resources.',
-          'Passive recovery is for physical exhaustion, active recovery is for mental fatigue.',
-          'Passive recovery requires no effort, active recovery requires intense physical exertion.',
-        ],
-        correct: 1,
-        explanation: 'Passive recovery often involves activities that distract but don\'t necessarily restore (like endless social media scrolling). Active recovery, on the other hand, is a deliberate engagement in activities (e.g., light exercise, reading, meditation) that genuinely replenish your mental, emotional, and physical energy, enhancing your resilience and readiness for future demands.',
-      },
     },
   },
   {
@@ -1874,17 +1566,6 @@ The goal is to move from passively reacting to your energy levels to actively *m
 This challenge is your opportunity to put theory into practice. Experiment, observe, and adjust. Your optimal energy day is a living document, evolving with you. Embrace the journey of discovery and empower yourself with sustainable productivity.`,
       keyTakeaway: 'The challenge is to synthesize all learned concepts into a personalized "Optimal Energy Day" blueprint that aligns work and life with your natural rhythms and energy needs.',
       actionItem: 'Plan out your ideal "Optimal Energy Day" on paper or digitally, incorporating all the concepts from this level. Then, attempt to follow this plan for at least one full day this week, noting what worked and what didn\'t.',
-      quiz: {
-        question: 'Which of the following is NOT a core component to consider when designing your Optimal Energy Day?',
-        options: [
-          'Aligning tasks with your personal chronotype.',
-          'Ignoring ultradian rhythms to push through fatigue.',
-          'Integrating strategic nutrition and consistent hydration.',
-          'Scheduling deliberate active recovery periods.',
-        ],
-        correct: 1,
-        explanation: 'Designing an Optimal Energy Day requires working *with* your ultradian rhythms, not against them. Pushing through fatigue without breaks leads to decreased performance and burnout. All other options are crucial components for maximizing energy and attention.',
-      },
     },
   },
 ];
@@ -1918,17 +1599,6 @@ The goal isn't to use *more* tools, but to use the *right* tools effectively. Th
 **Key Concept**: Digital tools act as **amplifiers** for your productivity system, not replacements for good habits. Their effectiveness is directly tied to how intentionally they are chosen and integrated into your personal workflow and existing productivity principles.`,
       keyTakeaway: 'Digital productivity tools are powerful amplifiers for your existing systems, requiring intentional selection and integration to be truly effective.',
       actionItem: 'Reflect on your current digital tools. List 3 tools you use daily and consider one pain point each tool currently fails to address or even creates.',
-      quiz: {
-        question: 'What is the primary benefit of effectively integrating digital productivity tools into your workflow?',
-        options: [
-          'They automatically complete all your tasks for you.',
-          'They replace the need for personal productivity habits.',
-          'They amplify your existing productivity systems and streamline processes.',
-          'They eliminate the need for any manual effort.',
-        ],
-        correct: 2,
-        explanation: 'Digital tools are designed to amplify and streamline existing productivity systems, making them more efficient. They do not replace personal habits or automatically complete tasks, but rather enhance human effort and organization.',
-      },
     },
   },
   {
@@ -1957,17 +1627,6 @@ For example, using a tool like Todoist, you can quickly type 'Write report due t
 **Key Concept**: A well-implemented task management app transforms your scattered to-do's into an **actionable, organized system**, providing a clear overview of your commitments and facilitating focused execution aligned with your productivity principles. The power lies in its ability to centralize, categorize, and remind, offloading cognitive burden.`,
       keyTakeaway: 'Task management apps centralize, organize, and prioritize your commitments, significantly reducing cognitive load and improving task execution.',
       actionItem: 'Choose one task management app (e.g., Todoist, Microsoft To Do, Apple Reminders) and spend 15 minutes setting up your first project and 5 tasks. Try to use due dates and tags.',
-      quiz: {
-        question: 'Which of the following GTD principles is most directly supported by the "Projects & Subtasks" feature in a task management app?',
-        options: [
-          'Engage (doing the work)',
-          'Reflect (reviewing your system)',
-          'Clarify (defining what a task means)',
-          'Organize (arranging tasks into meaningful categories)',
-        ],
-        correct: 3,
-        explanation: 'The "Projects & Subtasks" feature helps in organizing tasks into meaningful categories and breaking down larger projects. This directly aligns with the GTD principle of "Organize," ensuring that tasks are placed where they belong for easier retrieval and action.',
-      },
     },
   },
   {
@@ -1996,17 +1655,6 @@ For instance, using Obsidian, you might have a note on 'Cognitive Load', which l
 **Key Concept**: Digital note-taking and knowledge management systems transform passive information consumption into an **active, interconnected "second brain"**, enabling emergent insights and efficient retrieval through methods like bi-directional linking and robust search capabilities, inspired by the Zettelkasten method.`,
       keyTakeaway: 'Digital note-taking systems, inspired by the Zettelkasten method, create an interconnected "second brain" for active knowledge management, enabling better recall and idea generation.',
       actionItem: 'Explore a note-taking app like Obsidian or Notion. Create 3-5 interconnected notes on a topic you\'re learning about, using tags and linking features.',
-      quiz: {
-        question: 'Which principle of the Zettelkasten method is most effectively enhanced by digital note-taking tools like Obsidian?',
-        options: [
-          'Limiting notes to physical index cards.',
-          'Creating long, comprehensive documents for each topic.',
-          'Generating atomic, interconnected notes with bi-directional linking.',
-          'Storing all notes in strictly chronological order.',
-        ],
-        correct: 2,
-        explanation: 'Digital tools excel at creating atomic notes and, crucially, establishing bi-directional links between them, which is a cornerstone of the Zettelkasten method. This allows for a dynamic and interconnected web of knowledge, far more flexible than physical cards or chronological lists.',
-      },
     },
   },
   {
@@ -2042,17 +1690,6 @@ Your web browser is often the gateway to both productive work and endless distra
 **Key Concept**: Proactive **management of email and browser environments** minimizes interruptions and cognitive load, enabling deeper focus. This involves systematic processing of email (e.g., Inbox Zero) and strategic optimization of browser tools and habits.`,
       keyTakeaway: 'Proactive email management using methods like Inbox Zero and strategic browser optimization, including tab and distraction blockers, are essential for sustained focus and reduced cognitive load.',
       actionItem: 'Implement at least two email rules or filters (e.g., automatically archive newsletters, move specific senders to a folder). Also, install a tab management or ad-blocking extension for your browser.',
-      quiz: {
-        question: 'According to the Inbox Zero philosophy, what is the recommended action for an email that requires significant effort and cannot be replied to within two minutes?',
-        options: [
-          'Leave it in the inbox until you have time.',
-          'Delete it immediately to reduce clutter.',
-          'Delegate it to a colleague, regardless of relevance.',
-          'Convert it into a task in your task manager and defer it.',
-        ],
-        correct: 3,
-        explanation: 'The Inbox Zero philosophy suggests that emails requiring significant action should be converted into a task in your task manager and deferred. This gets the email out of your inbox, maintaining a clear workspace, while ensuring the task is captured for later attention.',
-      },
     },
   },
   {
@@ -2099,17 +1736,6 @@ Consider a common workflow: writing an email, saving an attachment, and then ope
 **Key Takeaway**: Deliberate practice of keyboard shortcuts significantly enhances speed, reduces cognitive load, and helps maintain a state of "flow" by minimizing interruptions and keeping your hands on the keyboard.`,
       keyTakeaway: 'Mastering keyboard shortcuts is a high-leverage skill that significantly boosts speed, maintains flow state, and reduces ergonomic strain by minimizing mouse usage.',
       actionItem: 'Identify 3-5 frequently used actions in your primary web browser or email client. Find their keyboard shortcuts and commit to using only those shortcuts for the next 24 hours. (e.g., New Tab, Close Tab, Copy, Paste, Undo).',
-      quiz: {
-        question: 'What is a significant benefit of using keyboard shortcuts that relates to maintaining focus and concentration?',
-        options: [
-          'They eliminate the need to ever use a mouse.',
-          'They force you to slow down and think about each action.',
-          'They reduce context switching between keyboard and mouse, helping maintain a flow state.',
-          'They automatically complete complex tasks for you.',
-        ],
-        correct: 2,
-        explanation: 'Keyboard shortcuts reduce the need to switch between the keyboard and mouse, which can be a disruptive action. By keeping your hands on the keyboard, you minimize context switching and maintain a deeper state of focus and flow, making your work more efficient and less interrupted.',
-      },
     },
   },
   {
@@ -2143,17 +1769,6 @@ Platforms like Zapier offer thousands of app integrations and multi-step Zaps (w
 **Key Concept**: Workflow automation tools like Zapier and IFTTT connect disparate applications through **Trigger-Action sequences**, eliminating repetitive manual tasks and significantly streamlining digital workflows, thereby freeing up cognitive resources for more complex work.`,
       keyTakeaway: 'Workflow automation tools like Zapier and IFTTT connect applications using Trigger-Action sequences, automating repetitive tasks and significantly streamlining digital processes without requiring coding knowledge.',
       actionItem: 'Identify one repetitive digital task you perform weekly (e.g., saving attachments, logging data, moving files). Sign up for a free Zapier or IFTTT account and try to build a simple automation for that task.',
-      quiz: {
-        question: 'Which of the following best describes the core principle of workflow automation tools like Zapier?',
-        options: [
-          'They replace human decision-making with artificial intelligence.',
-          'They allow you to write complex code to build custom applications.',
-          'They connect different applications to perform an "Action" when a specific "Trigger" occurs.',
-          'They automatically generate new content and ideas for your projects.',
-        ],
-        correct: 2,
-        explanation: 'Workflow automation tools operate on a "Trigger-Action" principle. A specific event (trigger) in one application initiates a predefined action in another application, connecting disparate apps to automate tasks without requiring coding.',
-      },
     },
   },
   {
@@ -2182,17 +1797,6 @@ This reflective approach helps combat the constant pull of notifications and the
 **Key Concept**: Digital minimalism is an intentional philosophy of technology use that prioritizes **fewer, higher-value digital tools** and practices to reduce distraction, reclaim attention, and align technology with personal values and deep work, rather than succumbing to digital clutter and reactivity.`,
       keyTakeaway: 'Digital minimalism encourages intentional, high-value use of fewer digital tools to reduce distraction, reclaim attention, and align technology with personal values and deep work.',
       actionItem: 'Perform a "digital clutter clearing" exercise. Go through your phone and computer apps. Delete or uninstall any apps you haven\'t used in the last month that don\'t serve a clear, high-value purpose.',
-      quiz: {
-        question: 'According to Cal Newport\'s digital minimalism philosophy, what is the primary goal of intentionally using technology?',
-        options: [
-          'To use as many cutting-edge tools as possible.',
-          'To completely disconnect from all digital devices.',
-          'To align technology use with personal values and high-value activities.',
-          'To spend more time online to gather maximum information.',
-        ],
-        correct: 2,
-        explanation: 'Cal Newport\'s digital minimalism emphasizes using technology intentionally to support personal values and high-value activities, rather than letting technology dictate your attention. It\'s about thoughtful selection and optimization, not complete abstinence or indiscriminate use.',
-      },
     },
   },
   {
@@ -2224,17 +1828,6 @@ The final challenge is to move beyond simply *using* tools to *designing* a syst
 **Key Takeaway**: Designing your digital productivity stack involves intentionally selecting and integrating a cohesive set of tools (task manager, knowledge hub, communication, automation, etc.) that support your unique workflow, minimize friction, and align with principles of digital minimalism for sustained productivity.`,
       keyTakeaway: 'Designing your digital productivity stack involves intentionally integrating tools like task managers, note-taking apps, and automation to create a cohesive system that supports your unique workflow and minimizes friction.',
       actionItem: 'Draft a plan for your personal digital productivity stack. List your chosen tools for task management, note-taking, and automation, and describe how they will integrate with each other to support your workflow.',
-      quiz: {
-        question: 'When designing a personalized digital productivity stack, what is the most important consideration?',
-        options: [
-          'To use the most popular and trending software applications.',
-          'To select tools that are entirely free of charge.',
-          'To choose tools that integrate seamlessly and support your unique workflow and goals.',
-          'To have a separate tool for every single small task or function.',
-        ],
-        correct: 2,
-        explanation: 'The most important consideration for a personalized digital productivity stack is to choose tools that integrate seamlessly and effectively support your unique workflow and goals. This ensures the system is cohesive, minimizes friction, and truly enhances productivity rather than creating more complexity.',
-      },
     },
   },
 ];
@@ -2275,17 +1868,6 @@ In this level, we'll explore several powerful concepts and tools:
 By the end of this level, you'll have a comprehensive toolkit to not just set goals, but to systematically achieve them, integrating them seamlessly into your productivity workflow.`,
       keyTakeaway: 'Systematic goal setting, utilizing proven frameworks and regular review, is essential for consistently achieving significant personal and professional objectives.',
       actionItem: 'Reflect on a past goal you set but didn\'t achieve. What do you think was the biggest missing piece in your approach?',
-      quiz: {
-        question: 'According to goal-setting theory pioneers like Locke and Latham, what is a key factor, alongside specific and challenging goals, for higher performance?',
-        options: [
-          'Appropriate feedback',
-          'A large team to support the goal',
-          'Avoiding all external distractions',
-          'Setting only easy, achievable goals',
-        ],
-        correct: 0,
-        explanation: 'Locke and Latham\'s research emphasizes that specific, challenging goals, combined with appropriate feedback, significantly boost performance. Feedback helps individuals adjust their strategies and maintain motivation.',
-      },
     },
   },
   {
@@ -2325,17 +1907,6 @@ Applying OKRs to personal life offers several advantages:
 **Key Concept**: OKRs are about setting **aspirational objectives** and defining **measurable key results** to track progress, fostering focus, ambition, and accountability.`,
       keyTakeaway: 'Personal OKRs provide a powerful, measurable framework for individuals to set ambitious goals and clearly track their progress towards achieving them.',
       actionItem: 'Draft one personal Objective for the next quarter and brainstorm 2-3 measurable Key Results that would indicate its achievement.',
-      quiz: {
-        question: 'What is the primary difference between an Objective and a Key Result in the OKR framework?',
-        options: [
-          'An Objective is qualitative and inspirational, while a Key Result is quantitative and measurable.',
-          'An Objective is a daily task, while a Key Result is a weekly goal.',
-          'An Objective is short-term, while a Key Result is long-term.',
-          'An Objective is what you avoid, while a Key Result is what you pursue.',
-        ],
-        correct: 0,
-        explanation: 'An Objective states *what* you want to achieve (qualitative, inspirational), while Key Results define *how* you will measure progress towards that objective (quantitative, measurable metrics).',
-      },
     },
   },
   {
@@ -2382,17 +1953,6 @@ It's a micro-level check-in that keeps your daily activities aligned with your l
 **Key Concept**: Cascading goals from annual vision to quarterly sprints and monthly actions creates a robust system for sustained progress and effective resource allocation.`,
       keyTakeaway: 'By breaking down long-term goals into annual, quarterly, and monthly segments, you create a powerful, flexible system for focused execution and continuous progress.',
       actionItem: 'Take one of your annual goals and identify 1-2 key results or milestones you would aim to achieve in the first quarter, and then 3-5 specific tasks for the first month.',
-      quiz: {
-        question: 'What is the primary benefit of quarterly planning within a cascading goal system?',
-        options: [
-          'It allows for significant progress on complex projects while maintaining urgency and enabling course correction.',
-          'It helps define your life\'s ultimate purpose and vision.',
-          'It focuses solely on daily tasks without considering long-term objectives.',
-          'It is primarily used for reviewing past failures without setting new goals.',
-        ],
-        correct: 0,
-        explanation: 'Quarterly planning strikes a balance, offering a timeframe long enough for meaningful progress on larger initiatives, yet short enough to maintain focus, create urgency, and allow for necessary adjustments based on feedback and changing circumstances.',
-      },
     },
   },
   {
@@ -2443,17 +2003,6 @@ A goal that feels truly *yours* and aligns with your deepest motivations is far 
 **Key Concept**: Evolving SMART goals to include evaluation, review, and elements of self-determination (SMARTER/SMARTS) significantly boosts motivation, adaptability, and the likelihood of successful achievement.`,
       keyTakeaway: 'Enhancing the traditional SMART framework with elements like regular evaluation, review, and self-determination fosters deeper commitment and greater success in goal achievement.',
       actionItem: 'Take one of your current goals and re-evaluate it using the SMARTER framework. Specifically, consider how you will "Evaluate" and "Review" it regularly.',
-      quiz: {
-        question: 'What does the \'E\' in SMARTER goals typically stand for, and what does it emphasize?',
-        options: [
-          'Evaluated; it emphasizes regularly assessing progress and effectiveness.',
-          'Easy; it emphasizes setting goals that are simple to achieve.',
-          'Emotional; it emphasizes connecting goals to strong feelings.',
-          'External; it emphasizes seeking approval from others.',
-        ],
-        correct: 0,
-        explanation: 'In the SMARTER framework, \'E\' stands for \'Evaluated,\' highlighting the importance of regularly reviewing progress and assessing what is working or not. This iterative evaluation is crucial for adaptability and continuous improvement.',
-      },
     },
   },
   {
@@ -2508,17 +2057,6 @@ Now, distill your core reason for being, the underlying motivation for your visi
 **Key Takeaway**: A well-defined personal vision and purpose statement act as your ultimate compass, providing meaning and unwavering direction for all your goal-setting endeavors.`,
       keyTakeaway: 'Defining your personal vision and purpose creates a foundational compass, ensuring all your goals are deeply meaningful and aligned with your authentic self.',
       actionItem: 'Dedicate time this week to draft your personal Vision and Purpose statements, using the guided questions in this lesson.',
-      quiz: {
-        question: 'What is the primary role of a personal vision statement in the context of goal setting?',
-        options: [
-          'To provide a long-term, aspirational picture of your desired future state, guiding all subsequent goals.',
-          'To list specific daily tasks that need to be completed.',
-          'To identify obstacles that prevent goal achievement.',
-          'To track financial expenditures and savings.',
-        ],
-        correct: 0,
-        explanation: 'A personal vision statement serves as your ultimate long-term guide, painting an inspiring picture of your ideal future. All specific goals and plans should ideally align with and contribute to this overarching vision, giving them meaning and direction.',
-      },
     },
   },
   {
@@ -2561,17 +2099,6 @@ The concept of "subtractive productivity," championed by individuals like Greg M
 **Key Concept**: Consistent goal tracking provides vital feedback and motivation, while identifying and actively avoiding anti-goals clarifies boundaries and frees up energy for what truly matters.`,
       keyTakeaway: 'Implement a consistent goal tracking system for feedback and motivation, and define anti-goals to strategically eliminate distractions and negative patterns.',
       actionItem: 'Choose one current goal and select a tracking method you\'ll use daily for the next week. Also, identify one anti-goal that, if avoided, would significantly help your progress.',
-      quiz: {
-        question: 'What is an \'anti-goal\' primarily designed to achieve?',
-        options: [
-          'To identify and actively avoid behaviors, habits, or outcomes that detract from your positive goals.',
-          'To set extremely challenging goals that are almost impossible to achieve.',
-          'To delegate all unwanted tasks to others.',
-          'To solely focus on past failures to learn from them.',
-        ],
-        correct: 0,
-        explanation: 'An anti-goal is a deliberate declaration of what you want to avoid or eliminate. By focusing on what you *don\'t* want, you gain clarity, set boundaries, and free up mental and physical energy to pursue your positive objectives more effectively.',
-      },
     },
   },
   {
@@ -2608,17 +2135,6 @@ Take some time to genuinely reflect on these questions. You might want to journa
 Remember, mastery in goal setting comes not from perfect execution from day one, but from continuous engagement, reflection, and refinement. Be patient with yourself, experiment with different approaches, and celebrate incremental progress. As psychologist Carol Dweck's research on 'growth mindset' suggests, embracing challenges and learning from setbacks is key to long-term success.`,
       keyTakeaway: 'Effective goal setting is a personal, iterative journey that requires continuous learning, adaptation, and integration of various frameworks to align actions with purpose.',
       actionItem: 'Choose one of the reflection prompts from this lesson and spend 15 minutes journaling your thoughts and insights.',
-      quiz: {
-        question: 'According to this lesson, what is a key aspect of making goal setting systems truly effective for an individual?',
-        options: [
-          'It is an ongoing, iterative process of learning, adapting, and refining.',
-          'It involves setting goals once and never revisiting them.',
-          'It requires strictly adhering to one single framework without any deviation.',
-          'It is solely about achieving specific outcomes, irrespective of personal vision.',
-        ],
-        correct: 0,
-        explanation: 'Effective goal setting is not a static process. It\'s dynamic and iterative, requiring individuals to continuously learn, adapt their strategies, and refine their approach based on feedback, new information, and evolving circumstances. This aligns with a growth mindset, essential for long-term success.',
-      },
     },
   },
   {
@@ -2669,17 +2185,6 @@ The goal here is not perfection, but integration and consistency. Start small, e
 **Key Concept**: An integrated personal planning system, built upon a clear vision and purpose, cascades ambitious goals into actionable steps across different time horizons, supported by tracking and anti-goals, creating a powerful roadmap for achievement.`,
       keyTakeaway: 'The ultimate challenge is to build a personalized, integrated planning system that connects your vision, annual OKRs, quarterly and monthly SMART goals, anti-goals, and tracking methods into a cohesive roadmap for consistent achievement.',
       actionItem: 'Draft a complete, integrated personal planning system for the next quarter, including your refined vision, annual OKRs, specific quarterly and monthly goals, anti-goals, and chosen tracking methods.',
-      quiz: {
-        question: 'What is the ultimate purpose of integrating various goal setting and planning concepts into a personal system?',
-        options: [
-          'To create a cohesive roadmap that aligns daily actions with long-term vision and purpose, ensuring consistent progress.',
-          'To strictly adhere to a single, rigid framework to avoid any deviation.',
-          'To generate a list of tasks that can be delegated to others.',
-          'To solely focus on short-term achievements without considering long-term impact.',
-        ],
-        correct: 0,
-        explanation: 'The ultimate purpose of an integrated planning system is to create a comprehensive, cohesive roadmap. This ensures that all daily activities and short-term goals are strategically aligned with your overarching vision and long-term objectives, leading to more consistent and meaningful progress.',
-      },
     },
   },
 ];
@@ -2717,17 +2222,6 @@ While distinct, Deep Work and Flow States are deeply synergistic. Deep work prov
 Understanding and cultivating these states will not only boost your output but also enhance your overall sense of purpose and fulfillment in your work.`,
       keyTakeaway: 'Deep Work and Flow States are critical for high-quality output and personal satisfaction, representing the ability to concentrate intensely and enjoy the process.',
       actionItem: 'Reflect on a time you felt fully immersed in a task and note down what conditions were present. What made that experience different from your usual work?',
-      quiz: {
-        question: 'According to Cal Newport, what is a key characteristic of Deep Work?',
-        options: [
-          'It creates new value, improves skill, and is hard to replicate.',
-          'It involves multitasking to maximize output across several projects.',
-          'It is primarily focused on administrative tasks and quick responses.',
-          'It is best achieved in short bursts of 5-10 minutes between meetings.',
-        ],
-        correct: 0,
-        explanation: 'Cal Newport defines Deep Work as activities performed in distraction-free concentration that push cognitive capabilities, creating new value, improving skill, and being hard to replicate. This distinguishes it from shallow work or multitasking.',
-      },
     },
   },
   {
@@ -2757,17 +2251,6 @@ Regardless of the philosophy you choose, identifying your **peak performance hou
 By intentionally structuring your day to make space for deep work, you move from reacting to distractions to proactively creating conditions for profound accomplishment.`,
       keyTakeaway: 'Implement a deep work scheduling philosophy that aligns with your work style and consistently protect dedicated time blocks for focused concentration.',
       actionItem: 'Block out 2-3 hours in your calendar for a deep work session next week. Treat it as an unmissable appointment and plan a specific, challenging task to work on during that time.',
-      quiz: {
-        question: 'Which deep work scheduling philosophy is best suited for individuals with highly unpredictable schedules who need to integrate deep work whenever a free slot appears?',
-        options: [
-          'The Monastic Philosophy',
-          'The Bimodal Philosophy',
-          'The Rhythmic Philosophy',
-          'The Journalistic Philosophy',
-        ],
-        correct: 3,
-        explanation: 'The Journalistic Philosophy is designed for unpredictable schedules, allowing individuals to fit deep work into any available time slots. It requires high discipline but offers flexibility, unlike the more structured Monastic, Bimodal, or Rhythmic approaches.',
-      },
     },
   },
   {
@@ -2809,17 +2292,6 @@ By consciously designing your environment to support flow triggers, you create a
 Investing time in setting up your environment is an investment in your ability to perform at your peak and achieve profound focus.`,
       keyTakeaway: 'Proactively create conditions for flow by setting clear goals, ensuring challenge-skill balance, and designing a distraction-free environment.',
       actionItem: 'Choose one of your daily tasks and define its goal as clearly as possible. Then, identify one environmental distraction you can eliminate or reduce before starting that task tomorrow.',
-      quiz: {
-        question: 'Which of the following is NOT considered a primary trigger for entering a flow state, according to Csikszentmihalyi?',
-        options: [
-          'Clear goals',
-          'Immediate feedback',
-          'Significant financial reward',
-          'Challenge-skill balance',
-        ],
-        correct: 2,
-        explanation: 'While financial reward can be motivating, it is not listed by Csikszentmihalyi as a direct trigger for the intrinsic psychological state of flow. Flow is driven by the internal experience of the activity itself, not external incentives.',
-      },
     },
   },
   {
@@ -2858,17 +2330,6 @@ The benefits of monotasking include:
 By actively fighting against the tide of constant distraction and committing to one task at a time, you reclaim your mental bandwidth and unlock your potential for truly impactful work.`,
       keyTakeaway: 'Aggressively eliminate distractions and commit to monotasking to enhance focus, improve work quality, and reduce cognitive fatigue.',
       actionItem: 'For your next deep work session, implement a "digital detox" by turning off all notifications, closing unnecessary tabs, and putting your phone in another room. Observe the difference in your focus.',
-      quiz: {
-        question: 'According to research, what is a primary negative consequence of multitasking?',
-        options: [
-          'It significantly increases the speed of task completion.',
-          'It enhances the ability to filter irrelevant information.',
-          'It leads to reduced ability to focus and manage memory.',
-          'It promotes deeper engagement and learning.',
-        ],
-        correct: 2,
-        explanation: 'Research, including studies by Dr. Clifford Nass, indicates that multitasking actually reduces the ability to focus, filter irrelevant information, and manage memory, making individuals less efficient and effective than those who monotask.',
-      },
     },
   },
   {
@@ -2913,17 +2374,6 @@ Example Routine:
 By intentionally building these small, consistent habits, you create a powerful mechanism to effortlessly transition into your most productive and creative states.`,
       keyTakeaway: 'Create a consistent pre-deep work routine to serve as a powerful trigger for focused concentration and creative output.',
       actionItem: 'Design a simple, 3-5 step pre-deep work routine for yourself. Practice it for the next three days before your most important work session, observing how it helps you transition into focus.',
-      quiz: {
-        question: 'What is the primary benefit of establishing a consistent pre-deep work routine?',
-        options: [
-          'It ensures all emails are answered before starting deep work.',
-          'It removes the need to decide when and how to start, conserving mental energy and signaling focus.',
-          'It guarantees immediate entry into a flow state without any effort.',
-          'It allows for multitasking during the routine to save time.',
-        ],
-        correct: 1,
-        explanation: 'Consistent routines act as psychological triggers, signaling to the brain that it\'s time to focus. This reduces decision fatigue and builds momentum, making it easier to transition into deep work and flow states.',
-      },
     },
   },
   {
@@ -2963,17 +2413,6 @@ To cultivate flow in teams:
 By thoughtfully structuring work at both individual and team levels, organizations can unlock significant gains in productivity, innovation, and employee satisfaction.`,
       keyTakeaway: 'Differentiate between maker and manager schedules to optimize individual deep work, and foster team flow through clear goals, defined roles, and psychological safety.',
       actionItem: 'Analyze your typical work week. Do you operate more on a "maker" or "manager" schedule? Identify one change you could make to better protect your "maker" time, such as blocking out a meeting-free morning.',
-      quiz: {
-        question: 'According to Paul Graham\'s "Maker\'s Schedule, Manager\'s Schedule" concept, what is a primary characteristic of a maker\'s schedule?',
-        options: [
-          'It is typically broken into many short, hour-long increments for meetings.',
-          'It prefers long, uninterrupted blocks of time for focused creation.',
-          'It prioritizes constant communication and immediate responses.',
-          'It is best suited for administrative tasks and quick decisions.',
-        ],
-        correct: 1,
-        explanation: 'The Maker\'s Schedule is characterized by a preference for long, uninterrupted blocks of time (half a day or more) to engage in deep, creative work like coding or writing. This contrasts sharply with the fragmented, meeting-heavy Manager\'s Schedule.',
-      },
     },
   },
   {
@@ -3005,17 +2444,6 @@ This journey is not about perfection, but about continuous improvement. Each sma
 By taking the time to reflect, you solidify your learning and pave the way for sustainable changes that will profoundly impact your productivity and professional fulfillment.`,
       keyTakeaway: 'Reflect on personal barriers and strengths related to deep work and flow, and identify actionable steps to integrate these concepts into your existing productivity practices for enhanced well-being.',
       actionItem: 'Journal for 10 minutes about the most significant challenge you face in achieving deep work. Then, brainstorm 1-2 practical solutions based on what you\'ve learned in this level.',
-      quiz: {
-        question: 'What is a common benefit of integrating deep work into your routine, beyond just increased output?',
-        options: [
-          'It primarily leads to a greater reliance on multitasking.',
-          'It often results in increased job satisfaction and a sense of purpose.',
-          'It removes the need for any kind of scheduling or planning.',
-          'It exclusively benefits individuals in highly creative fields.',
-        ],
-        correct: 1,
-        explanation: 'Beyond just boosting productivity, engaging in deep work is frequently associated with higher job satisfaction, a stronger sense of purpose, and overall greater professional fulfillment, as it allows individuals to produce valuable, meaningful work.',
-      },
     },
   },
   {
@@ -3056,17 +2484,6 @@ Choose a specific, challenging project or a significant component of a larger pr
 Embrace this challenge as an opportunity to truly transform your approach to demanding tasks. The satisfaction and results you achieve will be a powerful testament to the value of deep work.`,
       keyTakeaway: 'Execute a "Deep Work Sprint" by applying all learned principles—clear goals, strategic scheduling, environment design, distraction elimination, and monotasking—to a significant project.',
       actionItem: 'Identify a specific project for your Deep Work Immersion Challenge. Plan your 2-3 hour sprint, including your goal, scheduled time, and environmental preparations.',
-      quiz: {
-        question: 'When undertaking a "Deep Work Sprint" challenge, what is the most important first step?',
-        options: [
-          'Immediately start working on the project without any prior planning.',
-          'Define a clear, specific, and measurable goal for what you want to achieve during the sprint.',
-          'Check all social media notifications one last time before starting.',
-          'Schedule a meeting halfway through the sprint to get feedback.',
-        ],
-        correct: 1,
-        explanation: 'Defining a clear, specific, and measurable goal is the crucial first step for any deep work session or sprint. It provides direction, focuses your efforts, and allows you to assess your progress, which is a key flow trigger.',
-      },
     },
   },
 ];
@@ -3102,17 +2519,6 @@ Understanding this habit loop is the first step towards intentionally designing 
 Learning to leverage habits means shifting from a reactive approach to a proactive one, where your daily actions are a deliberate design, not a series of accidental events.`,
       keyTakeaway: 'Habits are automatic behaviors driven by a neurological cue-routine-reward loop, essential for conserving willpower and achieving consistent productivity.',
       actionItem: 'Reflect on one current daily habit you have. Can you identify its cue, routine, and reward?',
-      quiz: {
-        question: 'According to Charles Duhigg, what are the three components of the neurological habit loop?',
-        options: [
-          'Cue, Routine, Reward',
-          'Trigger, Action, Outcome',
-          'Desire, Effort, Satisfaction',
-          'Goal, Plan, Achievement',
-        ],
-        correct: 0,
-        explanation: 'The habit loop, as described by Charles Duhigg, consists of a Cue that triggers the behavior, the Routine which is the behavior itself, and the Reward that reinforces the habit, making it more likely to repeat.',
-      },
     },
   },
   {
@@ -3144,17 +2550,6 @@ The key is to be specific. Don't just say "I'll meditate." Instead, identify a p
 By strategically placing new habits within the flow of your day, you create a seamless and almost automatic transition, making the process of habit formation significantly easier and more sustainable.`,
       keyTakeaway: 'Habit stacking involves attaching a new desired habit to an existing one, using the existing habit as a cue to trigger the new behavior, making habit formation easier and more consistent.',
       actionItem: 'Identify one existing daily habit and one small new habit you want to start. Write down your habit stack using the "After [CURRENT HABIT], I will [NEW HABIT]" formula.',
-      quiz: {
-        question: 'Which of the following best describes the principle of habit stacking?',
-        options: [
-          'Linking a new desired habit to an existing, well-established habit.',
-          'Trying to build multiple new habits simultaneously.',
-          'Focusing solely on breaking bad habits before starting new ones.',
-          'Setting extremely ambitious goals for new habits to maximize motivation.',
-        ],
-        correct: 0,
-        explanation: 'Habit stacking is the practice of connecting a new desired habit to an existing habit, using the established habit as a trigger or cue for the new behavior. This leverages existing neural pathways to make new habit formation easier.',
-      },
     },
   },
   {
@@ -3186,17 +2581,6 @@ The power of keystone habits lies in their ability to instigate "small wins" tha
 By focusing your energy on cultivating just one or two powerful keystone habits, you can trigger a compounding effect that transforms your entire productivity system and overall well-being.`,
       keyTakeaway: 'Keystone habits are core behaviors that, once adopted, naturally lead to the development of numerous other positive habits, creating a significant ripple effect on productivity and well-being.',
       actionItem: 'Consider your current routines and goals. What is one habit that, if you started doing it consistently, would likely lead to other positive changes in your life?',
-      quiz: {
-        question: 'What is the primary characteristic of a keystone habit?',
-        options: [
-          'It\'s a habit that, when adopted, causes a ripple effect of other positive changes.',
-          'It\'s the first habit you should try to build in any new routine.',
-          'It\'s a habit that requires minimal effort to maintain.',
-          'It\'s a habit that is shared by many successful individuals.',
-        ],
-        correct: 0,
-        explanation: 'A keystone habit is distinguished by its ability to trigger a cascade of other positive behaviors and changes across different areas of life. For example, regular exercise often leads to healthier eating and better sleep.',
-      },
     },
   },
   {
@@ -3237,17 +2621,6 @@ Both routines should be flexible and personalized to your energy levels and life
 By actively designing these routines, you gain control over your day's beginning and end, creating a robust framework for sustained productivity and well-being.`,
       keyTakeaway: 'Well-designed morning routines establish focus and prepare for the day, while evening routines facilitate relaxation and prepare for restful sleep, both being critical for sustained productivity.',
       actionItem: 'Outline a simple, realistic morning or evening routine with 3-5 specific activities you could commit to for the next week.',
-      quiz: {
-        question: 'Which of the following is generally recommended to avoid during an effective morning routine?',
-        options: [
-          'Immediately checking emails or social media.',
-          'Drinking a glass of water.',
-          'Light stretching or exercise.',
-          'Reviewing your top priorities for the day.',
-        ],
-        correct: 0,
-        explanation: 'Immediately checking emails or social media in the morning often leads to a reactive mindset, pulling you into others\' agendas rather than allowing you to proactively set your own focus for the day. It\'s better to establish your priorities first.',
-      },
     },
   },
   {
@@ -3289,17 +2662,6 @@ Don't be afraid to modify your habits or even discard ones that aren't serving y
 By consistently tracking and thoughtfully adjusting your habits, you create a dynamic system that continuously improves, leading to more consistent and sustainable productivity gains.`,
       keyTakeaway: 'Habit tracking is crucial for visualizing progress, maintaining motivation, and gathering data to effectively adjust and optimize your habit-building strategies.',
       actionItem: 'Choose one habit you want to cultivate and track it for the next 7 days using either a simple calendar, a dedicated app, or a bullet journal. Note any observations about when you succeed or fail.',
-      quiz: {
-        question: 'What is a primary benefit of habit tracking?',
-        options: [
-          'It provides visual feedback and motivation, making progress tangible.',
-          'It automatically forces you to complete your habits.',
-          'It eliminates the need for willpower in habit formation.',
-          'It predicts future habit success with 100% accuracy.',
-        ],
-        correct: 0,
-        explanation: 'Habit tracking offers visual proof of your consistency, which acts as a powerful motivator and reinforces the positive cycle of habit formation. It doesn\'t force completion or eliminate willpower, but it significantly aids the process.',
-      },
     },
   },
   {
@@ -3336,17 +2698,6 @@ Breaking bad habits is often about redesigning your environment and your self-pe
 By focusing on who you aspire to be and strategically manipulating your environment, you can build powerful new habits and dismantle old, unhelpful ones with greater ease.`,
       keyTakeaway: 'Identity-based habits focus on becoming the person who naturally performs desired actions, while breaking bad habits involves making their cues invisible, cravings unattractive, actions difficult, and rewards unsatisfying.',
       actionItem: 'Choose one habit you want to build or break. Reframe it in terms of the identity you want to cultivate (e.g., "I am a person who..."). Then, identify one way to make a good habit more obvious/easy or a bad habit invisible/difficult.',
-      quiz: {
-        question: 'What is the core idea behind identity-based habits?',
-        options: [
-          'To focus on the type of person you want to become, rather than just the goals you want to achieve.',
-          'To compare your habits with those of successful people to emulate them.',
-          'To rely solely on willpower to force yourself into new behaviors.',
-          'To only build habits that are visible to others for external accountability.',
-        ],
-        correct: 0,
-        explanation: 'Identity-based habits shift the focus from outcomes to self-perception. When you define yourself as a "healthy person," for instance, healthy actions become a natural extension of your identity, making them easier to adopt and sustain.',
-      },
     },
   },
   {
@@ -3380,17 +2731,6 @@ Building a habit system is an iterative process. It requires patience, experimen
 By consciously designing and continuously refining your habit system, you create a powerful engine for achieving your goals and living a more intentional, productive life.`,
       keyTakeaway: 'A sustainable habit system integrates identity-based motivation, strategic cues, small routines, keystone habits, tracking, and recovery strategies into a flexible framework for long-term, consistent progress.',
       actionItem: 'Review all the habit-building concepts covered in this level. On a piece of paper or in a digital document, outline how you could combine these strategies to design your own comprehensive, sustainable habit system.',
-      quiz: {
-        question: 'Which statement best describes the focus of building a sustainable habit system?',
-        options: [
-          'Integrating various habit-building strategies into a flexible framework that supports consistent action and adaptation.',
-          'Strictly adhering to a rigid set of habits without any deviation or adjustment.',
-          'Focusing solely on willpower to force new habits into existence.',
-          'Building as many new habits as possible at once to maximize immediate results.',
-        ],
-        correct: 0,
-        explanation: 'A sustainable habit system is about creating an integrated, adaptable framework that supports consistent action over time, rather than relying on rigidity or sheer willpower. It combines various strategies to make desired behaviors the default.',
-      },
     },
   },
   {
@@ -3430,17 +2770,6 @@ The magic happens once you start. Often, after you've completed the initial two-
 Your challenge is to select one new habit and apply the 2-Minute Rule for the next 7 days. Focus only on starting the habit for two minutes or less. Witness how this small shift can lead to significant breakthroughs in consistency and productivity.`,
       keyTakeaway: 'The 2-Minute Rule simplifies habit initiation by making the starting action take less than two minutes, effectively overcoming procrastination and building consistent momentum for new behaviors.',
       actionItem: 'Choose one new habit you want to start. Apply the 2-Minute Rule by performing its initial action for less than two minutes every day for the next 7 days. Track your progress.',
-      quiz: {
-        question: 'What is the primary purpose of the 2-Minute Rule for habit formation?',
-        options: [
-          'To reduce the friction of starting a new habit, making it easier to begin.',
-          'To ensure that all new habits are completed within two minutes.',
-          'To identify habits that are not worth pursuing for more than two minutes.',
-          'To make habits so challenging that only two minutes can be sustained.',
-        ],
-        correct: 0,
-        explanation: 'The 2-Minute Rule aims to make the *starting* of any new habit so easy and quick (under two minutes) that you overcome the initial resistance and procrastination. Once started, you may continue longer, but the key is consistent initiation.',
-      },
     },
   },
 ];
@@ -3474,17 +2803,6 @@ This level will equip you with practical strategies to tackle your most ambitiou
 Understanding how to manage projects on a personal level isn't just about efficiency; it's about gaining control, reducing anxiety, and building momentum towards a more fulfilling life. Let's begin transforming your approach to personal achievement.`,
       keyTakeaway: 'Personal project management provides a structured framework to effectively plan, execute, and complete complex personal goals, moving beyond simple task management.',
       actionItem: 'Identify one personal project you\'re currently working on or planning to start. Think about why it feels complex or overwhelming.',
-      quiz: {
-        question: 'What is the primary benefit of applying project management principles to personal goals?',
-        options: [
-          'It helps break down complex goals into manageable steps and provides a structured approach for completion.',
-          'It eliminates the need for any form of planning or task lists.',
-          'It guarantees immediate success without any effort.',
-          'It is only useful for large-scale corporate projects, not personal ones.',
-        ],
-        correct: 0,
-        explanation: 'Applying project management principles to personal goals helps to demystify complex tasks, making them more approachable and increasing the likelihood of successful completion through structured planning and execution.',
-      },
     },
   },
   {
@@ -3506,17 +2824,6 @@ The benefits of this approach are profound. Firstly, it provides **clarity**: yo
 **Key Concept**: The 100% Rule for WBS states that the WBS includes 100% of the work defined by the project scope and captures all deliverables—internal, external, interim, and final—in terms of work to be completed, including project management. It's crucial that the decomposition is thorough, ensuring nothing is missed. This doesn't mean planning every single minute detail upfront, but rather capturing all necessary components at a high level, with the understanding that sub-tasks can be further refined as the project progresses.`,
       keyTakeaway: 'Project decomposition, using a Work Breakdown Structure, breaks down overwhelming goals into manageable, actionable tasks, providing clarity, reducing procrastination, and improving estimation and tracking.',
       actionItem: 'Take the personal project you identified in the previous lesson and create a simple 2-3 level Work Breakdown Structure. Start with major phases, then break them down into smaller tasks.',
-      quiz: {
-        question: 'What is the primary purpose of a Work Breakdown Structure (WBS) in personal project management?',
-        options: [
-          'To assign specific deadlines to every single task immediately.',
-          'To create a hierarchical decomposition of the total project scope into smaller, manageable components.',
-          'To only identify the most critical tasks and ignore the minor ones.',
-          'To serve as a detailed financial budget for the project.',
-        ],
-        correct: 1,
-        explanation: 'The primary purpose of a WBS is to break down the entire scope of a project into smaller, more manageable parts, making it easier to understand, plan, and execute. It ensures all necessary work is identified.',
-      },
     },
   },
   {
@@ -3540,17 +2847,6 @@ Beyond the basic columns, you can customize your Kanban board to fit your needs.
 **Key Concept**: Kanban's strength lies in its simplicity and focus on continuous flow. By visualizing your workflow and limiting WIP, you can identify bottlenecks, maintain focus, and steadily move your personal projects towards completion with less stress and greater efficiency.`,
       keyTakeaway: 'Kanban boards visually manage personal project tasks, limit work in progress, and enhance focus, leading to smoother workflow and increased completion rates.',
       actionItem: 'Set up a simple Kanban board for your chosen personal project. Use three columns: \'To Do\', \'Doing\', and \'Done\'. Populate the \'To Do\' column with tasks from your WBS.',
-      quiz: {
-        question: 'What is a core principle of Kanban that helps improve focus and reduce context switching?',
-        options: [
-          'Prioritizing tasks based solely on their urgency.',
-          'Limiting the amount of Work In Progress (WIP) at any given time.',
-          'Ensuring all tasks are completed within a single day.',
-          'Delegating all "Doing" tasks to another person.',
-        ],
-        correct: 1,
-        explanation: 'Limiting Work In Progress (WIP) is a fundamental Kanban principle. It prevents individuals from starting too many tasks simultaneously, thereby improving focus, reducing context switching overhead, and accelerating the completion of ongoing work.',
-      },
     },
   },
   {
@@ -3576,17 +2872,6 @@ Consider planning a year-long personal learning project. A waterfall approach mi
 **Key Concept**: Personal Agile provides a framework for flexible, iterative project execution. By working in short cycles, regularly reviewing progress, and adapting to new information, you can navigate the inherent uncertainties of personal projects more effectively, leading to higher completion rates and more satisfying outcomes.`,
       keyTakeaway: 'Adapting Agile principles to personal projects enables iterative planning, flexible execution, and continuous adaptation, making complex goals more manageable and responsive to change.',
       actionItem: 'Choose a small, defined component of your personal project and plan a 1-week "personal sprint." Identify 3-5 specific tasks you aim to complete within that week.',
-      quiz: {
-        question: 'Which of the following best describes the "iterative" aspect of applying Agile principles to personal projects?',
-        options: [
-          'Completing the entire project in one continuous, uninterrupted effort.',
-          'Breaking the project into short, time-boxed cycles (sprints), reviewing progress, and adapting the plan for the next cycle.',
-          'Delegating all project tasks to others and only reviewing the final outcome.',
-          'Strictly adhering to the initial project plan without any changes.',
-        ],
-        correct: 1,
-        explanation: 'The iterative aspect of Agile involves working in short, time-boxed cycles (sprints), allowing for regular review of progress and adaptation of the plan based on new insights or changing circumstances, making the process flexible and responsive.',
-      },
     },
   },
   {
@@ -3623,17 +2908,6 @@ Now it's time to put all the pieces together and craft a solid plan for your per
 By following these steps, you've transformed a potentially daunting vision into a concrete, visual, and adaptable plan. This living document will guide your efforts and provide a clear path forward.`,
       keyTakeaway: 'By integrating scope definition, WBS decomposition, Kanban visualization, and iterative planning, you can create a practical and adaptable project plan that drives progress.',
       actionItem: 'Complete the full project planning exercise outlined above for a personal project. Document your scope, WBS, and your first iteration plan.',
-      quiz: {
-        question: 'When crafting your first project plan, why is it important to break down tasks until they are "granular enough to be actionable"?',
-        options: [
-          'To ensure the project plan is as long and detailed as possible.',
-          'To make tasks feel less daunting, easier to start, and more accurately estimable.',
-          'To eliminate the need for any further planning or adjustments.',
-          'To delegate all the small tasks to someone else.',
-        ],
-        correct: 1,
-        explanation: 'Breaking tasks down into actionable, granular units makes them less intimidating, easier to initiate, and provides a clearer basis for estimating time and resources, which reduces procrastination and improves overall project manageability.',
-      },
     },
   },
   {
@@ -3674,17 +2948,6 @@ For your most significant risks, develop a response strategy. There are four mai
 **Key Concept**: Proactive risk management isn't about predicting the future perfectly, but about building resilience into your project. By anticipating potential roadblocks and having contingency plans, you increase your chances of overcoming challenges and successfully bringing your personal projects to completion.`,
       keyTakeaway: 'Proactive risk management for personal projects involves identifying potential obstacles, analyzing their likelihood and impact, and planning mitigation strategies to ensure smoother execution and completion.',
       actionItem: 'For your current personal project, identify at least three potential risks. For each risk, assess its likelihood and impact, then brainstorm one specific mitigation strategy.',
-      quiz: {
-        question: 'What is the "mitigation" strategy in personal project risk management?',
-        options: [
-          'Completely ignoring the risk and hoping it doesn\'t happen.',
-          'Changing the project plan to eliminate the risk entirely.',
-          'Developing actions to reduce the likelihood or impact of a potential risk.',
-          'Transferring the risk to a professional insurance company.',
-        ],
-        correct: 2,
-        explanation: 'Mitigation involves taking specific actions to either reduce the probability of a risk occurring or lessen its negative impact if it does. This is a proactive approach to minimize potential harm to the project.',
-      },
     },
   },
   {
@@ -3711,17 +2974,6 @@ Completing a project isn't just about achieving a goal; it's a powerful psycholo
 **Key Takeaway**: Clearly defining "done," overcoming the pull of perfectionism, and consciously celebrating the completion of both small milestones and entire projects are essential practices for sustained motivation and successful project delivery. Shipping your work, even if imperfect, is far more valuable than an eternally unfinished masterpiece.`,
       keyTakeaway: 'Successfully completing personal projects requires defining "done" clearly, overcoming perfectionism, and celebrating achievements to sustain motivation and build momentum for future endeavors.',
       actionItem: 'Reflect on a personal project you\'ve recently completed (or one that\'s stalled near completion). How did you define "done" for it? How did you, or how could you have, celebrated its completion?',
-      quiz: {
-        question: 'Why is it important to "define done" clearly for personal projects?',
-        options: [
-          'To ensure you spend as much time as possible refining every detail.',
-          'To prevent scope creep, overcome perfectionism, and know exactly when a project or task is truly complete.',
-          'To guarantee that no one else can ever contribute to the project.',
-          'To make the project appear more complex than it actually is.',
-        ],
-        correct: 1,
-        explanation: 'Clearly defining "done" provides an objective criterion for completion, helping to avoid endless refinement due to perfectionism and preventing the project from continuously expanding beyond its initial scope, ultimately ensuring successful delivery.',
-      },
     },
   },
   {
@@ -3754,17 +3006,6 @@ The main challenge with multiple projects is resource allocation – primarily y
 **Key Takeaway**: Managing a personal project portfolio allows you to strategically oversee multiple goals, ensuring balanced progress, optimized resource allocation, and sustained momentum across the various dimensions of your life. It shifts you from reactive task management to proactive life orchestration.`,
       keyTakeaway: 'A personal project portfolio approach enables strategic management of multiple goals by prioritizing, allocating resources, and regularly reviewing progress across all important life areas.',
       actionItem: 'Select 2-3 personal projects (active or upcoming). Outline how you would prioritize them, allocate your time, and conduct a weekly review for your personal project portfolio.',
-      quiz: {
-        question: 'What is the primary benefit of managing a "Personal Project Portfolio"?',
-        options: [
-          'It allows you to work on every single project simultaneously without any prioritization.',
-          'It provides a strategic framework to oversee and balance multiple personal goals, ensuring progress across different life areas.',
-          'It completely automates the execution of all your personal projects.',
-          'It replaces the need for any detailed planning or task breakdown for individual projects.',
-        ],
-        correct: 1,
-        explanation: 'Managing a Personal Project Portfolio helps you gain a strategic overview of all your goals, enabling informed prioritization, efficient resource allocation, and balanced progress across the diverse aspects of your personal and professional life.',
-      },
     },
   },
 ];
@@ -3812,17 +3053,6 @@ Embracing a productivity philosophy means taking ownership of your choices, unde
 By the end of this level, you'll have a robust framework for not just *being* productive, but *living* productively, sustainably, and purposefully.`,
       keyTakeaway: 'Productivity philosophy moves beyond tactics to focus on intentionality, values, and designing a sustainable, fulfilling life by prioritizing what truly matters.',
       actionItem: 'Reflect on a time you felt overwhelmed by too many commitments. What was the core reason, and what did you wish you could have said "no" to?',
-      quiz: {
-        question: 'What is the primary shift in focus when moving from productivity tactics to productivity philosophy?',
-        options: [
-          'From optimizing efficiency to aligning actions with values and well-being.',
-          'From individual tasks to team-based projects.',
-          'From short-term goals to immediate gratification.',
-          'From digital tools to analog systems.',
-        ],
-        correct: 0,
-        explanation: 'Productivity philosophy emphasizes understanding "why" and "what" you\'re doing, aligning your efforts with your values, and designing a fulfilling, sustainable life, rather than just focusing on "how" to do things faster.',
-      },
     },
   },
   {
@@ -3858,17 +3088,6 @@ McKeown argues that many of us fall into the trap of "nonessentialism," where we
 By adopting Essentialism, you regain control over your time, energy, and effort, leading to greater clarity, purpose, and ultimately, more meaningful results. It's a journey from diffused effort to focused impact.`,
       keyTakeaway: 'Essentialism is a disciplined pursuit of "less but better," focusing on identifying and executing the vital few activities that make the highest contribution while eliminating the trivial many.',
       actionItem: 'List your top three most important goals for the next month. Then, list five activities or commitments you currently have that do not directly contribute to these goals. Consider how you might eliminate or minimize them.',
-      quiz: {
-        question: 'According to Essentialism, what is the primary reason for focusing on "less but better"?',
-        options: [
-          'To make the highest possible contribution to what truly matters.',
-          'To avoid making difficult decisions about what to do.',
-          'To minimize the total amount of work performed.',
-          'To delegate all non-essential tasks to others.',
-        ],
-        correct: 0,
-        explanation: 'Essentialism advocates for focusing on "less but better" to ensure that your limited time and energy are directed towards activities that make the highest possible contribution to your most important goals and values, rather than being diffused across many non-essential tasks.',
-      },
     },
   },
   {
@@ -3915,17 +3134,6 @@ Here are strategies for saying "no" gracefully and effectively:
 By embracing minimalist principles and mastering the art of saying "no," you reclaim control over your schedule, reduce stress, and create space for truly meaningful work and life experiences.`,
       keyTakeaway: 'Minimalist productivity focuses on intentionally reducing non-essential elements in work and life, while mastering the art of saying "no" effectively is crucial for protecting time, energy, and focus on vital priorities.',
       actionItem: 'Identify one digital tool or information source you can simplify or eliminate this week. Then, practice saying "no" to a non-essential request, using one of the strategies discussed.',
-      quiz: {
-        question: 'Which of the following is NOT a recommended strategy for saying "no" effectively?',
-        options: [
-          'Over-explaining your reasons to justify your refusal.',
-          'Being clear and concise in your refusal.',
-          'Saying "no" to the request, not necessarily the person.',
-          'Offering an alternative or smaller contribution (if appropriate).',
-        ],
-        correct: 0,
-        explanation: 'Over-explaining often makes your "no" less firm and can invite negotiation. Effective "no"s are clear, concise, and focused on your capacity or priorities, without excessive justification.',
-      },
     },
   },
   {
@@ -3959,17 +3167,6 @@ For instance, an entrepreneur might take a break in the afternoon to attend thei
 By consciously designing your work and personal life to flow together, you can create a more sustainable, fulfilling, and less stressful existence, ultimately enhancing both your productivity and your happiness.`,
       keyTakeaway: 'Work-life integration is a flexible approach that blends professional and personal responsibilities to create a harmonious flow, prioritizing individual needs and overall well-being over strict separation or equal time allocation.',
       actionItem: 'Identify one area where you currently feel a strong "work-life imbalance." Brainstorm two specific ways you could intentionally integrate a personal activity into your workday or a work task into your personal time, without sacrificing either.',
-      quiz: {
-        question: 'What is a core difference between work-life balance and work-life integration?',
-        options: [
-          'Balance aims for equal time allocation; integration seeks harmonious blending and flexibility.',
-          'Balance focuses on individual tasks; integration focuses on team projects.',
-          'Balance requires strict separation; integration requires no boundaries at all.',
-          'Balance is only for remote workers; integration is only for office workers.',
-        ],
-        correct: 0,
-        explanation: 'Work-life balance typically aims for an equal or separate allocation of time between work and life, often leading to a sense of struggle. Work-life integration, conversely, seeks to blend and interweave these aspects of life in a flexible and harmonious way, recognizing their interconnectedness.',
-      },
     },
   },
   {
@@ -4023,17 +3220,6 @@ Here are concrete strategies to implement:
 By actively implementing these strategies, you can prevent burnout, maintain your well-being, and ensure long-term productivity and effectiveness.`,
       keyTakeaway: 'Preventing burnout requires self-awareness to recognize its signs, proactive implementation of strategic rest and recovery, firm boundary setting, and consistent stress management to maintain a sustainable pace for long-term well-being and productivity.',
       actionItem: 'Conduct a personal energy audit for one typical workday: for every hour, note if you felt energized, neutral, or drained. Based on this, identify one activity you could either eliminate, delegate, or shift to a different time to better manage your energy. Also, set one clear boundary for your work/personal life this week (e.g., no emails after 7 PM).',
-      quiz: {
-        question: 'According to the WHO, which of the following is NOT one of the three dimensions characterizing burnout?',
-        options: [
-          'Increased professional efficacy.',
-          'Feelings of energy depletion or exhaustion.',
-          'Increased mental distance from one\'s job or feelings of negativism.',
-          'Reduced professional efficacy.',
-        ],
-        correct: 0,
-        explanation: 'One of the key dimensions of burnout is *reduced* professional efficacy, meaning a decrease in one\'s sense of accomplishment and effectiveness, not an increase.',
-      },
     },
   },
   {
@@ -4086,17 +3272,6 @@ A well-designed POS typically includes several interconnected layers:
 Developing your POS is an iterative process. It's about consciously designing how you interact with the world, making adjustments as you learn and grow. It empowers you to be the architect of your own life, rather than a passenger.`,
       keyTakeaway: 'A Personal Operating System (POS) is a holistic framework of values, vision, systems, tools, and self-care that guides decisions and actions, enabling intentional and effective management of one\'s life and work.',
       actionItem: 'Start outlining your own Personal Operating System. Begin by writing down your top 3 core values and 3 guiding principles. Then, list the primary system you use for capturing tasks and the primary tool you use for planning your week.',
-      quiz: {
-        question: 'Which of the following best describes the role of "values and principles" within a Personal Operating System (POS)?',
-        options: [
-          'They form the foundational bedrock, informing all subsequent choices and actions.',
-          'They are the specific software applications used for task management.',
-          'They dictate the exact number of hours dedicated to work each day.',
-          'They are primarily used for delegating tasks to others.',
-        ],
-        correct: 0,
-        explanation: 'Values and principles are the foundational layer of a POS. They define what is truly important to you and how you choose to live, thereby guiding all other components of your system, from goal setting to daily execution.',
-      },
     },
   },
   {
@@ -4145,17 +3320,6 @@ Rigid adherence to a single system, even one as robust as GTD, without adaptatio
 By adopting this mindset, you ensure that your productivity systems remain relevant, effective, and supportive of your well-being throughout your entire life.`,
       keyTakeaway: 'Lifelong productivity evolution emphasizes that productivity is a continuous journey requiring ongoing learning, self-awareness, reflection, and adaptability to evolve systems in response to changing life stages and circumstances.',
       actionItem: 'Reflect on your current productivity system. What is one aspect of your life (e.g., career, family, health) that has significantly changed in the last 1-3 years? How has your productivity system adapted (or failed to adapt) to this change? Brainstorm one specific adjustment you could make to better align your system with your current reality.',
-      quiz: {
-        question: 'What is the core idea behind "lifelong productivity evolution"?',
-        options: [
-          'Productivity is a continuous journey requiring adaptation and refinement over time.',
-          'Once a system is established, it should never be changed.',
-          'The goal is to achieve a perfect state of productivity and then maintain it.',
-          'It primarily focuses on adopting the latest productivity apps.',
-        ],
-        correct: 0,
-        explanation: 'Lifelong productivity evolution recognizes that life is dynamic, and thus, productivity systems must continuously adapt, be refined, and evolve to remain effective and supportive of an individual\'s changing circumstances and goals.',
-      },
     },
   },
   {
@@ -4205,17 +3369,6 @@ Using your newly articulated productivity philosophy, describe how you would app
 By completing this challenge, you're not just demonstrating knowledge; you're actively building the foundation for a truly intentional and impactful life. This is the essence of Productivity Philosophy & Mastery.`,
       keyTakeaway: 'Productivity mastery culminates in articulating a personal productivity philosophy that integrates essentialism, boundaries, work-life integration, and sustainable pace, guiding intentional decision-making and continuous system evolution.',
       actionItem: 'Complete both parts of the challenge: write your personal productivity philosophy statement (3-5 sentences) and then apply it to the scenario provided, outlining your approach based on the concepts learned in this level.',
-      quiz: {
-        question: 'What is the main purpose of creating a "Personal Productivity Philosophy Statement"?',
-        options: [
-          'To articulate your core beliefs and principles that guide your approach to work and life.',
-          'To list all the productivity apps you currently use.',
-          'To summarize your daily to-do list for the next week.',
-          'To justify why you cannot take on any new tasks.',
-        ],
-        correct: 0,
-        explanation: 'A Personal Productivity Philosophy Statement serves as a concise declaration of your fundamental beliefs, values, and principles regarding productivity. It acts as a compass, guiding your decisions and actions in a consistent and intentional manner, aligning them with your overall life purpose and well-being.',
-      },
     },
   },
 ];

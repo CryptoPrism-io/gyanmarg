@@ -87,18 +87,7 @@ Before major and minor dominated, medieval music used **modes**—different patt
 
 **Why This Matters**: Every melody you've ever heard uses notes from a scale. Once you recognize the pattern, you can **predict where the music might go** and **create your own melodic ideas**.`,
       keyTakeaway: "Western music uses 12 notes organized into scales—patterns that create distinct emotional characters from major (bright) to minor (complex) to exotic modes.",
-      actionItem: "Find a keyboard (real or virtual) and play the C major scale: C-D-E-F-G-A-B-C. Then play A minor: A-B-C-D-E-F-G-A. Notice the emotional difference.",
-      quiz: {
-        question: "What is the interval pattern of a major scale?",
-        options: [
-          "Whole-Whole-Half-Whole-Whole-Whole-Half",
-          "Whole-Half-Whole-Whole-Half-Whole-Whole",
-          "Half-Whole-Whole-Half-Whole-Whole-Whole",
-          "Whole-Whole-Whole-Half-Whole-Whole-Half"
-        ],
-        correct: 0,
-        explanation: "The major scale follows W-W-H-W-W-W-H, creating the bright, resolved sound associated with happiness and completion in Western music."
-      }
+      actionItem: "Find a keyboard (real or virtual) and play the C major scale: C-D-E-F-G-A-B-C. Then play A minor: A-B-C-D-E-F-G-A. Notice the emotional difference."
     }
   },
   {
@@ -160,18 +149,7 @@ Funk: accent on the "and" of 1 and the 2
 
 **Polyrhythm**: When multiple rhythms layer, creating complex textures. **Fela Kuti** and Afrobeat use this extensively—one instrument plays 3 against 4, creating hypnotic tension.`,
       keyTakeaway: "Rhythm organizes music in time through pulse, meter (time signatures), and syncopation—the foundation that makes music physically compelling.",
-      actionItem: "Listen to a funk song (James Brown, Earth Wind & Fire) and try to clap on the off-beats rather than the main pulse. Feel the syncopation.",
-      quiz: {
-        question: "What time signature is used in approximately 90% of popular music?",
-        options: [
-          "4/4 (four quarter-note beats per measure)",
-          "3/4 (three quarter-note beats per measure)",
-          "6/8 (six eighth-note beats per measure)",
-          "5/4 (five quarter-note beats per measure)"
-        ],
-        correct: 0,
-        explanation: "4/4 time, also called common time, dominates popular music because it feels natural, creates easy groove, and is highly danceable."
-      }
+      actionItem: "Listen to a funk song (James Brown, Earth Wind & Fire) and try to clap on the off-beats rather than the main pulse. Feel the syncopation."
     }
   },
   {
@@ -305,18 +283,7 @@ Before samplers, electronic musicians built sounds using synthesis:
 
 The art of production is **choosing and combining timbres** to create an emotional palette. **Billie Eilish** and **Finneas** intentionally use intimate, quiet production as a counter to bombastic pop—whispered vocals, minimal bass, lots of space.`,
       keyTakeaway: "Timbre (sound color) is shaped by harmonic content, ADSR envelope, synthesis methods, and effects—defining the sonic identity of music.",
-      actionItem: "Listen to the same song in different versions (acoustic, orchestral, electronic remix). How does changing timbre change the emotional impact?",
-      quiz: {
-        question: "What does ADSR stand for in sound design?",
-        options: [
-          "Attack, Decay, Sustain, Release",
-          "Amplitude, Duration, Sound, Reverb",
-          "Audio, Delay, Synthesis, Rhythm",
-          "Acoustic, Digital, Stereo, Recording"
-        ],
-        correct: 0,
-        explanation: "ADSR describes how a sound evolves over time: how quickly it starts (Attack), drops (Decay), holds (Sustain), and fades (Release)."
-      }
+      actionItem: "Listen to the same song in different versions (acoustic, orchestral, electronic remix). How does changing timbre change the emotional impact?"
     }
   },
   {
@@ -397,18 +364,7 @@ Modern pop science shows listeners decide whether they like a song in the **firs
 
 The specific form matters less than the **emotional architecture**—does it take the listener on a satisfying journey?`,
       keyTakeaway: "Song structure balances repetition (chorus) with variety (verse, bridge) to create emotional journeys that feel both familiar and fresh.",
-      actionItem: "Map the structure of three songs from different genres. Do they follow verse-chorus-bridge? AABA? Something unique? How does form affect impact?",
-      quiz: {
-        question: "What is the primary difference between a verse and a chorus in pop song structure?",
-        options: [
-          "The chorus repeats the same lyrics and melody, while verses change lyrics but keep the same melody",
-          "Verses are always louder than choruses",
-          "Choruses use more complex chords than verses",
-          "Verses are shorter than choruses"
-        ],
-        correct: 0,
-        explanation: "Choruses provide the repeated emotional hook with the same lyrics/melody, while verses advance the narrative with new lyrics over the same melodic structure."
-      }
+      actionItem: "Map the structure of three songs from different genres. Do they follow verse-chorus-bridge? AABA? Something unique? How does form affect impact?"
     }
   },
   {
@@ -492,18 +448,7 @@ Modern production uses **arrangement to create tension and release**:
 
 Notice how the same notes create completely different emotional experiences.`,
       keyTakeaway: "Arrangement is the art of choosing and combining instruments across frequency space to create clarity, power, and emotional impact.",
-      actionItem: "Listen to an orchestral version of a pop song (2Cellos, Vitamin String Quartet). How does changing instrumentation change the feeling?",
-      quiz: {
-        question: "What is the primary risk when too many instruments occupy the same frequency range?",
-        options: [
-          "The mix becomes muddy and unclear, with elements fighting for sonic space",
-          "The song becomes too loud and aggressive",
-          "The arrangement sounds too simple and boring",
-          "The rhythm section loses its groove"
-        ],
-        correct: 0,
-        explanation: "When multiple instruments compete in the same frequency range, they mask each other, creating a muddy mix where individual elements lose clarity."
-      }
+      actionItem: "Listen to an orchestral version of a pop song (2Cellos, Vitamin String Quartet). How does changing instrumentation change the feeling?"
     }
   },
   {
@@ -593,18 +538,7 @@ The mastering engineer prepares the mix for release:
 
 But **knowing the process** ensures you make intentional creative choices at each stage rather than stumbling through randomly.`,
       keyTakeaway: "Music production follows five stages—pre-production, tracking, editing, mixing, mastering—each requiring different creative and technical decisions.",
-      actionItem: "Download a free DAW (Reaper, GarageBand) and try creating a simple 8-bar loop. Go through mini-versions of all five stages.",
-      quiz: {
-        question: "What is the primary purpose of the mastering stage in music production?",
-        options: [
-          "Final polish, loudness optimization, and ensuring the mix translates well across all playback systems",
-          "Recording all the instrumental and vocal performances",
-          "Writing the melody and chord progression for the song",
-          "Creating the arrangement and choosing instruments"
-        ],
-        correct: 0,
-        explanation: "Mastering is the final stage where an engineer applies subtle EQ, compression, and loudness processing to ensure the finished mix sounds professional on all playback systems."
-      }
+      actionItem: "Download a free DAW (Reaper, GarageBand) and try creating a simple 8-bar loop. Go through mini-versions of all five stages."
     }
   }
 ];
@@ -767,18 +701,7 @@ When writing or analyzing a melody, ask:
 - **"The Study of Orchestration" by Samuel Adler** -- Intervals in the context of instrumental writing
 - **Research**: Vos & Troost (1989) -- Ascending and descending melodic intervals: statistical findings and their perceptual relevance`,
       keyTakeaway: "Intervals are the emotional vocabulary of melody -- each distance between notes carries a distinct character, and great melodies balance stepwise smoothness with dramatic leaps.",
-      actionItem: "Pick three of your favorite songs and identify the opening interval. Use a piano or app to verify. Notice how the interval sets the emotional tone for the entire melody.",
-      quiz: {
-        question: "A composer wants to create a sense of heroism and grandeur at the opening of a film score. Which interval would best achieve this effect?",
-        options: [
-          "Perfect 5th -- open, powerful, and bold",
-          "Minor 2nd -- creates menacing tension",
-          "Tritone -- unstable and comedic",
-          "Minor 3rd -- tender and lullaby-like"
-        ],
-        correct: 0,
-        explanation: "The perfect 5th conveys heroism and open space, which is why John Williams uses it for the Star Wars theme. The minor 2nd suggests menace (Jaws), the tritone suggests instability, and the minor 3rd suggests tenderness."
-      }
+      actionItem: "Pick three of your favorite songs and identify the opening interval. Use a piano or app to verify. Notice how the interval sets the emotional tone for the entire melody."
     }
   },
   {
@@ -878,18 +801,7 @@ Great composers take a motif and transform it through various techniques:
 - **"The Rest Is Noise" by Alex Ross** -- Leitmotif tradition from Wagner to film scoring
 - **Research**: Lerdahl & Jackendoff, "A Generative Theory of Tonal Music" (1983) -- Hierarchical structure of melodic grouping`,
       keyTakeaway: "Melodies are hierarchically organized: motifs (2-8 note ideas) combine into phrases (musical sentences), which pair into periods (musical paragraphs), creating coherent musical thought.",
-      actionItem: "Listen to the first movement of Beethoven\'s Fifth Symphony. Count how many times you hear the four-note motif (G-G-G-Eb) -- it appears in nearly every bar, transformed through sequence, inversion, and fragmentation.",
-      quiz: {
-        question: "A songwriter writes a 4-bar melody that ends on an unresolved note, then writes another 4-bar melody that starts similarly but ends on the home note. What structure have they created?",
-        options: [
-          "A motif followed by a sequence",
-          "A parallel period with antecedent and consequent phrases",
-          "A through-composed melody",
-          "A retrograde inversion"
-        ],
-        correct: 1,
-        explanation: "This describes a parallel period -- two paired phrases where the consequent begins like the antecedent but resolves to a different (stable) ending. This question-and-answer structure is the most common melodic organization in Western music."
-      }
+      actionItem: "Listen to the first movement of Beethoven\'s Fifth Symphony. Count how many times you hear the four-note motif (G-G-G-Eb) -- it appears in nearly every bar, transformed through sequence, inversion, and fragmentation."
     }
   },
   {
@@ -1063,18 +975,7 @@ Multiple vocal layers phase in and out, creating a kind of electronic counterpoi
 - **"The Rest Is Noise" by Alex Ross** -- Evolution of counterpoint from Bach to modern composition
 - **Research**: Huron (2001) -- Tone and voice: a derivation of the rules of voice-leading from perceptual principles`,
       keyTakeaway: "Counterpoint is the art of combining independent melodies that maintain their individuality while creating a harmonious whole -- from Bach fugues to Beatles vocal arrangements.",
-      actionItem: "Listen to Bach\'s Fugue in C Major (WTC Book 1) on YouTube. Try to follow just one voice as it enters and weaves through the texture. Then listen again following a different voice.",
-      quiz: {
-        question: "A film composer layers the hero\'s theme (ascending major melody) against the villain\'s theme (descending minor melody) during a confrontation scene. What contrapuntal principle makes this effective?",
-        options: [
-          "Parallel motion reinforcing the same emotion",
-          "Contrary motion between independent melodies creating dramatic conflict",
-          "Unison doubling for maximum volume",
-          "Rhythmic augmentation of a single motif"
-        ],
-        correct: 1,
-        explanation: "Contrary motion -- where one melody ascends while another descends -- is a fundamental counterpoint principle. When applied to contrasting character themes, the musical opposition mirrors the dramatic conflict on screen."
-      }
+      actionItem: "Listen to Bach\'s Fugue in C Major (WTC Book 1) on YouTube. Try to follow just one voice as it enters and weaves through the texture. Then listen again following a different voice."
     }
   },
   {
@@ -1261,18 +1162,7 @@ After completing these exercises, evaluate your melodies:
 - **"This Is Your Brain on Music" by Daniel Levitin** -- Why constraint boosts creativity
 - **Research**: Stravinsky, "Poetics of Music" (1947) -- "The more constraints one imposes, the more one frees oneself"`,
       keyTakeaway: "Melody writing is a skill developed through structured practice -- contour drawing, constraint-based writing, antecedent-consequent construction, and motif development are the core exercises.",
-      actionItem: "Complete Exercise 2 (The Constraint Method) today using Constraint A: write a melody using only C, D, E, G, A. Record it on your phone. Tomorrow, listen back and refine it.",
-      quiz: {
-        question: "A student is stuck trying to write a melody because there are too many possible note choices. Which approach would most effectively overcome this creative block?",
-        options: [
-          "Study more music theory before attempting to write",
-          "Use constraints like limiting to 5 notes of a pentatonic scale to reduce choice paralysis",
-          "Copy an existing melody and change a few notes",
-          "Wait for inspiration to strike naturally"
-        ],
-        correct: 1,
-        explanation: "Constraints paradoxically boost creativity by removing the paralysis of infinite choice. Limiting to a pentatonic scale (as Bobby McFerrin demonstrates) makes it nearly impossible to produce dissonant results while still allowing melodic freedom."
-      }
+      actionItem: "Complete Exercise 2 (The Constraint Method) today using Constraint A: write a melody using only C, D, E, G, A. Record it on your phone. Tomorrow, listen back and refine it."
     }
   },
   {
@@ -1390,18 +1280,7 @@ A great melody is a seed. Everything else is cultivation.
 - **"Music, the Brain, and Ecstasy" by Robert Jourdain** -- How melody perception drives composition
 - **"Behind the Glass" by Howard Massey** -- Top songwriters on their melodic process`,
       keyTakeaway: "Composing a melody is a structured process: choose an emotion, design a motif, build phrases into periods, place a climax, and refine through singing and contour analysis.",
-      actionItem: "Complete this challenge today. Set a timer for 30 minutes and compose your 16-bar melody. Record it (singing or playing) and save it -- you will build on it in future levels.",
-      quiz: {
-        question: "A student composes a 16-bar melody but it feels random and hard to remember. Which revision strategy would most improve its coherence?",
-        options: [
-          "Add more notes to fill every beat",
-          "Ensure the opening motif returns (varied) throughout all four phrases, creating thematic unity",
-          "Transpose the entire melody to a different key",
-          "Speed up the tempo to make it more exciting"
-        ],
-        correct: 1,
-        explanation: "Motivic unity -- threading the opening motif through all phrases via sequence, inversion, and fragmentation -- is the primary technique for making a melody feel coherent. Random melodies lack this thematic thread."
-      }
+      actionItem: "Complete this challenge today. Set a timer for 30 minutes and compose your 16-bar melody. Record it (singing or playing) and save it -- you will build on it in future levels."
     }
   }
 ];
@@ -1601,18 +1480,7 @@ Some music refuses to stay in one meter:
 - **"Music, the Brain, and Ecstasy" by Robert Jourdain** -- How the brain processes asymmetric meter
 - **Research**: London (2012) -- "Hearing in Time" -- Psychological constraints on meter`,
       keyTakeaway: "Time signatures beyond 4/4 -- from 3/4 waltzes to 7/8 progressive grooves -- each create distinct emotional landscapes, and the best odd-meter music feels natural rather than mathematical.",
-      actionItem: "Listen to Dave Brubeck\'s \'Take Five\' and count along in groups of 3+2. Then listen to Pink Floyd\'s \'Money\' and count 7 beats. Notice how both feel like natural grooves despite their asymmetry.",
-      quiz: {
-        question: "A film composer wants to create an uneasy, searching quality for a scene where a character wanders through uncertain territory. Which time signature would best support this mood?",
-        options: [
-          "4/4 -- steady and predictable",
-          "5/4 -- asymmetric grouping creates a loping, unresolved feel",
-          "3/4 -- elegant waltz feel",
-          "6/8 -- galloping and energetic"
-        ],
-        correct: 1,
-        explanation: "5/4 creates an asymmetric, searching quality because the uneven beat grouping (3+2 or 2+3) prevents the listener from settling into a comfortable pattern. This mirrors the character\'s uncertainty, as heard in The Last of Us score."
-      }
+      actionItem: "Listen to Dave Brubeck\'s \'Take Five\' and count along in groups of 3+2. Then listen to Pink Floyd\'s \'Money\' and count 7 beats. Notice how both feel like natural grooves despite their asymmetry."
     }
   },
   {
@@ -1713,18 +1581,7 @@ Research by **Petr Janata** at UC Davis found that syncopation activates the bra
 - **Research**: Witek et al. (2014) -- Syncopation, body-movement, and pleasure in groove music
 - **Research**: Janata et al. (2012) -- The neural architecture of music-evoked autobiographical memories`,
       keyTakeaway: "Syncopation -- placing emphasis between or on weak beats -- is the engine of groove, and medium syncopation produces the maximum desire to move because it balances predictability with surprise.",
-      actionItem: "Take a simple melody you know and deliberately shift every other note to arrive half a beat early. Notice how this simple displacement transforms a static melody into something that grooves.",
-      quiz: {
-        question: "A producer programs a drum pattern where every note lands perfectly on the beat. It sounds correct but lifeless. What is the most effective way to add groove?",
-        options: [
-          "Increase the volume of all drum hits",
-          "Add more instruments playing on the beat",
-          "Shift some hi-hat and snare hits to off-beat positions, adding syncopation",
-          "Speed up the tempo significantly"
-        ],
-        correct: 2,
-        explanation: "Syncopation -- displacing some hits to off-beat positions -- is the primary technique for transforming rigid, lifeless beats into grooves that make listeners move. Research shows medium syncopation produces the maximum groove response."
-      }
+      actionItem: "Take a simple melody you know and deliberately shift every other note to arrive half a beat early. Notice how this simple displacement transforms a static melody into something that grooves."
     }
   },
   {
@@ -1912,18 +1769,7 @@ Additionally, groove activates the **cerebellum** (precise timing), **supplement
 - **Research**: Witek et al. (2014) -- Syncopation, body-movement, and pleasure in groove music
 - **Research**: Madison (2006) -- Experiencing groove induced by music: consistency and phenomenology`,
       keyTakeaway: "Groove emerges from the interplay of bass-drum lock, human microtiming variations, and the collective \'pocket\' -- with moderate imperfection producing the maximum desire to move.",
-      actionItem: "Compare two versions of the same song: one with quantized (perfectly timed) drums and one with human-played drums. Many DAWs let you toggle quantize. Notice how the human version grooves more.",
-      quiz: {
-        question: "A producer creates a beat with perfectly quantized drums at an ideal tempo, but listeners say it feels \'robotic\' and \'lifeless.\' What is the most likely missing element?",
-        options: [
-          "The beat needs more instruments and layers",
-          "Human microtiming variations -- slight deviations from the grid that create a natural, grooving feel",
-          "The tempo is wrong for the genre",
-          "The melody over the beat is not catchy enough"
-        ],
-        correct: 1,
-        explanation: "Research shows that perfectly quantized rhythms lack groove because they eliminate the natural microtiming variations (10-40ms deviations) that human players introduce. Moderate timing imperfection is what creates the \'pocket\' that makes music feel alive."
-      }
+      actionItem: "Compare two versions of the same song: one with quantized (perfectly timed) drums and one with human-played drums. Many DAWs let you toggle quantize. Notice how the human version grooves more."
     }
   },
   {
@@ -2162,18 +2008,7 @@ Any skill rated 1-2 deserves extra focused listening practice.
 - **"Music, the Brain, and Ecstasy" by Robert Jourdain** -- Rhythmic perception development
 - **Research**: Drake & Palmer (2000) -- Skill acquisition in music performance: relations between planning and temporal control`,
       keyTakeaway: "Rhythmic transcription -- writing down what you hear in drum patterns -- is the most effective way to develop your rhythmic ear, build vocabulary, and bridge the gap between listening and creating.",
-      actionItem: "Complete Exercise 1 today: transcribe the \'Billie Jean\' drum pattern using a grid. Slow the track down to 75% speed if needed. Compare your transcription to published versions online.",
-      quiz: {
-        question: "When transcribing a funk drum pattern, you notice that most snare hits fall clearly on beats 2 and 4, but there are additional very quiet snare sounds between the main beats. What are these quiet hits called?",
-        options: [
-          "Accent notes",
-          "Crash hits",
-          "Ghost notes -- very soft hits that fill space between main beats",
-          "Rim shots"
-        ],
-        correct: 2,
-        explanation: "Ghost notes are extremely quiet drum hits (typically on snare) that fill the space between main beats. They are felt more than heard, but they are crucial to the groove feel of funk, hip-hop, and R&B drumming."
-      }
+      actionItem: "Complete Exercise 1 today: transcribe the \'Billie Jean\' drum pattern using a grid. Slow the track down to 75% speed if needed. Compare your transcription to published versions online."
     }
   },
   {
@@ -2302,18 +2137,7 @@ This rhythmic foundation is ready to support melody (from Level 2) and harmony (
 - **"This Is Your Brain on Music" by Daniel Levitin** -- Why layered rhythms engage the brain
 - **Research**: Pressing (2002) -- Black Atlantic rhythm: its computational and transcultural foundations`,
       keyTakeaway: "A great rhythmic arrangement layers kick, snare, hi-hat, and percussion with syncopation, ghost notes, and polyrhythmic elements, then develops across sections to create an evolving groove.",
-      actionItem: "Complete this challenge using a DAW, drum machine app, or even body percussion. Create your 16-bar rhythmic arrangement and record it. Share it with a friend and see if they nod their head.",
-      quiz: {
-        question: "A producer creates a solid 8-bar drum loop for Section A. For Section B, they want to increase energy without changing the tempo. Which combination of techniques would be most effective?",
-        options: [
-          "Just make everything louder",
-          "Double the hi-hat from eighth notes to sixteenth notes and add an additional percussion layer",
-          "Remove the snare entirely for surprise",
-          "Slow down the tempo to create contrast"
-        ],
-        correct: 1,
-        explanation: "Doubling the hi-hat subdivision increases rhythmic density and energy, while adding a new percussion layer creates textural development. These two changes together build intensity without changing tempo, volume, or the fundamental groove character."
-      }
+      actionItem: "Complete this challenge using a DAW, drum machine app, or even body percussion. Create your 16-bar rhythmic arrangement and record it. Share it with a friend and see if they nod their head."
     }
   }
 ];
@@ -2516,18 +2340,7 @@ You do not need to play jazz to use extensions:
 - **"How Music Works" by David Byrne** -- Harmonic sophistication in popular genres
 - **Research**: Lahdelma & Eerola (2020) -- Cultural familiarity and emotional responses to chord types`,
       keyTakeaway: "Seventh chords (major 7th, dominant 7th, minor 7th, half-diminished) each have distinct emotional characters, and extensions (9th, 11th, 13th) add layers of color and sophistication.",
-      actionItem: "Learn to play four seventh chords on piano or guitar: Cmaj7, C7, Cm7, and Cm7b5. Play them in sequence and describe the emotional shift between each one in your own words.",
-      quiz: {
-        question: "A songwriter wants a chord that sounds smooth and mellow for an R&B verse but needs more warmth than a plain minor triad. Which chord type would best serve this need?",
-        options: [
-          "Dominant 7th -- bluesy and tense",
-          "Minor 7th -- smooth, warm, and relaxed",
-          "Diminished 7th -- dark and suspenseful",
-          "Augmented -- dreamlike and otherworldly"
-        ],
-        correct: 1,
-        explanation: "The minor 7th chord takes the gentle quality of a minor triad and softens it further with the added minor 7th, creating the smooth, warm, relaxed character that defines R&B harmony. Artists like D\'Angelo and Stevie Wonder rely on it extensively."
-      }
+      actionItem: "Learn to play four seventh chords on piano or guitar: Cmaj7, C7, Cm7, and Cm7b5. Play them in sequence and describe the emotional shift between each one in your own words."
     }
   },
   {
@@ -2639,18 +2452,7 @@ Each substitution takes the same basic progression to a completely different emo
 - **"How Music Works" by David Byrne** -- Modes in popular music history
 - **Research**: Huron (2006) -- "Sweet Anticipation" -- How borrowed chords create emotional surprise`,
       keyTakeaway: "Modal interchange -- borrowing chords from parallel modes -- creates powerful harmonic surprises, with bVI (drama), bVII (anthem), and iv (melancholy) being the most common and effective borrowed chords.",
-      actionItem: "Take the progression C - G - Am - F. Replace Am with Ab (bVI). Then try replacing F with Fm (iv). Notice how each borrowed chord creates a completely different emotional shift from the original.",
-      quiz: {
-        question: "A songwriter in C major wants to add a moment of cinematic drama at the end of the chorus. Which borrowed chord would most effectively create this shift?",
-        options: [
-          "G major (V) -- the dominant chord for standard resolution",
-          "Ab major (bVI) -- borrowed from the parallel minor for dramatic, cinematic effect",
-          "D minor (ii) -- standard diatonic pre-dominant",
-          "C major (I) -- returning to the tonic for stability"
-        ],
-        correct: 1,
-        explanation: "The bVI chord (Ab in the key of C) is the most commonly used borrowed chord for cinematic drama. It creates a powerful harmonic surprise because it introduces notes foreign to the key, shifting the emotional ground beneath the listener."
-      }
+      actionItem: "Take the progression C - G - Am - F. Replace Am with Ab (bVI). Then try replacing F with Fm (iv). Notice how each borrowed chord creates a completely different emotional shift from the original."
     }
   },
   {
@@ -2855,18 +2657,7 @@ This is not "wrong" -- it reflects a modern aesthetic that values **ambiguity ov
 - **"Music, the Brain, and Ecstasy" by Robert Jourdain** -- Consonance/dissonance perception
 - **Research**: Janata (2009) -- The neural architecture of music-evoked pleasure`,
       keyTakeaway: "Western harmony is driven by the tension-resolution engine: dissonance creates expectation, and resolution delivers satisfaction, with the V-I cadence as the most powerful expression of this principle.",
-      actionItem: "Play a V7 chord (G7 in the key of C) and hold it for 10 seconds. Feel the tension building. Then resolve to I (C major). Notice the physical sense of relief. Now try resolving to vi (Am) instead -- the deceptive cadence. How does the unexpected resolution feel?",
-      quiz: {
-        question: "A composer ends a phrase with a V chord instead of resolving to I, creating a sense of incompleteness. What type of cadence is this?",
-        options: [
-          "Authentic cadence -- complete and final",
-          "Plagal cadence -- the \'Amen\' ending",
-          "Half cadence -- a pause that implies continuation",
-          "Deceptive cadence -- an unexpected resolution"
-        ],
-        correct: 2,
-        explanation: "A half cadence ends on the V chord, creating a musical \'comma\' -- a pause that feels incomplete and implies that more music will follow. It is the harmonic equivalent of asking a question and leaving it hanging."
-      }
+      actionItem: "Play a V7 chord (G7 in the key of C) and hold it for 10 seconds. Feel the tension building. Then resolve to I (C major). Notice the physical sense of relief. Now try resolving to vi (Am) instead -- the deceptive cadence. How does the unexpected resolution feel?"
     }
   },
   {
@@ -3103,18 +2894,7 @@ Any "needs work" should become the focus of your next practice session.
 - **"This Is Your Brain on Music" by Daniel Levitin** -- Active learning and harmonic perception
 - **"How Music Works" by David Byrne** -- Experimentation as a creative method`,
       keyTakeaway: "Advanced harmony becomes intuitive through structured practice: upgrading triads to 7ths, experimenting with modal interchange, mapping tension arcs, and manipulating harmonic rhythm.",
-      actionItem: "Complete Exercise 2 (Modal Interchange Exploration) today. Take the G - D - Em - C progression and try all four borrowed chord substitutions. Record your favorite version.",
-      quiz: {
-        question: "A songwriter wants to make their verse progression (C - Am - F - G) sound more sophisticated without changing the basic emotional journey. What is the most effective first step?",
-        options: [
-          "Change the key to something more complex",
-          "Replace each triad with its corresponding seventh chord (Cmaj7 - Am7 - Fmaj7 - G7)",
-          "Add more chords to the progression",
-          "Play the chords faster"
-        ],
-        correct: 1,
-        explanation: "Upgrading triads to seventh chords adds harmonic sophistication while preserving the fundamental emotional character of the progression. The added 7ths create warmth and complexity without changing the chord roots or basic movement."
-      }
+      actionItem: "Complete Exercise 2 (Modal Interchange Exploration) today. Take the G - D - Em - C progression and try all four borrowed chord substitutions. Record your favorite version."
     }
   },
   {
@@ -3243,18 +3023,7 @@ For reference only -- create your own, but here is one possible approach:
 - **"The Jazz Theory Book" by Mark Levine** -- Advanced chord voicing and progression strategies
 - **"Behind the Glass" by Howard Massey** -- How professional songwriters approach harmonic structure`,
       keyTakeaway: "A complete harmonic journey uses diatonic harmony for stability, seventh chords and modal interchange for color, voice leading for smoothness, and variable harmonic rhythm for dynamic pacing -- all organized into a satisfying tension-resolution arc.",
-      actionItem: "Set aside 45 minutes to complete this challenge. Write your 32-bar progression on paper first, then play it on an instrument or enter it into a DAW. Record the final version and listen critically the next day.",
-      quiz: {
-        question: "A student writes a 32-bar progression where all four sections use the same harmonic rhythm (one chord per bar) and the same chord types (all triads). What TWO changes would most improve the piece?",
-        options: [
-          "Change the key and add more bars",
-          "Vary the harmonic rhythm between sections and upgrade some triads to seventh chords for color",
-          "Add a melody on top and increase the tempo",
-          "Remove some chords to create more space"
-        ],
-        correct: 1,
-        explanation: "Varying harmonic rhythm creates dynamic contrast between sections (slow for meditation, fast for climax), while upgrading triads to seventh chords adds harmonic sophistication and emotional nuance. These two changes address the piece\'s lack of variety and color."
-      }
+      actionItem: "Set aside 45 minutes to complete this challenge. Write your 32-bar progression on paper first, then play it on an instrument or enter it into a DAW. Record the final version and listen critically the next day."
     }
   }
 ];
@@ -3485,18 +3254,7 @@ Ask these questions:
 - **"Rimsky-Korsakov: Principles of Orchestration"** -- Classic text on instrument combinations
 - **"This Is Your Brain on Music" by Daniel Levitin** -- Timbre perception and instrument recognition`,
       keyTakeaway: "Each instrument family has distinct timbral characteristics across its range -- strings for versatility and emotion, brass for power, woodwinds for color and agility, and the rhythm section for groove and energy.",
-      actionItem: "Listen to a full orchestral work (try the first movement of Beethoven\'s 5th or John Williams\' E.T. theme). Each time you hear a new instrument enter, identify it and notice what emotional quality it adds to the arrangement.",
-      quiz: {
-        question: "An arranger wants to add warmth and emotional depth to a pop ballad\'s bridge section without overwhelming the singer. Which instrument choice would best achieve this?",
-        options: [
-          "Full brass section playing fortissimo",
-          "Cellos playing a sustained countermelody in their mid-range",
-          "Electric guitar with heavy distortion",
-          "Timpani rolls for dramatic effect"
-        ],
-        correct: 1,
-        explanation: "Cellos in their mid-range produce the warm, vocal quality closest to the human voice, adding emotional depth without competing with the singer for frequency space or attention. This is why cello is the go-to arrangement choice for emotional ballad sections."
-      }
+      actionItem: "Listen to a full orchestral work (try the first movement of Beethoven\'s 5th or John Williams\' E.T. theme). Each time you hear a new instrument enter, identify it and notice what emotional quality it adds to the arrangement."
     }
   },
   {
@@ -3629,18 +3387,7 @@ Elements do not have to play simultaneously to create density. **Interlocking pa
 - **"This Is Your Brain on Music" by Daniel Levitin** -- Perceptual limits of simultaneous streams
 - **Research**: McAdams & Bregman (1979) -- Hearing musical streams: auditory scene analysis`,
       keyTakeaway: "Texture (how layers relate) and density (how many layers) are powerful arrangement tools -- from transparent monophony to massive orchestral walls, controlled through frequency separation and rhythmic interlocking.",
-      actionItem: "Listen to Ravel\'s \'Bolero\' and track the density build. Write down each new instrument as it enters. Notice how the arrangement builds from near-monophony to maximum density over 15 minutes.",
-      quiz: {
-        question: "A producer\'s mix sounds muddy and unclear despite having a good melody and chord progression. Multiple instruments are competing in the same frequency range. What is the most effective solution?",
-        options: [
-          "Make everything louder to increase clarity",
-          "Add more instruments to fill the gaps",
-          "Separate instruments into different frequency ranges so each has its own space",
-          "Speed up the tempo to create more energy"
-        ],
-        correct: 2,
-        explanation: "When multiple instruments occupy the same frequency range (especially 200-500 Hz), they mask each other and create muddiness. The solution is frequency separation -- using EQ and arrangement choices to give each instrument its own space in the frequency spectrum."
-      }
+      actionItem: "Listen to Ravel\'s \'Bolero\' and track the density build. Write down each new instrument as it enters. Notice how the arrangement builds from near-monophony to maximum density over 15 minutes."
     }
   },
   {
@@ -3905,18 +3652,7 @@ After arranging, mute each element one at a time. If removing an element makes n
 - **"This Is Your Brain on Music" by Daniel Levitin** -- Attention and musical structure
 - **Research**: Huron (2006) -- "Sweet Anticipation" -- How arrangement manages listener expectations`,
       keyTakeaway: "Professional arrangement follows a systematic energy arc from sparse to dense and back, with each section serving a specific purpose and every element earning its place through the mute-button test.",
-      actionItem: "Create an element addition chart for one of your favorite songs. Listen section by section, marking which instruments are present in each. You will discover the arrangement logic that makes the song work.",
-      quiz: {
-        question: "A songwriter has a verse and chorus that sound almost identical in energy and instrumentation. Listeners say the song feels \'flat\' and \'monotonous.\' What is the most important arrangement fix?",
-        options: [
-          "Speed up the tempo to create more energy",
-          "Add more instruments to both sections equally",
-          "Reduce elements in the verse so the chorus feels bigger by contrast",
-          "Change the melody of the chorus"
-        ],
-        correct: 2,
-        explanation: "The fundamental principle of arrangement is contrast between sections. If the verse and chorus have similar energy, reducing elements in the verse (pulling back drums, removing layers) automatically makes the chorus feel bigger and more impactful without changing the chorus itself."
-      }
+      actionItem: "Create an element addition chart for one of your favorite songs. Listen section by section, marking which instruments are present in each. You will discover the arrangement logic that makes the song work."
     }
   },
   {
@@ -4162,18 +3898,7 @@ Write your analysis in at least 200 words. This is where theory becomes real und
 - **"This Is Your Brain on Music" by Daniel Levitin** -- How active listening develops musical expertise
 - **"The Rest Is Noise" by Alex Ross** -- Arrangement innovation in 20th century music`,
       keyTakeaway: "Systematic arrangement analysis -- mapping elements, sections, dynamics, and signature moments -- develops the critical ear needed to make effective arrangement decisions in your own music.",
-      actionItem: "Complete the Analysis 1 exercise (\'Billie Jean\') today. Listen with headphones, pencil in hand, and map every element across every section. The exercise should take 20-30 minutes of focused listening.",
-      quiz: {
-        question: "When analyzing Billie Eilish\'s \'bad guy,\' a student notes that the chorus feels impactful despite having very few instruments. What arrangement principle best explains this?",
-        options: [
-          "More instruments always equals more impact",
-          "The sparse verse creates contrast that makes even a simple bass drop feel powerful",
-          "The impact comes from the vocal melody, not the arrangement",
-          "Modern production techniques compensate for minimal instrumentation"
-        ],
-        correct: 1,
-        explanation: "The power of \'bad guy\'s\' chorus comes from contrast with the extremely sparse verse. When the bass synth enters, the relative change in density and low-frequency energy creates more perceived impact than adding many instruments over an already dense arrangement would."
-      }
+      actionItem: "Complete the Analysis 1 exercise (\'Billie Jean\') today. Listen with headphones, pencil in hand, and map every element across every section. The exercise should take 20-30 minutes of focused listening."
     }
   },
   {
@@ -4319,18 +4044,7 @@ You have the foundation to create complete, professional-quality music. The rema
 - **"How Music Works" by David Byrne** -- Arrangement as creative expression
 - **"This Is Your Brain on Music" by Daniel Levitin** -- How the brain processes complete musical arrangements`,
       keyTakeaway: "A complete arrangement requires a blueprint (element chart), an energy arc (rising to climax), planned transitions between sections, and passes through the mute test, section test, and arc test to ensure every element earns its place.",
-      actionItem: "Set aside 90 minutes to complete this challenge. Create your element addition chart first, then build the arrangement section by section. Record or notate the final result and listen back the next day with fresh ears.",
-      quiz: {
-        question: "An arrangement has 8 instruments playing in every section from intro to outro. The songwriter says the chorus does not feel impactful enough. Without adding any new instruments, what is the most effective fix?",
-        options: [
-          "Make all 8 instruments play louder in the chorus",
-          "Change the chord progression of the chorus",
-          "Remove several instruments from the verse so the same 8 instruments in the chorus feel bigger by contrast",
-          "Speed up the tempo during the chorus"
-        ],
-        correct: 2,
-        explanation: "The core principle of arrangement is contrast. If every section has the same instrumentation, nothing stands out. Removing instruments from the verse creates headroom, and when those same 8 instruments return in the chorus, the relative increase in density makes the chorus feel dramatically more powerful."
-      }
+      actionItem: "Set aside 90 minutes to complete this challenge. Create your element addition chart first, then build the arrangement section by section. Record or notate the final result and listen back the next day with fresh ears."
     }
   }
 ];
@@ -4443,18 +4157,7 @@ Apply envelopes to **amplitude** (volume shape), **filter cutoff** (tonal moveme
 - **"The Synthesizer" by Mark Vail** -- History and technique of synthesizers
 - **"Dance Music Manual" by Rick Snoman** -- Practical synthesis for electronic music`,
       keyTakeaway: 'Subtractive synthesis shapes sound by filtering harmonically rich waveforms -- mastering filter types, resonance, and ADSR envelopes gives you control over the tonal and dynamic character of any sound.',
-      actionItem: 'Create three patches from scratch using only subtractive synthesis: a pluck bass, a warm pad, and a bright lead. Use the same oscillator (saw wave) for all three -- the difference should come entirely from filter and envelope settings.',
-      quiz: {
-        question: 'You want to create a sound that starts bright and gradually becomes darker and more muffled over 4 seconds. Which synthesis technique achieves this?',
-        options: [
-          'Increase the oscillator pitch over time',
-          'Apply a slow-closing envelope to the low-pass filter cutoff frequency',
-          'Add more oscillators gradually',
-          'Increase the resonance to maximum'
-        ],
-        correct: 1,
-        explanation: 'A low-pass filter envelope that starts open (bright) and closes over time (darker) creates exactly this effect. This is one of the most common and powerful techniques in subtractive synthesis.'
-      }
+      actionItem: 'Create three patches from scratch using only subtractive synthesis: a pluck bass, a warm pad, and a bright lead. Use the same oscillator (saw wave) for all three -- the difference should come entirely from filter and envelope settings.'
     }
   },
   {
@@ -4503,18 +4206,7 @@ Wavetable synthesis stores a series of single-cycle waveforms in a **table** and
 - **Xfer Records Serum manual** -- Modern wavetable synthesis reference
 - **"Sound Synthesis and Sampling" by Martin Russ** -- Academic overview of all synthesis methods`,
       keyTakeaway: 'FM synthesis creates complex timbres through oscillator modulation, additive builds sounds from individual sine waves, and wavetable scans through evolving waveforms -- each method opens sonic territories subtractive cannot reach.',
-      actionItem: 'Load a wavetable synthesizer (Serum, Vital, or Ableton\'s Wavetable). Create a pad sound that slowly morphs by automating the wavetable position over 8 bars. Notice how the timbral evolution adds life.',
-      quiz: {
-        question: 'A producer wants to create a metallic, bell-like sound with inharmonic overtones. Which synthesis method is best suited?',
-        options: [
-          'Subtractive synthesis with a low-pass filter',
-          'FM synthesis, which naturally produces metallic and inharmonic timbres through frequency modulation',
-          'Simple additive synthesis with three sine waves',
-          'Wavetable synthesis with a basic saw wave table'
-        ],
-        correct: 1,
-        explanation: 'FM synthesis naturally produces complex, inharmonic spectra that sound metallic and bell-like. This is why the Yamaha DX7 became famous for its electric piano and bell patches -- the FM algorithm inherently creates these timbral qualities.'
-      }
+      actionItem: 'Load a wavetable synthesizer (Serum, Vital, or Ableton\'s Wavetable). Create a pad sound that slowly morphs by automating the wavetable position over 8 bars. Notice how the timbral evolution adds life.'
     }
   },
   {
@@ -4616,18 +4308,7 @@ You don't need expensive hardware to explore modular synthesis:
 - **VCV Rack documentation** -- Free software modular platform
 - **"Electronic Music and Sound Design" by Alessandro Cipriani** -- Academic modular synthesis`,
       keyTakeaway: 'Modular synthesis eliminates fixed signal paths -- every connection is a creative choice, and the control voltage paradigm means anything can modulate anything, enabling sounds impossible in traditional synthesizers.',
-      actionItem: 'Download VCV Rack (free). Build a basic subtractive patch from scratch: oscillator → filter → amplifier, with an envelope controlling the filter. Then add an LFO modulating something unexpected.',
-      quiz: {
-        question: 'What makes modular synthesis fundamentally different from a traditional synthesizer?',
-        options: [
-          'Modular synthesizers are louder',
-          'Modular synthesizers have no fixed signal path -- every connection must be made by the user, allowing any module to connect to any other',
-          'Modular synthesizers can only make noise sounds',
-          'Modular synthesizers don\'t use oscillators'
-        ],
-        correct: 1,
-        explanation: 'The defining feature of modular synthesis is the absence of a fixed signal path. In a traditional synth, oscillator always feeds filter always feeds amplifier. In a modular system, you decide every connection, enabling routing combinations that create unique and often surprising results.'
-      }
+      actionItem: 'Download VCV Rack (free). Build a basic subtractive patch from scratch: oscillator → filter → amplifier, with an envelope controlling the filter. Then add an LFO modulating something unexpected.'
     }
   },
   {
@@ -4732,18 +4413,7 @@ Synth → Record → Granular → Record → Reverse → Record → Layer with o
 - **"Sound Design, Mixing, and Mastering with Ableton Live" by Jake Perrine** -- Practical production sound design
 - **"Tape Op Magazine"** -- Interviews with producers about their sound design approaches`,
       keyTakeaway: 'Signature sounds come from combining unexpected sources, aggressive processing, resampling workflows, and building a personal sound library -- your unique aesthetic emerges from experimentation, not presets.',
-      actionItem: 'Complete the three signature sounds exercise. Spend at least 30 minutes on each. Save them in a personal library folder with descriptive names. These become the building blocks of your sonic identity.',
-      quiz: {
-        question: 'A producer relies entirely on factory presets and wonders why their tracks sound like everyone else\'s. What\'s the most effective path to a unique sound?',
-        options: [
-          'Buy more expensive synthesizers',
-          'Use presets as starting points, then modify them heavily with processing, layering, resampling, and automation to create personalized variations',
-          'Only use analog hardware synthesizers',
-          'Avoid all presets and only use sine waves'
-        ],
-        correct: 1,
-        explanation: 'Presets are useful starting points, but signature sounds come from personal modification. Processing, layering, resampling, and automation transform generic presets into unique sonic fingerprints. The goal isn\'t to avoid presets but to never use them unmodified.'
-      }
+      actionItem: 'Complete the three signature sounds exercise. Spend at least 30 minutes on each. Save them in a personal library folder with descriptive names. These become the building blocks of your sonic identity.'
     }
   },
   {
@@ -4788,18 +4458,7 @@ Imagine you're the sound designer for a short film scene: **A character walks th
 - **"The Sound Effects Bible" by Ric Viers** -- Professional sound design workflows
 - **"A Sound Effect" blog** -- Sound design tutorials and inspiration`,
       keyTakeaway: 'A complete sound palette requires multiple synthesis methods working together -- the challenge of designing sounds that tell a story tests every synthesis skill from oscillator choice to processing to cohesive aesthetic vision.',
-      actionItem: 'Complete all 8 sounds. Arrange them on a timeline to create a 60-second audio story. Play it for someone without explaining the scenario -- can they follow the narrative from sound alone?',
-      quiz: {
-        question: 'You need to create a sound for a massive door opening in a sci-fi film. Which layering approach would be most effective?',
-        options: [
-          'A single sine wave at a low frequency',
-          'Layer a filtered noise sweep (air/hydraulics), a low-frequency sub rumble (weight/mass), a metallic scrape (contact sound), and a reverb tail (space size)',
-          'Use a pre-made door sound effect without modification',
-          'Record a real door and pitch it down'
-        ],
-        correct: 1,
-        explanation: 'Professional sound design layers multiple elements that each represent a physical component of the sound: air movement (noise), mass (sub), material contact (metallic), and environment (reverb). This layered approach creates believable, impactful results.'
-      }
+      actionItem: 'Complete all 8 sounds. Arrange them on a timeline to create a 60-second audio story. Play it for someone without explaining the scenario -- can they follow the narrative from sound alone?'
     }
   }
 ];
@@ -4897,18 +4556,7 @@ Microphone → **Preamp** (boosts mic level to line level) → **A/D Converter**
 - **"Zen and the Art of Mixing" by Mixerman** -- The philosophy of clean signal path
 - **"Audio Engineering 101" by Tim Dittmar** -- Signal flow from first principles`,
       keyTakeaway: 'Proper gain staging -- maintaining optimal signal levels at every point in the chain, targeting -18 to -12 dBFS -- prevents noise and distortion and gives plugins the headroom they need to function correctly.',
-      actionItem: 'Open a session in your DAW. Check the peak and average levels of every track. Use clip gain to bring everything to approximately -18 dBFS average before adding any plugins.',
-      quiz: {
-        question: 'A recording peaks at -1 dBFS. A beginner thinks this is ideal because "louder is better." What\'s the actual problem?',
-        options: [
-          'There\'s no problem -- louder recordings are better',
-          'The signal has almost no headroom, leaving no safety margin for transients and causing plugins to distort when they add even slight gain',
-          'The recording is too quiet',
-          '-1 dBFS is the optimal recording level'
-        ],
-        correct: 1,
-        explanation: 'Recording near 0 dBFS leaves no headroom. Transient peaks will clip, and any plugin that adds gain (EQ boosts, compression makeup gain) will push the signal into distortion. Modern 24-bit recording has such a low noise floor that recording at -18 dBFS is both safe and optimal.'
-      }
+      actionItem: 'Open a session in your DAW. Check the peak and average levels of every track. Use clip gain to bring everything to approximately -18 dBFS average before adding any plugins.'
     }
   },
   {
@@ -5009,18 +4657,7 @@ The most complex instrument to record. A basic setup:
 - **"Glyn Johns drum miking technique"** -- Classic 3-mic drum recording method
 - **"The Drum Recording Handbook" by Bobby Owsinski** -- Dedicated drum recording reference`,
       keyTakeaway: 'Each instrument requires specific mic selection and placement -- acoustic guitar at the 12th fret, electric guitar amps with close and room mics, drums with a multi-mic setup, and keys via DI for clean capture.',
-      actionItem: 'Record an acoustic instrument (guitar, piano, even a hand drum) with the microphone in three different positions. Compare the recordings to hear how placement dramatically changes the captured sound.',
-      quiz: {
-        question: 'When recording acoustic guitar, a common beginner mistake is placing the microphone directly in front of the sound hole. Why is this problematic?',
-        options: [
-          'The sound hole produces too little sound',
-          'The sound hole emits an overwhelming, boomy low-frequency resonance that creates a muddy, unbalanced recording',
-          'The guitar strings block the microphone',
-          'The sound hole only produces high frequencies'
-        ],
-        correct: 1,
-        explanation: 'The sound hole is a bass port -- it radiates powerful low frequencies that overwhelm the microphone. Pointing at the 12th fret captures a balanced blend of string clarity and body resonance, producing a much more natural sound.'
-      }
+      actionItem: 'Record an acoustic instrument (guitar, piano, even a hand drum) with the microphone in three different positions. Compare the recordings to hear how placement dramatically changes the captured sound.'
     }
   },
   {
@@ -5138,18 +4775,7 @@ Before recording:
 - **"Making Music: 74 Creative Strategies" by Dennis DeSantis** -- Workflow optimization for creativity
 - **"Mix Smart" by Alex Case** -- Professional session organization`,
       keyTakeaway: 'Professional session management -- consistent file naming, folder structure, 3-2-1 backups, and prepared recording workflow -- prevents creative interruptions and protects your work from catastrophic loss.',
-      actionItem: 'Create a template session in your DAW with pre-labeled tracks, proper routing, and your most-used effects ready to go. A good template saves 30 minutes per session.',
-      quiz: {
-        question: 'A producer has been working on an album for 6 months with all files on a single laptop hard drive and no backups. What is the most critical immediate action?',
-        options: [
-          'Continue working and back up when the album is finished',
-          'Immediately implement the 3-2-1 backup strategy: copy everything to an external drive AND a cloud service today',
-          'Buy a more reliable laptop',
-          'Email the files to themselves as a backup'
-        ],
-        correct: 1,
-        explanation: 'Six months of work on a single drive is a disaster waiting to happen. The immediate priority is creating redundant backups on different media with at least one offsite copy. No amount of gear investment matters if the work is lost.'
-      }
+      actionItem: 'Create a template session in your DAW with pre-labeled tracks, proper routing, and your most-used effects ready to go. A good template saves 30 minutes per session.'
     }
   },
   {
@@ -5200,18 +4826,7 @@ Using your available equipment, record a simple song with at least 4 tracks:
 - **"The Beatles Recording Sessions" by Mark Lewisohn** -- How the masters built recordings layer by layer
 - **"Mixerman's Zen and the Art of Recording" by Mixerman** -- The recording process philosophy`,
       keyTakeaway: 'Multi-track recording builds productions layer by layer -- from rhythm foundation to harmonic bed to lead elements to sweetening -- with each track recorded to a click for precise alignment.',
-      actionItem: 'Record a simple 4-track production following the order above. Focus on getting clean recordings with good levels rather than musical complexity. The skill is in the recording process, not the song\'s difficulty.',
-      quiz: {
-        question: 'When building a multi-track recording, why should drums and bass typically be recorded first?',
-        options: [
-          'Because they are the least important instruments',
-          'Because they form the rhythmic and harmonic foundation that all other instruments reference -- everything else is built on top of them',
-          'Because they are the easiest to record',
-          'Because they need the most effects processing'
-        ],
-        correct: 1,
-        explanation: 'Drums and bass establish the groove, tempo, and harmonic foundation. When guitarists, keyboardists, and vocalists overdub, they listen to and lock into the rhythm section. A strong foundation makes every subsequent layer easier to record well.'
-      }
+      actionItem: 'Record a simple 4-track production following the order above. Focus on getting clean recordings with good levels rather than musical complexity. The skill is in the recording process, not the song\'s difficulty.'
     }
   },
   {
@@ -5266,18 +4881,7 @@ The recording is the foundation of everything that follows. **A well-recorded tr
 - **"Recording Secrets for the Small Studio" by Mike Senior** -- Budget-conscious professional techniques
 - **"Behind the Glass" edited by Howard Massey** -- Top engineers discuss their recording approaches`,
       keyTakeaway: 'A professional recording demonstrates proper gain staging, intentional mic placement, clean signal capture, and tight timing -- well-recorded tracks are the foundation that makes mixing straightforward.',
-      actionItem: 'Complete the recording challenge. After recording, listen critically through headphones: is each track clean? Are levels consistent? Is timing tight? Fix any issues before considering the recording complete.',
-      quiz: {
-        question: 'After recording 4 tracks, you notice the vocal track has a persistent low rumble not present in the room. What is the most likely cause?',
-        options: [
-          'The vocalist was singing too quietly',
-          'Handling noise or vibrations transmitted through the mic stand -- the proximity effect amplified low-frequency rumble picked up by the directional microphone',
-          'The recording software introduced the noise',
-          'The headphones were too loud'
-        ],
-        correct: 1,
-        explanation: 'Low-frequency rumble in vocal recordings is typically caused by vibrations traveling through the mic stand (foot taps, floor vibrations) combined with the proximity effect of a directional microphone. A shock mount and high-pass filter at 80-100Hz solve this problem.'
-      }
+      actionItem: 'Complete the recording challenge. After recording, listen critically through headphones: is each track clean? Are levels consistent? Is timing tight? Fix any issues before considering the recording complete.'
     }
   }
 ];
@@ -5384,18 +4988,7 @@ Apply a high-pass filter (HPF) to **every track except bass and kick drum**. Rol
 - **"The Art of Mixing" by David Gibson** -- Visual approach to EQ and frequency placement
 - **"Bob Katz on Mastering Audio"** -- EQ in the mastering context`,
       keyTakeaway: 'Effective EQ prioritizes subtractive cuts over additive boosts, uses high-pass filters on nearly every track, and makes all decisions in the context of the full mix rather than in solo.',
-      actionItem: 'In your current mix, add a high-pass filter to every track except kick and bass. Start at 80 Hz and sweep up until you hear the track thin out, then back off slightly. Notice how the low end cleans up immediately.',
-      quiz: {
-        question: 'A vocal recording sounds good in solo but gets lost when other instruments play. What EQ approach would best help the vocal cut through?',
-        options: [
-          'Boost the vocal at every frequency',
-          'Make a gentle boost in the 2-5 kHz range on the vocal (presence/clarity region) and cut the same frequencies on competing instruments to create space',
-          'Remove all bass from the vocal',
-          'Add more reverb to make it bigger'
-        ],
-        correct: 1,
-        explanation: 'The 2-5 kHz range is where human hearing is most sensitive and where vocal clarity lives. Boosting the vocal in this range while cutting competing instruments at the same frequencies creates a "pocket" for the vocal to sit in without needing excessive volume.'
-      }
+      actionItem: 'In your current mix, add a high-pass filter to every track except kick and bass. Start at 80 Hz and sweep up until you hear the track thin out, then back off slightly. Notice how the low end cleans up immediately.'
     }
   },
   {
@@ -5446,18 +5039,7 @@ Instead of compressing the original signal heavily, blend a heavily compressed c
 - **"Audio Compressors" by Oeksound blog** -- Modern compression tutorials
 - **"The Mixing Engineer's Handbook" by Bobby Owsinski** -- Professional compression techniques`,
       keyTakeaway: 'Compression controls dynamics through threshold, ratio, attack, and release -- slow attack preserves punch while fast attack tames transients, and parallel compression adds density without sacrificing dynamics.',
-      actionItem: 'On a vocal track, set a compressor with 4:1 ratio and adjust the threshold until you see 3-6 dB of gain reduction on peaks. Experiment with attack time: hear how fast attack smooths the vocal while slow attack lets consonants through.',
-      quiz: {
-        question: 'A drum mix sounds flat and lacks punch despite heavy compression. The compressor has a very fast attack time. What\'s the likely fix?',
-        options: [
-          'Add more compression with an even faster attack',
-          'Slow down the attack time so the initial transient passes through uncompressed, restoring the punch before the compressor clamps down',
-          'Remove all compression',
-          'Boost the high frequencies with EQ'
-        ],
-        correct: 1,
-        explanation: 'Fast attack times catch the initial transient of drum hits, squashing the very thing that creates the sensation of punch. Slowing the attack lets the transient through before compression begins, restoring impact while still controlling sustain.'
-      }
+      actionItem: 'On a vocal track, set a compressor with 4:1 ratio and adjust the threshold until you see 3-6 dB of gain reduction on peaks. Experiment with attack time: hear how fast attack smooths the vocal while slow attack lets consonants through.'
     }
   },
   {
@@ -5508,18 +5090,7 @@ Using different reverb amounts on different tracks creates a front-to-back depth
 - **"The Art of Mixing" by David Gibson** -- Visual approach to spatial placement
 - **"Mixing Secrets for the Small Studio" by Mike Senior** -- Practical spatial effects guide`,
       keyTakeaway: 'Reverb and delay create three-dimensional depth in mixes -- different reverb types serve different sources, and varying spatial effects across tracks establishes front-to-back depth that transforms flat recordings into immersive soundscapes.',
-      actionItem: 'Set up two reverb sends in your mix: a short room reverb and a longer plate or hall. Send different amounts from each track to create a sense of depth -- keep lead elements dry and push background elements deeper.',
-      quiz: {
-        question: 'A mix sounds washy and indistinct -- every instrument seems to be at the same distance. The mixer has the same reverb on every track. What\'s the fix?',
-        options: [
-          'Remove all reverb',
-          'Use more reverb on everything',
-          'Vary reverb amounts across tracks -- keep lead elements relatively dry (front) and add more reverb to background elements (back) -- to create a front-to-back depth perspective',
-          'Switch to a longer reverb algorithm'
-        ],
-        correct: 2,
-        explanation: 'Equal reverb on all tracks creates a flat, two-dimensional sound. Varying reverb amounts establishes a depth perspective: dry elements feel close to the listener, wet elements feel further away. This front-to-back layering creates the three-dimensionality that professional mixes have.'
-      }
+      actionItem: 'Set up two reverb sends in your mix: a short room reverb and a longer plate or hall. Send different amounts from each track to create a sense of depth -- keep lead elements dry and push background elements deeper.'
     }
   },
   {
@@ -5605,18 +5176,7 @@ Instead of automating individual tracks, automate the **bus** they're routed to.
 - **"Zen and the Art of Mixing" by Mixerman** -- Automation as performance
 - **"The Mixing Engineer's Handbook" by Bobby Owsinski** -- Professional automation techniques`,
       keyTakeaway: 'Automation transforms static mixes into living performances -- volume rides ensure every word is heard, send automation creates dynamic spatial changes, and section-level automation builds the song\'s emotional arc.',
-      actionItem: 'Automate the vocal volume in your mix, word by word if needed. Then automate the overall level of verses (slightly lower) and choruses (slightly higher). Notice how the mix starts to feel like a performance.',
-      quiz: {
-        question: 'A mix sounds technically correct but lifeless. Everything sits at the same level throughout the entire song. What\'s missing?',
-        options: [
-          'More plugins on every track',
-          'Automation -- the mix needs volume rides, section-level dynamics, and effects changes over time to create movement and emotional arc',
-          'Better reverb settings',
-          'A louder master volume'
-        ],
-        correct: 1,
-        explanation: 'A static mix lacks the dynamic changes that create emotion and movement. Automation brings the mix to life by making it respond to the song -- quieter in intimate moments, louder in climaxes, with effects that evolve over time.'
-      }
+      actionItem: 'Automate the vocal volume in your mix, word by word if needed. Then automate the overall level of verses (slightly lower) and choruses (slightly higher). Notice how the mix starts to feel like a performance.'
     }
   },
   {
@@ -5672,18 +5232,7 @@ For demos and learning, DIY mastering is valuable practice.
 - **"Zen and the Art of Mixing" by Mixerman** -- The relationship between mixing and mastering
 - **Ian Shepherd's "Production Advice" blog** -- Loudness and mastering for streaming`,
       keyTakeaway: 'Mastering optimizes a finished mix for distribution through gentle EQ, compression, and limiting -- targeting platform-specific LUFS levels rather than maximum loudness, since streaming normalization rewards dynamic masters.',
-      actionItem: 'Master one of your mixes: apply gentle EQ corrections, subtle bus compression (1-2 dB), and a limiter targeting -14 LUFS integrated loudness. Compare to a reference track at the same loudness level.',
-      quiz: {
-        question: 'A producer masters their track at -8 LUFS (very loud, heavily limited) for Spotify, which normalizes to -14 LUFS. What happens?',
-        options: [
-          'The track sounds louder than everyone else\'s',
-          'Spotify turns the track DOWN by 6 dB, making it quieter AND less dynamic than a track mastered at -14 LUFS -- the heavy limiting removed dynamics for no benefit',
-          'The track sounds the same as all others',
-          'Spotify boosts the quality automatically'
-        ],
-        correct: 1,
-        explanation: 'Spotify normalizes to -14 LUFS. A -8 LUFS master gets turned down 6 dB, while a -14 LUFS master plays at full volume. The over-compressed track loses its dynamic advantage AND sounds smaller because the limiting crushed the transients. Mastering to the platform\'s target is now the optimal strategy.'
-      }
+      actionItem: 'Master one of your mixes: apply gentle EQ corrections, subtle bus compression (1-2 dB), and a limiter targeting -14 LUFS integrated loudness. Compare to a reference track at the same loudness level.'
     }
   },
   {
@@ -5749,18 +5298,7 @@ Take a multi-track recording (your own or a free multi-track from a site like Ca
 - **"Mastering Audio" by Bob Katz** -- The mastering standard
 - **Cambridge Music Technology (multitrack downloads)** -- Free practice multi-tracks`,
       keyTakeaway: 'The complete mixing and mastering workflow moves through preparation, static mix, processing, automation, and mastering -- each phase building on the previous to create a professional-quality final product.',
-      actionItem: 'Complete all five phases. Time yourself -- a professional mix takes 4-8 hours. Don\'t rush, but don\'t spend weeks either. Set a deadline and deliver.',
-      quiz: {
-        question: 'A beginner starts mixing by immediately adding plugins to individual tracks without creating a static mix first. Why is this problematic?',
-        options: [
-          'Plugins are unnecessary',
-          'Without a balanced static mix, the mixer is solving problems with plugins that could be solved with simple level and panning adjustments -- adding complexity where simplicity would suffice',
-          'You should only use one plugin per track',
-          'Static mixes sound better than processed mixes'
-        ],
-        correct: 1,
-        explanation: 'A static mix reveals what actually needs processing. Many "problems" disappear with proper balance and panning. Starting with plugins often means over-processing tracks that just needed a volume adjustment, adding complexity and degrading the sound unnecessarily.'
-      }
+      actionItem: 'Complete all five phases. Time yourself -- a professional mix takes 4-8 hours. Don\'t rush, but don\'t spend weeks either. Set a deadline and deliver.'
     }
   }
 ];
@@ -5831,18 +5369,7 @@ Technology has democratized music:
 
 The trade-off: independence means you handle (or hire for) every business function a label would provide.`,
       keyTakeaway: "The music industry runs on three revenue pillars -- recorded music, publishing, and live performance -- with two separate copyrights (composition and sound recording) generating different royalty streams.",
-      actionItem: "Map your own music business ecosystem. Identify which revenue streams you currently tap into and which ones you are leaving on the table. Research one new revenue opportunity this week.",
-      quiz: {
-        question: "A songwriter writes a hit song that another artist records and releases. Which copyright does the songwriter own?",
-        options: [
-          "The sound recording copyright",
-          "Both copyrights equally",
-          "The composition copyright",
-          "Neither -- the performing artist owns everything"
-        ],
-        correct: 2,
-        explanation: "The songwriter owns the composition copyright (the song itself -- melody and lyrics). The sound recording copyright belongs to whoever made that specific recording, typically the performing artist and/or their label. This is why songwriters earn publishing royalties even when others record their songs."
-      }
+      actionItem: "Map your own music business ecosystem. Identify which revenue streams you currently tap into and which ones you are leaving on the table. Research one new revenue opportunity this week."
     }
   },
   {
@@ -5916,18 +5443,7 @@ These rates vary by country, subscription tier, and total platform plays.
 - **User Playlists**: Often more impactful than official ones
 - **Never Pay for Playlists**: Violates terms of service, risks removal`,
       keyTakeaway: "Streaming success depends on consistent releases, strong first-48-hour performance, and optimizing for algorithmic signals like save rate and completion rate -- not just total play count.",
-      actionItem: "Set up Spotify for Artists (or equivalent) if you haven\'t already. Plan your next three releases on a calendar with at least 4-week spacing. Submit your next release for playlist consideration at least 7 days early.",
-      quiz: {
-        question: "An artist releases one album per year with no singles in between. Why might this hurt their streaming performance?",
-        options: [
-          "Albums cost more to produce",
-          "Streaming platforms penalize album releases",
-          "Infrequent releases cause the artist to fall out of algorithmic rotation, reducing discovery and playlist placement opportunities",
-          "Listeners prefer singles over albums"
-        ],
-        correct: 2,
-        explanation: "Streaming algorithms favor consistency. Artists who release regularly stay in Release Radar, maintain algorithmic momentum, and get more opportunities for playlist placement. A single annual release means 11 months of algorithmic silence, making it harder to maintain and grow an audience."
-      }
+      actionItem: "Set up Spotify for Artists (or equivalent) if you haven\'t already. Plan your next three releases on a calendar with at least 4-week spacing. Submit your next release for playlist consideration at least 7 days early."
     }
   },
   {
@@ -6013,18 +5529,7 @@ Essential registrations for any releasing artist:
 3. **Publishing Admin** (Songtrust, TuneCore Publishing) -- collects mechanical royalties worldwide
 4. **Copyright Registration** -- official government record of ownership`,
       keyTakeaway: "Musicians earn from four main royalty streams -- mechanical, performance, sound recording, and sync -- each collected by different organizations. Proper registration with PROs, SoundExchange, and publishing administrators ensures you collect all money owed.",
-      actionItem: "Audit your royalty collection. Are you registered with a PRO? SoundExchange? A publishing administrator? If any are missing, register this week. Money may already be sitting uncollected.",
-      quiz: {
-        question: "An independent artist\'s song gets played on a popular radio station. Which type of royalty is generated, and who collects it?",
-        options: [
-          "Mechanical royalties, collected by the distributor",
-          "Performance royalties, collected by a PRO (like ASCAP or BMI)",
-          "Sound recording royalties, collected by SoundExchange",
-          "Sync licensing fees, collected by the publisher"
-        ],
-        correct: 1,
-        explanation: "Radio airplay generates performance royalties for the composition, collected by Performance Rights Organizations (PROs) like ASCAP, BMI, or SESAC. This is separate from sound recording royalties (collected by SoundExchange for digital-only radio) and mechanical royalties (generated by reproduction, not performance)."
-      }
+      actionItem: "Audit your royalty collection. Are you registered with a PRO? SoundExchange? A publishing administrator? If any are missing, register this week. Money may already be sitting uncollected."
     }
   },
   {
@@ -6102,18 +5607,7 @@ They advocate for you and buy everything
 - Total stream count (playlist padding, algorithmic spikes)
 - Social media likes (passive engagement, often meaningless)`,
       keyTakeaway: "Building a sustainable music career requires converting casual listeners into true fans through genuine connection, consistent value-giving content, and direct-to-fan platforms you control -- depth of relationship matters more than breadth of reach.",
-      actionItem: "Start an email list today if you do not have one. Even if you only have 10 subscribers, those are 10 people you can reach regardless of algorithm changes. Send your first newsletter this week sharing something personal about your music journey.",
-      quiz: {
-        question: "An artist has 50,000 Spotify followers but only 200 email subscribers. Why might this be a vulnerability?",
-        options: [
-          "Email is outdated and unnecessary",
-          "Spotify followers are more valuable than email subscribers",
-          "The artist does not own their Spotify audience -- algorithm changes or platform shifts could cut off access to those fans, while the email list is a direct connection they control",
-          "50,000 followers is not enough to sustain a career"
-        ],
-        correct: 2,
-        explanation: "Platform audiences are rented, not owned. Algorithm changes, policy updates, or platform decline can instantly reduce your reach to those 50,000 followers. An email list is a direct line to fans that no platform can take away. The smartest artists treat social/streaming followers as a funnel toward owned channels like email."
-      }
+      actionItem: "Start an email list today if you do not have one. Even if you only have 10 subscribers, those are 10 people you can reach regardless of algorithm changes. Send your first newsletter this week sharing something personal about your music journey."
     }
   },
   {
@@ -6204,18 +5698,7 @@ Spend 15 minutes before and after every post:
 - 2-3 broad hashtags (music, newmusic)
 - Rotate sets to avoid shadowbanning`,
       keyTakeaway: "Effective social media for musicians requires choosing 2-3 platforms, batching content creation, building around consistent content pillars, and prioritizing genuine engagement over posting frequency.",
-      actionItem: "Complete the 30-day content calendar exercise above. Adapt it to your style and genre. Batch-create the first week of content this weekend and schedule it using a free tool like Later or Buffer.",
-      quiz: {
-        question: "A musician posts high-quality content daily across 6 platforms but rarely responds to comments or engages with other artists. What is the likely outcome?",
-        options: [
-          "Rapid growth due to high posting volume",
-          "Burnout and mediocre presence everywhere, with low engagement because social media algorithms reward interaction and community participation, not just content output",
-          "Strong growth on all platforms simultaneously",
-          "The algorithm will compensate for lack of engagement"
-        ],
-        correct: 1,
-        explanation: "Spreading across too many platforms leads to burnout and diluted effort. Algorithms prioritize engagement (comments, shares, saves) over mere posting frequency. An artist who posts 3 times a week on 2 platforms with genuine interaction will outperform someone posting daily across 6 platforms with no engagement."
-      }
+      actionItem: "Complete the 30-day content calendar exercise above. Adapt it to your style and genre. Batch-create the first week of content this weekend and schedule it using a free tool like Later or Buffer."
     }
   },
   {
@@ -6291,24 +5774,13 @@ You need to earn more than this across your shows to profit. This is why merchan
 - Build in rest days (no more than 4 consecutive show days)
 - Always have a day off before an important show`,
       keyTakeaway: "Live performance income comes from multiple streams beyond the door fee -- merchandise, content, and fan list building all contribute to making shows profitable. Always get agreements in writing and track your expenses carefully.",
-      actionItem: "Book your next live performance. If you have never played live, find an open mic this week. If you play regularly, identify one new venue or city to target and send a booking inquiry with your press kit.",
-      quiz: {
-        question: "A band goes on a 5-day tour and earns $2,000 in door guarantees but spends $1,800 on travel and accommodation. They also sell $600 in merchandise. What is their actual profit?",
-        options: [
-          "$200 -- just the guarantee minus expenses",
-          "$800 -- the guarantee profit plus merchandise revenue",
-          "$2,600 -- total income without considering expenses",
-          "$600 -- only the merchandise counts"
-        ],
-        correct: 1,
-        explanation: "Total income is $2,000 (guarantees) + $600 (merch) = $2,600. Total expenses are $1,800. Profit is $2,600 - $1,800 = $800. This illustrates why merchandise is crucial -- without it, the tour would have only netted $200. Merch quadrupled their profit."
-      }
+      actionItem: "Book your next live performance. If you have never played live, find an open mic this week. If you play regularly, identify one new venue or city to target and send a booking inquiry with your press kit."
     }
   },
   {
     id: "mus-071",
     title: "Sync Licensing & Placements",
-    type: "quiz",
+    type: 'concept',
     duration: 14,
     xpReward: 100,
     content: {
@@ -6389,18 +5861,7 @@ The gatekeepers of sync placements:
 4. Create a professional one-sheet for each track
 5. Network with indie filmmakers and content creators locally`,
       keyTakeaway: "Sync licensing requires both a sync license (composition) and master use license (recording). Owning both copyrights makes you easier to license, and creating sync-friendly music with clear emotions, no samples, and available instrumentals maximizes placement opportunities.",
-      actionItem: "Create instrumental versions of your three best songs. Organize them with metadata (mood, tempo, genre, similar artists) and submit to one non-exclusive sync library this month.",
-      quiz: {
-        question: "A music supervisor wants to use an independent artist\'s song in a TV show. The artist wrote, performed, and self-released the song with no label or publisher. What advantage does this give the music supervisor?",
-        options: [
-          "The song is free to use without payment",
-          "Only one license is needed instead of two",
-          "The supervisor can negotiate both the sync and master licenses with one party, making the deal simpler and faster to close",
-          "Independent music sounds better on television"
-        ],
-        correct: 2,
-        explanation: "When an artist controls both the composition and the recording, the music supervisor only needs to negotiate with one party instead of coordinating between a publisher (sync license) and a label (master license). This \"one-stop shop\" advantage makes independent artists very attractive for sync placements, especially when deadlines are tight."
-      }
+      actionItem: "Create instrumental versions of your three best songs. Organize them with metadata (mood, tempo, genre, similar artists) and submit to one non-exclusive sync library this month."
     }
   },
   {
@@ -6498,18 +5959,7 @@ The best music careers create ecosystems where each activity feeds others:
 
 Every activity should serve at least two purposes.`,
       keyTakeaway: "A sustainable music career requires at least 6 diversified income streams where each activity feeds the others. The most resilient careers balance active income (performing, teaching) with passive income (streaming, sync, royalties) and avoid dependence on any single source.",
-      actionItem: "Complete the full 12-month revenue plan using the framework above. Be specific with numbers and dates. Review and adjust quarterly. Share your plan with a trusted mentor or fellow musician for accountability.",
-      quiz: {
-        question: "An artist earns 90% of their income from live performances. A pandemic forces all venues to close. What does this scenario illustrate about music career strategy?",
-        options: [
-          "Live performance is an unreliable income source",
-          "Musicians should avoid live performance entirely",
-          "Over-reliance on a single revenue stream creates catastrophic vulnerability -- diversified income across streaming, sync, teaching, merchandise, and digital content provides resilience against disruption to any one source",
-          "Pandemics are unpredictable and cannot be planned for"
-        ],
-        correct: 2,
-        explanation: "The COVID-19 pandemic devastated artists who relied solely on live performance. Those with diversified income -- streaming revenue, online teaching, sync placements, merchandise e-commerce, Patreon subscriptions -- weathered the storm far better. Revenue diversification is not just about maximizing income; it is about survival insurance."
-      }
+      actionItem: "Complete the full 12-month revenue plan using the framework above. Be specific with numbers and dates. Review and adjust quarterly. Share your plan with a trusted mentor or fellow musician for accountability."
     }
   }
 ];
@@ -6582,18 +6032,7 @@ Can you describe your music in one sentence that makes someone curious?
 - Better: "I write songs about growing up between two cultures, over production that blends Bollywood strings with grunge guitars"
 - Best: Something that only *you* could say`,
       keyTakeaway: "Artistic identity is the unique intersection of your sonic signature, visual aesthetic, narrative message, and performance style. It emerges from authentic self-expression refined through intentional choices -- not from copying others or following trends.",
-      actionItem: "Complete the Influence Map exercise. List your 10 biggest influences and identify the specific elements that draw you to each. Look for the unique combination that only you represent. Write your one-sentence elevator pitch.",
-      quiz: {
-        question: "An emerging artist studies successful musicians in their genre and carefully replicates their sound, visuals, and marketing approach. Why is this strategy unlikely to build a lasting career?",
-        options: [
-          "Copying is illegal",
-          "Audiences and industry gatekeepers are drawn to distinctive voices. A replica offers nothing that the original does not already provide, making the artist interchangeable and forgettable in a crowded market",
-          "Other genres are more profitable",
-          "Successful musicians guard their techniques as trade secrets"
-        ],
-        correct: 1,
-        explanation: "The music industry has infinite supply -- thousands of new songs are uploaded daily. When an artist sounds exactly like someone else, there is no reason for listeners, playlist curators, or sync supervisors to choose them over the original. Distinctive artistic identity is the only sustainable competitive advantage in music."
-      }
+      actionItem: "Complete the Influence Map exercise. List your 10 biggest influences and identify the specific elements that draw you to each. Look for the unique combination that only you represent. Write your one-sentence elevator pitch."
     }
   },
   {
@@ -6669,18 +6108,7 @@ Standard approaches:
 
 Always use a **split sheet** -- a simple document everyone signs agreeing to the split.`,
       keyTakeaway: "Great collaboration requires clear communication, defined roles, agreed-upon splits, and the willingness to build on each other\'s ideas. Always document ownership and credit before, during, and after the creative process.",
-      actionItem: "Reach out to one musician you admire and propose a collaboration. Start small -- a single song or a featured verse. Prepare a split sheet template you can use for all future collaborations.",
-      quiz: {
-        question: "Two songwriters create a hit song together but never discussed or documented the ownership split. Now one claims 70% and the other claims 60%. What should they have done differently?",
-        options: [
-          "Only one person should have written the song",
-          "They should have used a split sheet before or immediately after the writing session, documenting each person\'s contribution and agreed percentage while the collaboration was fresh and amicable",
-          "Verbal agreements are sufficient for songwriting",
-          "The person who recorded it owns everything"
-        ],
-        correct: 1,
-        explanation: "A split sheet is a simple document that records who wrote what and what percentage each person owns. Discussing splits before or immediately after creation -- when everyone is happy and collaborative -- prevents disputes later when money is involved and memories differ. This is the single most important business practice in songwriting collaboration."
-      }
+      actionItem: "Reach out to one musician you admire and propose a collaboration. Start small -- a single song or a featured verse. Prepare a split sheet template you can use for all future collaborations."
     }
   },
   {
@@ -6762,18 +6190,7 @@ Most musicians spend 90% of their time playing and 10% practicing. The ratio sho
 - Explore adjacent fields (film scoring, sound design, music technology)
 - Redefine your practice to match evolving goals`,
       keyTakeaway: "Sustained musical growth requires deliberate practice (working systematically on weaknesses), cross-training across instruments and genres, and a long-term skill expansion roadmap that evolves with your career stage.",
-      actionItem: "Redesign your practice routine using the 60-minute structure above. Identify your three biggest technical weaknesses and dedicate the first 15 minutes of every session to deliberate practice on one of them. Track your progress weekly.",
-      quiz: {
-        question: "A guitarist practices the same 5 songs for an hour every day and wonders why they are not improving. What is the core problem?",
-        options: [
-          "An hour is not enough practice time",
-          "They need a better guitar",
-          "They are playing, not practicing -- repeating comfortable material does not challenge the brain to develop new skills. Improvement requires deliberate practice targeting specific weaknesses at the edge of current ability",
-          "They should learn more than 5 songs"
-        ],
-        correct: 2,
-        explanation: "Repeating familiar material is maintenance, not growth. Deliberate practice requires working on specific weaknesses at a difficulty level where you fail ~30% of the time. This creates the productive struggle that drives neural adaptation and skill development. The guitarist should identify what is weak in those songs (or beyond them) and practice *that*."
-      }
+      actionItem: "Redesign your practice routine using the 60-minute structure above. Identify your three biggest technical weaknesses and dedicate the first 15 minutes of every session to deliberate practice on one of them. Track your progress weekly."
     }
   },
   {
@@ -6873,18 +6290,7 @@ Complete this exercise when blocked:
 
 This 35-minute exercise has a remarkably high success rate because it bypasses the inner critic by removing the pressure to create something worthy.`,
       keyTakeaway: "Creative block is overcome through action, not waiting for inspiration. Constraints, fresh input, process focus, physical changes, and consistent routines are reliable tools for moving through any block.",
-      actionItem: "Complete the Unblocking Sprint exercise right now, even if you do not feel blocked. Building the habit when you are flowing makes it easier to access when you are stuck. Save the recording -- you may be surprised by what emerges.",
-      quiz: {
-        question: "A producer has been staring at an empty DAW session for three hours, waiting for a great idea before starting. What is the most effective next step?",
-        options: [
-          "Wait longer -- inspiration will eventually come",
-          "Give up and try again tomorrow",
-          "Set a constraint (like using only 3 sounds) and a timer (20 minutes) and start creating immediately without judgment -- action generates ideas more reliably than passive waiting",
-          "Watch tutorials until feeling more prepared"
-        ],
-        correct: 2,
-        explanation: "Waiting for the perfect idea is the most common creative block trap. Research consistently shows that creativity is activated by *doing*, not *thinking about doing*. Constraints reduce overwhelm (fewer choices = faster decisions), and timers create productive urgency. Most great ideas emerge mid-process, not before it begins."
-      }
+      actionItem: "Complete the Unblocking Sprint exercise right now, even if you do not feel blocked. Building the habit when you are flowing makes it easier to access when you are stuck. Save the recording -- you may be surprised by what emerges."
     }
   },
   {
@@ -6989,18 +6395,7 @@ The music industry is psychologically challenging:
 - Give back through mentoring or teaching
 - Plan the next five years`,
       keyTakeaway: "Sustainable music careers are built on three pillars: financial stability (diversified income, smart budgeting), physical health (hearing protection, injury prevention), and mental wellbeing (community, identity separation, professional support). Plan in phases, not in overnight-success fantasies.",
-      actionItem: "Write your personal 5-year plan using the framework above. Be specific with numbers and milestones. Identify which pillar of sustainability (financial, physical, mental) is weakest for you right now, and take one action this week to strengthen it.",
-      quiz: {
-        question: "A talented musician quits their day job to pursue music full-time with no savings, no team, and income from only one source (live gigs). Why is this approach risky?",
-        options: [
-          "Day jobs provide useful networking opportunities",
-          "Musicians should never quit their day jobs",
-          "Without a financial buffer, diversified income, or support team, any disruption (injury, venue closures, slow season) becomes a career-threatening crisis rather than a manageable setback",
-          "Full-time music is always financially successful"
-        ],
-        correct: 2,
-        explanation: "Going full-time without financial preparation is the leading cause of musicians abandoning their careers. A 3-6 month financial buffer, multiple revenue streams, and a basic support team transform setbacks from existential crises into temporary challenges. The most successful independent musicians built their infrastructure *before* making the leap."
-      }
+      actionItem: "Write your personal 5-year plan using the framework above. Be specific with numbers and milestones. Identify which pillar of sustainability (financial, physical, mental) is weakest for you right now, and take one action this week to strengthen it."
     }
   },
   {
@@ -7269,18 +6664,7 @@ Make music. Share it. Grow. Give back. Repeat.
 
 The world needs what only you can create.`,
       keyTakeaway: "The complete musician integrates artistry, technical craft, business acumen, and purpose into a unified vision. This blueprint -- encompassing identity, skills, strategy, vision, and action -- becomes your roadmap for a sustainable, meaningful, and impactful musical life.",
-      actionItem: "Complete the entire Complete Musician Blueprint this week. Set aside 2-3 hours of focused time. This is the most important document you will create for your music career. Review and update it quarterly.",
-      quiz: {
-        question: "A musician has excellent technical skills and a unique sound but has no business knowledge, no financial plan, and no community connections. According to the Complete Musician framework, what is missing?",
-        options: [
-          "Nothing -- talent is all that matters",
-          "They just need a record deal to handle the business side",
-          "They are missing two of the four pillars (business acumen and community/purpose), making their career fragile despite strong artistry and craft -- sustainability requires all dimensions working together",
-          "Business skills cannot be learned by musicians"
-        ],
-        correct: 2,
-        explanation: "The Complete Musician framework integrates four dimensions: artistry (identity and vision), craft (technical skill), business (revenue and strategy), and purpose (legacy and community). Missing any dimension creates vulnerability. Talent without business sense leads to exploitation or poverty. Skill without purpose leads to burnout. All four pillars must be developed for a sustainable, fulfilling career."
-      }
+      actionItem: "Complete the entire Complete Musician Blueprint this week. Set aside 2-3 hours of focused time. This is the most important document you will create for your music career. Review and update it quarterly."
     }
   }
 ];

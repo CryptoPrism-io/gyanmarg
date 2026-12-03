@@ -1,6 +1,6 @@
-import type { Lesson } from '@/types';
+import type { PathwayLesson } from '@/types';
 
-export const valuesLessons: Lesson[] = [
+export const valuesLessons: PathwayLesson[] = [
   {
     id: 'mm-values-001',
     title: 'The Feedback Loop from Hell',
@@ -40,33 +40,7 @@ Buddhism recognized this 2,500 years ago. There's the pain of life (first arrow)
 Stop giving a f*ck about feeling bad. Sometimes life is hard. That's not a bug - it's a feature.`,
       keyTakeaway: 'Suffering often comes not from the negative emotion itself, but from our negative reaction to that emotion. Accept that feeling bad sometimes is part of being human.',
       actionItem: 'This week, when you notice a negative emotion, practice saying to yourself: "I feel [emotion]. That is okay. I am human."',
-    },
-    quiz: [
-      {
-        id: 'mm-values-001-q1',
-        question: 'What is "The Feedback Loop from Hell" according to Mark Manson?',
-        options: [
-          'A business strategy that leads to burnout',
-          'Feeling bad about feeling bad, creating a spiral of negativity',
-          'A social media algorithm that shows negative content',
-          'A pattern of procrastination and guilt'
-        ],
-        correctAnswer: 1,
-        explanation: 'The Feedback Loop from Hell is when we feel anxious about being anxious, or sad about being sad. This meta-suffering about our suffering amplifies our negative emotions into a destructive spiral.'
-      },
-      {
-        id: 'mm-values-001-q2',
-        question: 'According to Manson, what breaks the Feedback Loop from Hell?',
-        options: [
-          'Positive affirmations and visualization',
-          'Avoiding all negative situations',
-          'Accepting that negative emotions are normal and okay',
-          'Distracting yourself with entertainment'
-        ],
-        correctAnswer: 2,
-        explanation: 'The loop breaks when we stop adding secondary suffering to primary pain. Accepting that negative emotions are a normal part of human experience stops the spiral.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-values-002',
@@ -113,21 +87,7 @@ Ask yourself:
 If it won't matter, isn't controllable, doesn't align with your values, or is about others' approval - consider withdrawing your f*ck.`,
       keyTakeaway: 'You have a limited budget of f*cks to give. Spend them wisely on what truly matters to you, not on what society says should matter.',
       actionItem: 'Make a "F*ck Budget" audit. List 10 things you currently care about, then rate each 1-10 on how much it actually matters to your life goals.',
-    },
-    quiz: [
-      {
-        id: 'mm-values-002-q1',
-        question: 'According to Manson, what does "not giving a f*ck" actually mean?',
-        options: [
-          'Being apathetic and indifferent to everything',
-          'Never experiencing negative emotions',
-          'Being comfortable with being different and selective about what matters',
-          'Not caring what anyone thinks, ever'
-        ],
-        correctAnswer: 2,
-        explanation: 'Not giving a f*ck means being selective and comfortable with being different - not indifference. It\'s about consciously choosing what deserves your emotional energy.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-values-003',
@@ -179,33 +139,7 @@ When you notice yourself chasing an emotional state:
 The irony: Often, the state you were chasing arrives once you stop chasing it.`,
       keyTakeaway: 'The desperate pursuit of positivity is itself a negative experience. Acceptance of what is - including the negative - paradoxically creates space for genuine contentment.',
       actionItem: 'Identify one thing you\'re desperately trying to achieve or feel. Practice accepting: "It\'s okay if I never [achieve this thing]." Notice how this changes your relationship to it.',
-    },
-    quiz: [
-      {
-        id: 'mm-values-003-q1',
-        question: 'What is the "Backwards Law" as described by Manson?',
-        options: [
-          'Looking backward helps you move forward',
-          'The more you pursue feeling better, the less satisfied you become',
-          'You should do the opposite of what everyone else does',
-          'Success comes from learning from past failures'
-        ],
-        correctAnswer: 1,
-        explanation: 'The Backwards Law states that desperately pursuing happiness or success actually reinforces the feeling of lacking them, making you less satisfied rather than more.'
-      },
-      {
-        id: 'mm-values-003-q2',
-        question: 'According to Manson, what is the alternative to desperately chasing happiness?',
-        options: [
-          'Lower your expectations to zero',
-          'Pursue more realistic goals',
-          'Accept negative emotions as okay and normal',
-          'Distract yourself from negative feelings'
-        ],
-        correctAnswer: 2,
-        explanation: 'Instead of chasing happiness, Manson suggests accepting that negative emotions are okay. This acceptance paradoxically creates space for genuine contentment.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-values-004',
@@ -257,21 +191,7 @@ The climber who reaches the summit isn't happy because they have no more problem
 Stop asking "How can I be happy?" Start asking "What problems am I willing to solve?"`,
       keyTakeaway: 'Happiness is not the absence of problems but the process of solving them. Choose problems worth solving, and you choose a life worth living.',
       actionItem: 'Write down three things you want in life. For each, list the problems that come with it. Ask yourself: Am I willing to embrace these problems?',
-    },
-    quiz: [
-      {
-        id: 'mm-values-004-q1',
-        question: 'According to Manson, what is the relationship between happiness and problems?',
-        options: [
-          'Happiness means having no problems',
-          'Happiness comes from solving problems',
-          'Problems prevent happiness entirely',
-          'You should ignore problems to be happy'
-        ],
-        correctAnswer: 1,
-        explanation: 'Manson argues that happiness equals solving problems. Since problems never end, happiness isn\'t a destination but an ongoing process of engaging with meaningful challenges.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-values-005',
@@ -322,33 +242,7 @@ Your answers reveal your values. And your values should determine your life dire
 Manson writes: "Who you are is defined by what you're willing to struggle for." The successful person isn't someone who found a way to avoid struggle. They're someone who found a struggle worth having.`,
       keyTakeaway: 'Everyone wants the reward; the question is who\'s willing to endure the suffering. What you\'re willing to struggle for defines who you become.',
       actionItem: 'Complete this sentence 5 times: "I am willing to suffer [specific pain] for [specific outcome]." Then assess: Are you actually doing this?',
-    },
-    quiz: [
-      {
-        id: 'mm-values-005-q1',
-        question: 'According to Manson, what question better reveals your true values than "What do you want?"',
-        options: [
-          'What makes you happy?',
-          'What are your goals?',
-          'What are you willing to suffer for?',
-          'What would your ideal life look like?'
-        ],
-        correctAnswer: 2,
-        explanation: 'Everyone wants success and happiness. The differentiating question is what pain you\'re willing to sustain, because what you\'ll struggle for reveals what you truly value.'
-      },
-      {
-        id: 'mm-values-005-q2',
-        question: 'Why does Manson say that comfort is a "dead end"?',
-        options: [
-          'Comfortable people are lazy and unproductive',
-          'Avoiding discomfort reduces your tolerance for it and leads to stagnation',
-          'Comfort is always an illusion',
-          'You cannot be comfortable and successful simultaneously'
-        ],
-        correctAnswer: 1,
-        explanation: 'Avoiding all discomfort doesn\'t eliminate problems - it creates new ones (stagnation, fragility). The person who avoids challenge develops no resilience, making small problems feel catastrophic.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-values-006',
@@ -400,21 +294,7 @@ The goal isn't to become exceptional. The goal is to have meaningful experiences
 Only by accepting your ordinariness can you do the ordinary things - daily practice, consistent effort, humble learning - that lead to extraordinary outcomes.`,
       keyTakeaway: 'You don\'t need to be special to have a valuable, meaningful life. Accepting your ordinariness frees you from entitlement and lets you do the real work.',
       actionItem: 'List 5 things you\'re average or below average at. Practice saying: "That\'s okay. I don\'t need to be special at everything to have a good life."',
-    },
-    quiz: [
-      {
-        id: 'mm-values-006-q1',
-        question: 'According to Manson, what is the problem with the "everyone is special" mentality?',
-        options: [
-          'It makes people too competitive',
-          'It creates entitlement and fragility when unearned',
-          'It is factually incorrect',
-          'It leads to too much self-reflection'
-        ],
-        correctAnswer: 1,
-        explanation: 'Unearned feelings of specialness breed entitlement (expecting success without work or sympathy without effort) and fragility (inability to handle not being exceptional).'
-      }
-    ]
+    }
   },
   {
     id: 'mm-values-007',
@@ -471,33 +351,7 @@ Instead of "Why did this happen to me?" try "What can I do about this?" Instead 
 Accepting responsibility doesn't mean accepting fault. It means accepting your power.`,
       keyTakeaway: 'Fault is about the past; responsibility is about the present. You may not be at fault for your problems, but you\'re always responsible for how you respond to them.',
       actionItem: 'Identify a problem in your life you\'ve been blaming others for. Ask: "Regardless of fault, what is my response-ability here? What can I do?"',
-    },
-    quiz: [
-      {
-        id: 'mm-values-007-q1',
-        question: 'What is the key difference between fault and responsibility according to Manson?',
-        options: [
-          'Fault is serious; responsibility is minor',
-          'Fault is about the past; responsibility is about the present',
-          'Fault requires punishment; responsibility requires apology',
-          'There is no difference; they are the same thing'
-        ],
-        correctAnswer: 1,
-        explanation: 'Fault looks backward at who caused something. Responsibility looks at the present: who will deal with it. You can be responsible for things that aren\'t your fault.'
-      },
-      {
-        id: 'mm-values-007-q2',
-        question: 'Why does Manson say taking responsibility is "liberating" rather than burdensome?',
-        options: [
-          'Because it shifts blame to others',
-          'Because it means you have agency and can do something about your situation',
-          'Because it reduces your workload',
-          'Because society rewards responsible people'
-        ],
-        correctAnswer: 1,
-        explanation: 'Taking responsibility is empowering because it means you have agency. Blaming others feels good but makes you a passenger in your life; responsibility makes you the driver.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-values-008',
@@ -547,21 +401,7 @@ Research shows the most confident people are often the least competent. Expertis
 True confidence isn't "I know everything." It's "I don't know everything, and I'm comfortable with that."`,
       keyTakeaway: 'Certainty closes your mind and stops growth. Hold your beliefs lightly, stay open to being wrong, and define yourself by your willingness to learn, not your fixed conclusions.',
       actionItem: 'Identify one strong belief you hold. Spend 10 minutes genuinely considering: "What if I\'m wrong about this? What evidence might challenge this belief?"',
-    },
-    quiz: [
-      {
-        id: 'mm-values-008-q1',
-        question: 'Why does Manson say certainty is "the enemy of growth"?',
-        options: [
-          'Certain people are always wrong',
-          'Certainty closes your mind, preventing learning and adaptation',
-          'Uncertainty is more socially acceptable',
-          'Being certain makes you arrogant'
-        ],
-        correctAnswer: 1,
-        explanation: 'Certainty stops exploration and questioning. If you\'re certain you already have the answer, you won\'t seek better answers. Growth requires openness to being wrong.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-values-009',
@@ -623,33 +463,7 @@ You can't think your way to a successful strategy. You have to act, fail, adjust
 Give yourself permission to fail. Not permission to be reckless, but permission to be imperfect. The alternative - demanding perfection before acting - guarantees stagnation.`,
       keyTakeaway: 'Failure is not the opposite of success but the path to it. The willingness to fail repeatedly is what separates those who achieve from those who merely dream.',
       actionItem: 'Identify something you\'ve been avoiding due to fear of failure. Commit to attempting it this week, with the explicit understanding that failure is acceptable and expected.',
-    },
-    quiz: [
-      {
-        id: 'mm-values-009-q1',
-        question: 'According to Manson, what is the relationship between failure and success?',
-        options: [
-          'Failure prevents success',
-          'Failure and success are unrelated',
-          'Failure is the mechanism through which success is achieved',
-          'Success erases previous failures'
-        ],
-        correctAnswer: 2,
-        explanation: 'Failure provides information, builds resilience, and is a necessary part of the iteration process. Those who fail most (productively) often achieve most.'
-      },
-      {
-        id: 'mm-values-009-q2',
-        question: 'What does Manson say happens when you demand perfection before acting?',
-        options: [
-          'You eventually achieve perfection',
-          'You guarantee stagnation',
-          'You reduce your failure rate',
-          'You build confidence'
-        ],
-        correctAnswer: 1,
-        explanation: 'Demanding perfection before acting prevents the feedback loop that creates improvement. Without action, there\'s no data. Without data, there\'s no progress.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-values-010',
@@ -706,21 +520,7 @@ When considering a commitment, ask:
 Paradoxically, saying no to things creates freedom. By eliminating options, you create focus. By establishing boundaries, you create safety. By rejecting alternatives, you create commitment.`,
       keyTakeaway: 'Saying no is not negative - it\'s the foundation of meaning. What you reject defines what you value. Boundaries create depth, not limitation.',
       actionItem: 'Identify three things in your life you should say no to. Practice saying no this week, noticing how it feels and what it creates space for.',
-    },
-    quiz: [
-      {
-        id: 'mm-values-010-q1',
-        question: 'According to Manson, why does rejection create meaning?',
-        options: [
-          'Rejection builds character through suffering',
-          'Saying no to alternatives is what makes choices valuable',
-          'Being rejected motivates you to try harder',
-          'Rejection eliminates competition'
-        ],
-        correctAnswer: 1,
-        explanation: 'The value of something is proportional to what you reject to have it. If you said yes to everything, nothing would feel meaningful. Rejection creates commitment.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-values-011',
@@ -773,33 +573,7 @@ Youth is about expanding options - trying things, exploring possibilities. Matur
 This narrowing isn't giving up; it's focusing. It's trading shallow breadth for meaningful depth.`,
       keyTakeaway: 'Unlimited options create anxiety and shallowness. Commitment - willingly rejecting alternatives - creates depth, meaning, and paradoxically, greater freedom.',
       actionItem: 'Identify an area of life where you\'ve been keeping options open. What would it look like to fully commit? What alternatives would you need to consciously reject?',
-    },
-    quiz: [
-      {
-        id: 'mm-values-011-q1',
-        question: 'What is "The Paradox of Choice" as it relates to Manson\'s argument?',
-        options: [
-          'Having no choices makes people happier',
-          'More options often lead to less satisfaction, not more',
-          'People always make wrong choices',
-          'Choice is an illusion'
-        ],
-        correctAnswer: 1,
-        explanation: 'More options create FOMO, decision fatigue, and second-guessing. Commitment, by limiting options, creates depth and satisfaction that endless choice cannot.'
-      },
-      {
-        id: 'mm-values-011-q2',
-        question: 'According to Manson, what is the relationship between commitment and freedom?',
-        options: [
-          'Commitment restricts freedom',
-          'Freedom and commitment are opposites',
-          'Commitment creates a different kind of freedom - freedom from endless searching',
-          'You should never commit to maximize freedom'
-        ],
-        correctAnswer: 2,
-        explanation: 'Commitment frees you from the endless search, constant deliberation, and the anxiety of keeping options open. Freedom from choice can be more liberating than freedom of choice.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-values-012',
@@ -860,33 +634,7 @@ The Stoics called this "premeditatio malorum" - pre-meditating on bad things, in
 What if you acted as if each day could be your last? Not recklessly, but appreciatively. With courage. Without wasting time on the trivial.`,
       keyTakeaway: 'Confronting death clarifies life. Mortality is not morbid but motivating - it reveals what truly matters and creates the urgency to pursue it.',
       actionItem: 'Write your own eulogy. What do you want to be remembered for? Now assess: Is your current life pointed toward that legacy?',
-    },
-    quiz: [
-      {
-        id: 'mm-values-012-q1',
-        question: 'Why does Manson argue that contemplating death is valuable rather than morbid?',
-        options: [
-          'It helps you prepare for the afterlife',
-          'It clarifies what truly matters and creates urgency',
-          'It reduces fear of dying',
-          'It makes you appreciate material possessions more'
-        ],
-        correctAnswer: 1,
-        explanation: 'Death awareness strips away the trivial and reveals what actually matters. It creates urgency to pursue meaningful things rather than postponing them.'
-      },
-      {
-        id: 'mm-values-012-q2',
-        question: 'According to Manson, what does modern culture\'s denial of death create?',
-        options: [
-          'Healthier, longer lives',
-          'Better mental health',
-          'Obsession with youth, endless accumulation, and postponed meaning',
-          'More spiritual awareness'
-        ],
-        correctAnswer: 2,
-        explanation: 'Denying death leads to obsession with appearance, accumulating stuff, postponing meaningful action, and unnamed existential anxiety. Accepting death clarifies priorities.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-values-013',
@@ -949,33 +697,7 @@ Both create problems. But honesty's problems are better problems.
 Don't try to eliminate values. Upgrade them. Instead of "being liked" (bad value), try "being honest" (good value). Instead of "being rich" (bad value), try "being creative" (good value).`,
       keyTakeaway: 'Good values are reality-based, socially constructive, and within your control. Bad values are superstitious, destructive, or dependent on external circumstances.',
       actionItem: 'List your top 5 current values. Evaluate each: Is it reality-based? Socially constructive? Controllable? Identify upgrades for any bad values.',
-    },
-    quiz: [
-      {
-        id: 'mm-values-013-q1',
-        question: 'Which of these is a "good value" according to Manson\'s criteria?',
-        options: [
-          'Being popular with everyone',
-          'Having more money than your peers',
-          'Honesty even when difficult',
-          'Always feeling positive'
-        ],
-        correctAnswer: 2,
-        explanation: 'Honesty is reality-based, socially constructive, and within your control. The other options are either uncontrollable (popularity, wealth) or deny reality (toxic positivity).'
-      },
-      {
-        id: 'mm-values-013-q2',
-        question: 'What are the three characteristics of a "bad value" according to Manson?',
-        options: [
-          'Difficult, unpopular, and old-fashioned',
-          'Superstitious, socially destructive, and not controllable',
-          'Emotional, subjective, and personal',
-          'Traditional, religious, and conservative'
-        ],
-        correctAnswer: 1,
-        explanation: 'Bad values are based on magical thinking (superstitious), harm others (socially destructive), and depend on external circumstances you can\'t control.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-values-014',
@@ -1039,33 +761,7 @@ The hardest part is starting. Once you're moving, momentum takes over. So make s
 When procrastinating, ask: "What is the smallest possible action I can take right now?" Then do it. Just that. Often, that's enough to trigger the loop.`,
       keyTakeaway: 'Action creates motivation, not the other way around. Don\'t wait to feel ready - do something, anything, and let momentum build.',
       actionItem: 'Identify something you\'ve been waiting to feel motivated about. Take the smallest possible action on it today - right now if possible.',
-    },
-    quiz: [
-      {
-        id: 'mm-values-014-q1',
-        question: 'What is the "Do Something Principle"?',
-        options: [
-          'Wait for inspiration before acting',
-          'Action creates motivation, not the other way around',
-          'Do as many things as possible',
-          'Something is better than everything'
-        ],
-        correctAnswer: 1,
-        explanation: 'Instead of waiting for motivation to act, the Do Something Principle says that taking action generates the motivation for more action. The chain is Action → Motivation, not Motivation → Action.'
-      },
-      {
-        id: 'mm-values-014-q2',
-        question: 'According to Manson, what should you do when you don\'t know what action to take?',
-        options: [
-          'Wait for clarity before acting',
-          'Consult an expert',
-          'Take the smallest possible action - anything',
-          'Make a detailed plan first'
-        ],
-        correctAnswer: 2,
-        explanation: 'When stuck, do anything. The action doesn\'t need to be perfect or even good. Minimum viable action creates momentum, which creates motivation, which creates better action.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-values-015',
@@ -1130,33 +826,7 @@ In the end, give a f*ck about what will matter when you're dying. Give a f*ck ab
 Everything else? Let it go.`,
       keyTakeaway: 'Live with your legacy in mind. Choose values that create something lasting, give f*cks only to what will matter at the end, and let everything else go.',
       actionItem: 'Write a letter to yourself from your 90-year-old self. What does that person wish you had given more f*cks about? Less? Start making changes today.',
-    },
-    quiz: [
-      {
-        id: 'mm-values-015-q1',
-        question: 'What is the difference between "temporary meaning" and "legacy meaning"?',
-        options: [
-          'Temporary meaning is fake; legacy meaning is real',
-          'Temporary meaning fades; legacy meaning outlasts you',
-          'Temporary meaning is selfish; legacy meaning is selfless',
-          'There is no real difference'
-        ],
-        correctAnswer: 1,
-        explanation: 'Temporary meaning comes from pleasures and achievements that fade. Legacy meaning comes from contributions, creations, and relationships that outlast your death. Both matter, but legacy creates lasting significance.'
-      },
-      {
-        id: 'mm-values-015-q2',
-        question: 'According to Manson\'s final integration, what should determine what you "give a f*ck about"?',
-        options: [
-          'What makes you feel good in the moment',
-          'What others expect of you',
-          'What will matter when you\'re dying',
-          'What is easiest to accomplish'
-        ],
-        correctAnswer: 2,
-        explanation: 'The death test: Give f*cks to what will matter at the end - relationships, contribution, growth, truth, courage. These create meaningful legacy. Everything else? Let it go.'
-      }
-    ]
+    }
   },
 ];
 

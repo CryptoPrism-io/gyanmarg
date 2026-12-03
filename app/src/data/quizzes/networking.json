@@ -1,0 +1,101 @@
+{
+ "net-001": {
+  "question": "According to Ronald Burt\\'s research, what explained up to 65% of the variance in career advancement?",
+  "options": [
+   "Network diversity",
+   "Educational credentials",
+   "Technical skill level",
+   "Years of experience"
+  ],
+  "correct": 0,
+  "explanation": "Burt\\'s research at the University of Chicago across 600+ managers found that network diversity -- spanning multiple departments, functions, and perspectives -- explained up to 65% of the variance in career advancement."
+ },
+ "net-002": {
+  "question": "According to Adam Grant\\'s research, who occupies BOTH the top and bottom of success metrics?",
+  "options": [
+   "Matchers",
+   "Takers",
+   "Givers",
+   "Networkers"
+  ],
+  "correct": 2,
+  "explanation": "Grant\\'s research found that givers occupy both extremes. Strategic givers who maintain boundaries rise to the top, while selfless givers without boundaries fall to the bottom due to burnout and exploitation."
+ },
+ "net-003": {
+  "question": "What is Dunbar\\'s Number -- the approximate limit of meaningful relationships a human can maintain?",
+  "options": [
+   "50",
+   "150",
+   "500",
+   "1000"
+  ],
+  "correct": 1,
+  "explanation": "Robin Dunbar\\'s research at Oxford University found that humans can maintain approximately 150 meaningful relationships, known as Dunbar\\'s Number. This is why quality trumps quantity in networking."
+ },
+ "net-005": {
+  "question": "According to Paul Zak\\'s research, genuine interest triggers the release of which hormone that increases trust?",
+  "options": [
+   "Cortisol",
+   "Dopamine",
+   "Oxytocin",
+   "Serotonin"
+  ],
+  "correct": 2,
+  "explanation": "Paul Zak\\'s research at Claremont Graduate University found that oxytocin -- the bonding hormone -- is released when someone shows genuine interest in us, increasing trust, generosity, and willingness to cooperate by up to 80%."
+ },
+ "net-006": {
+  "question": "In Reid Hoffman\\'s ABZ planning framework, what does Plan Z represent?",
+  "options": [
+   "Your most ambitious career goal",
+   "Your current career path",
+   "Your fallback plan if everything goes wrong",
+   "Your five-year networking vision"
+  ],
+  "correct": 2,
+  "explanation": "In Hoffman\\'s ABZ framework, Plan Z is your fallback -- the safety-net relationships and resources that would support you if your primary plans failed. It provides the security to take calculated risks."
+ },
+ "net-009": {
+  "question": "According to Dorie Clark\\'s research, professionals with a clearly articulated personal brand receive how many more inbound opportunities?",
+  "options": [
+   "2x more",
+   "3x more",
+   "5x more",
+   "10x more"
+  ],
+  "correct": 1,
+  "explanation": "Clark\\'s research found that professionals with clear personal brands receive 3x more inbound opportunities including job offers, speaking invitations, and partnership proposals."
+ },
+ "net-010": {
+  "question": "Jim Collins\\' Hedgehog Concept identifies your sweet spot at the intersection of which three elements?",
+  "options": [
+   "Money, fame, and power",
+   "Passion, best-in-world capability, and economic driver",
+   "Education, experience, and connections",
+   "Skills, location, and industry"
+  ],
+  "correct": 1,
+  "explanation": "Collins\\' Hedgehog Concept identifies the intersection of what you are passionate about, what you can be best in the world at, and what drives your economic engine as the sweet spot for focus."
+ },
+ "net-012": {
+  "question": "What did psychologist Edward Thorndike discover about how people perceive positive traits?",
+  "options": [
+   "The recency effect",
+   "The halo effect",
+   "The primacy effect",
+   "The anchoring effect"
+  ],
+  "correct": 1,
+  "explanation": "Thorndike discovered the halo effect in 1920: when someone perceives one positive trait, they tend to assume other positive traits exist. In networking, a single strong credibility marker creates a positive halo across all perceived qualities."
+ },
+ "net-014": {
+  "question": "What is the phenomenon called when a listener\\'s brain activity mirrors the storyteller\\'s during a story?",
+  "options": [
+   "Mirror neurons",
+   "Neural coupling",
+   "Cognitive resonance",
+   "Empathic synchronization"
+  ],
+  "correct": 1,
+  "explanation": "Uri Hasson\\'s research at Princeton discovered neural coupling -- when someone tells a compelling story, the listener\\'s brain activity mirrors the storyteller\\'s, creating a sense of shared experience."
+ }
+}

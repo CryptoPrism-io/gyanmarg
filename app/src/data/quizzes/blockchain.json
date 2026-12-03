@@ -1,0 +1,145 @@
+{
+ "blockchain-crypto": {
+  "question": "What problem did Bitcoin solve that previous digital currencies couldn't?",
+  "options": [
+   "Making transactions faster",
+   "The double-spend problem",
+   "Making currency anonymous",
+   "Replacing banks entirely"
+  ],
+  "correct": 1,
+  "explanation": "Bitcoin solved how to prevent someone from spending the same digital money twice without a central authority."
+ },
+ "block-adv-001": {
+  "question": "What was the primary barrier that spot Bitcoin ETFs removed for institutional investors?",
+  "options": [
+   "Making Bitcoin more decentralized",
+   "Eliminating the need for crypto exchange accounts and enabling investment through traditional brokerages",
+   "Reducing Bitcoin's price volatility",
+   "Allowing anonymous purchases"
+  ],
+  "correct": 1,
+  "explanation": "Spot Bitcoin ETFs allowed institutional investors to gain Bitcoin exposure through existing brokerage accounts, avoiding the complexity of crypto exchanges and meeting regulatory mandates."
+ },
+ "block-adv-002": {
+  "question": "Why have tokenized US Treasuries been the fastest-growing RWA category?",
+  "options": [
+   "They offer the highest returns",
+   "They have the clearest regulatory status, low risk, and simple structure",
+   "They require no legal framework",
+   "They are completely anonymous"
+  ],
+  "correct": 1,
+  "explanation": "US Treasuries became the first major RWA success because they have clear regulatory status, low risk profiles, simple structures, and institutional familiarity - making them an ideal \"first step\" for tokenization."
+ },
+ "block-adv-003": {
+  "question": "What is MiCA in the context of cryptocurrency regulation?",
+  "options": [
+   "A cryptocurrency exchange",
+   "The EU's comprehensive crypto-asset regulatory framework",
+   "A type of stablecoin",
+   "A US regulatory agency"
+  ],
+  "correct": 1,
+  "explanation": "MiCA (Markets in Crypto-Assets) is the European Union's comprehensive regulatory framework for crypto-assets, establishing clear rules for licensing, stablecoins, and consumer protection."
+ },
+ "block-adv-004": {
+  "question": "What is a yield-bearing stablecoin?",
+  "options": [
+   "A stablecoin that decreases in value over time",
+   "A stablecoin backed by yield-generating assets that automatically earns interest",
+   "A stablecoin only used for yield farming",
+   "An unstable cryptocurrency"
+  ],
+  "correct": 1,
+  "explanation": "Yield-bearing stablecoins like sDAI and USDY are backed by yield-generating assets (like Treasuries or lending protocols), automatically accruing interest for holders."
+ },
+ "block-adv-005": {
+  "question": "What is the main difference between optimistic rollups and ZK rollups?",
+  "options": [
+   "Optimistic rollups are slower than ZK rollups in all cases",
+   "Optimistic rollups assume validity with fraud proof window; ZK rollups cryptographically prove validity",
+   "ZK rollups cannot run smart contracts",
+   "Optimistic rollups are more expensive"
+  ],
+  "correct": 1,
+  "explanation": "Optimistic rollups assume transactions are valid unless challenged (fraud proofs, ~7 day window). ZK rollups generate cryptographic proofs that mathematically verify all transactions are valid."
+ },
+ "block-adv-006": {
+  "question": "What is a \"Paymaster\" in the context of account abstraction?",
+  "options": [
+   "A user who pays for others' transactions",
+   "A smart contract that can sponsor gas fees for users",
+   "The person who created ERC-4337",
+   "A type of cryptocurrency"
+  ],
+  "correct": 1,
+  "explanation": "A Paymaster is a smart contract that can pay for users' transaction fees, enabling gasless experiences where apps pay gas or users pay in any token."
+ },
+ "block-adv-007": {
+  "question": "Why have blockchain bridges been particularly vulnerable to exploits?",
+  "options": [
+   "They use obsolete technology",
+   "They are centralized chokepoints holding large amounts of value",
+   "They are too decentralized",
+   "They don't use smart contracts"
+  ],
+  "correct": 1,
+  "explanation": "Bridges are attractive targets because they hold concentrated value as the \"meeting point\" between chains, and their complex validation logic has historically contained exploitable bugs."
+ },
+ "block-adv-008": {
+  "question": "What is the primary function of a Data Availability (DA) layer like Celestia?",
+  "options": [
+   "Processing smart contract transactions",
+   "Providing cheap, reliable storage for rollup transaction data",
+   "Generating zero-knowledge proofs",
+   "Validating cross-chain messages"
+  ],
+  "correct": 1,
+  "explanation": "Data Availability layers specialize in storing rollup transaction data cheaply and reliably, enabling rollups to reduce their costs by 10-100x compared to posting data to Ethereum directly."
+ },
+ "block-adv-009": {
+  "question": "What is \"Real Yield\" in DeFi 2.0 terminology?",
+  "options": [
+   "Yield that is very high",
+   "Yield generated from actual protocol revenue like trading fees, not token emissions",
+   "Yield paid in stablecoins",
+   "Yield from staking only"
+  ],
+  "correct": 1,
+  "explanation": "Real Yield refers to returns generated from actual economic activity (trading fees, lending interest, liquidations) rather than from printing and distributing new protocol tokens."
+ },
+ "block-adv-010": {
+  "question": "What are the three required properties of a zero-knowledge proof?",
+  "options": [
+   "Fast, cheap, and secure",
+   "Complete, sound, and zero-knowledge",
+   "Private, public, and verified",
+   "Encrypted, decrypted, and hashed"
+  ],
+  "correct": 1,
+  "explanation": "A ZK proof must be: Complete (true statements can be proven), Sound (false statements cannot be proven), and Zero-Knowledge (verifier learns nothing except that the statement is true)."
+ },
+ "block-adv-011": {
+  "question": "What is \"zkML\" (Zero-Knowledge Machine Learning)?",
+  "options": [
+   "An AI model that runs offline",
+   "A technique to prove AI inference was correct without revealing model weights",
+   "Machine learning for privacy coins",
+   "A cryptocurrency focused on AI"
+  ],
+  "correct": 1,
+  "explanation": "zkML uses zero-knowledge proofs to verify that an AI model's inference (output) was computed correctly without revealing the model's weights or parameters."
+ },
+ "block-adv-012": {
+  "question": "Which smart contract development framework is considered the modern standard in 2025?",
+  "options": [
+   "Truffle",
+   "Brownie",
+   "Foundry",
+   "Web3.js"
+  ],
+  "correct": 2,
+  "explanation": "Foundry has become the modern standard for Solidity development, offering fast compilation, powerful testing with Forge, and a Rust-based toolchain that's become the industry preference."
+ }
+}

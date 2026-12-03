@@ -1,0 +1,552 @@
+{
+ "gita-002": {
+  "question": "According to the Gita's framework, what is the key difference between genuine moral reasoning and avoidance?",
+  "options": [
+   "Genuine moral reasoning takes longer to arrive at",
+   "Avoidance always involves laziness",
+   "Genuine moral reasoning survives when you remove the emotional cost from the equation",
+   "There is no difference -- all moral concerns are valid"
+  ],
+  "correct": 2,
+  "explanation": "The Gita's insight is that genuine moral reasoning holds up even when you remove the emotional discomfort. If you would not hesitate without the fear, then your \"moral concern\" is actually avoidance in disguise."
+ },
+ "gita-003": {
+  "question": "What does Krishna wait for before he begins teaching Arjuna?",
+  "options": [
+   "For the battle to begin",
+   "For Arjuna to explicitly ask for guidance as a student",
+   "For the other warriors to leave",
+   "For Arjuna to stop crying"
+  ],
+  "correct": 1,
+  "explanation": "Krishna waits until Arjuna says \"I am your student. Teach me\" (Chapter 2, Verse 7). This reflects the principle that coaching only works when someone is ready to receive guidance -- they must ask for it."
+ },
+ "gita-004": {
+  "question": "According to Krishna, why do \"the wise grieve neither for the living nor the dead\"?",
+  "options": [
+   "Because they do not care about anyone",
+   "Because everything permanent cannot be lost and everything impermanent was always going to change",
+   "Because grief is a sign of weakness",
+   "Because death is not real"
+  ],
+  "correct": 1,
+  "explanation": "Krishna's point is logical, not cold. Permanent things (the Self, consciousness) cannot be destroyed, so grief is unnecessary. Impermanent things (bodies, situations) were always going to change, so clinging to them is futile. This is radical acceptance, not indifference."
+ },
+ "gita-005": {
+  "question": "What does research on \"self-concept clarity\" show about people who have a stable core identity?",
+  "options": [
+   "They are more rigid and less creative",
+   "They handle stress more effectively, decide faster, and recover from setbacks more quickly",
+   "They are less empathetic toward others",
+   "They avoid risk because they know themselves too well"
+  ],
+  "correct": 1,
+  "explanation": "Dr. Jennifer Campbell's research found that self-concept clarity -- knowing who you are independent of circumstances -- correlates with better stress management, faster decisions with less regret, quicker recovery from setbacks, and stronger relationships."
+ },
+ "gita-006": {
+  "question": "What does Krishna's \"changing clothes\" metaphor practically teach about navigating life changes?",
+  "options": [
+   "You should change jobs frequently",
+   "Physical appearance does not matter",
+   "Change is the natural order and resisting it causes suffering",
+   "You should be emotionally detached from everyone"
+  ],
+  "correct": 2,
+  "explanation": "The metaphor illustrates that change is as natural as changing clothes -- not something to fear or resist. The practical lesson is that fighting impermanence creates suffering, while accepting it builds resilience and adaptability."
+ },
+ "gita-007": {
+  "question": "What does \"samatvam yoga uchyate\" mean and why is it significant?",
+  "options": [
+   "\"Meditation is the highest practice\" -- it emphasizes sitting still",
+   "\"Equanimity is yoga\" -- it defines yoga as the ability to remain balanced through highs and lows",
+   "\"Surrender is freedom\" -- it teaches letting go of all desires",
+   "\"Action is worship\" -- it promotes constant work"
+  ],
+  "correct": 1,
+  "explanation": "Krishna defines yoga itself as equanimity (samatvam). This is significant because it redefines \"yoga\" not as postures or rituals but as the practical ability to maintain inner balance regardless of external circumstances -- a skill applicable to every area of life."
+ },
+ "gita-008": {
+  "question": "Why does the Gita structure its teaching as a battlefield conversation rather than a classroom lecture?",
+  "options": [
+   "Because ancient Indians loved war stories",
+   "Because wisdom is only meaningful when applied under pressure to real decisions -- the battlefield is a metaphor for high-stakes living",
+   "Because Arjuna was too impatient for a classroom",
+   "Because Krishna was a military general, not a teacher"
+  ],
+  "correct": 1,
+  "explanation": "The battlefield setting is deliberate: wisdom that only works in comfortable conditions is not real wisdom. By placing the teaching in the most extreme situation possible, the Gita ensures its principles are tested under maximum pressure -- making them applicable to any challenge you face."
+ },
+ "gita-010": {
+  "question": "What is \"engaged detachment\" in the Karma Yoga framework?",
+  "options": [
+   "Not caring about what you do",
+   "Pretending not to care while secretly wanting to succeed",
+   "Caring deeply about the work while releasing attachment to the outcome",
+   "Working hard only when the reward is guaranteed"
+  ],
+  "correct": 2,
+  "explanation": "Engaged detachment (Level 3 on the spectrum) means bringing full care and effort to the process while not allowing your identity or emotional stability to depend on the result. It is the state that produces peak performance because cognitive resources are fully devoted to the task, not split between doing and worrying."
+ },
+ "gita-011": {
+  "question": "According to Krishna, why is imperfect sva-dharma better than perfect para-dharma?",
+  "options": [
+   "Because being imperfect builds character",
+   "Because your own path, even done imperfectly, aligns with your nature and leads to authentic growth, while someone else's path creates inner conflict",
+   "Because perfection is impossible",
+   "Because copying others is dishonest"
+  ],
+  "correct": 1,
+  "explanation": "Krishna's point is about alignment with your nature (svabhava). When your work matches your nature, even imperfect effort produces growth and fulfillment. When it does not match, even perfect execution feels hollow because you are fighting against your own grain."
+ },
+ "gita-012": {
+  "question": "Why does Nishkama Karma (desireless action) lead to sustainable performance?",
+  "options": [
+   "Because lazy people are more creative",
+   "Because not wanting anything makes you work harder",
+   "Because process-driven motivation does not deplete you the way outcome-driven anxiety does",
+   "Because the Gita promises divine rewards for desireless action"
+  ],
+  "correct": 2,
+  "explanation": "Nishkama Karma is sustainable because intrinsic motivation (engagement with the work) does not create the emotional exhaustion that extrinsic motivation (anxiety about outcomes) produces. Research confirms that intrinsically motivated individuals maintain higher performance over longer periods."
+ },
+ "gita-013": {
+  "question": "What are the three dimensions of \"skillful action\" (yogah karmasu kaushalam)?",
+  "options": [
+   "Speed, accuracy, and endurance",
+   "Technical skill (what), contextual wisdom (when), and intentional alignment (why)",
+   "Knowledge, practice, and talent",
+   "Effort, discipline, and sacrifice"
+  ],
+  "correct": 1,
+  "explanation": "Krishna's \"skill in action\" goes beyond technical competence. It requires knowing WHAT to do (technical skill), WHEN to do it (contextual wisdom), and WHY you are doing it (intentional alignment). When all three dimensions align, action becomes effortless and effective."
+ },
+ "gita-014": {
+  "question": "What does Krishna mean when he says \"no one can remain even for a moment without performing action\"?",
+  "options": [
+   "People should never rest or take breaks",
+   "Even inaction is a form of action with real consequences -- you cannot opt out of the wheel of action",
+   "Physical movement is required at all times",
+   "Meditation is not a valid practice because it involves sitting still"
+  ],
+  "correct": 1,
+  "explanation": "Krishna's point is that inaction is an illusion. Not deciding is a decision. Not responding is a response. You are always on the wheel of action, so the only real choice is whether you act consciously (Karma Yoga) or unconsciously (reactive habit)."
+ },
+ "gita-015": {
+  "question": "Why do process goals consistently outperform outcome goals in research?",
+  "options": [
+   "Because outcomes do not matter",
+   "Because process goals provide daily wins, are immune to external failure, compound over time, and keep you present",
+   "Because people who set outcome goals are less intelligent",
+   "Because process goals require less effort"
+  ],
+  "correct": 1,
+  "explanation": "Process goals outperform because they give daily dopamine hits (daily wins), cannot be undermined by external factors (resilience), build on each other (compounding), and keep attention on the present moment (flow state). This aligns perfectly with Krishna's teaching that you control the action, not the fruit."
+ },
+ "gita-016": {
+  "question": "What is the purpose of creating a personal Action Manifesto?",
+  "options": [
+   "To have something to show others",
+   "To turn the abstract principles of Karma Yoga into a concrete daily practice that you can reference and follow",
+   "To memorize Gita verses",
+   "To set ambitious outcome goals"
+  ],
+  "correct": 1,
+  "explanation": "The Action Manifesto bridges the gap between understanding and doing. The Gita's principles only work when practiced daily, and the manifesto serves as a practical reference that keeps you aligned with Karma Yoga throughout the demands of real life."
+ },
+ "gita-018": {
+  "question": "What does \"ahamkara\" literally mean, and why is it significant?",
+  "options": [
+   "\"Soul destroyer\" -- it represents evil tendencies",
+   "\"I-maker\" -- it is the mental function that constructs your sense of separate self, which is a useful tool that often becomes your unconscious master",
+   "\"God consciousness\" -- it represents the divine within",
+   "\"Mind controller\" -- it represents willpower"
+  ],
+  "correct": 1,
+  "explanation": "Ahamkara literally means \"I-maker\" -- the mental process that constructs your self-image. The Gita's insight is that this is a construction, not your actual identity. It becomes problematic not because it exists, but because you forget it is a construction and let it run your life on autopilot."
+ },
+ "gita-019": {
+  "question": "What does \"viveka\" discriminate between at its deepest level?",
+  "options": [
+   "Good and evil",
+   "The permanent (real) and the impermanent (unreal), the self and not-self, the essential and the noise",
+   "Success and failure",
+   "Right and wrong career choices"
+  ],
+  "correct": 1,
+  "explanation": "Viveka operates at three levels: Sat vs. Asat (permanent vs. impermanent), Atman vs. Anatman (self vs. not-self), and Sara vs. Asara (essential vs. non-essential). It is not about moral judgment but about clarity -- seeing things as they actually are rather than as they appear."
+ },
+ "gita-020": {
+  "question": "What is the Gita's concept of maya in practical terms?",
+  "options": [
+   "The world is a computer simulation",
+   "Everything is fake and meaningless",
+   "The mind's tendency to mistake its filtered, constructed version of reality for reality itself",
+   "Only spiritual experiences are real"
+  ],
+  "correct": 2,
+  "explanation": "Maya is not about the world being \"fake\" -- it is about the mind's perceptual, cognitive, and social filters causing you to confuse your mental model with reality. The practical issue is not that maya exists, but that most people are unaware of it, leading to rigid beliefs and unnecessary suffering."
+ },
+ "gita-021": {
+  "question": "Why does labeling emotions (\"I notice anger\") reduce their neurological impact?",
+  "options": [
+   "Because it suppresses the emotion",
+   "Because naming an emotion activates the prefrontal cortex and reduces amygdala activation by up to 43%",
+   "Because it distracts you from the emotion",
+   "Because words have magical power over feelings"
+  ],
+  "correct": 1,
+  "explanation": "Dr. Matthew Lieberman's fMRI research showed that labeling an emotion (affect labeling) engages the prefrontal cortex, which in turn dampens the amygdala's threat response. This is the neurological basis for the Gita's witness consciousness -- observing an emotion gives you power over it without suppressing it."
+ },
+ "gita-022": {
+  "question": "According to research, approximately what percentage of daily actions are habitual rather than consciously chosen?",
+  "options": [
+   "10%",
+   "25%",
+   "43%",
+   "75%"
+  ],
+  "correct": 2,
+  "explanation": "Wendy Wood's research at USC found that approximately 43% of daily actions are habitual -- performed without conscious deliberation. The Gita's insight is that the percentage is even higher when you include conditioned thoughts, emotional reactions, and preferences that operate beneath awareness."
+ },
+ "gita-023": {
+  "question": "What is the purpose of the neti-neti (\"not this, not this\") method?",
+  "options": [
+   "To prove that nothing exists",
+   "To systematically subtract everything you are NOT in order to reveal the unchanging awareness that you ARE",
+   "To build a more detailed self-concept",
+   "To reject the physical world as meaningless"
+  ],
+  "correct": 1,
+  "explanation": "Neti-neti works by elimination. Instead of trying to define the Self (which is impossible because the Self is the one doing the defining), you remove each layer of false identification until only pure awareness remains. This is not nihilism -- it reveals your essential nature, not nothing."
+ },
+ "gita-024": {
+  "question": "Why does Krishna say Jnana Yoga is incomplete without Karma Yoga?",
+  "options": [
+   "Because intellectual knowledge is always wrong",
+   "Because meditation is more important than thinking",
+   "Because self-knowledge without action is sterile -- you must know AND do, or knowledge becomes another ego game",
+   "Because Karma Yoga is easier"
+  ],
+  "correct": 2,
+  "explanation": "Krishna insists that knowledge and action must be integrated. Self-knowledge that does not translate into wiser action becomes \"analysis paralysis\" or even a \"spiritual ego.\" The Gita's paths are not alternatives -- they are complementary practices that reinforce each other."
+ },
+ "gita-026": {
+  "question": "What does Dr. Judson Brewer's neuroscience research show happens when you \"let go\" of mental control?",
+  "options": [
+   "Brain activity increases in all areas",
+   "The posterior cingulate cortex becomes less active, freeing cognitive resources previously tied up in craving, rumination, and monitoring",
+   "The amygdala becomes more active",
+   "Nothing measurable changes in the brain"
+  ],
+  "correct": 1,
+  "explanation": "Dr. Brewer's fMRI research shows that releasing mental grip reduces activity in the posterior cingulate cortex -- a region associated with craving, rumination, and feeling stuck. This neurological \"unclenching\" frees cognitive resources for creativity and present-moment engagement."
+ },
+ "gita-027": {
+  "question": "What is \"mudita\" and why is it considered the rarest of the four Bhakti expressions?",
+  "options": [
+   "Self-compassion -- because people tend to be hard on themselves",
+   "Sympathetic joy -- the ability to feel genuinely happy about others' success -- because most people find it easier to feel compassion for failure than joy for someone else's success",
+   "Universal love -- because loving everyone equally is impossible",
+   "Detachment -- because people naturally form attachments"
+  ],
+  "correct": 1,
+  "explanation": "Mudita is the ability to feel genuine joy at others' happiness and success. It is rare because humans have a strong tendency toward social comparison and envy. Celebrating another's win without any \"but what about me?\" requires a level of emotional security that most people must deliberately cultivate."
+ },
+ "gita-028": {
+  "question": "According to Dr. Adam Grant's research, what happens when workers connect their tasks to serving others?",
+  "options": [
+   "They work slower but more carefully",
+   "Performance increases significantly -- firefighters performed 50% better, fundraisers raised 171% more",
+   "They become less competitive",
+   "There is no measurable change"
+  ],
+  "correct": 1,
+  "explanation": "Grant's research consistently shows that connecting work to self-transcendent purpose dramatically increases performance. The mechanism is neurological: purpose-oriented thinking activates brain regions associated with meaning and sustained motivation, providing a more powerful and sustainable fuel than self-interest alone."
+ },
+ "gita-029": {
+  "question": "Why does the Gita present multiple forms of devotion rather than prescribing one path?",
+  "options": [
+   "Because the original text was written by different authors with different opinions",
+   "Because people connect to purpose in different ways, and forcing a mismatched devotion style leads to burnout -- any sincere path reaches the same destination",
+   "Because ancient people could not agree on the right way",
+   "Because some forms are higher than others"
+  ],
+  "correct": 1,
+  "explanation": "The Gita recognizes that devotion is deeply personal. An introvert connects through learning (Shravana); an extrovert through sharing (Kirtana); a structured person through ritual (Archana). Forcing a mismatched style creates resistance. Krishna explicitly says any sincere path works -- the vehicle does not matter, the sincerity does."
+ },
+ "gita-030": {
+  "question": "What does the \"valley of disillusionment\" actually destroy, according to the Bhakti framework?",
+  "options": [
+   "Your ability to succeed",
+   "Your talent and skills",
+   "The ego's version of your purpose -- leaving behind a rawer, stronger commitment that does not depend on recognition or success",
+   "Your relationships and support network"
+  ],
+  "correct": 2,
+  "explanation": "The valley strips away the ego's co-option of your purpose. What you thought was \"my devotion to teaching\" was partly \"my devotion to being seen as a great teacher.\" The valley burns off the ego component, leaving behind unconditional devotion to the work itself -- which is paradoxically more powerful and sustainable."
+ },
+ "gita-031": {
+  "question": "How does the Gita resolve the apparent contradiction between devotion (Bhakti) and detachment (Karma Yoga)?",
+  "options": [
+   "It does not -- you must choose one or the other",
+   "Devotion is for spiritual life, detachment is for work life",
+   "They target different things: devotion is directed at the work/process, detachment is directed at the outcome/result -- together they create sustainable passion",
+   "Detachment is a higher stage that replaces devotion"
+  ],
+  "correct": 2,
+  "explanation": "The paradox resolves when you see that devotion and detachment are not opposing forces but complementary ones. Devotion fuels your engagement with the work. Detachment frees you from anxiety about results. Together, they produce the Gita's ideal: fierce commitment to the process with complete peace about the outcome."
+ },
+ "gita-032": {
+  "question": "How do the three yogas (Karma, Jnana, Bhakti) relate to each other?",
+  "options": [
+   "They are three separate paths -- you choose one",
+   "They are hierarchical -- Bhakti is highest",
+   "They are integrated: wise action (Karma) from self-knowledge (Jnana) fueled by devotion (Bhakti) creates one unified practice",
+   "They are only relevant in specific life stages"
+  ],
+  "correct": 2,
+  "explanation": "The Gita presents the three yogas not as alternatives but as complementary facets of one integrated practice. You act wisely (Karma) because you know yourself (Jnana) and are fueled by purpose beyond ego (Bhakti). Each supports and enhances the others."
+ },
+ "gita-034": {
+  "question": "According to the lesson, what is the key difference between Rajasic and Sattvic productivity?",
+  "options": [
+   "Sattvic productivity focuses on precision and alignment, while Rajasic relies on intensity and volume",
+   "Sattvic people work fewer hours than Rajasic people",
+   "Rajasic productivity is better for creative work",
+   "Sattva means being passive and avoiding hard work"
+  ],
+  "correct": 0,
+  "explanation": "The lesson uses the metaphor of \"spraying bullets vs. one perfect shot\" -- Sattva isn't about doing less, it's about doing with clarity and precision, which makes you more effective with less wasted energy."
+ },
+ "gita-036": {
+  "question": "What is the difference between restorative Tamas and stagnant Tamas?",
+  "options": [
+   "Restorative Tamas helps you recover and leaves you refreshed; stagnant Tamas is avoidance that leaves you regretful",
+   "Restorative Tamas is sleeping; stagnant Tamas is watching TV",
+   "There is no difference -- all Tamas is bad and should be avoided",
+   "Restorative Tamas only happens after exercise; stagnant Tamas happens after mental work"
+  ],
+  "correct": 0,
+  "explanation": "The lesson emphasizes that Tamas serves different purposes: restorative Tamas is your system recovering (and feels healing), while stagnant Tamas is avoidance behavior (and feels draining). The key is learning to recognize which is which."
+ },
+ "gita-037": {
+  "question": "According to the lesson, what distinguishes Buddhi from Manas?",
+  "options": [
+   "Buddhi is the discriminating intelligence that makes wise choices; Manas is the reactive mind that responds to impulses and emotions",
+   "Buddhi is logical thinking; Manas is emotional feeling",
+   "Buddhi is what smart people have; Manas is what emotional people have",
+   "Buddhi makes fast decisions; Manas makes slow decisions"
+  ],
+  "correct": 0,
+  "explanation": "The lesson uses the metaphor of notifications (Manas) vs. deciding which to answer (Buddhi). Manas is reactive and churns through thoughts/emotions, while Buddhi is the higher faculty that observes, evaluates, and makes aligned choices."
+ },
+ "gita-039": {
+  "question": "What is the \"cascade effect\" described in the lesson?",
+  "options": [
+   "Guna choices compound -- one Sattvic choice makes the next easier, while one Tamasic choice pulls you deeper into that state",
+   "Eating Sattvic foods makes you lose weight progressively",
+   "Spending time in nature always makes you feel tired afterward",
+   "Rajasic people influence Sattvic people more than vice versa"
+  ],
+  "correct": 0,
+  "explanation": "The lesson emphasizes that Gunas create momentum: a Sattvic morning choice (meditation) makes a Sattvic lunch choice easier, while a Tamasic morning (oversleeping) makes more Tamasic choices likely. Your current Guna state influences your next decision."
+ },
+ "gita-042": {
+  "question": "According to the lesson, why does the Gita specify meditation posture?",
+  "options": [
+   "Because your body's alignment directly shapes your mental state and focus capacity",
+   "Because lotus position is the only way to achieve enlightenment",
+   "Because uncomfortable positions build discipline and character",
+   "Because it looks more spiritual and authentic"
+  ],
+  "correct": 0,
+  "explanation": "The lesson emphasizes the body-mind connection: slouching makes the mind lazy, while upright stability sharpens focus. The posture requirements (spine erect, stable, relaxed) are functional, not traditional -- they optimize your mental state for meditation."
+ },
+ "gita-044": {
+  "question": "According to the lesson, what are the three mechanisms that make mantra meditation effective?",
+  "options": [
+   "Rhythmic repetition occupies the mind, vibrational effect calms the nervous system, and meaning anchors intention",
+   "Sanskrit words have magical properties, longer mantras work better, and loud chanting is required",
+   "Mantras only work if you believe in them, they must be kept secret, and they require initiation",
+   "Mantras are just distractions; breath meditation is always superior"
+  ],
+  "correct": 0,
+  "explanation": "The lesson breaks down mantra's effectiveness into three practical, non-mystical mechanisms: the predictable pattern of repetition reduces random thoughts, the sound creates physical/nervous system resonance, and meaning (if present) psychologically primes your desired state."
+ },
+ "gita-045": {
+  "question": "According to the lesson, what is the primary focus point in basic walking meditation?",
+  "options": [
+   "The sensation of your feet contacting the ground and the detailed movements of walking",
+   "Counting how many steps you take in total",
+   "Thinking about your problems while walking to solve them",
+   "Walking as fast as possible to burn calories"
+  ],
+  "correct": 0,
+  "explanation": "The lesson emphasizes that walking meditation trains attention by focusing on the physical sensations of walking -- particularly feet touching ground and the micro-movements (lifting, moving, placing, weight shifting). This grounds you in present-moment awareness, just like breath meditation does."
+ },
+ "gita-047": {
+  "question": "According to the lesson, what is the \"flow equation\" that determines whether you'll enter a flow state?",
+  "options": [
+   "Flow emerges when challenge level matches skill level and you bring full attention to the activity",
+   "Flow only happens during physical activities like sports",
+   "Flow requires at least 3 hours of continuous work",
+   "Flow is random and can't be engineered or predicted"
+  ],
+  "correct": 0,
+  "explanation": "The lesson explains that flow requires three elements: the challenge must match your skill level (not too hard/not too easy), and you must bring full attention. If challenge exceeds skill, you get anxiety. If skill exceeds challenge, you get boredom. Flow lives at the sweet spot where they balance and attention is fully engaged."
+ },
+ "gita-050": {
+  "question": "According to the lesson, what is the \"Swadharma\" and how do you find it?",
+  "options": [
+   "Your natural calling found at the intersection of your talents, interests, and what the world values",
+   "Whatever career pays the most money",
+   "Whatever your parents or culture expects from you",
+   "The easiest path that requires the least effort"
+  ],
+  "correct": 0,
+  "explanation": "The lesson defines Swadharma as your unique path where natural talent, deep interest, and market value overlap. The Gita teaches \"better to fail at your own Swadharma than succeed at someone else's\" -- meaning authentic alignment matters more than external success measures like money or prestige."
+ },
+ "gita-052": {
+  "question": "According to the lesson, what is the key to successfully approaching a potential direct mentor?",
+  "options": [
+   "Offer value first by helping them, then ask specific questions and implement their advice before formalizing the relationship",
+   "Immediately ask \"Will you mentor me?\" to show you're serious",
+   "Send them a long email explaining your life story",
+   "Wait for them to notice your talent and offer mentorship"
+  ],
+  "correct": 0,
+  "explanation": "The lesson emphasizes a strategic approach: prove your worth by offering value first (help with their projects), ask specific actionable questions (not vague ones), implement and report back on results, and only after 3-6 months of organic interaction should you formalize the mentorship relationship."
+ },
+ "gita-053": {
+  "question": "What is the key difference between reasoning by analogy and first-principles thinking?",
+  "options": [
+   "First-principles breaks down to fundamental truths and rebuilds; reasoning by analogy copies what others did without understanding underlying principles",
+   "First-principles is faster and easier than reasoning by analogy",
+   "Reasoning by analogy is always better for innovation",
+   "There is no real difference; they are the same approach"
+  ],
+  "correct": 0,
+  "explanation": "The lesson warns against \"reasoning by analogy\" (copying competitors because they succeeded) vs. first-principles thinking (understanding the fundamental truths and principles, then applying them in your specific context). Musk's SpaceX example shows this: instead of accepting \"rockets are expensive\" (analogy to history), he broke it down to materials and engineering (first principles) and rebuilt the approach."
+ },
+ "gita-058": {
+  "question": "According to Charlie Munger's principle described in the lesson, why do you need multiple mental models?",
+  "options": [
+   "Because using just one model forces you to torture reality to fit that single tool; multiple models give you a more accurate understanding",
+   "Because mental models are competitive and you should collect as many as possible",
+   "Because you need one model for each day of the week",
+   "Because more models make you look smarter in conversations"
+  ],
+  "correct": 0,
+  "explanation": "Munger's insight is that reality is multi-dimensional and complex. If you only have one framework (like only knowing the Pareto Principle), you'll try to force every situation to fit that model, distorting your understanding. Multiple models from diverse disciplines give you a \"latticework\" that more accurately represents how the world works."
+ },
+ "gita-060": {
+  "question": "What is the difference between complexity and complication according to the lesson?",
+  "options": [
+   "Complexity is inherent to systems and unavoidable; complication is unnecessary layers humans add that should be eliminated",
+   "Complexity and complication are the same thing and both should be avoided",
+   "Complexity is bad; complication is good",
+   "Complexity applies to work; complication applies to personal life"
+  ],
+  "correct": 0,
+  "explanation": "The lesson distinguishes between complexity (like the human body or global economy -- inherently intricate and unavoidable) and complication (like bureaucratic red tape or overly complex software -- unnecessary layers we add). The goal is to navigate inevitable complexity while ruthlessly eliminating avoidable complication."
+ },
+ "gita-061": {
+  "question": "What does the flocking birds example teach us about emergence?",
+  "options": [
+   "Complex, coordinated group behavior can emerge from simple individual rules without any central leader directing the pattern",
+   "Birds are naturally intelligent and plan their flight patterns in advance",
+   "Flocking only works when one bird acts as the leader",
+   "Emergence only applies to animal behavior, not human systems"
+  ],
+  "correct": 0,
+  "explanation": "The birds example demonstrates that no single bird is choreographing the beautiful flock patterns -- each bird follows three simple rules (stay close, match speed, avoid collisions), and the complex collective movement emerges from those local interactions. This shows emergence doesn't require top-down planning or individual understanding of the system-level outcome."
+ },
+ "gita-066": {
+  "question": "According to the lesson, what happens neurologically when you create a gap between stimulus and response?",
+  "options": [
+   "The prefrontal cortex (rational brain) has time to engage before the amygdala (reactive brain) hijacks your response, allowing wise choice",
+   "The amygdala gets stronger and takes over more quickly",
+   "Your emotional responses disappear completely",
+   "Nothing changes neurologically; it's just a psychological trick"
+  ],
+  "correct": 0,
+  "explanation": "The lesson explains that without a gap, the amygdala immediately triggers a reaction, hijacking the prefrontal cortex. With even 4 seconds of pause, the prefrontal cortex (responsible for rational evaluation and decision-making) has time to engage, allowing you to choose a wise response instead of defaulting to automatic reaction."
+ },
+ "gita-067": {
+  "question": "According to the Gita's framework, why doesn't the kshetrajna (knower) have cognitive biases?",
+  "options": [
+   "Because biases are patterns in the field (kshetra), and the knower simply witnesses the field without being part of it",
+   "Because the knower has perfect knowledge and cannot be fooled by false information",
+   "Because enlightened beings actively eliminate all biases through meditation practice",
+   "Because the knower uses logic to override emotional biases in the mind"
+  ],
+  "correct": 0,
+  "explanation": "The kshetrajna doesn't have biases because biases are characteristics of the field (kshetra) -- the mental apparatus and its patterns. The knower is that which witnesses the field, including its distortions, without being identified with them. Freedom comes through this witnessing awareness, not through eliminating biases."
+ },
+ "gita-070": {
+  "question": "Why does the Gita's purusha-prakriti approach suggest that pure willpower often fails to create lasting habit change?",
+  "options": [
+   "Because willpower is one part of prakriti (mechanical mind) fighting another part of prakriti (automatic patterns), with no purusha (witnessing awareness) creating space for true choice",
+   "Because willpower is too weak and needs to be strengthened through meditation before it can overcome bad habits",
+   "Because prakriti always defeats purusha in direct confrontation, making willpower ineffective",
+   "Because habits are spiritual rather than psychological, requiring divine grace not personal effort"
+  ],
+  "correct": 0,
+  "explanation": "Willpower is still a mechanical force within prakriti -- mental effort trying to overcome mental patterns. Without purusha (witnessing consciousness) creating space and clarity, it's like using one gear to fight another gear. Sustainable change comes from bringing purusha's awareness to prakriti's patterns, creating conscious choice rather than internal warfare."
+ },
+ "gita-071": {
+  "question": "According to the Gita, why is even the intellect (buddhi) considered part of the field (kshetra) rather than the knower (kshetrajna)?",
+  "options": [
+   "Because the intellect is an instrument that processes information, and the kshetrajna is the consciousness that is aware of the intellect working",
+   "Because the intellect is inferior to intuition and should be transcended completely",
+   "Because the intellect is corrupted by ego and cannot perceive truth accurately",
+   "Because the intellect belongs to the material brain while consciousness comes from the soul"
+  ],
+  "correct": 0,
+  "explanation": "Even highly refined functions like buddhi (intellect) are still instruments in the field, not the ultimate knower. Intelligence processes, discriminates, understands -- but consciousness is what's aware of intelligence doing these things. You can observe your own thinking (buddhi at work), which means the observer (kshetrajna) is distinct from the thinking instrument (kshetra)."
+ },
+ "gita-074": {
+  "question": "How do the three yogas (Karma, Jnana, Bhakti) relate to each other in the Gita's framework?",
+  "options": [
+   "They are three alternative paths -- you choose the one that fits your personality and stick with it",
+   "They are three dimensions of a single integrated practice: Karma is your engine (action), Jnana is your navigation (clarity), Bhakti is your fuel (purpose)",
+   "Jnana is the highest path and the other two are preliminary stages",
+   "They are competing philosophies and the Gita never resolves which is best"
+  ],
+  "correct": 1,
+  "explanation": "The Gita does not present the three yogas as alternatives. They are complementary dimensions of a complete practice. Karma Yoga keeps you grounded in action, Jnana Yoga provides clarity and self-awareness, Bhakti Yoga sustains meaning and motivation. Mastery is integrating all three, not choosing one."
+ },
+ "gita-076": {
+  "question": "What are the three filters the Gita offers for navigating morally complex decisions?",
+  "options": [
+   "Logic, emotion, and intuition",
+   "Svadharma (your unique role), Lokasangraha (collective welfare), and long-term consequences",
+   "Personal preference, social norms, and religious law",
+   "Cost-benefit analysis, risk assessment, and stakeholder input"
+  ],
+  "correct": 1,
+  "explanation": "The Gita's three filters are Svadharma (what is YOUR responsibility based on your unique role and context), Lokasangraha (what serves the collective good), and long-term consequences (what will you be proud of in 10 years). These filters help navigate decisions where the \"right\" answer is not obvious."
+ },
+ "gita-077": {
+  "question": "What does \"Sthitaprajna\" (person of steady wisdom) mean in the Gita's framework?",
+  "options": [
+   "Someone who has eliminated all emotions and desires through rigorous discipline",
+   "Someone who feels everything fully but is not controlled by any of it -- they respond to life rather than react to it",
+   "Someone who avoids all worldly pleasures and lives as a renunciate",
+   "Someone who has achieved supernatural powers through meditation"
+  ],
+  "correct": 1,
+  "explanation": "Sthitaprajna does not mean emotional numbness. It means feeling everything -- pleasure, pain, desire, aversion -- but not being dragged around by those feelings. A Sthitaprajna responds consciously rather than reacts unconsciously. They are like a skilled surfer riding waves, not someone avoiding the ocean."
+ },
+ "gita-079": {
+  "question": "What is the five-step protocol the Gita framework offers for returning to clarity in a crisis?",
+  "options": [
+   "Analyze the situation, make a pros-cons list, consult others, sleep on it, then decide",
+   "Pause (interrupt reactivity), Breathe (calm nervous system), Locate yourself (witness the emotion), Clarify the real question (reframe), Decide and act (aligned move)",
+   "Suppress the emotion, distract yourself, wait until you feel better, then revisit",
+   "Express the emotion fully, journal about it, meditate for 30 minutes, then respond"
+  ],
+  "correct": 1,
+  "explanation": "The five-minute reset is: Pause (60 sec) -- interrupt the reactive loop. Breathe (90 sec) -- activate parasympathetic nervous system. Locate yourself (60 sec) -- create space between you and the emotion. Clarify the real question (60 sec) -- shift from \"how do I avoid pain?\" to \"what is my dharma here?\" Decide and act (60 sec) -- make the aligned move. Total: 5 minutes to shift from reactive to responsive."
+ }
+}

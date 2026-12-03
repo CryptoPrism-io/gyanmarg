@@ -84,18 +84,7 @@ When Satya Nadella became Microsoft CEO, he transformed a toxic culture of inter
 
 > "People will forget what you said, people will forget what you did, but people will never forget how you made them feel." — Maya Angelou`,
       keyTakeaway: "Executive presence isn't about charisma—it's about the earned confidence that comes from competence, composure, and genuine care for others.",
-      actionItem: "Before your next important interaction, spend 2 minutes in a power pose. During the interaction, deliberately slow your speech by 20%.",
-      quiz: {
-        question: "According to Sylvia Ann Hewlett's research, what is the most important component of executive presence?",
-        options: [
-          "Gravitas—grace under pressure, decisiveness, and emotional intelligence",
-          "Appearance—professional dress and grooming",
-          "Communication—superior speaking and presentation skills",
-          "Network—connections to influential people"
-        ],
-        correct: 0,
-        explanation: "Gravitas accounts for 67% of executive presence, far exceeding communication (28%) and appearance (5%). It's about how you handle pressure, make decisions, and demonstrate emotional intelligence—the foundation of leadership credibility."
-      }
+      actionItem: "Before your next important interaction, spend 2 minutes in a power pose. During the interaction, deliberately slow your speech by 20%."
     }
   },
   {
@@ -192,18 +181,7 @@ When you help colleagues succeed, they become your advocates. Your network ampli
 
 > "Leadership is not about being in charge. It's about taking care of those in your charge." — Simon Sinek`,
       keyTakeaway: "Influence comes from combining generous value creation with strategic application of psychological principles, not from formal authority.",
-      actionItem: "Identify one colleague who could benefit from your expertise. Offer help without expecting immediate return. Document how this builds long-term influence.",
-      quiz: {
-        question: "According to Robert Cialdini, which influence principle explains why doing favors for colleagues before needing their help is effective?",
-        options: [
-          "Reciprocity—people feel obligated to return favors",
-          "Authority—your expertise commands respect",
-          "Social proof—others see you as cooperative",
-          "Scarcity—your time becomes more valuable"
-        ],
-        correct: 0,
-        explanation: "Reciprocity is the principle that people feel psychologically obligated to return favors. By helping colleagues before you need their assistance, you build a reservoir of goodwill that creates natural influence when you later request help."
-      }
+      actionItem: "Identify one colleague who could benefit from your expertise. Offer help without expecting immediate return. Document how this builds long-term influence."
     }
   },
   {
@@ -255,18 +233,7 @@ When leaders admit ignorance, ask for help, or acknowledge mistakes, they **give
 
 > "If you want to go fast, go alone. If you want to go far, go together." — African Proverb`,
       keyTakeaway: "High-performing teams are built on psychological safety—the confidence that you can take risks, admit mistakes, and ask for help without punishment.",
-      actionItem: "In your next team meeting, openly acknowledge one of your own mistakes or knowledge gaps. Notice how this changes team dynamics.",
-      quiz: {
-        question: "What did Google's Project Aristotle identify as the most important factor in team performance?",
-        options: [
-          "Psychological safety—the ability to take risks without fear of embarrassment or punishment",
-          "Having the smartest team members with the highest credentials",
-          "Clear financial incentives and bonus structures",
-          "Frequent team-building activities and social events"
-        ],
-        correct: 0,
-        explanation: "Psychological safety dominated all other factors in Google's research. Teams where members felt safe taking risks, admitting mistakes, and being vulnerable outperformed teams with superior individual talent but without this dynamic."
-      }
+      actionItem: "In your next team meeting, openly acknowledge one of your own mistakes or knowledge gaps. Notice how this changes team dynamics."
     }
   },
   {
@@ -324,18 +291,7 @@ Ask: "Where did you feel most energized this week?" Build roles around these zon
 
 > "Criticism may not be agreeable, but it is necessary. It fulfills the same function as pain in the human body." — Winston Churchill`,
       keyTakeaway: "Effective feedback combines personal care with direct challenge, uses specific behavioral examples, and focuses more on building strengths than fixing weaknesses.",
-      actionItem: "Use the SBI framework for your next piece of feedback. Write it out beforehand: Situation, Behavior, Impact. Then deliver it with genuine care for the person's growth.",
-      quiz: {
-        question: "According to Kim Scott's Radical Candor framework, what defines effective leadership feedback?",
-        options: [
-          "Caring personally while challenging directly",
-          "Being nice and avoiding conflict to maintain relationships",
-          "Delivering tough criticism without emotional involvement",
-          "Using anonymous surveys to avoid confrontation"
-        ],
-        correct: 0,
-        explanation: "Radical Candor requires both dimensions: caring personally (showing you value the person) AND challenging directly (being honest about performance). Either alone fails—pure caring becomes 'ruinous empathy,' pure challenge becomes 'obnoxious aggression.'"
-      }
+      actionItem: "Use the SBI framework for your next piece of feedback. Write it out beforehand: Situation, Behavior, Impact. Then deliver it with genuine care for the person's growth."
     }
   },
   {
@@ -448,18 +404,7 @@ Admiral McRaven's bed-making speech isn't about perfectionism—it's about **sma
 
 > "The ultimate measure of a man is not where he stands in moments of comfort and convenience, but where he stands at times of challenge and controversy." — Martin Luther King Jr.`,
       keyTakeaway: "Crisis leadership requires simultaneously confronting brutal reality and maintaining unshakable faith in eventual success—the Stockdale Paradox in action.",
-      actionItem: "Reflect on a past crisis you handled. Rate yourself on acknowledging reality (1-10) and maintaining confidence (1-10). What would you do differently with the Stockdale Paradox in mind?",
-      quiz: {
-        question: "What is the Stockdale Paradox, named after Vietnam POW Admiral James Stockdale?",
-        options: [
-          "Never confuse faith you will prevail with the need to confront brutal current reality",
-          "Leaders must choose between optimism and realism during crises",
-          "The strongest leaders never show vulnerability or acknowledge problems",
-          "Successful people avoid thinking about worst-case scenarios"
-        ],
-        correct: 0,
-        explanation: "The Stockdale Paradox holds that you must simultaneously maintain unwavering faith in eventual success AND confront the most brutal facts of current reality. This dual mindset—neither blind optimism nor defeatist realism—defines effective crisis leadership."
-      }
+      actionItem: "Reflect on a past crisis you handled. Rate yourself on acknowledging reality (1-10) and maintaining confidence (1-10). What would you do differently with the Stockdale Paradox in mind?"
     }
   }
 ];
@@ -501,17 +446,6 @@ These aren't innate traits; they are skills that can be developed and honed over
 Understanding these components is the first step towards becoming an emotionally intelligent leader. In the following lessons, we'll delve deeper into each of these areas, providing practical strategies and insights to help you cultivate these essential leadership qualities.`,
       keyTakeaway: 'Emotional Intelligence, comprising self-awareness, self-regulation, motivation, empathy, and social skills, is a more significant predictor of leadership success than IQ, enabling leaders to inspire, build trust, and navigate complex human dynamics.',
       actionItem: 'Reflect on a recent challenging interaction at work. How might a higher level of emotional intelligence, either yours or someone else\'s, have changed the outcome?',
-      quiz: {
-        question: 'According to Daniel Goleman\'s model, which of the following is NOT one of the core components of Emotional Intelligence?',
-        options: [
-          'Self-Awareness',
-          'Technical Proficiency',
-          'Empathy',
-          'Social Skills',
-        ],
-        correct: 1,
-        explanation: 'Technical Proficiency, while important for any role, is not considered one of the five core components of Emotional Intelligence by Daniel Goleman. His model focuses on self-awareness, self-regulation, motivation, empathy, and social skills.',
-      },
     },
   },
   {
@@ -543,17 +477,6 @@ Practices for cultivating self-awareness:
 By consistently engaging in these practices, you'll develop a clearer understanding of your inner world and how it influences your leadership style, paving the way for more intentional and impactful leadership.`,
       keyTakeaway: 'Self-awareness, the ability to understand one\'s own emotions, strengths, weaknesses, and impact on others, is the foundational EQ skill that leaders develop through practices like mindfulness, journaling, and actively seeking feedback.',
       actionItem: 'Over the next week, commit to a daily 5-minute reflection or journaling practice, focusing on identifying one emotion you felt strongly and analyzing its trigger and your reaction.',
-      quiz: {
-        question: 'According to Dr. Tasha Eurich, what is the key difference between internal and external self-awareness?',
-        options: [
-          'Internal self-awareness focuses on personal values, while external self-awareness focuses on team goals.',
-          'Internal self-awareness is about understanding your own thoughts and feelings, while external self-awareness is about how others perceive you.',
-          'Internal self-awareness is about past experiences, while external self-awareness is about future aspirations.',
-          'Internal self-awareness is for individual contributors, while external self-awareness is for leaders.',
-        ],
-        correct: 1,
-        explanation: 'Dr. Tasha Eurich defines internal self-awareness as understanding one\'s own values, passions, and reactions, while external self-awareness is about understanding how others perceive those same elements. Both are crucial for leaders to develop a complete picture of their impact.',
-      },
     },
   },
   {
@@ -584,17 +507,6 @@ Strategies for effective emotional regulation:
 By actively practicing emotional regulation, leaders can foster a calm, predictable, and psychologically safe environment, even when facing significant pressure. This ability to lead with composure is a hallmark of truly effective and respected leadership.`,
       keyTakeaway: 'Emotional regulation empowers leaders to manage their impulses and maintain composure under pressure by identifying triggers, practicing cognitive reappraisal, and utilizing mindfulness, thereby fostering a stable and trustworthy environment for their teams.',
       actionItem: 'The next time you feel a strong negative emotion (frustration, anger, stress) arise, pause, take three deep breaths, and try to identify the specific trigger and then reframe the situation using cognitive reappraisal before responding.',
-      quiz: {
-        question: 'Which of the following is an effective strategy for emotional regulation mentioned in the lesson?',
-        options: [
-          'Suppressing emotions until they disappear naturally.',
-          'Immediately reacting to strong impulses to get them out of your system.',
-          'Cognitive reappraisal, which involves reinterpreting the meaning of an emotional situation.',
-          'Ignoring emotional triggers in the hope they will go away.',
-        ],
-        correct: 2,
-        explanation: 'Cognitive reappraisal is an effective strategy where you actively reframe a situation to change your emotional response to it. Suppressing or immediately reacting to emotions, or ignoring triggers, are generally not considered healthy or effective long-term strategies for emotional regulation.',
-      },
     },
   },
   {
@@ -632,17 +544,6 @@ Techniques for 'Reading the Room':
 By developing your empathetic abilities, you become a more insightful, responsive, and ultimately, a more effective leader who can truly connect with and inspire those around you.`,
       keyTakeaway: 'Empathy, in its cognitive, emotional, and compassionate forms, enables leaders to deeply understand others, fostering trust and connection, and can be honed by actively observing non-verbal cues, practicing active listening, and asking open-ended questions to "read the room" effectively.',
       actionItem: 'During your next team meeting or one-on-one, consciously practice "reading the room" by observing non-verbal cues and listening for underlying emotions. Afterwards, reflect on what you noticed and how it might inform your interactions.',
-      quiz: {
-        question: 'What is the primary difference between emotional empathy and cognitive empathy?',
-        options: [
-          'Emotional empathy is about understanding facts, while cognitive empathy is about understanding feelings.',
-          'Emotional empathy is feeling what another person feels, while cognitive empathy is understanding their perspective.',
-          'Emotional empathy is for personal relationships, while cognitive empathy is for professional settings.',
-          'Emotional empathy leads to action, while cognitive empathy is purely observational.',
-        ],
-        correct: 1,
-        explanation: 'Emotional empathy involves actually feeling a similar emotion to another person, creating a shared emotional experience. Cognitive empathy, on the other hand, is the intellectual ability to understand another person\'s perspective, thoughts, and mental state without necessarily feeling their emotions.',
-      },
     },
   },
   {
@@ -679,17 +580,6 @@ Key Social Skills for Leaders and How to Practice Them:
 By consciously practicing and refining these social skills, you transform your emotional intelligence into tangible leadership impact, creating a more cohesive, productive, and inspiring work environment.`,
       keyTakeaway: 'Social skills are the practical manifestation of emotional intelligence, allowing leaders to effectively communicate, resolve conflict, build trust, influence, and foster collaboration, ultimately leading to greater team success and a more positive work environment.',
       actionItem: 'Identify one specific social skill (e.g., active listening, conflict resolution, rapport building) you want to improve this week. Actively seek an opportunity to practice it in a real interaction, then reflect on what went well and what could be done differently.',
-      quiz: {
-        question: 'Which of the following is an example of a leader demonstrating strong social skills?',
-        options: [
-          'A leader who consistently delegates tasks without providing context or support.',
-          'A leader who avoids all conflict, hoping issues will resolve themselves.',
-          'A leader who actively mediates a team disagreement by ensuring all parties feel heard and guiding them to a solution.',
-          'A leader who solely relies on their authority to get tasks completed.',
-        ],
-        correct: 2,
-        explanation: 'A leader who actively mediates conflict by ensuring all parties feel heard and guiding them to a solution demonstrates strong social skills. This involves empathy, effective communication, and the ability to manage relationships constructively, rather than avoiding issues or relying solely on authority.',
-      },
     },
   },
   {
@@ -728,17 +618,6 @@ As a leader, your emotional state is a powerful tool. Here's how to manage it co
 By mastering the art of emotional contagion, you become an intentional architect of your team's emotional landscape, capable of inspiring resilience, optimism, and high performance.`,
       keyTakeaway: 'Emotional contagion highlights that leaders\' emotions significantly influence their team\'s mood and performance; therefore, self-aware and regulated leaders must strategically project positive emotions and actively counter negativity to foster a productive and resilient work environment.',
       actionItem: 'For one day, consciously observe the emotional climate of your team. Note down any instances of emotional contagion (positive or negative) and reflect on what might have been the source and your role in it.',
-      quiz: {
-        question: 'What is the primary implication of emotional contagion for leaders?',
-        options: [
-          'Leaders should always suppress all emotions to maintain a neutral environment.',
-          'Leaders\' emotional states have a significant, often unconscious, impact on their team\'s mood and performance.',
-          'Emotional contagion only occurs in highly stressful situations, making it rarely relevant.',
-          'Leaders should delegate emotional management to HR professionals.',
-        ],
-        correct: 1,
-        explanation: 'Emotional contagion means that leaders\' emotions are highly influential and can spread rapidly through a team, affecting morale and productivity. Therefore, leaders have a significant responsibility to manage their own emotional states and strategically project positive emotions to foster a healthy work environment.',
-      },
     },
   },
   {
@@ -783,17 +662,6 @@ Based on your reflections and any assessment results, you can create a personali
 Your journey to becoming an emotionally intelligent leader is ongoing. By embracing continuous learning and development, you not only enhance your own capabilities but also create a more positive, productive, and human-centered environment for everyone you lead.`,
       keyTakeaway: 'Emotional intelligence is a developable skill, assessable through self-reflection, 360-degree feedback, and standardized tests like MSCEIT, which informs a personalized development plan focused on specific goals and consistent practice.',
       actionItem: 'Based on the topics covered in this level (self-awareness, emotional regulation, empathy, social skills), identify one specific EQ skill you want to actively improve. Draft a small, measurable goal for practicing this skill over the next two weeks.',
-      quiz: {
-        question: 'Which EQ assessment method is most effective for gaining external self-awareness?',
-        options: [
-          'A personal journaling practice.',
-          'Reading books on emotional intelligence.',
-          'A 360-degree feedback process, collecting input from peers, managers, and direct reports.',
-          'A simple online self-assessment quiz.',
-        ],
-        correct: 2,
-        explanation: 'A 360-degree feedback process is highly effective for gaining external self-awareness because it provides insights into how others perceive your emotional intelligence and behaviors, highlighting potential gaps between your self-perception and others\' views.',
-      },
     },
   },
   {
@@ -835,17 +703,6 @@ Think through each step, consciously identifying which EQ component you are util
 This challenge is a microcosm of real-world leadership. There's no single 'right' answer, but rather a spectrum of emotionally intelligent approaches. Your ability to think through these steps demonstrates a profound understanding of how EQ translates into practical leadership success.`,
       keyTakeaway: 'The Emotionally Intelligent Leader Challenge emphasizes the integrated application of all EQ components—self-awareness, emotional regulation, empathy, social skills, and awareness of emotional contagion—to effectively de-escalate conflict, restore morale, and guide a team through high-pressure situations.',
       actionItem: 'Formulate a detailed, step-by-step strategy for Alex to handle the "Project Meltdown" scenario. For each step, explicitly state which EQ skill(s) you are applying and why.',
-      quiz: {
-        question: 'In the "Project Meltdown" scenario, what would be Alex\'s most effective immediate action to de-escalate the situation using emotional intelligence?',
-        options: [
-          'Immediately assign blame to Mark for pushing buggy code, demanding an apology to Sarah.',
-          'Call Sarah and Mark into a private meeting, while acknowledging the team\'s discomfort and assuring them you will address it.',
-          'Ignore the argument and focus solely on the project deadline with the rest of the team.',
-          'Send an email to the entire team reprimanding them for unprofessional behavior.',
-        ],
-        correct: 1,
-        explanation: 'Calling Sarah and Mark into a private meeting immediately removes the conflict from the public eye, preventing further negative emotional contagion and allowing for a more controlled discussion. Acknowledging the team\'s discomfort demonstrates empathy and reassures them that the situation is being handled, which is crucial for rebuilding psychological safety. Assigning blame or ignoring the situation would be counterproductive.',
-      },
     },
   },
 ];
@@ -887,17 +744,6 @@ Throughout this level, we will explore various facets of communication, includin
 **Key Concept**: Leadership communication is a strategic imperative that goes beyond mere information exchange; it is the primary vehicle for vision casting, team alignment, motivation, and ethical influence within an organization.`,
       keyTakeaway: 'Mastering diverse communication and influence skills is fundamental for leaders to effectively inspire, align, and achieve strategic objectives in any organizational context.',
       actionItem: 'Reflect on a recent situation where your communication either succeeded or failed to achieve its intended outcome. What factors contributed to that result?',
-      quiz: {
-        question: 'Which of the following best describes the primary role of communication for a leader?',
-        options: [
-          'To inspire action, build consensus, and shape organizational culture.',
-          'To simply convey information and assign tasks efficiently.',
-          'To primarily manage public relations and external stakeholders.',
-          'To avoid conflict by limiting direct interactions with team members.',
-        ],
-        correct: 0,
-        explanation: 'While conveying information and managing external relations are aspects of leadership communication, its primary and most impactful role is to inspire action, build consensus, and shape the organizational culture, driving collective effort towards a shared vision.',
-      },
     },
   },
   {
@@ -931,17 +777,6 @@ Developing executive presence involves self-awareness and intentional practice. 
 **Key Concept**: Executive presence is the holistic projection of confidence, credibility, and authority through a blend of strategic verbal messaging, impactful vocal delivery, and congruent non-verbal cues, essential for a leader's influence.`,
       keyTakeaway: 'Executive communication and presence are crucial for leaders to convey messages with clarity and impact, inspiring confidence and driving action through both verbal content and non-verbal cues.',
       actionItem: 'Record yourself delivering a short, impactful message (2-3 minutes) and analyze your gravitas, communication style, and appearance. Identify one area for improvement.',
-      quiz: {
-        question: 'According to Sylvia Ann Hewlett\'s framework, which of the following is NOT one of the three pillars of Executive Presence?',
-        options: [
-          'Gravitas',
-          'Charisma',
-          'Communication',
-          'Appearance',
-        ],
-        correct: 1,
-        explanation: 'Sylvia Ann Hewlett identifies Gravitas, Communication, and Appearance as the three pillars of Executive Presence. While charisma can be a component of a leader\'s appeal, it is not listed as a distinct pillar in her specific framework for executive presence.',
-      },
     },
   },
   {
@@ -985,17 +820,6 @@ By thoughtfully integrating stories into your communication, you move beyond mer
 **Key Concept**: Storytelling is a powerful leadership tool that leverages narrative structure and emotional resonance to enhance memory, build empathy, and effectively inspire action and align individuals with a shared vision.`,
       keyTakeaway: 'Leaders utilize storytelling to create emotional connections, make messages memorable, and inspire action by transforming abstract concepts into relatable experiences.',
       actionItem: 'Think of a key message you need to convey to your team. Brainstorm a personal anecdote or a relevant organizational story that illustrates this message, focusing on the protagonist, challenge, journey, and resolution.',
-      quiz: {
-        question: 'According to research by Paul Zak, what neurochemical is often released in response to compelling narratives, aiding in empathy and connection?',
-        options: [
-          'Dopamine',
-          'Serotonin',
-          'Oxytocin',
-          'Adrenaline',
-        ],
-        correct: 2,
-        explanation: 'Paul Zak\'s research indicates that compelling narratives can trigger the release of oxytocin, a neurochemical associated with empathy, trust, and social bonding, making stories a powerful tool for connection and influence.',
-      },
     },
   },
   {
@@ -1036,17 +860,6 @@ By understanding and ethically applying these principles, leaders can enhance th
 **Key Concept**: Ethical persuasion leverages psychological principles like reciprocity and social proof to influence others towards mutually beneficial outcomes, emphasizing transparency, trust, and respect for autonomy over manipulation.`,
       keyTakeaway: 'Ethical persuasion involves understanding psychological principles to influence others positively, building consensus and achieving goals through transparency, trust, and mutual benefit rather than manipulation.',
       actionItem: 'Identify a situation where you need to persuade someone. Choose one of Cialdini\'s principles (e.g., reciprocity or social proof) and plan how you would ethically apply it in your communication.',
-      quiz: {
-        question: 'Which of Cialdini\'s principles suggests people are more likely to comply with requests from those they like?',
-        options: [
-          'Authority',
-          'Scarcity',
-          'Liking',
-          'Consistency',
-        ],
-        correct: 2,
-        explanation: 'The principle of "Liking" states that people are more easily persuaded by those they like, whether due to shared interests, compliments, or cooperation. Leaders who build rapport and genuine connections often find it easier to influence their teams.',
-      },
     },
   },
   {
@@ -1092,17 +905,6 @@ By combining active listening with a structured approach to difficult conversati
 **Key Concept**: Active listening is the foundation for effective communication, enabling leaders to understand deeply and navigate difficult conversations constructively by creating psychological safety and fostering shared understanding.`,
       keyTakeaway: 'Mastering active listening and employing structured techniques for difficult conversations allows leaders to build trust, resolve conflicts, and achieve better outcomes by ensuring all parties feel heard and understood.',
       actionItem: 'In your next one-on-one conversation, consciously practice active listening by paraphrasing what the other person says at least twice and asking one clarifying question. Observe how this changes the dynamic.',
-      quiz: {
-        question: 'Which of the following is NOT a core component of active listening?',
-        options: [
-          'Withholding judgment',
-          'Formulating your rebuttal while the other person speaks',
-          'Observing non-verbal cues',
-          'Asking clarifying questions',
-        ],
-        correct: 1,
-        explanation: 'Active listening requires fully concentrating on the speaker and understanding their message, which means refraining from formulating your own response or rebuttal. Instead, you should focus on absorbing and processing what is being communicated.',
-      },
     },
   },
   {
@@ -1151,17 +953,6 @@ By embracing these strategies, global leaders can bridge cultural divides, foste
 **Key Concept**: Effective cross-cultural communication requires cultural intelligence, adapting communication styles to high-context vs. low-context preferences, and understanding cultural dimensions like power distance to build trust and avoid misunderstandings in a global environment.`,
       keyTakeaway: 'Successful global leadership demands cultural intelligence and adaptability in communication, understanding diverse cultural dimensions and communication styles to build trust and prevent misunderstandings across borders.',
       actionItem: 'Research the Hofstede cultural dimensions of a country you frequently interact with professionally (or would like to). How might their scores impact your communication strategy?',
-      quiz: {
-        question: 'In Edward T. Hall\'s framework, which type of culture relies more on explicit verbal messages and less on context or non-verbal cues?',
-        options: [
-          'High-context culture',
-          'Collectivist culture',
-          'Low-context culture',
-          'High power distance culture',
-        ],
-        correct: 2,
-        explanation: 'Low-context cultures, such as those in Germany or the United States, prioritize direct and explicit verbal messages. Communication in these cultures is less reliant on shared understanding, non-verbal cues, or the surrounding context, emphasizing clarity in words alone.',
-      },
     },
   },
   {
@@ -1199,17 +990,6 @@ As you move forward, commit to ongoing development in these areas. Seek feedback
 **Key Takeaway**: Continuous reflection, practice, and adaptation of diverse communication and influence strategies are essential for leaders to foster understanding, inspire action, and navigate evolving challenges effectively.`,
       keyTakeaway: 'Reflecting on your communication and influence journey is vital for identifying growth areas and committing to continuous practice, ensuring you adapt your skills to evolving leadership demands.',
       actionItem: 'Choose one communication skill from this level that you feel is your biggest strength and one that is your biggest challenge. Write down specific actions you can take in the next week to leverage your strength and address your challenge.',
-      quiz: {
-        question: 'Why is continuous reflection and practice considered essential for mastering communication and influence skills in leadership?',
-        options: [
-          'Because leadership communication skills are static and only need occasional review.',
-          'To ensure leaders always use the same communication style regardless of context.',
-          'Because the challenges, teams, and contexts leaders face are constantly evolving.',
-          'To minimize the need for diverse communication strategies over time.',
-        ],
-        correct: 2,
-        explanation: 'Communication and influence skills are dynamic and require continuous reflection and practice because the contexts, teams, and challenges leaders encounter are constantly evolving. Adapting to these changes is key to maintaining effective leadership.',
-      },
     },
   },
   {
@@ -1261,17 +1041,6 @@ This challenge requires you to think strategically, empathetically, and decisive
 **Key Takeaway**: Effectively leading through a communication crisis demands integrating diverse communication and influence strategies, including executive presence, transparent messaging, empathy, and cultural sensitivity, to rebuild trust and restore confidence across all stakeholders.`,
       keyTakeaway: 'Successfully navigating a communication crisis requires integrating executive presence, storytelling, ethical persuasion, active listening, and cross-cultural sensitivity to restore trust and align all stakeholders.',
       actionItem: 'Outline the first three actions you would take as CEO of InnovateTech in the given crisis scenario, specifically detailing the communication strategy for each action and the target audience.',
-      quiz: {
-        question: 'In the InnovateTech crisis scenario, what is the MOST immediate and critical communication priority for the CEO?',
-        options: [
-          'Developing a detailed long-term recovery plan for the company\'s stock.',
-          'Issuing a clear, confident, and empathetic initial statement to all key stakeholders.',
-          'Blaming the independent security researcher for publicizing the vulnerability.',
-          'Immediately firing the engineering team responsible for the software flaw.',
-        ],
-        correct: 1,
-        explanation: 'In a crisis, the most immediate and critical priority is to issue a clear, confident, and empathetic initial statement. This helps to control the narrative, reassure stakeholders, and demonstrate leadership, preventing further speculation and panic while a long-term plan is developed.',
-      },
     },
   },
 ];
@@ -1313,17 +1082,6 @@ Over the course of this level, we will explore several critical components of su
 Each of these areas is interconnected, contributing to the overall health and effectiveness of your team. By mastering these principles, you will not only enhance your leadership capabilities but also empower your teams to reach their full potential, ultimately driving greater success for your organization.`,
       keyTakeaway: 'Effective team building and management are foundational leadership skills that enable organizations to achieve greater success through collaborative effort, requiring strategic talent selection, psychological safety, and skilled navigation of team dynamics.',
       actionItem: 'Reflect on a past team experience where you felt particularly engaged and productive. What elements contributed to that positive experience? Write down 2-3 key factors.',
-      quiz: {
-        question: 'What is the primary reason why effective team building and management are considered essential for modern leaders?',
-        options: [
-          'It allows leaders to delegate all their responsibilities to the team.',
-          'It primarily focuses on individual performance metrics rather than collective output.',
-          'It transforms groups into cohesive, productive units that outperform individual efforts and drive organizational success.',
-          'It is mainly about setting strict rules and enforcing compliance among team members.',
-        ],
-        correct: 2,
-        explanation: 'Effective team building and management are essential because they enable leaders to cultivate cohesive, productive units. These units leverage collective intelligence and diverse skills to achieve results that far exceed what individuals could accomplish alone, driving overall organizational success.',
-      },
     },
   },
   {
@@ -1351,17 +1109,6 @@ Indeed, **cognitive diversity**—differences in how people think, process infor
 By combining behavioral interviewing, a nuanced understanding of cultural fit, a deliberate pursuit of cognitive diversity, and the rigor of structured interviews, leaders can significantly improve their talent selection process, building stronger, more innovative, and more successful teams.`,
       keyTakeaway: 'Effective talent selection moves beyond resumes to focus on behavioral interviewing, cultural fit, and cognitive diversity, utilizing structured processes to predict future performance and build innovative teams.',
       actionItem: 'Prepare 3-5 behavioral interview questions using the STAR method (Situation, Task, Action, Result) that you would ask for a role you might hire for. Focus on qualities like problem-solving, teamwork, or adaptability.',
-      quiz: {
-        question: 'Which interview technique is considered most effective for predicting future job performance by focusing on past experiences?',
-        options: [
-          'Hypothetical scenario questions',
-          'Brain teaser questions',
-          'Behavioral interviewing using the STAR method',
-          'Unstructured conversational interviews',
-        ],
-        correct: 2,
-        explanation: 'Behavioral interviewing, particularly when candidates use the STAR method, is highly effective because it prompts candidates to describe specific past situations, actions, and results. This provides concrete evidence of their abilities and is considered the best predictor of future behavior and performance.',
-      },
     },
   },
   {
@@ -1397,17 +1144,6 @@ Cultivating psychological safety requires intentional effort from leaders:
 By actively working to establish and maintain psychological safety, leaders empower their teams to unlock their full potential, fostering environments where creativity thrives, problems are solved collaboratively, and continuous improvement becomes the norm.`,
       keyTakeaway: 'Psychological safety, defined as a shared belief that a team is safe for interpersonal risk-taking, is the most crucial factor for high-performing teams, fostering open communication, learning from mistakes, and driving innovation.',
       actionItem: 'Identify one specific action you can take this week to model vulnerability or actively solicit input from your team, thereby beginning to build or strengthen psychological safety.',
-      quiz: {
-        question: 'According to Amy Edmondson\'s research and Google\'s Project Aristotle, what is the most significant factor for high-performing teams?',
-        options: [
-          'High individual IQ of team members',
-          'Strict adherence to deadlines and targets',
-          'Psychological safety',
-          'The leader\'s charisma and authority',
-        ],
-        correct: 2,
-        explanation: 'Both Amy Edmondson\'s research and Google\'s Project Aristotle identified psychological safety as the single most important factor for high-performing teams. It enables team members to take risks, share ideas, and admit mistakes without fear, leading to greater innovation and effectiveness.',
-      },
     },
   },
   {
@@ -1449,17 +1185,6 @@ Performance management is an ongoing process, not an annual event. Its primary g
 By mastering delegation and implementing a robust, growth-focused performance management system, leaders can cultivate a highly engaged, skilled, and accountable team, capable of consistently delivering exceptional results. These practices are fundamental to building a sustainable high-performance culture.`,
       keyTakeaway: 'Delegation mastery and growth-oriented performance management are crucial for empowering teams, fostering individual development, and enhancing overall organizational efficiency by strategically distributing tasks and providing continuous support and feedback.',
       actionItem: 'Identify one task you currently handle that could be delegated. Using the principles outlined, define the task, its objectives, and who you would delegate it to. Outline the level of authority and support you would provide.',
-      quiz: {
-        question: 'What is a key benefit of effective delegation for a leader?',
-        options: [
-          'It allows the leader to completely avoid responsibility for the delegated task.',
-          'It primarily serves to reduce the leader\'s workload without developing team members.',
-          'It empowers team members, develops their skills, and allows the leader to focus on strategic priorities.',
-          'It ensures that all decisions are still made solely by the leader, even for delegated tasks.',
-        ],
-        correct: 2,
-        explanation: 'Effective delegation is a strategic tool that empowers team members by giving them ownership and opportunities to develop new skills. This, in turn, frees up the leader\'s time to focus on more strategic initiatives, ultimately enhancing overall team capability and efficiency.',
-      },
     },
   },
   {
@@ -1508,17 +1233,6 @@ As their leader, outline the steps you would take to mediate this conflict, aimi
 1.  How would you initiate the conversation?
 2.  What questions would you ask each person to understand their interests (not just their positions)?
 3.  What strategies would you use to keep the discussion productive and focused on solutions?`,
-      quiz: {
-        question: 'According to the Thomas-Kilmann Conflict Mode Instrument, which conflict style aims to find a "win-win" solution that fully satisfies the concerns of all parties?',
-        options: [
-          'Competing',
-          'Accommodating',
-          'Avoiding',
-          'Collaborating',
-        ],
-        correct: 3,
-        explanation: 'Collaborating is the conflict style that is both assertive and cooperative, aiming to work with the other person to find a solution that fully satisfies the concerns of everyone involved. This "win-win" approach is often the most constructive for long-term team health.',
-      },
     },
   },
   {
@@ -1565,17 +1279,6 @@ High-performance teams, whether co-located or distributed, share common traits: 
 Leading remote and hybrid teams demands a proactive, empathetic, and highly communicative approach. By focusing on building trust, fostering connection, and adapting traditional leadership principles to a distributed environment, leaders can unlock the full potential of their teams, driving innovation and achieving exceptional results no matter where their team members are located.`,
       keyTakeaway: 'Leading remote and hybrid teams requires intentional communication, building trust through transparency and autonomy, fostering social connection, and adapting traditional leadership principles to maintain high performance and team cohesion across geographical distances.',
       actionItem: 'Evaluate your current remote/hybrid team\'s communication practices. Identify one area where communication could be more intentional (e.g., meeting agendas, informal check-ins, feedback frequency) and propose a specific change you could implement.',
-      quiz: {
-        question: 'What is a critical challenge unique to leading remote or hybrid teams compared to co-located teams?',
-        options: [
-          'The need for individual team members to have strong technical skills.',
-          'The difficulty in maintaining spontaneous communication and fostering informal social connections.',
-          'The requirement for leaders to set clear performance targets.',
-          'The necessity of having a shared vision for the team.',
-        ],
-        correct: 1,
-        explanation: 'While technical skills, clear targets, and a shared vision are important for all teams, the difficulty in maintaining spontaneous communication and fostering informal social connections is a critical and unique challenge in remote and hybrid environments. Leaders must be intentional about creating opportunities for these interactions.',
-      },
     },
   },
   {
@@ -1603,17 +1306,6 @@ Your role as a leader is to create an environment where your team members can th
 The modern leader must be highly adaptable. The rise of remote work, the increasing demand for diversity and inclusion, and the rapid pace of technological change all necessitate a flexible and empathetic leadership style. Your ability to build strong, resilient teams will be a defining factor in your success and the success of your organization. This reflection is an opportunity to internalize the lessons, identify concrete areas for personal growth, and commit to becoming an even more effective and inspiring team leader.`,
       keyTakeaway: 'Effective team leadership is a dynamic and evolving role requiring continuous self-assessment, integration of new concepts like psychological safety and delegation, and a commitment to nurturing team members to foster collective success.',
       actionItem: 'Based on the lessons in this level, identify one specific team leadership skill you want to develop or improve in the next three months. Outline 2-3 concrete actions you will take to work on this skill.',
-      quiz: {
-        question: 'Why is continuous self-assessment and adaptation crucial for effective team leadership?',
-        options: [
-          'Because leadership styles should remain static once established.',
-          'Because it allows leaders to avoid making difficult decisions.',
-          'Because team dynamics, organizational needs, and work environments are constantly evolving, requiring leaders to adapt their strategies.',
-          'Because it primarily helps leaders delegate all their responsibilities away.',
-        ],
-        correct: 2,
-        explanation: 'Continuous self-assessment and adaptation are crucial because the landscape of team dynamics, organizational needs, and work environments (e.g., remote work) is constantly evolving. Leaders must adapt their strategies and grow their skills to effectively meet these changing demands and lead their teams to success.',
-      },
     },
   },
   {
@@ -1644,17 +1336,6 @@ Consider the following aspects and detail your approach for each:
 This challenge requires you to synthesize all the knowledge from this level into a practical, actionable plan. Think strategically, empathetically, and proactively. Your ability to navigate these complexities will determine the success of Project Phoenix and your growth as a leader.`,
       keyTakeaway: 'Successfully leading a high-stakes, cross-functional, and hybrid team requires a synthesized application of strategic talent selection, proactive psychological safety, effective delegation, skilled conflict resolution, growth-oriented performance management, and intentional remote leadership strategies.',
       actionItem: 'Develop a detailed action plan for the "Project Phoenix" scenario. For each of the six challenge aspects (Talent Selection, Psychological Safety, Delegation, Conflict Resolution, Performance Management, Remote Leadership), write 2-3 specific, actionable steps you would take as the leader.',
-      quiz: {
-        question: 'In the Project Phoenix scenario, what is the most critical initial step a leader should take to address the emerging friction between Sarah and David while also building overall team cohesion?',
-        options: [
-          'Immediately reassign one of them to a different project to avoid further conflict.',
-          'Publicly announce a new strict "no conflict" policy for the team.',
-          'Proactively work to establish psychological safety, and then mediate the conflict by focusing on interests and collaborative solutions.',
-          'Delegate the conflict resolution to another senior team member to handle.',
-        ],
-        correct: 2,
-        explanation: 'The most critical initial step is to proactively establish psychological safety, as this creates an environment where team members feel safe to address issues. Then, the leader can effectively mediate the conflict between Sarah and David by focusing on their underlying interests and guiding them toward collaborative solutions, rather than resorting to punitive or avoidant measures.',
-      },
     },
   },
 ];
@@ -1700,17 +1381,6 @@ Strategic leadership encompasses several core components:
 By mastering strategic leadership, you empower yourself and your organization to not only survive but thrive amidst complexity, creating lasting value and impact. This level will equip you with the frameworks and mindsets needed to become a truly strategic leader.`,
       keyTakeaway: 'Strategic leadership is crucial for an organization\'s long-term success, involving proactive vision setting, planning, and aligning the entire organization to navigate future challenges and opportunities.',
       actionItem: 'Reflect on a company or leader you admire. What strategic decisions do you believe they made that led to their current success or impact?',
-      quiz: {
-        question: 'Which of the following best defines strategic leadership?',
-        options: [
-          'The ability to influence others to make decisions that enhance long-term organizational viability while maintaining short-term stability.',
-          'The day-to-day management of operations to meet quarterly financial targets.',
-          'Focusing solely on immediate market trends and reacting quickly to competitor actions.',
-          'Delegating all long-term planning to a dedicated strategy department without personal involvement.',
-        ],
-        correct: 0,
-        explanation: 'Strategic leadership involves balancing both long-term vision and short-term operational needs. It\'s about proactive influence and decision-making for sustainable success, not just reactive management or delegation.',
-      },
     },
   },
   {
@@ -1751,17 +1421,6 @@ Developing a vision isn't a solitary task; it often involves engaging key stakeh
 Strategic leaders don't just set a vision; they live it, communicate it relentlessly, and ensure it permeates every layer of the organization, turning an abstract idea into a tangible future.`,
       keyTakeaway: 'An effective vision is clear, inspiring, future-oriented, and challenging, serving as a guiding star for the organization and unifying efforts towards ambitious long-term goals.',
       actionItem: 'Imagine you are leading a new startup. Draft a compelling vision statement (similar to a BHAG) for what you hope it will achieve in 10-15 years.',
-      quiz: {
-        question: 'According to Jim Collins and Jerry Porras, what is a key characteristic of a "Big Hairy Audacious Goal" (BHAG)?',
-        options: [
-          'It is a short-term, easily achievable objective.',
-          'It is a clear, compelling, and long-term ambitious goal.',
-          'It focuses primarily on maximizing quarterly profits.',
-          'It is a secret goal known only to top executives.',
-        ],
-        correct: 1,
-        explanation: 'A BHAG, as described by Collins and Porras, is a long-term, ambitious, and inspiring goal that galvanizes an organization. It is meant to be widely understood and pursued, not kept secret or easily achieved.',
-      },
     },
   },
   {
@@ -1800,17 +1459,6 @@ By using the Balanced Scorecard, organizations can ensure that operational activ
 Effective strategic leaders continuously monitor alignment, communicate the 'why' behind decisions, and empower teams to contribute meaningfully to the overarching strategy, turning plans into tangible results.`,
       keyTakeaway: 'Strategic planning converts vision into a concrete roadmap, and organizational alignment, through tools like The Balanced Scorecard, ensures all parts of the organization are synchronized to execute the strategy effectively.',
       actionItem: 'Consider a strategic goal for your team or organization. How might you use the four perspectives of The Balanced Scorecard to measure its progress and ensure alignment?',
-      quiz: {
-        question: 'What is the primary purpose of The Balanced Scorecard in strategic leadership?',
-        options: [
-          'To focus exclusively on short-term financial performance.',
-          'To translate an organization\'s vision and strategy into a comprehensive set of performance measures across multiple perspectives.',
-          'To outsource strategic planning to external consultants.',
-          'To only measure customer satisfaction without considering internal processes.',
-        ],
-        correct: 1,
-        explanation: 'The Balanced Scorecard, developed by Kaplan and Norton, helps leaders translate strategy into measurable objectives across four key perspectives: financial, customer, internal business process, and learning & growth, ensuring a holistic view of performance and alignment.',
-      },
     },
   },
   {
@@ -1856,17 +1504,6 @@ Porter also developed **Five Forces Analysis**, which helps leaders understand t
 By making informed choices about resource allocation and clearly defining their competitive edge, strategic leaders can build sustainable advantage and ensure the organization's long-term prosperity.`,
       keyTakeaway: 'Strategic leaders effectively prioritize resources using tools like the BCG Matrix and define their competitive edge through frameworks like Porter\'s Five Forces and Generic Strategies to achieve sustainable advantage.',
       actionItem: 'Choose a well-known company (e.g., Coca-Cola, Tesla, McDonald\'s). Which of Porter\'s Generic Strategies (Cost Leadership, Differentiation, Focus) do you think it primarily employs, and why?',
-      quiz: {
-        question: 'According to Michael Porter, which of the following is NOT one of the three generic competitive strategies?',
-        options: [
-          'Cost Leadership',
-          'Differentiation',
-          'Market Expansion',
-          'Focus',
-        ],
-        correct: 2,
-        explanation: 'Michael Porter identified three generic competitive strategies: Cost Leadership, Differentiation, and Focus. Market Expansion can be a strategic objective or tactic, but it\'s not one of Porter\'s fundamental generic strategies for achieving competitive advantage.',
-      },
     },
   },
   {
@@ -1907,17 +1544,6 @@ Leaders like Jeff Bezos of Amazon famously championed long-term thinking, often 
 This balance between present demands and future vision is a hallmark of truly strategic leadership, ensuring the organization's enduring success and positive impact.`,
       keyTakeaway: 'Strategic leaders effectively manage diverse stakeholders using tools like the Power/Interest Grid and prioritize long-term organizational health, sustainability, and innovation over immediate gains to ensure enduring success.',
       actionItem: 'Think about a current project or initiative you are involved in. Identify at least five key stakeholders and categorize them using the Power/Interest Grid. Then, briefly outline a communication strategy for each category.',
-      quiz: {
-        question: 'According to the Power/Interest Grid, how should strategic leaders manage stakeholders with "High Power" and "High Interest"?',
-        options: [
-          'Keep them satisfied with minimal information.',
-          'Monitor their activity occasionally.',
-          'Engage closely, manage actively, and involve in decision-making.',
-          'Provide regular updates but avoid direct consultation.',
-        ],
-        correct: 2,
-        explanation: 'Stakeholders with High Power and High Interest are "Key Players." Strategic leaders must engage them closely, manage them actively, and involve them in critical decision-making processes to ensure their support and address their concerns.',
-      },
     },
   },
   {
@@ -1956,17 +1582,6 @@ Strategic leaders play a pivotal role in bridging the execution gap. They must b
 Ultimately, successful strategic execution is about disciplined action, persistent communication, and a commitment to continuous improvement, ensuring that the organization not only plans for the future but actively builds it.`,
       keyTakeaway: 'Successful strategic execution requires clear communication, cascading goals, proper resource allocation, continuous monitoring, and adaptive leadership to overcome common pitfalls and translate plans into tangible results.',
       actionItem: 'Think of a strategic goal or project you\'re involved with. What are 2-3 specific KPIs or OKRs you would use to measure its progress, and how would you ensure accountability for these metrics?',
-      quiz: {
-        question: 'According to studies by Kaplan and Norton, why do many strategies fail?',
-        options: [
-          'The strategies themselves are almost always fundamentally flawed.',
-          'A significant percentage of strategies fail due to poor execution, not flawed planning.',
-          'Organizations consistently over-resource strategic initiatives.',
-          'Leaders typically communicate the strategy too frequently, causing confusion.',
-        ],
-        correct: 1,
-        explanation: 'Studies, including those by Kaplan and Norton, indicate that the primary reason strategies fail is often due to a breakdown in execution rather than the initial strategic plan itself. Issues like lack of clarity, misalignment, and poor communication hinder successful implementation.',
-      },
     },
   },
   {
@@ -2001,17 +1616,6 @@ Developing strategic acumen is an ongoing journey. It involves:
 Your ability to lead strategically will increasingly define your impact and influence. Embrace the challenge of thinking bigger, looking further, and inspiring greater collective achievement.`,
       keyTakeaway: 'Strategic leadership is a deliberate practice involving vision, planning, alignment, and execution, demanding continuous learning and adaptability to create lasting value and impact.',
       actionItem: 'Identify one specific strategic leadership concept from this level (e.g., vision setting, stakeholder management, strategic execution) that you feel is most relevant to your current role. Write down 2-3 ways you can apply this concept in your work next week.',
-      quiz: {
-        question: 'Which of the following is a key characteristic of strategic acumen?',
-        options: [
-          'Strict adherence to the initial plan, regardless of changing circumstances.',
-          'An exclusive focus on short-term operational efficiency.',
-          'The ability to question assumptions, analyze data, and make decisions with incomplete information.',
-          'Delegating all strategic thinking to a specialized department.',
-        ],
-        correct: 2,
-        explanation: 'Strategic acumen involves critical thinking, analyzing data, and making decisions even with incomplete information, demonstrating comfort with ambiguity. It\'s about adaptability and continuous learning, not rigid adherence or full delegation.',
-      },
     },
   },
   {
@@ -2052,17 +1656,6 @@ Your task is to outline a strategic blueprint for GreenTech Innovations. Address
 This challenge encourages you to synthesize your learning and think holistically as a strategic leader. There's no single 'right' answer, but rather a well-reasoned and comprehensive approach.`,
       keyTakeaway: 'This challenge integrates all strategic leadership concepts, requiring you to develop a comprehensive strategic blueprint for a hypothetical company facing market disruption, encompassing vision, planning, resource allocation, and execution.',
       actionItem: 'Spend 15-20 minutes outlining your strategic blueprint for "GreenTech Innovations" in a document or notebook, addressing all six points of the challenge. Consider how each point connects to the others.',
-      quiz: {
-        question: 'In the "GreenTech Innovations" scenario, if you decide to focus on developing highly specialized, integrated smart home energy solutions for premium customers, which of Porter\'s Generic Strategies are you primarily employing?',
-        options: [
-          'Cost Leadership',
-          'Differentiation',
-          'Focus (Differentiation-based)',
-          'Market Penetration',
-        ],
-        correct: 2,
-        explanation: 'By targeting a specific niche (premium customers) with unique, specialized products (integrated smart home energy solutions), you are employing a Focus strategy. Since the emphasis is on unique value rather than low price, it\'s specifically a Differentiation-based Focus strategy.',
-      },
     },
   },
 ];
@@ -2098,17 +1691,6 @@ This level will equip you with the models, strategies, and insights needed to be
 **Key Concept**: Effective change leadership is the cornerstone of organizational adaptability and resilience, directly impacting success rates of strategic initiatives.`,
       keyTakeaway: 'Effective leadership is paramount for successful organizational change and transformation, transforming potential failure into strategic advantage.',
       actionItem: 'Reflect on a past change initiative you experienced, either successful or challenging, and identify 2-3 specific leadership actions that influenced its outcome.',
-      quiz: {
-        question: 'According to common research findings, approximately what percentage of change programs fail to achieve their stated objectives?',
-        options: [
-          'Around 70%',
-          'Around 30%',
-          'Less than 10%',
-          'Over 90%',
-        ],
-        correct: 0,
-        explanation: 'Studies, notably by McKinsey & Company, frequently indicate that a high percentage, often cited around 70%, of change programs do not fully achieve their intended goals. This highlights the inherent difficulty and complexity of leading organizational change effectively.',
-      },
     },
   },
   {
@@ -2139,17 +1721,6 @@ While Lewin's model is linear and often criticized for its simplicity in today's
 **Key Takeaway**: Lewin's 3-step model provides a structured approach to prepare for, implement, and solidify organizational change by understanding and managing forces driving and restraining progress.`,
       keyTakeaway: 'Lewin\'s model provides a structured approach to prepare for, implement, and solidify change by addressing driving and restraining forces.',
       actionItem: 'Apply Lewin\'s Force Field Analysis to a current challenge or desired change in your organization. Identify at least 3 driving forces and 3 restraining forces.',
-      quiz: {
-        question: 'In Lewin\'s 3-step change model, what is the primary purpose of the "Unfreeze" stage?',
-        options: [
-          'To prepare the organization for change by creating awareness and dismantling old habits.',
-          'To implement new processes and behaviors immediately.',
-          'To solidify new changes into the organizational culture.',
-          'To celebrate the successful completion of the change initiative.',
-        ],
-        correct: 0,
-        explanation: 'The "Unfreeze" stage is crucial for preparing the ground for change. Its primary purpose is to challenge the status quo, create a sense of urgency, and make people aware of the need for change, thereby loosening existing norms and mindsets.',
-      },
     },
   },
   {
@@ -2182,17 +1753,6 @@ Kotter's model is widely adopted because it provides a comprehensive roadmap tha
 **Key Takeaway**: Kotter's 8-step process offers a detailed, sequential roadmap for achieving successful, large-scale organizational transformation by addressing both the logical and emotional dimensions of change.`,
       keyTakeaway: 'Kotter\'s 8-step process offers a detailed, sequential roadmap for achieving successful, large-scale organizational transformation.',
       actionItem: 'Choose a past or hypothetical organizational change and map how Kotter\'s 8 steps could have been applied to improve its outcome, noting any steps that were missed or poorly executed.',
-      quiz: {
-        question: 'According to Kotter\'s 8-step process, why are "short-term wins" crucial during a change initiative?',
-        options: [
-          'They provide evidence that the change is working and motivate employees.',
-          'They allow the guiding coalition to take a break from the change effort.',
-          'They are the final step in anchoring new approaches in the culture.',
-          'They are primarily for external PR and marketing purposes.',
-        ],
-        correct: 0,
-        explanation: 'Short-term wins are vital because they provide tangible proof that the change effort is yielding positive results. This builds momentum, reinforces commitment, and helps to counter skepticism, keeping employees motivated and engaged throughout the often-long process of transformation.',
-      },
     },
   },
   {
@@ -2231,17 +1791,6 @@ Developed by scholars like John P. Kotter and Leonard Schlesinger, effective str
 **Key Concept**: Addressing resistance requires understanding its root causes and employing a multi-faceted approach focused on clear communication, empathy, involvement, and strategic support to transform opposition into constructive engagement.`,
       keyTakeaway: 'Addressing resistance requires understanding its root causes and employing a multi-faceted approach focused on communication, empathy, and involvement.',
       actionItem: 'Identify a potential source of resistance in a future or ongoing change initiative within your organization and brainstorm at least two specific strategies from this lesson to address it proactively.',
-      quiz: {
-        question: 'Which of the following is NOT typically considered a common reason for individuals to resist organizational change?',
-        options: [
-          'Strong belief that the change will be highly beneficial for their personal career.',
-          'Fear of the unknown and uncertainty about future roles.',
-          'Lack of trust in management\'s motives or past change failures.',
-          'Loss of status, power, or familiar social connections.',
-        ],
-        correct: 0,
-        explanation: 'Individuals typically resist change when they perceive a threat or negative impact, not when they strongly believe it will be highly beneficial for their career. Fear, uncertainty, distrust, and potential loss are common drivers of resistance.',
-      },
     },
   },
   {
@@ -2290,17 +1839,6 @@ By systematically addressing these indicators, you can identify strengths to lev
 **Key Takeaway**: Proactively assessing an organization's change readiness is crucial for anticipating challenges, identifying leverage points, and tailoring change strategies for greater success.`,
       keyTakeaway: 'Proactively assessing an organization\'s change readiness is crucial for anticipating challenges and tailoring change strategies for success.',
       actionItem: 'Using the provided framework (leadership, vision, culture, engagement, resources, communication), evaluate the change readiness of an organization you\'re familiar with for a hypothetical major change. Identify one key strength and one key weakness.',
-      quiz: {
-        question: 'Which of the following is a key indicator of an organization\'s strong change readiness?',
-        options: [
-          'Senior leadership is visibly committed and aligned on the change vision.',
-          'Employees are generally resistant to any new initiatives.',
-          'Communication channels are primarily top-down and infrequent.',
-          'The organization has a history of failed change projects without learning from them.',
-        ],
-        correct: 0,
-        explanation: 'Visible and aligned commitment from senior leadership is a crucial indicator of strong change readiness. It signals to the rest of the organization that the change is a priority and has the necessary support to succeed, fostering trust and reducing resistance.',
-      },
     },
   },
   {
@@ -2345,17 +1883,6 @@ Both culture and digital transformations require visionary leadership, sustained
 **Key Takeaway**: Leading culture and digital transformations demands a holistic, long-term approach that prioritizes human adaptation, strategic alignment, and continuous iteration over mere technological implementation.`,
       keyTakeaway: 'Leading culture and digital transformations requires a deep understanding of human behavior, sustained commitment, and an adaptive, iterative approach.',
       actionItem: 'Research a real-world example of a successful (or failed) digital transformation in an industry of interest. Identify at least two key lessons learned regarding the interplay of technology, people, and culture.',
-      quiz: {
-        question: 'Which statement best describes the primary challenge in leading organizational culture change?',
-        options: [
-          'It requires shifting deeply embedded values, beliefs, and habitual behaviors, not just processes.',
-          'It is solely an HR initiative and does not require executive leadership involvement.',
-          'It can be completed quickly through a single, top-down mandate.',
-          'It primarily focuses on implementing new technologies rather than human elements.',
-        ],
-        correct: 0,
-        explanation: 'Culture change is profoundly challenging because it involves transforming deeply ingrained values, beliefs, and habitual behaviors that define "the way we do things around here." It cannot be quickly mandated and requires sustained effort, leadership by example, and alignment of systems.',
-      },
     },
   },
   {
@@ -2394,17 +1921,6 @@ Sustaining change is not a passive activity; it requires active management and o
 **Key Takeaway**: Sustaining change requires deliberate efforts to reinforce new behaviors, measure impact, and continuously adapt, preventing regression to old ways and embedding the transformation into the organizational culture.`,
       keyTakeaway: 'Sustaining change requires deliberate efforts to reinforce new behaviors, measure impact, and continuously adapt, preventing regression to old ways.',
       actionItem: 'Reflect on a time your organization implemented a change. Did it stick? What strategies (or lack thereof) contributed to its longevity or eventual fade? Identify one specific action that could have improved its sustainability.',
-      quiz: {
-        question: 'What is a common reason why organizational changes fail to stick in the long term?',
-        options: [
-          'Lack of consistent reinforcement for new behaviors and alignment with organizational systems.',
-          'Over-communication of success and impact of the change.',
-          'Rapid and frequent celebration of all milestones achieved.',
-          'Too much emphasis on updating IT infrastructure to support the change.',
-        ],
-        correct: 0,
-        explanation: 'Changes often fail to stick when there\'s insufficient consistent reinforcement for new behaviors and a lack of alignment across organizational systems (like HR, IT, and policies). Without these, people tend to revert to familiar habits and the change never truly becomes embedded.',
-      },
     },
   },
   {
@@ -2445,17 +1961,6 @@ Consider the following:
 **Key Takeaway**: An effective change communication plan is strategic, tailored to diverse audiences, and critical for building understanding, commitment, and mitigating resistance throughout a transformation.`,
       keyTakeaway: 'An effective change communication plan is strategic, tailored to diverse audiences, and critical for building understanding, commitment, and mitigating resistance.',
       actionItem: 'Given the retail digital transformation scenario, outline a high-level communication strategy for the first 3 months. Specify the communication goal, identify 3 stakeholder groups with their concerns, a primary message for each, and two communication channels per group.',
-      quiz: {
-        question: 'Which element is most crucial for a change communication plan to be truly effective in building understanding and commitment?',
-        options: [
-          'Tailoring messages to specific audience segments and using appropriate channels for each.',
-          'Sending out one comprehensive email to all employees at the start of the change.',
-          'Focusing solely on the technical details of the new systems being implemented.',
-          'Relying exclusively on external PR firms to manage all internal communications.',
-        ],
-        correct: 0,
-        explanation: 'An effective communication plan must be strategic and tailored. This means understanding different audience segments (e.g., managers, frontline staff, executives), their unique concerns, and delivering relevant messages through channels they trust and use. A one-size-fits-all approach is rarely effective for complex change.',
-      },
     },
   },
 ];
@@ -2493,17 +1998,6 @@ Understanding when to apply a crisis management mindset versus an adaptive leade
 As we delve deeper, remember that both approaches demand courage, empathy, and a profound understanding of human behavior and organizational dynamics.`,
       keyTakeaway: 'Crisis leadership manages immediate threats, while adaptive leadership addresses complex challenges requiring fundamental change in beliefs and behaviors.',
       actionItem: 'Reflect on a recent significant challenge you or your organization faced. Was it primarily a technical problem, an adaptive challenge, or a crisis? Why?',
-      quiz: {
-        question: 'What is the primary distinction between crisis leadership and adaptive leadership?',
-        options: [
-          'Crisis leadership focuses on immediate threats and stability, while adaptive leadership addresses systemic challenges requiring changes in values and beliefs.',
-          'Crisis leadership is about preventing problems, while adaptive leadership is about solving problems after they occur.',
-          'Crisis leadership involves external threats, while adaptive leadership deals only with internal organizational issues.',
-          'Crisis leadership requires decisive action, while adaptive leadership prioritizes consensus-building and slow change.',
-        ],
-        correct: 0,
-        explanation: 'Crisis leadership is reactive and aims to stabilize an acute situation, often with immediate, decisive action. Adaptive leadership is proactive or responsive to complex, evolving challenges that require fundamental shifts in how people think and operate, rather than just technical fixes.',
-      },
     },
   },
   {
@@ -2535,17 +2029,6 @@ Effective leaders in high-pressure situations don't just react; they cultivate a
 **Key Concept**: Effective decision-making under pressure balances speed with critical thinking, actively mitigating cognitive biases and utilizing iterative frameworks like the OODA Loop.`,
       keyTakeaway: 'Mastering decision-making under pressure involves understanding and mitigating cognitive biases, utilizing frameworks like the OODA Loop, and prioritizing situational awareness.',
       actionItem: 'Next time you face a minor decision under pressure, try consciously applying the OODA Loop: Observe all facts, Orient yourself to the context, Decide on a course, and Act. Then reflect on the outcome.',
-      quiz: {
-        question: 'Which cognitive bias is most likely to impede effective decision-making under high pressure by causing leaders to favor information that confirms their existing beliefs?',
-        options: [
-          'Confirmation bias',
-          'Availability heuristic',
-          'Anchoring bias',
-          'Framing effect',
-        ],
-        correct: 0,
-        explanation: 'Confirmation bias is the tendency to search for, interpret, favor, and recall information in a way that confirms one\'s preexisting beliefs or hypotheses. Under pressure, this can lead to tunnel vision and poor decision-making by ignoring contradictory evidence.',
-      },
     },
   },
   {
@@ -2573,17 +2056,6 @@ A strong organizational culture plays a critical role in fostering resilience. O
 **Key Concept**: Organizational resilience encompasses anticipation, absorption, recovery, and adaptation, underpinned by a strong culture that fosters learning and psychological safety.`,
       keyTakeaway: 'Organizational resilience is a dynamic capability built through proactive planning, robust absorption, efficient recovery, and continuous adaptation and learning.',
       actionItem: 'Identify one area where your team or organization could enhance its resilience (e.g., better contingency planning, clearer communication during stress, post-event learning). Brainstorm one concrete step to improve it.',
-      quiz: {
-        question: 'Which of the following is NOT typically considered a core component of organizational resilience?',
-        options: [
-          'Maximizing short-term profits regardless of long-term risk',
-          'Anticipation and preparedness for potential disruptions',
-          'Ability to absorb and resist initial shocks',
-          'Capacity for adaptation and transformation post-crisis',
-        ],
-        correct: 0,
-        explanation: 'Maximizing short-term profits at the expense of long-term risk management often undermines resilience by neglecting investments in preparedness, redundancy, or adaptive capabilities. The other options are all critical components of a resilient organization.',
-      },
     },
   },
   {
@@ -2623,17 +2095,6 @@ Addressing adaptive challenges is inherently uncomfortable because it requires c
 **Key Concept**: Adaptive challenges demand shifts in beliefs and behaviors, and adaptive leaders mobilize others to do this difficult work rather than providing ready-made solutions.`,
       keyTakeaway: 'Adaptive challenges require a fundamental shift in values and behaviors, and adaptive leaders facilitate this change by creating a safe environment for difficult work, not by providing easy answers.',
       actionItem: 'Think of a persistent problem in your life or work. Is it a technical problem or an adaptive challenge? How would your approach change if you viewed it through the adaptive lens?',
-      quiz: {
-        question: 'According to Ronald Heifetz, what is a key characteristic of an adaptive challenge?',
-        options: [
-          'It requires people to change their values, beliefs, or habits.',
-          'It has a clear solution that can be implemented by experts.',
-          'It can be solved quickly with existing resources and knowledge.',
-          'It primarily involves optimizing an established process.',
-        ],
-        correct: 0,
-        explanation: 'Adaptive challenges are fundamentally different from technical problems because they require a shift in people\'s mindsets, values, and behaviors, not just the application of existing expertise. They often involve discomfort and a period of learning and experimentation.',
-      },
     },
   },
   {
@@ -2669,17 +2130,6 @@ Your goal isn't to solve the entire problem immediately, but to establish a clea
 **Key Concept**: Navigating ambiguity requires proactive information gathering, transparent and empathetic communication, rapid team mobilization, and a flexible decision-making framework that can pivot as new information emerges.`,
       keyTakeaway: 'In ambiguous situations, leaders must proactively gather information, communicate transparently, mobilize diverse teams, and employ flexible decision frameworks to initiate an adaptive response.',
       actionItem: 'Write down your initial 3-5 actions you would take as the CEO in the "Quantum Leap" scenario, including who you\'d involve and what you\'d aim to achieve with each action.',
-      quiz: {
-        question: 'In the "Quantum Leap" scenario, what is the most critical immediate action for the CEO to take to effectively navigate the ambiguity?',
-        options: [
-          'Convene a small, trusted group of senior leaders to rapidly assess the situation and plan immediate communication and information gathering.',
-          'Immediately announce to all employees that the rumors are unfounded to prevent panic, even without full confirmation.',
-          'Initiate a massive, immediate shift in R&D focus towards quantum computing, diverting all resources.',
-          'Issue a press release denying all rumors and threatening legal action against the news outlet.',
-        ],
-        correct: 0,
-        explanation: 'In a highly ambiguous and high-stakes situation, the most critical first step is to gather reliable information and establish a clear, controlled internal response. Convening a core team allows for rapid assessment, strategic communication planning, and a coordinated approach to verify the leak without causing further internal or external chaos. Premature announcements or drastic shifts without verified information can exacerbate the crisis.',
-      },
     },
   },
   {
@@ -2714,17 +2164,6 @@ Both turnaround and post-crisis recovery demand immense courage, unwavering comm
 **Key Concept**: Turnaround leadership focuses on strategic renewal from decline, while post-crisis recovery emphasizes stabilization, rebuilding, learning, and psychological healing after a specific disruptive event. Both require strong vision, decisive action, and empathetic communication.`,
       keyTakeaway: 'Turnaround leadership and post-crisis recovery are distinct yet related processes that demand strategic vision, decisive action, and empathetic communication to stabilize, rebuild, and foster learning for future resilience.',
       actionItem: 'Consider a company that successfully underwent a turnaround (e.g., Apple under Steve Jobs, Starbucks under Howard Schultz). What were 2-3 key leadership actions that contributed to their recovery?',
-      quiz: {
-        question: 'Which of the following is a primary focus of the "Learning and Adapting" phase in post-crisis recovery?',
-        options: [
-          'Analyzing what went wrong and right to enhance future resilience and update strategies.',
-          'Implementing immediate cost-cutting measures to stop financial losses.',
-          'Dismissing all employees involved in the crisis to rebuild trust.',
-          'Returning to pre-crisis operational procedures without any changes.',
-        ],
-        correct: 0,
-        explanation: 'The "Learning and Adapting" phase is crucial for long-term resilience. It involves a thorough review of the crisis, identifying lessons learned, and implementing changes to policies, procedures, and strategies to prevent recurrence and improve future responses. Simply returning to old ways or punishing individuals without systemic learning would undermine recovery.',
-      },
     },
   },
   {
@@ -2758,17 +2197,6 @@ The lessons learned from managing chaos and guiding adaptation are invaluable. T
 **Key Takeaway**: Crisis and adaptive leadership are intertwined, fostering both organizational resilience and profound personal growth by demanding courage, empathy, and a commitment to continuous learning and transformation.`,
       keyTakeaway: 'Crisis and adaptive leadership are interconnected practices that foster organizational resilience and significant personal growth through navigating adversity, making tough decisions, and embracing continuous learning.',
       actionItem: 'Reflect on a personal or professional challenge you\'ve faced. How did it contribute to your personal growth as a leader? What specific skills or insights did you gain?',
-      quiz: {
-        question: 'How do crisis leadership and adaptive leadership often intersect?',
-        options: [
-          'A crisis can expose underlying adaptive challenges that require fundamental change.',
-          'They are completely separate disciplines with no practical overlap.',
-          'Adaptive leadership is only necessary after a crisis is fully resolved.',
-          'Crisis leadership always involves solving technical problems, never adaptive ones.',
-        ],
-        correct: 0,
-        explanation: 'Often, a crisis acts as a catalyst, revealing deeper, systemic adaptive challenges that an organization might have been avoiding. Successfully navigating the immediate crisis allows leaders to then address these underlying adaptive issues, making the organization more resilient in the long run.',
-      },
     },
   },
   {
@@ -2811,17 +2239,6 @@ This challenge requires you to integrate all the concepts from this level: rapid
 **Key Concept**: Effective leadership in complex disruptions requires a simultaneous focus on immediate crisis stabilization, diagnosing and mobilizing adaptive change, and building long-term organizational resilience through learning and ethical transformation.`,
       keyTakeaway: 'Successfully navigating a complex disruption requires integrating immediate crisis response with strategic adaptive leadership, focusing on ethical transformation and long-term resilience building.',
       actionItem: 'Outline your 3 most critical immediate actions and 3 most critical long-term adaptive strategies for the "AI Ethics Backlash" scenario. Be specific about the "what" and "why."',
-      quiz: {
-        question: 'In the "AI Ethics Backlash" challenge, which action best demonstrates an adaptive leadership approach to the underlying problem?',
-        options: [
-          'Launching an independent external audit to thoroughly investigate the alleged bias and recommend systemic changes to AI development processes.',
-          'Immediately firing the CTO and data science team to signal accountability and deflect public criticism.',
-          'Issuing a press release denying all allegations and threatening legal action against the whistleblower.',
-          'Temporarily shutting down "HealPredict" and waiting for the controversy to subside before relaunching.',
-        ],
-        correct: 0,
-        explanation: 'An independent external audit addresses the adaptive challenge by seeking to understand the root causes of the bias, which likely involve systemic issues in data, algorithms, or development culture. It signals a willingness to learn, change, and hold the organization accountable, rather than just solving a technical problem or deflecting blame. This approach mobilizes the organization to do the hard work of change.',
-      },
     },
   },
 ];
@@ -2855,17 +2272,6 @@ Crucially, this exploration is grounded in a strong ethical framework. Power wit
 Prepare to challenge your perceptions and develop a more sophisticated toolkit for leadership in the real world.`,
       keyTakeaway: 'Understanding power, politics, and ethics is fundamental for any leader seeking to achieve impact and drive positive change with integrity.',
       actionItem: 'Reflect on a time you observed organizational politics at play. Was it positive or negative? How did it affect outcomes?',
-      quiz: {
-        question: 'According to Jeffrey Pfeffer\'s perspective on leadership, what is a fundamental reality that leaders must confront?',
-        options: [
-          'Power is a fundamental reality of organizational life.',
-          'Innovation is the sole driver of organizational success.',
-          'Strict adherence to formal hierarchies is always optimal.',
-          'Organizational politics are inherently negative and should be avoided.',
-        ],
-        correct: 0,
-        explanation: 'Jeffrey Pfeffer emphasizes that power is a fundamental and unavoidable aspect of organizational life, and leaders must understand and engage with it effectively. While innovation and formal structures are important, ignoring power dynamics is detrimental.',
-      },
     },
   },
   {
@@ -2892,17 +2298,6 @@ Leaders often possess a combination of these power bases. While legitimate, rewa
 **Key Concept**: Understanding the different bases of power helps leaders diagnose influence dynamics and choose appropriate strategies for ethical persuasion and leadership.`,
       keyTakeaway: 'Leaders utilize various power bases, including legitimate, reward, coercive, expert, and referent power, with personal power (expert and referent) often leading to more positive and sustainable outcomes.',
       actionItem: 'Identify a leader you admire. Which types of power do they primarily use to influence others? How do they leverage them?',
-      quiz: {
-        question: 'A project manager is highly respected by their team due to their deep technical knowledge and ability to solve complex problems. Which type of power are they primarily demonstrating?',
-        options: [
-          'Expert Power',
-          'Legitimate Power',
-          'Coercive Power',
-          'Reward Power',
-        ],
-        correct: 0,
-        explanation: 'Expert power is derived from a person\'s specialized knowledge, skills, or experience. The project manager\'s deep technical knowledge and problem-solving abilities are classic examples of expert power, which earns respect and facilitates influence.',
-      },
     },
   },
   {
@@ -2930,17 +2325,6 @@ Jeffrey Pfeffer, in his book *Power: Why Some People Have It—and Others Don't*
 **Key Concept**: Political savvy is an ethical leadership competence that involves understanding organizational dynamics, building relationships, and communicating strategically to achieve desired outcomes.`,
       keyTakeaway: 'Political savvy is an ethical leadership skill focused on understanding informal organizational dynamics, building networks, and strategically communicating to drive positive change.',
       actionItem: 'Identify a project or initiative you\'re working on. Who are the key stakeholders, and what are their individual interests or potential objections? How can you strategically engage them?',
-      quiz: {
-        question: 'Which of the following best describes ethical political savvy for a leader?',
-        options: [
-          'Understanding informal organizational dynamics and building alliances to achieve positive goals.',
-          'Manipulating situations and individuals for personal gain.',
-          'Strictly adhering to formal protocols and ignoring informal networks.',
-          'Avoiding any involvement in organizational discussions outside of formal meetings.',
-        ],
-        correct: 0,
-        explanation: 'Ethical political savvy involves being perceptive about informal power structures and relationships, and then using this understanding to build support and influence for organizational goals, not personal manipulation. It\'s about effective, principled influence.',
-      },
     },
   },
   {
@@ -2972,17 +2356,6 @@ A study by Paul J. Zak, a professor at Claremont Graduate University, published 
 **Key Concept**: Ethical leadership, characterized by integrity, transparency, and fairness, is the fundamental driver of trust, which in turn enhances employee engagement, performance, and overall organizational success.`,
       keyTakeaway: 'Ethical leadership, built on integrity, transparency, and consistent behavior, is crucial for fostering trust, which directly impacts employee engagement, productivity, and organizational health.',
       actionItem: 'Reflect on a time you felt trust was high in a team or organization. What specific behaviors contributed to that trust? How can you emulate them?',
-      quiz: {
-        question: 'According to research, which factor is strongly correlated with higher employee satisfaction and commitment in organizations?',
-        options: [
-          'Ethical leadership',
-          'Sole reliance on coercive power',
-          'Strictly hierarchical decision-making',
-          'Minimizing transparency in operations',
-        ],
-        correct: 0,
-        explanation: 'Research consistently shows that ethical leadership, characterized by moral principles and integrity, is strongly correlated with positive outcomes like employee satisfaction, commitment, and organizational performance. The other options tend to have negative impacts on these metrics.',
-      },
     },
   },
   {
@@ -3024,17 +2397,6 @@ Consider a current project or task where accountability is crucial.
 3.  **Action Plan**: Outline 2-3 specific actions you could take to empower your team members and foster their ownership, rather than just demanding results. Focus on how you can *serve* their needs to help them achieve accountability.`,
       keyTakeaway: 'Servant leadership, by prioritizing the growth and well-being of team members, inherently fosters a culture of accountability where individuals feel empowered and responsible for outcomes.',
       actionItem: 'Identify one specific way you can apply a servant leadership principle (e.g., active listening, empathy, commitment to growth) in your interactions with a team member this week to boost their accountability.',
-      quiz: {
-        question: 'Which of the following is a core principle of servant leadership, as defined by Robert K. Greenleaf?',
-        options: [
-          'Prioritizing the growth and well-being of others.',
-          'Exercising absolute control and authority over subordinates.',
-          'Focusing solely on maximizing profit margins.',
-          'Delegating all responsibilities without offering support.',
-        ],
-        correct: 0,
-        explanation: 'Robert K. Greenleaf\'s concept of servant leadership is fundamentally about the leader\'s primary motivation to serve others, focusing on their growth, well-being, and empowerment. This contrasts with traditional hierarchical models that emphasize control.',
-      },
     },
   },
   {
@@ -3066,17 +2428,6 @@ Leaders can foster moral courage by openly discussing ethical dilemmas, celebrat
 **Key Concept**: Whistleblowing serves as a vital safeguard against organizational misconduct, demanding significant moral courage from individuals, while ethical leaders must actively cultivate an environment that supports internal reporting and protects those who speak up.`,
       keyTakeaway: 'Whistleblowing is a crucial act of moral courage that exposes organizational wrongdoing, and ethical leaders must foster cultures that encourage internal reporting and protect those who speak up.',
       actionItem: 'Research a well-known whistleblower case. What were the ethical dilemmas involved? What risks did the whistleblower face, and what was the ultimate impact of their actions?',
-      quiz: {
-        question: 'What is "moral courage" in the context of ethical leadership and whistleblowing?',
-        options: [
-          'The willingness to act on one\'s ethical beliefs despite potential personal cost or opposition.',
-          'The ability to effectively manipulate organizational politics for personal gain.',
-          'Strict adherence to company policy, regardless of ethical implications.',
-          'The capacity to remain silent when witnessing unethical behavior to avoid conflict.',
-        ],
-        correct: 0,
-        explanation: 'Moral courage is defined as the willingness to uphold one\'s ethical beliefs and values, even when it entails significant personal risk, opposition, or social disapproval. It is fundamental for whistleblowing and strong ethical leadership.',
-      },
     },
   },
   {
@@ -3103,17 +2454,6 @@ Consider a situation where you possess significant legitimate power, but exercis
 Leadership in the real world demands not just knowledge, but also wisdom, empathy, and courage. By reflecting on these complex intersections, you hone your ethical compass and prepare yourself to lead with greater integrity and impact.`,
       keyTakeaway: 'Navigating ethical dilemmas at the intersection of power and politics requires careful reflection, a strong moral compass, and the courage to align actions with values, even in complex situations.',
       actionItem: 'Choose one of the reflection prompts above and write down your thoughts and a potential action plan for a similar future scenario. Consider sharing your reflections with a trusted mentor.',
-      quiz: {
-        question: 'When an ethical leader faces a dilemma where organizational pressures conflict with personal values, what is a key aspect of navigating this situation effectively?',
-        options: [
-          'Careful reflection and aligning actions with a strong moral compass.',
-          'Prioritizing organizational demands exclusively to avoid conflict.',
-          'Delegating the ethical decision to a subordinate to avoid personal responsibility.',
-          'Ignoring the conflict, hoping it resolves itself over time.',
-        ],
-        correct: 0,
-        explanation: 'Navigating ethical dilemmas requires careful reflection, a strong moral compass, and the courage to align actions with values. Prioritizing organizational demands exclusively or avoiding the decision are not characteristics of ethical leadership.',
-      },
     },
   },
   {
@@ -3144,17 +2484,6 @@ Develop a strategic plan outlining how you, as Sarah, would navigate this comple
 Outline your approach, including specific actions and communication strategies.`,
       keyTakeaway: 'Effectively navigating complex organizational scenarios requires integrating ethical leadership, understanding power dynamics, and applying political savvy to achieve principled outcomes.',
       actionItem: 'Write a detailed strategic plan for Sarah, including specific actions, communication points, and contingency plans for the scenario described above. Consider who you would talk to and what evidence you would present.',
-      quiz: {
-        question: 'In the "Green Initiative" dilemma, what is the most ethical and politically savvy first step Sarah could take to address Mark\'s resistance to switching vendors?',
-        options: [
-          'Gather additional data on the long-term reputational and financial risks of staying with the current vendor, and present it to Mark and your manager framed around business value.',
-          'Immediately escalate the issue to the CEO, bypassing Mark and your direct manager.',
-          'Publicly expose the vendor\'s environmental infraction to force EcoCorp\'s hand.',
-          'Confront Mark aggressively, demanding he comply with ethical standards.',
-        ],
-        correct: 0,
-        explanation: 'Gathering data and framing the argument around business value (reputational and financial risks) is both ethical and politically savvy. It respects Mark\'s cost-cutting focus while highlighting the ethical imperative. Escalation or confrontation should be later resorts, as they risk alienating key stakeholders and could jeopardize the initiative.',
-      },
     },
   },
 ];
@@ -3190,17 +2519,6 @@ Developing others also plays a critical role in **succession planning** and buil
 This level will equip you with practical frameworks, communication strategies, and a deeper understanding of how to effectively guide, support, and challenge your team members to achieve their personal and professional best. We'll explore how to give impactful feedback, structure developmental conversations, and build a culture where growth is a continuous journey.`,
       keyTakeaway: 'Effective leaders act as coaches and mentors, empowering individuals and fostering a culture of continuous development that drives organizational success and resilience.',
       actionItem: 'Reflect on a time you received truly impactful coaching or mentoring. What made it effective? How did it change your perspective or actions?',
-      quiz: {
-        question: 'What is a primary distinction between coaching and mentoring?',
-        options: [
-          'Coaching is typically short-term and goal-focused, while mentoring is long-term and career-focused.',
-          'Mentoring always involves a financial transaction, whereas coaching is always pro bono.',
-          'Coaching is only for senior executives, and mentoring is exclusively for entry-level employees.',
-          'Coaching focuses on past mistakes, while mentoring focuses on future aspirations.',
-        ],
-        correct: 0,
-        explanation: 'Coaching is generally focused on specific goals, skill development, and often shorter-term outcomes, helping individuals find their own solutions. Mentoring is a longer-term relationship focused on broader career guidance, professional development, and sharing experiences.',
-      },
     },
   },
   {
@@ -3235,17 +2553,6 @@ Another valuable framework is the **CLEAR Model**, developed by Peter Hawkins. I
 Both GROW and CLEAR provide a structured yet flexible approach to coaching, ensuring that conversations are productive, focused, and ultimately lead to tangible progress for the coachee. While GROW is often favored for its directness in problem-solving, CLEAR adds a layer of relationship building and continuous review, making it excellent for developing sustained growth. Mastering these frameworks allows leaders to facilitate powerful developmental conversations, helping their team members unlock their potential more effectively.`,
       keyTakeaway: 'Coaching frameworks like GROW and CLEAR provide structured approaches to guide individuals through goal setting, problem-solving, and action planning, fostering self-discovery and commitment.',
       actionItem: 'Choose a personal or professional goal you have. Walk yourself through the GROW model, writing down your responses for Goal, Reality, Options, and Will.',
-      quiz: {
-        question: 'Which stage of the GROW model focuses on brainstorming various potential solutions or courses of action?',
-        options: [
-          'Options',
-          'Goal',
-          'Reality',
-          'Will',
-        ],
-        correct: 0,
-        explanation: 'The "Options" stage of the GROW model is where the coachee, guided by the coach, brainstorms and explores a wide range of potential solutions, strategies, or courses of action to achieve their stated goal.',
-      },
     },
   },
   {
@@ -3280,17 +2587,6 @@ Organizations can foster these valuable relationships by:
 Both mentoring and sponsorship are powerful mechanisms for talent development and retention. Leaders who actively engage in these roles not only contribute to individual success but also build a more inclusive, capable, and resilient workforce, ensuring a robust pipeline of future leaders.`,
       keyTakeaway: 'Mentoring provides long-term guidance and wisdom, while sponsorship involves active advocacy and promotion by a senior leader, both being crucial for career advancement and organizational talent development.',
       actionItem: 'Identify someone in your professional network who has significantly helped your career. Was it more like a mentor or a sponsor? How did their support impact you?',
-      quiz: {
-        question: 'What is the primary difference between a mentor and a sponsor?',
-        options: [
-          'A sponsor actively advocates for a protégé behind closed doors, while a mentor primarily provides guidance and advice.',
-          'A mentor provides financial support, while a sponsor provides emotional support.',
-          'Sponsors are always external consultants, while mentors are always internal colleagues.',
-          'Mentors focus on short-term tasks, while sponsors focus on long-term personal goals.',
-        ],
-        correct: 0,
-        explanation: 'A sponsor uses their influence to advocate for and promote a protégé within the organization, often behind the scenes, actively opening doors. A mentor, in contrast, offers advice, guidance, and shares their experiences to help a mentee develop.',
-      },
     },
   },
   {
@@ -3326,17 +2622,6 @@ Key principles for delivering developmental feedback:
 Psychological safety is paramount. Research by Amy Edmondson, a professor at Harvard Business School, highlights that teams with high psychological safety are more likely to admit mistakes, seek feedback, and experiment with new ideas, all of which are critical for learning and growth. Leaders must create an environment where individuals feel safe to receive feedback without fear of reprisal or judgment. By mastering the art of feedback, leaders empower their teams to continuously learn, adapt, and excel.`,
       keyTakeaway: 'Mastering feedback involves delivering timely, specific, and actionable observations about behavior and its impact, fostering a growth mindset and psychological safety.',
       actionItem: 'Think of a recent situation where you could have given someone constructive feedback. Mentally (or actually) rehearse delivering it using the SBI model.',
-      quiz: {
-        question: 'According to the SBI (Situation-Behavior-Impact) feedback model, what should the "Impact" component focus on?',
-        options: [
-          'Explaining the effect of the behavior on you, the team, or the project.',
-          'Describing the specific time and place the behavior occurred.',
-          'Suggesting what the person should do differently in the future.',
-          'Judging the person\'s character or intentions.',
-        ],
-        correct: 0,
-        explanation: 'The "Impact" component of the SBI model focuses on describing the consequences or effects of the observed behavior on others, the team, or the overall outcome. It helps the recipient understand the significance of their actions.',
-      },
     },
   },
   {
@@ -3369,17 +2654,6 @@ Building a talent pipeline involves several key steps:
 Building a talent pipeline is an ongoing investment. It requires foresight, commitment from senior leadership, and a culture that values continuous learning and development. By proactively nurturing your talent, you not only prepare individuals for future roles but also foster a highly engaged, capable, and future-ready workforce. This strategic approach ensures your organization is resilient and agile, ready to face tomorrow's challenges with confidence.`,
       keyTakeaway: 'Building a robust talent pipeline involves identifying critical roles, assessing high-potential employees, creating individualized development plans with stretch assignments, and providing continuous support and feedback.',
       actionItem: 'For a team you lead or are part of, list 2-3 individuals who you believe have high potential for future leadership roles. Brainstorm specific development actions (e.g., a stretch assignment, a mentor connection, a training course) for each of them over the next 6-12 months.',
-      quiz: {
-        question: 'Which of the following is NOT a primary component of building an effective talent pipeline?',
-        options: [
-          'Exclusively hiring external candidates for all senior roles.',
-          'Identifying critical roles and their required competencies.',
-          'Creating individual development plans with stretch assignments for high-potential employees.',
-          'Providing ongoing coaching, mentoring, and diverse experiences.',
-        ],
-        correct: 0,
-        explanation: 'An effective talent pipeline focuses on developing internal talent to fill critical roles. Exclusively hiring externally for all senior roles defeats the purpose of building an internal talent pipeline and can be more costly and less sustainable.',
-      },
     },
   },
   {
@@ -3421,17 +2695,6 @@ Companies like General Electric, particularly under Jack Welch, were renowned fo
 By investing in robust succession planning, leaders ensure the continuity of their organization, nurture a resilient talent pool, and proactively develop the next generation of leaders, securing a sustainable future.`,
       keyTakeaway: 'Succession planning is a strategic process of identifying and developing internal talent to fill critical leadership roles, ensuring business continuity and fostering a culture of proactive development.',
       actionItem: 'Research how a major company (e.g., General Electric, Apple, or a prominent company in your industry) approaches succession planning. What are their key strategies?',
-      quiz: {
-        question: 'What is a key benefit of effective succession planning?',
-        options: [
-          'Ensuring business continuity and mitigating leadership gaps.',
-          'Eliminating the need for any external hires in the future.',
-          'Guaranteed promotions for all high-potential employees.',
-          'Reducing all employee turnover to zero.',
-        ],
-        correct: 0,
-        explanation: 'A primary benefit of effective succession planning is ensuring business continuity by proactively identifying and developing internal talent to fill critical roles, thereby mitigating the risks associated with unexpected leadership departures.',
-      },
     },
   },
   {
@@ -3470,17 +2733,6 @@ Building a coaching culture requires a top-down and bottom-up approach:
 A true coaching culture is a continuous journey, not a destination. It transforms the leader's role from a director to a facilitator, empowering every individual to take ownership of their development and contribute their best. This shift creates a more resilient, innovative, and human-centric organization.`,
       keyTakeaway: 'A coaching culture integrates developmental conversations and empowerment into daily leadership, fostering engagement, performance, and continuous learning across the organization.',
       actionItem: 'Consider one specific change you could make in your team or department to encourage more coaching-oriented conversations (e.g., dedicating 10 minutes in team meetings for peer coaching, asking more open-ended questions in 1:1s).',
-      quiz: {
-        question: 'Which of the following is a key characteristic of a strong coaching culture?',
-        options: [
-          'Coaching is a pervasive leadership style where development is integrated into daily operations.',
-          'Coaching is exclusively outsourced to external consultants.',
-          'All decisions are made by senior leadership without team input.',
-          'Mistakes are strictly penalized to ensure high standards.',
-        ],
-        correct: 0,
-        explanation: 'In a strong coaching culture, coaching is not just a formal program but an embedded leadership style, where leaders regularly engage in developmental conversations, empower their teams, and prioritize continuous learning and growth.',
-      },
     },
   },
   {
@@ -3515,17 +2767,6 @@ This scenario requires you to synthesize various coaching techniques. Effective 
 By thoughtfully addressing these points, you'll demonstrate your ability to apply comprehensive coaching strategies to support a leader's growth. This kind of nuanced, strategic coaching is what truly differentiates impactful leaders and enables organizations to thrive.`,
       keyTakeaway: 'Executive coaching requires a comprehensive approach, integrating frameworks, effective feedback, and tailored development plans to address specific challenges and foster leadership growth.',
       actionItem: 'Draft a brief "coaching contract" or agreement for a hypothetical executive like Alex, outlining initial objectives, confidentiality, and expected outcomes of the coaching relationship.',
-      quiz: {
-        question: 'In the executive coaching scenario with Alex, what would be the MOST crucial initial step to build rapport and understand Alex\'s perspective?',
-        options: [
-          'Actively listening to Alex\'s self-assessment and understanding their current challenges and goals.',
-          'Immediately presenting Alex with a detailed 90-day action plan based on their manager\'s feedback.',
-          'Telling Alex precisely what they need to change to get the VP role.',
-          'Focusing solely on Alex\'s technical achievements to boost their confidence.',
-        ],
-        correct: 0,
-        explanation: 'Building rapport and understanding the coachee\'s perspective through active listening and open-ended questions is fundamental. Starting with Alex\'s self-assessment and goals ensures the coaching is relevant and fosters trust, which is crucial before addressing challenging feedback.',
-      },
     },
   },
 ];
@@ -3561,17 +2802,6 @@ Over the next lessons, we will delve into these critical aspects, providing fram
 **Key Concept**: Leadership Mastery involves moving beyond operational execution to strategic influence, ethical guidance, and intentional legacy creation, integrating personal philosophy with public impact.`,
       keyTakeaway: 'Leadership Mastery and Legacy focuses on elevating your leadership to a strategic, influential, and enduring force, guided by a clear personal philosophy and a vision for lasting impact.',
       actionItem: 'Reflect on a leader, past or present, whose legacy you admire. What specific actions or qualities contributed to their lasting impact?',
-      quiz: {
-        question: 'What is a core distinction of "Leadership Mastery & Legacy" compared to earlier leadership stages?',
-        options: [
-          'It focuses on short-term project management and team efficiency.',
-          'It primarily emphasizes day-to-day operational oversight and task delegation.',
-          'It involves synthesizing skills to achieve long-term influence, strategic vision, and lasting impact.',
-          'It is solely about personal career advancement and individual achievements.',
-        ],
-        correct: 2,
-        explanation: 'Leadership Mastery & Legacy moves beyond immediate operational concerns to focus on the broader, long-term impact of a leader\'s actions, including strategic vision, shaping culture, and leaving an enduring mark.',
-      },
     },
   },
   {
@@ -3602,17 +2832,6 @@ Creating your philosophy is an iterative process. It's not a one-time exercise b
 **Key Concept**: A personal leadership philosophy is a foundational statement of your core values, vision, and principles, providing consistency, authenticity, and guidance for all leadership decisions and actions.`,
       keyTakeaway: 'Articulating your personal leadership philosophy provides a clear compass for consistent, authentic decision-making and empowers you to lead with purpose and impact.',
       actionItem: 'Begin drafting your personal leadership philosophy by listing 3-5 core values that are non-negotiable for you as a leader, and then consider a one-sentence vision for your leadership.',
-      quiz: {
-        question: 'Which of the following best describes the primary purpose of a personal leadership philosophy?',
-        options: [
-          'To serve as a rigid set of rules that cannot be adapted.',
-          'To provide a consistent compass for decision-making and actions, rooted in core values and vision.',
-          'To solely dictate the specific tasks and responsibilities of team members.',
-          'To act as a public relations statement for external stakeholders only.',
-        ],
-        correct: 1,
-        explanation: 'A personal leadership philosophy provides a consistent framework for a leader\'s actions, ensuring decisions align with their core values and vision, thus fostering authenticity and trust. It\'s a living guide, not a rigid set of rules.',
-      },
     },
   },
   {
@@ -3654,17 +2873,6 @@ Hewlett's research, published in her book *Executive Presence: The Missing Link 
 **Key Concept**: Executive presence is a combination of gravitas (confidence, integrity, decisiveness), communication (clarity, persuasion, listening), and appearance (professionalism, poise) that enables a leader to inspire confidence and influence others effectively.`,
       keyTakeaway: 'Mastering executive presence requires developing gravitas, refining communication skills, and maintaining a professional appearance to project confidence, credibility, and influence.',
       actionItem: 'Identify one specific aspect of your gravitas (e.g., decisiveness, composure) or communication (e.g., active listening, public speaking) you want to improve. Create a small, actionable step you can take this week to practice it.',
-      quiz: {
-        question: 'According to Sylvia Ann Hewlett\'s research, which component accounts for the largest percentage of executive presence?',
-        options: [
-          'Appearance and professional attire.',
-          'Strong communication and oratory skills.',
-          'Gravitas, encompassing confidence, integrity, and decisiveness.',
-          'Networking abilities and social connections.',
-        ],
-        correct: 2,
-        explanation: 'Sylvia Ann Hewlett\'s research indicates that gravitas is the most significant component of executive presence, accounting for over 60%. It represents the weight and substance of a leader\'s character, influencing how they are perceived in terms of confidence, integrity, and decisiveness.',
-      },
     },
   },
   {
@@ -3703,17 +2911,6 @@ Becoming a thought leader isn't about self-promotion; it's about genuinely contr
 **Key Concept**: Thought leadership involves cultivating deep expertise, developing unique insights, and effectively sharing these ideas through various platforms to influence and shape the discourse within a specific industry or field.`,
       keyTakeaway: 'To become a thought leader, cultivate deep expertise, develop unique insights, and actively share your perspectives through various channels to influence and shape your industry.',
       actionItem: 'Identify a specific niche or challenge within your industry where you believe there\'s a gap in current thinking. Brainstorm one unique perspective or solution you could offer that hasn\'t been widely discussed.',
-      quiz: {
-        question: 'Which action is most central to becoming a recognized thought leader?',
-        options: [
-          'Consistently repeating well-established industry best practices.',
-          'Focusing solely on internal organizational improvements without external sharing.',
-          'Cultivating deep expertise, developing unique insights, and actively sharing them to influence a field.',
-          'Attending every industry conference without presenting or contributing.',
-        ],
-        correct: 2,
-        explanation: 'Thought leadership is defined by the ability to influence a field through unique ideas and insights. This requires not only deep expertise but also the active dissemination and sharing of those insights to a broader audience, thereby shaping the conversation and direction of the domain.',
-      },
     },
   },
   {
@@ -3752,17 +2949,6 @@ Developing the skills for board-level leadership means cultivating a broader, mo
 **Key Concept**: Board-level leadership focuses on governance, strategic oversight, and long-term organizational health, requiring a shift from operational execution to stewardship, independent judgment, and accountability for fiduciary duties and strategic direction.`,
       keyTakeaway: 'Board-level leadership is distinct from operational management, focusing on governance, strategic oversight, risk management, and ensuring the long-term health and ethical conduct of the organization.',
       actionItem: 'Research the board of directors of a publicly traded company or a major non-profit organization that interests you. Identify the diverse backgrounds of its members and hypothesize how their collective expertise contributes to the board\'s oversight and strategic function.',
-      quiz: {
-        question: 'What is a primary distinction between operational leadership and board-level leadership?',
-        options: [
-          'Operational leadership focuses on long-term strategic vision, while board leadership manages daily tasks.',
-          'Operational leadership is solely responsible for financial stewardship, while board leadership handles public relations.',
-          'Board-level leadership primarily focuses on governance, strategic oversight, and long-term organizational health, while operational leadership executes daily strategy.',
-          'Operational leadership involves appointing the CEO, while board leadership implements specific projects.',
-        ],
-        correct: 2,
-        explanation: 'Board-level leadership operates at a higher, more strategic plane, focusing on governance, oversight, and the organization\'s long-term direction. Operational leadership, conversely, is responsible for the day-to-day execution of strategy and management of resources to achieve short-term and medium-term goals.',
-      },
     },
   },
   {
@@ -3803,17 +2989,6 @@ Your leadership brand is about your present influence, while your legacy is abou
 **Key Concept**: A leadership brand is the authentic and consistent reputation a leader cultivates through their values, actions, and impact, while legacy is the enduring positive mark they intentionally leave on people, organizations, and society.`,
       keyTakeaway: 'Intentionally cultivate your leadership brand by aligning your actions with your values and strategically plan your legacy by focusing on the lasting positive impact you wish to leave on people and organizations.',
       actionItem: 'Write down 3-5 keywords you want people to associate with your leadership brand. Then, draft a short sentence describing the ultimate legacy you aspire to leave in your professional life.',
-      quiz: {
-        question: 'What is the primary difference between a "leadership brand" and a "leadership legacy"?',
-        options: [
-          'A leadership brand is only for external perception, while legacy is internal.',
-          'A leadership brand is about your present reputation and influence, while legacy is about the enduring impact you leave after a role or career.',
-          'A leadership brand is about financial success, and legacy is about social impact.',
-          'A leadership brand is static, while legacy is constantly changing.',
-        ],
-        correct: 1,
-        explanation: 'Your leadership brand is your current professional identity and reputation, shaping how you are perceived and influencing your present interactions. Your legacy, however, refers to the lasting, enduring impact you leave behind on people, organizations, or society, often realized long after your direct involvement has ended.',
-      },
     },
   },
   {
@@ -3844,17 +3019,6 @@ Cultivating wisdom ensures that your leadership remains relevant, ethical, and i
 **Key Concept**: Wisdom in leadership is cultivated through continuous learning, reflection on experience (especially failures), empathy, strong ethical foundations, and humility, enabling leaders to make sound, foresightful decisions for the greater good.`,
       keyTakeaway: 'Cultivating leadership wisdom requires continuous learning, reflection on experience, empathy, and a strong ethical foundation, enabling adaptable and impactful decision-making throughout your leadership journey.',
       actionItem: 'Identify one area of your leadership where you recently faced a challenge or made a difficult decision. Spend 15 minutes reflecting on it: What did you learn? How would you approach it differently next time? What ethical considerations were most prominent?',
-      quiz: {
-        question: 'Which of the following is NOT typically considered a primary source of wisdom in leadership?',
-        options: [
-          'Continuous learning and seeking new knowledge.',
-          'Solely relying on past successes without critical reflection.',
-          'Empathy and understanding diverse stakeholder perspectives.',
-          'Reflection on challenging experiences and failures.',
-        ],
-        correct: 1,
-        explanation: 'While past successes are valuable, solely relying on them without critical reflection or openness to new learning can hinder the development of wisdom. Wisdom often comes from analyzing failures, adapting to new situations, and continuously seeking to improve, rather than resting on laurels.',
-      },
     },
   },
   {
@@ -3889,17 +3053,6 @@ This challenge is designed to simulate the multifaceted demands of leadership at
 **Key Concept**: Masterful leadership in complex challenges requires the holistic integration of personal philosophy, executive presence, strategic board engagement, thought leadership, and an intentional focus on brand and legacy to drive impactful, ethical, and sustainable transformation.`,
       keyTakeaway: 'The ultimate test of leadership mastery is the ability to integrate personal philosophy, executive presence, strategic insight, and a focus on legacy to navigate complex challenges and drive sustainable, positive transformation.',
       actionItem: 'Outline the first three actions you would take as the new CEO of InnovateCo to address the data breach, rebuild trust, and begin repositioning the company. Justify each action by connecting it to one or more of the leadership concepts covered in this level.',
-      quiz: {
-        question: 'In the InnovateCo scenario, what is the most critical initial step a master leader would take to address the crisis and rebuild trust?',
-        options: [
-          'Immediately announce new product launches to distract from the data breach.',
-          'Issue a brief, generic apology and wait for the news cycle to pass.',
-          'Demonstrate transparency and empathy, communicate a clear action plan, and engage stakeholders honestly.',
-          'Blame previous leadership and implement immediate, drastic layoffs without explanation.',
-        ],
-        correct: 2,
-        explanation: 'A master leader would prioritize transparency and empathy, acknowledging the breach, taking responsibility, and communicating a clear plan for remediation and prevention. This demonstrates executive presence, aligns with a strong leadership philosophy, and is crucial for rebuilding trust with all stakeholders, setting a foundation for a positive legacy.',
-      },
     },
   },
 ];

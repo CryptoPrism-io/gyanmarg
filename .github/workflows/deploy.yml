@@ -93,12 +93,12 @@ jobs:
       - name: Sync HTML and public files (revalidate)
         working-directory: ./app
         run: |
-          aws s3 sync dist/ "s3://${S3_BUCKET}/"             --exclude "assets/*" --exclude "*.html"             --cache-control "public,max-age=0,must-revalidate"
+          aws s3 sync dist/ "s3://${S3_BUCKET}/"             --exclude "assets/*" --exclude ".vite/*" --exclude "*.html"             --cache-control "public,max-age=0,must-revalidate"
           aws s3 sync dist/ "s3://${S3_BUCKET}/"             --exclude "*" --include "*.html"             --content-type "text/html; charset=utf-8"             --cache-control "public,max-age=0,must-revalidate"
 
       - name: Invalidate CloudFront (everything but hashed assets)
         run: |
-          aws cloudfront create-invalidation             --distribution-id "${CLOUDFRONT_DISTRIBUTION_ID}"             --paths "/" "/index.html" "/sw.js" "/manifest.json" "/*.html" "/*.txt" "/*.xml" "/icons/*"
+          aws cloudfront create-invalidation             --distribution-id "${CLOUDFRONT_DISTRIBUTION_ID}"             --paths "/" "/index.html" "/sw.js" "/precache.json" "/manifest.json" "/*.html" "/*.txt" "/*.xml" "/icons/*"
 
       - name: Show deployment URL
         run: echo "Deployed to ${ASSET_BASE}"

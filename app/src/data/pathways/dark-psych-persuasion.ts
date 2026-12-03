@@ -2,7 +2,7 @@ import type { PathwayLesson } from '@/types';
 
 export const persuasionLessons: PathwayLesson[] = [
   {
-    id: 'dp-pers-001',
+    id: 'dp-persu-001',
     title: 'The Science of Persuasion - Overview',
     type: 'concept',
     duration: 12,
@@ -53,7 +53,7 @@ Knowledge of persuasion can be intoxicating. As you learn these techniques, you 
     },
   },
   {
-    id: 'dp-pers-002',
+    id: 'dp-persu-002',
     title: 'Reciprocity - The Give to Get Principle',
     type: 'concept',
     duration: 14,
@@ -108,7 +108,7 @@ Use reciprocity to build genuine relationships. Give without expecting immediate
     },
   },
   {
-    id: 'dp-pers-003',
+    id: 'dp-persu-003',
     title: 'Commitment & Consistency - Foot in the Door',
     type: 'concept',
     duration: 13,
@@ -170,7 +170,7 @@ Use commitment and consistency to help people achieve their own goals. Help them
     },
   },
   {
-    id: 'dp-pers-004',
+    id: 'dp-persu-004',
     title: 'Social Proof - Following the Crowd',
     type: 'concept',
     duration: 14,
@@ -234,7 +234,7 @@ Use genuine social proof to help people make good decisions. Showcase real testi
     },
   },
   {
-    id: 'dp-pers-005',
+    id: 'dp-persu-005',
     title: 'Authority - Trusting Experts',
     type: 'concept',
     duration: 13,
@@ -307,7 +307,7 @@ If you have genuine expertise, don't be afraid to establish it. Credentials and 
     },
   },
   {
-    id: 'dp-pers-006',
+    id: 'dp-persu-006',
     title: 'Liking - The Friendship Factor',
     type: 'concept',
     duration: 12,
@@ -370,7 +370,7 @@ Genuine liking is built on authentic connection. Find real common ground. Give h
     },
   },
   {
-    id: 'dp-pers-007',
+    id: 'dp-persu-007',
     title: 'Scarcity - Fear of Missing Out',
     type: 'concept',
     duration: 14,
@@ -439,7 +439,7 @@ If you have genuinely limited resources or time constraints, communicate them ho
     },
   },
   {
-    id: 'dp-pers-008',
+    id: 'dp-persu-008',
     title: 'Unity - Shared Identity',
     type: 'concept',
     duration: 13,
@@ -515,7 +515,7 @@ Build genuine communities around shared values and mutual support. Use unity to 
     },
   },
   {
-    id: 'dp-pers-009',
+    id: 'dp-persu-009',
     title: 'Pre-Suasion - Setting the Stage',
     type: 'concept',
     duration: 15,
@@ -582,7 +582,7 @@ Use pre-suasion to help people access their best values and clearest thinking. S
     },
   },
   {
-    id: 'dp-pers-010',
+    id: 'dp-persu-010',
     title: 'Ethical vs Unethical Persuasion',
     type: 'concept',
     duration: 14,
@@ -670,7 +670,7 @@ The best persuasion creates genuine value for both parties. It helps people make
     },
   },
   {
-    id: 'dp-pers-011',
+    id: 'dp-persu-011',
     title: 'Detecting Persuasion Attempts',
     type: 'concept',
     duration: 14,
@@ -764,7 +764,7 @@ Detecting persuasion isn't about distrusting everyone. Most influence attempts a
     },
   },
   {
-    id: 'dp-pers-012',
+    id: 'dp-persu-012',
     title: 'Building Resistance to Persuasion',
     type: 'concept',
     duration: 15,
@@ -856,7 +856,7 @@ The ideal is calibrated openness: receptive to legitimate influence, resistant t
     },
   },
   {
-    id: 'dp-pers-013',
+    id: 'dp-persu-013',
     title: 'Persuasion in Advertising & Marketing',
     type: 'concept',
     duration: 14,
@@ -943,7 +943,7 @@ Ultimately, the question is always: Does this product provide genuine value for 
     },
   },
   {
-    id: 'dp-pers-014',
+    id: 'dp-persu-014',
     title: 'Persuasion in Negotiations',
     type: 'concept',
     duration: 15,
@@ -1034,7 +1034,7 @@ Most negotiations aren't one-time events. You'll interact with these people agai
     },
   },
   {
-    id: 'dp-pers-015',
+    id: 'dp-persu-015',
     title: 'Using Persuasion Ethically',
     type: 'concept',
     duration: 14,

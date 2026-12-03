@@ -137,18 +137,7 @@ With consistent training:
 **VO2 max is trainable at ANY age.**
       `,
       keyTakeaway: 'VO2 max is the strongest predictor of lifespan we have. Improving from the bottom 25% to top 25% is equivalent in mortality reduction to quitting smoking. It\'s trainable at any age.',
-      actionItem: 'Get a baseline VO2 max measurement (Apple Watch, Garmin, or fitness tracker estimate). Set a goal to improve by 10% over the next 3 months through Zone 2 training and weekly high-intensity intervals.',
-      quiz: {
-        question: 'Why is VO2 max considered the best predictor of longevity?',
-        options: [
-          'It measures flexibility',
-          'It reflects overall cardiovascular and metabolic health',
-          'It shows how fast you can run',
-          'It predicts cancer risk only'
-        ],
-        correct: 1,
-        explanation: 'VO2 max integrates cardiovascular health, mitochondrial function, and metabolic efficiency—making it the strongest single biomarker for predicting all-cause mortality.'
-      }
+      actionItem: 'Get a baseline VO2 max measurement (Apple Watch, Garmin, or fitness tracker estimate). Set a goal to improve by 10% over the next 3 months through Zone 2 training and weekly high-intensity intervals.'
     }
   },
   {
@@ -667,18 +656,7 @@ Autophagy = cells recycling damaged components
 - Listen to your body
       `,
       keyTakeaway: 'Time-restricted eating and periodic fasting trigger autophagy and metabolic benefits that don\'t occur when constantly fed. Start with a simple 12-hour eating window and gradually compress if beneficial.',
-      actionItem: 'Try a 12-hour eating window for 1 week (e.g., 8 AM - 8 PM). If you handle it well, try 14:10 the following week. Track energy, hunger, and sleep quality.',
-      quiz: {
-        question: 'What is autophagy and why is it important?',
-        options: [
-          'A type of exercise for flexibility',
-          'Cellular recycling process that removes damaged components',
-          'A meditation technique',
-          'A type of protein supplement'
-        ],
-        correct: 1,
-        explanation: 'Autophagy is the body\'s cellular recycling system, removing damaged proteins and organelles. Fasting is the primary trigger for autophagy, which may reduce disease risk and support healthy aging.'
-      }
+      actionItem: 'Try a 12-hour eating window for 1 week (e.g., 8 AM - 8 PM). If you handle it well, try 14:10 the following week. Track energy, hunger, and sleep quality.'
     }
   },
 

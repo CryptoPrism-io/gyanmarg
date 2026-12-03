@@ -1,0 +1,288 @@
+{
+ "yoga-002": {
+  "question": "What is the most accurate description of Patanjali's contribution to yoga?",
+  "options": [
+   "He systematized centuries of scattered practices into a coherent, testable framework",
+   "He invented yoga as a new religious movement",
+   "He created the physical postures used in modern yoga classes",
+   "He was the first person to meditate in ancient India"
+  ],
+  "correct": 0,
+  "explanation": "Patanjali didn't invent yoga -- he compiled and organized existing knowledge into the Yoga Sutras, creating a systematic framework. The postures came later, and meditation predated him by centuries."
+ },
+ "yoga-004": {
+  "question": "You're feeling paralyzed by procrastination, unable to start an important project. According to guna theory, what's happening and what's the best approach?",
+  "options": [
+   "High tamas -- introduce rajas through movement, challenge, or accountability",
+   "High sattva -- you need more meditation to find clarity",
+   "High rajas -- you need to calm down through rest",
+   "Balanced gunas -- no intervention needed"
+  ],
+  "correct": 0,
+  "explanation": "Procrastination and paralysis indicate excess tamas (inertia). The solution is to introduce rajas (activity) through movement, energizing practices, or social accountability to overcome the stuck state."
+ },
+ "yoga-007": {
+  "question": "What was the key insight that shifted yoga from extreme asceticism to the \"middle path\" approach?",
+  "options": [
+   "Suffering through harsh practices doesn't necessarily lead to mental freedom, and unsustainable extremes often create new attachments",
+   "Physical discomfort is unnecessary because only mental practice matters",
+   "Ascetic practices are too difficult for most people to attempt",
+   "Modern science proved that asceticism damages the body"
+  ],
+  "correct": 0,
+  "explanation": "The realization was that extreme asceticism could actually create new attachments (to the ascetic identity), was unsustainable, and didn't necessarily lead to the actual goal of mental freedom. The middle path emphasizes balanced, consistent practice."
+ },
+ "yoga-010": {
+  "question": "You're scrolling social media and feel inadequate seeing others' highlight reels, then angry at yourself for wasting time. Which kleshas are most active?",
+  "options": [
+   "Asmita (ego-identification with self-image) and Dvesha (aversion to feeling inadequate)",
+   "Only Raga (attachment to social media)",
+   "Only Abhinivesha (fear of death)",
+   "Only Avidya (ignorance) with no other kleshas involved"
+  ],
+  "correct": 0,
+  "explanation": "You're identifying your self-worth with external comparison (Asmita), which creates both attachment to validation and aversion to feeling inadequate (Dvesha). While Avidya underlies all kleshas, the specific mechanisms here are ego-identification and aversion."
+ },
+ "yoga-012": {
+  "question": "You've been meditating for two months. You had a powerful clear session last week, but this week feels scattered and distracted. You're discouraged and considering quitting. Which obstacle is most active?",
+  "options": [
+   "Anavasthitatva (instability/backsliding) -- progress isn't linear, and this discouragement is the obstacle",
+   "Vyadhi (illness) -- you must be physically sick",
+   "Bhranti darshana (false perception) -- you misunderstood meditation entirely",
+   "Avirati (sensual indulgence) -- you've been too distracted by pleasures"
+  ],
+  "correct": 0,
+  "explanation": "This is textbook anavasthitatva -- experiencing glimpses of progress followed by apparent regression. The discouragement itself is the obstacle. Non-linear progress is completely normal, and the practice is to continue anyway."
+ },
+ "yoga-013": {
+  "question": "During meditation, you're focused on breath and occasionally notice \"I'm breathing\" or \"this is working well\" but mostly stay with the breath. Which stage are you in?",
+  "options": [
+   "Savitarka samadhi -- absorbed with subtle mental commentary still present",
+   "Nirvitarka samadhi -- completely without thought",
+   "Still in distraction stage -- any thinking means you're not meditating",
+   "Savichara samadhi -- focusing on subtle objects"
+  ],
+  "correct": 0,
+  "explanation": "This is classic savitarka -- you've achieved concentration on the object (breath) but subtle conceptual commentary is still present. This is completely normal and valuable progress. Nirvitarka would be no verbal commentary at all, just direct experience."
+ },
+ "yoga-015": {
+  "question": "You're anxious about a presentation, trying to control every detail and losing sleep. How would Ishvara Pranidhana apply?",
+  "options": [
+   "Prepare excellently (what you can control), then surrender the outcome (how people react, which you can't), reducing anxiety while maintaining performance",
+   "Don't prepare at all and just trust that God will handle it for you",
+   "Accept that you'll probably fail and just give up trying",
+   "Ignore your anxiety and pretend you don't care about the outcome"
+  ],
+  "correct": 0,
+  "explanation": "Ishvara Pranidhana isn't about not trying -- it's about distinguishing what you control (preparation, delivery) from what you don't (others' reactions). You prepare fully, then release attachment to specific outcomes, reducing anxiety while maintaining effectiveness."
+ },
+ "yoga-020": {
+  "question": "Your phone buzzes while you're doing deep work. You notice it, but consciously choose to continue working and check it later. What level of pratyahara is this?",
+  "options": [
+   "Level 2 (Volitional Withdrawal) -- stimulus present but you consciously choose what to attend to",
+   "Level 1 (External Control) -- you removed the stimulus",
+   "Level 3 (Stable Presence) -- complete internal stability",
+   "Not pratyahara -- you should have removed all devices"
+  ],
+  "correct": 0,
+  "explanation": "This is Level 2 pratyahara -- the stimulus is present (phone buzzed), but you consciously chose not to let it hijack your attention. Level 1 would be turning off the phone entirely. Level 3 would be unshakeable focus in far more chaotic conditions."
+ },
+ "yoga-028": {
+  "question": "You've been meditating for a year and notice you can focus far better than most people. You feel proud and slightly superior. According to Patanjali, what's happening?",
+  "options": [
+   "The siddhi (capacity) developed but ego attached to it, creating a new form of suffering and identification",
+   "This is great progress and you should feel proud of your achievement",
+   "You've achieved the ultimate goal of yoga",
+   "You should hide your ability to avoid pride"
+  ],
+  "correct": 0,
+  "explanation": "This is the classic warning: A real capacity developed (improved focus), but ego attached to it and created new identification (\"I'm superior\"). The capacity itself isn't the problem -- the attachment and superiority are. True practice develops capacities but holds them lightly, without identification."
+ },
+ "yoga-036": {
+  "question": "Why does Patanjali teach that even Sattva (clarity, peace, purity) must be transcended for true liberation (Kaivalya)?",
+  "options": [
+   "Because Sattva is still a quality of nature (Prakriti), and liberation requires recognizing yourself as the witness (Purusha) beyond all qualities of nature",
+   "Because Sattva makes people too passive and peaceful to engage with the world effectively",
+   "Because Sattva is actually a disguised form of spiritual ego that prevents humility",
+   "Because only Rajas provides enough energy to achieve the final breakthrough to enlightenment"
+  ],
+  "correct": 0,
+  "explanation": "While Sattva is the most refined and helpful state for spiritual practice, it's still a state -- still a quality of Prakriti (nature), not Purusha (consciousness). Many seekers mistake sattvic experiences (peace, clarity, bliss) for liberation itself. True Kaivalya comes from recognizing yourself as the unchanging witness of ALL states, including sattvic ones."
+ },
+ "yoga-039": {
+  "question": "How is Dharma Megha Samadhi different from other forms of samadhi like Nirvikalpa Samadhi?",
+  "options": [
+   "Dharma Megha is not just a temporary state of absorption but a permanent shift in baseline awareness where discriminative wisdom becomes constant and seeking naturally ends",
+   "Dharma Megha is easier to achieve and requires less meditation practice than Nirvikalpa Samadhi",
+   "Dharma Megha focuses on virtuous action while Nirvikalpa focuses only on meditation and withdrawal",
+   "Dharma Megha can be practiced directly through specific techniques while other samadhis happen spontaneously"
+  ],
+  "correct": 0,
+  "explanation": "While Savikalpa and Nirvikalpa Samadhi are profound states you enter and exit through meditation, Dharma Megha Samadhi represents a permanent transformation. It's the saturation point where accumulated practice yields constant discriminative wisdom (Viveka Khyati), witness-consciousness becomes your default mode, and the compulsion to seek drops away because you recognize what you already are."
+ },
+ "yoga-042": {
+  "question": "Why is breath the most effective tool for nervous system regulation?",
+  "options": [
+   "It's the only autonomic function under voluntary control",
+   "It provides the most oxygen to the brain",
+   "It's the easiest to learn",
+   "It burns the most calories"
+  ],
+  "correct": 0,
+  "explanation": "Breath is unique because it bridges voluntary and involuntary systems. While heart rate, digestion, and hormone release are automatic, you can consciously control your breath, which then influences all those automatic systems. This makes it the perfect interface for nervous system regulation."
+ },
+ "yoga-044": {
+  "question": "What is the primary modern application of mula bandha (root lock)?",
+  "options": [
+   "Core stability and pelvic floor strength",
+   "Improving digestion",
+   "Enhancing cardiovascular endurance",
+   "Increasing flexibility"
+  ],
+  "correct": 0,
+  "explanation": "Mula bandha engages the pelvic floor muscles, providing foundational core stability. This is essentially what physical therapists teach as pelvic floor exercises for back pain, incontinence, and core strength. The other benefits exist but are secondary to this primary structural support function."
+ },
+ "yoga-045": {
+  "question": "How do mudras most likely influence mental states according to modern understanding?",
+  "options": [
+   "Through embodied cognition and classical conditioning",
+   "By redirecting electromagnetic energy in the body",
+   "Through increased blood flow to the brain",
+   "By activating specific DNA sequences"
+  ],
+  "correct": 0,
+  "explanation": "Modern neuroscience explains mudras through embodied cognition (body position influencing mind) and classical conditioning (repeated pairing of gesture with mental state). While traditional explanations invoke energy channels, the measurable effects come from mind-body feedback loops and learned associations, not mystical energy redirection."
+ },
+ "yoga-046": {
+  "question": "What is the modern application of the yogic principle of Tapas?",
+  "options": [
+   "Concentrating energy on one priority rather than dispersing it across many",
+   "Practicing hot yoga in heated rooms",
+   "Eating spicy foods for digestive health",
+   "Building physical endurance through exercise"
+  ],
+  "correct": 0,
+  "explanation": "Tapas traditionally means \"heat\" or \"discipline,\" but its modern application is about concentrated energy. Just as a laser focuses light to cut through materials, tapas is about directing your full energy toward worthy goals rather than dispersing it across endless distractions. It's the yogic equivalent of deep work and strategic focus."
+ },
+ "yoga-050": {
+  "question": "How does the chakra system parallel modern psychology?",
+  "options": [
+   "It maps developmental stages and psychological needs similar to Maslow and Erikson",
+   "It provides a medical diagnosis system for physical ailments",
+   "It explains quantum consciousness and energy fields",
+   "It predicts future life events based on birth date"
+  ],
+  "correct": 0,
+  "explanation": "The chakra system remarkably parallels modern developmental psychology, with each chakra representing a stage of psychological development and corresponding needs -- from safety (first chakra/Maslow's base) to self-transcendence (seventh chakra/Maslow's peak). This makes it a practical framework for psychological work, not mystical energy manipulation."
+ },
+ "yoga-053": {
+  "question": "What is the most important safety principle when practicing intense kundalini techniques?",
+  "options": [
+   "Start small, build gradually, and prioritize integration over intensity",
+   "Practice for as long as possible to achieve breakthrough",
+   "Only practice during full moons for maximum effect",
+   "Avoid all food for 24 hours before practice"
+  ],
+  "correct": 0,
+  "explanation": "The key to safe kundalini practice is gradual progression with proper integration. Starting with short durations (1-2 minutes), building slowly (adding 30 seconds weekly), and spending twice as long integrating as practicing prevents overwhelm and instability. Forcing intensity or ignoring warning signs can lead to anxiety, insomnia, or dissociation."
+ },
+ "yoga-054": {
+  "question": "What should you check FIRST when experiencing what seems like an energetic disturbance?",
+  "options": [
+   "Physical factors like sleep, nutrition, hydration, and health",
+   "Whether mercury is in retrograde",
+   "If you need to smudge your space with sage",
+   "Whether your chakras are aligned"
+  ],
+  "correct": 0,
+  "explanation": "The discernment framework requires checking physical factors first -- sleep quality, nutrition, hydration, physical health. Most \"energetic\" disturbances have mundane physical causes. Only after eliminating physical, psychological, and environmental factors should you consider energetic explanations. This prevents magical thinking and ensures you address real needs."
+ },
+ "yoga-058": {
+  "question": "Why is gratitude practice effective according to neuroscience?",
+  "options": [
+   "It rewires neural pathways, reduces amygdala reactivity, and increases prefrontal cortex activity",
+   "It magically attracts more good things into your life",
+   "It suppresses negative emotions so you never feel sad",
+   "It increases production of stress hormones"
+  ],
+  "correct": 0,
+  "explanation": "Gratitude practice works through measurable brain changes: it strengthens neural pathways for positive attention, reduces threat response (amygdala), and enhances emotional regulation centers (prefrontal cortex). This isn't magical thinking or emotional suppression -- it's deliberate rewiring of evolutionarily ingrained negativity bias through attention training."
+ },
+ "yoga-061": {
+  "question": "What distinguishes true seva (selfless service) from ego-driven helping?",
+  "options": [
+   "Acting from contribution without attachment to recognition or score-keeping",
+   "Serving only people who will thank you publicly",
+   "Always sacrificing yourself to the point of burnout",
+   "Only doing service that makes you feel spiritually superior"
+  ],
+  "correct": 0,
+  "explanation": "True seva is characterized by acting from genuine contribution without attachment to recognition, gratitude, or ego validation. You'd serve even if no one knew, you don't keep mental scores, and others' responses don't determine your satisfaction. This differs from ego-driven helping (which seeks validation) and self-sacrifice (which creates burnout rather than sustainable contribution)."
+ },
+ "yoga-062": {
+  "question": "What is the key to sustainable service according to karma yoga principles?",
+  "options": [
+   "Leveraging your strengths, maintaining boundaries, and releasing attachment to outcomes",
+   "Serving as many hours as possible regardless of personal cost",
+   "Only serving when you feel inspired and energized",
+   "Seeking recognition for your contributions to stay motivated"
+  ],
+  "correct": 0,
+  "explanation": "Sustainable service requires three elements: using your actual strengths (not forcing what depletes you), maintaining healthy boundaries (preventing burnout), and releasing attachment to specific outcomes or recognition (karma yoga principle). This differs from both over-giving (martyrdom) and sporadic service (inconsistent), creating lasting contribution without exhaustion."
+ },
+ "yoga-066": {
+  "question": "What is the core innovation of Iyengar yoga that applies beyond physical practice?",
+  "options": [
+   "Precision alignment and therapeutic individualization over forcing achievement",
+   "Doing yoga in the hottest possible room for maximum sweat",
+   "Completing postures as quickly as possible",
+   "Never using props or modifications"
+  ],
+  "correct": 0,
+  "explanation": "Iyengar revolutionized yoga by prioritizing precise alignment within current capacity over forcing into postures, using props as precision tools, and individualizing practice therapeutically. This principle -- proper alignment and sustainable progression beats forcing immediate results -- applies to skill development, habit formation, and any complex endeavor, not just physical postures."
+ },
+ "yoga-068": {
+  "question": "What makes Yin yoga fundamentally different from most modern yoga styles?",
+  "options": [
+   "Long passive holds (3-5 min) targeting connective tissue and training receptivity",
+   "Practicing in extremely hot rooms",
+   "Doing postures as quickly as possible",
+   "Only practicing while standing"
+  ],
+  "correct": 0,
+  "explanation": "Yin yoga uniquely emphasizes long passive holds (3-5 minutes) that target connective tissue rather than muscles, requiring patience and stillness rather than active effort. This creates both physical effects (fascial release, joint mobility) and psychological training (discomfort tolerance, acceptance, letting go of control) -- providing essential yin balance to yang-dominant modern practices and lifestyles."
+ },
+ "yoga-070": {
+  "question": "What is the most important factor in choosing a yoga style?",
+  "options": [
+   "Honest alignment between the style and your actual goals, temperament, and constraints",
+   "Choosing the most popular or trendy style",
+   "Picking whatever your friend does",
+   "Selecting the most expensive option"
+  ],
+  "correct": 0,
+  "explanation": "Effective yoga practice requires honest alignment between style and your specific situation. Different styles serve different goals (fitness vs. flexibility vs. stress relief vs. philosophy), match different temperaments (structure vs. variety, intensity preferences), and fit different constraints (time, physical limitations, budget). There's no \"best\" style -- only best fit for YOU at this time in your life."
+ },
+ "yoga-074": {
+  "question": "What is the most important factor in building sustainable home practice?",
+  "options": [
+   "Consistency at realistic duration rather than ambitious length done sporadically",
+   "Having expensive props and perfect space",
+   "Practicing for at least 90 minutes every day",
+   "Never modifying your routine regardless of circumstances"
+  ],
+  "correct": 0,
+  "explanation": "Sustainable home practice prioritizes consistency over duration -- 10 minutes daily beats 90 minutes occasionally. Starting with realistic commitments you'll actually keep, then building gradually, creates lasting practice. Perfect space, props, and long sessions are ideals that often prevent people from starting or maintaining practice through life's changes."
+ },
+ "yoga-077": {
+  "question": "What is the most important skill for bringing yoga into relationships?",
+  "options": [
+   "Pausing between trigger and reaction to create space for conscious response",
+   "Never expressing anger or disagreement",
+   "Doing partner yoga poses together",
+   "Convincing others to practice yoga"
+  ],
+  "correct": 0,
+  "explanation": "The pause between trigger and reaction -- even just taking three breaths -- is the essential skill that enables all other relational yoga practices. It shifts you from automatic reactivity to conscious response, allowing you to apply ahimsa (non-harm), satya (truth), and conscious communication. This isn't about suppressing emotions or becoming passive -- it's about choosing your response rather than being controlled by automatic patterns."
+ }
+}

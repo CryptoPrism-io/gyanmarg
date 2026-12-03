@@ -1,6 +1,6 @@
-import type { Lesson } from '@/types';
+import type { PathwayLesson } from '@/types';
 
-export const atomicHabitsLessons: Lesson[] = [
+export const atomicHabitsLessons: PathwayLesson[] = [
   {
     id: 'mm-habits-001',
     title: 'The 1% Rule - The Power of Compound Growth',
@@ -45,28 +45,7 @@ Imagine an ice cube sitting in a cold room at 25°F. You raise the temperature o
 Stop asking "How can I achieve my goal?" and start asking "What small improvement can I make today?" The question isn't whether 1% matters—it's whether you have the patience to let it compound.`,
       keyTakeaway: 'Success is the product of daily habits, not once-in-a-lifetime transformations—getting 1% better every day counts for a lot in the long run.',
       actionItem: 'Identify one area of your life and commit to a 1% improvement today. Write it down: "Today I will improve my [area] by [specific tiny action]."',
-    },
-    quiz: [
-      {
-        id: 'mm-habits-001-q1',
-        question: 'If you improve by 1% every day for a year, approximately how much better will you be?',
-        options: ['3.65 times better', '12 times better', '37 times better', '100 times better'],
-        correctAnswer: 2,
-        explanation: 'The compound effect of 1% daily improvement (1.01^365) equals approximately 37.78 times better over one year.'
-      },
-      {
-        id: 'mm-habits-001-q2',
-        question: 'What is the "Valley of Disappointment" in habit formation?',
-        options: [
-          'The feeling after breaking a habit streak',
-          'The gap between expected linear progress and actual delayed results',
-          'The difficulty of the first week of a new habit',
-          'The boredom that comes with routine'
-        ],
-        correctAnswer: 1,
-        explanation: 'The Valley of Disappointment describes the frustrating period where your efforts haven\'t yet produced visible results, even though progress is happening beneath the surface.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-habits-002',
@@ -131,33 +110,7 @@ The same mechanism that builds positive habits can entrench negative ones. State
 Ask yourself: "What would a [healthy/successful/creative] person do in this situation?" Then do that thing. Each action is a vote for your new identity.`,
       keyTakeaway: 'True behavior change is identity change—you might start a habit because of motivation, but you stick with it because it becomes part of who you are.',
       actionItem: 'Write down the identity you want to build: "I am the type of person who ___." Then identify one small action you can take today to cast a vote for that identity.',
-    },
-    quiz: [
-      {
-        id: 'mm-habits-002-q1',
-        question: 'According to James Clear, what are the three layers of behavior change from innermost to outermost?',
-        options: [
-          'Motivation, Action, Result',
-          'Identity, Processes, Outcomes',
-          'Beliefs, Habits, Goals',
-          'Mindset, Behavior, Achievement'
-        ],
-        correctAnswer: 1,
-        explanation: 'The three layers are Identity (core—who you believe you are), Processes (what you do—your habits), and Outcomes (what you get—your results). True change starts at the identity level.'
-      },
-      {
-        id: 'mm-habits-002-q2',
-        question: 'Why is saying "I\'m not a smoker" more powerful than "I\'m trying to quit"?',
-        options: [
-          'It sounds more confident to others',
-          'It represents an identity shift rather than a behavior change',
-          'It requires less willpower',
-          'It makes the craving go away faster'
-        ],
-        correctAnswer: 1,
-        explanation: '"I\'m not a smoker" represents a fundamental identity change where the behavior naturally follows, while "I\'m trying to quit" still identifies as a smoker fighting against their nature.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-habits-003',
@@ -243,33 +196,7 @@ James Clear maps each stage to a "law" for building good habits:
 Understanding this loop allows you to diagnose any habit and intervene at any stage.`,
       keyTakeaway: 'Every habit follows the same four-stage loop: Cue triggers Craving, which motivates Response, which delivers Reward—master this loop to master your habits.',
       actionItem: 'Analyze one of your current habits (good or bad) by identifying its cue, craving, response, and reward. Write each stage down to make the invisible visible.',
-    },
-    quiz: [
-      {
-        id: 'mm-habits-003-q1',
-        question: 'What is the correct order of the four-stage habit loop?',
-        options: [
-          'Reward, Response, Craving, Cue',
-          'Cue, Response, Craving, Reward',
-          'Cue, Craving, Response, Reward',
-          'Craving, Cue, Response, Reward'
-        ],
-        correctAnswer: 2,
-        explanation: 'The habit loop follows this sequence: Cue (trigger) → Craving (motivation) → Response (action) → Reward (satisfaction). This creates a neurological feedback loop.'
-      },
-      {
-        id: 'mm-habits-003-q2',
-        question: 'According to the book, what do cravings actually represent?',
-        options: [
-          'A desire for the specific habit or substance',
-          'A desire for the change in state the habit delivers',
-          'A sign of addiction that must be eliminated',
-          'A weakness in your self-control'
-        ],
-        correctAnswer: 1,
-        explanation: 'You don\'t crave the habit itself—you crave the change in state it delivers. A smoker craves relief, not the cigarette. Understanding this helps you find healthier alternatives.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-habits-004',
@@ -347,33 +274,7 @@ It's easier to avoid temptation than to resist it. Self-control is a short-term 
 People with "good self-control" are often just better at structuring their lives to avoid tempting situations. They spend less time in environments that trigger bad habits. It's not about willpower—it's about wisdom in design.`,
       keyTakeaway: 'The most powerful change you can make is to stop relying on willpower and instead redesign your environment so good choices are obvious and bad choices are invisible.',
       actionItem: 'Choose one good habit you want to build and make its cue visually obvious in your environment. Then choose one bad habit and remove or hide its cues.',
-    },
-    quiz: [
-      {
-        id: 'mm-habits-004-q1',
-        question: 'What is the "one space, one use" strategy?',
-        options: [
-          'Only allow one habit per room in your house',
-          'Dedicate specific environments to specific activities to strengthen cue-behavior associations',
-          'Only keep one item visible in each room',
-          'Spend only one hour per day in each room'
-        ],
-        correctAnswer: 1,
-        explanation: 'The "one space, one use" strategy means assigning clear purposes to different spaces (or objects) so your brain develops strong associations between location and behavior.'
-      },
-      {
-        id: 'mm-habits-004-q2',
-        question: 'According to the research on hospital cafeteria design, what increased water sales by 25.8%?',
-        options: [
-          'Putting up motivational posters about hydration',
-          'Reducing the price of water',
-          'Simply placing water bottles in more visible locations',
-          'Requiring staff to recommend water to customers'
-        ],
-        correctAnswer: 2,
-        explanation: 'Anne Thorndike increased water sales by 25.8% simply by placing water bottles in visible locations throughout the cafeteria—demonstrating that visibility drives behavior more than motivation.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-habits-005',
@@ -449,33 +350,7 @@ These aren't just word games—they genuinely change your emotional relationship
 Modern society is filled with exaggerated versions of natural rewards (junk food, social media, porn). These "supernormal stimuli" hijack our dopamine systems. Be aware that you're fighting against products designed by thousands of engineers to be maximally attractive.`,
       keyTakeaway: 'You can make any habit more attractive by pairing it with something you already love—your brain doesn\'t differentiate between the pleasures, it just becomes more motivated.',
       actionItem: 'Create one temptation bundle: pair a habit you struggle with (exercise, studying, cleaning) with something you love (favorite show, music, podcast). Write it as: "Only [WANT] while/after [NEED]."',
-    },
-    quiz: [
-      {
-        id: 'mm-habits-005-q1',
-        question: 'When does dopamine spike in a well-established habit?',
-        options: [
-          'Only when receiving the reward',
-          'At the cue, in anticipation of the reward',
-          'During the action itself',
-          'After the habit is complete'
-        ],
-        correctAnswer: 1,
-        explanation: 'As habits form, dopamine shifts from spiking at the reward to spiking at the cue. It\'s the anticipation of reward—not the reward itself—that drives behavior.'
-      },
-      {
-        id: 'mm-habits-005-q2',
-        question: 'What is temptation bundling?',
-        options: [
-          'Eliminating all temptations from your environment',
-          'Grouping multiple bad habits together to quit them at once',
-          'Linking an action you want to do with an action you need to do',
-          'Rewarding yourself after completing a difficult task'
-        ],
-        correctAnswer: 2,
-        explanation: 'Temptation bundling links a behavior you want to do (like watching Netflix) with a behavior you need to do (like exercising), making the necessary behavior more attractive.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-habits-006',
@@ -556,33 +431,7 @@ In a study at the University of Florida, photography students were split into tw
 Get your reps in. Standardize before you optimize.`,
       keyTakeaway: 'The secret to building a habit is to make it so easy you can\'t say no—a habit must be established before it can be improved.',
       actionItem: 'Take one habit you\'ve struggled to build and reduce it to a two-minute version. Write it down: "My two-minute habit is ___." Do only this for the next week.',
-    },
-    quiz: [
-      {
-        id: 'mm-habits-006-q1',
-        question: 'What is the key difference between "motion" and "action"?',
-        options: [
-          'Motion is faster, action is slower',
-          'Motion feels productive but doesn\'t produce outcomes; action delivers results',
-          'Motion requires planning, action is spontaneous',
-          'Motion is physical, action is mental'
-        ],
-        correctAnswer: 1,
-        explanation: 'Motion (planning, researching, strategizing) feels productive but doesn\'t produce results. Action is the behavior that actually delivers outcomes. Many people stay in motion to avoid the risk of failure.'
-      },
-      {
-        id: 'mm-habits-006-q2',
-        question: 'According to the Two-Minute Rule, "Run three miles" should become:',
-        options: [
-          'Run for two minutes',
-          'Put on my running shoes',
-          'Walk one mile instead',
-          'Think about running'
-        ],
-        correctAnswer: 1,
-        explanation: 'The Two-Minute Rule downscales habits to their simplest gateway action. "Put on my running shoes" takes under two minutes and serves as the entry point that often leads to the full habit.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-habits-007',
@@ -661,33 +510,7 @@ Watching your savings grow or your "days smoke-free" counter increase provides t
 Ultimately, the most satisfying reward is becoming the person you want to be. Each completed habit is a vote for your identity. The satisfaction isn't just the immediate reward—it's the growing evidence that you are who you say you are.`,
       keyTakeaway: 'The human brain prioritizes immediate rewards over delayed ones—to build lasting habits, you must find ways to make the present moment satisfying.',
       actionItem: 'Add an immediate reward to one good habit you\'re building. The reward should be enjoyable AND aligned with your identity. Write: "After [HABIT], I will reward myself with [IMMEDIATE REWARD]."',
-    },
-    quiz: [
-      {
-        id: 'mm-habits-007-q1',
-        question: 'What is the Cardinal Rule of Behavior Change?',
-        options: [
-          'Start small and gradually increase difficulty',
-          'What is immediately rewarded is repeated; what is immediately punished is avoided',
-          'Focus on your identity, not your outcomes',
-          'Design your environment for success'
-        ],
-        correctAnswer: 1,
-        explanation: 'The Cardinal Rule states that immediate rewards and punishments drive behavior more than delayed ones. This is why good habits (delayed reward) are hard and bad habits (immediate reward) are easy.'
-      },
-      {
-        id: 'mm-habits-007-q2',
-        question: 'Why is habit tracking an effective form of immediate reward?',
-        options: [
-          'It allows you to show others your progress',
-          'It provides visual evidence of progress and the satisfaction of completing a task',
-          'It helps you plan future habits',
-          'It reduces the time needed for each habit'
-        ],
-        correctAnswer: 1,
-        explanation: 'Habit tracking provides immediate visual feedback and the satisfying feeling of checking off a task. This "don\'t break the chain" motivation converts delayed rewards into something you can see and feel now.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-habits-008',
@@ -779,33 +602,7 @@ Write your habit stacks down and place them where you'll see them. The written s
 Begin with one simple stack. Master it for two weeks before adding another. Habit stacking is powerful, but only when each link is solid.`,
       keyTakeaway: 'Habit stacking harnesses the momentum of existing behaviors—by linking new habits to old ones, you piggyback on neural pathways already wired into your brain.',
       actionItem: 'Create your first habit stack: "After [daily habit you already do], I will [new small habit]." Write it on a sticky note and place it where you\'ll see it.',
-    },
-    quiz: [
-      {
-        id: 'mm-habits-008-q1',
-        question: 'What is the correct formula for habit stacking?',
-        options: [
-          'I will [BEHAVIOR] at [TIME] in [LOCATION]',
-          'After [CURRENT HABIT], I will [NEW HABIT]',
-          'Before [NEW HABIT], I need [MOTIVATION]',
-          'When I feel [EMOTION], I will [BEHAVIOR]'
-        ],
-        correctAnswer: 1,
-        explanation: 'The habit stacking formula is "After [CURRENT HABIT], I will [NEW HABIT]." This links a new behavior to an existing one, using the old habit as a trigger for the new one.'
-      },
-      {
-        id: 'mm-habits-008-q2',
-        question: 'Which of these is the BEST anchor habit for a habit stack?',
-        options: [
-          'When I feel motivated in the morning',
-          'During my lunch break',
-          'After I put my dishes in the sink after dinner',
-          'Whenever I have free time'
-        ],
-        correctAnswer: 2,
-        explanation: 'Good anchor habits are specific, reliable, and consistent. "After I put my dishes in the sink after dinner" has a clear trigger point, happens daily, and occurs at the same time and place.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-habits-009',
@@ -887,33 +684,7 @@ Example: "I commit to no alcohol on weekdays for 3 months. If I fail, I will don
 Breaking bad habits isn't about having stronger willpower—it's about designing an environment and mindset where bad habits lose their power. Attack on all four fronts: make the habit invisible, unattractive, difficult, and unsatisfying.`,
       keyTakeaway: 'To break a bad habit, invert the four laws: make the cue invisible, the craving unattractive, the response difficult, and the reward unsatisfying.',
       actionItem: 'Choose one bad habit you want to break. Write down one specific action for each inversion: how will you make it invisible, unattractive, difficult, and unsatisfying?',
-    },
-    quiz: [
-      {
-        id: 'mm-habits-009-q1',
-        question: 'What is a "commitment device" in the context of breaking bad habits?',
-        options: [
-          'A reminder app on your phone',
-          'A choice you make in the present that locks in future behavior',
-          'A meditation technique for building willpower',
-          'A journal for tracking your progress'
-        ],
-        correctAnswer: 1,
-        explanation: 'A commitment device is a choice you make now that makes bad behavior harder in the future—like giving your credit card to a friend to prevent overspending, or using website blockers to prevent social media use.'
-      },
-      {
-        id: 'mm-habits-009-q2',
-        question: 'Why is saying "I don\'t" more powerful than "I can\'t" when resisting bad habits?',
-        options: [
-          'It sounds more polite to others',
-          '"I don\'t" reflects identity and choice, while "I can\'t" implies restriction and sacrifice',
-          '"I can\'t" takes longer to say',
-          'There is no meaningful difference'
-        ],
-        correctAnswer: 1,
-        explanation: '"I don\'t" is an identity statement—it reflects who you are. "I can\'t" implies you\'re depriving yourself of something you want. Research shows "I don\'t" is significantly more effective for resisting temptation.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-habits-010',
@@ -1000,33 +771,7 @@ Patience isn't passive—it's an active choice to keep showing up when results a
 The most powerful outcomes are delayed. Anyone can stick with a habit when progress is visible. The people who achieve mastery are the ones who continue when progress isn't.`,
       keyTakeaway: 'Habits don\'t fail because they don\'t work—they fail because people give up before crossing the invisible threshold where results finally appear.',
       actionItem: 'Identify one habit where you\'ve been frustrated by lack of visible progress. Write a note to yourself: "The work I\'m doing now is building beneath the surface. I will see results when I cross the threshold. I will not quit."',
-    },
-    quiz: [
-      {
-        id: 'mm-habits-010-q1',
-        question: 'What is the "Plateau of Latent Potential"?',
-        options: [
-          'A period where you\'ve reached your genetic limit',
-          'A phase where work accumulates but results aren\'t yet visible',
-          'The point where habits become automatic',
-          'A period of rest between habit-building phases'
-        ],
-        correctAnswer: 1,
-        explanation: 'The Plateau of Latent Potential is the frustrating phase where your efforts seem to produce no results. In reality, potential is building beneath the surface, waiting to break through a critical threshold.'
-      },
-      {
-        id: 'mm-habits-010-q2',
-        question: 'According to the compound math, most of your habit gains come:',
-        options: [
-          'In the first few weeks when motivation is high',
-          'In the middle of the journey',
-          'At the very end, after the threshold is crossed',
-          'Equally distributed across the timeline'
-        ],
-        correctAnswer: 2,
-        explanation: 'Due to compound growth, the majority of gains come at the end. After 3 years of 1% daily improvement, you\'re 53,000x better—but most of that gain happens in years 2 and 3, not year 1.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-habits-011',
@@ -1119,33 +864,7 @@ Keep it simple: One small card with:
 By deciding in advance, you're making the choice during a moment of clarity—not during a moment of temptation or fatigue. This is when your prefrontal cortex is in charge, not your impulses.`,
       keyTakeaway: 'Vague intentions rarely become actions—specifying exactly when, where, and how you will perform a habit eliminates decision fatigue and dramatically increases follow-through.',
       actionItem: 'Write one implementation intention right now: "I will [BEHAVIOR] at [TIME] in [LOCATION]." Then add a coping plan: "If [likely obstacle], then I will [specific response]."',
-    },
-    quiz: [
-      {
-        id: 'mm-habits-011-q1',
-        question: 'What is the correct formula for an implementation intention?',
-        options: [
-          'I want to [BEHAVIOR] because [REASON]',
-          'I will [BEHAVIOR] at [TIME] in [LOCATION]',
-          'I should [BEHAVIOR] more often',
-          'After [CUE], I feel [MOTIVATION]'
-        ],
-        correctAnswer: 1,
-        explanation: 'The implementation intention formula specifies the behavior, time, and location: "I will [BEHAVIOR] at [TIME] in [LOCATION]." This removes ambiguity and creates clear cues for action.'
-      },
-      {
-        id: 'mm-habits-011-q2',
-        question: 'What is a "coping plan" in the context of implementation intentions?',
-        options: [
-          'A plan for what to do after you achieve your goal',
-          'A predetermined if-then response to anticipated obstacles',
-          'A backup habit if your primary habit fails',
-          'A mental health strategy for dealing with habit failure'
-        ],
-        correctAnswer: 1,
-        explanation: 'A coping plan is a predetermined response to obstacles, using the format "If [OBSTACLE], then I will [RESPONSE]." It ensures you have a plan ready before temptation or difficulties arise.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-habits-012',
@@ -1239,33 +958,7 @@ Each week, review your tracking:
 This reflection prevents mindless tracking and enables continuous improvement.`,
       keyTakeaway: 'Habit tracking transforms invisible progress into visible proof, provides immediate satisfaction when you mark your habit complete, and creates powerful momentum through "don\'t break the chain" psychology.',
       actionItem: 'Choose ONE habit to track. Select your method (calendar, app, or journal) and mark today as Day 1. Place your tracker somewhere you\'ll see it every day.',
-    },
-    quiz: [
-      {
-        id: 'mm-habits-012-q1',
-        question: 'Why should you track process (like "minutes exercised") rather than outcomes (like "pounds lost")?',
-        options: [
-          'Outcomes take too long to measure',
-          'You control your actions but don\'t always control results',
-          'Tracking outcomes is more expensive',
-          'Process tracking is easier to falsify'
-        ],
-        correctAnswer: 1,
-        explanation: 'You can control your effort and actions, but outcomes often depend on factors outside your control. Tracking process ensures you\'re measuring what you can actually influence.'
-      },
-      {
-        id: 'mm-habits-012-q2',
-        question: 'What is "Goodhart\'s Law" and how does it apply to habit tracking?',
-        options: [
-          'The law that says habits take 21 days to form',
-          'When a measure becomes a target, it ceases to be a good measure—don\'t sacrifice quality for checkmarks',
-          'The principle that small habits compound over time',
-          'The rule that you should never track more than three habits'
-        ],
-        correctAnswer: 1,
-        explanation: 'Goodhart\'s Law warns that when tracking becomes the goal itself, we might sacrifice the actual intent. For example, rushing through meditation just to check the box defeats the purpose.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-habits-013',
@@ -1360,33 +1053,7 @@ If you're succeeding less than 50% of the time, it's too hard.
 Aim for a success rate around 85-90%.`,
       keyTakeaway: 'Peak motivation occurs when you work on tasks at the edge of your current abilities—design habits that are challenging enough to engage you but not so hard that you quit.',
       actionItem: 'Evaluate one of your current habits: Is it too easy (boring) or too hard (frustrating)? Adjust it by one increment in the appropriate direction to find your Goldilocks zone.',
-    },
-    quiz: [
-      {
-        id: 'mm-habits-013-q1',
-        question: 'According to the Goldilocks Rule, what level of challenge produces peak motivation?',
-        options: [
-          'Tasks well within your comfort zone for easy wins',
-          'Tasks at the very edge of your abilities—about 4% beyond current skill',
-          'Tasks far beyond your abilities to push growth',
-          'Tasks that vary randomly in difficulty'
-        ],
-        correctAnswer: 1,
-        explanation: 'The Goldilocks Rule states that peak motivation occurs when tasks are just beyond current abilities—approximately 4% harder than what you can currently do comfortably. This creates engagement without overwhelm.'
-      },
-      {
-        id: 'mm-habits-013-q2',
-        question: 'According to James Clear, what is "the greatest threat to success"?',
-        options: [
-          'Failure and setbacks',
-          'Lack of motivation',
-          'Boredom with established habits',
-          'External obstacles and distractions'
-        ],
-        correctAnswer: 2,
-        explanation: 'Clear states that boredom—not failure—is the greatest threat to success. Once a habit becomes routine, the excitement fades and people quit. Professionals learn to work through this boredom.'
-      }
-    ]
+    }
   },
   {
     id: 'mm-habits-014',
@@ -1484,33 +1151,7 @@ When life disrupts your habits, ask one question: "Can I at least avoid missing 
 That's it. Not perfection. Not catching up. Just don't miss twice.`,
       keyTakeaway: 'Missing once is an accident; missing twice starts a new habit—your job after any miss is simply to not miss again, even if that means doing the bare minimum.',
       actionItem: 'For each habit you track, define your "emergency minimum"—the smallest possible version you can do on your worst day. Write these down so you\'re prepared when difficult days come.',
-    },
-    quiz: [
-      {
-        id: 'mm-habits-014-q1',
-        question: 'According to James Clear, when is a missed habit truly dangerous?',
-        options: [
-          'Anytime you miss a habit, the streak is broken',
-          'When you miss twice in a row, starting a new negative pattern',
-          'Only when you miss three or more times consecutively',
-          'Missed habits are never dangerous if you restart eventually'
-        ],
-        correctAnswer: 1,
-        explanation: 'Clear states that "missing once is an accident; missing twice is the start of a new habit." The first miss has minimal impact, but the second miss creates momentum in the wrong direction.'
-      },
-      {
-        id: 'mm-habits-014-q2',
-        question: 'What should you do on bad days when you can\'t complete your full habit?',
-        options: [
-          'Skip entirely and start fresh the next day',
-          'Do a reduced version of the habit to maintain the chain',
-          'Double up the next day to compensate',
-          'Wait until you feel motivated again'
-        ],
-        correctAnswer: 1,
-        explanation: 'On bad days, do a minimal version of your habit. A 5-minute walk beats a skipped workout because it maintains your identity, keeps neural pathways active, and prevents the dangerous "second miss."'
-      }
-    ]
+    }
   },
   {
     id: 'mm-habits-015',
@@ -1606,32 +1247,6 @@ Goals are sprints. Systems are marathons. If you want results that last, build s
 Which game do you want to play?`,
       keyTakeaway: 'You don\'t rise to the level of your goals—you fall to the level of your systems. Goals set direction, but systems determine whether you make progress and sustain it.',
       actionItem: 'Choose one goal you\'ve been pursuing. Now convert it: Write down the identity ("I am someone who...") and the daily system ("My system is to...") that would make that goal inevitable. Then forget the goal and focus on the system.',
-    },
-    quiz: [
-      {
-        id: 'mm-habits-015-q1',
-        question: 'According to James Clear, why do "winners and losers have the same goals"?',
-        options: [
-          'Because goals are motivating for everyone',
-          'Because everyone sets similar targets but different systems determine who achieves them',
-          'Because losing also requires goal-setting',
-          'Because goals are equally distributed across the population'
-        ],
-        correctAnswer: 1,
-        explanation: 'Every Olympic athlete wants gold; every entrepreneur wants success. Goals don\'t separate winners from losers—their systems do. The difference is in daily execution, not aspiration.'
-      },
-      {
-        id: 'mm-habits-015-q2',
-        question: 'What is the main problem with goal-oriented happiness?',
-        options: [
-          'Goals make people too competitive',
-          'Goals are too difficult to achieve',
-          'Happiness is deferred until the goal is reached, putting life on hold',
-          'Goals distract from relationships'
-        ],
-        correctAnswer: 2,
-        explanation: 'Goal-oriented thinking creates "I\'ll be happy when..." syndrome, deferring satisfaction until an arbitrary finish line. Systems-based thinking allows you to enjoy the process while making progress.'
-      }
-    ]
+    }
   }
 ];

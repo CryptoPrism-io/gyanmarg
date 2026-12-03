@@ -1,0 +1,794 @@
+{
+ "fp-009": {
+  "question": "Which of the following best describes the primary purpose of decomposition techniques in First Principles Thinking?",
+  "options": [
+   "To break down complex problems into smaller, more manageable parts for clearer analysis.",
+   "To quickly arrive at a solution by simplifying the problem statement.",
+   "To identify who is responsible for each part of a problem.",
+   "To combine similar problems into a single, overarching challenge."
+  ],
+  "correct": 0,
+  "explanation": "Decomposition techniques are used to systematically break down complex problems. This process helps in understanding the fundamental components, making analysis clearer and paving the way for identifying first principles."
+ },
+ "fp-010": {
+  "question": "In assumption mapping, which quadrant of the 2x2 matrix (Impact vs. Certainty) should you prioritize for challenging and testing?",
+  "options": [
+   "High Impact, Low Certainty",
+   "Low Impact, High Certainty",
+   "High Impact, High Certainty",
+   "Low Impact, Low Certainty"
+  ],
+  "correct": 0,
+  "explanation": "Assumptions with high impact on your solution and low certainty of being true are the most critical to challenge. They represent significant risks if wrong and major opportunities if a new truth is discovered."
+ },
+ "fp-011": {
+  "question": "What is the primary goal of applying the Five Whys method?",
+  "options": [
+   "To identify the fundamental root cause of a problem, not just its symptoms.",
+   "To quickly assign blame for a problem.",
+   "To generate five different solutions to a problem.",
+   "To categorize problems into five distinct types."
+  ],
+  "correct": 0,
+  "explanation": "The Five Whys method aims to dig deeper than surface-level symptoms to uncover the underlying root cause of a problem, allowing for more effective and permanent solutions."
+ },
+ "fp-012": {
+  "question": "Which of the following best describes a \"constraint\" in problem decomposition?",
+  "options": [
+   "A fixed limitation or boundary that restricts possible solutions or actions.",
+   "A factor that can be changed or manipulated to achieve a different outcome.",
+   "An unknown element that needs to be discovered through research.",
+   "A desired outcome or objective of the problem-solving process."
+  ],
+  "correct": 0,
+  "explanation": "A constraint is a limitation or fixed condition that cannot be changed within the scope of the problem. Identifying constraints helps define the boundaries within which solutions must be found, distinguishing them from variables which can be manipulated."
+ },
+ "fp-013": {
+  "question": "Which decomposition technique is most directly associated with iteratively asking \"Why?\" to uncover the underlying cause of a problem in Root Cause Analysis?",
+  "options": [
+   "The Five Whys method",
+   "Assumption mapping",
+   "Constraint identification",
+   "Variable isolation"
+  ],
+  "correct": 0,
+  "explanation": "The Five Whys method is the core iterative questioning technique used in Root Cause Analysis to drill down from a symptom to its fundamental cause by repeatedly asking \"Why?\"."
+ },
+ "fp-014": {
+  "question": "What is the primary focus when performing functional decomposition?",
+  "options": [
+   "Breaking down a system into its constituent purposes or actions.",
+   "Identifying the physical components that make up a system.",
+   "Determining the historical development of a system.",
+   "Analyzing the cost of each part of a system."
+  ],
+  "correct": 0,
+  "explanation": "Functional decomposition focuses on breaking down a system into what its components *do* (their functions or purposes), rather than just their physical form. This helps in understanding the underlying logic and potential for redesign."
+ },
+ "fp-015": {
+  "question": "Why is it beneficial to use multiple decomposition techniques together when applying First Principles Thinking?",
+  "options": [
+   "Each technique offers a different perspective, leading to a more comprehensive understanding of the problem.",
+   "Using more techniques always guarantees a faster solution.",
+   "It ensures that every possible solution is considered, regardless of its feasibility.",
+   "To make the problem-solving process more complex and challenging."
+  ],
+  "correct": 0,
+  "explanation": "Different decomposition techniques provide unique lenses through which to view a problem. Combining them offers a more holistic and comprehensive understanding, revealing various facets like assumptions, root causes, constraints, and functional structures."
+ },
+ "fp-016": {
+  "question": "When analyzing a complex problem like \"fast fashion,\" which decomposition technique would be most effective for challenging fundamental beliefs about consumer behavior or industry practices?",
+  "options": [
+   "Assumption Mapping",
+   "The Five Whys method",
+   "Constraint Identification",
+   "Variable Isolation"
+  ],
+  "correct": 0,
+  "explanation": "Assumption Mapping is specifically designed to identify and challenge the underlying beliefs and \"givens\" that shape a problem or industry. This makes it highly effective for uncovering fundamental truths about consumer behavior or industry practices in complex systems like fast fashion."
+ },
+ "fp-017": {
+  "question": "What is the primary role of scientific reasoning in the context of First Principles Thinking?",
+  "options": [
+   "To rigorously test and validate the fundamental truths identified through deconstruction.",
+   "To quickly arrive at solutions based on intuition and past experiences.",
+   "To generate as many creative ideas as possible without immediate validation.",
+   "To solely focus on theoretical concepts without practical application."
+  ],
+  "correct": 0,
+  "explanation": "Scientific reasoning provides the crucial framework for testing the fundamental truths (first principles) that are uncovered. It transforms assumptions into evidence-backed insights, which is essential for building robust and innovative solutions."
+ },
+ "fp-018": {
+  "question": "According to Karl Popper, what is a fundamental characteristic of a scientific hypothesis?",
+  "options": [
+   "It must be falsifiable, meaning it's possible to prove it wrong.",
+   "It must be universally accepted by the scientific community.",
+   "It must be proven true through initial observation.",
+   "It must be so broad that it covers all possible outcomes."
+  ],
+  "correct": 0,
+  "explanation": "Karl Popper introduced the concept of falsification, stating that for a hypothesis to be scientific, there must be a way to empirically test and potentially prove it false. This distinguishes scientific claims from unfalsifiable statements."
+ },
+ "fp-019": {
+  "question": "In an experiment testing if a new type of feed increases chicken egg production, what would be a crucial controlled variable?",
+  "options": [
+   "The type of chicken breed used in the experiment.",
+   "The total number of eggs laid by each chicken.",
+   "The amount of new feed given to the chickens.",
+   "The weight gain of the chickens over the experiment duration."
+  ],
+  "correct": 0,
+  "explanation": "A controlled variable is something kept constant across all groups to ensure that any observed changes are due to the independent variable (the new feed). Using the same chicken breed for all groups ensures that breed differences don't confound the results."
+ },
+ "fp-020": {
+  "question": "What is the primary purpose of applying \"peer review thinking\" to your own problem-solving process?",
+  "options": [
+   "To identify potential flaws, biases, and weaknesses in your logic and evidence before acting.",
+   "To ensure that your ideas are always accepted without question by others.",
+   "To quickly dismiss any feedback that challenges your initial assumptions.",
+   "To simplify complex problems by ignoring contradictory information."
+  ],
+  "correct": 0,
+  "explanation": "Peer review thinking encourages critical self-assessment and seeking diverse feedback to proactively identify and address flaws, biases, or weaknesses in your reasoning. This strengthens your solutions by making them more robust and well-supported."
+ },
+ "fp-021": {
+  "question": "In the case study about team productivity and office layout, if the team leader decides to measure \"average time taken to complete a complex coding task\" as their metric, what type of variable is this?",
+  "options": [
+   "Dependent variable.",
+   "Independent variable.",
+   "Controlled variable.",
+   "Confounding variable."
+  ],
+  "correct": 0,
+  "explanation": "The average time taken to complete a complex coding task is the outcome that the team leader is observing or measuring in response to the change in office layout. Therefore, it is the dependent variable."
+ },
+ "fp-022": {
+  "question": "Which type of evidence is generally considered the strongest for establishing a cause-and-effect relationship in scientific research?",
+  "options": [
+   "Randomized Controlled Trials (RCTs).",
+   "Expert opinion.",
+   "Case reports.",
+   "Cross-sectional studies."
+  ],
+  "correct": 0,
+  "explanation": "Randomized Controlled Trials (RCTs) are considered the gold standard for establishing cause-and-effect relationships. Their design, with random assignment to groups, helps minimize bias and control for confounding factors, allowing for strong causal inferences."
+ },
+ "fp-023": {
+  "question": "Which of the following represents a key limitation of scientific reasoning?",
+  "options": [
+   "It cannot definitively answer questions of morality, ethics, or inherent purpose.",
+   "It is inherently biased and incapable of producing objective results.",
+   "It is only useful for theoretical physics and has no practical applications.",
+   "It discourages critical thinking and promotes unquestioning acceptance of theories."
+  ],
+  "correct": 0,
+  "explanation": "Scientific reasoning is excellent for establishing what \"is\" or \"will be\" based on empirical evidence, but it cannot dictate \"what ought to be.\" Questions of morality, ethics, and inherent purpose fall outside its empirical scope, requiring philosophical or value-based considerations."
+ },
+ "fp-024": {
+  "question": "When designing a scientific approach to a complex problem like \"fake news,\" which principle is most crucial for building robust, innovative solutions from first principles?",
+  "options": [
+   "Formulating a falsifiable hypothesis that can be rigorously tested with evidence.",
+   "Relying solely on expert opinions and anecdotal evidence to guide the investigation.",
+   "Focusing on confirming initial assumptions rather than seeking disconfirming evidence.",
+   "Avoiding the use of controlled variables to simplify the experimental design."
+  ],
+  "correct": 0,
+  "explanation": "A falsifiable hypothesis is central to scientific reasoning. It ensures that the investigation is designed to rigorously test assumptions and gather evidence that could potentially prove the hypothesis wrong, which is crucial for building robust and innovative solutions from first principles."
+ },
+ "fp-025": {
+  "question": "What is the primary characteristic of analogical reasoning?",
+  "options": [
+   "Breaking down problems to their fundamental truths.",
+   "Applying solutions from similar past experiences to a new problem.",
+   "Ignoring all previous knowledge to create something entirely new.",
+   "Focusing solely on the emotional aspects of a problem."
+  ],
+  "correct": 1,
+  "explanation": "Analogical reasoning is characterized by applying knowledge or solutions from a familiar source domain to a novel target domain based on perceived similarities. It's about leveraging past experiences."
+ },
+ "fp-026": {
+  "question": "Which of the following best describes the core mechanism of analogical reasoning?",
+  "options": [
+   "Deconstructing a problem into its most basic physical laws.",
+   "Identifying superficial resemblances between two unrelated objects.",
+   "Mapping structural relationships from a familiar domain to a novel one.",
+   "Ignoring past experiences to generate completely original ideas."
+  ],
+  "correct": 2,
+  "explanation": "Analogical reasoning involves identifying and mapping the underlying structural relationships, not just superficial features, from a well-understood source to a less understood target, facilitating knowledge transfer."
+ },
+ "fp-027": {
+  "question": "What is an \"analogy trap\"?",
+  "options": [
+   "A problem-solving technique that uses multiple analogies simultaneously.",
+   "The beneficial outcome of a perfectly matched analogy.",
+   "A situation where superficial similarities lead to incorrect or misleading conclusions.",
+   "A mental exercise to strengthen analogical reasoning skills."
+  ],
+  "correct": 2,
+  "explanation": "An analogy trap occurs when one is misled by surface-level similarities, applying a solution or understanding from a familiar domain to a new one despite critical underlying differences, leading to errors."
+ },
+ "fp-028": {
+  "question": "In which scenario is analogical reasoning most effectively leveraged?",
+  "options": [
+   "When seeking to generate a radically new, unprecedented solution.",
+   "When explaining a complex concept to a novice or generating initial hypotheses.",
+   "When trying to prove a scientific theory without further experimentation.",
+   "When a problem has no known precedents or similar situations."
+  ],
+  "correct": 1,
+  "explanation": "Analogies are excellent for simplifying complex ideas for communication and teaching, and for providing a starting point (initial hypotheses) for problem-solving or research, not for proving theories or addressing entirely unprecedented problems."
+ },
+ "fp-029": {
+  "question": "You are tasked with designing a completely new type of urban transportation system that aims to drastically reduce congestion and pollution, assuming current infrastructure is obsolete. Which thinking approach would be most appropriate?",
+  "options": [
+   "Analogical Reasoning, by studying existing bus and train networks.",
+   "Analogical Reasoning, by adapting solutions from other cities' successful programs.",
+   "First Principles Thinking, by starting with the fundamental needs of human movement and city function.",
+   "A combination of both, primarily relying on analogy for the core design."
+  ],
+  "correct": 2,
+  "explanation": "For a \"completely new type\" of system aiming for drastic reduction and assuming current infrastructure is obsolete, first principles thinking is essential. It allows for a fundamental re-evaluation of needs and possibilities, unconstrained by existing models, which is crucial for radical innovation."
+ },
+ "fp-030": {
+  "question": "When is first principles thinking most critically needed?",
+  "options": [
+   "When making minor improvements to an existing product or service.",
+   "When a problem has clear precedents and established best practices.",
+   "When seeking radical innovation and challenging fundamental assumptions about a problem.",
+   "When time is extremely limited and a quick solution is required."
+  ],
+  "correct": 2,
+  "explanation": "First principles thinking is crucial for radical innovation and challenging assumptions, particularly when existing solutions are insufficient or when analogies lead to dead ends. It allows for a ground-up redesign of solutions."
+ },
+ "fp-031": {
+  "question": "What is the ultimate goal of understanding both analogical and first principles thinking?",
+  "options": [
+   "To always use first principles thinking for every problem.",
+   "To prove that analogical reasoning is inferior for innovation.",
+   "To develop the ability to consciously choose the most appropriate thinking approach for a given problem.",
+   "To exclusively rely on cognitive shortcuts for faster decision-making."
+  ],
+  "correct": 2,
+  "explanation": "The goal is not to favor one over the other, but to gain the flexibility and discernment to consciously apply the most suitable thinking approach—analogical for efficiency in familiar contexts, and first principles for radical innovation and challenging assumptions."
+ },
+ "fp-032": {
+  "question": "In the context of the \"Future of Learning\" challenge, which approach would best facilitate truly groundbreaking innovation?",
+  "options": [
+   "Analyzing the most successful current online learning platforms and improving their features.",
+   "Interviewing students and professors about their pain points with the current university system and addressing them.",
+   "Deconstructing the fundamental purposes of education, human learning, and knowledge validation, then rebuilding a system from these core truths.",
+   "Surveying historical models of education from different cultures and combining their best elements."
+  ],
+  "correct": 2,
+  "explanation": "For \"truly groundbreaking innovation\" and avoiding analogies to current structures, deconstructing the problem to its fundamental purposes (first principles) is essential. This allows for a complete rethinking, rather than incremental improvements or historical adaptations."
+ },
+ "fp-033": {
+  "question": "What is the primary distinction between First Principles Cost Analysis and traditional analogical cost analysis?",
+  "options": [
+   "First Principles focuses on fundamental truths, while analogical analysis relies on existing benchmarks and assumptions.",
+   "First Principles primarily reduces labor costs, while analogical analysis focuses on material costs.",
+   "First Principles is only applicable to new products, whereas analogical analysis is for existing ones.",
+   "First Principles aims for incremental improvements, while analogical analysis seeks radical breakthroughs."
+  ],
+  "correct": 0,
+  "explanation": "First Principles Cost Analysis breaks down problems to fundamental truths, enabling a ground-up understanding of cost. Analogical analysis, in contrast, relies on comparing to existing solutions and making incremental adjustments, which often perpetuates existing inefficiencies."
+ },
+ "fp-034": {
+  "question": "Which of the following is the best example of a bottom-up cost estimation approach?",
+  "options": [
+   "Calculating the cost of a smartphone by summing the cost of its raw materials, energy for assembly, and labor hours.",
+   "Estimating the cost of a new car model by comparing it to the price of a similar model from a competitor.",
+   "Determining a project budget by allocating a percentage of the company's annual revenue.",
+   "Setting a product's price based on what the market is willing to pay."
+  ],
+  "correct": 0,
+  "explanation": "Bottom-up cost estimation involves breaking down a product into its most basic components (materials, energy, labor) and calculating the cost of each. The other options represent top-down or market-driven approaches."
+ },
+ "fp-035": {
+  "question": "What does a physics-based cost limit primarily consider when evaluating the cost of a manufactured product?",
+  "options": [
+   "The fundamental energy required for material transformation and processing.",
+   "The current market price of the raw materials and labor.",
+   "The historical average cost of similar products over the last decade.",
+   "The cost of intellectual property and brand recognition."
+  ],
+  "correct": 0,
+  "explanation": "Physics-based cost limits focus on the irreducible energy and material requirements dictated by fundamental laws. Market prices and historical averages are analogical, not first principles."
+ },
+ "fp-036": {
+  "question": "What is the primary objective of determining a product's Minimum Viable Cost (MVC)?",
+  "options": [
+   "To identify the absolute lowest cost required to deliver the product's core, essential function.",
+   "To calculate the most profitable selling price for a product in a competitive market.",
+   "To ensure the product meets all regulatory compliance standards at minimum expense.",
+   "To determine the maximum acceptable cost of production before a product becomes unprofitable."
+  ],
+  "correct": 0,
+  "explanation": "MVC focuses on stripping away non-essential features and processes to find the fundamental cost of delivering the core function. It's about intrinsic cost, not market price or maximum acceptable cost."
+ },
+ "fp-037": {
+  "question": "When analyzing the energy cost of a process from a first principles perspective, what is a crucial factor to consider?",
+  "options": [
+   "The thermodynamic efficiency of energy conversion at each step.",
+   "The brand and model of the equipment being used.",
+   "The current market price of the finished product.",
+   "The aesthetic design of the energy-consuming components."
+  ],
+  "correct": 0,
+  "explanation": "First principles energy analysis focuses on the fundamental physics of energy conversion and its efficiency. The brand, market price, or aesthetics are not fundamental truths about energy consumption."
+ },
+ "fp-038": {
+  "question": "According to the square-cube law, what happens to the ratio of surface area to volume as an object's size increases?",
+  "options": [
+   "The surface area increases proportionally less than the volume.",
+   "The surface area increases proportionally more than the volume.",
+   "Both surface area and volume increase at the same rate.",
+   "The ratio remains constant regardless of size increase."
+  ],
+  "correct": 0,
+  "explanation": "The square-cube law states that volume increases by the cube of the scaling factor, while surface area increases by the square. This means volume grows faster than surface area, so the ratio of surface area to volume decreases as an object gets larger."
+ },
+ "fp-039": {
+  "question": "What is the ultimate goal of applying First Principles Thinking to cost analysis, beyond just saving money?",
+  "options": [
+   "To understand the intrinsic value and fundamental resource consumption, enabling radical innovation.",
+   "To ensure compliance with all accounting standards and financial regulations.",
+   "To determine the optimal pricing strategy for market dominance.",
+   "To justify existing cost structures and production methods."
+  ],
+  "correct": 0,
+  "explanation": "The ultimate goal is to gain a deep understanding of intrinsic value and fundamental resource use, which then opens the door to radical innovation and efficiency by challenging existing assumptions, not just optimizing within them."
+ },
+ "fp-040": {
+  "question": "When designing the \"Minimalist Smartwatch\" for MVC, which factor would be *least* likely to be a primary focus for cost reduction from a first principles perspective?",
+  "options": [
+   "Integrating a custom-designed, high-resolution color touchscreen.",
+   "Selecting a low-power, segment-based display for time and notifications.",
+   "Utilizing a simple, easily molded plastic casing.",
+   "Streamlining the supply chain to directly source components."
+  ],
+  "correct": 0,
+  "explanation": "A high-resolution color touchscreen is an advanced feature that adds significant cost, complexity, and energy consumption, directly contradicting the goal of Minimum Viable Cost for a \"Minimalist Smartwatch.\" The other options align with first principles cost reduction."
+ },
+ "fp-041": {
+  "question": "Which of the following best describes reasoning by analogy, as contrasted with first principles thinking?",
+  "options": [
+   "Building a solution by understanding the fundamental physical laws governing the problem.",
+   "Improving an existing product by incrementally adjusting its features based on competitor offerings.",
+   "Deconstructing a complex system into its raw material costs and rebuilding it efficiently.",
+   "Ignoring current market trends to focus solely on theoretical possibilities."
+  ],
+  "correct": 1,
+  "explanation": "Reasoning by analogy involves looking at what others have done or what currently exists and making incremental improvements, often leading to optimization rather than radical innovation. First principles, in contrast, involves breaking a problem down to its fundamental truths."
+ },
+ "fp-042": {
+  "question": "Which fundamental law of physics primarily dictates that perpetual motion machines are impossible?",
+  "options": [
+   "Heisenberg's Uncertainty Principle",
+   "The Second Law of Thermodynamics (Entropy)",
+   "The First Law of Thermodynamics (Conservation of Energy)",
+   "Newton's Law of Universal Gravitation"
+  ],
+  "correct": 2,
+  "explanation": "The First Law of Thermodynamics states that energy cannot be created or destroyed. A perpetual motion machine would require creating energy, which violates this fundamental principle. While the Second Law also contributes to the impossibility by stipulating energy degradation, the First Law directly addresses the creation aspect."
+ },
+ "fp-043": {
+  "question": "According to Shannon's information theory, what does \"entropy\" primarily measure in the context of a message?",
+  "options": [
+   "The physical energy required to transmit the message.",
+   "The emotional impact or meaning of the message to the receiver.",
+   "The average unpredictability or randomness of the information source.",
+   "The total number of bits contained within the message."
+  ],
+  "correct": 2,
+  "explanation": "In information theory, entropy quantifies the average unpredictability or randomness of a source of information. A message with high entropy is less predictable and thus carries more information, while a message with low entropy is more predictable and carries less information, which is key for compression."
+ },
+ "fp-044": {
+  "question": "What fundamental principle establishes a minimum energy cost for erasing one bit of information?",
+  "options": [
+   "Moore's Law",
+   "Heisenberg's Uncertainty Principle",
+   "Landauer's Principle",
+   "The Shannon-Hartley Theorem"
+  ],
+  "correct": 2,
+  "explanation": "Landauer's Principle states that erasing one bit of information necessarily dissipates a minimum amount of energy as heat. This principle highlights the physical nature of information and sets a thermodynamic lower bound on the energy consumption of irreversible computation."
+ },
+ "fp-045": {
+  "question": "According to the Carnot efficiency formula, what is the primary factor that limits the maximum efficiency of a heat engine?",
+  "options": [
+   "The specific type of fuel used by the engine.",
+   "The amount of friction present in the engine's moving parts.",
+   "The temperature difference between the hot and cold reservoirs.",
+   "The engine's physical size and weight."
+  ],
+  "correct": 2,
+  "explanation": "Carnot efficiency is fundamentally limited by the absolute temperatures of the hot and cold reservoirs (Th and Tc). A larger temperature difference between Th and Tc allows for a higher theoretical maximum efficiency. Factors like fuel type, friction, or size affect practical efficiency but not the theoretical maximum set by thermodynamics."
+ },
+ "fp-046": {
+  "question": "What is the primary concept in materials science that explains why a material behaves the way it does?",
+  "options": [
+   "The cost-benefit analysis of its production.",
+   "The structure-property relationship.",
+   "Its aesthetic appeal and market demand.",
+   "The speed at which it can be manufactured."
+  ],
+  "correct": 1,
+  "explanation": "The structure-property relationship is the fundamental concept in materials science. It states that the arrangement of atoms and molecules within a material (its structure) directly dictates its macroscopic characteristics and how it behaves (its properties), such as strength, conductivity, or melting point."
+ },
+ "fp-047": {
+  "question": "When assessing the feasibility of a new technology, which of the following questions is most directly informed by first principles thinking?",
+  "options": [
+   "What is the estimated market demand for this technology?",
+   "How quickly can we develop a prototype using existing components?",
+   "Does this technology violate any fundamental laws of physics or thermodynamics?",
+   "What is the projected return on investment for this product?"
+  ],
+  "correct": 2,
+  "explanation": "First principles thinking involves breaking down a problem to its fundamental truths. Asking if a technology violates fundamental laws of physics or thermodynamics directly addresses these core truths, distinguishing between what's merely difficult and what's inherently impossible. Market demand, prototyping speed, and ROI are important business considerations, but not first principles of feasibility."
+ },
+ "fp-048": {
+  "question": "Which of the following first principles would be most critical in determining the energy efficiency of the Hyperloop's propulsion and levitation systems?",
+  "options": [
+   "Landauer's Principle",
+   "Heisenberg's Uncertainty Principle",
+   "The Shannon-Hartley Theorem",
+   "The First and Second Laws of Thermodynamics (including Carnot efficiency)"
+  ],
+  "correct": 3,
+  "explanation": "The First and Second Laws of Thermodynamics, particularly the concept of Carnot efficiency, are fundamental to understanding energy conversion and efficiency in any system. The Hyperloop's propulsion and levitation systems involve converting electrical energy into kinetic energy and managing heat, making thermodynamic principles crucial for assessing their energy efficiency."
+ },
+ "fp-049": {
+  "question": "Which of the following best describes the core difference between reasoning by analogy and reasoning from first principles in a business context?",
+  "options": [
+   "Reasoning by analogy focuses on adapting existing solutions, while first principles involve deconstructing problems to fundamental truths.",
+   "Reasoning by analogy is used for innovation, while first principles are for incremental improvements.",
+   "Reasoning from first principles is only applicable to technology companies, while analogy works for all industries.",
+   "Reasoning by analogy is faster and more efficient, making first principles less practical for most businesses."
+  ],
+  "correct": 0,
+  "explanation": "Reasoning by analogy involves adapting existing solutions based on perceived similarities, often leading to incremental change. Reasoning from first principles, however, means breaking a problem down to its most basic, undeniable truths and then building up an original solution, fostering breakthrough innovation."
+ },
+ "fp-050": {
+  "question": "According to the \"Jobs to Be Done\" framework, if a customer says they want a bigger smartphone, what is a likely fundamental \"job\" they might be trying to get done?",
+  "options": [
+   "To have a device with a larger screen for better media consumption or productivity.",
+   "To keep up with the latest technological trends and appear modern.",
+   "To replace their old, broken phone with a newer model.",
+   "To improve their social media status by owning a premium device."
+  ],
+  "correct": 0,
+  "explanation": "The \"Job to Be Done\" framework focuses on the functional, emotional, and social progress a customer is trying to make. While other options might be secondary, the most direct functional \"job\" of a bigger screen is to facilitate better media consumption or productivity, fulfilling a core need for improved interaction with content."
+ },
+ "fp-051": {
+  "question": "When performing a bottom-up market sizing analysis, which of the following is the most fundamental starting point?",
+  "options": [
+   "The total addressable population that could potentially use the product or service.",
+   "The average price of similar products currently on the market.",
+   "Existing market research reports from industry analysts.",
+   "The projected revenue of the largest competitor in the space."
+  ],
+  "correct": 0,
+  "explanation": "A bottom-up market sizing approach starts with the most fundamental and broadest data point: the total addressable population. This allows you to then filter down to relevant segments and build up the market size based on specific assumptions, rather than relying on pre-existing, often generalized, figures."
+ },
+ "fp-052": {
+  "question": "A company sells new accounting software that reduces the time a small business owner spends on bookkeeping by 10 hours per month. If the business owner values their time at $75 per hour, what is the *primary* basis for setting a value-based price for the software?",
+  "options": [
+   "The $750 monthly economic value created by saving 10 hours of work.",
+   "The cost of developing and maintaining the software, plus a profit margin.",
+   "The price of competitors' accounting software in the market.",
+   "The emotional benefit of reduced stress for the business owner."
+  ],
+  "correct": 0,
+  "explanation": "Value-based pricing primarily focuses on the quantifiable economic benefit delivered to the customer. In this case, saving 10 hours at $75/hour translates directly to $750 in economic value, which forms the basis for the software's price. While emotional benefit is important, economic value is often the most direct component to base pricing on."
+ },
+ "fp-053": {
+  "question": "In unit economics, if a subscription business has a Customer Lifetime Value (LTV) of $300 and a Customer Acquisition Cost (CAC) of $100, what does an LTV:CAC ratio of 3:1 primarily indicate?",
+  "options": [
+   "The business is likely sustainable and can profitably acquire customers.",
+   "The business is spending too much on customer acquisition and needs to reduce its CAC.",
+   "The product's pricing is too high and should be reduced to attract more customers.",
+   "The business is not profitable and should pivot to a different model."
+  ],
+  "correct": 0,
+  "explanation": "An LTV:CAC ratio of 3:1 or higher is generally considered healthy for a sustainable business. It indicates that for every dollar spent acquiring a customer, the business expects to generate three dollars in return over that customer's lifetime, suggesting profitable customer acquisition and a viable business model."
+ },
+ "fp-054": {
+  "question": "According to Michael Porter's Five Forces, what does a high \"Threat of New Entrants\" fundamentally indicate about an industry?",
+  "options": [
+   "It is relatively easy for new companies to join the market, potentially eroding existing firms' profits.",
+   "Existing companies have a strong competitive advantage that prevents new firms from entering.",
+   "Customers have significant power to switch to alternative products or services.",
+   "Suppliers have strong control over pricing and input costs."
+  ],
+  "correct": 0,
+  "explanation": "A high Threat of New Entrants means that barriers to entry are low, making it easy for new companies to enter the market. This typically increases competition, potentially driving down prices and profits for existing firms, as new players vie for market share."
+ },
+ "fp-055": {
+  "question": "What is the primary characteristic that distinguishes Zero-Based Budgeting (ZBB) from traditional incremental budgeting?",
+  "options": [
+   "ZBB requires every expense to be justified from scratch for each new period, regardless of past budgets.",
+   "ZBB focuses solely on cutting costs, while incremental budgeting prioritizes growth.",
+   "ZBB is a top-down approach, while incremental budgeting is bottom-up.",
+   "ZBB is only used by government agencies, whereas incremental budgeting is for corporations."
+  ],
+  "correct": 0,
+  "explanation": "The defining feature of Zero-Based Budgeting is that all expenses must be justified anew for every budget cycle, starting from a \"zero base.\" This contrasts with incremental budgeting, which typically adjusts previous budgets with minor changes, often overlooking inefficiencies and outdated expenditures."
+ },
+ "fp-056": {
+  "question": "When building a new business idea from first principles, which of the following steps should ideally come *first* to ensure a robust foundation?",
+  "options": [
+   "Deconstructing the fundamental \"job to be done\" for the customer.",
+   "Estimating the total market size using a top-down approach.",
+   "Developing a detailed marketing plan to acquire customers.",
+   "Securing initial funding from investors."
+  ],
+  "correct": 0,
+  "explanation": "The most fundamental starting point for a first principles business idea is to deeply understand the customer's true, underlying need or \"job to be done.\" Without a clear grasp of this, any subsequent steps like market sizing, pricing, or marketing risk being built on shaky assumptions about what customers truly value."
+ },
+ "fp-057": {
+  "question": "What is the primary focus of Creative Reconstruction in First Principles Thinking?",
+  "options": [
+   "To synthesize novel solutions by building from fundamental truths.",
+   "To meticulously analyze and break down complex problems.",
+   "To identify and eliminate all existing assumptions about a problem.",
+   "To optimize existing solutions for greater efficiency."
+  ],
+  "correct": 0,
+  "explanation": "Creative Reconstruction is the synthesis phase, where fundamental truths are used as building blocks to construct innovative and often entirely new solutions. Analysis is the preceding step, while optimizing existing solutions is less about radical innovation and more about incremental improvement."
+ },
+ "fp-058": {
+  "question": "Which historical invention best exemplifies \"Ideation from Principles\" by combining existing concepts to solve a fundamental problem?",
+  "options": [
+   "The steam engine, by improving upon existing water pumps.",
+   "The incandescent light bulb, by refining existing electric arc lights.",
+   "Gutenberg's printing press, by combining principles of presses, punches, and ink.",
+   "The internal combustion engine, by developing more efficient fuel combustion."
+  ],
+  "correct": 2,
+  "explanation": "Gutenberg's printing press is a prime example. He didn't just try to copy books faster by hand; he broke down the problem to fundamental principles of information transfer and mechanical reproduction, then combined disparate technologies (wine presses, coin punches, oil paints) to create a revolutionary solution."
+ },
+ "fp-059": {
+  "question": "How did the Apollo program's constraint of limited payload capacity lead to a revolutionary design choice?",
+  "options": [
+   "It forced them to use lighter, less durable materials for the spacecraft.",
+   "It led to the development of a single, massive rocket capable of carrying everything.",
+   "It inspired the Lunar Orbit Rendezvous (LOR) concept, breaking the mission into smaller modules.",
+   "It resulted in a decision to send only one astronaut instead of three."
+  ],
+  "correct": 2,
+  "explanation": "The severe payload constraint prevented a single-launch, direct-return mission. By understanding the first principles of orbital mechanics and mass, engineers developed the Lunar Orbit Rendezvous (LOR) strategy, where different modules performed specific tasks and rendezvoused in orbit, significantly reducing the required launch mass."
+ },
+ "fp-060": {
+  "question": "Which of the following is the best example of combinatorial innovation?",
+  "options": [
+   "Developing a more fuel-efficient car engine.",
+   "Inventing a completely new material with unique properties.",
+   "Creating a smartphone by integrating a phone, camera, internet, and computer.",
+   "Improving the speed of an existing computer processor."
+  ],
+  "correct": 2,
+  "explanation": "The smartphone is a classic example of combinatorial innovation. It didn't invent entirely new core technologies but brilliantly combined several existing ones (phone, camera, internet browser, computer) into a single, highly synergistic device, creating a new product category."
+ },
+ "fp-061": {
+  "question": "What is the core idea behind \"Cross-Domain Application\" in creative reconstruction?",
+  "options": [
+   "Copying exact solutions from one industry to another.",
+   "Abstracting fundamental principles from one field and applying them to a different domain.",
+   "Focusing solely on biological systems for inspiration.",
+   "Improving existing solutions within a single domain."
+  ],
+  "correct": 1,
+  "explanation": "Cross-Domain Application is about identifying the underlying first principles or mechanisms that make a solution work in one field, then abstracting those principles and applying them to solve an analogous problem in an entirely different domain, rather than merely copying surface-level solutions."
+ },
+ "fp-062": {
+  "question": "According to Edward de Bono's Lateral Thinking, what is the primary purpose of \"provocation\"?",
+  "options": [
+   "To directly solve the problem with an absurd idea.",
+   "To generate a single, highly logical alternative solution.",
+   "To introduce deliberate absurdities to break existing thought patterns and generate new ideas.",
+   "To prove that a problem is impossible to solve."
+  ],
+  "correct": 2,
+  "explanation": "In Lateral Thinking, provocation involves introducing deliberate absurdities or impossible ideas. Its purpose is not to directly solve the problem but to break free from conventional thought patterns, challenge assumptions, and stimulate the generation of entirely new and unexpected ideas that might lead to a solution."
+ },
+ "fp-063": {
+  "question": "Which of the following best describes the relationship between the various creative reconstruction techniques learned in this level?",
+  "options": [
+   "They are mutually exclusive and should be applied one at a time.",
+   "They are all variations of the same core method and can be used interchangeably.",
+   "They are distinct but complementary tools that can be used in combination to foster innovation.",
+   "They are primarily for analysis and not for solution generation."
+  ],
+  "correct": 2,
+  "explanation": "The techniques like ideation from principles, design from constraints, combinatorial innovation, cross-domain application, and lateral thinking are distinct but complementary. They can be used individually or, more powerfully, in combination to approach a problem from multiple angles and generate truly novel solutions, moving beyond mere analysis."
+ },
+ "fp-064": {
+  "question": "In the \"Future of Urban Commuting\" challenge, what is the primary purpose of inverting the problem?",
+  "options": [
+   "To find a quick and easy solution by doing the opposite of current methods.",
+   "To expose hidden assumptions and open up new, non-obvious avenues for solution generation.",
+   "To prove that the original problem is fundamentally unsolvable.",
+   "To focus solely on technological improvements to existing transport systems."
+  ],
+  "correct": 1,
+  "explanation": "Inverting the problem, such as asking \"How do we minimize the need for people to move?\" instead of \"How do people move efficiently?\", is a powerful lateral thinking technique. Its primary purpose is to challenge ingrained assumptions, break traditional thought patterns, and reveal entirely new perspectives that can lead to groundbreaking and non-obvious solutions."
+ },
+ "fp-065": {
+  "question": "Which of the following best describes why First Principles Thinking is particularly effective for complex problems?",
+  "options": [
+   "It helps identify and challenge fundamental assumptions, leading to novel solutions.",
+   "It provides a quick checklist of best practices for immediate application.",
+   "It relies heavily on analogies from similar problems to guide solutions.",
+   "It simplifies the problem by ignoring less significant variables."
+  ],
+  "correct": 0,
+  "explanation": "First Principles Thinking challenges fundamental assumptions and breaks problems down to their core components, which is crucial for complex issues where analogies or existing practices often fail or are misleading. It doesn't ignore variables but seeks to understand their foundational nature and interaction."
+ },
+ "fp-066": {
+  "question": "Which statement accurately reflects a key characteristic of multi-variable problems?",
+  "options": [
+   "Their outcomes are influenced by numerous interconnected and dynamically interacting factors.",
+   "They can always be solved by isolating and addressing a single root cause.",
+   "They are typically simpler to understand than single-variable problems due to more data points.",
+   "Solutions from similar problems can be directly applied without modification."
+  ],
+  "correct": 0,
+  "explanation": "Multi-variable problems are defined by the complex interplay of many factors, making them dynamic and often unpredictable. Isolating a single cause or applying direct analogies typically fails because of these interdependencies."
+ },
+ "fp-067": {
+  "question": "What is a primary benefit of system decomposition in First Principles Thinking?",
+  "options": [
+   "It helps identify the fundamental purpose and operational mechanisms of individual system components.",
+   "It allows for quick implementation of solutions based on analogous systems.",
+   "It reduces the need for detailed analysis by simplifying complex interactions.",
+   "It focuses solely on the outputs of the system, ignoring internal processes."
+  ],
+  "correct": 0,
+  "explanation": "System decomposition breaks down a complex system into its core components, enabling a First Principles analysis of each part's fundamental purpose, inputs, and outputs. This detailed understanding is crucial for identifying areas for innovation and improvement."
+ },
+ "fp-068": {
+  "question": "What is the primary purpose of interdependency mapping in the context of First Principles Thinking?",
+  "options": [
+   "To visualize the relationships, flows, and feedback loops between system components.",
+   "To identify the single most important variable in a complex problem.",
+   "To simplify the problem by eliminating variables that are not directly connected.",
+   "To create a detailed list of all system components without considering their interactions."
+  ],
+  "correct": 0,
+  "explanation": "Interdependency mapping aims to visualize how different components of a system interact and influence each other through relationships and feedback loops. This understanding is crucial for a holistic First Principles analysis, as it reveals the dynamic nature of the system and potential leverage points."
+ },
+ "fp-069": {
+  "question": "Which of the following is NOT a recommended simplification strategy for First Principles analysis of complex problems?",
+  "options": [
+   "Ignoring variables that appear to be less significant without initial analysis.",
+   "Focusing on critical paths and leverage points within the system.",
+   "Abstracting specific details to higher-level, fundamental concepts.",
+   "Identifying and adhering to core, non-negotiable constraints of the problem."
+  ],
+  "correct": 0,
+  "explanation": "Strategic simplification aims to reduce noise while retaining essence. Ignoring variables without initial analysis risks overlooking crucial interdependencies or leverage points. The other options are valid strategies for focusing analysis on fundamental truths."
+ },
+ "fp-070": {
+  "question": "According to Rittel and Webber, which of the following is a defining characteristic of a \"wicked problem\"?",
+  "options": [
+   "It has no definitive formulation, and understanding evolves with attempts to solve it.",
+   "It has a clear stopping rule, indicating when the problem is fully resolved.",
+   "Solutions are easily tested and proven true or false.",
+   "It can always be solved by applying best practices from similar past problems."
+  ],
+  "correct": 0,
+  "explanation": "Wicked problems are characterized by their ill-defined nature; you can't fully formulate them before attempting solutions, and understanding deepens as you engage with them. They lack clear stopping rules, simple true/false solutions, or direct analogies."
+ },
+ "fp-071": {
+  "question": "When applying First Principles to organizational redesign, what is a key question to ask about the existing structure?",
+  "options": [
+   "Is this hierarchy fundamentally necessary for efficient communication and decision-making, or is it an inherited convention?",
+   "How can we make incremental improvements to our current departmental silos?",
+   "Which competitor's organizational structure should we copy?",
+   "What new technologies can we integrate into our existing processes?"
+  ],
+  "correct": 0,
+  "explanation": "A First Principles approach to organizational redesign challenges fundamental assumptions about existing structures, such as hierarchies, to determine if they are truly necessary or merely inherited. It focuses on the core purpose and most efficient means to achieve it, rather than incremental changes, copying others, or just adding technology."
+ },
+ "fp-072": {
+  "question": "In the context of redesigning a societal system using First Principles, what is the primary goal when proposing \"foundational changes\"?",
+  "options": [
+   "To introduce radical departures from current incremental approaches, driven by fundamental truths and challenged assumptions.",
+   "To make minor adjustments to existing policies and structures for efficiency gains.",
+   "To adopt successful models from other countries directly without adaptation.",
+   "To identify the single, most cost-effective solution for immediate implementation."
+  ],
+  "correct": 0,
+  "explanation": "Foundational changes, in a First Principles redesign, aim for radical departures from the status quo. They are based on a deep understanding of fundamental truths and a willingness to challenge ingrained assumptions, rather than seeking incremental improvements, direct copying, or quick fixes."
+ },
+ "fp-073": {
+  "question": "What is a core aim of achieving \"First Principles Mastery\"?",
+  "options": [
+   "To make first principles thinking an intuitive and integrated part of daily reasoning.",
+   "To memorize a vast number of foundational truths across various disciplines.",
+   "To exclusively rely on intuition without any analytical decomposition.",
+   "To solely focus on teaching the method to others rather than personal application."
+  ],
+  "correct": 0,
+  "explanation": "First Principles Mastery is about internalizing the method, making it an intuitive and integrated part of one's daily reasoning and decision-making, rather than just a learned technique."
+ },
+ "fp-074": {
+  "question": "According to the lesson, what is a key characteristic of building a robust reasoning practice with First Principles Thinking?",
+  "options": [
+   "It involves consistent, deliberate practice and systematic application.",
+   "It primarily relies on memorizing existing foundational truths.",
+   "It is an occasional activity reserved for only the most complex problems.",
+   "It means accepting common assumptions to speed up problem-solving."
+  ],
+  "correct": 0,
+  "explanation": "Building a robust reasoning practice is about consistent, deliberate application and systematic deconstruction, much like an athlete's training, to make the method a powerful mental habit."
+ },
+ "fp-075": {
+  "question": "How does teaching First Principles Thinking contribute to one's own mastery?",
+  "options": [
+   "It forces you to distill complex ideas into simple, unambiguous components, revealing knowledge gaps.",
+   "It primarily helps by memorizing the most common first principles used by experts.",
+   "It allows you to avoid applying the method yourself, relying on others' questions for understanding.",
+   "It is only beneficial if you are already a complete master of the subject."
+  ],
+  "correct": 0,
+  "explanation": "Teaching compels you to simplify and clarify concepts, exposing areas where your understanding is weak. This process of identifying and filling knowledge gaps is crucial for deepening your own mastery, as highlighted by the Feynman Technique."
+ },
+ "fp-076": {
+  "question": "How does consistent practice of First Principles Thinking impact intuition?",
+  "options": [
+   "It cultivates a more reliable and informed intuition by building a deep mental database of fundamental truths.",
+   "It replaces intuition entirely with a purely logical, step-by-step analytical process.",
+   "It hinders intuition, as over-analysis prevents spontaneous insights.",
+   "It is unrelated to intuition, as they are entirely separate cognitive functions."
+  ],
+  "correct": 0,
+  "explanation": "Consistent application of first principles builds a foundation of fundamental truths. This \"frozen analysis,\" as Herbert Simon described it, allows the brain to make faster, more reliable, and informed intuitive judgments based on a wealth of structured knowledge."
+ },
+ "fp-077": {
+  "question": "How does First Principles Thinking relate to other mental models?",
+  "options": [
+   "It acts as a foundational model, enabling effective application of other models by first decomposing problems to their core.",
+   "It is a standalone model that should not be combined with any other thinking frameworks.",
+   "It replaces the need for all other mental models, making them obsolete.",
+   "It only works with mental models from ancient philosophy, not modern ones."
+  ],
+  "correct": 0,
+  "explanation": "First Principles Thinking serves as a foundational mental model, allowing you to break down problems to their core. This foundational understanding then makes it possible to apply other mental models more effectively and gain deeper insights."
+ },
+ "fp-078": {
+  "question": "What is a primary benefit of using a First Principles-based personal decision framework?",
+  "options": [
+   "It enables decisions that are genuinely aligned with core values and specific realities, free from unexamined assumptions.",
+   "It ensures that all decisions conform to societal expectations and conventional wisdom.",
+   "It speeds up decision-making by eliminating the need to question anything.",
+   "It removes the need for personal values, focusing solely on external data points."
+  ],
+  "correct": 0,
+  "explanation": "A First Principles-based framework helps you make choices aligned with your deepest values and the fundamental truths of your situation, by systematically challenging assumptions and building solutions from your core principles, rather than external pressures."
+ },
+ "fp-079": {
+  "question": "What does \"Lifelong First Principles Thinking\" primarily emphasize?",
+  "options": [
+   "A continuous commitment to questioning assumptions, adapting to change, and fostering innovation.",
+   "Memorizing a fixed set of first principles for all future problems.",
+   "Relying solely on conventional wisdom to avoid complexity.",
+   "Applying the method only to scientific or engineering problems."
+  ],
+  "correct": 0,
+  "explanation": "Lifelong First Principles Thinking is about adopting a continuous mindset of inquiry, adaptation, and innovation. It means constantly challenging assumptions and seeking fundamental truths to navigate an ever-changing world, rather than relying on static knowledge or conventions."
+ },
+ "fp-080": {
+  "question": "For the \"Master Innovator's Challenge\" of sustainable urban living, what is the most critical first step after understanding the scenario?",
+  "options": [
+   "Deconstructing the problem to identify the fundamental needs of urban living and the first principles of sustainability, free from current solutions.",
+   "Immediately researching existing sustainable city models to adapt their best practices.",
+   "Determining the budget constraints and available technologies for the project.",
+   "Forming a large team of experts to brainstorm conventional solutions."
+  ],
+  "correct": 0,
+  "explanation": "The core of First Principles Thinking is to start by breaking down the problem to its fundamental components and truths, stripping away all existing assumptions and solutions. This allows for truly innovative reconstruction."
+ }
+}

@@ -123,31 +123,6 @@ A 25-year-old saving for retirement in 40 years can weather market storms. A 60-
     }
   },
   {
-    id: "fi-004",
-    title: "Quiz: Asset Classes & Risk Fundamentals",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of asset classes and the risk-return relationship.",
-      mainContent: `## Knowledge Check
-
-Let's assess your grasp of the fundamental concepts we've covered. These principles form the bedrock of all investment decisions you'll make.`,
-      keyTakeaway: "Mastering these basics ensures you build your investment knowledge on a solid foundation.",
-      quiz: {
-        question: "During the 2008 financial crisis, stocks fell 37%. Which asset class demonstrated the best defensive properties by rising 20%?",
-        options: [
-          "Long-term Treasury bonds",
-          "Gold commodities",
-          "Real estate (REITs)",
-          "Corporate bonds"
-        ],
-        correct: 0,
-        explanation: "Long-term Treasury bonds rose 20% in 2008, demonstrating their negative correlation with stocks and their role as a defensive asset during market crises. This is why balanced portfolios include bonds -- they often rise when stocks fall, smoothing overall returns."
-      }
-    }
-  },
-  {
     id: "fi-005",
     title: "Modern Portfolio Theory: Diversification Magic",
     type: "concept",
@@ -240,31 +215,6 @@ Fidelity once analyzed which accounts performed best and found a striking patter
 > "The stock market is a device for transferring money from the impatient to the patient." -- Warren Buffett`,
       keyTakeaway: "Emotional biases cause investors to underperform the market by 2%+ annually -- systematic, unemotional approaches are the antidote.",
       actionItem: "Write down your investment rules now, before the next market crash: At what point will you rebalance? Will you sell during a 30% drop? Having pre-committed rules prevents emotional decisions."
-    }
-  },
-  {
-    id: "fi-007",
-    title: "Quiz: Portfolio Theory & Investor Psychology",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your grasp of diversification principles and behavioral finance concepts.",
-      mainContent: `## Assess Your Understanding
-
-These concepts -- Modern Portfolio Theory and behavioral biases -- separate sophisticated investors from novices. Let's check your comprehension.`,
-      keyTakeaway: "Understanding both the mathematics of portfolios and the psychology of decision-making gives you a powerful edge.",
-      quiz: {
-        question: "According to Dalbar's research, what is the primary reason the average equity investor underperformed the S&P 500 by 2.1% annually over 20 years?",
-        options: [
-          "High management fees and transaction costs",
-          "Poor security selection and bad timing",
-          "Emotional biases causing buy-high, sell-low behavior",
-          "Insufficient diversification across asset classes"
-        ],
-        correct: 2,
-        explanation: "The 'behavior gap' is primarily caused by emotional biases -- recency bias, loss aversion, and panic selling during downturns, then buying during euphoric peaks. This buy-high, sell-low pattern costs investors more than fees or poor stock selection. Systematic, unemotional investing eliminates this gap."
-      }
     }
   },
   {
@@ -377,17 +327,6 @@ Beyond the major classes, there are also **alternative investments** like privat
 This level will delve into the specifics of these asset classes and the markets where they are traded, equipping you with the knowledge to make informed investment decisions.`,
       keyTakeaway: 'Asset classes are distinct investment categories with varying risk-return profiles, and diversifying across them is crucial for building a robust investment portfolio.',
       actionItem: 'Think about a common investment you know (e.g., a house, a company\'s stock). Which asset class does it belong to?',
-      quiz: {
-        question: 'Which of the following is generally considered the primary benefit of diversifying investments across different asset classes?',
-        options: [
-          'To reduce overall portfolio risk for a given level of expected return.',
-          'To guarantee higher returns than investing in a single asset class.',
-          'To eliminate all investment risk from a portfolio.',
-          'To simplify the investment management process.',
-        ],
-        correct: 0,
-        explanation: 'Diversification across asset classes, as highlighted by Modern Portfolio Theory, aims to reduce portfolio volatility and risk by combining assets that don\'t move in perfect lockstep, rather than guaranteeing higher returns or eliminating all risk. It also adds complexity, not simplicity.',
-      },
     },
   },
   {
@@ -415,17 +354,6 @@ Market capitalization, calculated by multiplying a company's stock price by its 
 Investing in equities requires understanding a company's fundamentals, market dynamics, and your own risk tolerance. While stocks offer substantial growth opportunities, they also come with the risk of capital loss.`,
       keyTakeaway: 'Equity markets involve trading company ownership shares, offering potential for capital appreciation and dividends, but also carrying inherent volatility and risk.',
       actionItem: 'Visit a financial news website (e.g., Yahoo Finance, Google Finance) and look up the current stock price and market capitalization of a well-known company.',
-      quiz: {
-        question: 'What is the primary difference between common stock and preferred stock?',
-        options: [
-          'Common stock generally has voting rights, while preferred stock typically does not but offers fixed dividends and priority in liquidation.',
-          'Preferred stock offers higher capital appreciation potential, while common stock is more stable.',
-          'Common stock is traded on the NYSE, while preferred stock is only traded on the NASDAQ.',
-          'Preferred stock holders are guaranteed to make a profit, unlike common stock holders.',
-        ],
-        correct: 0,
-        explanation: 'Common stock typically grants voting rights and offers greater growth potential, while preferred stock usually lacks voting rights but provides fixed dividend payments and a higher claim on company assets in the event of liquidation. Neither stock type guarantees profit.',
-      },
     },
   },
   {
@@ -458,17 +386,6 @@ A fundamental principle in bond markets is the **inverse relationship between bo
 Understanding bond markets and yields is essential for managing interest rate risk and constructing a portfolio that balances income generation with capital growth.`,
       keyTakeaway: 'Bonds are debt instruments offering fixed income, whose prices move inversely to interest rates, and whose yields reflect current market conditions and issuer creditworthiness.',
       actionItem: 'Research the current yield on a 10-year U.S. Treasury bond. How has it changed over the past year?',
-      quiz: {
-        question: 'What is the relationship between bond prices and interest rates?',
-        options: [
-          'They have an inverse relationship: when interest rates rise, bond prices generally fall, and vice-versa.',
-          'They have a direct relationship: when interest rates rise, bond prices generally rise, and vice-versa.',
-          'There is no direct relationship between bond prices and interest rates.',
-          'Bond prices are only affected by the issuer\'s credit rating, not interest rates.',
-        ],
-        correct: 0,
-        explanation: 'Bond prices and interest rates (or yields) have an inverse relationship. When prevailing interest rates rise, existing bonds with lower coupon rates become less attractive, causing their market prices to fall to increase their effective yield. Conversely, falling interest rates cause bond prices to rise.',
-      },
     },
   },
   {
@@ -502,17 +419,6 @@ Several factors influence real estate values:
 While direct real estate investment can be lucrative, it demands considerable capital and management. REITs provide a more accessible and liquid way for investors to participate in the real estate market.`,
       keyTakeaway: 'Real estate is a tangible asset class providing income and appreciation, accessible directly or indirectly through REITs, and influenced heavily by location, interest rates, and economic growth.',
       actionItem: 'Research a publicly traded REIT that focuses on a specific sector (e.g., residential, industrial, healthcare). What are its current dividend yield and recent stock performance?',
-      quiz: {
-        question: 'Which of the following is a key characteristic of Real Estate Investment Trusts (REITs)?',
-        options: [
-          'They are publicly traded companies that own or finance income-producing real estate and are required to distribute most of their income as dividends.',
-          'They are private funds that require high minimum investments and are illiquid.',
-          'They directly manage individual rental properties on behalf of investors.',
-          'They primarily invest in undeveloped land for speculative purposes.',
-        ],
-        correct: 0,
-        explanation: 'REITs are publicly traded companies that invest in real estate, offering liquidity to investors. A key regulatory requirement for REITs is to distribute at least 90% of their taxable income to shareholders annually in the form of dividends, making them attractive for income-seeking investors.',
-      },
     },
   },
   {
@@ -549,17 +455,6 @@ These funds are excellent tools for long-term investors aiming for market-level 
 For instance, an investor seeking exposure to the U.S. stock market might choose an ETF like SPY (which tracks the S&P 500) or a Vanguard S&P 500 index fund. An investor seeking bond exposure might choose a total bond market ETF like BND.`,
       keyTakeaway: 'ETFs and index funds provide cost-effective, diversified exposure to various market indices, empowering investors to build robust portfolios with a passive strategy.',
       actionItem: 'Research two different ETFs: one that tracks a broad stock market index (e.g., S&P 500) and another that tracks a specific sector (e.g., technology, healthcare). Compare their expense ratios and the types of companies they hold.',
-      quiz: {
-        question: 'What is a primary advantage of investing in an index fund or ETF compared to an actively managed mutual fund?',
-        options: [
-          'Lower expense ratios due to their passive management strategy.',
-          'Guaranteed higher returns than the market index they track.',
-          'The ability to consistently outperform the market through active stock picking.',
-          'They only invest in high-growth companies, ensuring rapid capital appreciation.',
-        ],
-        correct: 0,
-        explanation: 'Index funds and ETFs typically have significantly lower expense ratios because they simply aim to replicate the performance of a market index rather than employing expensive research teams for active stock picking. They do not guarantee higher returns or specific growth rates, and their goal is to match, not consistently outperform, the market.',
-      },
     },
   },
   {
@@ -595,17 +490,6 @@ For example, a futures contract for crude oil might specify the delivery of 1,00
 Understanding the dynamics of supply and demand, geopolitical events, and weather patterns is crucial for commodity investing, as these factors heavily influence commodity prices.`,
       keyTakeaway: 'Commodities are raw materials offering diversification and inflation protection, typically traded via futures contracts which involve high leverage and risk due to price volatility.',
       actionItem: 'Look up the current price of a major commodity like crude oil (WTI) or gold. How does its price fluctuate compared to a major stock market index on a daily basis?',
-      quiz: {
-        question: 'What is a primary way individual investors typically gain exposure to commodity markets without physically owning the raw materials?',
-        options: [
-          'Through futures contracts, which are agreements to buy or sell a commodity at a future date and price.',
-          'By purchasing shares of companies that consume commodities, rather than producing them.',
-          'By investing in municipal bonds that fund commodity infrastructure projects.',
-          'Through direct ownership of large quantities of physical commodities in warehouses.',
-        ],
-        correct: 0,
-        explanation: 'Individual investors most commonly gain exposure to commodities through financial instruments like futures contracts, commodity ETFs, or mutual funds that invest in commodity-linked derivatives. Direct physical ownership is usually impractical due to storage and logistical challenges.',
-      },
     },
   },
   {
@@ -633,17 +517,6 @@ However, markets are not purely rational. Behavioral finance highlights how psyc
 As you move forward, consider how the unique strengths and weaknesses of each asset class can be leveraged to build a resilient portfolio that can withstand different economic environments and help you achieve your personal financial objectives.`,
       keyTakeaway: 'Effective investing involves strategic asset allocation across diverse asset classes to manage risk and achieve long-term goals, requiring both market understanding and behavioral discipline.',
       actionItem: 'Consider your own financial goals (e.g., buying a house, retirement). Which asset classes do you think would be most appropriate for those goals, and why?',
-      quiz: {
-        question: 'According to research on asset allocation, what is generally considered the most important determinant of a portfolio\'s long-term returns?',
-        options: [
-          'The strategic allocation of investments across different asset classes.',
-          'The ability to consistently pick individual stocks that outperform the market.',
-          'Timing the market by buying low and selling high.',
-          'Investing exclusively in high-growth, speculative assets.',
-        ],
-        correct: 0,
-        explanation: 'Research by Brinson, Hood, and Beebower, among others, indicates that asset allocation—the decision of how to distribute investments among different asset classes—is the primary driver of long-term portfolio returns and risk, far more than individual security selection or market timing.',
-      },
     },
   },
   {
@@ -679,17 +552,6 @@ These microstructure concepts apply differently across asset classes:
 The challenge is to recognize how these microscopic market forces influence your ability to buy or sell assets at desired prices and to understand the true costs involved in different investment strategies.`,
       keyTakeaway: 'Market microstructure concepts like bid-ask spreads, order books, and liquidity are crucial for understanding transaction costs, price discovery, and market efficiency across all asset classes.',
       actionItem: 'Choose two stocks: one from a very large, well-known company (e.g., Apple, Microsoft) and one from a smaller, less-known company. Find their current bid-ask spreads. How do they compare, and what does this imply about their liquidity?',
-      quiz: {
-        question: 'What does a wide bid-ask spread for a security generally indicate?',
-        options: [
-          'Lower liquidity and potentially higher transaction costs for investors.',
-          'Higher liquidity and lower transaction costs for investors.',
-          'That the security is exclusively traded in the primary market.',
-          'That the security\'s price is guaranteed to rise in the near future.',
-        ],
-        correct: 0,
-        explanation: 'A wide bid-ask spread typically indicates lower liquidity for a security, meaning there are fewer buyers and sellers, or less volume at various price points. This results in higher transaction costs for investors, as they pay more when buying (at the ask) and receive less when selling (at the bid).',
-      },
     },
   },
 ];
@@ -725,17 +587,6 @@ The ultimate goal of fundamental analysis is to make informed investment decisio
 In the coming lessons, we'll break down the key components of a company's financial story, starting with the bedrock of financial reporting.`,
       keyTakeaway: 'Fundamental analysis is the process of evaluating a company\'s intrinsic value by analyzing financial statements, management, and industry factors to make informed investment decisions, a method championed by Benjamin Graham and Warren Buffett.',
       actionItem: 'Take a moment to think about a company you admire. What aspects of its business or industry might make it fundamentally strong?',
-      quiz: {
-        question: 'What is the primary goal of fundamental analysis?',
-        options: [
-          'To determine a security\'s intrinsic value',
-          'To predict future stock prices based on historical patterns',
-          'To analyze market sentiment and trading volumes',
-          'To identify short-term price fluctuations for quick gains',
-        ],
-        correct: 0,
-        explanation: 'The primary goal of fundamental analysis is to determine a security\'s intrinsic value by examining a company\'s financial health, management, and economic outlook. This helps investors make informed decisions about whether a stock is undervalued or overvalued, rather than relying on market speculation.',
-      },
     },
   },
   {
@@ -769,17 +620,6 @@ It's important to remember that the income statement is prepared using **accrual
 Understanding the flow of the income statement is fundamental to assessing a company's operational efficiency and profit-generating capabilities.`,
       keyTakeaway: 'The income statement, or P&L, outlines a company\'s revenues and expenses over a period, culminating in net income, which is a critical measure of profitability.',
       actionItem: 'Find the latest annual report (10-K) for a publicly traded company you know. Locate its income statement and try to identify the Revenue, Gross Profit, Operating Income, and Net Income lines.',
-      quiz: {
-        question: 'What does "Net Income" on an income statement represent?',
-        options: [
-          'The total cash generated by the company\'s operations',
-          'The company\'s profit after all expenses, including taxes and interest, have been deducted',
-          'The total revenue before any expenses are considered',
-          'The amount of money the company has in its bank accounts',
-        ],
-        correct: 1,
-        explanation: 'Net Income, often called the "bottom line," represents the company\'s total profit after all expenses, including operating costs, interest, and taxes, have been deducted from its revenues. It\'s a key measure of a company\'s profitability over an accounting period.',
-      },
     },
   },
   {
@@ -830,17 +670,6 @@ Understanding the balance sheet is crucial for assessing a company's financial h
 By examining the balance sheet alongside the income statement, investors gain a more complete picture of a company's financial standing.`,
       keyTakeaway: 'The balance sheet is a snapshot of a company\'s financial position at a specific date, detailing its assets, liabilities, and shareholder\'s equity, which must always balance according to the accounting equation.',
       actionItem: 'For the same company you looked at previously, locate its balance sheet. Identify at least two current assets, two current liabilities, and see if you can find the retained earnings figure.',
-      quiz: {
-        question: 'Which of the following best describes the fundamental accounting equation?',
-        options: [
-          'Revenue - Expenses = Net Income',
-          'Assets = Liabilities + Shareholder\'s Equity',
-          'Cash Flow from Operations + Cash Flow from Investing + Cash Flow from Financing = Net Change in Cash',
-          'Gross Profit - Operating Expenses = Operating Income',
-        ],
-        correct: 1,
-        explanation: 'The fundamental accounting equation is Assets = Liabilities + Shareholder\'s Equity. This equation forms the basis of the balance sheet, ensuring that a company\'s resources (assets) are always equal to the claims against those resources (liabilities and equity).',
-      },
     },
   },
   {
@@ -885,17 +714,6 @@ Analyzing the cash flow statement helps investors understand a company's ability
 By examining all three financial statements together, a holistic and robust understanding of a company's financial health emerges.`,
       keyTakeaway: 'The cash flow statement details cash generated and used across operating, investing, and financing activities, providing crucial insights into a company\'s liquidity and ability to manage its cash independently of accrual accounting.',
       actionItem: 'Go back to the annual report for your chosen company. Find its cash flow statement and identify the total cash flow from operations, investing, and financing activities. Notice how these numbers combine to show the net change in cash.',
-      quiz: {
-        question: 'Which section of the cash flow statement would show the cash used by a company to purchase new machinery?',
-        options: [
-          'Cash Flow from Operating Activities',
-          'Cash Flow from Investing Activities',
-          'Cash Flow from Financing Activities',
-          'Net Income',
-        ],
-        correct: 1,
-        explanation: 'The purchase of new machinery is considered an investment in long-term assets, and thus, the cash outflow for this activity would be reported under Cash Flow from Investing Activities (CFI). This section reflects a company\'s capital expenditures and other investment decisions.',
-      },
     },
   },
   {
@@ -946,17 +764,6 @@ When analyzing ratios, it's crucial to:
 Practicing ratio calculation is the best way to internalize these concepts and make them a powerful part of your fundamental analysis toolkit.`,
       keyTakeaway: 'Financial ratios are vital tools for fundamental analysis, offering quantifiable insights into a company\'s liquidity, profitability, solvency, and operational efficiency when compared against historical data and industry benchmarks.',
       actionItem: 'Using the financial statements for your chosen company, calculate the Current Ratio and the Net Profit Margin. Compare these to a competitor\'s ratios if you can find them. What do these numbers tell you about your company\'s short-term health and profitability relative to its sales?',
-      quiz: {
-        question: 'A company has Current Assets of $200M and Current Liabilities of $100M. What is its Current Ratio, and what does it primarily indicate?',
-        options: [
-          '0.5; High solvency',
-          '2.0; Strong liquidity',
-          '2.0; High profitability',
-          '0.5; Poor efficiency',
-        ],
-        correct: 1,
-        explanation: 'The Current Ratio is calculated as Current Assets / Current Liabilities. In this case, $200M / $100M = 2.0. This ratio primarily indicates a company\'s liquidity, or its ability to meet its short-term financial obligations. A ratio of 2.0 generally suggests strong liquidity.',
-      },
     },
   },
   {
@@ -1000,17 +807,6 @@ The concept of a **competitive moat** was popularized by Warren Buffett, who oft
 Analyzing earnings quality ensures that the profits you see are real and sustainable, while identifying competitive moats provides confidence that those profits can be maintained and grown over the long term, even in the face of competition. Together, they offer a powerful qualitative lens for fundamental analysis.`,
       keyTakeaway: 'Assessing earnings quality determines the sustainability of profits, while identifying competitive moats (like brand strength or network effects) reveals a company\'s long-term ability to protect its market share and profitability from competitors.',
       actionItem: 'Research a well-known company (e.g., Apple, Amazon, a local utility). Try to identify what type of competitive moat(s) it might possess. Consider how difficult it would be for a new competitor to enter its market.',
-      quiz: {
-        question: 'Which of the following would be considered a strong indicator of a company having a competitive moat based on "network effects"?',
-        options: [
-          'Owning numerous valuable patents for its technology',
-          'Having significantly lower production costs than its rivals',
-          'Its product becoming more valuable as more people use it',
-          'Customers facing high costs or inconvenience when switching to a competitor',
-        ],
-        correct: 2,
-        explanation: 'Network effects occur when the value of a product or service increases as more people use it. This creates a strong competitive moat because new users are incentivized to join the largest network, making it difficult for new competitors to gain traction, even with a superior product.',
-      },
     },
   },
   {
@@ -1050,17 +846,6 @@ Estimating intrinsic value is more of an art than a precise science. It requires
 **Key Takeaway**: Estimating intrinsic value is the core objective of fundamental analysis, involving methods like DCF, DDM, and multiples to determine a company's true worth and identify opportunities where the market price offers a "margin of safety."`,
       keyTakeaway: 'Assessing earnings quality and identifying competitive moats are essential qualitative aspects of fundamental analysis that protect a company\'s long-term profitability.',
       actionItem: 'Reflect on the challenges of intrinsic value estimation. Why do you think it\'s so difficult to arrive at a single, definitive intrinsic value for a company, and why is a "margin of safety" so important?',
-      quiz: {
-        question: 'Which valuation method relies on projecting a company\'s future free cash flows and discounting them back to the present?',
-        options: [
-          'Dividend Discount Model (DDM)',
-          'Price-to-Earnings (P/E) Ratio',
-          'Discounted Cash Flow (DCF) Analysis',
-          'Current Ratio Analysis',
-        ],
-        correct: 2,
-        explanation: 'Discounted Cash Flow (DCF) analysis is a primary method for estimating intrinsic value by projecting a company\'s future free cash flows and then discounting them back to their present value. This method aims to determine the value of an investment based on its expected future cash generation.',
-      },
     },
   },
   {
@@ -1115,17 +900,6 @@ This exercise is designed to help you integrate all the concepts learned in this
 **Key Concept**: A comprehensive fundamental analysis integrates quantitative data from financial statements and ratios with qualitative insights into earnings quality and competitive moats to form a holistic view of a company\'s true value and investment potential.`,
       keyTakeaway: 'A complete fundamental analysis requires synthesizing insights from income statements, balance sheets, cash flow statements, financial ratios, and qualitative factors like competitive moats and earnings quality to make informed investment decisions.',
       actionItem: 'Spend 10-15 minutes writing down your thoughts and answers to the challenge questions for "GreenTech Innovations Inc." This practice will solidify your understanding of how different analytical tools connect.',
-      quiz: {
-        question: 'Based on the GreenTech Innovations Inc. (GTI) challenge scenario, what is a notable positive qualitative factor and a potential quantitative concern?',
-        options: [
-          'Positive: Strong cash flow from operations; Concern: High long-term debt.',
-          'Positive: Strong brand and patents (moat); Concern: High inventory relative to current assets.',
-          'Positive: High Net Income growth; Concern: Negative cash flow from financing.',
-          'Positive: Low Current Liabilities; Concern: Rapidly rising Revenue.',
-        ],
-        correct: 1,
-        explanation: 'GTI boasts a strong brand and patents, which are competitive moats protecting its business. Quantitatively, its inventory ($80M) makes up a significant portion of its current assets ($150M), which could be a concern for liquidity if inventory isn\'t turning over quickly, especially in a fast-changing tech sector. While long-term debt is present, the immediate concern from the given data is the inventory composition of current assets.',
-      },
     },
   },
 ];
@@ -1161,17 +935,6 @@ Throughout this level, we'll delve into the mathematical underpinnings of divers
 Get ready to transform your understanding of investing from a stock-picking exercise to a strategic portfolio construction endeavor!`,
       keyTakeaway: 'Modern Portfolio Theory (MPT) emphasizes that the collective behavior of assets in a diversified portfolio is crucial for optimizing risk and return, rather than focusing solely on individual asset performance.',
       actionItem: 'Reflect on an investment you currently hold or know about. How might its risk and return profile change if it were part of a larger, diversified portfolio?',
-      quiz: {
-        question: 'Which economist is credited with introducing Modern Portfolio Theory (MPT) in 1952?',
-        options: [
-          'Harry Markowitz',
-          'William F. Sharpe',
-          'Eugene Fama',
-          'Robert Shiller',
-        ],
-        correct: 0,
-        explanation: 'Harry Markowitz published his seminal paper \'Portfolio Selection\' in 1952, laying the mathematical foundation for Modern Portfolio Theory. His work demonstrated how diversification could optimize a portfolio\'s risk-return profile.',
-      },
     },
   },
   {
@@ -1203,17 +966,6 @@ Investors, based on their individual **risk tolerance**, will select a portfolio
 By leveraging diversification, investors can move towards this frontier, enhancing their portfolio's performance relative to its risk.`,
       keyTakeaway: 'The Efficient Frontier illustrates the optimal balance between risk and return for all possible portfolios, allowing investors to select a portfolio aligned with their risk tolerance.',
       actionItem: 'Consider two asset classes you are familiar with (e.g., large-cap stocks and U.S. Treasury bonds). How do you think their returns typically correlate? Why might combining them reduce overall portfolio risk?',
-      quiz: {
-        question: 'What does a portfolio on the Efficient Frontier represent?',
-        options: [
-          'The highest possible expected return for a given level of risk, or the lowest possible risk for a given expected return.',
-          'A portfolio consisting only of risk-free assets.',
-          'A portfolio that has historically outperformed the market average.',
-          'The maximum risk an investor is willing to take for any return.',
-        ],
-        correct: 0,
-        explanation: 'The Efficient Frontier represents portfolios that are optimized, meaning they provide the best possible return for a specific level of risk, or the lowest possible risk for a specific level of return. Any portfolio below this frontier is considered suboptimal.',
-      },
     },
   },
   {
@@ -1255,17 +1007,6 @@ When you combine assets with low or negative correlation, the extreme positive a
 Understanding and actively seeking assets with appropriate correlations is fundamental to constructing truly efficient and resilient portfolios.`,
       keyTakeaway: 'Correlation quantifies how asset returns move relative to each other, with low or negative correlation being crucial for effective diversification and reducing overall portfolio risk.',
       actionItem: 'Research the historical correlation between a major stock index (like the S&P 500) and a major bond index (like the Bloomberg Aggregate Bond Index). How might this inform a diversification strategy?',
-      quiz: {
-        question: 'What does a correlation coefficient of +1 between two assets imply?',
-        options: [
-          'Their returns move perfectly in the same direction, offering no diversification benefit.',
-          'Their returns move perfectly in opposite directions, offering maximum diversification.',
-          'Their returns have no linear relationship, providing moderate diversification.',
-          'One asset\'s return causes the other asset\'s return.',
-        ],
-        correct: 0,
-        explanation: 'A correlation coefficient of +1 indicates perfect positive correlation, meaning the returns of the two assets move in lockstep. In this scenario, combining them offers no reduction in portfolio risk through diversification because their movements are identical.',
-      },
     },
   },
   {
@@ -1307,17 +1048,6 @@ Unlike traditional allocation that often starts with a target return and then ad
 Choosing the right strategy is a highly personal decision and forms the bedrock of a successful investment plan.`,
       keyTakeaway: 'Asset allocation is the most critical decision in portfolio construction, dictating how capital is distributed among asset classes based on an investor\'s unique financial goals, risk tolerance, and time horizon.',
       actionItem: 'Using an age-based rule (e.g., 110 minus your age in stocks), calculate a hypothetical strategic asset allocation for yourself. What other factors might cause you to deviate from this rule?',
-      quiz: {
-        question: 'According to studies like Brinson, Hood, and Beebower (1986), what is the most significant determinant of a portfolio\'s long-term performance?',
-        options: [
-          'Asset allocation strategy',
-          'Individual stock selection',
-          'Market timing',
-          'Fund manager\'s skill',
-        ],
-        correct: 0,
-        explanation: 'The Brinson, Hood, and Beebower study, among others, famously concluded that asset allocation accounts for the vast majority of a portfolio\'s return variability and overall performance, overshadowing individual security selection or market timing.',
-      },
     },
   },
   {
@@ -1376,17 +1106,6 @@ This structure aims to capture growth while mitigating overall portfolio volatil
 This is a simplified example, but it illustrates the thought process behind constructing a diversified portfolio based on MPT principles.`,
       keyTakeaway: 'Constructing a diversified portfolio involves strategically allocating capital across various uncorrelated asset classes and sub-classes to optimize for an investor\'s specific risk tolerance and long-term financial goals.',
       actionItem: 'Using your own age and risk tolerance, draft a hypothetical diversified portfolio allocation for yourself. Consider at least 4-5 different asset types (e.g., US stocks, international stocks, US bonds, international bonds, real estate).',
-      quiz: {
-        question: 'Which of the following is the primary benefit of including assets with low or negative correlation in a diversified portfolio?',
-        options: [
-          'It reduces the overall volatility and risk of the portfolio.',
-          'It guarantees higher returns than a concentrated portfolio.',
-          'It allows for more frequent trading and market timing.',
-          'It eliminates all systematic market risk.',
-        ],
-        correct: 0,
-        explanation: 'The primary benefit of combining assets with low or negative correlation is the reduction of overall portfolio volatility and risk. Their differing movements tend to offset each other, smoothing out portfolio returns without necessarily sacrificing expected return. It does not eliminate systematic risk, which is market-wide risk.',
-      },
     },
   },
   {
@@ -1435,17 +1154,6 @@ The **Sharpe Ratio**, developed by Nobel laureate William F. Sharpe in 1966, mea
 Both rebalancing and understanding risk-adjusted returns are vital for long-term portfolio success and effective performance evaluation.`,
       keyTakeaway: 'Rebalancing maintains a portfolio\'s target risk and allocation, while the Sharpe Ratio quantifies risk-adjusted returns, showing how efficiently a portfolio generates excess return per unit of risk.',
       actionItem: 'Imagine your portfolio of 70% stocks and 30% bonds sees stocks grow 20% and bonds grow 5% in a year. Calculate the new percentages and describe how you would rebalance back to the original target.',
-      quiz: {
-        question: 'What is the primary purpose of rebalancing a portfolio?',
-        options: [
-          'To restore the portfolio to its target asset allocation and maintain its intended risk level.',
-          'To actively time the market by buying low and selling high based on short-term forecasts.',
-          'To always increase the allocation to the best-performing assets.',
-          'To minimize transaction costs by avoiding frequent trades.',
-        ],
-        correct: 0,
-        explanation: 'Rebalancing is primarily done to bring a portfolio back to its predetermined target asset allocation. This ensures that the portfolio\'s risk profile remains consistent with the investor\'s goals and prevents any single asset class from dominating due to strong performance, which could increase overall risk.',
-      },
     },
   },
   {
@@ -1487,17 +1195,6 @@ While MPT provides the optimal map, it's personal discipline and understanding y
 Reflecting on these human elements will make you a more resilient and effective investor.`,
       keyTakeaway: 'Successful portfolio management requires not only quantitative models but also self-awareness, emotional discipline to counteract behavioral biases, and a clear alignment with personal financial goals.',
       actionItem: 'Consider a time you made an investment decision based on emotion (fear, greed, excitement). How might a disciplined, rules-based approach (like rebalancing to a strategic asset allocation) have led to a different, potentially better, outcome?',
-      quiz: {
-        question: 'Which behavioral bias describes an investor\'s tendency to feel the pain of a loss more acutely than the pleasure of an equivalent gain?',
-        options: [
-          'Loss Aversion',
-          'Confirmation Bias',
-          'Herding Behavior',
-          'Anchoring',
-        ],
-        correct: 0,
-        explanation: 'Loss aversion is a well-documented cognitive bias where individuals prefer avoiding losses to acquiring equivalent gains. This can lead investors to hold onto losing investments too long or sell winning investments too soon, deviating from their rational investment plan.',
-      },
     },
   },
   {
@@ -1544,17 +1241,6 @@ This challenge requires you to synthesize all the concepts from this level into 
 Good luck! Your ability to apply these concepts is what truly sets you apart.`,
       keyTakeaway: 'The ultimate challenge in portfolio construction is to integrate MPT, diversification, asset allocation, rebalancing, and risk-adjusted returns into a cohesive, disciplined, and psychologically resilient long-term strategy tailored to an individual\'s goals.',
       actionItem: 'Draft a detailed, multi-paragraph response to the "Sarah\'s Retirement Plan" challenge, outlining your proposed portfolio strategy across all five requested areas.',
-      quiz: {
-        question: 'For Sarah, a 40-year-old with a moderate-to-aggressive risk tolerance and a 25-year time horizon, which strategic asset allocation would generally be most appropriate for long-term growth with managed risk?',
-        options: [
-          '75% Stocks / 20% Bonds / 5% Alternatives',
-          '30% Stocks / 65% Bonds / 5% Cash',
-          '95% Stocks / 5% Cash',
-          '50% Stocks / 50% Bonds',
-        ],
-        correct: 0,
-        explanation: 'Given Sarah\'s 25-year time horizon and moderate-to-aggressive risk tolerance, a higher allocation to stocks (around 70-80%) is generally appropriate for long-term growth. The remaining allocation to bonds and alternatives provides diversification and risk management, making 75% Stocks / 20% Bonds / 5% Alternatives a suitable balance for her profile.',
-      },
     },
   },
 ];
@@ -1598,17 +1284,6 @@ Understanding these different approaches will equip you with a powerful toolkit 
 As you progress through this level, you'll learn not just *how* to perform these valuations, but also *when* to use each method and the critical assumptions that underpin them. This knowledge is essential for moving beyond mere speculation to becoming a truly analytical investor.`,
       keyTakeaway: 'Valuation is the process of estimating an asset\'s intrinsic value to make informed investment decisions, using absolute, relative, or asset-based approaches.',
       actionItem: 'Think about a recent purchase you made (e.g., a car, a house, a consumer electronic). What factors did you consider to determine its "value" before you bought it? How did that value compare to its price?',
-      quiz: {
-        question: 'What is the primary goal of financial valuation for an investor?',
-        options: [
-          'To estimate a company\'s intrinsic value to identify investment opportunities.',
-          'To predict short-term stock price movements accurately.',
-          'To determine the market\'s current sentiment towards a company.',
-          'To calculate the company\'s historical earnings per share.',
-        ],
-        correct: 0,
-        explanation: 'The primary goal of financial valuation is to estimate a company\'s intrinsic value. This allows investors to compare that value to the current market price and identify potential undervalued or overvalued investment opportunities, rather than merely speculating on price movements or market sentiment.',
-      },
     },
   },
   {
@@ -1644,17 +1319,6 @@ Once FCFs and the Terminal Value are projected, each is discounted back to the p
 While powerful, DCF models are highly sensitive to assumptions, particularly regarding growth rates and the discount rate. Small changes in these inputs can lead to significant variations in the estimated intrinsic value, making thorough research and sensitivity analysis crucial.`,
       keyTakeaway: 'The DCF model values a company by discounting its projected free cash flows and terminal value back to the present using the Weighted Average Cost of Capital (WACC).',
       actionItem: 'List the three main components of a DCF model and briefly explain what each represents.',
-      quiz: {
-        question: 'What is the primary reason for discounting future cash flows in a DCF model?',
-        options: [
-          'To account for the time value of money, meaning money today is worth more than the same amount in the future.',
-          'To adjust for inflation, making future cash flows comparable to present-day values.',
-          'To subtract taxes from the projected earnings.',
-          'To ensure the model always produces a positive valuation.',
-        ],
-        correct: 0,
-        explanation: 'The primary reason for discounting future cash flows is to account for the time value of money. A dollar received today is worth more than a dollar received in the future because it can be invested and earn a return over time. The discount rate reflects this opportunity cost and the risk associated with receiving future cash flows.',
-      },
     },
   },
   {
@@ -1695,17 +1359,6 @@ The core idea is simple: if you want to know what your house is worth, you look 
 CCA is best used in conjunction with other valuation methods to provide a robust range of values, rather than relying solely on one approach.`,
       keyTakeaway: 'CCA values a company by comparing its financial multiples (e.g., P/E, EV/EBITDA) to those of similar publicly traded companies, offering a market-based valuation.',
       actionItem: 'Choose two companies from the same industry (e.g., Apple and Samsung, Coca-Cola and PepsiCo). Research their current Price-to-Earnings (P/E) ratios. What might explain any differences you observe?',
-      quiz: {
-        question: 'Which of the following is a key advantage of using Comparable Company Analysis (CCA) over a Discounted Cash Flow (DCF) model?',
-        options: [
-          'CCA is more reflective of current market sentiment and observable data.',
-          'CCA provides a more precise intrinsic value independent of market fluctuations.',
-          'CCA is less sensitive to assumptions about future growth rates.',
-          'CCA is always more accurate for companies with negative free cash flows.',
-        ],
-        correct: 0,
-        explanation: 'CCA\'s main advantage is its reliance on observable market data and current market sentiment, making it a quick and intuitive method. DCF, while theoretically robust, is more sensitive to subjective assumptions about future growth and discount rates, and aims for an intrinsic value independent of market sentiment.',
-      },
     },
   },
   {
@@ -1755,17 +1408,6 @@ The rationale behind SOTP is that a diversified company's market capitalization 
 SOTP valuation requires deep operational understanding of each segment and the selection of appropriate comparables or methodologies for each distinct part.`,
       keyTakeaway: 'DDM values companies based on future dividends, suitable for mature dividend payers, while SOTP values diversified companies by aggregating the value of their individual business units.',
       actionItem: 'Consider a company like Johnson & Johnson, which has pharmaceutical, medical device, and consumer health segments. Why might a Sum-of-Parts valuation be more insightful for such a company than a single DCF model?',
-      quiz: {
-        question: 'For which type of company is the Dividend Discount Model (DDM) generally *least* appropriate?',
-        options: [
-          'A high-growth technology startup that reinvests all earnings and pays no dividends.',
-          'A mature utility company with a long history of stable, increasing dividend payments.',
-          'A consumer staples company with predictable earnings and a consistent dividend policy.',
-          'A real estate investment trust (REIT) that legally must distribute a high percentage of its earnings as dividends.',
-        ],
-        correct: 0,
-        explanation: 'The DDM is least appropriate for companies that do not pay dividends, like many high-growth technology startups that reinvest all their earnings back into the business. The model relies on the expectation of future dividend payments to derive its valuation.',
-      },
     },
   },
   {
@@ -1822,17 +1464,6 @@ For GreenWave Energy Solutions, a combination of **DCF and CCA** would be the mo
 **Key Takeaway**: The choice of valuation method depends heavily on a company's industry, stage of development, financial characteristics, and dividend policy. Often, a combination of methods provides the most reliable valuation range.`,
       keyTakeaway: 'Selecting the right valuation method requires analyzing a company\'s industry, financial characteristics, and growth stage, often leading to a combination of approaches for a robust estimate.',
       actionItem: 'Research a publicly traded company you are interested in. Based on its industry, size, and dividend policy, which valuation method would you start with to analyze it, and why?',
-      quiz: {
-        question: 'You are valuing a mature, stable manufacturing company that consistently pays dividends and has minimal growth prospects. Which valuation method would likely be the *most* straightforward and appropriate as a primary approach?',
-        options: [
-          'Dividend Discount Model (DDM)',
-          'Discounted Cash Flow (DCF) with highly variable growth rates.',
-          'Price-to-Sales (P/S) ratio, as earnings are highly volatile.',
-          'Sum-of-Parts (SOTP) valuation, as it\'s a complex conglomerate.',
-        ],
-        correct: 0,
-        explanation: 'For a mature, stable company with consistent dividend payments and minimal growth, the Dividend Discount Model (DDM), particularly the Gordon Growth Model, is often the most straightforward and appropriate primary valuation method. Its core assumptions align well with such a company\'s profile.',
-      },
     },
   },
   {
@@ -1877,17 +1508,6 @@ The **margin of safety** is the difference between an asset's intrinsic value an
 Understanding both growth and value investing philosophies, and particularly the critical role of the margin of safety, helps investors frame their valuation efforts within a broader investment strategy.`,
       keyTakeaway: 'Growth investing focuses on high-growth potential, while value investing seeks undervalued assets; both benefit from the "margin of safety" principle to protect against risk and errors.',
       actionItem: 'Consider a company you follow. How would you categorize it – as a growth stock or a value stock? What valuation metrics would you focus on for it?',
-      quiz: {
-        question: 'According to Benjamin Graham, what is the primary purpose of applying a "margin of safety" in investing?',
-        options: [
-          'To provide a buffer against potential errors in valuation and unforeseen events.',
-          'To ensure the investor always buys stocks that are growing rapidly.',
-          'To maximize the number of different stocks in a portfolio.',
-          'To guarantee a specific percentage return on investment.',
-        ],
-        correct: 0,
-        explanation: 'The margin of safety, a core principle of value investing championed by Benjamin Graham, serves as a protective buffer. It accounts for potential errors in an investor\'s intrinsic value calculation and provides a cushion against future adverse business developments, thereby reducing the risk of permanent capital loss.',
-      },
     },
   },
   {
@@ -1931,17 +1551,6 @@ Ultimately, valuation is about estimating a range of plausible values, not a sin
 Embrace the uncertainty. Focus on understanding the business deeply, questioning your assumptions, and using multiple methods to triangulate a reasonable range of intrinsic values. This thoughtful approach is what separates true investors from speculators.`,
       keyTakeaway: 'Valuation is a blend of analytical science and subjective art, requiring critical judgment of assumptions and an understanding of each model\'s limitations to estimate a plausible range of intrinsic values.',
       actionItem: 'When you encounter a company\'s valuation, identify at least three key assumptions that would significantly impact the final value. How might these assumptions change under different economic conditions?',
-      quiz: {
-        question: 'Which statement best describes the "art" aspect of financial valuation?',
-        options: [
-          'It involves making informed judgments and assumptions about future business performance and market conditions.',
-          'It refers to the creativity involved in designing visually appealing financial reports.',
-          'It means that valuation is purely based on intuition and gut feelings.',
-          'It is about choosing the most complex mathematical formulas for calculation.',
-        ],
-        correct: 0,
-        explanation: 'The "art" of financial valuation lies in the necessity of making informed judgments and reasonable assumptions about uncertain future events, such as growth rates, profit margins, and discount rates. While the calculations are scientific, the inputs require a qualitative understanding of the business and its environment.',
-      },
     },
   },
   {
@@ -2001,17 +1610,6 @@ Take your time to synthesize the knowledge from all previous lessons. There isn'
 **Key Takeaway**: Effective valuation in real-world scenarios involves strategically combining multiple methods, critically assessing assumptions, and applying principles like margin of safety to navigate complexity and make informed investment decisions.`,
       keyTakeaway: 'Successfully valuing a company requires integrating multiple valuation methods, making and critically evaluating assumptions, and applying principles like margin of safety to arrive at a well-reasoned investment decision.',
       actionItem: 'Imagine you\'re an analyst tasked with valuing a new tech startup that has high revenue growth but is not yet profitable. What unique challenges would you face, and which valuation methods might you prioritize, explaining your rationale?',
-      quiz: {
-        question: 'For "InnovateTech Solutions," a high-growth software company with fluctuating FCF and no dividends, which combination of primary and secondary valuation methods would be most appropriate?',
-        options: [
-          'Primary: DCF, Secondary: CCA (using EV/Sales or EV/EBITDA).',
-          'Primary: Dividend Discount Model, Secondary: Sum-of-Parts.',
-          'Primary: CCA (using P/E ratio), Secondary: DCF.',
-          'Primary: Asset-based valuation, Secondary: DDM.',
-        ],
-        correct: 0,
-        explanation: 'For a high-growth, non-dividend-paying company like InnovateTech, DCF is excellent for capturing future growth, despite FCF fluctuations requiring careful forecasting. CCA, especially using EV/Sales or EV/EBITDA (due to high R&D and fluctuating net income), provides a market-based sanity check. DDM is unsuitable due to no dividends, and asset-based valuation is less relevant for a software company\'s primary value drivers.',
-      },
     },
   },
 ];
@@ -2047,17 +1645,6 @@ Understanding behavioral finance is crucial for investors. It helps us recognize
 This lesson sets the stage for exploring specific cognitive biases and heuristics that influence investor behavior, providing a foundation for more disciplined and effective investing.`,
       keyTakeaway: 'Behavioral finance explains how psychological biases and emotions lead to irrational financial decisions, offering insights to improve investor behavior.',
       actionItem: 'Reflect on a recent financial decision you made. Can you identify any emotional factors or quick judgments that might have influenced it?',
-      quiz: {
-        question: 'Which of the following best describes the primary focus of Behavioral Finance?',
-        options: [
-          'To understand how psychological factors influence financial decision-making and market behavior.',
-          'To prove that all financial decisions are inherently rational and optimal.',
-          'To develop complex mathematical models for predicting stock prices with perfect accuracy.',
-          'To advocate for strict government regulation of financial markets to prevent irrational behavior.',
-        ],
-        correct: 0,
-        explanation: 'Behavioral Finance focuses on integrating psychological insights into economic theory to explain why individuals and markets often deviate from purely rational behavior. It acknowledges the role of emotions, cognitive biases, and heuristics.',
-      },
     },
   },
   {
@@ -2088,17 +1675,6 @@ Understanding loss aversion is critical for investors because it highlights a sy
 To combat loss aversion, investors can employ strategies like setting clear stop-loss orders, focusing on long-term goals rather than short-term fluctuations, and regularly rebalancing portfolios based on objective criteria, not emotional attachment to specific holdings.`,
       keyTakeaway: 'Loss aversion causes investors to feel the pain of losses more strongly than the pleasure of gains, leading to irrational decisions like holding losing stocks and selling winners too early.',
       actionItem: 'Review your investment portfolio (or a hypothetical one). Are there any assets you\'re holding onto purely because you don\'t want to realize a loss, despite poor fundamentals?',
-      quiz: {
-        question: 'According to the concept of loss aversion, how do people typically perceive the psychological impact of a financial loss compared to an equivalent gain?',
-        options: [
-          'The pain of a loss is felt roughly twice as intensely as the pleasure of an equivalent gain.',
-          'The pleasure of a gain is felt roughly twice as intensely as the pain of an equivalent loss.',
-          'The psychological impact of gains and losses is generally equal.',
-          'Losses are completely ignored, while gains are highly celebrated.',
-        ],
-        correct: 0,
-        explanation: 'Loss aversion, a core tenet of Prospect Theory, states that the psychological impact of a loss is significantly greater than the pleasure derived from an equivalent gain. Research suggests the pain of a loss can be about twice as strong as the joy of a gain.',
-      },
     },
   },
   {
@@ -2135,17 +1711,6 @@ Both overconfidence and herd mentality can be particularly dangerous when combin
 By understanding these powerful psychological forces, investors can make conscious efforts to resist the urge to follow the crowd and instead rely on thorough research and a well-defined personal strategy.`,
       keyTakeaway: 'Overconfidence leads to excessive trading and poor diversification, while herd mentality drives investors to follow the crowd, often exacerbating market bubbles and crashes.',
       actionItem: 'Think about a time you made a financial decision based on what others were doing or because you felt overly confident. What was the outcome?',
-      quiz: {
-        question: 'Which of the following is a common consequence of overconfidence bias in investing?',
-        options: [
-          'Increased trading activity leading to lower net returns.',
-          'A tendency to diversify portfolios excessively across many asset classes.',
-          'A disciplined approach to buying assets at undervalued prices.',
-          'An ability to consistently predict market turning points accurately.',
-        ],
-        correct: 0,
-        explanation: 'Overconfidence bias often leads investors to believe they possess superior knowledge or skill, prompting them to trade more frequently. This usually results in lower net returns due to increased transaction costs and poor timing, as evidenced by studies from Barber and Odean.',
-      },
     },
   },
   {
@@ -2180,17 +1745,6 @@ Both anchoring and the disposition effect highlight how our psychological tenden
 By understanding these biases, investors can consciously detach from their purchase prices and focus on the current fundamentals and future prospects of their investments.`,
       keyTakeaway: 'Anchoring makes investors fixate on initial price points, while the disposition effect causes them to prematurely sell winning stocks and stubbornly hold onto losing ones.',
       actionItem: 'Identify a stock you own or follow. What is your "anchor" price for it? How might this anchor be influencing your perception of its current value or future potential?',
-      quiz: {
-        question: 'An investor bought shares of Company X at $50. The stock is now trading at $70, but they are hesitant to sell, believing it "should" reach $100 because an analyst once projected that target. This behavior is most indicative of which two biases?',
-        options: [
-          'Anchoring and Overconfidence Bias.',
-          'Disposition Effect and Herd Mentality.',
-          'Loss Aversion and Mental Accounting.',
-          'Narrative Economics and Status Quo Bias.',
-        ],
-        correct: 0,
-        explanation: 'The investor is anchoring to the purchase price ($50) and the analyst\'s target ($100), influencing their decision to hold. Overconfidence might also play a role if they believe their own assessment of the stock\'s potential is superior, or they can time the market to reach $100.',
-      },
     },
   },
   {
@@ -2227,17 +1781,6 @@ While mental accounting can sometimes be a useful heuristic for managing finance
 By understanding mental accounting, you can identify where you might be creating arbitrary distinctions for your money and work towards a more integrated and efficient financial strategy.`,
       keyTakeaway: 'Mental accounting involves treating different sums of money differently based on their origin or purpose, often leading to irrational financial choices by ignoring fungibility.',
       actionItem: 'Consider your own finances. Do you have different mental "buckets" for different types of money? How might this be affecting your spending, saving, or investing decisions?',
-      quiz: {
-        question: 'An individual receives an unexpected $1,000 bonus at work. Instead of using it to pay down their high-interest credit card debt, they decide to spend it on a new entertainment system. This behavior is most consistent with which behavioral bias?',
-        options: [
-          'Mental Accounting.',
-          'Loss Aversion.',
-          'Overconfidence Bias.',
-          'Anchoring.',
-        ],
-        correct: 0,
-        explanation: 'This scenario is a classic example of mental accounting. The individual is treating the bonus as "windfall" money (a separate mental account) that can be spent on enjoyment, rather than as fungible money that could be optimally used to reduce high-interest debt, which would be the rational choice.',
-      },
     },
   },
   {
@@ -2273,17 +1816,6 @@ Given the powerful influence of herd mentality and narrative economics, the stra
 Successfully practicing contrarian investing requires not only strong analytical skills but also a deep understanding of behavioral biases and the ability to manage one's own emotions and resist the powerful pull of the crowd. It's about thinking independently when everyone else is thinking alike.`,
       keyTakeaway: 'Narrative economics shows how compelling stories drive market trends, while contrarian investing is a disciplined strategy of acting against these trends and herd mentality to find value.',
       actionItem: 'Identify a prominent narrative currently influencing a market or specific stock. How might this narrative be affecting investor behavior, and what would a contrarian perspective suggest?',
-      quiz: {
-        question: 'Which of the following best describes the psychological challenge of successful contrarian investing?',
-        options: [
-          'Resisting the urge to follow the crowd and maintaining conviction in an independent analysis, often when the market disagrees.',
-          'Consistently predicting which narratives will become dominant and profiting from their spread.',
-          'Identifying the most popular stocks to buy during a bull market to maximize short-term gains.',
-          'Relying solely on historical price data to make investment decisions, ignoring all current market sentiment.',
-        ],
-        correct: 0,
-        explanation: 'Contrarian investing requires significant psychological discipline to go against prevailing market sentiment. This means resisting herd mentality, enduring periods when the market seems to prove you wrong, and sticking to your independent, often unpopular, analysis.',
-      },
     },
   },
   {
@@ -2326,17 +1858,6 @@ By consciously applying these strategies, you can move from being a reactive, em
 This reflection should serve as a reminder that the most challenging aspect of investing is often managing the person in the mirror.`,
       keyTakeaway: 'Understanding behavioral biases is crucial for investors to develop self-awareness and systematic strategies to counteract irrational decision-making and improve long-term financial outcomes.',
       actionItem: 'Choose one behavioral bias you feel particularly susceptible to (e.g., loss aversion, overconfidence). Write down 2-3 specific actions you can take to mitigate its influence in your investing.',
-      quiz: {
-        question: 'Which of the following is NOT an effective strategy for mitigating the impact of behavioral biases in investing?',
-        options: [
-          'Increasing trading frequency based on gut feelings and recent market news.',
-          'Establishing clear, objective rules for buying and selling investments.',
-          'Maintaining a well-diversified portfolio and a long-term investment horizon.',
-          'Conducting independent research and actively seeking disconfirming evidence for investment theses.',
-        ],
-        correct: 0,
-        explanation: 'Increasing trading frequency based on gut feelings and recent news is often a symptom of biases like overconfidence and herd mentality, and it typically leads to worse outcomes due to transaction costs and poor timing. Effective strategies involve discipline, objective rules, and a long-term perspective.',
-      },
     },
   },
   {
@@ -2370,17 +1891,6 @@ This exercise forces you to move beyond simply identifying biases to actively st
 Remember, the goal is not to eliminate emotions, but to prevent them from dictating your financial decisions. Your ability to calmly analyze and act rationally in the face of market excitement or fear is a hallmark of a sophisticated investor.`,
       keyTakeaway: 'The ultimate challenge in behavioral finance is to identify and systematically counteract multiple interacting biases in real-world market scenarios to make rational investment decisions.',
       actionItem: 'Write down your analysis for the QuantumLeap and SteadyGrowth scenario. What biases did you identify, and what specific actions would you take to mitigate them?',
-      quiz: {
-        question: 'In the QuantumLeap scenario, an investor who bought at $20 and now sees it at $65 might be tempted to hold, believing it "must go higher" due to the positive media and influencer hype, and feeling they\'d miss out if they sold. Which combination of biases is most strongly at play here?',
-        options: [
-          'Herd Mentality, Overconfidence Bias, and Anchoring.',
-          'Loss Aversion, Mental Accounting, and Disposition Effect.',
-          'Status Quo Bias, Availability Heuristic, and Confirmation Bias.',
-          'Regret Aversion, Framing Effect, and Sunk Cost Fallacy.',
-        ],
-        correct: 0,
-        explanation: 'The positive media and influencer hype suggest Herd Mentality. Believing it "must go higher" indicates Overconfidence Bias. The initial purchase price of $20 and the current price of $65 act as anchors, and the fear of missing out if they sold points to a combination of herd mentality and overconfidence in the stock\'s upward trajectory.',
-      },
     },
   },
 ];
@@ -2423,17 +1933,6 @@ Bonds play a vital role in portfolio diversification, often serving as a counter
 **Key Concept**: Fixed income securities, primarily bonds, represent a loan made by an investor to an issuer, providing regular interest payments and a return of principal at maturity, and are valued for their income generation and potential for portfolio stability.`,
       keyTakeaway: 'Fixed income investments, predominantly bonds, offer predictable income and capital preservation by representing a loan to an issuer with defined interest payments and a maturity date.',
       actionItem: 'Visit the U.S. Treasury website (treasurydirect.gov) and find the current yields for 2-year, 10-year, and 30-year Treasury bonds. Note how the yield changes with maturity.',
-      quiz: {
-        question: 'Which of the following best describes the "par value" of a bond?',
-        options: [
-          'The amount the bondholder will receive back when the bond matures',
-          'The annual interest payment made by the issuer',
-          'The total value of all outstanding bonds from a single issuer',
-          'The price at which the bond is currently trading in the market',
-        ],
-        correct: 0,
-        explanation: 'The par value, also known as face value, is the principal amount that the bond issuer promises to repay to the bondholder at the bond\'s maturity date. It is distinct from the market price, which can fluctuate.',
-      },
     },
   },
   {
@@ -2475,17 +1974,6 @@ Calculating YTM precisely typically requires financial calculators or software, 
 **Key Concept**: Bond prices are the present value of their future cash flows and move inversely to market interest rates, with Yield to Maturity (YTM) serving as the comprehensive measure of a bond's total return.`,
       keyTakeaway: 'Bond prices are inversely related to interest rates, meaning when rates rise, bond prices fall, and vice-versa, and the Yield to Maturity (YTM) is a key metric reflecting a bond\'s total return.',
       actionItem: 'Consider a 10-year bond with a $1,000 par value and a 4% annual coupon. If market interest rates for similar bonds suddenly jump to 5%, would this bond trade at a premium, discount, or par? Explain why.',
-      quiz: {
-        question: 'What is the primary relationship between bond prices and interest rates?',
-        options: [
-          'They move inversely; when interest rates rise, bond prices fall.',
-          'They move directly; when interest rates rise, bond prices rise.',
-          'There is no direct relationship between bond prices and interest rates.',
-          'Bond prices are only affected by the issuer\'s credit rating, not interest rates.',
-        ],
-        correct: 0,
-        explanation: 'Bond prices and interest rates have an inverse relationship. When market interest rates increase, the present value of a bond\'s fixed future cash flows decreases, causing its price to fall. Conversely, falling interest rates lead to higher bond prices.',
-      },
     },
   },
   {
@@ -2525,17 +2013,6 @@ Perhaps the most famous aspect of yield curve analysis is its predictive power r
 **Key Concept**: The yield curve, a plot of bond yields against their maturities, provides critical insights into market expectations for future interest rates and economic conditions, with an inverted curve often signaling an impending recession.`,
       keyTakeaway: 'The yield curve\'s shape (normal, inverted, or flat) reflects market expectations for future interest rates and economic growth, with an inverted curve being a historically reliable predictor of recessions.',
       actionItem: 'Search for "current U.S. Treasury yield curve" online (e.g., Federal Reserve or financial news sites). Analyze its current shape and try to infer what the market is currently expecting for future interest rates and the economy.',
-      quiz: {
-        question: 'According to historical observations, what does an "inverted yield curve" often signal?',
-        options: [
-          'Expectations of a strong economic expansion and rising inflation.',
-          'Expectations of an impending economic recession or slowdown.',
-          'A period of stable interest rates and moderate economic growth.',
-          'Increased demand for long-term bonds due to higher liquidity.',
-        ],
-        correct: 1,
-        explanation: 'An inverted yield curve, where short-term bond yields are higher than long-term yields, has historically been a reliable predictor of economic recessions. It suggests that investors expect interest rates to fall in the future as central banks try to stimulate a slowing economy.',
-      },
     },
   },
   {
@@ -2583,17 +2060,6 @@ Understanding both duration and convexity is crucial for managing **interest rat
 **Key Concept**: Duration quantifies a bond's interest rate sensitivity (how much its price changes for a given change in yield), while convexity measures the curvature of this relationship, providing a more accurate estimate for larger interest rate movements.`,
       keyTakeaway: 'Duration measures a bond\'s price sensitivity to interest rate changes, with higher duration indicating greater sensitivity, and convexity accounts for the non-linear nature of this relationship, refining the price change estimate for larger rate shifts.',
       actionItem: 'Explain why a 10-year zero-coupon bond would typically have a higher modified duration than a 10-year bond with a 5% annual coupon, assuming similar credit quality and YTMs.',
-      quiz: {
-        question: 'If a bond has a modified duration of 7, and market interest rates increase by 0.5% (50 basis points), what is the approximate percentage change in the bond\'s price?',
-        options: [
-          'A decrease of approximately 3.5%',
-          'An increase of approximately 3.5%',
-          'A decrease of approximately 0.5%',
-          'An increase of approximately 7%',
-        ],
-        correct: 0,
-        explanation: 'The approximate percentage change in bond price is calculated as -Modified Duration × Change in Yield. Here, -7 × 0.005 = -0.035, or a 3.5% decrease. Duration indicates an inverse relationship, so an increase in rates leads to a price decrease.',
-      },
     },
   },
   {
@@ -2634,17 +2100,6 @@ The best strategy depends on an investor's specific objectives, time horizon, ri
 **Key Concept**: Interest rate risk management involves employing strategies like duration matching, bond laddering, barbell or bullet approaches, and using derivatives to mitigate the adverse impact of changing interest rates on bond portfolio values.`,
       keyTakeaway: 'Effective interest rate risk management involves strategies like duration matching, bond laddering, barbell, and bullet approaches, or using derivatives, to protect bond portfolios from adverse interest rate movements based on investor objectives.',
       actionItem: 'Imagine you have $50,000 to invest in bonds and you want to manage interest rate risk while ensuring some liquidity. Describe how you would implement a bond laddering strategy using 1-year, 3-year, and 5-year bonds. How would you reinvest the principal from maturing bonds?',
-      quiz: {
-        question: 'Which bond strategy involves investing in a series of bonds with staggered maturities, reinvesting principal from maturing bonds into new long-term bonds?',
-        options: [
-          'Bond Laddering',
-          'Barbell Strategy',
-          'Immunization Strategy',
-          'Bullet Strategy',
-        ],
-        correct: 0,
-        explanation: 'Bond laddering is a strategy where an investor purchases bonds with different maturity dates. As the shortest-term bonds mature, the principal is reinvested into new bonds at the longest end of the maturity spectrum, providing regular cash flow and averaging out interest rate exposure.',
-      },
     },
   },
   {
@@ -2701,17 +2156,6 @@ Corporate bonds can also have various features:
 **Key Concept**: Corporate bonds carry credit risk, which is assessed through credit rating agencies and detailed financial analysis of the issuer's leverage, coverage, liquidity, industry, and management quality, with various bond features impacting their risk-return profile.`,
       keyTakeaway: 'Credit analysis of corporate bonds involves evaluating an issuer\'s financial health and ability to repay debt through credit ratings and financial ratios, with bond features like callability or convertibility further shaping their risk-reward.',
       actionItem: 'Choose a publicly traded company and look up its latest annual report (10-K filing) or financial statements. Calculate its Debt-to-Equity ratio and Interest Coverage Ratio. Based on these, how would you initially assess its creditworthiness?',
-      quiz: {
-        question: 'What is the primary purpose of credit rating agencies like S&P and Moody\'s?',
-        options: [
-          'To assess the likelihood of a bond issuer defaulting on its debt obligations.',
-          'To set the coupon rate for newly issued corporate bonds.',
-          'To determine the market price of a bond in secondary markets.',
-          'To provide investment advice on whether to buy or sell specific bonds.',
-        ],
-        correct: 0,
-        explanation: 'Credit rating agencies evaluate the financial strength and creditworthiness of bond issuers. Their primary purpose is to provide an independent assessment of the likelihood that an issuer will be able to meet its debt obligations, helping investors gauge credit risk.',
-      },
     },
   },
   {
@@ -2755,17 +2199,6 @@ While munis offer tax benefits, they do carry **credit risk**, though generally 
 **Key Concept**: Government bonds offer the highest credit quality (e.g., U.S. Treasuries), serving as a benchmark, while municipal bonds provide tax-exempt income, but both are subject to interest rate risk and municipal bonds also carry some credit risk.`,
       keyTakeaway: 'Government bonds (like U.S. Treasuries) offer high security and liquidity, while municipal bonds provide tax-exempt interest income, making them attractive to specific investors, though both are subject to interest rate risk and munis also carry credit risk.',
       actionItem: 'Reflect on a hypothetical investor in a high income tax bracket. How would the tax-exempt status of municipal bonds influence their decision between investing in a corporate bond with a 5% taxable yield and a municipal bond with a 4% tax-exempt yield, assuming similar credit risk and maturity?',
-      quiz: {
-        question: 'What is the primary advantage of investing in municipal bonds for many investors?',
-        options: [
-          'Their interest income is typically exempt from federal income tax.',
-          'They offer higher yields than comparable corporate bonds.',
-          'They are backed by the full faith and credit of the U.S. government.',
-          'They are fully protected against inflation through principal adjustments.',
-        ],
-        correct: 0,
-        explanation: 'The most significant advantage of municipal bonds is that their interest income is generally exempt from federal income tax, and often from state and local taxes if the investor resides in the issuing state. This makes them particularly attractive to investors in higher tax brackets.',
-      },
     },
   },
   {
@@ -2807,17 +2240,6 @@ Your recommendations should demonstrate a comprehensive understanding of bond pr
 **Key Concept**: Successfully managing a fixed income portfolio requires integrating an understanding of bond pricing, interest rate risk (duration and convexity), credit risk, and yield curve analysis to navigate changing market conditions and meet client objectives.`,
       keyTakeaway: 'Effectively managing a fixed income portfolio requires a holistic approach, integrating knowledge of bond pricing, duration, convexity, credit analysis, and yield curve implications to make informed decisions that align with investor objectives and market conditions.',
       actionItem: 'Develop a written response to the portfolio manager, outlining your analysis of the client\'s portfolio and your specific recommendations. Justify each recommendation using concepts like duration, credit quality, and yield curve interpretation.',
-      quiz: {
-        question: 'Given an expectation of rising interest rates and a potential recession, which of the following actions would generally be most appropriate for a conservative bond portfolio?',
-        options: [
-          'Decrease the portfolio\'s overall duration and increase allocation to high-quality government bonds.',
-          'Increase the portfolio\'s overall duration and increase allocation to high-yield corporate bonds.',
-          'Maintain current duration but shift entirely into long-term municipal bonds.',
-          'Sell all bonds and invest solely in short-term equities.',
-        ],
-        correct: 0,
-        explanation: 'In a rising interest rate environment, decreasing duration reduces interest rate risk, protecting capital. During a potential recession, increasing allocation to high-quality government bonds (like Treasuries) enhances credit safety and capital preservation, aligning with a conservative investor\'s objectives. High-yield bonds would be too risky, and increasing duration would expose the portfolio to greater losses.',
-      },
     },
   },
 ];
@@ -2851,17 +2273,6 @@ Beyond risk reduction, global markets offer access to regions experiencing rapid
 However, global investing is not without its complexities. It introduces factors such as **currency risk**, **political risk**, different regulatory environments, and varying accounting standards. Understanding these elements is crucial for successful international portfolio management. Currency fluctuations, for example, can significantly impact the returns of foreign investments, even if the underlying asset performs well in its local currency. This level will equip you with the knowledge to navigate these intricate waters, from understanding how currencies work to assessing the risks of different international markets.`,
       keyTakeaway: 'Global investing offers enhanced diversification and access to higher growth opportunities but introduces complexities like currency and political risks.',
       actionItem: 'Research a publicly traded company from a country other than your own. Identify its primary stock exchange and consider why an investor might choose to invest in it.',
-      quiz: {
-        question: 'Which of the following is a primary benefit of international diversification in an investment portfolio?',
-        options: [
-          'Reduced overall portfolio volatility due to lower correlation with domestic markets',
-          'Guaranteed higher returns compared to domestic investments',
-          'Elimination of all political and economic risks',
-          'Simplified tax reporting and regulatory compliance',
-        ],
-        correct: 0,
-        explanation: 'International diversification primarily helps reduce overall portfolio volatility by investing in markets that may not move in perfect lockstep with domestic markets. It does not guarantee higher returns or eliminate all risks, and often adds complexity to tax and regulatory matters.',
-      },
     },
   },
   {
@@ -2887,17 +2298,6 @@ The goal of diversification is not just to reduce risk, but to enhance **risk-ad
 Investing internationally also grants access to a broader range of industries and sectors that may be underrepresented or non-existent in an investor's home country. For example, a domestic market might be heavily concentrated in technology, while another country specializes in luxury goods or natural resources. This broader exposure can capture growth opportunities that might otherwise be missed. Furthermore, some foreign markets may offer higher dividend yields or different valuation opportunities compared to developed markets, providing additional sources of return. However, it's crucial to remember that these benefits come with added layers of complexity, including currency fluctuations, political instability, and differing regulatory environments, which we will explore in subsequent lessons.`,
       keyTakeaway: 'International diversification can significantly improve a portfolio\'s risk-adjusted returns by combining assets with lower correlations and providing access to diverse growth opportunities.',
       actionItem: 'Using a financial news website, compare the year-to-date performance of your home country\'s main stock index with at least two major stock indexes from different continents (e.g., S&P 500, FTSE 100, Nikkei 225, CSI 300). Note their relative performance.',
-      quiz: {
-        question: 'According to modern portfolio theory, what is a key advantage of international diversification for an investor?',
-        options: [
-          'It guarantees higher investment returns in all market conditions.',
-          'It reduces portfolio volatility by investing in assets with lower correlations.',
-          'It eliminates the need for active portfolio management.',
-          'It simplifies the process of tax compliance for foreign earnings.',
-        ],
-        correct: 1,
-        explanation: 'International diversification primarily helps to reduce overall portfolio volatility by combining assets whose returns are not perfectly correlated. It does not guarantee higher returns, eliminate the need for active management, or simplify tax compliance.',
-      },
     },
   },
   {
@@ -2927,17 +2327,6 @@ While the growth potential is attractive, investing in emerging markets comes wi
 Despite these risks, many investors allocate a portion of their portfolio to emerging markets to tap into their long-term growth potential and achieve greater diversification. Strategies often involve investing through **Exchange Traded Funds (ETFs)** that track emerging market indexes, or through actively managed funds that specialize in these regions, offering professional management to navigate the complexities.`,
       keyTakeaway: 'Emerging markets offer high growth potential driven by economic development but come with heightened risks such as political instability, economic volatility, and currency fluctuations.',
       actionItem: 'Identify an ETF that focuses on emerging markets. Research its top 5 holdings, geographical allocation, and expense ratio. Consider how it manages diversification across different emerging economies.',
-      quiz: {
-        question: 'Which of the following is a characteristic typically associated with investing in emerging markets?',
-        options: [
-          'Guaranteed stable returns due to rapid economic growth',
-          'Lower political risk and more predictable regulatory environments',
-          'Higher potential for economic volatility and currency fluctuations',
-          'Exclusively large, highly liquid companies with established track records',
-        ],
-        correct: 2,
-        explanation: 'Emerging markets are known for their potential for economic volatility and significant currency fluctuations due to less mature economies and financial systems. They do not guarantee stable returns, often have higher political risk, and can include smaller, less liquid companies.',
-      },
     },
   },
   {
@@ -2968,17 +2357,6 @@ To manage currency risk, investors can employ **currency hedging strategies**. H
 While hedging can protect against adverse currency movements, it also comes with costs (e.g., transaction fees, option premiums) and can eliminate potential gains if the foreign currency were to appreciate. Investors must weigh the cost of hedging against the potential benefits of risk reduction. The decision to hedge often depends on an investor's risk tolerance, investment horizon, and outlook on currency movements.`,
       keyTakeaway: 'Currency risk can significantly alter returns on foreign investments, and investors can use instruments like forward, futures, or options contracts to hedge against adverse currency movements.',
       actionItem: 'Imagine you invest $1,000 in a UK stock. The stock gains 10% in GBP. Simultaneously, the GBP depreciates by 5% against the USD. Calculate your return in USD. Then, consider how a currency hedge might have changed this outcome.',
-      quiz: {
-        question: 'If a U.S. investor buys shares in a Japanese company, and the Japanese Yen depreciates against the U.S. Dollar, what is the likely impact on the investor\'s return in U.S. Dollars?',
-        options: [
-          'The return will be higher than the return in Japanese Yen.',
-          'The return will be unaffected, as currency movements only impact local investors.',
-          'The return will be lower than the return in Japanese Yen.',
-          'The return will be exactly the same as the return in Japanese Yen.',
-        ],
-        correct: 2,
-        explanation: 'If the Japanese Yen depreciates against the U.S. Dollar, the U.S. investor\'s Yen-denominated returns will be worth less when converted back to U.S. Dollars, thus lowering the overall return in the investor\'s home currency.',
-      },
     },
   },
   {
@@ -3014,17 +2392,6 @@ ADRs are categorized into different levels based on the degree of access to U.S.
 For investors, ADRs provide a straightforward way to add international exposure to their portfolios, particularly to established foreign companies. However, investors still face currency risk (as the value of the underlying foreign shares is still denominated in the foreign currency) and the political/economic risks of the company's home country.`,
       keyTakeaway: 'ADRs and GDRs simplify international investing by allowing investors to trade shares of foreign companies on domestic exchanges, though currency and foreign market risks still apply.',
       actionItem: 'Choose a well-known foreign company (e.g., Sony, Samsung, Alibaba, Nestle). Research if it has an ADR listed on a U.S. exchange. If so, identify its ticker symbol, the exchange it trades on, and which level of ADR it is (if discernible).',
-      quiz: {
-        question: 'What is the primary purpose of an American Depositary Receipt (ADR)?',
-        options: [
-          'To allow U.S. companies to raise capital in foreign markets.',
-          'To enable U.S. investors to trade shares of foreign companies on U.S. exchanges.',
-          'To provide a direct investment in foreign government bonds.',
-          'To hedge against currency fluctuations for international investments.',
-        ],
-        correct: 1,
-        explanation: 'ADRs are designed to facilitate U.S. investors\' access to foreign companies by allowing them to buy and sell shares on U.S. stock exchanges, denominated in U.S. dollars. They simplify the process of international equity investing.',
-      },
     },
   },
   {
@@ -3059,17 +2426,6 @@ Major credit rating agencies like **Moody's, Standard & Poor's (S&P), and Fitch 
 Understanding capital flows is essential for global investors, as they can significantly impact asset prices, exchange rates, and the overall economic health of countries. Governments often implement policies to attract or manage capital flows, recognizing their critical role in economic development and stability.`,
       keyTakeaway: 'Sovereign risk measures a government\'s ability to meet its financial obligations, impacting all investments in that country, while capital flows significantly influence economic stability and asset prices globally.',
       actionItem: 'Research the current sovereign credit rating for two different countries – one developed and one emerging market – from a major rating agency (e.g., S&P, Moody\'s). Identify the key factors cited for their respective ratings.',
-      quiz: {
-        question: 'Which of the following factors is a primary consideration when assessing a country\'s sovereign risk?',
-        options: [
-          'The average age of its population.',
-          'The number of publicly traded companies within its borders.',
-          'Its government debt levels relative to its Gross Domestic Product (GDP).',
-          'The popularity of its national sports teams.',
-        ],
-        correct: 2,
-        explanation: 'A country\'s government debt levels relative to its GDP are a critical indicator of its fiscal health and ability to service its debts, making it a primary factor in sovereign risk assessment. High debt burdens often signal increased risk.',
-      },
     },
   },
   {
@@ -3100,17 +2456,6 @@ Investing in frontier markets offers the potential for extremely high growth rat
 For most individual investors, direct investment in frontier markets is impractical due to the high risks and operational challenges. Instead, exposure is typically gained through specialized mutual funds or ETFs that are specifically designed to navigate these complex environments. Frontier markets represent the furthest edge of the global investment spectrum, offering the highest potential rewards alongside the highest risks.`,
       keyTakeaway: 'Global macro investing uses broad economic trends for top-down investment decisions, while frontier markets offer extreme growth potential and diversification benefits at the highest risk level.',
       actionItem: 'Consider a current major global economic or geopolitical event (e.g., a central bank\'s interest rate decision, a trade dispute, a commodity price surge). Reflect on how a global macro investor might try to profit from this event across different asset classes.',
-      quiz: {
-        question: 'What is a defining characteristic of "frontier markets" compared to "emerging markets"?',
-        options: [
-          'They offer lower potential returns and less risk.',
-          'They are more developed, with larger market capitalizations and higher liquidity.',
-          'They are smaller, less developed, and generally have higher risks and lower liquidity.',
-          'They primarily focus on commodity exports and have stable political environments.',
-        ],
-        correct: 2,
-        explanation: 'Frontier markets are typically smaller, less developed, and less accessible than emerging markets. They generally exhibit higher risks, lower liquidity, and less mature regulatory frameworks, representing an earlier stage of economic development.',
-      },
     },
   },
   {
@@ -3141,17 +2486,6 @@ For currency risk, you might suggest that for certain developed markets with sta
 This exercise requires you to synthesize all the concepts learned in this level, demonstrating your ability to balance potential rewards with the various risks inherent in global investing. Think about the trade-offs: higher potential returns often come with higher volatility, and managing currency risk adds cost but reduces uncertainty. Your goal is to build a robust portfolio that aligns with the client's risk profile while maximizing the benefits of global diversification.`,
       keyTakeaway: 'Constructing a globally diversified portfolio requires balancing developed and emerging market exposure, managing currency risk, and selecting appropriate investment vehicles based on a client\'s risk tolerance and long-term goals.',
       actionItem: 'Draft a hypothetical allocation for a $100,000 equity portfolio, breaking it down into percentages for your home country, developed international, and emerging markets. Justify each percentage based on the concepts learned.',
-      quiz: {
-        question: 'A U.S. investor wants to diversify their portfolio globally but is concerned about high volatility. Which allocation strategy would best balance risk and return for international equities?',
-        options: [
-          'Allocate 80% to frontier markets for maximum growth potential.',
-          'Allocate 70% to developed international markets and 30% to emerging markets, with partial currency hedging for emerging market exposure.',
-          'Allocate 100% to currency-hedged ETFs in a single developed country.',
-          'Allocate 50% to emerging markets and 50% to commodities, ignoring currency risk.',
-        ],
-        correct: 1,
-        explanation: 'Allocating a larger portion to developed international markets provides diversification with relatively lower volatility. A smaller allocation to emerging markets offers growth, and partial currency hedging helps mitigate the higher currency risk associated with these markets, balancing risk and return for a moderate investor.',
-      },
     },
   },
 ];
@@ -3189,17 +2523,6 @@ The goal isn't necessarily for you to implement all these strategies immediately
 By mastering these concepts, you'll gain a more comprehensive perspective on the diverse ways capital is deployed and managed in modern financial markets.`,
       keyTakeaway: 'Advanced strategies offer specialized tools for risk management, return enhancement, and exploiting market inefficiencies, demanding deeper knowledge and carrying higher risks than traditional investing.',
       actionItem: 'Research one advanced investment strategy mentioned in this lesson (e.g., short selling or merger arbitrage) and note down one major advantage and one major disadvantage.',
-      quiz: {
-        question: 'Which of the following best describes the primary characteristic of advanced investment strategies?',
-        options: [
-          'They focus exclusively on long-term, passive index investing.',
-          'They always guarantee higher returns with lower risk than traditional methods.',
-          'They often involve specialized knowledge, higher complexity, and potentially greater risks for specific objectives.',
-          'They are primarily designed for small retail investors with limited capital.',
-        ],
-        correct: 2,
-        explanation: 'Advanced strategies are characterized by their complexity, the specialized knowledge required, and often higher risk profiles, which are undertaken to achieve specific objectives like hedging or exploiting market inefficiencies. They are not typically for passive investing or guaranteed returns.',
-      },
     },
   },
   {
@@ -3227,17 +2550,6 @@ These strategies were popularized with the growth of options markets, particular
 Understanding these tools empowers investors to dynamically manage their portfolio's risk exposure, rather than passively enduring market fluctuations.`,
       keyTakeaway: 'Options like protective puts and collars can hedge portfolios against market downturns by limiting downside risk, though they come with costs such as premiums or capped upside potential.',
       actionItem: 'Imagine you own 100 shares of a stock currently trading at $100. If you wanted to protect against a drop below $90, describe how you would use a protective put. What would be the cost, and what would be the benefit?',
-      quiz: {
-        question: 'What is the primary purpose of buying a protective put option?',
-        options: [
-          'To profit from an anticipated increase in the stock\'s price.',
-          'To generate income by selling options contracts.',
-          'To limit potential losses on an owned stock position during a market downturn.',
-          'To acquire the right to buy a stock at a lower price in the future.',
-        ],
-        correct: 2,
-        explanation: 'A protective put acts as an insurance policy. By buying it, an investor gains the right to sell their shares at a predetermined strike price, thus limiting their potential loss if the stock\'s market price falls significantly.',
-      },
     },
   },
   {
@@ -3272,17 +2584,6 @@ Regulators, like the SEC, impose rules on short selling, such as the "uptick rul
 Understanding short selling provides insight into another dimension of market dynamics and investor motivations.`,
       keyTakeaway: 'Short selling involves borrowing and selling shares to profit from their price decline, but it carries theoretically unlimited risk and requires careful management.',
       actionItem: 'Research a company that has been a target of significant short interest in the past (e.g., GameStop, Tesla, or a specific biotech firm). What were the short sellers\' arguments, and what happened to the stock price?',
-      quiz: {
-        question: 'What is the maximum potential loss for an investor in a short selling position?',
-        options: [
-          'The initial amount invested in buying the shares.',
-          'The total value of the shares at the time they were borrowed.',
-          'Theoretically unlimited, as the stock price can rise indefinitely.',
-          'Limited to the amount of margin deposited with the broker.',
-        ],
-        correct: 2,
-        explanation: 'In a short selling position, an investor profits if the stock price falls. However, if the stock price rises, the investor must eventually buy back the shares at a higher price to return them. Since there\'s no theoretical upper limit to how high a stock\'s price can go, the potential loss on a short position is unlimited.',
-      },
     },
   },
   {
@@ -3316,17 +2617,6 @@ While leverage is a common tool in professional investing (e.g., hedge funds, pr
 Mastering the use of leverage involves not just understanding its mechanics but also its profound implications for risk management.`,
       keyTakeaway: 'Leverage, particularly through margin trading, amplifies both potential investment gains and losses, necessitating strict adherence to margin requirements and careful risk management to avoid margin calls.',
       actionItem: 'Calculate a hypothetical margin call scenario: You buy $20,000 worth of stock with 50% initial margin. The maintenance margin is 25%. At what stock value would you receive a margin call?',
-      quiz: {
-        question: 'What is the primary risk associated with a "margin call"?',
-        options: [
-          'The broker will automatically close all your positions for a profit.',
-          'You are required to deposit additional funds or securities, or your broker may liquidate your assets.',
-          'The interest rate on your margin loan will significantly decrease.',
-          'Your portfolio will become over-diversified, reducing returns.',
-        ],
-        correct: 1,
-        explanation: 'A margin call occurs when the equity in your margin account falls below the maintenance margin requirement. To rectify this, you must deposit more funds or securities. If you fail to do so, your broker has the right to sell your holdings to cover the loan, potentially at a loss to you.',
-      },
     },
   },
   {
@@ -3363,17 +2653,6 @@ Successful merger arbitrageurs, like those at firms such as Citadel or Millenniu
 This strategy highlights how inefficiencies and risks in corporate actions can create unique investment opportunities.`,
       keyTakeaway: 'Merger arbitrage profits from the price difference between a target company\'s current market price and its acquisition price, with the primary risk being the deal\'s failure to close.',
       actionItem: 'Find a recent announced merger or acquisition in the news. Identify the acquirer and target company, the deal terms (cash or stock), and the current spread. What do you think are the biggest risks for this particular deal?',
-      quiz: {
-        question: 'What is the biggest risk for an investor engaging in merger arbitrage?',
-        options: [
-          'The acquiring company\'s stock price significantly increases after the announcement.',
-          'The target company\'s stock price falls below its pre-announcement level.',
-          'The merger or acquisition deal ultimately fails to close.',
-          'The regulatory bodies approve the merger too quickly.',
-        ],
-        correct: 2,
-        explanation: 'The primary risk in merger arbitrage is that the announced deal falls through. If the merger fails, the target company\'s stock price, which had risen on the expectation of the acquisition, will likely drop significantly, resulting in losses for the arbitrageur who bought at the higher, post-announcement price.',
-      },
     },
   },
   {
@@ -3408,17 +2687,6 @@ Distressed debt investing often involves a "loan-to-own" strategy, where investo
 It's a testament to the idea that value can often be found where others fear to tread, provided one has the expertise to navigate the complexities.`,
       keyTakeaway: 'Distressed debt investing entails buying debt from financially troubled companies at a discount, aiming for high returns from their recovery or restructuring, but it demands specialized expertise and carries significant risks.',
       actionItem: 'Research a well-known company that has gone through bankruptcy and debt restructuring (e.g., General Motors, Enron, Lehman Brothers). How did different classes of creditors fare?',
-      quiz: {
-        question: 'Which of the following is a primary characteristic of distressed debt investing?',
-        options: [
-          'Investing solely in highly-rated government bonds for safety and liquidity.',
-          'Purchasing the equity of stable, dividend-paying companies for long-term growth.',
-          'Acquiring the debt of financially troubled companies at a discount, hoping for a recovery or restructuring.',
-          'Short selling the stocks of companies with strong financial fundamentals.',
-        ],
-        correct: 2,
-        explanation: 'Distressed debt investing specifically targets the debt of companies in financial distress or bankruptcy. The goal is to profit from the debt\'s recovery to a higher value or its conversion into equity during a successful restructuring process, often after acquiring it at a significant discount.',
-      },
     },
   },
   {
@@ -3451,17 +2719,6 @@ These alternative strategies are distinct from traditional investments in their 
 Reflecting on these strategies helps us appreciate the full spectrum of financial engineering and value creation.`,
       keyTakeaway: 'Alternative investments like Private Equity, Venture Capital, and Activist Investing offer unique risk-return profiles and opportunities outside traditional public markets, demanding specialized expertise, long-term commitment, and often active investor involvement.',
       actionItem: 'Consider your personal investment goals and risk tolerance. Would any of these alternative investment strategies (PE, VC, Activist) ever be suitable for a portion of your portfolio? Why or why not?',
-      quiz: {
-        question: 'What is a key difference between Venture Capital (VC) and traditional Private Equity (PE)?',
-        options: [
-          'VC focuses on mature, established companies, while PE targets early-stage startups.',
-          'VC typically invests in public companies, while PE invests in private companies.',
-          'VC funds early-stage, high-growth potential companies, whereas PE often acquires more mature businesses, sometimes through leveraged buyouts.',
-          'PE aims for short-term gains, while VC has a very short investment horizon.',
-        ],
-        correct: 2,
-        explanation: 'Venture Capital specializes in providing funding to young, high-potential startups, seeking significant growth. Private Equity, conversely, typically focuses on acquiring more mature, established companies, often using significant debt in leveraged buyouts to improve operations and resell for a profit.',
-      },
     },
   },
   {
@@ -3500,17 +2757,6 @@ This integrated approach is what differentiates sophisticated institutional inve
 This challenge encourages you to think holistically about how different investment tools can be strategically deployed to achieve specific financial objectives.`,
       keyTakeaway: 'Crafting a multi-strategy portfolio involves combining diverse, often uncorrelated, advanced investment approaches to achieve more consistent, risk-adjusted returns through dynamic allocation and rigorous risk management.',
       actionItem: 'Design a hypothetical multi-strategy portfolio for a university endowment fund. Allocate percentages to at least five different advanced strategies discussed in this level. Justify your allocations based on the fund\'s typical long-term horizon and moderate risk tolerance.',
-      quiz: {
-        question: 'What is a primary benefit of constructing a multi-strategy investment portfolio?',
-        options: [
-          'It guarantees consistently higher returns than any single strategy.',
-          'It simplifies portfolio management by reducing the number of active decisions.',
-          'It aims to generate more consistent, risk-adjusted returns by diversifying across different, often uncorrelated, investment approaches.',
-          'It primarily focuses on maximizing short-term speculative gains.',
-        ],
-        correct: 2,
-        explanation: 'A multi-strategy portfolio seeks to blend various investment approaches that may perform well under different market conditions. By diversifying across these strategies, the goal is to reduce overall portfolio volatility and achieve more stable, risk-adjusted returns rather than relying on the performance of a single strategy.',
-      },
     },
   },
 ];
@@ -3544,17 +2790,6 @@ While often attributed to Einstein, this quote underscores the power of long-ter
 This level will delve into practical strategies such as **tax-efficient investing**, understanding the nuances of **retirement and estate planning**, developing a robust **risk management framework**, and articulating your personal **investment philosophy**. By mastering these areas, you'll be well on your way to achieving true financial mastery and ensuring your wealth serves your long-term goals.`,
       keyTakeaway: 'Wealth management is a holistic approach to preserving, growing, and transferring wealth, encompassing investment, tax, retirement, and estate planning.',
       actionItem: 'Reflect on your current financial situation and identify one area (e.g., taxes, retirement) where you feel least prepared in terms of long-term planning.',
-      quiz: {
-        question: 'Which of the following best describes the primary focus of wealth management?',
-        options: [
-          'A holistic approach to preserving, growing, and transferring wealth across generations.',
-          'Solely maximizing short-term investment returns through aggressive trading strategies.',
-          'Focusing exclusively on debt reduction and budgeting for immediate financial stability.',
-          'Primarily concerned with daily cash flow management and personal spending habits.',
-        ],
-        correct: 0,
-        explanation: 'Wealth management is a comprehensive discipline that goes beyond just accumulation. It involves strategies for long-term preservation, growth, and the efficient transfer of wealth, integrating various financial planning aspects.',
-      },
     },
   },
   {
@@ -3581,17 +2816,6 @@ Another important consideration is the type of income generated by your investme
 **Key Concept**: Tax alpha refers to the additional return generated purely through tax optimization strategies. It's a "free lunch" in investing, as it doesn't require taking on additional risk.`,
       keyTakeaway: 'Utilizing tax-advantaged accounts like 401(k)s and Roth IRAs, and strategies such as tax-loss harvesting, can significantly enhance long-term investment returns by minimizing tax liabilities.',
       actionItem: 'Review your current investment accounts. Identify which are taxable, tax-deferred, and tax-exempt, and consider if your asset placement aligns with tax-efficient principles.',
-      quiz: {
-        question: 'Which investment strategy involves selling investments at a loss to offset capital gains and potentially a limited amount of ordinary income?',
-        options: [
-          'Tax-loss harvesting',
-          'Dividend reinvestment',
-          'Dollar-cost averaging',
-          'Market timing',
-        ],
-        correct: 0,
-        explanation: 'Tax-loss harvesting is the specific strategy of selling losing investments to realize capital losses, which can then be used to offset capital gains and a limited amount of ordinary income, thereby reducing your tax burden.',
-      },
     },
   },
   {
@@ -3617,17 +2841,6 @@ Finally, **healthcare costs in retirement** are a major concern. Fidelity's 2023
 **Key Concept**: Sequence of Returns Risk – The risk that negative returns early in retirement can significantly deplete a portfolio, making it harder to recover and sustain withdrawals over the long term. This risk highlights the importance of thoughtful withdrawal strategies.`,
       keyTakeaway: 'Effective retirement planning goes beyond saving, encompassing accurate needs calculation, dynamic withdrawal strategies, optimized Social Security claiming, and proactive planning for healthcare costs.',
       actionItem: 'Research the "4% rule" and other retirement withdrawal strategies. Consider how your planned retirement income might be impacted by market volatility.',
-      quiz: {
-        question: 'According to William Bengen\'s "4% rule," what percentage of your initial portfolio value (adjusted for inflation) can typically be withdrawn annually with a high probability of lasting 30 years?',
-        options: [
-          '4%',
-          '6%',
-          '2%',
-          '8%',
-        ],
-        correct: 0,
-        explanation: 'The "4% rule," developed by William Bengen, suggests that withdrawing 4% of your initial portfolio (inflation-adjusted annually) provides a high likelihood of your funds lasting 30 years in retirement. It\'s a widely used guideline, though its applicability can vary with market conditions.',
-      },
     },
   },
   {
@@ -3658,17 +2871,6 @@ Beyond wills and trusts, other critical documents include:
 **Key Concept**: Portability of the Estate Tax Exemption – In the U.S., a surviving spouse can use any unused portion of their deceased spouse's federal estate tax exemption, allowing for larger combined estates to pass tax-free. This concept, enacted in 2010, significantly impacts estate planning for married couples.`,
       keyTakeaway: 'Estate planning ensures your assets are distributed according to your wishes and protects your loved ones, primarily through wills, various types of trusts, and powers of attorney.',
       actionItem: 'Consider who you would want to make financial and medical decisions for you if you were incapacitated, and research the requirements for a Durable Power of Attorney and Healthcare Proxy in your jurisdiction.',
-      quiz: {
-        question: 'What is the primary benefit of a Revocable Living Trust compared to a Will?',
-        options: [
-          'It allows assets to bypass the probate process, offering privacy and quicker distribution.',
-          'It offers stronger asset protection from creditors and cannot be changed once established.',
-          'It exclusively manages charitable donations after your death without any tax implications.',
-          'It only applies to real estate properties and has no bearing on financial assets.',
-        ],
-        correct: 0,
-        explanation: 'A Revocable Living Trust allows assets placed within it to avoid probate, which is a public and often lengthy legal process. This leads to greater privacy and typically faster distribution of assets to beneficiaries compared to a will.',
-      },
     },
   },
   {
@@ -3704,17 +2906,6 @@ Key components of an effective IPS typically include:
 **Key Concept**: Behavioral Gap – The difference between the returns of an investment and the actual returns an investor earns. This gap is often caused by poor timing decisions (buying high, selling low) driven by emotions. An IPS helps to close this behavioral gap by providing a rational framework.`,
       keyTakeaway: 'An Investment Policy Statement (IPS) is a written document outlining your investment objectives, constraints, and strategies, serving as a disciplined guide for managing your portfolio.',
       actionItem: 'Draft a basic Investment Policy Statement for yourself. Include your primary financial goals, an assessment of your risk tolerance, and a preliminary target asset allocation.',
-      quiz: {
-        question: 'Which of the following is NOT typically a core component of an Investment Policy Statement (IPS)?',
-        options: [
-          'Detailed daily stock trading instructions',
-          'Investment objectives and risk tolerance',
-          'Asset allocation targets and rebalancing policy',
-          'Investment constraints such as liquidity needs and time horizon',
-        ],
-        correct: 0,
-        explanation: 'An IPS focuses on strategic, long-term decisions like objectives, risk, asset allocation, and constraints. It does not typically include detailed daily trading instructions, as it\'s a high-level guiding document.',
-      },
     },
   },
   {
@@ -3743,17 +2934,6 @@ Finally, **sequence of returns risk**, as discussed in retirement planning, unde
 **Key Concept**: Risk Capacity vs. Risk Tolerance – **Risk capacity** is your financial ability to take risks without jeopardizing your goals (e.g., can you afford to lose money?). **Risk tolerance** is your psychological comfort level with taking risks (e.g., how much market volatility can you emotionally handle?). A robust risk management framework considers both.`,
       keyTakeaway: 'Comprehensive risk management involves diverse investment strategies, adequate insurance coverage for personal risks, and mitigating behavioral biases to protect and preserve wealth.',
       actionItem: 'Evaluate your current insurance coverage (life, disability, long-term care). Do you have sufficient protection to cover potential income loss or significant future care costs?',
-      quiz: {
-        question: 'What type of insurance is often cited as one of the most overlooked, yet critical, forms of protection for income earners?',
-        options: [
-          'Disability insurance',
-          'Homeowner\'s insurance',
-          'Car insurance',
-          'Travel insurance',
-        ],
-        correct: 0,
-        explanation: 'Disability insurance is frequently overlooked but is crucial for income earners. It replaces a portion of your income if you become unable to work due to illness or injury, protecting your ability to meet financial obligations and save for the future.',
-      },
     },
   },
   {
@@ -3781,17 +2961,6 @@ Consider the work of Nobel laureate Richard Thaler, a pioneer in behavioral econ
 **Key Concept**: Circle of Competence – A term popularized by Warren Buffett, referring to the areas you understand well. A wise investment philosophy dictates investing primarily within your circle of competence, avoiding ventures into areas you don't fully grasp. This self-awareness reduces risk and improves decision-making.`,
       keyTakeaway: 'Developing a personal, long-term investment philosophy based on your values, discipline, risk awareness, and continuous learning is crucial for achieving lifelong financial mastery.',
       actionItem: 'Reflect on your own investment experiences. Have you made decisions based on emotions (fear, greed) or a clear, rational philosophy? What core principles would you want to guide your future investing?',
-      quiz: {
-        question: 'According to the concept of a "Circle of Competence," what should an investor primarily focus on?',
-        options: [
-          'Investing only in areas and businesses they deeply understand.',
-          'Diversifying across as many different industries as possible, regardless of understanding.',
-          'Following the latest market trends and popular investment fads.',
-          'Relying solely on external financial advisors for all investment decisions.',
-        ],
-        correct: 0,
-        explanation: 'The "Circle of Competence," popularized by Warren Buffett, suggests that investors should primarily focus on investing in businesses and areas they thoroughly understand. This helps in making more informed decisions and avoiding undue risks in unfamiliar territory.',
-      },
     },
   },
   {
@@ -3822,17 +2991,6 @@ This integrated approach is what differentiates effective wealth management from
 **Key Concept**: Fiduciary Duty – A legal and ethical obligation for financial advisors to act solely in the best interest of their clients. When integrating wealth management strategies, working with a fiduciary advisor ensures that all recommendations are aligned with your goals, not theirs.`,
       keyTakeaway: 'Mastering wealth management involves integrating tax, retirement, estate, investment, and risk strategies into a single, cohesive plan tailored to your unique financial goals and values.',
       actionItem: 'Imagine you are advising a hypothetical client (e.g., yourself in 10 years). Outline a high-level wealth management plan that integrates tax-efficient investing, retirement planning, estate planning basics, and risk management considerations.',
-      quiz: {
-        question: 'Which principle emphasizes that all aspects of wealth management (tax, retirement, estate, investment, risk) should be considered together, rather than in isolation?',
-        options: [
-          'Holistic integration',
-          'Asset isolation',
-          'Segmented planning',
-          'Specialized optimization',
-        ],
-        correct: 0,
-        explanation: 'Holistic integration is the principle that emphasizes considering all aspects of wealth management—tax, retirement, estate, investment, and risk—together as interconnected components to create a cohesive and effective overall financial strategy.',
-      },
     },
   },
 ];

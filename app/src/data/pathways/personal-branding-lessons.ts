@@ -90,17 +90,6 @@ But this also means the competition for attention is fiercer than ever. The aver
 That is exactly what this module will teach you.`,
       keyTakeaway: 'A personal brand is not something you create from scratch -- it is something you already have. The difference between successful and unsuccessful people is whether they shape their brand deliberately or leave it to chance.',
       actionItem: 'Google your own name right now. What comes up? Write down three words you think people currently associate with you, and three words you WANT them to associate with you. The gap between these two lists is your branding opportunity.',
-      quiz: {
-        question: 'According to Jeff Bezos, what is a brand?',
-        options: [
-          'What people say about you when you are not in the room',
-          'Your logo, colors, and visual identity',
-          'The number of followers you have on social media',
-          'Your resume and professional credentials',
-        ],
-        correct: 0,
-        explanation: 'Bezos defined a brand as "what people say about you when you\'re not in the room" -- emphasizing that a brand is fundamentally about reputation and perception, not visual elements or metrics.',
-      },
     },
   },
   {
@@ -192,17 +181,6 @@ The most powerful personal brands do not rely on just one principle -- they stac
 Your task over the coming lessons is to identify which of these principles you can authentically leverage, and build them into every aspect of your brand.`,
       keyTakeaway: 'Cialdini\'s six principles of influence -- social proof, authority, liking, reciprocity, consistency, and scarcity -- are the psychological building blocks of every successful personal brand.',
       actionItem: 'Pick the two Cialdini principles you can most authentically leverage right now. Write a one-sentence plan for each. Example: "Authority -- I will mention my 8 years of data science experience in my bio." "Reciprocity -- I will publish one free tutorial per week."',
-      quiz: {
-        question: 'Which Cialdini principle explains why sharing free, high-value content is such an effective personal branding strategy?',
-        options: [
-          'Social proof',
-          'Reciprocity',
-          'Scarcity',
-          'Consistency',
-        ],
-        correct: 1,
-        explanation: 'Reciprocity is the principle that when someone gives us something valuable, we feel compelled to give back. Sharing free content creates a sense of obligation in the audience, increasing trust, loyalty, and eventual purchase intent.',
-      },
     },
   },
   {
@@ -413,17 +391,6 @@ Your authentic personal brand emerges at the intersection of three things:
 The creators who win long-term are not the ones with the best production quality or the slickest marketing. They are the ones who are so authentically themselves that their audience forms a genuine emotional connection.`,
       keyTakeaway: 'Authenticity is not a soft, feel-good concept -- it is the single most powerful competitive advantage in personal branding because it builds trust that no amount of marketing can replicate.',
       actionItem: 'Write your "origin story" in 300 words or less. Include: where you started, what challenge you faced, what you learned, and where you are now. This will become a foundational asset of your brand. Be honest -- imperfections make it better.',
-      quiz: {
-        question: 'What are the four elements of Russell Brunson\'s "Attractive Character" framework from Expert Secrets?',
-        options: [
-          'Logo, Tagline, Colors, and Font',
-          'Backstory, Parables, Character Flaws, and Polarity',
-          'Expertise, Authority, Social Proof, and Scarcity',
-          'Vision, Mission, Values, and Goals',
-        ],
-        correct: 1,
-        explanation: 'Brunson\'s Attractive Character framework consists of the Backstory (your origin story), Parables (teaching through stories), Character Flaws (relatable weaknesses), and Polarity (willingness to take strong positions). These elements together create a brand persona that people connect with emotionally.',
-      },
     },
   },
   {
@@ -508,17 +475,6 @@ Regardless of which model you choose, **Seth Godin's** concept from *This Is Mar
 The personal brand makes this easier because people naturally form tribes around other people, not around logos. Start with yourself as the anchor, and build the business brand alongside it as you grow.`,
       keyTakeaway: 'For most people, the hybrid model is optimal: build a personal brand to generate attention and trust, then channel that into a business brand that can scale beyond you.',
       actionItem: 'Decide right now: will you pursue a personal brand, a business brand, or a hybrid? Write down your reasoning and revisit it at the end of this module.',
-      quiz: {
-        question: 'According to Edelman\'s Trust Barometer (2023), what percentage of people trust individual experts compared to corporate spokespeople?',
-        options: [
-          '50% trust individuals vs. 50% trust corporations',
-          '65% trust individuals vs. 47% trust corporate spokespeople',
-          '80% trust individuals vs. 20% trust corporate spokespeople',
-          '47% trust individuals vs. 65% trust corporate spokespeople',
-        ],
-        correct: 1,
-        explanation: 'Edelman\'s research found that 65% of people trust individual experts compared to only 47% for corporate spokespeople, demonstrating the inherent advantage of personal brands in building trust.',
-      },
     },
   },
   {
@@ -734,17 +690,6 @@ Start with this weekly framework:
 After one month of this cadence, you will have 20+ pieces of content, a growing audience, and a clear picture of what resonates with your community.`,
       keyTakeaway: 'You do not need to be an expert to start building your brand. Show your process, document your learning, and share something small every day. Transparency builds trust faster than polished perfection ever could.',
       actionItem: 'Post one "building in public" update today on any platform. Share something you are learning, working on, or struggling with. Include the hashtag #BuildInPublic if you are on Twitter/X. Notice the response -- it will likely be more positive than you expect.',
-      quiz: {
-        question: 'According to Austin Kleon\'s "Show Your Work!" philosophy, what is the most actionable daily habit for building an audience?',
-        options: [
-          'Publishing a 2,000-word blog post every day',
-          'Sharing one small thing about your work or process every day',
-          'Sending personalized DMs to 50 people per day',
-          'Creating a viral video every week',
-        ],
-        correct: 1,
-        explanation: 'Kleon advocates for the "daily dispatch" -- sharing one small thing about your work every day. It could be a lesson learned, a photo of work in progress, or a question you are wrestling with. The key is small, consistent, and genuine.',
-      },
     },
   },
   {
@@ -1004,17 +949,6 @@ Here is a counterintuitive truth: **the narrower your niche, the bigger your pot
 **Chris Do** (The Futur) built a $10M+ business by narrowing his focus to "helping creative professionals charge what they're worth." That is a niche within a niche -- and it is exactly why he dominates it.`,
       keyTakeaway: 'Your ideal niche exists at the intersection of what you love, what you are good at, what the world needs, and what you can be paid for. The narrower and more specific your niche, the stronger your brand position.',
       actionItem: 'Complete the Interest Inventory Exercise: list 10 interests, rate each on market demand, expertise, and passion (1-10), and calculate the Niche Score. Identify your top 3 niche candidates.',
-      quiz: {
-        question: 'What are the four circles of the Ikigai framework?',
-        options: [
-          'Money, Fame, Power, and Influence',
-          'What you love, What the world needs, What you can be paid for, What you are good at',
-          'Passion, Vision, Mission, and Values',
-          'Content, Platform, Audience, and Monetization',
-        ],
-        correct: 1,
-        explanation: 'Ikigai represents the intersection of four elements: what you love (passion), what the world needs (mission), what you can be paid for (vocation), and what you are good at (profession). Your ideal niche exists where all four overlap.',
-      },
     },
   },
   {
@@ -1124,17 +1058,6 @@ Also apply the **"So What?" Test**: Read your UVP aloud and ask "So what?" after
 > "The enemy of a good plan is the dream of a perfect plan." -- Carl von Clausewitz (often cited by Holiday)`,
       keyTakeaway: 'Your Unique Value Proposition is the answer to "why should anyone listen to you?" It comes from the unique combination of your experience, perspective, methodology, audience focus, and format -- not from being the best at any single thing.',
       actionItem: 'Draft your UVP using Neumeier\'s formula: "I am the ONLY ___ that ___." Then test it on three people using the 5-Second Rule. Refine until they can immediately tell you what you do and who you help.',
-      quiz: {
-        question: 'What is Scott Adams\' "talent stack" concept?',
-        options: [
-          'You must be the #1 best in the world at your primary skill',
-          'Being in the top 20% at 2-3 skills creates a rare, top 1% combination',
-          'You need at least 10 skills to build a personal brand',
-          'Technical skills are more important than creative skills',
-        ],
-        correct: 1,
-        explanation: 'Adams argues you do not need to be the best in the world at any single thing. Being in the top 20% at two or three things that rarely combine together creates a unique position that is effectively top 1%.',
-      },
     },
   },
   {
@@ -1325,17 +1248,6 @@ The beauty of the SVA strategy is that it does not limit your ultimate growth --
 > "Don't find customers for your products. Find products for your customers." -- Seth Godin`,
       keyTakeaway: 'Focusing on the smallest viable audience is not a limitation -- it is an acceleration strategy. By serving a small group extraordinarily well, you build the passionate core that powers all future growth.',
       actionItem: 'Complete Godin\'s sentence: "My work is for people who believe ___." Write it down, then estimate how many people in the world fit that description. If the number is under 10,000, broaden slightly. If it is over 1 million, narrow down.',
-      quiz: {
-        question: 'According to Kevin Kelly\'s "1,000 True Fans" concept, how much does each fan need to spend per year to generate $100,000 in annual income?',
-        options: [
-          '$10 per year',
-          '$50 per year',
-          '$100 per year',
-          '$1,000 per year',
-        ],
-        correct: 2,
-        explanation: 'Kevin Kelly\'s math is simple: 1,000 true fans each spending $100 per year equals $100,000 in annual income. The key insight is that you do not need millions of followers -- you need a small number of deeply committed supporters.',
-      },
     },
   },
   {
@@ -1561,17 +1473,6 @@ As you expand, always maintain your **brand moat** -- the thing that makes you i
 > "Build a moat around your brand with trust, consistency, and irreplaceable perspective." -- adapted from Warren Buffett's investment philosophy`,
       keyTakeaway: 'Niching down is not a permanent constraint -- it is a launching pad. Start hyper-specific, dominate that space, then expand to adjacent topics systematically. Every great personal brand followed this exact pattern.',
       actionItem: 'Map your own Niche Ladder with four rungs. Define your hyper-specific starting niche (Rung 1) and identify the adjacent topics you could expand to (Rung 2). Set a measurable trigger for when you will expand (e.g., "When I reach 10,000 email subscribers").',
-      quiz: {
-        question: 'According to Russell Brunson, at what engagement threshold should you consider expanding beyond your core niche?',
-        options: [
-          'As soon as you launch your brand',
-          'After reaching at least 10,000 engaged followers',
-          'After one month of consistent posting',
-          'When you get bored of your current topic',
-        ],
-        correct: 1,
-        explanation: 'Brunson advises against expanding until you have at least 10,000 engaged followers -- not just followers, but people who actively comment, share, and open your emails. At that point, your core identity is strong enough to survive expansion.',
-      },
     },
   },
   {
@@ -1814,17 +1715,6 @@ At the end of 90 days, review:
 With your niche declared and committed to, you are ready for Level 3: building the brand identity, messaging, and visual presence that will make your niche tangible and recognizable. Your niche is the foundation. Your brand identity is the structure you build on top.`,
       keyTakeaway: 'Commitment to a specific niche is the single most important decision in personal branding. Complete your Niche Declaration, make it public, and commit to 90 days of focused execution before evaluating whether to pivot or expand.',
       actionItem: 'Complete the entire Niche Declaration Template and share it publicly -- post it on LinkedIn, Twitter/X, or send it to an accountability partner. Set a calendar reminder for 90 days from today to review your progress and decide whether to continue, expand, or pivot.',
-      quiz: {
-        question: 'According to research by Dr. Gail Matthews at Dominican University, people who wrote down their goals and shared them with a friend were what percentage more likely to achieve them?',
-        options: [
-          '10% more likely',
-          '25% more likely',
-          '33% more likely',
-          '50% more likely',
-        ],
-        correct: 2,
-        explanation: 'Dr. Gail Matthews found that people who wrote down their goals and shared them with a friend were 33% more likely to achieve them compared to those who only thought about their goals. This is why public niche declarations are more powerful than private ones.',
-      },
     },
   },
 ];
@@ -1955,17 +1845,6 @@ Miller also introduces the concept of the **one-liner** -- a concise statement t
 Your one-liner should be so clear that anyone who hears it immediately knows whether they are your target audience.`,
       keyTakeaway: 'In the StoryBrand framework, your customer is the hero and your brand is the guide. By structuring your messaging around the 7-part story arc -- character, problem, guide, plan, CTA, failure, and success -- you create instantly clear and compelling brand communication.',
       actionItem: 'Complete your own SB7 framework: fill in all seven elements for your personal brand. Then draft your one-liner using the Problem + Solution + Result formula. Test it on three people -- can they immediately understand what you do?',
-      quiz: {
-        question: 'In Donald Miller\'s StoryBrand framework, what role does your brand play in the story?',
-        options: [
-          'The hero who overcomes obstacles',
-          'The villain who creates the problem',
-          'The guide who helps the hero succeed',
-          'The narrator who tells the story',
-        ],
-        correct: 2,
-        explanation: 'In StoryBrand, your brand is the guide (like Yoda or Gandalf), not the hero. The customer is always the hero. The guide demonstrates empathy and authority to help the hero overcome their problem and achieve success.',
-      },
     },
   },
   {
@@ -2212,17 +2091,6 @@ You do not need to spend thousands on branding. Here is a minimal budget approac
 > "Design is the silent ambassador of your brand." -- Paul Rand`,
       keyTakeaway: 'A cohesive visual identity -- consistent profile photo, color palette, typography, and templates -- communicates professionalism and builds instant recognition across all platforms, even before the audience reads a single word.',
       actionItem: 'Create a mini Brand Style Guide: choose your profile photo, select 2-3 brand colors (write down hex codes), pick your headline and body fonts, and create one content template in Canva. Save everything in a single document for reference.',
-      quiz: {
-        question: 'According to research cited in The Brand Gap, how much faster do humans process visual information compared to text?',
-        options: [
-          '10 times faster',
-          '1,000 times faster',
-          '60,000 times faster',
-          '1 million times faster',
-        ],
-        correct: 2,
-        explanation: 'Humans process visual information approximately 60,000 times faster than text, which is why visual identity is the first -- and often most impactful -- impression your brand makes.',
-      },
     },
   },
   {
@@ -2474,17 +2342,6 @@ Here is a quarterly bio review checklist:
 - Does it still feel authentic to who I am?`,
       keyTakeaway: 'Your tagline and bios are the most-viewed copy in your brand. Use proven formulas, adapt for each platform, and test with real people to ensure clarity, memorability, and a clear call to action.',
       actionItem: 'Draft your tagline using one of the five formulas. Then write platform-specific bios for Twitter/X, LinkedIn, and one other platform you plan to use. Run each through the five tests and refine.',
-      quiz: {
-        question: 'Which of the following is the most effective format for a personal brand bio?',
-        options: [
-          'A list of all your degrees and certifications',
-          'A value proposition for the reader plus a proof point and CTA',
-          'A long paragraph about your childhood and career history',
-          'Just your job title and company name',
-        ],
-        correct: 1,
-        explanation: 'The most effective bio formula combines a clear value proposition (what the reader gets), a proof point (why they should trust you), and a CTA (what to do next). This format is audience-centric rather than self-centered.',
-      },
     },
   },
   {
@@ -2859,17 +2716,6 @@ Your brand identity is the blueprint. Your content is how you bring it to life.
 > "A brand is not a logo. A brand is not an identity. A brand is not a product. A brand is a person's gut feeling about a product, service, or company." -- Marty Neumeier, *The Brand Gap*`,
       keyTakeaway: 'Your Brand Identity Kit -- combining messaging, visuals, voice, story, and pitches into one cohesive document -- is the master blueprint that ensures every touchpoint of your brand is intentional, consistent, and compelling.',
       actionItem: 'Assemble your complete Brand Identity Kit in one document or folder. Then take immediate action: update all your social media profiles today with your new bios, photos, and banners. Post your brand story on one platform for accountability.',
-      quiz: {
-        question: 'According to Marty Neumeier, what IS a brand?',
-        options: [
-          'A logo, color palette, and font system',
-          'A company\'s mission statement and values',
-          'A person\'s gut feeling about a product, service, or company',
-          'The total number of followers across all platforms',
-        ],
-        correct: 2,
-        explanation: 'Neumeier defines a brand as "a person\'s gut feeling about a product, service, or company." It is not your logo, your tagline, or your content -- it is the emotional response people have when they encounter your brand. Everything in your Brand Identity Kit works together to shape that gut feeling.',
-      },
     },
   },
 ];
@@ -2971,17 +2817,6 @@ Your most powerful content lives at pillar intersections. Dickie Bush's "Ship 30
 Ann Handley calls this "content alchemy"—mixing your pillars creates unique perspectives that competitors can't replicate.`,
       keyTakeaway: 'Content pillars create strategic focus—3-5 core themes that make you memorable and algorithmically favored.',
       actionItem: 'List 5-7 topics you could talk about for hours. Circle the 3-5 that have the most audience demand and personal expertise.',
-      quiz: {
-        question: 'According to Joe Pulizzi\'s research, what advantage do brands with defined content pillars have?',
-        options: [
-          '2x higher follower growth',
-          '3.2x higher audience retention',
-          '5x more viral posts',
-          '10x better monetization'
-        ],
-        correct: 1,
-        explanation: 'Epic Content Marketing research found that defined content pillars led to 3.2x higher audience retention because consistency builds expectation and trust.'
-      },
     },
   },
   {
@@ -3061,17 +2896,6 @@ Repurposing systems compound over time. After 6 months, you have a content libra
 Your content becomes a living, breathing asset library.`,
       keyTakeaway: 'Strategic repurposing multiplies content ROI—one cornerstone piece can generate 20+ platform-specific derivatives.',
       actionItem: 'Take your best-performing piece from the last month. List 10 ways you could repurpose it for different platforms.',
-      quiz: {
-        question: 'In Gary Vaynerchuk\'s Content Pyramid, how many pieces of content can be created from a single pillar piece?',
-        options: [
-          '5-10 pieces',
-          '10-15 pieces',
-          '15-25 pieces',
-          '20-30+ pieces'
-        ],
-        correct: 3,
-        explanation: 'Vaynerchuk\'s pyramid generates 20-30+ pieces from one pillar: 3-5 medium-form pieces and 20-30 micro-content atoms.'
-      },
     },
   },
   {
@@ -3156,17 +2980,6 @@ Gary Vee's "Clouds and Dirt" philosophy: 30-day themes provide clouds (strategy)
 Structure creates freedom—knowing what's planned lets you pivot confidently when opportunities arise.`,
       keyTakeaway: 'Quarterly planning with monthly themes and weekly content types transforms random posting into strategic momentum.',
       actionItem: 'Block 3 hours this weekend. Choose 3 monthly themes for your next quarter and brainstorm 10 content ideas for the first month.',
-      quiz: {
-        question: 'According to UC Irvine research, how long does it take to regain focus after task-switching?',
-        options: [
-          '5-10 minutes',
-          '10-15 minutes',
-          '15-20 minutes',
-          '23 minutes on average'
-        ],
-        correct: 3,
-        explanation: 'UC Irvine studies found it takes an average of 23 minutes to fully regain focus after interruption, making batching critical for efficiency.'
-      },
     },
   },
   {
@@ -3250,17 +3063,6 @@ Power words: "Secret," "Proven," "Shocking," "Ultimate," "Effortless," "Explosiv
 Brunson's warning: Never write a hook your content can't deliver on. Clickbait earns one click but loses trust forever. The best hooks create curiosity that your content satisfyingly resolves.`,
       keyTakeaway: 'Pattern interrupt hooks trigger surprise, curiosity, or self-interest—the only neural responses that stop the scroll.',
       actionItem: 'Write 5 different hooks for your next piece of content using 5 different formulas. Test the winner.',
-      quiz: {
-        question: 'According to Justin Welsh\'s 2-year testing data, how much difference can hook variation alone make in engagement?',
-        options: [
-          '10-20% difference',
-          '20-30% difference',
-          '30-50% difference',
-          '40-60% difference'
-        ],
-        correct: 3,
-        explanation: 'Welsh\'s extensive A/B testing revealed that hook variation alone accounts for 40-60% of engagement differences—the single biggest lever in content performance.'
-      },
     },
   },
   {
@@ -3353,17 +3155,6 @@ Result: 20-30+ video clips to repurpose without "creating" anything new.
 The creators who batch consistently outproduce those who don't by 3-5x while working fewer total hours.`,
       keyTakeaway: 'Batching multiplies productivity 3-4x by eliminating context-switching and building creative momentum.',
       actionItem: 'Block 4 hours this week. Use Phase 1 (idea generation) to create 30 content ideas. Don\'t execute—just ideate.',
-      quiz: {
-        question: 'According to Newport\'s Deep Work research, what productivity increase does batch creation yield?',
-        options: [
-          '1.5-2x productivity',
-          '2-3x productivity',
-          '3-4x productivity',
-          '5-6x productivity'
-        ],
-        correct: 2,
-        explanation: 'Deep Work research found batch creation yields 3-4x productivity due to eliminated context-switching, creative momentum, and sustained flow states.'
-      },
     },
   },
   {
@@ -3454,17 +3245,6 @@ Ann Handley's post-audit protocol:
 The audit isn't about judging yourself—it's about learning what your specific audience wants from you.`,
       keyTakeaway: 'Quarterly content audits identify high-leverage patterns—do more of what works, kill what doesn\'t, optimize the middle.',
       actionItem: 'Pull analytics for your last 50 pieces. Identify your top 5 and bottom 5. What patterns do you notice?',
-      quiz: {
-        question: 'In Justin Welsh\'s value hierarchy, what is 1 email subscriber equivalent to in terms of social followers?',
-        options: [
-          '10 social followers',
-          '50 social followers',
-          '100 social followers',
-          '500 social followers'
-        ],
-        correct: 2,
-        explanation: 'Welsh\'s data shows 1 email subscriber = 10 community members = 100 social followers in business value because of ownership and conversion rates.'
-      },
     },
   },
   {
@@ -3745,17 +3525,6 @@ Focus on suggested by optimizing CTR and retention—that's where exponential gr
 The creators who master these mechanics grow 10x faster than those who don't.`,
       keyTakeaway: 'YouTube success = CTR (thumbnail/title) × Retention (first 30 sec) × Session Time (playlists/end screens).',
       actionItem: 'If you create video: Analyze your last 5 videos\' retention curves in YouTube Studio. Where do viewers drop off? Identify the pattern.',
-      quiz: {
-        question: 'According to Ali Abdaal\'s research, how much higher is retention for videos with cold opens versus traditional intros?',
-        options: [
-          '1.2x higher retention',
-          '1.5x higher retention',
-          '2.3x higher retention',
-          '3.5x higher retention'
-        ],
-        correct: 2,
-        explanation: 'Abdaal\'s data analysis found that cold open videos (starting with action) have 2.3x higher retention than intro-based videos because they hook attention immediately.'
-      },
     },
   },
   {
@@ -3861,17 +3630,6 @@ Welsh's conversion: 500K Twitter followers → 100K newsletter subscribers → $
 Twitter builds attention. Newsletters capture it.`,
       keyTakeaway: 'Twitter growth: Master 30-90-180 (hook, deliver, convert), strategic replies, and threads that promise + deliver value.',
       actionItem: 'Analyze your last 20 tweets. What % are original posts vs replies? Top performers spend 40%+ on strategic replies.',
-      quiz: {
-        question: 'In Dickie Bush\'s 30-90-180 framework, what does the "30 seconds" represent?',
-        options: [
-          'Time to write a good tweet',
-          'Time to hook readers and earn the "Show More" click',
-          'Time between posting tweets',
-          'Average time spent reading a thread'
-        ],
-        correct: 1,
-        explanation: 'The 30 seconds represents how long you have to hook readers so they click "Show More" to expand your tweet—the first critical engagement hurdle.'
-      },
     },
   },
   {
@@ -3998,17 +3756,6 @@ Optimize each step:
 LinkedIn is the highest-converting platform for B2B personal brands—but only if you respect its professional culture and thought leadership standards.`,
       keyTakeaway: 'LinkedIn rewards thought leadership over thought sharing—prioritize depth, dwell time, and strategic commenting.',
       actionItem: 'Review your LinkedIn profile "Featured" section. Does it offer a clear next step? Add a lead magnet or newsletter link.',
-      quiz: {
-        question: 'According to Richard van der Blom\'s LinkedIn research, how much higher is carousel engagement versus single images?',
-        options: [
-          '1.5-2x higher',
-          '2-3x higher',
-          '3-5x higher',
-          '5-10x higher'
-        ],
-        correct: 2,
-        explanation: 'Van der Blom\'s 2024 study found carousels get 3-5x higher engagement because they increase dwell time and encourage swipe-through behavior.'
-      },
     },
   },
   {
@@ -4114,17 +3861,6 @@ Better: 10 videos with 10K views each in your niche = 1,000+ engaged followers w
 Consistency in niche > one-off virality.`,
       keyTakeaway: 'TikTok prioritizes completion rate over all—hook in 3 seconds, keep videos short, own a niche, ride trends strategically.',
       actionItem: 'Watch 20 viral videos in your niche. Document the hook pattern in the first 3 seconds. What do they have in common?',
-      quiz: {
-        question: 'According to Analisa.io\'s analysis of 1M+ videos, how much higher is completion rate for videos with text overlay in the first frame?',
-        options: [
-          '1.5x higher',
-          '2.0x higher',
-          '2.8x higher',
-          '4.0x higher'
-        ],
-        correct: 2,
-        explanation: 'Statistical analysis found that text overlay in the first frame increases completion rate by 2.8x because it forces attention and encourages rewatches.'
-      },
     },
   },
   {
@@ -4243,17 +3979,6 @@ Same effort, exponential results—because retention + growth compound.
 Your newsletter is your most valuable asset. Treat it accordingly.`,
       keyTakeaway: 'Email subscribers convert 10-50x better than social followers—own your audience through strategic newsletter building.',
       actionItem: 'If you don\'t have a newsletter, create a lead magnet this week and set up a ConvertKit or Substack account. If you have one, audit your last 5 emails: What % educational vs promotional?',
-      quiz: {
-        question: 'According to ConvertKit data, what newsletter frequency has the highest engagement and growth?',
-        options: [
-          'Daily newsletters',
-          'Weekly newsletters',
-          'Bi-weekly newsletters',
-          'Monthly newsletters'
-        ],
-        correct: 1,
-        explanation: 'ConvertKit\'s research found weekly newsletters hit the sweet spot—consistent enough to stay top-of-mind, infrequent enough to deliver quality without burnout.'
-      },
     },
   },
   {
@@ -4381,17 +4106,6 @@ Tim Ferriss: First episodes had 100-500 downloads. Now: Millions per episode. Co
 Podcasting isn't a get-rich-quick strategy. It's a build-authority-and-relationships-over-years strategy.`,
       keyTakeaway: 'Podcasts build intimacy and authority at scale—voice creates trust faster than text, and episodes compound over time.',
       actionItem: 'If considering podcasting: Record a 10-minute test episode on your phone. Listen back. Does your voice/style translate to audio? What would you improve?',
-      quiz: {
-        question: 'How many content pieces does Ali Abdaal generate from a single 2-hour podcast recording?',
-        options: [
-          '5-8 pieces',
-          '8-12 pieces',
-          '12-15 pieces',
-          '15+ pieces'
-        ],
-        correct: 3,
-        explanation: 'Abdaal\'s repurposing system generates 15+ pieces from one recording: full episode, clips, audiograms, transcription blog, thread, newsletter, and social posts.'
-      },
     },
   },
   {
@@ -4581,18 +4295,7 @@ Pat Flynn, creator of Smart Passive Income, grew from zero to 1,000 true fans by
 
 His first 100 true fans came from a single niche blog about LEED exam prep. Those 100 became 1,000 through word-of-mouth and genuine relationship building.`,
       keyTakeaway: 'You don\'t need millions of followers—1,000 true fans spending $100/year creates a $100,000 sustainable income through deep relationships.',
-      actionItem: 'Define what a "true fan" looks like for your brand: What would they buy? How would they engage? Write down the profile of your ideal true fan.',
-      quiz: {
-        question: 'According to Kevin Kelly\'s framework, what is the minimum number of true fans needed to generate $100,000 annually if each spends $100/year?',
-        options: [
-          '500 true fans',
-          '1,000 true fans',
-          '5,000 true fans',
-          '10,000 true fans'
-        ],
-        correct: 1,
-        explanation: 'Kelly\'s framework demonstrates that 1,000 true fans × $100/year = $100,000 annually, creating a sustainable creator economy without needing massive audiences.'
-      }
+      actionItem: 'Define what a "true fan" looks like for your brand: What would they buy? How would they engage? Write down the profile of your ideal true fan.'
     },
   },
   {
@@ -4659,18 +4362,7 @@ Don't chase vanity metrics. Track:
 - Direct messages and genuine questions
 - Shares per post (even 2-3 shares from 100 followers is strong)`,
       keyTakeaway: 'Your first 100 followers require manual relationship building—go where they are, provide value without asking, and create genuine engagement loops.',
-      actionItem: 'Today, leave 10 thoughtful comments on content from people in your niche. Focus on adding value, not self-promotion. Track engagement.',
-      quiz: {
-        question: 'According to Ryan Holiday\'s "Growth Hacker Marketing," what approach is necessary for early-stage audience building?',
-        options: [
-          'Focus on paid advertising to scale quickly',
-          'Wait for content to go viral organically',
-          'Do things that don\'t scale—manual, one-to-one relationship building',
-          'Post frequently across all platforms simultaneously'
-        ],
-        correct: 2,
-        explanation: 'Holiday emphasizes that early growth requires "doing things that don\'t scale"—personal outreach, manual relationship building, and individual engagement that can\'t be automated.'
-      }
+      actionItem: 'Today, leave 10 thoughtful comments on content from people in your niche. Focus on adding value, not self-promotion. Track engagement.'
     },
   },
   {
@@ -4765,18 +4457,7 @@ Flynn transformed his audience into a community by:
 - Hosting virtual meetups and retreats
 - Result: 40% annual retention rate on $200/year membership`,
       keyTakeaway: 'Engagement loops succeed through reciprocity, progressive participation ladders, and habit-forming content patterns that make your audience feel valued.',
-      actionItem: 'Design your first engagement loop: Create a post this week with a clear question or poll. Respond personally to every comment within 24 hours.',
-      quiz: {
-        question: 'According to Seth Godin\'s Tribes framework, what percentage of a typical community are "Active Community Members" who regularly comment and share?',
-        options: [
-          '10% of the audience',
-          '5% of the audience',
-          '1.5% of the audience',
-          '0.5% of the audience'
-        ],
-        correct: 2,
-        explanation: 'Godin identifies that approximately 1.5% of a community actively comments and shares content, while 90% lurk, 8% occasionally engage, and 0.5% become ambassadors.'
-      }
+      actionItem: 'Design your first engagement loop: Create a post this week with a clear question or poll. Respond personally to every comment within 24 hours.'
     },
   },
   {
@@ -4893,18 +4574,7 @@ Grew to 4M+ subscribers through:
 - **Consistent value**: Never missed a weekday in 8+ years
 - **Result**: Sold for $75M to Insider Inc. in 2020`,
       keyTakeaway: 'Email lists are the only audience asset you truly own, converting 40x better than social media with lifetime value 5-10x higher than followers.',
-      actionItem: 'Create your first lead magnet this week: a one-page checklist, template, or framework that solves a specific problem for your ideal true fan.',
-      quiz: {
-        question: 'According to McKinsey research, how much better does email convert compared to social media?',
-        options: [
-          '10x better conversion',
-          '20x better conversion',
-          '40x better conversion',
-          '100x better conversion'
-        ],
-        correct: 2,
-        explanation: 'McKinsey data shows email converts at 40x the rate of social media, making it the most valuable owned audience asset for creators and personal brands.'
-      }
+      actionItem: 'Create your first lead magnet this week: a one-page checklist, template, or framework that solves a specific problem for your ideal true fan.'
     },
   },
   {
@@ -5028,18 +4698,7 @@ Find collaborators who:
 - Have 5 conversations (calls/coffees) per month
 - Compounds into powerful network over 12-24 months`,
       keyTakeaway: 'Network effects through strategic collaborations create exponential growth—partner with complementary creators, lead with value, and build authentic relationships.',
-      actionItem: 'Identify 5 creators with complementary audiences to yours. Engage with their content this week by sharing thoughtful insights. Start relationship-building before making collaboration asks.',
-      quiz: {
-        question: 'According to the collaboration framework, what is the "bad" approach when reaching out for podcast appearances?',
-        options: [
-          'Leading with a unique framework your expertise can provide their audience',
-          'Simply asking "Can I be on your podcast?" without offering specific value',
-          'Creating a free resource guide for their listeners',
-          'Identifying how your content complements their existing coverage'
-        ],
-        correct: 1,
-        explanation: 'Generic asks like "Can I be on your podcast?" show no value proposition. Effective outreach leads with specific value you can provide to their audience.'
-      }
+      actionItem: 'Identify 5 creators with complementary audiences to yours. Engage with their content this week by sharing thoughtful insights. Start relationship-building before making collaboration asks.'
     },
   },
   {
@@ -5186,18 +4845,7 @@ Gary Vee's media team demonstrates industrial-scale repurposing:
 **Year 2:** 52 new + Year 1 evergreen content still working = 500+ pieces in circulation
 **Year 3:** Network effects kick in—old content resurfaces, gets shared, drives new audience`,
       keyTakeaway: 'The content flywheel turns one deep piece into 10+ formats across platforms, multiplying reach while reducing creation time through systematic repurposing.',
-      actionItem: 'Create your first content flywheel this week: Choose one core idea, create a 10-minute video or 1,000-word article, then repurpose it into 5 different formats.',
-      quiz: {
-        question: 'According to Ali Abdaal\'s content system, how many pieces of content can be generated from one 15-minute YouTube video?',
-        options: [
-          '3-5 pieces',
-          '8-10 pieces',
-          '12-15 pieces',
-          '20-25 pieces'
-        ],
-        correct: 2,
-        explanation: 'Abdaal\'s system generates 12-15 pieces from one core video through strategic repurposing: short clips, Twitter threads, LinkedIn articles, newsletters, and podcast audio.'
-      }
+      actionItem: 'Create your first content flywheel this week: Choose one core idea, create a 10-minute video or 1,000-word article, then repurpose it into 5 different formats.'
     },
   },
   {
@@ -5456,18 +5104,7 @@ Based on your scores, where should you focus next?
 - 25-50 active community members
 - Clear path to 1,000 true fans visible`,
       keyTakeaway: 'Audit your audience foundation across seven pillars—identify your weakest area and make it your priority before scaling further.',
-      actionItem: 'Complete the Seven Pillars Scorecard honestly. Write down your top 2 priorities and one specific action for each you\'ll take this week.',
-      quiz: {
-        question: 'If your engagement rate is below what percentage, you have an audience problem rather than a size problem?',
-        options: [
-          'Below 1% engagement',
-          'Below 3% engagement',
-          'Below 5% engagement',
-          'Below 10% engagement'
-        ],
-        correct: 1,
-        explanation: 'An engagement rate below 3% indicates an audience quality problem—your content isn\'t resonating, regardless of follower count. Focus on value and connection before growth.'
-      }
+      actionItem: 'Complete the Seven Pillars Scorecard honestly. Write down your top 2 priorities and one specific action for each you\'ll take this week.'
     },
   },
 ];
@@ -5588,18 +5225,7 @@ Your origin story should echo through all content:
 - **Speaking engagements:** 3-minute version
 - **Products/services:** The "why" behind what you offer`,
       keyTakeaway: 'Your brand narrative is your competitive advantage—craft an origin story that positions you as the guide who\'s been where your audience is now.',
-      actionItem: 'Write your 300-word origin story using the 4-part template. Focus on the transformation and the gap between expectation and reality that you bridged.',
-      quiz: {
-        question: 'According to Donald Miller\'s StoryBrand framework, what is the biggest mistake brands make in their narratives?',
-        options: [
-          'Using too much technical jargon',
-          'Making themselves the hero instead of the customer',
-          'Not including enough data and statistics',
-          'Telling stories that are too long'
-        ],
-        correct: 1,
-        explanation: 'Miller argues that brands fail when they position themselves as the hero. The customer should be the hero, and the brand should be the guide who helps them succeed.'
-      }
+      actionItem: 'Write your 300-word origin story using the 4-part template. Focus on the transformation and the gap between expectation and reality that you bridged.'
     },
   },
   {
@@ -5788,18 +5414,7 @@ Every great headline is:
 - Specificity: ✓ (15+ hours, 4-Day CEO)
 - Action: ✓ (free audit)`,
       keyTakeaway: 'Master AIDA, PAS, and Before-After-Bridge as your core formulas, then layer in fascination triggers and the 4 U\'s for maximum conversion.',
-      actionItem: 'Rewrite your bio or landing page headline using the Before-After-Bridge formula. Test it with the 5-question copywriting audit.',
-      quiz: {
-        question: 'According to Gary Halbert\'s "Boron Letters," what is the most important advantage when selling anything?',
-        options: [
-          'Better quality product than competitors',
-          'Lower prices than the market',
-          'A starving crowd desperately seeking your solution',
-          'Superior marketing and advertising'
-        ],
-        correct: 2,
-        explanation: 'Halbert taught that a starving crowd—people desperately seeking your solution—trumps all other advantages. Find the people with acute pain, and selling becomes natural.'
-      }
+      actionItem: 'Rewrite your bio or landing page headline using the Before-After-Bridge formula. Test it with the 5-question copywriting audit.'
     },
   },
   {
@@ -6036,18 +5651,7 @@ Use it for:
 **Example:**
 "P.S. I'm trying something new next month. Hit reply and tell me: Would you be interested in live Q&A sessions?"`,
       keyTakeaway: 'Email sequences are narrative journeys—welcome sequences build trust, nurture sequences provide value, and launch sequences convert through strategic storytelling.',
-      actionItem: 'Map out your 7-day welcome sequence using the Day 0, 3, 5, 7 framework. Write at least the subject lines and one-sentence goals for each.',
-      quiz: {
-        question: 'According to the Email Sequence Architecture, what percentage of nurture emails should be promotional content?',
-        options: [
-          '10% promotion',
-          '25% promotion',
-          '40% promotion',
-          '50% promotion'
-        ],
-        correct: 0,
-        explanation: 'The nurture sequence model recommends only 10% promotional emails, with the remaining 90% focused on education (40%), inspiration (20%), entertainment (15%), and engagement (15%).'
-      }
+      actionItem: 'Map out your 7-day welcome sequence using the Day 0, 3, 5, 7 framework. Write at least the subject lines and one-sentence goals for each.'
     },
   },
   {
@@ -6251,18 +5855,7 @@ For every piece of content, write 10 headline options
 - Save/share rate
 - Build your personal data on what works`,
       keyTakeaway: 'Master the 18 headline formulas, test variations systematically, and build a swipe file of high-performing hooks from your niche.',
-      actionItem: 'Create a swipe file this week: Save 20 headlines that made you stop and click. Categorize them by formula type and note why each worked.',
-      quiz: {
-        question: 'According to Nielsen Norman Group research, what percentage of user attention is spent on content above the fold?',
-        options: [
-          '50% of attention',
-          '65% of attention',
-          '80% of attention',
-          '95% of attention'
-        ],
-        correct: 2,
-        explanation: 'Nielsen Norman Group found that 80% of user attention is spent above the fold, making your headline the critical factor in whether content gets read.'
-      }
+      actionItem: 'Create a swipe file this week: Save 20 headlines that made you stop and click. Categorize them by formula type and note why each worked.'
     },
   },
   {
@@ -6444,18 +6037,7 @@ Frame your offer in terms of what they'll lose by NOT acting.
 **Copywriting Application:**
 "Picture your morning routine with this system already in place. You wake up, check your phone, and see 10 new subscribers while you slept. That becomes your new normal."`,
       keyTakeaway: 'Ethical persuasion applies Cialdini\'s six principles and Kahneman\'s behavioral economics—lead with emotion, justify with logic, and frame around loss aversion.',
-      actionItem: 'Audit your current sales page or landing page: Which of Cialdini\'s six principles are you using? Which are missing? Add at least two more this week.',
-      quiz: {
-        question: 'According to Kahneman\'s research, how much more powerful do losses feel compared to equivalent gains?',
-        options: [
-          'Losses feel 1.5x more powerful than gains',
-          'Losses feel 2x more powerful than gains',
-          'Losses feel 3x more powerful than gains',
-          'Losses feel equally powerful as gains'
-        ],
-        correct: 1,
-        explanation: 'Kahneman found that losses feel approximately 2x more powerful than equivalent gains, which is why loss-framed copy (what you\'ll lose by not acting) often converts 30-50% better than gain-framed copy.'
-      }
+      actionItem: 'Audit your current sales page or landing page: Which of Cialdini\'s six principles are you using? Which are missing? Add at least two more this week.'
     },
   },
   {
@@ -6682,18 +6264,7 @@ Each post should have ONE clear takeaway. Multiple ideas dilute impact.
 **Build your personal copy playbook:**
 "My audience responds best to [format] with [tone] and [CTA style]."`,
       keyTakeaway: 'Platform-specific copywriting maximizes each algorithm: Twitter rewards bold hooks and threads, LinkedIn favors vulnerability and stories, Instagram prioritizes saves and carousels.',
-      actionItem: 'Write one high-performing post this week on your primary platform using the formulas provided. Test a hook style you haven\'t tried before and track engagement.',
-      quiz: {
-        question: 'According to the Instagram algorithm priorities, which engagement signal is the most important for post reach?',
-        options: [
-          'Comments on the post',
-          'Likes on the post',
-          'Saves of the post',
-          'Shares of the post'
-        ],
-        correct: 2,
-        explanation: 'The Instagram algorithm prioritizes Saves as the most important signal, followed by Shares and Comments. Saves indicate high-value content users want to reference later.'
-      }
+      actionItem: 'Write one high-performing post this week on your primary platform using the formulas provided. Test a hook style you haven\'t tried before and track engagement.'
     },
   },
   {
@@ -6910,18 +6481,7 @@ Used by: Tim Ferriss, Naval Ravikant, James Clear when they launch
 - **Google Optimize:** Free A/B testing
 - **Hotjar:** Heatmaps show where people drop off`,
       keyTakeaway: 'High-converting sales pages follow a 12-section narrative: hook, problem agitation, solution introduction, value stack, social proof, objection handling, and risk reversal.',
-      actionItem: 'Audit your current sales page (or landing page) using the checklist. Identify which of the 12 essential sections are missing and add at least 3 this week.',
-      quiz: {
-        question: 'According to Ramit Sethi\'s sales page philosophy, what percentage of the page should focus on the problem/agitation section?',
-        options: [
-          '30% of the page on the problem',
-          '40% of the page on the problem',
-          '50% of the page on the problem',
-          '60% of the page on the problem'
-        ],
-        correct: 3,
-        explanation: 'Sethi recommends spending 60% of the sales page on the problem section—making the pain vivid and relatable before presenting the solution. If readers don\'t deeply feel the problem, they won\'t buy.'
-      }
+      actionItem: 'Audit your current sales page (or landing page) using the checklist. Identify which of the 12 essential sections are missing and add at least 3 this week.'
     },
   },
   {
@@ -7138,18 +6698,7 @@ Send your sales email to a small segment (100 subscribers). Track:
 **Success Metric:**
 By Day 30, you should have a clear, tested, repeatable brand story and copywriting system that feels authentic and converts.`,
       keyTakeaway: 'Your brand story integrates your origin narrative, value proposition, copywriting voice, and conversion formulas into a cohesive, authentic system that attracts and converts your ideal audience.',
-      actionItem: 'Complete the 90-Minute Brand Story Sprint today. Write your origin story, value proposition, voice matrix, headline swipe file, and first sales email. Share your origin story on your primary platform this week.',
-      quiz: {
-        question: 'According to the Brand Story Workshop, your one-sentence value proposition should follow which structure?',
-        options: [
-          'I help [who] achieve [outcome] because [why]',
-          'I help [who] achieve [outcome] through [unique method] without [common obstacle]',
-          'I help [everyone] solve [problem] with [product]',
-          'I am [credentials] and I offer [service]'
-        ],
-        correct: 1,
-        explanation: 'The effective value proposition structure is: "I help [who] achieve [outcome] through [unique method] without [common obstacle]." This includes target audience, transformation, differentiation, and addresses a key objection.'
-      }
+      actionItem: 'Complete the 90-Minute Brand Story Sprint today. Write your origin story, value proposition, voice matrix, headline swipe file, and first sales email. Share your origin story on your primary platform this week.'
     },
   },
 ];
@@ -7244,12 +6793,6 @@ Your most profitable product lives at the intersection of:
 Amy Hoy's "Sales Safari" method: spend 30 days reading where your audience hangs out (forums, reviews, social media), documenting their exact language around pain points.`,
       keyTakeaway: 'Product-market fit happens when you solve expensive problems for desperate audiences using your unique expertise.',
       actionItem: 'Spend 1 hour in online communities where your audience gathers and document five recurring complaints or questions.',
-      quiz: {
-        question: 'According to Pat Flynn\'s validation process, what percentage of "definitely yes" responses indicates strong product-market fit?',
-        options: ['10%', '20%', '30%', '50%'],
-        correct: 2,
-        explanation: 'Pat Flynn recommends aiming for 30%+ "definitely yes" responses when validating product ideas with your audience.',
-      },
     },
   },
   {
@@ -7322,12 +6865,6 @@ Brennan Dunn's *Double Your Freelancing Rate* teaches packaging expertise:
 Fixed scope, premium pricing, repeatable delivery.`,
       keyTakeaway: 'Build a product ladder from low-ticket templates to high-ticket cohort courses, using strategic pricing and launch psychology.',
       actionItem: 'Design your three-tier pricing strategy for your first digital product, including a decoy premium tier.',
-      quiz: {
-        question: 'According to William Poundstone\'s research, which tier typically sells best in a three-tier pricing strategy?',
-        options: ['The cheapest option', 'The middle option', 'The most expensive option', 'They sell equally'],
-        correct: 1,
-        explanation: 'The middle tier typically sells best (around 60% of buyers) because it\'s framed as the "best value" compared to the cheaper and premium options.',
-      },
     },
   },
   {
@@ -7399,12 +6936,6 @@ David C. Baker's *The Business of Expertise* shows retainers convert project cli
 - Example: $5k/month retainer = $60k annual value from one client`,
       keyTakeaway: 'Scale consulting income by transitioning from hourly billing to value-based pricing, group coaching, and productized services.',
       actionItem: 'Package one of your consulting services as a fixed-scope offering with a value-based price (10x+ your hourly rate).',
-      quiz: {
-        question: 'According to Blair Enns, what is the key problem with hourly billing for consultants?',
-        options: ['It\'s too complicated to track', 'It punishes efficiency and caps earning potential', 'Clients don\'t like it', 'It requires too much software'],
-        correct: 1,
-        explanation: 'Hourly billing punishes efficiency (the faster you work, the less you earn) and caps your earning potential to the number of hours you can work.',
-      },
     },
   },
   {
@@ -7489,12 +7020,6 @@ Ali Abdaal's principle: "Work with 5 brands for 3 years, not 50 brands for 1 mon
 - Less sales effort (renewals vs. prospecting)`,
       keyTakeaway: 'Build sponsorship revenue by focusing on audience engagement over size, creating professional media kits, and pursuing long-term partnerships.',
       actionItem: 'Create a one-page media kit with your audience demographics, engagement metrics, and three pricing tiers for brand partnerships.',
-      quiz: {
-        question: 'According to Tim Schmoyer\'s formula, what is the typical CPM range for YouTube sponsorships?',
-        options: ['$1-5 per 1,000 views', '$5-10 per 1,000 views', '$10-50 per 1,000 views', '$50-100 per 1,000 views'],
-        correct: 2,
-        explanation: 'YouTube sponsorships typically pay $10-50 per 1,000 views (CPM), varying based on niche relevance, audience quality, and content integration depth.',
-      },
     },
   },
   {
@@ -7602,12 +7127,6 @@ Exercise: Map your ideal 3-year income portfolio:
 - What's your effective hourly rate per stream?`,
       keyTakeaway: 'Build 3-5 diversified revenue streams with no single source exceeding 40% of income, progressing from manual to automated over time.',
       actionItem: 'Create a spreadsheet mapping your current and target revenue streams, calculating hours invested vs. income generated for each.',
-      quiz: {
-        question: 'According to Naval Ravikant\'s principle, what is the maximum percentage any single revenue stream should represent?',
-        options: ['25%', '33%', '50%', '75%'],
-        correct: 2,
-        explanation: 'Naval Ravikant recommends no single revenue stream should exceed 50% of your total income to protect against platform changes, market shifts, and client concentration risk.',
-      },
     },
   },
   {
@@ -7693,12 +7212,6 @@ Ramit Sethi's testing revealed:
 His advice: "Raise prices annually by 10-20% for new customers. Your confidence in charging more is the real product."`,
       keyTakeaway: 'Use behavioral economics (decoys, anchoring, charm pricing) to optimize perceived value and revenue while maintaining premium positioning.',
       actionItem: 'Test raising your prices by 25% for new customers this month and measure the impact on conversion rate and revenue.',
-      quiz: {
-        question: 'According to William Poundstone\'s research, by what percentage do charm prices (ending in 9) outsell round numbers?',
-        options: ['8%', '16%', '24%', '32%'],
-        correct: 2,
-        explanation: 'Poundstone\'s research in "Priceless" shows that prices ending in 9 outsell round numbers by approximately 24%, as they create a psychological perception of being in a lower price category.',
-      },
     },
   },
   {
@@ -7840,12 +7353,6 @@ Create your monetization roadmap:
 - 5-10 clients at $3k = $15k-$30k`,
       keyTakeaway: 'Execute a focused 90-day sprint: validate in month one, build in month two, launch in month three using proven frameworks.',
       actionItem: 'Create your 90-day monetization calendar with weekly milestones, revenue targets, and specific deliverables for each phase.',
-      quiz: {
-        question: 'According to Justin Welsh\'s framework, what should you focus on in Days 1-30 of the 90-day revenue sprint?',
-        options: ['Building your email list', 'Validation and packaging your offer', 'Running paid ads', 'Creating a full product suite'],
-        correct: 1,
-        explanation: 'The first 30 days focus on validation (surveying audience for pain points) and packaging (creating one productized offer with value-based pricing), before moving to pre-launch and testing.',
-      },
     },
   },
 ];
@@ -8043,12 +7550,6 @@ From Alan Weiss' *Million Dollar Consulting*:
 Most speakers leave $10k+ on the table by not offering premium tiers.`,
       keyTakeaway: 'Build a speaking business by crafting one signature talk with a clear throughline, systematically pitching conferences, and negotiating bundled packages.',
       actionItem: 'Outline your signature talk using Nancy Duarte\'s Story Spine framework, focusing on ONE transformative idea.',
-      quiz: {
-        question: 'According to Chris Anderson\'s TED formula, why is the 18-minute talk length optimal?',
-        options: ['It\'s easy to memorize', 'It matches brain attention span research', 'It fits YouTube\'s algorithm', 'It\'s half a typical conference slot'],
-        correct: 1,
-        explanation: 'The 18-minute rule is based on brain attention span research. This length forces clarity, removes unnecessary content, and keeps the audience engaged throughout.',
-      },
     },
   },
   {
@@ -8179,12 +7680,6 @@ Michael Hyatt's *Platform* media kit essentials:
 - Makes journalist's job easy = higher booking rate`,
       keyTakeaway: 'Earn media coverage by starting with small outlets, creating newsworthy angles, building journalist relationships, and mastering the soundbite.',
       actionItem: 'Sign up for HARO and respond to 5 journalist queries in your expertise area this week with data-backed insights.',
-      quiz: {
-        question: 'According to Tim Ferriss\' PR framework, what is the proper sequence for tiered media outreach?',
-        options: ['Start with New York Times, then work down', 'Only target top-tier media', 'Industry blogs → Forbes/Inc → NYT/WSJ', 'Focus exclusively on podcasts'],
-        correct: 2,
-        explanation: 'Tim Ferriss recommends starting with Tier 3 (industry blogs/podcasts), building to Tier 2 (Forbes, Inc, Entrepreneur), then leveraging that credibility for Tier 1 (NYT, WSJ, major TV).',
-      },
     },
   },
   {
@@ -8310,12 +7805,6 @@ Dorie Clark's *Stand Out* monetization:
 Example: Pat Flynn's *Will It Fly?* earned $30k in royalties but generated $500k+ in course sales to book readers.`,
       keyTakeaway: 'Books are credibility multipliers, not revenue generators - use traditional publishing for prestige or self-publishing for speed, then leverage for speaking and consulting.',
       actionItem: 'Write a one-page book proposal outline with your hook, target reader, unique angle, and three sample chapter titles.',
-      quiz: {
-        question: 'According to Tim Grahl\'s analysis, what is the typical royalty rate for traditional publishing vs. self-publishing?',
-        options: ['Traditional: 5%, Self: 35%', 'Traditional: 10-15%, Self: 70%', 'Traditional: 25%, Self: 50%', 'Both are the same at 40%'],
-        correct: 1,
-        explanation: 'Traditional publishing typically offers 10-15% royalties but provides prestige and distribution, while self-publishing offers 70% royalties but requires you to fund and manage everything.',
-      },
     },
   },
   {
@@ -8474,12 +7963,6 @@ Create your proprietary framework:
 - Memorable framework = shareable framework = valuable framework`,
       keyTakeaway: 'Create proprietary frameworks by identifying patterns in your expertise, structuring them visually, naming them memorably, and licensing them for recurring revenue.',
       actionItem: 'Draft a simple 3-5 step framework for your core expertise, draw it as a one-page visual, and give it a memorable name.',
-      quiz: {
-        question: 'According to BCG\'s 2024 Thought Leadership Impact Study, how much higher are fees for consultants with named frameworks?',
-        options: ['1.5x higher', '2x higher', '3.5x higher', '5x higher'],
-        correct: 2,
-        explanation: 'Consultants with named frameworks command 3.5x higher fees than those without, as frameworks make complex ideas simple, shareable, and perceived as proprietary intellectual property.',
-      },
     },
   },
   {
@@ -8652,12 +8135,6 @@ According to *Built to Sell* by John Warrillow:
    - What to reserve for premium offerings?`,
       keyTakeaway: 'Transform expertise into trademarked IP (frameworks, assessments, tools) that generates recurring revenue through licensing, certification, and platforms.',
       actionItem: 'Create an IP inventory spreadsheet listing your frameworks, tools, templates, and catchphrases - then identify your top 3 trademark candidates.',
-      quiz: {
-        question: 'According to "Built to Sell" by John Warrillow, what multiple of annual revenue can IP-based businesses command in acquisitions?',
-        options: ['1-3x annual revenue', '3-5x annual revenue', '5-10x annual revenue', '10-20x annual revenue'],
-        correct: 2,
-        explanation: 'IP-based businesses command 5-10x annual revenue in acquisitions, significantly higher than service businesses (1-3x) or product businesses (3-5x), due to scalability and recurring licensing revenue potential.',
-      },
     },
   },
   {
@@ -8807,12 +8284,6 @@ From Michael Hyatt's *Platform*:
 ✅ Mention key resource once (beginning or end)`,
       keyTakeaway: 'Master media appearances through 7-9 second soundbites, bridging techniques, transformation stories, and format-specific preparation.',
       actionItem: 'Record yourself answering three tough questions about your expertise, then edit to 30-second responses with clear soundbites.',
-      quiz: {
-        question: 'According to PR Week\'s survey, how quickly do journalists decide if a guest is compelling?',
-        options: ['Within 10 seconds', 'Within 30 seconds', 'Within 2 minutes', 'Within 5 minutes'],
-        correct: 1,
-        explanation: '73% of journalists decide within 30 seconds whether a guest is compelling, emphasizing the importance of starting strong and delivering immediate value in media interviews.',
-      },
     },
   },
   {
@@ -9005,12 +8476,6 @@ From Michael Hyatt's *Platform*:
 - Book proposal/manuscript complete`,
       keyTakeaway: 'Build thought leadership systematically over 5-7 years through consistent content, speaking, media, and publishing - all reinforcing ONE core framework.',
       actionItem: 'Create your 12-month thought leadership calendar with quarterly goals for content, speaking, media, and publishing milestones.',
-      quiz: {
-        question: 'According to Dorie Clark\'s research, how long does it typically take to achieve thought leader recognition?',
-        options: ['1-2 years', '3-4 years', '5-7 years', '10+ years'],
-        correct: 2,
-        explanation: 'Dorie Clark\'s research in "The Long Game" shows that thought leaders typically need 5-7 years to achieve recognition, but the compounding effects of consistent work last for decades.',
-      },
     },
   },
 ];
@@ -9244,12 +8709,6 @@ From *The One Thing* by Gary Keller:
 - 0% on eliminable/automatable tasks`,
       keyTakeaway: 'Scale beyond yourself by documenting systems, building a content team, hiring an operator, and potentially certifying others to deliver your methodology.',
       actionItem: 'Audit your last week and categorize every task: Eliminate, Automate, Delegate, or Must-Do-Myself. Delegate or automate three tasks this week.',
-      quiz: {
-        question: 'According to Gary Vaynerchuk\'s content pyramid, what is the proper ROI of one hour of your core content creation?',
-        options: ['5+ pieces of derivative content', '10+ pieces of derivative content', '20+ pieces of derivative content', '100+ pieces of derivative content'],
-        correct: 3,
-        explanation: '1 hour of your strategic content should generate 20+ hours of team output, resulting in 100+ pieces of derivative content through systematic repurposing by your content team.',
-      },
     },
   },
   {
@@ -9414,12 +8873,6 @@ Simon Sinek's *Start With Why* philosophy:
 - Community (initial members/supporters)`,
       keyTakeaway: 'Build enduring institutions through educational programs, foundations, communities, or movements that have self-sustaining systems and mission beyond you.',
       actionItem: 'Draft a one-page vision for an institution in your name: its mission, structure type, revenue model, and how it would operate without you.',
-      quiz: {
-        question: 'According to Seth Godin\'s altMBA principle, what makes an institution truly successful?',
-        options: ['It makes the most money', 'It improves when you walk away', 'It has the most students', 'It lasts 100 years'],
-        correct: 1,
-        explanation: 'Seth Godin\'s key principle is "Build something that improves when you walk away" - meaning the institution should have self-sustaining systems and community leadership that allow it to thrive independently of the founder.',
-      },
     },
   },
   {
@@ -9595,12 +9048,6 @@ Your weekly commitment:
 = Unassailable reputation in your field`,
       keyTakeaway: 'Reputation compounds exponentially through decades of consistency, quality, integrity, generosity, and transparency - optimize for 10-year results, not quarterly wins.',
       actionItem: 'Conduct your reputation audit: Google yourself, ask 10 people what you\'re known for, and define what you want to be known for in 10 years.',
-      quiz: {
-        question: 'According to Adam Grant\'s research in "Give and Take," which group is most successful in the long run?',
-        options: ['Takers who extract maximum value', 'Matchers who reciprocate equally', 'Givers who provide value without scorekeeping', 'They all perform equally'],
-        correct: 2,
-        explanation: 'Strategic givers (who provide value without scorekeeping but also set boundaries) dominate long-term success metrics by building enormous social capital and compounding reputation over decades.',
-      },
     },
   },
   {
@@ -9998,12 +9445,6 @@ Author of *Good to Great* planned his succession:
    - What should end with you?`,
       keyTakeaway: 'Plan succession early by documenting everything, building systems, developing talent, codifying values, and choosing between heir, team, or community models.',
       actionItem: 'Write a one-page Brand Constitution defining your mission, vision, values, culture, and what must continue after you.',
-      quiz: {
-        question: 'According to PwC\'s 2024 Family Business Survey, what percentage of family businesses fail to transition to the next generation?',
-        options: ['33%', '50%', '66%', '80%'],
-        correct: 2,
-        explanation: '66% of family businesses fail to transition successfully to the next generation, primarily due to lack of succession planning - the same challenge faces personal brands without documented systems and developed successors.',
-      },
     },
   },
   {
@@ -10241,12 +9682,6 @@ Template:
 "Is my brand more about me or about the mission?"`,
       keyTakeaway: 'Play the infinite game by advancing a just cause beyond yourself, optimizing for decades not quarters, and building systems that outlast you.',
       actionItem: 'Write your Just Cause statement using the template: "I dedicate my work to [vision] so that [impact] because I believe [conviction]."',
-      quiz: {
-        question: 'According to Simon Sinek\'s framework, what is the primary goal in an infinite game?',
-        options: ['Win against competitors', 'Maximize revenue', 'Keep playing and perpetuate the game', 'Achieve recognition'],
-        correct: 2,
-        explanation: 'In an infinite game, the goal is not to win but to keep playing - to perpetuate the game by advancing your cause, serving your mission, and building something that continues beyond you.',
-      },
     },
   },
   {
@@ -10570,12 +10005,6 @@ Witnessed by: ____________"
 Make your answer: "It would thrive without me."`,
       keyTakeaway: 'Build your legacy through four pillars: documented wisdom, trained successors, institutional structures, and cultural impact - measured in decades, not quarters.',
       actionItem: 'Complete the three legacy letters exercise: write to your successor, your community, and future generations - then share your commitment with three people.',
-      quiz: {
-        question: 'What event caused Alfred Nobel to pivot and create the Nobel Prizes?',
-        options: ['His retirement', 'A mistaken obituary calling him "Merchant of Death"', 'A request from the King of Sweden', 'His brother\'s success'],
-        correct: 1,
-        explanation: 'In 1888, a newspaper mistakenly published Alfred Nobel\'s obituary (instead of his brother\'s), calling him the "Merchant of Death." Horrified by how he\'d be remembered, he devoted his fortune to the Nobel Prizes, completely redefining his legacy.',
-      },
     },
   },
 ];

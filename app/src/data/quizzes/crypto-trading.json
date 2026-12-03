@@ -1,0 +1,772 @@
+{
+ "crypto-009": {
+  "question": "Which of the following topics will NOT be a primary focus of Level 2: Blockchain Technology Deep Dive?",
+  "options": [
+   "Consensus mechanisms like Proof of Work and Proof of Stake",
+   "Detailed analysis of specific cryptocurrency trading strategies",
+   "Smart contract platforms and their functionalities",
+   "Layer 1 and Layer 2 scaling solutions for blockchains"
+  ],
+  "correct": 1,
+  "explanation": "While trading strategies are relevant to the overall Crypto Trading module, Level 2 focuses specifically on the underlying blockchain technology, not direct trading strategies. These include architecture, consensus, smart contracts, and scaling."
+ },
+ "crypto-010": {
+  "question": "What is the primary mechanism that ensures the immutability of a blockchain?",
+  "options": [
+   "Centralized authority overseeing all transactions",
+   "Regular manual audits by network administrators",
+   "Each block containing the cryptographic hash of the previous block",
+   "Transactions being reversible within a 24-hour window"
+  ],
+  "correct": 2,
+  "explanation": "The immutability of a blockchain is primarily ensured by each new block including the cryptographic hash of the preceding block. If an old block is altered, its hash changes, which invalidates the subsequent block's reference, breaking the chain's integrity and alerting the network."
+ },
+ "crypto-011": {
+  "question": "What is the primary difference in how miners/validators secure the network in Proof of Work (PoW) versus Proof of Stake (PoS)?",
+  "options": [
+   "PoW uses cryptographic signatures, while PoS uses biometric verification.",
+   "PoW requires solving complex computational puzzles, while PoS requires staking cryptocurrency as collateral.",
+   "PoW focuses on transaction speed, while PoS prioritizes data storage.",
+   "PoW is controlled by a central authority, while PoS is entirely peer-to-peer."
+  ],
+  "correct": 1,
+  "explanation": "In Proof of Work, miners expend computational power to solve difficult cryptographic puzzles. In contrast, Proof of Stake validators secure the network by locking up (staking) a portion of the network's native cryptocurrency as collateral, with their selection often being proportional to their stake."
+ },
+ "crypto-012": {
+  "question": "Which of the following is a primary characteristic of smart contracts?",
+  "options": [
+   "They require a trusted third party to enforce their terms.",
+   "Their code can be easily modified by any participant after deployment.",
+   "They are self-executing and immutable agreements stored on a blockchain.",
+   "They are exclusively used for simple cryptocurrency transfers."
+  ],
+  "correct": 2,
+  "explanation": "Smart contracts are self-executing agreements with the terms written directly into code on a blockchain. Once deployed, their code is immutable, meaning it cannot be changed, and they operate without the need for intermediaries."
+ },
+ "crypto-013": {
+  "question": "What is the primary purpose of Layer 2 (L2) blockchain solutions?",
+  "options": [
+   "To replace the existing Layer 1 (L1) blockchains entirely.",
+   "To enhance the security of the L1 blockchain by adding extra encryption.",
+   "To improve scalability and reduce transaction costs by processing transactions off-chain.",
+   "To introduce new consensus mechanisms independent of the L1 blockchain."
+  ],
+  "correct": 2,
+  "explanation": "Layer 2 solutions are built on top of Layer 1 blockchains to address scalability limitations. They process transactions off the main chain, bundle them, and then submit a summary back to the L1, significantly increasing transaction throughput and reducing fees."
+ },
+ "crypto-014": {
+  "question": "What is a key difference between Optimistic Rollups and ZK-Rollups regarding transaction finality and security?",
+  "options": [
+   "Optimistic Rollups use zero-knowledge proofs for instant finality, while ZK-Rollups have a challenge period.",
+   "ZK-Rollups assume transactions are valid by default, while Optimistic Rollups require cryptographic proofs.",
+   "Optimistic Rollups have a challenge period for fraud detection, leading to withdrawal delays, while ZK-Rollups use cryptographic proofs for instant, L1-secured finality.",
+   "Neither type of rollup relies on the Layer 1 chain for security once transactions are processed off-chain."
+  ],
+  "correct": 2,
+  "explanation": "Optimistic Rollups assume transactions are valid and have a challenge period (e.g., 7 days) for fraud proofs, causing withdrawal delays. ZK-Rollups use cryptographic zero-knowledge proofs to instantly verify transaction validity on the L1, offering immediate finality and strong security."
+ },
+ "crypto-017": {
+  "question": "What is the primary goal of Decentralized Finance (DeFi)?",
+  "options": [
+   "To create an open, permissionless, and transparent financial system without central intermediaries.",
+   "To replace traditional banks with a single, global cryptocurrency authority.",
+   "To allow governments to have more control over digital assets.",
+   "To facilitate anonymous trading of illegal goods and services."
+  ],
+  "correct": 0,
+  "explanation": "DeFi's core mission is to remove central intermediaries from financial services, leveraging blockchain technology to create a system that is accessible, transparent, and operates without permission from any single entity. It's about empowering individuals with greater control over their finances."
+ },
+ "crypto-018": {
+  "question": "What is the primary role of Liquidity Providers (LPs) in an Automated Market Maker (AMM) DEX?",
+  "options": [
+   "To deposit pairs of tokens into a liquidity pool to facilitate trading and earn a share of trading fees.",
+   "To execute buy and sell orders on an order book directly against other traders.",
+   "To act as arbitragers, profiting from price differences between centralized and decentralized exchanges.",
+   "To validate transactions on the blockchain and secure the network."
+  ],
+  "correct": 0,
+  "explanation": "Liquidity Providers (LPs) are crucial to AMM-based DEXs. They supply the token pairs to liquidity pools, enabling traders to swap assets. In return for providing this liquidity, LPs earn a portion of the trading fees generated by the pool, which compensates them for the risk of impermanent loss."
+ },
+ "crypto-019": {
+  "question": "What is the primary mechanism to secure a loan in most decentralized lending protocols like Aave or Compound?",
+  "options": [
+   "Providing over-collateralization with cryptocurrency assets.",
+   "Undergoing a credit check and providing personal identification.",
+   "Signing a legally binding contract with the protocol's founders.",
+   "Paying a high upfront fee to guarantee the loan."
+  ],
+  "correct": 0,
+  "explanation": "In DeFi lending, loans are typically secured by over-collateralization. Borrowers must deposit more value in cryptocurrency collateral than the amount they wish to borrow. This protects lenders by ensuring there's always enough collateral to cover the loan, even if the value of the collateral drops or the loan value rises."
+ },
+ "crypto-020": {
+  "question": "What is the primary purpose of stablecoins in the DeFi ecosystem?",
+  "options": [
+   "To provide a stable store of value and medium of exchange, mitigating the volatility of other cryptocurrencies.",
+   "To enable anonymous transactions for privacy-focused users.",
+   "To act as a speculative investment vehicle with high growth potential.",
+   "To replace fiat currencies entirely as the global standard for commerce."
+  ],
+  "correct": 0,
+  "explanation": "Stablecoins are designed to maintain a stable value, typically pegged to a fiat currency like the US dollar. Their primary purpose in DeFi is to provide stability, allowing users to hedge against volatility, facilitate predictable transactions, and serve as reliable collateral for lending and borrowing activities."
+ },
+ "crypto-021": {
+  "question": "Before performing a token swap of an ERC-20 token (like USDC) on a DEX for the first time, what additional step is often required?",
+  "options": [
+   "You must first \"approve\" the DEX's smart contract to spend your ERC-20 tokens from your wallet.",
+   "You need to register for an account with the DEX using your email and password.",
+   "You must deposit your ERC-20 tokens into a centralized exchange first.",
+   "You are required to pass a KYC (Know Your Customer) verification process."
+  ],
+  "correct": 0,
+  "explanation": "For ERC-20 tokens, when you interact with a new smart contract (like a DEX's liquidity pool or a lending protocol) for the first time, you must grant it permission to spend your tokens. This \"approval\" is a separate blockchain transaction with its own gas fee, distinct from the actual swap or deposit transaction."
+ },
+ "crypto-022": {
+  "question": "What is the most unique characteristic of a flash loan compared to a traditional loan?",
+  "options": [
+   "It requires no collateral and must be repaid within the same blockchain transaction.",
+   "It offers extremely low-interest rates over a long repayment period.",
+   "It is only available to institutional investors with verified credit scores.",
+   "It involves a centralized bank facilitating the loan with fiat currency."
+  ],
+  "correct": 0,
+  "explanation": "Flash loans are unique because they are uncollateralized and must be borrowed and repaid within a single blockchain transaction. If the repayment fails within that atomic transaction, the entire operation is reversed, ensuring no risk to the lender. This enables extremely capital-efficient operations."
+ },
+ "crypto-023": {
+  "question": "What is \"impermanent loss\" primarily associated with in DeFi?",
+  "options": [
+   "Providing liquidity to Automated Market Makers (AMMs).",
+   "Borrowing stablecoins on a lending platform.",
+   "Staking governance tokens in a single-asset pool.",
+   "Trading on a centralized exchange with high fees."
+  ],
+  "correct": 0,
+  "explanation": "Impermanent loss is a common risk for liquidity providers (LPs) in Automated Market Makers (AMMs). It occurs when the price ratio of the tokens in a liquidity pool changes significantly after you've deposited them, meaning the value of your pooled assets might be less than if you had simply held the tokens outside the pool."
+ },
+ "crypto-024": {
+  "question": "In a DeFi strategy aiming to generate yield while minimizing impermanent loss, which of the following would be the most suitable action with a stablecoin like USDC?",
+  "options": [
+   "Providing liquidity to a stablecoin-to-stablecoin pool on a DEX like Curve Finance.",
+   "Using USDC to buy a highly volatile new altcoin on a speculative DEX.",
+   "Borrowing a volatile asset like ETH against USDC collateral on a lending platform.",
+   "Providing liquidity to an ETH/USDC pool on Uniswap V2 during high market volatility."
+  ],
+  "correct": 0,
+  "explanation": "Providing liquidity to a stablecoin-to-stablecoin pool (e.g., USDC/DAI/USDT) on a DEX like Curve Finance minimizes impermanent loss because the assets are designed to maintain a 1:1 peg, so their price ratio remains stable. This allows for earning trading fees and other rewards with reduced risk compared to pools with volatile assets."
+ },
+ "crypto-025": {
+  "question": "What is the primary assumption behind Technical Analysis?",
+  "options": [
+   "All available market information is already reflected in the asset's price.",
+   "Fundamental analysis is irrelevant for short-term trading decisions.",
+   "Market prices are entirely random and unpredictable.",
+   "The future price of an asset can be accurately predicted with 100% certainty."
+  ],
+  "correct": 0,
+  "explanation": "The core assumption of Technical Analysis, articulated by Charles Dow, is that all known market information, including fundamental data and market sentiment, is already \"discounted\" or reflected in the asset's current price."
+ },
+ "crypto-026": {
+  "question": "What does a high trading volume typically indicate when a cryptocurrency's price breaks above a resistance level?",
+  "options": [
+   "Strong conviction and increased likelihood of the breakout's sustainability.",
+   "Weakness in the uptrend and a potential reversal.",
+   "A lack of interest from market participants.",
+   "That the resistance level was not significant."
+  ],
+  "correct": 0,
+  "explanation": "A high trading volume accompanying a breakout above resistance indicates strong buying pressure and market conviction, suggesting that the breakout is more likely to be sustained. Low volume, conversely, would suggest weakness."
+ },
+ "crypto-027": {
+  "question": "Which of the following chart patterns typically signals a *bearish reversal*?",
+  "options": [
+   "Head and Shoulders",
+   "Bull Flag",
+   "Ascending Triangle",
+   "Double Bottom"
+  ],
+  "correct": 0,
+  "explanation": "The Head and Shoulders pattern is a classic bearish reversal pattern, indicating that an uptrend is likely to reverse into a downtrend. A Bull Flag is a continuation pattern, an Ascending Triangle is typically bullish continuation, and a Double Bottom is a bullish reversal pattern."
+ },
+ "crypto-028": {
+  "question": "According to J. Welles Wilder Jr.'s RSI, what does it typically signify when a cryptocurrency's RSI crosses *below 30*?",
+  "options": [
+   "The asset is considered oversold and might be due for a price bounce.",
+   "The asset is considered overbought and might be due for a price correction.",
+   "A strong uptrend is confirming and gaining momentum.",
+   "A bearish divergence is forming, indicating a reversal."
+  ],
+  "correct": 0,
+  "explanation": "When the RSI crosses below 30, it traditionally indicates that the asset is oversold, meaning selling pressure has been high and a potential bounce or reversal upwards could be imminent. Conversely, above 70 is considered overbought."
+ },
+ "crypto-029": {
+  "question": "When drawing Fibonacci retracement levels during an *uptrend*, what do the retracement levels (e.g., 38.2%, 61.8%) typically indicate?",
+  "options": [
+   "Potential support levels where the price might bounce before continuing its uptrend.",
+   "Potential resistance levels where the price might reverse downwards.",
+   "The ultimate price target for the uptrend.",
+   "Areas of high trading volume, regardless of price direction."
+  ],
+  "correct": 0,
+  "explanation": "In an uptrend, Fibonacci retracement levels are drawn from a swing low to a swing high. The resulting horizontal lines below the high indicate potential support levels where the price might retrace to before resuming its upward movement."
+ },
+ "crypto-030": {
+  "question": "What does a consistently *positive funding rate* for a perpetual futures contract typically indicate in the cryptocurrency market?",
+  "options": [
+   "A majority of traders are holding long positions and paying shorts, signaling bullish sentiment.",
+   "A majority of traders are holding short positions and paying longs, signaling bearish sentiment.",
+   "There is a significant lack of interest in the perpetual futures market.",
+   "The spot price is about to experience a sharp, unpredicted drop."
+  ],
+  "correct": 0,
+  "explanation": "A positive funding rate means that traders holding long positions are paying a fee to traders holding short positions. This indicates that there is more demand for long positions, reflecting a generally bullish sentiment in the market."
+ },
+ "crypto-031": {
+  "question": "Which of the following is a key limitation of relying *solely* on Technical Analysis in crypto markets?",
+  "options": [
+   "It can be susceptible to market manipulation and unexpected fundamental news events.",
+   "It is always 100% accurate in predicting future price movements.",
+   "It provides real-time insights into order flow and market depth without any lag.",
+   "It is the only reliable method for long-term investment decisions."
+  ],
+  "correct": 0,
+  "explanation": "Technical Analysis, while useful, can be heavily influenced by market manipulation (especially in crypto) and can be overridden by sudden fundamental news or macro events, highlighting the risk of relying on it exclusively."
+ },
+ "crypto-032": {
+  "question": "When performing a comprehensive technical analysis for a potential long trade, which combination of signals would provide the *strongest confirmation* for an entry?",
+  "options": [
+   "Price bouncing off the 0.618 Fibonacci retracement level, coinciding with a strong historical support zone, an oversold RSI, and increasing buying volume.",
+   "Price breaking above a minor resistance level on low volume, with RSI in overbought territory.",
+   "A bearish divergence forming on the RSI, while price is at a previous all-time high.",
+   "The 200-period EMA crossing below the 50-period EMA, with price below both."
+  ],
+  "correct": 0,
+  "explanation": "The strongest confirmation comes from confluence. A bounce from a key Fibonacci level and historical support, combined with an oversold RSI (indicating potential reversal upwards) and increasing buying volume (showing conviction), provides multiple reinforcing bullish signals for a long entry. The other options describe weaker or bearish signals."
+ },
+ "crypto-033": {
+  "question": "Which of the following best describes the primary advantage of on-chain analysis over traditional financial analysis?",
+  "options": [
+   "It provides a transparent, unfiltered view of actual economic activity and investor behavior directly from public ledgers.",
+   "It relies on proprietary algorithms and insider information to predict market movements with high accuracy.",
+   "It primarily focuses on macroeconomic indicators and company financial reports to assess asset value.",
+   "It is exclusively used by large institutional investors to manipulate market prices."
+  ],
+  "correct": 0,
+  "explanation": "On-chain analysis uniquely leverages the transparency of public blockchains, offering a direct, unfiltered view of transactions and participant behavior, which is often opaque in traditional markets. It does not rely on insider information or solely on macroeconomic reports."
+ },
+ "crypto-034": {
+  "question": "What is a \"whale\" in the context of cryptocurrency, and why is tracking their wallets important?",
+  "options": [
+   "A whale is an individual or entity holding a very large amount of cryptocurrency, whose movements can significantly impact market prices.",
+   "A whale is a type of cryptocurrency mining software used to find rare blocks, important for network security.",
+   "A whale refers to a decentralized autonomous organization (DAO) that manages a large treasury, influencing governance decisions.",
+   "A whale is a new blockchain protocol designed for high-frequency trading, important for arbitrage opportunities."
+  ],
+  "correct": 0,
+  "explanation": "A \"whale\" is a term for a large holder of cryptocurrency. Tracking their wallets is important because their substantial buying or selling orders can create significant price volatility and signal shifts in market sentiment due to their sheer capital."
+ },
+ "crypto-035": {
+  "question": "What does a significant, sustained trend of cryptocurrency **outflows** from centralized exchanges typically suggest?",
+  "options": [
+   "Increased selling pressure and a bearish market sentiment, as users are preparing to liquidate their holdings.",
+   "Accumulation by investors and a bullish market sentiment, as users are moving assets to cold storage for long-term holding.",
+   "A surge in decentralized finance (DeFi) activity, indicating a shift from centralized to decentralized platforms for trading.",
+   "A technical glitch or error in the exchange's withdrawal system, leading to forced transfers."
+  ],
+  "correct": 1,
+  "explanation": "Significant outflows from exchanges typically indicate that investors are moving their assets off exchanges, often to private wallets for long-term holding (HODLing) or for use in DeFi protocols. This reduces the immediate supply available for sale on exchanges and suggests accumulation, which is generally considered a bullish signal."
+ },
+ "crypto-036": {
+  "question": "If a cryptocurrency experiences a sharp increase in **transaction volume** but a stagnant or declining number of **active addresses**, what might this suggest?",
+  "options": [
+   "Strong organic user growth and broad adoption of the network.",
+   "Increased participation from a few large entities or whales, rather than widespread new user engagement.",
+   "A technical issue on the network causing transactions to be processed multiple times.",
+   "An increase in the number of small, retail investors entering the market."
+  ],
+  "correct": 1,
+  "explanation": "A surge in transaction volume without a corresponding increase in active addresses often indicates that a small number of large participants (whales) are responsible for the bulk of the transfers. This suggests concentrated activity rather than broad organic user growth."
+ },
+ "crypto-037": {
+  "question": "If the MVRV Ratio for Bitcoin is currently at 0.9, what does this historically suggest about the market?",
+  "options": [
+   "Bitcoin is significantly overvalued, indicating a potential market top.",
+   "The average Bitcoin holder is currently in profit, suggesting strong bullish momentum.",
+   "Bitcoin is likely undervalued, representing a potential market bottom or accumulation zone.",
+   "The market is in a neutral phase, with no clear indication of over or undervaluation."
+  ],
+  "correct": 2,
+  "explanation": "An MVRV Ratio below 1.0, especially around 0.9, historically suggests that the average holder is at a loss and the asset is undervalued. This has often coincided with market bottoms and good accumulation opportunities for Bitcoin."
+ },
+ "crypto-038": {
+  "question": "If the NVT Ratio for a cryptocurrency is very high, what does this typically suggest?",
+  "options": [
+   "The network is highly undervalued, and its transaction volume significantly outweighs its market capitalization.",
+   "The network is operating very efficiently with high utility relative to its price.",
+   "The network's valuation (market cap) is high relative to its on-chain transaction volume, indicating potential overvaluation or speculative activity.",
+   "There is a strong correlation between the asset's price and traditional stock market indices."
+  ],
+  "correct": 2,
+  "explanation": "A very high NVT Ratio indicates that the market capitalization of the asset is disproportionately high compared to the value being transacted on its blockchain. This often signals that the asset is overvalued or experiencing speculative interest that is not yet backed by its underlying utility."
+ },
+ "crypto-039": {
+  "question": "What is the primary role of on-chain analysis in a comprehensive crypto trading strategy?",
+  "options": [
+   "To replace technical and fundamental analysis entirely, as it provides all necessary market insights.",
+   "To provide a transparent, data-driven complement to technical and fundamental analysis, offering unique insights into investor behavior and network health.",
+   "To predict exact price movements with 100% accuracy, eliminating market risk.",
+   "To solely track the movements of institutional investors and ignore retail activity."
+  ],
+  "correct": 1,
+  "explanation": "On-chain analysis is best utilized as a powerful complement to traditional technical and fundamental analysis. It provides unique, transparent insights into actual economic activity and investor behavior that other methods cannot, enriching the overall market understanding rather than replacing existing strategies."
+ },
+ "crypto-040": {
+  "question": "Considering all the on-chain data provided in the \"CryptoX\" scenario, what is the most likely overall market sentiment for the medium to long term?",
+  "options": [
+   "Strongly bearish, indicating further significant price declines are imminent due to widespread selling.",
+   "Neutral, as conflicting signals make it impossible to form a clear outlook.",
+   "Bullish, suggesting an accumulation phase and potential for future price appreciation despite recent correction.",
+   "Highly volatile, with unpredictable swings in both directions due to extreme speculation."
+  ],
+  "correct": 2,
+  "explanation": "The scenario presents several bullish signals: consistent net outflows, whale accumulation, expanding long-term HODL bands, a low MVRV (though above 1, indicating some profit), a very low NVT ratio, and SOPR consistently below 1 (capitulation/loss realization). While active addresses and transaction count are slightly down, the high transaction volume in native units suggests strong hands are still moving significant value. Collectively, these indicators point towards an accumulation phase by strong holders, suggesting a bullish outlook for the medium to long term despite the recent price correction."
+ },
+ "crypto-041": {
+  "question": "What is the primary benefit of understanding market cycles and psychology in crypto trading?",
+  "options": [
+   "It helps traders make more rational decisions and anticipate market shifts.",
+   "It guarantees profits regardless of market conditions.",
+   "It allows traders to predict exact price movements with 100% accuracy.",
+   "It eliminates the need for any technical or fundamental analysis."
+  ],
+  "correct": 0,
+  "explanation": "Understanding market cycles and psychology helps traders recognize patterns, manage emotions, and make more rational, probabilistic decisions, rather than being swayed by short-term volatility or sentiment. It does not guarantee profits or perfect predictions."
+ },
+ "crypto-042": {
+  "question": "What is the primary mechanism by which the Bitcoin halving is thought to influence market cycles?",
+  "options": [
+   "It halves the total circulating supply of Bitcoin, making it immediately scarcer.",
+   "It reduces the rate at which new Bitcoin is created, creating a supply shock.",
+   "It directly increases demand for Bitcoin by generating media attention.",
+   "It doubles the transaction fees for miners, making mining more profitable."
+  ],
+  "correct": 1,
+  "explanation": "The Bitcoin halving reduces the block reward for miners, thereby decreasing the rate at which new Bitcoin enters circulation. This creates a supply shock over time, which, when coupled with consistent or increasing demand, can lead to price appreciation. It does not halve the total circulating supply."
+ },
+ "crypto-043": {
+  "question": "Which market phase is typically characterized by smart money quietly buying assets while public sentiment is generally negative or apathetic?",
+  "options": [
+   "Uptrend (Markup) Phase",
+   "Distribution Phase",
+   "Accumulation Phase",
+   "Downtrend (Markdown) Phase"
+  ],
+  "correct": 2,
+  "explanation": "The Accumulation Phase occurs after a bear market, where prices are often flat or slowly declining. During this phase, experienced investors begin to accumulate assets, perceiving them as undervalued, while general public sentiment remains low."
+ },
+ "crypto-044": {
+  "question": "According to the principles of contrarian investing, what does an \"Extreme Greed\" reading on the Crypto Fear & Greed Index often suggest?",
+  "options": [
+   "It's the optimal time to buy more assets due to strong upward momentum.",
+   "The market is likely overbought and may be due for a correction or reversal.",
+   "There is significant institutional interest, indicating a stable bull market.",
+   "The market is undervalued and presents a buying opportunity."
+  ],
+  "correct": 1,
+  "explanation": "An \"Extreme Greed\" reading often indicates that the market is overbought, with too many participants buying based on emotion. From a contrarian perspective, this is often a signal that a correction or reversal is imminent, and it might be a good time to consider selling or taking profits."
+ },
+ "crypto-045": {
+  "question": "Which of the following is a key characteristic that strongly suggests a potential pump and dump scheme?",
+  "options": [
+   "A slow, steady price increase over several months with increasing trading volume.",
+   "A sudden, parabolic price spike in an obscure coin with no significant news, followed by aggressive social media promotion.",
+   "Consistent high trading volume for a well-established cryptocurrency with strong fundamentals.",
+   "A gradual price decline over a long period due to negative market sentiment."
+  ],
+  "correct": 1,
+  "explanation": "A sudden, parabolic price spike in an obscure coin, especially when accompanied by aggressive social media promotion and a lack of fundamental news, is a classic sign of a pump and dump scheme. These schemes rely on artificial hype and coordinated buying to inflate the price before manipulators sell off their holdings."
+ },
+ "crypto-046": {
+  "question": "According to the anatomy of a speculative bubble, which phase is characterized by widespread public participation, unrealistic price targets, and a general abandonment of rational valuation?",
+  "options": [
+   "Displacement",
+   "Boom/Credit Expansion",
+   "Euphoria",
+   "Panic/Crash"
+  ],
+  "correct": 2,
+  "explanation": "The Euphoria phase is the peak of a speculative bubble, where the public rushes in, driven by FOMO, and rational valuation is often ignored in favor of unrealistic price targets and speculative fervor. This is typically followed by profit-taking and eventually a crash."
+ },
+ "crypto-047": {
+  "question": "What is a common strategy for mitigating the impact of FOMO (Fear of Missing Out) in trading?",
+  "options": [
+   "Buying an asset immediately when its price starts to pump, regardless of your analysis.",
+   "Consistently increasing your position size after a series of winning trades.",
+   "Developing a pre-defined trading plan with clear entry/exit criteria and sticking to it.",
+   "Ignoring all news and social media to avoid any external influence."
+  ],
+  "correct": 2,
+  "explanation": "Developing a pre-defined trading plan with clear entry/exit criteria helps mitigate FOMO by providing a structured approach. By sticking to your plan, you're less likely to make impulsive decisions based on emotional urges to jump into a rapidly rising market."
+ },
+ "crypto-048": {
+  "question": "In the provided scenario (early 2024, post-halving, \"Fear\" on F&G Index, negative news), what market phase is most likely beginning or underway, and what would be a prudent initial strategy?",
+  "options": [
+   "Euphoria; aggressively buy all available assets with leverage.",
+   "Downtrend; sell all existing holdings and exit the market entirely.",
+   "Accumulation; cautiously begin Dollar-Cost Averaging into fundamentally strong assets.",
+   "Distribution; prepare to short the market as a major crash is imminent."
+  ],
+  "correct": 2,
+  "explanation": "Given the post-halving consolidation, \"Fear\" sentiment, and negative news, the market is likely in an Accumulation phase or transitioning from despair. A prudent initial strategy would be to cautiously begin Dollar-Cost Averaging into fundamentally strong assets, as this phase often precedes a new uptrend."
+ },
+ "crypto-049": {
+  "question": "Which statement best describes the primary difference between altcoin analysis and Bitcoin analysis?",
+  "options": [
+   "Altcoin analysis primarily focuses on technical charts, while Bitcoin analysis is purely fundamental.",
+   "Altcoin analysis requires a multi-faceted approach considering tokenomics, team, and utility, whereas Bitcoin's value is mainly driven by its fixed supply and network effect.",
+   "Bitcoin analysis is highly speculative, while altcoin analysis is always based on proven use cases.",
+   "Altcoins are analyzed solely by their social media sentiment, unlike Bitcoin which relies on institutional adoption."
+  ],
+  "correct": 1,
+  "explanation": "Altcoin analysis demands a more comprehensive approach due to their diverse designs, complex tokenomics, and varying project teams. Bitcoin's analysis is simpler, focusing on its established monetary policy and network effects, though both benefit from multi-faceted approaches."
+ },
+ "crypto-050": {
+  "question": "What is the primary risk associated with a large percentage of an altcoin's token supply being locked up in a vesting schedule for the team and early investors?",
+  "options": [
+   "It guarantees the token will be highly decentralized immediately after launch.",
+   "It ensures the token's price will remain stable due to limited supply.",
+   "It can lead to significant selling pressure and price drops when these tokens unlock and enter circulation.",
+   "It prevents the team from developing the project further."
+  ],
+  "correct": 2,
+  "explanation": "Vesting schedules gradually release tokens to teams and early investors. When large tranches of these tokens unlock, they increase the circulating supply, often leading to selling pressure as recipients may choose to take profits, potentially driving down the token's price."
+ },
+ "crypto-051": {
+  "question": "Why is an anonymous team without a strong justification often considered a significant red flag for an altcoin project?",
+  "options": [
+   "It guarantees the project's technology is cutting-edge and innovative.",
+   "It indicates a higher level of decentralization and security.",
+   "It makes accountability difficult and can suggest a lack of long-term commitment or potential for fraudulent activity.",
+   "It ensures the project will attract more institutional investors."
+  ],
+  "correct": 2,
+  "explanation": "An anonymous team, without a compelling privacy-focused reason like Monero, can raise concerns about accountability. If issues arise or the project fails, there's no identifiable party to hold responsible, increasing the risk of scams or abandonment."
+ },
+ "crypto-052": {
+  "question": "What does a highly concentrated token distribution, where a small number of addresses hold a large percentage of an altcoin's supply, primarily indicate?",
+  "options": [
+   "It suggests strong decentralization and community governance.",
+   "It improves the token's liquidity and price stability.",
+   "It increases the risk of price manipulation and potential for sudden large sell-offs.",
+   "It is a standard practice for all legitimate cryptocurrency projects."
+  ],
+  "correct": 2,
+  "explanation": "A highly concentrated token distribution, often referred to as \"whale wallets,\" means a few entities control a significant portion of the supply. This increases the risk of price manipulation, as these large holders can coordinate or individually execute massive buy or sell orders, leading to significant price volatility and potential market instability."
+ },
+ "crypto-053": {
+  "question": "What is a primary risk when investing in a meme coin, as opposed to a governance token?",
+  "options": [
+   "Meme coins have robust fundamental utility, making them less volatile.",
+   "Governance tokens are purely speculative, while meme coins offer real-world use cases.",
+   "Meme coins primarily derive value from community hype and social sentiment, making them highly volatile and susceptible to rapid crashes without underlying fundamental support.",
+   "Governance tokens are always controlled by a single entity, unlike decentralized meme coins."
+  ],
+  "correct": 2,
+  "explanation": "Meme coins are driven by hype and sentiment, often lacking fundamental utility or development. This makes their prices extremely volatile and prone to sudden, dramatic crashes once the hype fades, in stark contrast to governance tokens which aim to derive value from influencing and benefiting from a protocol's success."
+ },
+ "crypto-054": {
+  "question": "Why is diversifying an altcoin portfolio across different categories (e.g., Layer 1s, DeFi, NFTs) considered a crucial strategy?",
+  "options": [
+   "It guarantees all assets will perform well simultaneously, maximizing gains.",
+   "It significantly reduces the need for any risk management or stop-loss orders.",
+   "It mitigates the risk associated with a single sector's underperformance or failure, providing exposure to various growth narratives.",
+   "It ensures that all altcoins will have low correlation to Bitcoin."
+  ],
+  "correct": 2,
+  "explanation": "Diversifying across different altcoin categories helps spread risk. If one sector experiences a downturn or a project fails, the impact on the overall portfolio is lessened because other sectors might be performing well, thus providing exposure to multiple potential growth vectors."
+ },
+ "crypto-055": {
+  "question": "Which statement best encapsulates the importance of a holistic approach to altcoin analysis?",
+  "options": [
+   "It allows investors to focus solely on technical indicators, ignoring fundamental data.",
+   "It ensures that a single strong metric, like high TVL, guarantees a project's success.",
+   "It requires combining qualitative and quantitative data, understanding market context, and being aware of biases to form a comprehensive and nuanced view of a project's potential.",
+   "It suggests that all altcoins should be analyzed using the exact same set of criteria, regardless of their category."
+  ],
+  "correct": 2,
+  "explanation": "A holistic approach to altcoin analysis means integrating all available data points – qualitative (team, whitepaper) and quantitative (tokenomics, TVL, usage) – while also considering broader market conditions and personal biases. This comprehensive view helps in making well-rounded and more accurate assessments of a project's viability and potential."
+ },
+ "crypto-056": {
+  "question": "When performing a full altcoin deep dive, which combination of factors provides the most comprehensive understanding of a project's potential?",
+  "options": [
+   "Social media sentiment, influencer endorsements, and short-term price charts.",
+   "Team's anonymity, vague whitepaper, and highly concentrated token distribution.",
+   "Robust tokenomics, experienced and transparent team, strong community engagement, clear whitepaper, growing TVL/usage metrics, and a healthy token distribution.",
+   "Only the project's market capitalization and its ranking on CoinMarketCap."
+  ],
+  "correct": 2,
+  "explanation": "A comprehensive understanding requires integrating multiple positive indicators: a sound economic model (tokenomics), credible leadership (team), active user base (community), a clear vision (whitepaper), demonstrable adoption (TVL/usage), and decentralization (token distribution). The other options represent either insufficient or negative indicators."
+ },
+ "crypto-057": {
+  "question": "What is a primary reason why a well-defined trading strategy is crucial in cryptocurrency markets?",
+  "options": [
+   "To eliminate all risks associated with trading.",
+   "To make emotional decisions based on market hype.",
+   "To provide a structured approach, manage risk, and adapt to market volatility.",
+   "To guarantee consistent profits regardless of market conditions."
+  ],
+  "correct": 2,
+  "explanation": "A well-defined strategy helps traders make rational decisions, manage their exposure to risk, and adapt to the unique volatility and 24/7 nature of crypto markets. It does not eliminate all risks or guarantee profits, nor does it encourage emotional trading."
+ },
+ "crypto-058": {
+  "question": "What is a key characteristic that distinguishes spot trading from derivatives trading in cryptocurrency markets?",
+  "options": [
+   "Spot trading allows for short-selling, while derivatives trading does not.",
+   "Derivatives trading involves direct ownership of the underlying asset, while spot trading uses contracts.",
+   "Spot trading involves direct ownership of the underlying asset, while derivatives trading involves contracts whose value is derived from the asset.",
+   "Derivatives trading is always less risky than spot trading due to hedging capabilities."
+  ],
+  "correct": 2,
+  "explanation": "In spot trading, you directly own the cryptocurrency. In contrast, derivatives trading involves contracts that derive their value from an underlying asset, and you do not take direct ownership of the asset itself. Derivatives can be more risky due to leverage."
+ },
+ "crypto-059": {
+  "question": "What is the primary function of the funding rate in a perpetual futures contract?",
+  "options": [
+   "To serve as an interest payment for borrowed capital.",
+   "To determine the liquidation price of a position.",
+   "To ensure the perpetual future's price remains closely aligned with the underlying spot price.",
+   "To act as a transaction fee for opening and closing positions."
+  ],
+  "correct": 2,
+  "explanation": "The funding rate is a unique mechanism designed to keep the price of a perpetual futures contract anchored to its underlying spot asset's price. It achieves this by incentivizing traders to balance long and short positions, thereby preventing significant price divergence."
+ },
+ "crypto-060": {
+  "question": "What is the primary consequence of a trader's leveraged position being liquidated?",
+  "options": [
+   "The trader profits significantly from the market volatility.",
+   "The trader is forced to add more collateral to their position immediately.",
+   "The exchange automatically closes the position, typically resulting in a substantial loss of the margin allocated to that trade.",
+   "The trade is paused indefinitely until market conditions improve."
+  ],
+  "correct": 2,
+  "explanation": "Liquidation results in the forced closure of a leveraged position by the exchange, usually leading to the loss of most or all of the margin used for that trade. It's a protective measure for the exchange against defaults and a painful outcome for the trader."
+ },
+ "crypto-061": {
+  "question": "Which of the following scenarios is most suitable for implementing a Grid Trading strategy?",
+  "options": [
+   "A market experiencing a strong, continuous uptrend.",
+   "A market that is highly volatile but largely trading within a defined price range.",
+   "A market in a severe, continuous downtrend.",
+   "A long-term investment goal to accumulate an asset over several years."
+  ],
+  "correct": 1,
+  "explanation": "Grid trading is designed to profit from price fluctuations within a specific range. It performs best in volatile, sideways, or range-bound markets where the price repeatedly crosses the predefined grid lines, allowing for frequent buy low/sell high actions."
+ },
+ "crypto-062": {
+  "question": "Which trading strategy is characterized by holding positions for only seconds or minutes to profit from small, frequent price changes?",
+  "options": [
+   "Dollar-Cost Averaging (DCA)",
+   "Swing Trading",
+   "Grid Trading",
+   "Scalping"
+  ],
+  "correct": 3,
+  "explanation": "Scalping is a high-frequency trading strategy focused on making numerous small profits from minute-to-minute price fluctuations. It requires extreme discipline, quick execution, and constant monitoring of the market, often using very low timeframes and order book data."
+ },
+ "crypto-063": {
+  "question": "Which factor is LEAST important when a trader is deciding which crypto trading strategy to employ?",
+  "options": [
+   "The trader's personal risk tolerance and psychological makeup.",
+   "The current market conditions (trending, ranging, volatile).",
+   "The specific brand of hardware wallet used for storage.",
+   "The amount of time the trader can realistically dedicate to monitoring the market."
+  ],
+  "correct": 2,
+  "explanation": "While hardware wallets are important for security, the brand itself has no bearing on the choice of trading strategy. Factors like risk tolerance, market conditions, and time commitment are crucial for selecting a suitable and sustainable trading approach."
+ },
+ "crypto-064": {
+  "question": "If a trader using high leverage on ETH perpetual futures wants to proactively mitigate liquidation risk during anticipated high volatility, what is their most effective immediate action?",
+  "options": [
+   "Increase their leverage to capitalize on potential price swings.",
+   "Ignore the margin health indicator, as it often lags real-time prices.",
+   "Set a tight stop-loss order and consider adding more margin to their position.",
+   "Switch from isolated margin to cross margin to spread the risk across all assets."
+  ],
+  "correct": 2,
+  "explanation": "To mitigate liquidation risk, especially with high leverage, setting a tight stop-loss order is crucial to automatically close the position before liquidation occurs. Adding more margin (especially in isolated margin mode) also helps by moving the liquidation price further away from the current market price, giving the trade more room to move."
+ },
+ "crypto-065": {
+  "question": "What is the primary reason why risk management and security are especially critical in cryptocurrency trading compared to traditional markets?",
+  "options": [
+   "The 24/7 nature and high volatility of crypto markets, coupled with often limited regulatory protections.",
+   "The complexity of blockchain technology makes it difficult for individual investors to understand.",
+   "Cryptocurrency exchanges are inherently less secure than traditional stock exchanges.",
+   "Most cryptocurrency investors lack formal financial education."
+  ],
+  "correct": 0,
+  "explanation": "The cryptocurrency market's continuous operation, extreme volatility, and often nascent or absent regulatory frameworks expose investors to unique and amplified risks, making robust risk management and security absolutely essential. While other options may play a role, the combination of volatility, 24/7 trading, and regulatory gaps is the most significant factor."
+ },
+ "crypto-066": {
+  "question": "If you have a $20,000 trading account and decide to risk 1.5% per trade, and your stop-loss for a particular altcoin trade implies a 10% loss on that specific position, what is the maximum capital you should allocate to this altcoin trade?",
+  "options": [
+   "$3,000",
+   "$2,000",
+   "$1,500",
+   "$1,000"
+  ],
+  "correct": 0,
+  "explanation": "First, calculate your maximum dollar risk: $20,000 * 1.5% = $300. Since this $300 represents 10% of your position's value, you can find the total position size by dividing $300 by 0.10, which equals $3,000. This ensures that if the stop-loss is hit, you only lose 1.5% of your total capital."
+ },
+ "crypto-067": {
+  "question": "Which of the following best describes effective diversification in a cryptocurrency portfolio?",
+  "options": [
+   "Holding a variety of cryptocurrencies with different use cases, underlying technologies, and market dynamics, even if some are highly correlated.",
+   "Investing solely in Bitcoin and Ethereum, as they are the most established and least volatile assets.",
+   "Owning many different cryptocurrencies, regardless of their correlation or underlying technology.",
+   "Allocating all capital to the single cryptocurrency with the highest potential return, based on recent performance."
+  ],
+  "correct": 0,
+  "explanation": "Effective diversification goes beyond simply holding many coins; it involves selecting assets with different risk profiles, use cases, and ideally, low correlation to each other. This helps to reduce overall portfolio risk by ensuring that a downturn in one segment doesn't necessarily impact the entire portfolio."
+ },
+ "crypto-068": {
+  "question": "What is the primary security advantage of using a hardware wallet for storing cryptocurrency?",
+  "options": [
+   "It allows you to access your funds from any internet-connected device without needing a password.",
+   "Your private keys are stored offline within a secure element and never exposed to the internet, even during transactions.",
+   "It automatically encrypts all your online communications, preventing hackers from intercepting your data.",
+   "Hardware wallets are backed by insurance, protecting your funds against theft or loss."
+  ],
+  "correct": 1,
+  "explanation": "The core advantage of a hardware wallet is that it keeps your private keys isolated from the internet. Transactions are signed offline by the device itself, meaning your sensitive private keys are never exposed to potentially compromised online environments, significantly reducing the risk of hacking."
+ },
+ "crypto-069": {
+  "question": "Which of the following is the most secure method for storing your cryptocurrency seed phrase?",
+  "options": [
+   "Writing it down on paper and storing multiple copies in geographically separate, secure physical locations.",
+   "Taking a screenshot and saving it to a password-protected cloud storage service.",
+   "Storing it in a text file on an encrypted USB drive that is always connected to your computer.",
+   "Memorizing it and never writing it down anywhere."
+  ],
+  "correct": 0,
+  "explanation": "Writing down your seed phrase on paper and storing multiple copies in secure, dispersed physical locations is the most recommended method. This protects against digital hacks and single-point physical failures. Digital storage (screenshots, USB drives) is vulnerable to online threats, and memorization alone is highly risky due to human fallibility."
+ },
+ "crypto-070": {
+  "question": "Which of the following is a strong indicator of a potential \"rug pull\" in a new cryptocurrency project?",
+  "options": [
+   "The development team is entirely anonymous, and the project's liquidity pool is unlocked.",
+   "The project has undergone multiple audits by reputable blockchain security firms.",
+   "The project's token price has shown steady, organic growth over several months.",
+   "The project has a clear roadmap and a highly active, engaged community."
+  ],
+  "correct": 0,
+  "explanation": "An anonymous team combined with an unlocked liquidity pool is a classic red flag for a rug pull. An unlocked liquidity pool means the developers can withdraw all the funds, leaving investors with worthless tokens. Reputable audits, organic growth, and an active community are generally positive signs."
+ },
+ "crypto-071": {
+  "question": "What is the ultimate goal of integrating various risk management and security practices in cryptocurrency trading?",
+  "options": [
+   "To completely eliminate all forms of risk from crypto investing.",
+   "To identify, understand, and mitigate risks to an acceptable level, enabling confident and sustainable participation.",
+   "To maximize immediate profits by taking on calculated high risks.",
+   "To delegate all security responsibilities to centralized exchanges and trusted third parties."
+  ],
+  "correct": 1,
+  "explanation": "The goal of risk management is not to eliminate risk entirely, as that is impossible, but rather to manage it effectively. By understanding and mitigating risks to an acceptable level, investors can participate in the market with greater confidence and sustainability, protecting their capital over the long term."
+ },
+ "crypto-072": {
+  "question": "In the \"AquaFlow\" scenario, given the high APY, pseudonymous team, unlocked liquidity, and regulatory rumors, what is the most prudent overall approach?",
+  "options": [
+   "Avoid investing in AquaFlow entirely due to multiple severe red flags, and ensure your core holdings are in cold storage.",
+   "Invest a small, speculative amount (e.g., 1% of your $20,000) in AquaFlow, hoping for quick returns, while keeping all other funds on a centralized exchange for easy access.",
+   "Invest a significant portion (e.g., 25% of your $20,000) in AquaFlow, but only after moving all your Bitcoin and Ethereum to a hot wallet for faster trading.",
+   "Ignore the red flags and regulatory rumors, as high APY is the most important factor in crypto investing."
+  ],
+  "correct": 0,
+  "explanation": "The AquaFlow project presents numerous severe red flags: an anonymous team, unlocked liquidity (a classic rug pull indicator), and potential regulatory risk. Investing in such a project is extremely high risk. The most prudent approach is to avoid it completely and prioritize the security of your existing, more stable holdings by keeping them in cold storage."
+ },
+ "crypto-073": {
+  "question": "Which of the following is NOT typically considered a core component of achieving \"mastery\" in crypto trading?",
+  "options": [
+   "Developing a systematic trading process",
+   "Consistently finding the \"next 100x gem\" through social media tips",
+   "Implementing robust risk management and portfolio rebalancing",
+   "Understanding macroeconomic trends and institutional flows"
+  ],
+  "correct": 1,
+  "explanation": "While finding profitable trades is the goal, relying solely on social media tips is not a sustainable path to mastery. Mastery involves a systematic approach, strong risk management, and a deep understanding of market dynamics, not just chasing speculative advice."
+ },
+ "crypto-074": {
+  "question": "Which component of a crypto trading system is primarily responsible for determining \"how much capital to risk per trade\"?",
+  "options": [
+   "Strategy",
+   "Execution",
+   "Risk Management",
+   "Performance Analysis"
+  ],
+  "correct": 2,
+  "explanation": "Risk Management is the component specifically dedicated to defining how much capital is at risk on any given trade or across the portfolio, including stop-loss placement and position sizing. While strategy defines entry/exit, risk management dictates capital preservation."
+ },
+ "crypto-075": {
+  "question": "Which benefit of trade journaling is most directly related to identifying and addressing psychological biases in trading?",
+  "options": [
+   "Calculating the exact profit/loss of each trade.",
+   "Automatically executing trades based on predefined rules.",
+   "Recording emotional states and identifying triggers for impulsive decisions.",
+   "Determining the optimal exchange for order execution."
+  ],
+  "correct": 2,
+  "explanation": "Recording emotional states in a trade journal directly helps traders identify when emotions like fear, greed, or overconfidence influenced their decisions. This awareness is crucial for understanding and mitigating psychological biases that can negatively impact trading performance."
+ },
+ "crypto-076": {
+  "question": "Which of the following activities is generally considered a taxable income event in most jurisdictions for crypto?",
+  "options": [
+   "Holding cryptocurrency in a cold storage wallet.",
+   "Receiving staking rewards from a proof-of-stake network.",
+   "Transferring crypto between two of your own wallets.",
+   "Buying crypto with fiat currency."
+  ],
+  "correct": 1,
+  "explanation": "Receiving staking rewards is typically considered an income event, as it represents new cryptocurrency earned. Holding, transferring between your own wallets, or simply buying crypto with fiat are generally not taxable events themselves, though selling or swapping them later would be."
+ },
+ "crypto-077": {
+  "question": "Which type of trading strategy is generally most effective during a clear, established range-bound market regime?",
+  "options": [
+   "Aggressive short-selling strategies.",
+   "Long-only, trend-following strategies.",
+   "Range trading (buying support, selling resistance) and mean-reversion strategies.",
+   "High-leverage breakout strategies."
+  ],
+  "correct": 2,
+  "explanation": "In a range-bound market, prices oscillate between defined support and resistance levels. Strategies that capitalize on this mean-reversion, such as buying near support and selling near resistance, are typically most effective. Aggressive trend-following or breakout strategies are less suitable as the market lacks sustained directional momentum."
+ },
+ "crypto-078": {
+  "question": "Which of the following would most likely indicate increased institutional interest and potentially bullish sentiment for Bitcoin?",
+  "options": [
+   "A significant outflow of capital from newly launched Spot Bitcoin ETFs.",
+   "Decreased open interest and volume on CME Bitcoin futures contracts.",
+   "Large, sustained inflows into Spot Bitcoin ETFs and increased open interest on CME futures.",
+   "A sharp decline in the DXY (US Dollar Index) indicating dollar weakness."
+  ],
+  "correct": 2,
+  "explanation": "Large, sustained inflows into Spot Bitcoin ETFs directly reflect institutional and traditional investor demand for Bitcoin. Coupled with increased open interest on CME futures, which are popular with institutions, this strongly suggests a growing bullish institutional sentiment and positioning in the market."
+ },
+ "crypto-079": {
+  "question": "What is considered the most critical factor for the long-term success of even the most well-designed crypto trading system?",
+  "options": [
+   "The ability to predict market tops and bottoms with 100% accuracy.",
+   "Unwavering discipline and consistent adherence to the trading plan.",
+   "Relying solely on external expert signals without personal analysis.",
+   "Having access to insider information before major price movements."
+  ],
+  "correct": 1,
+  "explanation": "Even a perfect system is ineffective without the discipline to execute it consistently. Predicting market extremes perfectly or relying on insider information are unrealistic or unethical. Unwavering discipline in following the rules of your system, especially in the face of emotional challenges, is paramount for long-term success."
+ },
+ "crypto-080": {
+  "question": "Which section of a comprehensive crypto trading plan is primarily focused on determining \"how much capital to risk per trade\" and \"maximum acceptable portfolio drawdown\"?",
+  "options": [
+   "Trading Goals",
+   "Risk Management Plan",
+   "Strategy Details",
+   "Execution Plan"
+  ],
+  "correct": 1,
+  "explanation": "The Risk Management Plan is specifically designed to define parameters related to capital preservation, including the percentage of capital risked per trade, overall portfolio drawdown limits, and position sizing formulas. These elements are crucial for protecting your trading capital."
+ }
+}

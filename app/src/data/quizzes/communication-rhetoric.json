@@ -1,0 +1,728 @@
+{
+ "cr-001": {
+  "question": "According to Mehrabian's actual research, when do listeners rely more on tone and facial expression than words?",
+  "options": [
+   "When the speaker's words and tone are inconsistent",
+   "In all forms of communication at all times",
+   "Only during public speeches and presentations",
+   "When the listener is distracted by noise"
+  ],
+  "correct": 0,
+  "explanation": "Mehrabian's 1971 study specifically found that tone and expression dominate word content only when there is inconsistency between verbal and nonverbal signals — not in all communication as commonly misquoted."
+ },
+ "cr-002": {
+  "question": "Which of Aristotle's three appeals did he consider often the most powerful because it is based on trust?",
+  "options": [
+   "Ethos — the character and credibility appeal",
+   "Pathos — the emotional appeal",
+   "Logos — the logical and evidence appeal",
+   "Kairos — the timing appeal"
+  ],
+  "correct": 0,
+  "explanation": "Aristotle argued that ethos (character/credibility) is often the most effective appeal because audiences are most easily persuaded by speakers they trust and respect."
+ },
+ "cr-003": {
+  "question": "In the hotel towel study, what type of sign was most effective at increasing towel reuse?",
+  "options": [
+   "A sign referencing what guests in the same room had done (localized social proof)",
+   "A sign with an environmental appeal about saving the planet",
+   "A sign with a picture of the hotel manager asking for compliance",
+   "A sign offering a discount for reusing towels"
+  ],
+  "correct": 0,
+  "explanation": "The most effective sign used localized social proof — stating that \"75% of guests who stayed in this room reused their towels.\" Specific, localized social proof outperformed both generic social proof and environmental appeals by 33%."
+ },
+ "cr-005": {
+  "question": "According to the Willis and Todorov (2006) Princeton study, how quickly do people form first impressions of trustworthiness?",
+  "options": [
+   "Within 100 milliseconds",
+   "Within 5 seconds",
+   "Within 30 seconds",
+   "Within 2 minutes"
+  ],
+  "correct": 0,
+  "explanation": "Willis and Todorov's 2006 research demonstrated that people form judgments about trustworthiness, competence, and likeability within just 100 milliseconds of seeing a face — and longer evaluation time only increased confidence, not accuracy."
+ },
+ "cr-007": {
+  "question": "According to the UCLA neuroimaging study by Lieberman et al. (2007), what happens when you put feelings into words (affect labeling)?",
+  "options": [
+   "Amygdala activation is reduced by up to 50%",
+   "The prefrontal cortex shuts down temporarily",
+   "Stress hormones increase for approximately 30 seconds",
+   "Emotional empathy disappears for several minutes"
+  ],
+  "correct": 0,
+  "explanation": "Lieberman's neuroimaging study found that affect labeling — putting feelings into words — reduced amygdala activation by up to 50%. This is why naming an emotion, either your own or someone else's, helps de-escalate emotionally charged situations."
+ },
+ "cr-008": {
+  "question": "In the Persuasion Stack framework, what is the foundational layer (Layer 1) that everything else is built upon?",
+  "options": [
+   "Audience Understanding — knowing who they are and what they need",
+   "Credibility & Trust — establishing why they should listen to you",
+   "Evidence & Logic — proving your case with data",
+   "Call to Action — telling them exactly what to do next"
+  ],
+  "correct": 0,
+  "explanation": "Audience Understanding is the foundation of the Persuasion Stack because every other layer — credibility, emotional connection, evidence, and call to action — must be tailored to the specific audience. Without knowing your audience, even the best evidence and most compelling story will miss the mark."
+ },
+ "cr-009": {
+  "question": "What is the key difference between deductive and inductive reasoning?",
+  "options": [
+   "Deduction guarantees conclusions from true premises; induction provides probable conclusions from observations",
+   "Deduction uses emotions; induction uses logic",
+   "Deduction is always more persuasive than induction",
+   "Induction starts from general rules; deduction starts from specific examples"
+  ],
+  "correct": 0,
+  "explanation": "Deductive reasoning moves from general premises to specific conclusions and guarantees truth if the premises are true and the form is valid. Inductive reasoning moves from specific observations to general conclusions and can only provide probable (not certain) conclusions."
+ },
+ "cr-010": {
+  "question": "Which logical fallacy involves misrepresenting someone's argument to make it easier to attack?",
+  "options": [
+   "Straw Man",
+   "Ad Hominem",
+   "Red Herring",
+   "False Dichotomy"
+  ],
+  "correct": 0,
+  "explanation": "The Straw Man fallacy involves distorting or misrepresenting someone's argument into a weaker version that is easier to attack, rather than engaging with the actual position. It is distinct from Ad Hominem (attacking the person) or Red Herring (introducing an irrelevant topic)."
+ },
+ "cr-011": {
+  "question": "In the Toulmin Model, what is the \"warrant\"?",
+  "options": [
+   "The logical bridge connecting evidence (grounds) to the claim",
+   "The evidence and data supporting the claim",
+   "The conditions under which the claim might not hold",
+   "The degree of certainty attached to the claim"
+  ],
+  "correct": 0,
+  "explanation": "The warrant is the often-unstated logical assumption that connects the grounds (evidence) to the claim (conclusion). It answers the question: \"Why does this evidence support this conclusion?\" It is the most vulnerable part of an argument because it is frequently left implicit."
+ },
+ "cr-013": {
+  "question": "According to the research cited, how much more credible were debaters who acknowledged the strongest version of opposing arguments compared to those who attacked weakened versions?",
+  "options": [
+   "31% more credible",
+   "10% more credible",
+   "55% more credible",
+   "No significant difference was found"
+  ],
+  "correct": 0,
+  "explanation": "A study in Argumentation and Advocacy (2007) found that debaters who steel-manned — acknowledged and engaged with the strongest version of opposing arguments — were rated 31% more credible than those who attacked weakened (straw man) versions."
+ },
+ "cr-015": {
+  "question": "What is the difference between convergent and linked reasons in argument mapping?",
+  "options": [
+   "Convergent reasons independently support a claim; linked reasons must work together and both are required",
+   "Convergent reasons are stronger; linked reasons are weaker",
+   "Convergent reasons use data; linked reasons use stories",
+   "There is no meaningful difference between them"
+  ],
+  "correct": 0,
+  "explanation": "Convergent reasons each independently support a claim — if one is disproven, the others still stand. Linked reasons must work together to support the claim — if either is disproven, the support collapses. This distinction is critical for knowing how to attack and defend arguments."
+ },
+ "cr-016": {
+  "question": "In the seven-step argument construction process, what is the \"Three-Source Rule\" in Step 2?",
+  "options": [
+   "Gather evidence from at least three independent sources or types — quantitative, qualitative, and experiential",
+   "Cite at least three famous authors in your argument",
+   "Present your argument to three different people before finalizing it",
+   "Use three different logical fallacies to strengthen your case"
+  ],
+  "correct": 0,
+  "explanation": "The Three-Source Rule requires gathering evidence from at least three independent sources or types — typically one quantitative (data/statistics), one qualitative (case study/expert testimony), and one experiential (personal or team experience). This protects against cherry-picking and creates a more robust evidence base."
+ },
+ "cr-017": {
+  "question": "According to Aristotle's three-act model, what is the primary purpose of Act II (Confrontation)?",
+  "options": [
+   "Introduce the main character and establish the setting",
+   "Escalate tension by introducing obstacles and deepening complexity",
+   "Deliver the climax and reveal the transformation",
+   "Provide background exposition and context"
+  ],
+  "correct": 1,
+  "explanation": "Act II (Confrontation) is where tension escalates through obstacles and complications. Act I handles setup and introductions, while Act III delivers the climax and resolution."
+ },
+ "cr-018": {
+  "question": "In the business adaptation of the Hero's Journey, who should be cast as the hero?",
+  "options": [
+   "The CEO or company founder",
+   "The product or service being sold",
+   "The customer or audience",
+   "The sales team delivering the pitch"
+  ],
+  "correct": 2,
+  "explanation": "Donald Miller and Nancy Duarte both emphasize that the customer or audience should be the hero. The company or presenter plays the role of the Mentor -- the guide who provides tools for the hero's transformation."
+ },
+ "cr-020": {
+  "question": "What does Cole Nussbaumer Knaflic identify as the three elements of data storytelling?",
+  "options": [
+   "Charts, tables, and footnotes",
+   "Data, visuals, and narrative",
+   "Hypothesis, evidence, and conclusion",
+   "Numbers, percentages, and averages"
+  ],
+  "correct": 1,
+  "explanation": "Knaflic defines data storytelling as the intersection of data (the evidence), visuals (charts and graphs that make patterns visible), and narrative (the story that gives data meaning and context). All three are required for effective data communication."
+ },
+ "cr-021": {
+  "question": "According to Dr. John Medina's research in Brain Rules, approximately how long do audiences take to decide whether a speaker is worth their attention?",
+  "options": [
+   "5 seconds",
+   "30 seconds",
+   "2 minutes",
+   "5 minutes"
+  ],
+  "correct": 1,
+  "explanation": "Dr. John Medina's research found that audiences make their attention decision within the first 30 seconds. In corporate settings, research by Dorie Clark suggests senior executives may form judgments even faster -- within 15 seconds."
+ },
+ "cr-022": {
+  "question": "Which emotional arc did the University of Vermont researchers find to be the most commercially successful in storytelling?",
+  "options": [
+   "Rags to Riches (steady rise)",
+   "Man in a Hole (fall then recovery)",
+   "Cinderella (rise, fall, rise)",
+   "Icarus (rise then fall)"
+  ],
+  "correct": 2,
+  "explanation": "The Cinderella arc (rise, fall, rise) was found to be the most commercially successful emotional arc. Its combination of initial hope, devastating setback, and ultimate triumph creates the strongest emotional engagement in audiences."
+ },
+ "cr-023": {
+  "question": "According to Chris Anderson's TED coaching methodology, what is a \"throughline\"?",
+  "options": [
+   "The opening hook that captures attention in the first 30 seconds",
+   "The single core idea that threads through the entire talk, expressible in 15 words or fewer",
+   "The transition between the data section and the storytelling section",
+   "The closing call to action that summarizes the key points"
+  ],
+  "correct": 1,
+  "explanation": "Chris Anderson defines the throughline as the single core idea that connects every element of the talk, expressible in a sentence of 15 words or fewer. It is the organizing principle that determines what belongs in the talk and what must be cut."
+ },
+ "cr-024": {
+  "question": "What is Matthew Dicks' \"Homework for Life\" practice?",
+  "options": [
+   "Writing a 500-word essay about a childhood memory every week",
+   "Spending five minutes every evening noting the most storyworthy moment of the day",
+   "Recording a two-minute video diary before bed each night",
+   "Reading one chapter of a storytelling book every day for a year"
+  ],
+  "correct": 1,
+  "explanation": "Matthew Dicks' \"Homework for Life\" involves spending five minutes each evening writing down the most storyworthy moment of the day. After 30 days, he found he had accumulated more stories than he'd identified in the previous five years of his life."
+ },
+ "cr-025": {
+  "question": "According to Sylvia Ann Hewlett's research on executive presence, which pillar has the greatest impact?",
+  "options": [
+   "Communication skills (speaking, eye contact, reading the room)",
+   "Appearance (grooming and physical presentation)",
+   "Gravitas (confidence, composure, decisiveness)",
+   "Technical expertise (domain knowledge and credentials)"
+  ],
+  "correct": 2,
+  "explanation": "Hewlett's research with 4,000 professionals found that gravitas -- confidence, composure under pressure, and decisiveness -- accounts for 67% of executive presence. Communication accounts for 28%, and appearance only 5%."
+ },
+ "cr-026": {
+  "question": "According to Duke University research, what characteristic of a CEO's voice correlated with managing larger companies?",
+  "options": [
+   "Speaking at a faster pace",
+   "Using more vocal variety overall",
+   "Having a lower-pitched voice",
+   "Speaking at higher volume"
+  ],
+  "correct": 2,
+  "explanation": "Duke University research (2013) found that CEOs with lower-pitched voices managed larger companies and earned more. Lower pitch conveys authority, confidence, and gravitas -- qualities associated with leadership."
+ },
+ "cr-028": {
+  "question": "What did Alison Wood Brooks' Harvard research find was more effective than trying to \"calm down\" before a high-pressure speaking situation?",
+  "options": [
+   "Practicing deep meditation for 20 minutes",
+   "Reappraising the anxiety as excitement by saying \"I am excited\"",
+   "Avoiding thinking about the audience entirely",
+   "Memorizing the entire speech word for word"
+  ],
+  "correct": 1,
+  "explanation": "Brooks found that reappraising anxiety as excitement (\"I am excited\") was more effective than trying to calm down because anxiety and excitement share nearly identical physiological signatures. Shifting the cognitive label is easier than changing the body's arousal state."
+ },
+ "cr-029": {
+  "question": "In Matt Abrahams' PREP framework for impromptu speaking, what does the acronym stand for?",
+  "options": [
+   "Problem, Resolution, Evidence, Plan",
+   "Point, Reason, Example, Point",
+   "Prepare, Rehearse, Execute, Present",
+   "Position, Rationale, Elaboration, Proposal"
+  ],
+  "correct": 1,
+  "explanation": "PREP stands for Point (state your position), Reason (give one reason why), Example (provide a specific example), Point (restate your position). It's a 30-60 second structure ideal for meetings, interviews, and Q&A situations."
+ },
+ "cr-030": {
+  "question": "What did research on the Assertion-Evidence slide model find compared to traditional bullet-point slides?",
+  "options": [
+   "No significant difference in audience retention",
+   "Audience retention improved by up to 23%",
+   "Audiences preferred bullet points for technical content",
+   "Presenters spoke 30% faster with visual slides"
+  ],
+  "correct": 1,
+  "explanation": "Research by Dr. Michael Alley at Penn State found that the Assertion-Evidence model (sentence headlines with visual evidence) improved audience retention by up to 23% compared to traditional bullet-point slides."
+ },
+ "cr-031": {
+  "question": "What did Dr. Eric Mazur's research at Harvard find about interactive lectures compared to traditional lectures?",
+  "options": [
+   "Students preferred traditional lectures but learned the same amount",
+   "Interactive lectures took twice as long to cover the same material",
+   "Students in interactive lectures scored two standard deviations higher on tests",
+   "There was no measurable difference in learning outcomes"
+  ],
+  "correct": 2,
+  "explanation": "Dr. Eric Mazur found that students in interactive lectures scored two standard deviations higher on tests than students in traditional lectures -- a dramatic improvement that applies equally to business presentations and workshops."
+ },
+ "cr-032": {
+  "question": "What rhetorical device did Martin Luther King Jr. use when he repeated \"I have a dream that...\" eight times in his famous speech?",
+  "options": [
+   "Tricolon (the Rule of Three)",
+   "Anaphora (repetition of a phrase at the beginning of successive clauses)",
+   "Epistrophe (repetition at the end of successive clauses)",
+   "Chiasmus (reversed word order in parallel phrases)"
+  ],
+  "correct": 1,
+  "explanation": "King's repetition of \"I have a dream that...\" at the beginning of successive clauses is called anaphora. This rhetorical device creates rhythm, builds emotional momentum, and ensures the core message is absorbed even if the audience misses individual words."
+ },
+ "cr-033": {
+  "question": "According to the Boomerang research standard for email subject lines, what is the recommended maximum character count to avoid mobile truncation?",
+  "options": [
+   "50 characters",
+   "100 characters",
+   "75 characters",
+   "30 characters"
+  ],
+  "correct": 0,
+  "explanation": "Subject lines should stay under 50 characters because mobile devices truncate beyond this length, and a large percentage of emails are now read on mobile first."
+ },
+ "cr-034": {
+  "question": "What is the Situation-Complication-Resolution (SCR) framework primarily associated with?",
+  "options": [
+   "Amazon's six-page memo culture",
+   "Barbara Minto's Pyramid Principle used at McKinsey",
+   "Hemingway's writing methodology",
+   "Harvard Business Review's editorial style"
+  ],
+  "correct": 1,
+  "explanation": "The SCR framework comes from Barbara Minto's Pyramid Principle, which became the standard for structured business writing at McKinsey and other major consulting firms."
+ },
+ "cr-035": {
+  "question": "According to the persuasive proposal framework, what should the FIRST section of a proposal focus on?",
+  "options": [
+   "Your solution and its features",
+   "The reader's problem, articulated precisely",
+   "Your credentials and past experience",
+   "Pricing and investment details"
+  ],
+  "correct": 1,
+  "explanation": "The first section should be a Problem Statement (The Mirror) that articulates the reader's pain better than they could themselves. This builds trust immediately and positions everything that follows as a natural resolution."
+ },
+ "cr-036": {
+  "question": "According to cognitive scientist Nelson Cowan's research, how many chunks of information can working memory hold at one time?",
+  "options": [
+   "About seven (plus or minus two)",
+   "About four",
+   "About twelve",
+   "About two"
+  ],
+  "correct": 1,
+  "explanation": "Cowan's 2001 research revised the older estimate of 7 plus/minus 2 (Miller, 1956) down to approximately four chunks. This is why brevity matters -- every unnecessary word competes for extremely limited cognitive space."
+ },
+ "cr-037": {
+  "question": "What does BLUF stand for in professional communication?",
+  "options": [
+   "Bottom Line Up Front",
+   "Brief Layout of Underlying Facts",
+   "Business Language for Universal Formatting",
+   "Baseline Logic of Unified Feedback"
+  ],
+  "correct": 0,
+  "explanation": "BLUF stands for Bottom Line Up Front, a communication technique borrowed from military writing that puts the conclusion or recommendation at the very beginning so the reader never has to hunt for the main point."
+ },
+ "cr-039": {
+  "question": "In the four-level editing process, what is the correct order of editing passes?",
+  "options": [
+   "Word, Sentence, Paragraph, Structural",
+   "Structural, Paragraph, Sentence, Word",
+   "Sentence, Word, Structural, Paragraph",
+   "Paragraph, Sentence, Word, Structural"
+  ],
+  "correct": 1,
+  "explanation": "The four-level editing process works from macro to micro: Structural (the architect), Paragraph (the surgeon), Sentence (the jeweler), and Word (the minimalist). Starting at the structural level prevents you from polishing sentences that might get cut entirely."
+ },
+ "cr-040": {
+  "question": "In the mastery lab scenario, what is the ROI calculation for the proposed AI triage system in the first year?",
+  "options": [
+   "Costs $200K, saves $900K -- a net gain of $700K",
+   "Costs $900K, saves $1.2M -- a net gain of $300K",
+   "Costs $200K, saves $1.2M -- a net gain of $1M",
+   "Costs $350K, saves $900K -- a net gain of $550K"
+  ],
+  "correct": 0,
+  "explanation": "The AI triage system costs $200K to deploy but saves $900K in the first year, resulting in a net gain of $700K. This represents a 350% ROI -- exactly the kind of quantified impact that makes proposals persuasive."
+ },
+ "cr-041": {
+  "question": "According to the Crucial Conversations framework, what are the three conditions that make a conversation \"crucial\"?",
+  "options": [
+   "High stakes, varying opinions, and strong emotions",
+   "Multiple participants, formal setting, and written agenda",
+   "Authority imbalance, time pressure, and unclear goals",
+   "Public setting, career implications, and past conflict"
+  ],
+  "correct": 0,
+  "explanation": "Patterson et al. define a crucial conversation by three simultaneous conditions: stakes are high, opinions vary, and emotions run strong. It's the combination of all three that makes these conversations so challenging and so important."
+ },
+ "cr-042": {
+  "question": "Which of the following is an example of a \"faux feeling\" in NVC -- a thought disguised as a feeling that contains implicit blame?",
+  "options": [
+   "I feel anxious",
+   "I feel manipulated",
+   "I feel sad",
+   "I feel overwhelmed"
+  ],
+  "correct": 1,
+  "explanation": "\"I feel manipulated\" is a faux feeling because it implies the other person is manipulating you -- it contains a judgment about their behavior. A genuine NVC feeling would be \"I feel confused and wary,\" which describes your internal state without accusing the other person."
+ },
+ "cr-043": {
+  "question": "According to John Gottman's research, what are the \"Four Horsemen of the Apocalypse\" that predict relationship failure with 93.6% accuracy?",
+  "options": [
+   "Anger, sadness, fear, and disgust",
+   "Criticism, contempt, defensiveness, and stonewalling",
+   "Avoidance, aggression, manipulation, and dishonesty",
+   "Blame, shame, denial, and withdrawal"
+  ],
+  "correct": 1,
+  "explanation": "Gottman identified criticism, contempt, defensiveness, and stonewalling as the four communication patterns that predict relationship failure with 93.6% accuracy. Defensiveness is particularly destructive because it escalates every conflict rather than resolving it."
+ },
+ "cr-044": {
+  "question": "In Kim Scott's Radical Candor framework, what is \"Ruinous Empathy\"?",
+  "options": [
+   "Giving harsh feedback without caring about the person",
+   "Caring about the person but failing to give honest feedback",
+   "Neither caring nor being honest in feedback",
+   "Being overly detailed in positive feedback"
+  ],
+  "correct": 1,
+  "explanation": "Ruinous Empathy occurs when you care personally about someone but fail to challenge them directly -- essentially withholding honest feedback to avoid discomfort. It's the most common feedback failure because it feels kind but actually deprives people of the information they need to grow."
+ },
+ "cr-045": {
+  "question": "According to Sheila Heen's research, what is the \"second score\" in receiving feedback?",
+  "options": [
+   "The numerical rating you receive on a performance review",
+   "How well you handle receiving the feedback itself",
+   "The follow-up feedback you receive after making changes",
+   "The peer comparison score relative to colleagues"
+  ],
+  "correct": 1,
+  "explanation": "The \"second score\" is how well you handle receiving the feedback. Even if the content (first score) is painful, responding with curiosity, grace, and engagement earns tremendous respect and often matters more than the original performance issue."
+ },
+ "cr-047": {
+  "question": "When pushing back on an unreasonable deadline, what is the recommended approach according to the workplace confrontation scripts?",
+  "options": [
+   "Simply say no and explain why the deadline is impossible",
+   "Accept the deadline but document your concerns in an email",
+   "Present alternatives with clear trade-offs instead of just refusing",
+   "Escalate to your manager's supervisor immediately"
+  ],
+  "correct": 2,
+  "explanation": "The recommended approach is to never just say \"no\" to a deadline. Instead, present alternatives with clear trade-offs (e.g., reduced scope on time vs. full scope with more resources). This positions you as a problem-solver rather than a blocker while maintaining professional boundaries."
+ },
+ "cr-048": {
+  "question": "According to John Gottman's research, what percentage of relationship conflicts are \"perpetual\" -- meaning they never get fully resolved?",
+  "options": [
+   "25%",
+   "50%",
+   "69%",
+   "85%"
+  ],
+  "correct": 2,
+  "explanation": "Gottman found that 69% of relationship conflicts are perpetual, rooted in fundamental personality or value differences that don't have a \"solution.\" The goal with these conflicts isn't resolution but understanding and dialogue, which is why the \"dreams within conflict\" approach focuses on understanding what each position represents rather than finding a compromise."
+ },
+ "cr-049": {
+  "question": "According to the research discussed, what is the approximate retention rate of the average listener?",
+  "options": [
+   "75-90% of what they hear",
+   "50-75% of what they hear",
+   "25-50% of what they hear",
+   "10-25% of what they hear"
+  ],
+  "correct": 2,
+  "explanation": "Research from the International Listening Association shows the average person retains only about 25-50% of what they hear, and retention drops further when emotions are involved."
+ },
+ "cr-050": {
+  "question": "According to Matthew Lieberman's UCLA research, what happens when you label an emotion during reflective listening?",
+  "options": [
+   "The emotion's intensity can be reduced by up to 50%",
+   "The speaker becomes more defensive",
+   "The emotion doubles in intensity",
+   "There is no measurable neurological effect"
+  ],
+  "correct": 0,
+  "explanation": "Lieberman's research on \"affect labeling\" found that simply naming an emotion — whether your own or someone else's — reduces its intensity by up to 50% by calming the amygdala's threat response."
+ },
+ "cr-051": {
+  "question": "In Chris Voss's labeling technique, why does he recommend starting with \"It seems like...\" rather than \"I think you feel...\"?",
+  "options": [
+   "Starting with \"I\" makes the label feel like your subjective perception rather than an objective observation",
+   "Starting with \"I\" is grammatically incorrect in English",
+   "Starting with \"It\" makes the speaker feel less intelligent",
+   "There is no difference between the two approaches"
+  ],
+  "correct": 0,
+  "explanation": "Voss avoids starting labels with \"I\" because it shifts focus to the listener's perception rather than the speaker's experience. \"It seems like...\" feels more objective and less confrontational, making the speaker more likely to accept or elaborate on the label."
+ },
+ "cr-053": {
+  "question": "According to Chris Voss, why should you avoid \"Why\" questions in tense conversations?",
+  "options": [
+   "They trigger defensiveness because they feel like accusations",
+   "They are grammatically weaker than \"How\" questions",
+   "They always produce longer answers than necessary",
+   "They are too easy for the other person to answer"
+  ],
+  "correct": 0,
+  "explanation": "Voss avoids \"Why\" questions in tense situations because they trigger defensiveness — \"Why did you do that?\" feels like an accusation. \"What led you to that decision?\" gathers the same information without the implied judgment."
+ },
+ "cr-055": {
+  "question": "According to the SOLER framework developed by Gerard Egan, what does the \"L\" stand for?",
+  "options": [
+   "Look at the speaker's hands",
+   "Lean slightly forward toward the speaker",
+   "Lower your voice when responding",
+   "Listen without interrupting for 30 seconds"
+  ],
+  "correct": 1,
+  "explanation": "In Egan's SOLER framework, the \"L\" stands for Lean slightly forward, which signals interest and active involvement in the conversation. It physically communicates that you are engaged and drawn toward what the speaker is sharing."
+ },
+ "cr-056": {
+  "question": "What is the \"curious paradox\" that Carl Rogers identified about acceptance and change?",
+  "options": [
+   "The more you accept people as they are, the more they change",
+   "The more you criticize people, the faster they improve",
+   "Acceptance prevents all meaningful change",
+   "Change only happens through confrontation and pressure"
+  ],
+  "correct": 0,
+  "explanation": "Rogers discovered that unconditional acceptance — not criticism or pressure — creates the psychological safety necessary for people to honestly examine themselves and make lasting changes. He called it \"the curious paradox.\""
+ },
+ "cr-057": {
+  "question": "In formal debate, who typically carries the \"burden of proof\"?",
+  "options": [
+   "The Proposition / Affirmative side must demonstrate that change is warranted",
+   "The Opposition / Negative side must prove the status quo is perfect",
+   "Both sides share the burden equally",
+   "The audience decides who bears the burden"
+  ],
+  "correct": 0,
+  "explanation": "In most debate formats, the Proposition (Affirmative) carries the burden of proof — they must demonstrate that the status quo should change. The Opposition can win by showing this burden has not been met."
+ },
+ "cr-058": {
+  "question": "What is \"aporia\" in the Socratic method?",
+  "options": [
+   "The state of productive confusion when existing beliefs are shown to be inadequate",
+   "A logical fallacy in Greek rhetoric",
+   "The final stage of winning a debate",
+   "A technique for memorizing philosophical arguments"
+  ],
+  "correct": 0,
+  "explanation": "Aporia is the state of genuine puzzlement that arises when Socratic questioning reveals that your existing beliefs contain contradictions or are inadequate. Socrates considered this productive confusion to be the beginning of real thinking, not a failure."
+ },
+ "cr-059": {
+  "question": "What does the German term \"Aufhebung\" simultaneously mean in Hegel's dialectical framework?",
+  "options": [
+   "To cancel, to preserve, and to elevate",
+   "To argue, to win, and to celebrate",
+   "To analyze, to categorize, and to conclude",
+   "To question, to doubt, and to believe"
+  ],
+  "correct": 0,
+  "explanation": "Aufhebung is Hegel's key term that captures three simultaneous meanings: to cancel (the opposition is dissolved), to preserve (what is true in each side is retained), and to elevate (understanding is raised to a higher level). This triple meaning captures the essence of dialectical synthesis."
+ },
+ "cr-060": {
+  "question": "In Oxford-style debate, how is the winner determined?",
+  "options": [
+   "Which side moved the most audience votes between the pre-debate and post-debate polls",
+   "Which side gets the most total votes in the final poll",
+   "A panel of expert judges scores each speaker",
+   "The moderator decides based on argument quality"
+  ],
+  "correct": 0,
+  "explanation": "Oxford-style debate uniquely measures persuasion by comparing pre-debate and post-debate audience votes. The winning side is whichever moved the most minds — gained the most votes — regardless of which side has the most total votes at the end."
+ },
+ "cr-061": {
+  "question": "According to Irving Younger's rules, why should you avoid asking \"why\" during cross-examination?",
+  "options": [
+   "It hands the opponent an open microphone to explain and justify their position",
+   "It is considered grammatically weak in formal debate",
+   "Judges penalize debaters for using \"why\" questions",
+   "It always produces longer debates than necessary"
+  ],
+  "correct": 0,
+  "explanation": "Younger warned against asking \"why\" during cross-examination because it gives the opponent an open-ended opportunity to explain, justify, and reinforce their position — exactly the opposite of what the questioner wants. Cross-examination should use closed, leading questions that control the narrative."
+ },
+ "cr-063": {
+  "question": "According to Philip Tetlock's research in \"Superforecasting,\" what was the most distinguishing trait of the best forecasters?",
+  "options": [
+   "Intellectual humility — constantly updating beliefs in response to new evidence",
+   "High IQ and advanced mathematical ability",
+   "Strong conviction and refusal to change their initial predictions",
+   "Deep expertise in a single specialized domain"
+  ],
+  "correct": 0,
+  "explanation": "Tetlock's research found that \"superforecasters\" — those who made the most accurate predictions — were distinguished primarily by intellectual humility. They treated their beliefs as hypotheses to be tested, constantly updated them in response to new evidence, and avoided overconfidence."
+ },
+ "cr-064": {
+  "question": "What is the \"Principle of Charity\" in philosophical argumentation?",
+  "options": [
+   "Always interpret your opponent's arguments in their strongest and most reasonable form",
+   "Always donate time to helping opponents improve their arguments",
+   "Always let your opponent speak first as a sign of respect",
+   "Always concede at least one point to show generosity"
+  ],
+  "correct": 0,
+  "explanation": "The Principle of Charity states that you should always interpret your interlocutor's arguments in the strongest and most reasonable way possible. If an argument can be read as either weak or strong, assume the strong interpretation. This keeps dialectic productive and focused on the best version of each position."
+ },
+ "cr-065": {
+  "question": "In Kahneman and Tversky's Asian Disease Problem, why did most people prefer the certain option in the gain frame but the risky option in the loss frame?",
+  "options": [
+   "People are always risk-averse regardless of framing",
+   "Prospect theory: people are risk-averse for gains but risk-seeking for losses",
+   "The loss frame contained more information than the gain frame",
+   "Participants in the loss frame condition were less educated"
+  ],
+  "correct": 1,
+  "explanation": "Prospect theory, developed by Kahneman and Tversky, demonstrates that people tend to be risk-averse when evaluating potential gains (preferring certainty) but risk-seeking when evaluating potential losses (preferring to gamble). This asymmetry is a fundamental feature of human decision-making."
+ },
+ "cr-066": {
+  "question": "Why is making the first offer in a negotiation generally advantageous?",
+  "options": [
+   "It shows dominance and intimidates the other party",
+   "The first number serves as an anchor that all subsequent offers adjust around",
+   "It prevents the other party from doing research",
+   "First offers are always accepted without counter-offers"
+  ],
+  "correct": 1,
+  "explanation": "Research by Adam Galinsky and others demonstrates that the first offer sets a psychological anchor. All subsequent counter-offers and adjustments tend to orbit around that initial number, giving the first mover a systematic advantage of roughly 10-15% closer to their target outcome."
+ },
+ "cr-067": {
+  "question": "What is Robert Cialdini's concept of \"pre-suasion\"?",
+  "options": [
+   "A technique for speaking very quickly to overwhelm the listener",
+   "The practice of arranging what happens before a message to increase its effectiveness",
+   "A method of repeating key phrases until the audience agrees",
+   "The use of complex vocabulary to appear more authoritative"
+  ],
+  "correct": 1,
+  "explanation": "Pre-suasion, as defined by Robert Cialdini, is the practice of strategically arranging what an audience encounters before a message in order to make them more receptive to it. It leverages priming effects to direct attention toward aspects that favor the communicator's message."
+ },
+ "cr-068": {
+  "question": "What happened to organ donation consent rates when countries switched from opt-in to opt-out systems?",
+  "options": [
+   "They decreased because people felt their autonomy was threatened",
+   "They stayed roughly the same since people's opinions didn't change",
+   "They jumped from roughly 15% to over 90% because defaults are powerful",
+   "They increased by about 5-10%, a modest improvement"
+  ],
+  "correct": 2,
+  "explanation": "When organ donation systems switched from opt-in (you must actively choose to donate) to opt-out (you must actively choose not to donate), consent rates jumped from approximately 15% to over 90%. This dramatic shift occurred not because people changed their minds, but because the default changed -- illustrating the extraordinary power of default settings in choice architecture."
+ },
+ "cr-070": {
+  "question": "What does the \"L\" (Left Out) in the SMELL test ask you to consider?",
+  "options": [
+   "Whether the language is too simple for the audience",
+   "Whether the logical structure follows proper deductive reasoning",
+   "What information or perspective is missing from the message",
+   "Whether the message has been left out of mainstream media"
+  ],
+  "correct": 2,
+  "explanation": "The second \"L\" in SMELL stands for \"Left Out\" and asks you to consider what information, context, or alternative perspectives are missing from the message. What a message excludes is often as revealing as what it includes, and identifying these omissions is a critical media literacy skill."
+ },
+ "cr-071": {
+  "question": "Which of the following best describes the \"Transparency Test\" for ethical communication?",
+  "options": [
+   "The message should be written in simple, transparent language",
+   "The audience should be able to see the communicator's face",
+   "The technique should still work if the audience knew it was being used",
+   "All data sources should be publicly cited in the message"
+  ],
+  "correct": 2,
+  "explanation": "The Transparency Test asks: would this technique still be effective if the audience knew you were using it? Ethical influence techniques like good storytelling, logical arguments, and genuine enthusiasm survive transparency. Deceptive techniques like false scarcity and hidden manipulation fail the transparency test because their effectiveness depends on the audience not knowing about them."
+ },
+ "cr-072": {
+  "question": "In the Influence Architecture Model, what is the purpose of the \"Foundation\" layer?",
+  "options": [
+   "To set up the physical environment where communication will happen",
+   "To identify the audience's existing values that align with your message",
+   "To establish your credibility and authority on the topic",
+   "To present data and evidence supporting your argument"
+  ],
+  "correct": 1,
+  "explanation": "The Foundation layer of the Influence Architecture Model involves identifying the values your audience already holds that genuinely align with your message. This creates an authentic connection between your proposal and what matters to your audience, ensuring that all subsequent influence techniques build on a base of genuine shared interest rather than manufactured agreement."
+ },
+ "cr-073": {
+  "question": "According to the Communication Toolkit Matrix, which approach is best for a high-stakes, high-complexity situation?",
+  "options": [
+   "Efficient Communication -- be brief and clear",
+   "Precision Communication -- focus on one clear message",
+   "Strategic Communication -- use influence architecture, framing, and narrative",
+   "Collaborative Communication -- listen and facilitate"
+  ],
+  "correct": 2,
+  "explanation": "High-stakes, high-complexity situations require Strategic Communication, which draws on the full range of advanced tools: Influence Architecture, stakeholder mapping, framing, choice architecture, and narrative design. These situations have too many variables and too much at stake for simpler approaches."
+ },
+ "cr-074": {
+  "question": "According to Anders Ericsson's research on deliberate practice, what matters most for skill development?",
+  "options": [
+   "Total hours spent practicing, with 10,000 hours as the threshold",
+   "Natural talent combined with at least some practice",
+   "Quality of practice -- focused effort on specific weaknesses with immediate feedback",
+   "The age at which practice begins, with earlier always being better"
+  ],
+  "correct": 2,
+  "explanation": "Ericsson's actual research emphasizes that deliberate practice -- focused effort on specific weaknesses with immediate feedback -- produces improvement roughly 10 times faster than mindless repetition. The popular \"10,000-hour rule\" is a simplification that misses this crucial quality dimension."
+ },
+ "cr-076": {
+  "question": "When presenting a proposal to someone with an Analytical (C) communication style, which approach is most effective?",
+  "options": [
+   "Lead with an inspiring vision and personal stories",
+   "Be direct, give the bottom line, and ask for a quick decision",
+   "Provide detailed data, evidence, and time to review before deciding",
+   "Focus on how the proposal will affect team relationships and harmony"
+  ],
+  "correct": 2,
+  "explanation": "Analytical (C) communicators value accuracy, logic, quality, and thoroughness. They respond best to detailed data and evidence, precise language, and time to process and review before making a decision. Rushing them or relying on emotional appeals without supporting data will frustrate and alienate them."
+ },
+ "cr-077": {
+  "question": "According to Sylvia Ann Hewlett's research, which pillar accounts for the largest portion of executive presence?",
+  "options": [
+   "Appearance -- looking the part of a leader",
+   "Communication -- speaking clearly and persuasively",
+   "Gravitas -- substance, confidence, and decisiveness under pressure",
+   "Network -- having connections to powerful people"
+  ],
+  "correct": 2,
+  "explanation": "Hewlett's research with over 4,000 professionals found that gravitas accounts for 67% of executive presence. Gravitas includes decisiveness under uncertainty, emotional regulation under pressure, and the willingness to share difficult truths. Communication accounts for 28%, and appearance just 5%."
+ },
+ "cr-078": {
+  "question": "According to the lesson, what is the most important factor in building a strong personal communication brand?",
+  "options": [
+   "Having a dramatic, inspiring origin story",
+   "Being the most eloquent speaker in the room",
+   "Consistency of communication behaviors over time",
+   "Maintaining a strong social media presence"
+  ],
+  "correct": 2,
+  "explanation": "Research on impression formation shows that consistent communication behaviors over time create stronger brands than occasional brilliance. Repeated small signals outweigh grand gestures, and consistency between high-stakes and low-stakes moments builds the trust that defines a powerful personal brand."
+ },
+ "cr-080": {
+  "question": "What is the recommended ongoing practice routine after completing the 30-Day Communication Challenge?",
+  "options": [
+   "Repeat the entire 30-day challenge every quarter",
+   "The 3-3-3 routine: 3 minutes of intention, 3 deliberate practices, 3 minutes of reflection daily",
+   "Read one communication book per month to maintain knowledge",
+   "Attend a professional communication workshop annually"
+  ],
+  "correct": 1,
+  "explanation": "The recommended ongoing practice is the 3-3-3 maintenance routine: 3 minutes of morning intention-setting (choosing one skill to focus on), 3 deliberate practices during the day (consciously applying the chosen skill), and 3 minutes of evening reflection (what worked, what didn't, what to try tomorrow). This sustainable daily practice keeps skills sharp without requiring the intensity of the full challenge."
+ }
+}

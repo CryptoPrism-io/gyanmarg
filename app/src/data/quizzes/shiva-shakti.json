@@ -1,0 +1,24 @@
+{
+ "shiva-005": {
+  "question": "What is Spanda in Kashmir Shaivism?",
+  "options": [
+   "Physical sound vibration",
+   "The subtle pulsation or throb of consciousness itself",
+   "A type of meditation posture",
+   "A sacred mantra"
+  ],
+  "correct": 1,
+  "explanation": "Spanda refers to the subtle vibration or pulsation of consciousness—the dynamic aspect of awareness that is the source of all creation and can be directly experienced in meditation."
+ },
+ "shiva-011": {
+  "question": "Which mala creates the fundamental sense of being incomplete or lacking?",
+  "options": [
+   "Mayiya Mala",
+   "Karma Mala",
+   "Anava Mala",
+   "Shakti Mala"
+  ],
+  "correct": 2,
+  "explanation": "Anava Mala is the root impurity that creates the sense of being small, limited, and lacking. It's the foundation from which the other malas arise—we seek outside ourselves (mayiya) and act to become complete (karma) because of this root sense of deficiency."
+ }
+}

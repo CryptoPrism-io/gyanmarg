@@ -1,0 +1,563 @@
+{
+ "stoic-002": {
+  "question": "Which Stoic wrote over 700 works, none of which survive complete, but systematized Stoic logic?",
+  "options": [
+   "Zeno of Citium",
+   "Chrysippus",
+   "Cleanthes",
+   "Panaetius"
+  ],
+  "correct": 1,
+  "explanation": "Chrysippus, the third head of the Stoa, wrote prolifically to defend and systematize Stoicism but his works are known only through fragments and references in other authors."
+ },
+ "stoic-003": {
+  "question": "What was the original Greek title of Marcus Aurelius Meditations?",
+  "options": [
+   "Philosophia Imperator",
+   "Ta eis heauton (To Himself)",
+   "Logos kai Arete",
+   "Stoica Vita"
+  ],
+  "correct": 1,
+  "explanation": "Meditations was titled Ta eis heauton meaning To Himself, emphasizing that Marcus wrote these philosophical exercises for his own guidance, not for publication."
+ },
+ "stoic-004": {
+  "question": "According to Seneca in Letters from a Stoic, what causes most of our suffering?",
+  "options": [
+   "External events beyond our control",
+   "Our imagination and anticipation",
+   "Physical pain and hardship",
+   "Other people actions"
+  ],
+  "correct": 1,
+  "explanation": "Seneca wrote that we suffer more in imagination than in reality, meaning our fears and anticipations often cause more distress than actual events."
+ },
+ "stoic-005": {
+  "question": "What is prohairesis in Epictetus philosophy?",
+  "options": [
+   "The Stoic practice of morning meditation",
+   "Moral choice and the faculty of will within our control",
+   "The Greek word for virtue",
+   "A type of Stoic logic"
+  ],
+  "correct": 1,
+  "explanation": "Prohairesis is the central concept in Epictetus teaching, referring to our capacity for moral choice and will—the one thing entirely within our control regardless of external circumstances."
+ },
+ "stoic-006": {
+  "question": "In Stoic philosophy, which of these is completely within your control?",
+  "options": [
+   "Your health and longevity",
+   "Your reputation and how others see you",
+   "Your judgments and moral choices",
+   "Your career success and promotions"
+  ],
+  "correct": 2,
+  "explanation": "According to Epictetus, only our judgments, opinions, desires, aversions, and moral choices are completely within our control. Health, reputation, and career success are influenced by external factors beyond complete control."
+ },
+ "stoic-007": {
+  "question": "Which Stoic discipline involves aligning your desires with the way things actually are rather than how you wish them to be?",
+  "options": [
+   "Discipline of Perception",
+   "Discipline of Action",
+   "Discipline of Will",
+   "Discipline of Logic"
+  ],
+  "correct": 2,
+  "explanation": "The Discipline of Will (or Desire) teaches us to desire only what is good (virtue) and accept external events as they occur, aligning our will with reality rather than fighting against what we cannot control."
+ },
+ "stoic-008": {
+  "question": "How do Stoics view externals like health, wealth, and relationships?",
+  "options": [
+   "Completely worthless and to be avoided",
+   "The primary source of happiness and meaning",
+   "Preferred indifferents - reasonable to pursue but not required for happiness",
+   "Morally corrupting and signs of attachment"
+  ],
+  "correct": 2,
+  "explanation": "Stoics categorize externals as preferred indifferents - they are reasonable to pursue and preferable to their opposites, but they do not determine your moral character or true happiness, which depends only on virtue."
+ },
+ "stoic-010": {
+  "question": "According to Epictetus, which of these is completely within your control?",
+  "options": [
+   "Whether other people respect you",
+   "Your intention to act with courage and integrity",
+   "Whether you stay healthy",
+   "The outcome of your job interview"
+  ],
+  "correct": 1,
+  "explanation": "Only your internal moral choices and intentions are completely within your control. External outcomes like health, reputation, and job offers depend partly on circumstances beyond your power."
+ },
+ "stoic-012": {
+  "question": "What makes prohairesis unique among all human faculties according to Epictetus?",
+  "options": [
+   "It allows us to feel emotions",
+   "It is completely within our control and cannot be touched by external force",
+   "It gives us the ability to reason about abstract concepts",
+   "It controls our physical health and longevity"
+  ],
+  "correct": 1,
+  "explanation": "Prohairesis is the faculty of moral choice that is completely within our control. Unlike body, possessions, or even emotions, no external circumstance can force your prohairesis to assent to falsehood or vice—you always retain the power to choose your response."
+ },
+ "stoic-013": {
+  "question": "Your colleague takes credit for your idea in a meeting. Which aspect is internal (completely up to you)?",
+  "options": [
+   "Whether your colleague apologizes",
+   "Whether your boss corrects the record",
+   "Whether you maintain composure and address it professionally",
+   "Whether others realize the truth"
+  ],
+  "correct": 2,
+  "explanation": "Your colleague behavior, your boss response, and others perceptions are all external factors beyond your complete control. Your own response—maintaining composure, choosing how to address it, and preserving your integrity—is completely within your control."
+ },
+ "stoic-014": {
+  "question": "What does amor fati (love of fate) mean in Stoic philosophy?",
+  "options": [
+   "Passive resignation to whatever happens without any effort",
+   "Embracing events as necessary parts of your path and finding meaning in them",
+   "Believing everything happens for a personally beneficial reason",
+   "Avoiding difficult situations to maintain inner peace"
+  ],
+  "correct": 1,
+  "explanation": "Amor fati means loving or embracing fate—not merely accepting what happens, but seeing it as a necessary part of your path and opportunity for virtue. It is active embrace, not passive resignation, and does not assume events are personally designed for your benefit."
+ },
+ "stoic-015": {
+  "question": "In Stoic philosophy, what should you desire to guarantee you will never be frustrated?",
+  "options": [
+   "Wealth and financial security",
+   "Good health and long life",
+   "Virtue and moral excellence",
+   "Love and approval from others"
+  ],
+  "correct": 2,
+  "explanation": "Virtue and moral excellence are the only things completely within your control. If you desire only what is up to you (virtue, right action, good character), you can never be frustrated because these are always available regardless of external circumstances."
+ },
+ "stoic-016": {
+  "question": "What is the purpose of negative visualization (premeditatio malorum) in Stoic practice?",
+  "options": [
+   "To make yourself anxious about future disasters",
+   "To increase gratitude for what you have and prepare psychologically for potential loss",
+   "To motivate yourself through fear of failure",
+   "To avoid taking risks by imagining all possible problems"
+  ],
+  "correct": 1,
+  "explanation": "Negative visualization is a brief, structured exercise where you imagine losing something you value in order to increase present gratitude and reduce shock if loss actually occurs. It is not anxiety amplification or risk avoidance, but preparation and appreciation."
+ },
+ "stoic-017": {
+  "question": "According to Stoic philosophy, what is the relationship between the four cardinal virtues?",
+  "options": [
+   "They are interconnected and you cannot truly possess one without the others",
+   "They are independent qualities that can be developed separately",
+   "Wisdom is the only essential virtue; the others are optional",
+   "They represent different personality types rather than unified excellence"
+  ],
+  "correct": 0,
+  "explanation": "The Stoics believed in the unity of the virtues—they are interconnected aspects of a single excellence of character, each requiring and supporting the others."
+ },
+ "stoic-019": {
+  "question": "What is the Stoic relationship to preferred indifferents like health and wealth?",
+  "options": [
+   "They should be pursued with full effort but held with complete indifference to outcome",
+   "They should be avoided as distractions from virtue",
+   "They are essential for happiness and must be obtained at any cost",
+   "They are equally valuable as virtue itself"
+  ],
+  "correct": 0,
+  "explanation": "Stoics pursue preferred indifferents reasonably (like an archer aiming at a target) but remain indifferent to whether they obtain them, as only virtue determines well-being."
+ },
+ "stoic-021": {
+  "question": "What Socratic principle did the Stoics adopt regarding virtue and knowledge?",
+  "options": [
+   "Virtue is knowledge; no one does wrong willingly but only through ignorance of what is truly good",
+   "Virtue and knowledge are separate; you can know the good without doing it",
+   "Knowledge is irrelevant to virtue; only willpower matters",
+   "Virtue is innate and cannot be learned through knowledge"
+  ],
+  "correct": 0,
+  "explanation": "The Stoics adopted the Socratic view that virtue is knowledge—people act wrongly because they are confused about what is truly good, not because they know better and choose evil."
+ },
+ "stoic-024": {
+  "question": "According to Stoic practice, what is the primary method for developing virtue?",
+  "options": [
+   "Daily deliberate exercises that embody wisdom, courage, justice, and temperance in concrete actions",
+   "Reading philosophical texts until you understand virtue intellectually",
+   "Waiting for difficult situations to arise and hoping you respond well",
+   "Following strict rules without understanding the principles behind them"
+  ],
+  "correct": 0,
+  "explanation": "Stoics believed virtue is developed through consistent daily practice—concrete exercises that embody each virtue until wise action becomes habitual and natural."
+ },
+ "stoic-025": {
+  "question": "According to Seneca in \"On the Shortness of Life,\" what is the main reason people feel life is too short?",
+  "options": [
+   "They waste most of their time on trivial pursuits, others' goals, and distraction rather than living deliberately",
+   "Life genuinely is too short and there is nothing we can do about it",
+   "They do not work hard enough to accomplish their goals",
+   "They spend too much time on philosophy instead of practical pursuits"
+  ],
+  "correct": 0,
+  "explanation": "Seneca argues life is long enough if well-used, but most people squander their time on meaningless busy-work, serving others' agendas, and never living deliberately in the present."
+ },
+ "stoic-027": {
+  "question": "How did Seneca view anger compared to other negative emotions?",
+  "options": [
+   "As the most destructive passion with no adaptive value, unlike fear or grief which may serve limited purposes",
+   "As a sometimes appropriate response to injustice and wrongdoing",
+   "As an inevitable human emotion that should be expressed rather than suppressed",
+   "As less harmful than sadness or fear"
+  ],
+  "correct": 0,
+  "explanation": "Seneca considered anger uniquely destructive—purely toxic with no redeeming function, unlike fear or grief. It is temporary madness that harms both self and others while accomplishing nothing reason cannot do better."
+ },
+ "stoic-030": {
+  "question": "What distinguishes premeditatio malorum (Stoic negative visualization) from catastrophizing or anxious rumination?",
+  "options": [
+   "It involves deliberate, time-limited imagination of loss followed by return to gratitude and present action, not obsessive worry",
+   "It focuses only on positive outcomes and ignores possible difficulties",
+   "It involves constant worrying about everything that could go wrong",
+   "It requires believing that thinking about bad events makes them less likely to happen"
+  ],
+  "correct": 0,
+  "explanation": "Premeditatio malorum is rational, bounded preparation (imagining specific scenarios calmly then returning to gratitude), unlike catastrophizing which is unbounded anxious obsession. One builds resilience; the other creates suffering."
+ },
+ "stoic-032": {
+  "question": "What is the purpose of Seneca's evening self-examination practice?",
+  "options": [
+   "To honestly assess virtue and vice in the day, learn from mistakes, and set intentions for improvement without self-punishment",
+   "To dwell on failures and feel guilty about shortcomings",
+   "To prove you are better than others who do not examine themselves",
+   "To remember every detail of the day for future reference"
+  ],
+  "correct": 0,
+  "explanation": "Seneca's evening review is for honest self-assessment and learning, asking \"What virtue did I show? What vice did I resist? How can I improve?\" It is educational and forward-looking, not punitive or prideful."
+ },
+ "stoic-033": {
+  "question": "Why did Marcus Aurelius write the Meditations in Greek rather than Latin?",
+  "options": [
+   "Greek was the language of philosophy and intellectual reflection",
+   "He wanted to hide his thoughts from Roman officials",
+   "Latin was not used for personal writing",
+   "He was better at writing in Greek"
+  ],
+  "correct": 0,
+  "explanation": "Greek was the language of philosophy in the ancient world. Writing in Greek signaled that these were private philosophical reflections, not official imperial communications."
+ },
+ "stoic-034": {
+  "question": "What is the primary purpose of the Stoic morning practice of anticipating difficulties?",
+  "options": [
+   "To become pessimistic about the day ahead",
+   "To remove the power of challenges to disturb your peace",
+   "To avoid difficult people entirely",
+   "To practice negative visualization"
+  ],
+  "correct": 1,
+  "explanation": "By anticipating challenges in advance, you mentally prepare responses and remove their power to catch you off-guard and disturb your equanimity."
+ },
+ "stoic-035": {
+  "question": "What is the primary purpose of the Stoic view from above meditation?",
+  "options": [
+   "To make you feel insignificant and depressed",
+   "To escape from your responsibilities",
+   "To adjust perspective so trivial concerns dissolve while revealing what truly matters",
+   "To practice imagination skills"
+  ],
+  "correct": 2,
+  "explanation": "The view from above is not nihilistic escapism but a perspective adjustment that dissolves trivial anxieties while clarifying what genuinely deserves attention — virtue, reason, and living well."
+ },
+ "stoic-037": {
+  "question": "Why did the Stoics see social participation as essential to human flourishing?",
+  "options": [
+   "Because they believed in democracy",
+   "Because humans are by nature rational social beings whose fulfillment requires community",
+   "Because they wanted political power",
+   "Because isolation leads to boredom"
+  ],
+  "correct": 1,
+  "explanation": "The Stoics believed human nature is fundamentally social and rational. Withdrawing from community would be acting against nature, preventing full human flourishing."
+ },
+ "stoic-038": {
+  "question": "According to Marcus Aurelius, why do people act badly?",
+  "options": [
+   "Because they are evil by nature",
+   "Because they enjoy causing harm",
+   "Because they are ignorant about what is truly good",
+   "Because they lack education"
+  ],
+  "correct": 2,
+  "explanation": "The Stoics believed no one intentionally chooses what is bad for them. People who act badly are confused about what is good, believing external things bring happiness when only virtue does."
+ },
+ "stoic-040": {
+  "question": "What does Marcus Aurelius mean by living as if you were living a second time?",
+  "options": [
+   "Believing in reincarnation",
+   "Learning from past mistakes",
+   "Living with the awareness that you could act with more wisdom, as if given another chance",
+   "Planning for the afterlife"
+  ],
+  "correct": 2,
+  "explanation": "Marcus suggests imagining you have already lived once and made mistakes, and now you have been given a second chance. This perspective helps you live with greater wisdom and intention right now."
+ },
+ "stoic-041": {
+  "question": "At which stage in the Stoic psychological process can you exercise control?",
+  "options": [
+   "Phantasia - you can control what impressions arise",
+   "Synkatathesis - you can control whether you assent to impressions",
+   "Horme - you can control what impulses you feel",
+   "All stages are under your control"
+  ],
+  "correct": 1,
+  "explanation": "You cannot control what impressions arise or what initial impulses you feel, but you can control assent — whether you accept an impression as true. This is where freedom and responsibility lie."
+ },
+ "stoic-042": {
+  "question": "What is the Stoic response to should statements like people should treat me fairly?",
+  "options": [
+   "You should fight to make people behave properly",
+   "You should accept injustice passively",
+   "Reality does not conform to your preferences; demanding it should creates suffering",
+   "You should lower your standards for others"
+  ],
+  "correct": 2,
+  "explanation": "The Stoic response is not passive acceptance of wrongdoing but recognition that demanding reality be different than it is creates unnecessary suffering. You can work to improve things while accepting current reality."
+ },
+ "stoic-045": {
+  "question": "What is the core insight shared by both Stoicism and Cognitive Behavioral Therapy?",
+  "options": [
+   "External events directly cause our emotions",
+   "We should suppress all negative thoughts",
+   "Our beliefs and interpretations about events, not the events themselves, create our emotional responses",
+   "Positive thinking solves all problems"
+  ],
+  "correct": 2,
+  "explanation": "Both Stoicism and CBT teach that events do not directly cause emotions. Our beliefs and interpretations about events create our emotional responses. By changing beliefs, we change emotions."
+ },
+ "stoic-046": {
+  "question": "What are Albert Ellis three core irrational musts?",
+  "options": [
+   "I must be happy, I must be wealthy, I must be loved",
+   "I must do well, others must treat me fairly, conditions must be as I want",
+   "I must be perfect, I must never fail, I must always win",
+   "I must be Stoic, I must suppress emotions, I must be rational"
+  ],
+  "correct": 1,
+  "explanation": "Ellis identified demands on self (I must do well), demands on others (they must treat me fairly), and demands on reality (conditions must be as I want) as the core irrational beliefs generating suffering."
+ },
+ "stoic-047": {
+  "question": "What is the Stoic reserve clause?",
+  "options": [
+   "Acting halfheartedly while hoping for the best",
+   "Acting with full commitment while accepting outcomes you cannot control",
+   "Reserving judgment until you have all information",
+   "Holding back effort to avoid disappointment"
+  ],
+  "correct": 1,
+  "explanation": "The reserve clause means acting with full commitment to what you can control (your effort and virtue) while accepting outcomes that depend on factors beyond your control. This removes the contradiction of demanding control over what you cannot control."
+ },
+ "stoic-048": {
+  "question": "What is the primary goal of Stoic psychological practice?",
+  "options": [
+   "To achieve perfect rationality and never feel emotions",
+   "To become wise enough that you never face difficulties",
+   "To progressively reduce suffering from false judgments and increase clarity and virtue in response to life",
+   "To impress others with your philosophical knowledge"
+  ],
+  "correct": 2,
+  "explanation": "The goal is not perfection or elimination of challenges, but progressive development: suffering less from false beliefs, responding with more clarity and virtue, and gradually becoming wiser and more resilient through daily practice."
+ },
+ "stoic-049": {
+  "question": "According to Stoic philosophy, what is the primary purpose of adversity?",
+  "options": [
+   "To punish us for past mistakes",
+   "To provide opportunities to practice and strengthen virtue",
+   "To test our faith in the gods",
+   "To separate the strong from the weak"
+  ],
+  "correct": 1,
+  "explanation": "Stoics viewed adversity as a training ground for developing character and practicing virtues like courage, patience, and wisdom."
+ },
+ "stoic-050": {
+  "question": "What is the primary psychological benefit of voluntary discomfort according to modern research?",
+  "options": [
+   "It builds physical strength and endurance",
+   "It creates stress inoculation similar to how vaccines work",
+   "It proves superiority over others",
+   "It earns spiritual merit"
+  ],
+  "correct": 1,
+  "explanation": "Voluntary discomfort works like stress inoculation, exposing us to manageable hardship to build psychological immunity to adversity."
+ },
+ "stoic-052": {
+  "question": "According to Stoic philosophy, what is the primary purpose of contemplating death?",
+  "options": [
+   "To create fear that motivates achievement",
+   "To prepare for the afterlife",
+   "To clarify priorities and live more intentionally",
+   "To become detached from all worldly concerns"
+  ],
+  "correct": 2,
+  "explanation": "Stoics contemplated death to gain clarity about what truly matters, reduce fear through acceptance, and live more intentionally in the present."
+ },
+ "stoic-053": {
+  "question": "What did Stockdale identify as the key reason optimists did not survive prison camp?",
+  "options": [
+   "They were physically weaker than others",
+   "They kept setting false timelines that led to broken hearts when not met",
+   "They annoyed the guards with their positivity",
+   "They refused to work together with other prisoners"
+  ],
+  "correct": 1,
+  "explanation": "Optimists kept believing they would be released by specific dates. When those dates passed, the disappointment broke their spirits and will to survive."
+ },
+ "stoic-055": {
+  "question": "What do researchers say is required for post-traumatic growth to occur?",
+  "options": [
+   "Simply experiencing the trauma is sufficient",
+   "Deliberate cognitive processing of the traumatic experience",
+   "Forgetting the trauma as quickly as possible",
+   "Comparison with others who suffered more"
+  ],
+  "correct": 1,
+  "explanation": "Post-traumatic growth requires deliberate cognitive processing of trauma. Simply experiencing adversity can lead to bitterness without intentional meaning-making."
+ },
+ "stoic-056": {
+  "question": "What was the core distinction Epictetus made that led to freedom?",
+  "options": [
+   "Between rich and poor",
+   "Between what is up to us and what is not up to us",
+   "Between body and soul",
+   "Between Greek and Roman philosophy"
+  ],
+  "correct": 1,
+  "explanation": "Epictetus taught that freedom comes from clearly distinguishing what is within our control (opinions, motivations, desires) from what is not (body, property, reputation)."
+ },
+ "stoic-058": {
+  "question": "According to Hierocles, what is the philosophical task regarding the circles of concern?",
+  "options": [
+   "To focus all energy on the innermost circle of family",
+   "To eliminate all circles and treat everyone identically",
+   "To draw the outer circles inward, extending greater concern to those farther from us",
+   "To move yourself to the outermost circle through self-sacrifice"
+  ],
+  "correct": 2,
+  "explanation": "Hierocles taught that philosophy should help us draw outer circles inward, bringing distant others into closer concern without reducing love for those nearest."
+ },
+ "stoic-059": {
+  "question": "How did Epictetus use the metaphor of actors in a play?",
+  "options": [
+   "To suggest life is meaningless theater",
+   "To teach that we should play our assigned roles well, though we did not choose them",
+   "To recommend we pretend to be someone we are not",
+   "To argue against authenticity in favor of performance"
+  ],
+  "correct": 1,
+  "explanation": "Epictetus taught that like actors, we are assigned roles we did not choose. Our task is to play them well and virtuously, accepting the role while excelling in performance."
+ },
+ "stoic-061": {
+  "question": "According to Stoic analysis, what is the key intervention point for managing anger?",
+  "options": [
+   "Before the initial impression occurs",
+   "Between the impression and assent to the judgment",
+   "After revenge has been taken",
+   "During the physical expression of anger"
+  ],
+  "correct": 1,
+  "explanation": "Stoics teach that we can prevent anger by pausing between the initial impression (something unwanted happened) and assent to the judgment (they deserve punishment). This pause allows reason to intervene."
+ },
+ "stoic-062": {
+  "question": "Why did Stoics believe that service to community aligns with self-interest?",
+  "options": [
+   "Because it leads to wealth and reputation",
+   "Because humans are interdependent and flourish in strong communities",
+   "Because the gods reward charitable actions",
+   "Because it allows avoiding personal problems"
+  ],
+  "correct": 1,
+  "explanation": "Stoics argued that humans are naturally social and interdependent. We flourish in healthy communities, so strengthening community serves our own wellbeing rightly understood."
+ },
+ "stoic-064": {
+  "question": "What is the foundation of the Stoic approach to relationships?",
+  "options": [
+   "Shared cultural background and language",
+   "Recognition of shared rational nature and fundamental equality",
+   "Mutual benefit and reciprocal exchange",
+   "Emotional compatibility and affection"
+  ],
+  "correct": 1,
+  "explanation": "The foundation of Stoic relationships is recognizing that all humans share rational nature and fundamental equality, regardless of differences in appearance, status, or beliefs."
+ },
+ "stoic-066": {
+  "question": "According to research on Stoic Week participants, what measurable benefits do most people experience after just one week of practice?",
+  "options": [
+   "Increased wealth and career success",
+   "Significant increases in positive emotions and life satisfaction",
+   "Complete elimination of negative emotions",
+   "Automatic achievement of Stoic sagehood"
+  ],
+  "correct": 1,
+  "explanation": "Research shows Stoic Week participants experience 15-20% increases in positive emotions, 10-15% decreases in negative emotions, and improved life satisfaction - significant measurable benefits from just seven days of practice."
+ },
+ "stoic-067": {
+  "question": "What makes \"The Daily Stoic\" approach particularly effective for developing a Stoic practice?",
+  "options": [
+   "It requires intensive weekend workshops",
+   "It provides daily exposure creating a habit of morning reflection on Stoic wisdom",
+   "It focuses exclusively on academic analysis of ancient texts",
+   "It promises quick fixes to all life problems"
+  ],
+  "correct": 1,
+  "explanation": "The daily format proves crucial because it creates a habit loop of engaging with Stoic wisdom each morning, and as Seneca taught, philosophy must be practiced daily, not occasionally, to reshape thinking patterns over time."
+ },
+ "stoic-068": {
+  "question": "What did James Stockdale call the dangerous mindset among POWs, contrasting it with Stoic resilience?",
+  "options": [
+   "Pessimistic resignation",
+   "Optimistic delusion - believing release would come by specific dates like Christmas",
+   "Angry rebellion",
+   "Complete emotional detachment"
+  ],
+  "correct": 1,
+  "explanation": "Stockdale distinguished \"optimistic delusion\" (believing release by Christmas/Easter) from \"Stoic resilience\" (accepting brutal reality while maintaining faith in eventual survival). Those with optimistic delusions typically broke when predicted release dates passed."
+ },
+ "stoic-070": {
+  "question": "What is the difference between Stoic apatheia and modern emotional suppression, according to modern Stoic practitioners?",
+  "options": [
+   "There is no difference - both advocate feeling nothing",
+   "Apatheia means freedom from pathological emotions while cultivating healthy ones, not feeling nothing",
+   "Apatheia is only for Stoic sages, regular people should express all emotions",
+   "Modern Stoics have completely abandoned the concept of apatheia"
+  ],
+  "correct": 1,
+  "explanation": "Modern Stoics like Donald Robertson distinguish Stoic apatheia (freedom from pathological emotions like rage or crippling anxiety while cultivating healthy emotions like joy and reasonable concern) from modern apathy (feeling nothing or suppressing all emotions)."
+ },
+ "stoic-071": {
+  "question": "What key difference exists between Buddhist and Stoic views on the self?",
+  "options": [
+   "Buddhism sees the self as illusory while Stoicism affirms a rational self aligned with universal reason",
+   "Buddhism believes in a permanent soul while Stoicism denies any self",
+   "There is no difference - both view the self identically",
+   "Stoicism sees the self as illusory while Buddhism affirms a permanent self"
+  ],
+  "correct": 0,
+  "explanation": "Buddhism teaches anatta (non-self or illusory self) while Stoicism affirms a rational self that can align with universal reason. This represents a key philosophical difference despite many practical similarities between the traditions."
+ },
+ "stoic-076": {
+  "question": "Why did Marcus Aurelius write in second person (\"you\") rather than first person (\"I\") in his Meditations?",
+  "options": [
+   "He intended the book for publication and wanted universal appeal",
+   "Second person creates psychological distance, allowing him to address himself as teacher to student",
+   "It was standard Roman writing convention for all philosophical works",
+   "He was actually writing letters to his son"
+  ],
+  "correct": 1,
+  "explanation": "Marcus wrote in second person to create helpful psychological distance - speaking to himself as a teacher would to a student. This separation from immediate reactivity is itself a Stoic technique, recognizing you are not your thoughts but the consciousness observing them."
+ },
+ "stoic-079": {
+  "question": "What did the Stoics call themselves to distinguish from the perfect sage ideal?",
+  "options": [
+   "Sophos (the wise ones)",
+   "Proficiens or prokoptôn (the one making progress)",
+   "Philosophos (the philosophy lovers)",
+   "Ataraxians (the undisturbed ones)"
+  ],
+  "correct": 1,
+  "explanation": "Stoics called themselves proficiens (Latin) or prokoptôn (Greek), meaning \"the one making progress.\" This realistic self-description emphasizes continuous improvement rather than achieved perfection, avoiding the perfectionist paralysis that the sage ideal could otherwise create."
+ }
+}

@@ -65,17 +65,6 @@ Graham, Warren Buffett's mentor, emphasized that successful investing is 80% psy
 **Action Step:**
 Examine your current money beliefs. Where did they come from? Parents? Culture? Experience? Which beliefs serve you, and which hold you back?`,
           keyTakeaway: 'Wealth begins in your mind. Change your beliefs about money, and your financial reality will follow.',
-          quiz: {
-            question: 'According to Benjamin Graham, what is the investor\'s chief problem?',
-            options: [
-              'Lack of capital',
-              'Market volatility',
-              'Himself (psychology)',
-              'Bad stock picks',
-            ],
-            correct: 2,
-            explanation: 'Graham believed that emotional discipline and psychological mastery were more important than technical analysis.',
-          },
         },
       },
       {
@@ -136,17 +125,6 @@ If you wait 10 years to start:
 
 You won't miss what you never see. Automate it and forget it.`,
           keyTakeaway: 'Pay yourself first - automatically, before you pay anyone else. This single habit can make you a millionaire.',
-          quiz: {
-            question: 'What is the recommended minimum percentage to pay yourself first?',
-            options: [
-              '3%',
-              '5%',
-              '10%',
-              '25%',
-            ],
-            correct: 2,
-            explanation: '10% is the minimum recommended to build a solid wealth foundation. Higher percentages accelerate your path to financial freedom.',
-          },
         },
       },
       {
@@ -211,17 +189,6 @@ Take your Latte Factor and redirect it:
 
 Small daily choices, compounded over decades, determine whether you retire wealthy or broke.`,
           keyTakeaway: 'Track your small daily expenses for one week. The "Latte Factor" reveals how minor spending habits can cost you a fortune.',
-          quiz: {
-            question: 'A $5 daily expense invested instead at 10% for 30 years becomes approximately:',
-            options: [
-              '$54,000',
-              '$150,000',
-              '$339,000',
-              '$1,000,000',
-            ],
-            correct: 2,
-            explanation: '$5/day = $1,800/year. Invested at 10% for 30 years with compound interest, this grows to approximately $339,000.',
-          },
         },
       },
       {
@@ -281,17 +248,6 @@ Future Value = Present Value x (1 + rate)^years
 
 But you don't need math - you need action. Start now.`,
           keyTakeaway: 'Compound interest is exponential, not linear. Time is your greatest asset - every year you wait costs you exponentially.',
-          quiz: {
-            question: 'Why does someone who starts investing at 25 often end up wealthier than someone who starts at 35?',
-            options: [
-              'They earn higher returns',
-              'They invest more money',
-              'Compound interest has more time to work',
-              'They pick better stocks',
-            ],
-            correct: 2,
-            explanation: 'The extra 10 years of compounding makes a massive difference. Time is the most powerful variable in the compound interest equation.',
-          },
         },
       },
       {
@@ -354,17 +310,6 @@ Want to double money in 6 years?
 
 Is that realistic? With stocks historically returning 7-10%, probably not consistently.`,
           keyTakeaway: 'Divide 72 by any interest rate to estimate years to double. This simple tool helps you evaluate investments and understand debt instantly.',
-          quiz: {
-            question: 'Using the Rule of 72, how long does money take to double at 8% annual return?',
-            options: [
-              '6 years',
-              '8 years',
-              '9 years',
-              '12 years',
-            ],
-            correct: 2,
-            explanation: '72 divided by 8 equals 9 years. Your money doubles approximately every 9 years at an 8% return.',
-          },
         },
       },
       {
@@ -435,17 +380,6 @@ Graham taught that intelligent investing starts with security. You cannot think 
 
 Before aggressive debt payoff, before investing, build at least a $1,000 starter emergency fund. This prevents emergencies from becoming debt spirals.`,
           keyTakeaway: 'Build 3-6 months of expenses in cash before aggressive investing. This foundation prevents emergencies from derailing your wealth journey.',
-          quiz: {
-            question: 'What is the recommended emergency fund size?',
-            options: [
-              '1 month of expenses',
-              '3-6 months of expenses',
-              '1 year of income',
-              '$10,000 flat',
-            ],
-            correct: 1,
-            explanation: '3-6 months of expenses is the recommended range. This provides adequate buffer for most emergencies while not keeping too much cash uninvested.',
-          },
         },
       },
       {
@@ -510,17 +444,6 @@ Graham cautioned against leverage (borrowed money for investing). Even "good" de
 3. Never take bad debt again
 4. Use good debt strategically`,
           keyTakeaway: 'Good debt buys appreciating assets; bad debt buys depreciating things. Eliminate bad debt first, use good debt strategically.',
-          quiz: {
-            question: 'Which is typically considered "good debt"?',
-            options: [
-              'Credit card balance',
-              'Car loan',
-              'Mortgage on a reasonable home',
-              'Furniture financing',
-            ],
-            correct: 2,
-            explanation: 'A mortgage on a reasonably priced home is considered good debt because the asset typically appreciates over time and interest rates are relatively low.',
-          },
         },
       },
     ],
@@ -590,17 +513,6 @@ Start asking: "What is this business worth?"
 
 The market is a voting machine short-term (popularity contest) but a weighing machine long-term (true value emerges).`,
           keyTakeaway: 'Value investing means buying businesses for less than they are worth. Focus on value, not price movements.',
-          quiz: {
-            question: 'According to Benjamin Graham, what is the difference between investing and speculating?',
-            options: [
-              'How much money you use',
-              'Whether you analyze the business and seek safety of principal',
-              'How long you hold the investment',
-              'Whether you use a broker',
-            ],
-            correct: 1,
-            explanation: 'Graham defined investing as operations that, upon thorough analysis, promise safety of principal and adequate return. Everything else is speculation.',
-          },
         },
       },
       {
@@ -660,17 +572,6 @@ When Mr. Market is anywhere:
 
 The patient investor ignores Mr. Market's daily tantrums and focuses on long-term business value.`,
           keyTakeaway: 'The market is there to serve you, not guide you. Never let Mr. Market\'s emotional swings determine your investment decisions.',
-          quiz: {
-            question: 'According to the Mr. Market parable, what should an intelligent investor do when the market crashes?',
-            options: [
-              'Sell immediately to prevent further losses',
-              'See it as a potential buying opportunity',
-              'Stop checking their investments',
-              'Move everything to cash',
-            ],
-            correct: 1,
-            explanation: 'When Mr. Market is depressed, he offers low prices. For a value investor, this can be a buying opportunity, not a reason to sell.',
-          },
         },
       },
       {
@@ -736,17 +637,6 @@ As Buffett says: "I'd rather be approximately right than precisely wrong."
 4. Compare to current market price
 5. Require significant discount to buy`,
           keyTakeaway: 'Intrinsic value is what a business is actually worth. Calculate it approximately, then buy only when market price is significantly below.',
-          quiz: {
-            question: 'What does intrinsic value represent?',
-            options: [
-              'The current stock price',
-              'What the business is actually worth based on fundamentals',
-              'The highest price a stock has ever reached',
-              'The company\'s total revenue',
-            ],
-            correct: 1,
-            explanation: 'Intrinsic value is the true worth of a business based on its fundamentals, independent of what the market says.',
-          },
         },
       },
       {
@@ -809,17 +699,6 @@ With sufficient margin of safety:
 
 This is how value investors survive and thrive long-term.`,
           keyTakeaway: 'Never invest without a margin of safety. The gap between price paid and intrinsic value is your protection against error and uncertainty.',
-          quiz: {
-            question: 'If a stock has an intrinsic value of $100 and you buy it for $65, what is your margin of safety?',
-            options: [
-              '65%',
-              '35%',
-              '100%',
-              '165%',
-            ],
-            correct: 1,
-            explanation: 'Margin of Safety = (100 - 65) / 100 = 35%. This 35% buffer protects you against errors in your valuation or unexpected problems.',
-          },
         },
       },
       {
@@ -880,17 +759,6 @@ Market drops become opportunities, not threats. When prices fall, your regular i
 - Anyone who struggles with market timing
 - Long-term retirement investors`,
           keyTakeaway: 'Invest the same amount regularly regardless of market conditions. This removes emotion and automatically buys more when prices are low.',
-          quiz: {
-            question: 'What happens to your share purchases when market prices drop during dollar cost averaging?',
-            options: [
-              'You buy fewer shares',
-              'You buy more shares',
-              'You buy the same number of shares',
-              'Your purchases stop automatically',
-            ],
-            correct: 1,
-            explanation: 'With a fixed dollar amount, lower prices mean you automatically buy more shares. This is the built-in advantage of dollar cost averaging.',
-          },
         },
       },
       {
@@ -959,17 +827,6 @@ If you want to try active investing:
 - Consider it "educated speculation"
 - Never bet money you can't afford to lose`,
           keyTakeaway: 'Most investors should use low-cost index funds. The data overwhelmingly shows that simple, passive investing beats active management over time.',
-          quiz: {
-            question: 'What percentage of active fund managers beat their benchmark index over 15-year periods?',
-            options: [
-              'About 50%',
-              'About 30%',
-              'About 10%',
-              'About 1%',
-            ],
-            correct: 2,
-            explanation: 'Approximately 90% of active managers fail to beat their benchmark after fees over 15-year periods. This is why index funds are recommended for most investors.',
-          },
         },
       },
       {
@@ -1037,17 +894,6 @@ Periodically (annually) return to target allocation:
 - Sell 10% of stocks, buy bonds
 - This forces "sell high, buy low"`,
           keyTakeaway: 'Asset allocation determines most of your returns. Choose a stock/bond mix based on your age, goals, and risk tolerance, then rebalance annually.',
-          quiz: {
-            question: 'According to the age-based rule, what percentage should a 40-year-old hold in stocks?',
-            options: [
-              '40%',
-              '60%',
-              '70%',
-              '80%',
-            ],
-            correct: 2,
-            explanation: '110 - 40 = 70% in stocks. This traditional guideline adjusts risk as you age, though individual circumstances may warrant different allocations.',
-          },
         },
       },
       {
@@ -1121,17 +967,6 @@ Save this percentage to reach millionaire status:
 
 Bach emphasizes: spend one hour setting up automation, then your wealth builds automatically for life.`,
           keyTakeaway: 'Make every financial behavior automatic. Spend one hour setting up systems that build wealth without ongoing decisions or willpower.',
-          quiz: {
-            question: 'According to the Automatic Millionaire system, why does automation work better than willpower?',
-            options: [
-              'It earns higher returns',
-              'It removes daily decisions and prevents lifestyle inflation',
-              'It provides better tax benefits',
-              'It allows for more aggressive investments',
-            ],
-            correct: 1,
-            explanation: 'Automation eliminates the need for daily decisions, prevents lifestyle inflation from absorbing raises, and ensures consistent investing without willpower depletion.',
-          },
         },
       },
     ],
@@ -1201,17 +1036,6 @@ More leads = more opportunities = more revenue
 
 Lead generation is the lifeblood of any business. Master this, and you control your income.`,
           keyTakeaway: 'There are exactly 4 ways to get leads: warm outreach, content, cold outreach, and paid ads. Master all four, starting with warm outreach.',
-          quiz: {
-            question: 'According to Hormozi, what is the recommended first step for getting leads?',
-            options: [
-              'Running paid ads',
-              'Building a website',
-              'Warm outreach to people who know you',
-              'Hiring a marketing agency',
-            ],
-            correct: 2,
-            explanation: 'Warm outreach is free and has the highest conversion rate because these people already know and trust you. Start here before anything else.',
-          },
         },
       },
       {
@@ -1290,17 +1114,6 @@ Cold leads become warm through:
 
 Warm outreach is underutilized because it feels uncomfortable. But it's free, fast, and effective. Don't skip it for the "easier" feeling of paid ads.`,
           keyTakeaway: 'Warm leads convert 5-10x better than cold leads. Never neglect warm outreach - it\'s your highest ROI lead source.',
-          quiz: {
-            question: 'What is a typical conversion rate difference between warm and cold leads?',
-            options: [
-              'Warm converts 2x better',
-              'Warm converts 5-10x better',
-              'They convert about the same',
-              'Cold converts better because of scale',
-            ],
-            correct: 1,
-            explanation: 'Warm leads typically convert at 10-30% while cold leads convert at 1-5%. This 5-10x difference makes warm outreach extremely valuable.',
-          },
         },
       },
       {
@@ -1377,17 +1190,6 @@ Every piece of content should have a next step:
 
 Content without CTA is entertainment, not marketing.`,
           keyTakeaway: 'Give away your best knowledge freely through content. Those who can implement it themselves were never your customers. Those who want help will pay.',
-          quiz: {
-            question: 'Why does Hormozi recommend giving away your secrets in content?',
-            options: [
-              'It confuses competitors',
-              'Knowing and doing are different - those who want help will pay for implementation',
-              'It\'s required by advertising laws',
-              'Free content ranks better in search',
-            ],
-            correct: 1,
-            explanation: 'Knowledge is freely available, but implementation requires help. By sharing secrets, you demonstrate expertise and attract people who want assistance applying it.',
-          },
         },
       },
       {
@@ -1462,17 +1264,6 @@ If this is negative, paid ads accelerate losses, not gains.
 
 Paid ads can consume money quickly. Set strict budgets. Only scale what's proven profitable.`,
           keyTakeaway: 'Don\'t run paid ads until free methods prove your offer works. Paid ads amplify both success and failure - make sure you\'re amplifying success.',
-          quiz: {
-            question: 'When should you start running paid ads according to Hormozi?',
-            options: [
-              'Immediately when starting a business',
-              'After building a website',
-              'After profitably acquiring customers through free methods',
-              'Only during product launches',
-            ],
-            correct: 2,
-            explanation: 'Free methods validate your offer and messaging first. Paid ads amplify whatever you have - if your offer doesn\'t convert, you\'ll just lose money faster.',
-          },
         },
       },
       {
@@ -1547,17 +1338,6 @@ How to [Desired Result] in [Timeframe] without [Main Objection]
 - Content call-to-actions
 - Paid ad destinations`,
           keyTakeaway: 'A great lead magnet solves one specific problem quickly while creating desire for your paid solution. It qualifies leads and starts the relationship.',
-          quiz: {
-            question: 'What makes an effective lead magnet according to Hormozi?',
-            options: [
-              'It should be as long and comprehensive as possible',
-              'It should solve a specific problem quickly and create desire for more',
-              'It should require payment, even if small',
-              'It should be difficult to understand to seem valuable',
-            ],
-            correct: 1,
-            explanation: 'Effective lead magnets solve one specific problem quickly, deliver immediate value, and naturally create desire for your paid offer.',
-          },
         },
       },
       {
@@ -1633,17 +1413,6 @@ Don't obsess over followers. Watch:
 
 Audience building is slow but permanent. Every piece of content is an asset working for you forever.`,
           keyTakeaway: 'Build an audience by providing massive value consistently on one platform. An audience is a business asset that compounds over time.',
-          quiz: {
-            question: 'According to Hormozi, what should you focus on when building an audience?',
-            options: [
-              'Growing follower count as fast as possible',
-              'Being on every platform simultaneously',
-              'Mastering one platform with consistent valuable content',
-              'Buying followers for social proof',
-            ],
-            correct: 2,
-            explanation: 'Focus on one platform, post consistently, and provide massive value. Deep mastery beats wide presence when building a genuine audience.',
-          },
         },
       },
       {
@@ -1712,17 +1481,6 @@ With value ladder:
 3. Add premium below (for best customers)
 4. Fill gaps over time`,
           keyTakeaway: 'A value ladder takes customers from free to premium through increasing value at each level. It maximizes customer lifetime value and revenue.',
-          quiz: {
-            question: 'What is the primary purpose of a value ladder?',
-            options: [
-              'To confuse competitors about pricing',
-              'To progressively increase value and price, maximizing customer lifetime value',
-              'To discount products for loyal customers',
-              'To eliminate the need for marketing',
-            ],
-            correct: 1,
-            explanation: 'A value ladder progressively offers more value at higher prices, building trust with each purchase and maximizing what each customer is worth over time.',
-          },
         },
       },
       {
@@ -1799,17 +1557,6 @@ Real scarcity converts:
 
 Never fake scarcity - it destroys trust.`,
           keyTakeaway: 'Craft offers that maximize dream outcome and likelihood while minimizing time and effort. Make it so good people feel stupid saying no.',
-          quiz: {
-            question: 'In Hormozi\'s Value Equation, which of these INCREASES perceived value?',
-            options: [
-              'Longer time to results',
-              'More effort required',
-              'Stronger guarantees and testimonials',
-              'Higher price',
-            ],
-            correct: 2,
-            explanation: 'Guarantees and testimonials increase perceived likelihood of achievement, which increases value. Longer time and more effort decrease value.',
-          },
         },
       },
     ],
@@ -1894,17 +1641,6 @@ Revenue - Costs = Profit
 
 Everything else is details.`,
           keyTakeaway: 'Your business model is how you create and capture value. The best models have high margins, recurring revenue, and low fulfillment complexity.',
-          quiz: {
-            question: 'Which business model characteristic does Hormozi prioritize?',
-            options: [
-              'Maximum complexity',
-              'One-time purchases only',
-              'High margins and recurring revenue',
-              'Lowest possible prices',
-            ],
-            correct: 2,
-            explanation: 'Hormozi looks for high margins (>50%), recurring revenue, and low fulfillment complexity. These characteristics create sustainable, profitable businesses.',
-          },
         },
       },
       {
@@ -1978,17 +1714,6 @@ Payback Period = CAC / (Monthly Revenue per Customer x Margin)
 
 Shorter is better. Under 12 months is good.`,
           keyTakeaway: 'LTV must exceed CAC by at least 3x for a sustainable business. Know your unit economics before scaling - otherwise you scale losses.',
-          quiz: {
-            question: 'What is a healthy LTV:CAC ratio?',
-            options: [
-              '1:1',
-              '2:1',
-              '3:1 or higher',
-              '1:3',
-            ],
-            correct: 2,
-            explanation: 'A 3:1 ratio means each customer is worth 3x what you spent to acquire them. This provides healthy margins for operations, profit, and reinvestment.',
-          },
         },
       },
       {
@@ -2067,17 +1792,6 @@ This shows problems before they become crises.
 
 Never make a major expense without checking cash flow impact for the next 90 days.`,
           keyTakeaway: 'Cash flow is reality - profitable businesses fail without it. Always know when cash comes in and goes out, and maintain reserves.',
-          quiz: {
-            question: 'What is the key difference between profit and cash flow?',
-            options: [
-              'They are the same thing',
-              'Profit is theoretical, cash flow is actual money movement',
-              'Cash flow is always higher than profit',
-              'Profit includes cash flow',
-            ],
-            correct: 1,
-            explanation: 'Profit is earned on paper (revenue minus expenses), while cash flow is actual money moving in and out of your bank account. Timing differences can make profitable businesses cash-poor.',
-          },
         },
       },
       {
@@ -2153,17 +1867,6 @@ From "Start Late, Finish Rich":
 - 20% of energy: Building next stream
 - Shift ratios as streams mature`,
           keyTakeaway: 'The wealthy average 7 income streams. Build one strong stream first, then deliberately add others using surplus capital and time.',
-          quiz: {
-            question: 'What is the recommended approach to building multiple income streams?',
-            options: [
-              'Start 7 streams simultaneously',
-              'Master one stream first, then add others deliberately',
-              'Only focus on passive income',
-              'Avoid employment entirely',
-            ],
-            correct: 1,
-            explanation: 'Trying to build many streams at once creates many weak streams. Master one first, generate surplus, then deliberately add others.',
-          },
         },
       },
       {
@@ -2229,17 +1932,6 @@ Over 30 years at 8% return, that $10K/year = $1.2 MILLION
 
 Tax laws change. Work with a professional for significant amounts. These are starting points, not personalized advice.`,
           keyTakeaway: 'Tax optimization can save hundreds of thousands over a lifetime. Use retirement accounts, HSAs, and long-term capital gains treatment legally.',
-          quiz: {
-            question: 'What is the main advantage of a Roth IRA?',
-            options: [
-              'Immediate tax deduction',
-              'Tax-free growth and withdrawal in retirement',
-              'No contribution limits',
-              'Required employer match',
-            ],
-            correct: 1,
-            explanation: 'Roth IRAs are funded with after-tax dollars, but all growth and qualified withdrawals are completely tax-free. This is powerful for long-term compounding.',
-          },
         },
       },
       {
@@ -2314,17 +2006,6 @@ Same amount in taxable account (25% tax drag):
 
 **Tax advantage = $650,000 extra!**`,
           keyTakeaway: 'Retirement accounts provide massive tax advantages. Follow the order: employer match, Roth IRA, remaining 401(k), HSA, then taxable accounts.',
-          quiz: {
-            question: 'What should be your first priority when saving for retirement?',
-            options: [
-              'Max out Roth IRA',
-              'Contribute to 401(k) up to employer match',
-              'Open a taxable brokerage account',
-              'Pay off all debt first',
-            ],
-            correct: 1,
-            explanation: 'Always capture the full employer match first - it\'s literally free money. A 50% match is an instant 50% return on your investment.',
-          },
         },
       },
       {
@@ -2410,17 +2091,6 @@ Teach children/heirs about:
 
 Create wealth that serves future generations without corrupting them. Teach them to be productive contributors who happen to have resources, not passive consumers of inheritance.`,
           keyTakeaway: 'Generational wealth requires financial capital, human capital (education), and social capital. Most wealth disappears in 3 generations without intentional transmission.',
-          quiz: {
-            question: 'Why does most family wealth disappear within three generations?',
-            options: [
-              'Taxes take everything',
-              'Investment returns decline over time',
-              'Lack of financial education and stewardship passed to heirs',
-              'Inflation destroys all wealth',
-            ],
-            correct: 2,
-            explanation: '90% of family wealth is lost by the third generation primarily due to lack of financial education, entitlement mindset, and failure to pass on values alongside assets.',
-          },
         },
       },
     ],

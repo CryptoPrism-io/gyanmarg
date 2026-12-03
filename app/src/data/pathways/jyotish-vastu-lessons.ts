@@ -66,13 +66,7 @@ We will treat Jyotish and its companion science Vastu as **thinking tools** -- f
 
 Think of it like learning a new language: you do not have to believe that Hindi is "true" and English is "false." They are different lenses for understanding the same reality.`,
       keyTakeaway: 'Jyotish is not fortune-telling -- it is a 3,000-year-old framework for understanding cycles, timing, and patterns in nature, originally developed for agriculture, navigation, and calendar systems.',
-      actionItem: 'Write down three recurring patterns or cycles you have noticed in your own life -- energy levels throughout the day, productive seasons during the year, or recurring themes in your decisions. This awareness is the foundation of Jyotish thinking.',
-      quiz: {
-        question: 'What does the word "Jyotish" literally mean in Sanskrit?',
-        options: ['The science of stars', 'The science of light', 'The science of fate', 'The science of time'],
-        correct: 1,
-        explanation: 'Jyotish comes from the Sanskrit root "jyoti" meaning light or illumination. It is literally "the science of light," reflecting its origins in astronomical observation rather than fortune-telling.'
-      }
+      actionItem: 'Write down three recurring patterns or cycles you have noticed in your own life -- energy levels throughout the day, productive seasons during the year, or recurring themes in your decisions. This awareness is the foundation of Jyotish thinking.'
     }
   },
   {
@@ -122,13 +116,7 @@ You do not need to become an astronomer. But understanding that Jyotish is built
 
 > Modern astronomy and Jyotish share the same parent: careful observation of the night sky. They diverged when one pursued pure measurement and the other pursued meaning.`,
       keyTakeaway: 'Jyotish is built on real astronomical mechanics -- the ecliptic, planetary orbits, and Earth\'s precession. The sidereal zodiac tracks fixed star positions, while the Nakshatra system provides daily-level timing granularity.',
-      actionItem: 'Tonight (or on a clear night this week), go outside and look at the sky for 10 minutes. Try to identify the ecliptic -- the band of sky where you see the Moon and bright planets. Notice how they all cluster along a similar path. You are seeing the same sky Jyotish astronomers mapped thousands of years ago.',
-      quiz: {
-        question: 'What causes the difference between the Tropical (Western) and Sidereal (Jyotish) zodiacs?',
-        options: ['Different planets being observed', 'Earth\'s axial precession over thousands of years', 'Cultural preferences for different star groups', 'Errors in ancient calculations'],
-        correct: 1,
-        explanation: 'Earth\'s axial precession -- a slow wobble of Earth\'s axis over a ~26,000-year cycle -- causes the spring equinox point to drift backward through the zodiac. Over 2,000+ years, this has created a ~24-degree gap between the tropical (equinox-based) and sidereal (star-based) zodiacs.'
-      }
+      actionItem: 'Tonight (or on a clear night this week), go outside and look at the sky for 10 minutes. Try to identify the ecliptic -- the band of sky where you see the Moon and bright planets. Notice how they all cluster along a similar path. You are seeing the same sky Jyotish astronomers mapped thousands of years ago.'
     }
   },
   {
@@ -191,13 +179,7 @@ A responsible approach to the birth chart:
 
 > "The stars incline, they do not compel." -- This principle, shared across astrological traditions, is the healthiest way to engage with a birth chart.`,
       keyTakeaway: 'A Jyotish birth chart is a map of the sky at your birth -- not a fate decree. It works best as a personality and timing framework, similar to modern tools like MBTI or StrengthsFinder but with the added dimension of life-phase timing.',
-      actionItem: 'Generate your free Jyotish birth chart at a site like astrosage.com or kundli.click. You will need your exact birth time, date, and location. Simply look at it -- do not try to interpret it yet. Just familiarize yourself with the visual format.',
-      quiz: {
-        question: 'What three pieces of information are needed to create a Jyotish birth chart (Kundali)?',
-        options: ['Name, age, and gender', 'Date of birth, time of birth, and place of birth', 'Sun sign, Moon sign, and Ascendant', 'Father\'s name, mother\'s name, and birth order'],
-        correct: 1,
-        explanation: 'A Kundali requires the date of birth (for planetary positions), time of birth (for the Ascendant and house placements), and place of birth (for geographic adjustment). These three data points create the complete chart.'
-      }
+      actionItem: 'Generate your free Jyotish birth chart at a site like astrosage.com or kundli.click. You will need your exact birth time, date, and location. Simply look at it -- do not try to interpret it yet. Just familiarize yourself with the visual format.'
     }
   },
   {
@@ -255,13 +237,7 @@ One essential caveat: our brains are **pattern-completion machines** that someti
 
 > Good pattern recognition requires both the creativity to see connections and the discipline to verify them.`,
       keyTakeaway: 'Jyotish trains three cognitive skills that are equally valuable in modern life: analogical thinking (connecting domains through shared qualities), correlation tracking (observing relationships over time), and cycle mapping (understanding nested periodicities).',
-      actionItem: 'Pick one area of your life (work, health, relationships, or energy) and start a simple correlation log. For the next week, rate that area on a 1-10 scale each day alongside one variable you suspect might influence it (sleep hours, weather, day of week). Look for patterns after 7 days.',
-      quiz: {
-        question: 'What is the cognitive risk of pattern recognition that ancient Jyotish scholars guarded against?',
-        options: ['Forgetting the patterns after finding them', 'Seeing patterns where none exist (apophenia)', 'Finding too many patterns to be useful', 'Patterns only working in certain cultures'],
-        correct: 1,
-        explanation: 'Apophenia -- seeing meaningful patterns in random data -- is a well-known cognitive bias. Ancient Jyotish scholars addressed this by requiring multiple confirming indicators before drawing conclusions, rather than relying on any single factor.'
-      }
+      actionItem: 'Pick one area of your life (work, health, relationships, or energy) and start a simple correlation log. For the next week, rate that area on a 1-10 scale each day alongside one variable you suspect might influence it (sleep hours, weather, day of week). Look for patterns after 7 days.'
     }
   },
   {
@@ -326,13 +302,7 @@ Not everyone peaks at the same time. Just as Jyotish assigns different ruling pl
 
 > The goal is not to fight your natural rhythms but to understand and work with them. That is what both Jyotish and chronobiology are really teaching.`,
       keyTakeaway: 'Modern chronobiology confirms what Jyotish mapped centuries ago: your body runs on cycles (circadian, ultradian, and seasonal) that determine when you are best suited for different types of work. Working with these rhythms, not against them, is the key to sustainable high performance.',
-      actionItem: 'Track your energy and focus levels every 2 hours for the next 3 days (just a simple 1-10 rating). Note when you feel sharpest, most creative, and most tired. Compare your personal pattern to the Hora framework above. Where do they align?',
-      quiz: {
-        question: 'What did the 2017 Nobel Prize in Physiology or Medicine recognize?',
-        options: ['The discovery of DNA structure', 'The molecular mechanisms controlling circadian rhythms', 'The link between stress and heart disease', 'The role of gut bacteria in health'],
-        correct: 1,
-        explanation: 'Jeffrey Hall, Michael Rosbash, and Michael Young won the 2017 Nobel Prize for discovering the molecular mechanisms that control circadian rhythms, scientifically validating what Jyotish practitioners had observed for millennia -- that biological functions follow precise time-based cycles.'
-      }
+      actionItem: 'Track your energy and focus levels every 2 hours for the next 3 days (just a simple 1-10 rating). Note when you feel sharpest, most creative, and most tired. Compare your personal pattern to the Hora framework above. Where do they align?'
     }
   },
   {
@@ -404,13 +374,7 @@ Jack Dorsey famously themed his days at Twitter (Monday = management, Tuesday = 
 
 > The Panchanga is not about cosmic forces controlling your day. It is about bringing intentional structure to the flow of time.`,
       keyTakeaway: 'The Panchanga tracks five dimensions of each day -- lunar phase, weekday ruler, lunar mansion, luni-solar combination, and half-lunar-day. For practical use, start with just two: moon phases for project cycles and weekday theming for daily focus.',
-      actionItem: 'Create a simple weekly theme map for next week using the Vara framework. Assign each day a primary focus (e.g., Monday = relationships, Tuesday = hard tasks, Wednesday = writing). Follow it for one week and notice if having a daily theme reduces your decision fatigue.',
-      quiz: {
-        question: 'What does "Panchanga" literally mean?',
-        options: ['Five planets', 'Five elements', 'Five limbs', 'Five seasons'],
-        correct: 2,
-        explanation: 'Panchanga literally means "five limbs" (pancha = five, anga = limb). It refers to the five components tracked in the traditional daily calendar: Tithi, Vara, Nakshatra, Yoga, and Karana.'
-      }
+      actionItem: 'Create a simple weekly theme map for next week using the Vara framework. Assign each day a primary focus (e.g., Monday = relationships, Tuesday = hard tasks, Wednesday = writing). Follow it for one week and notice if having a daily theme reduces your decision fatigue.'
     }
   },
   {
@@ -484,13 +448,7 @@ Ask yourself: What is my dominant quality right now?
 
 > The ancient elements and qualities are not superstitions. They are a classification system for understanding the spectrum of human experience and environmental influence.`,
       keyTakeaway: 'The five elements and three qualities (Gunas) form a practical classification system for understanding energy states in yourself and your environment. Balance is not about maximizing one quality but about having the right mix for your current needs.',
-      actionItem: 'Do a quick Guna check-in right now. Rate yourself 1-10 on each: Sattva (clarity/calm), Rajas (drive/restlessness), and Tamas (heaviness/inertia). What is dominant? Based on the framework above, identify one environmental change you could make to shift the balance.',
-      quiz: {
-        question: 'According to the Guna framework, what happens when someone has excessive Rajas without sufficient Sattva?',
-        options: ['They become too relaxed and passive', 'They achieve peak performance', 'They experience burnout from unbalanced drive', 'They develop strong intuition'],
-        correct: 2,
-        explanation: 'Excessive Rajas (drive, activity, ambition) without the balancing clarity of Sattva leads to burnout, anxiety, and scattered energy. The framework emphasizes that all three Gunas are necessary in proper balance.'
-      }
+      actionItem: 'Do a quick Guna check-in right now. Rate yourself 1-10 on each: Sattva (clarity/calm), Rajas (drive/restlessness), and Tamas (heaviness/inertia). What is dominant? Based on the framework above, identify one environmental change you could make to shift the balance.'
     }
   },
   {
@@ -565,13 +523,7 @@ Over time, this journal becomes your personal data set for evaluating which Jyot
 
 > The best student is not the one who believes everything or rejects everything, but the one who tests everything with an open and rigorous mind.`,
       keyTakeaway: 'Approach Jyotish with three lenses (traditional, psychological, practical) and a four-step critical thinking framework. Set up free tools for chart generation and daily Panchanga, and start a correlation journal to build your own evidence base.',
-      actionItem: 'Set up your Jyotish toolkit today: (1) Generate your birth chart on astrosage.com, (2) Bookmark drikpanchang.com for daily Panchanga, (3) Start a simple journal or spreadsheet with columns for Date, Tithi, Vara, Expected Quality, Actual Experience, and Correlation Score.',
-      quiz: {
-        question: 'What is the primary purpose of keeping a Jyotish correlation journal?',
-        options: ['To prove that Jyotish is scientifically valid', 'To build a personal data set for evaluating which concepts work for you', 'To track your horoscope predictions', 'To share your findings on social media'],
-        correct: 1,
-        explanation: 'The correlation journal serves as your personal evidence base. By tracking predictions against actual experience and scoring the correlation, you build your own data set for evaluating which Jyotish concepts genuinely apply to your life -- rather than relying on blind belief or blanket skepticism.'
-      }
+      actionItem: 'Set up your Jyotish toolkit today: (1) Generate your birth chart on astrosage.com, (2) Bookmark drikpanchang.com for daily Panchanga, (3) Start a simple journal or spreadsheet with columns for Date, Tithi, Vara, Expected Quality, Actual Experience, and Correlation Score.'
     }
   },
 ];
@@ -634,13 +586,7 @@ Just as you have a unique fingerprint, you have a unique planetary mix in your b
 
 > "The planets do not make you do anything. They describe the energies you have been given to work with." -- Adapted from K.N. Rao`,
       keyTakeaway: 'The nine Grahas are archetypal energies -- universal patterns of human motivation and behavior. Understanding which archetype is dominant in any situation helps you respond more skillfully, whether in leadership, communication, or decision-making.',
-      actionItem: 'Look at the nine archetypes table above. Which three feel most like "you" on a typical day? Which one do you struggle with most? Write this down -- it is your initial planetary self-assessment. We will refine it as you learn more.',
-      quiz: {
-        question: 'What does the Sanskrit word "Graha" literally mean?',
-        options: ['Planet', 'Star', 'To grasp or seize', 'To orbit'],
-        correct: 2,
-        explanation: '"Graha" comes from the Sanskrit root "grah" meaning "to grasp" or "to seize." It refers to any influence that seizes or grasps one\'s attention and energy -- a much broader concept than the English word "planet."'
-      }
+      actionItem: 'Look at the nine archetypes table above. Which three feel most like "you" on a typical day? Which one do you struggle with most? Write this down -- it is your initial planetary self-assessment. We will refine it as you learn more.'
     }
   },
   {
@@ -714,13 +660,7 @@ Research confirms that both the solar day-night cycle and the lunar monthly cycl
 
 > Your Sun sign tells you what gives you energy. Your Moon sign tells you what gives you comfort. Knowing both is the foundation of self-understanding.`,
       keyTakeaway: 'The Sun represents your core identity and public purpose (how you lead), while the Moon represents your emotional landscape and comfort needs (how you feel). Balancing visibility with emotional self-care is the foundational skill these two luminaries teach.',
-      actionItem: 'Do a Sun-Moon audit: (1) Rate your current visibility on a 1-10 scale -- are you showing up enough for your goals? (2) Rate your emotional self-care on a 1-10 scale -- are you meeting your comfort and recovery needs? If either score is below 5, identify one specific action to raise it.',
-      quiz: {
-        question: 'In Jyotish, what does the Moon (Chandra) primarily represent?',
-        options: ['Physical strength and courage', 'Mind, emotions, and comfort needs', 'Communication and intellectual ability', 'Career ambition and status'],
-        correct: 1,
-        explanation: 'Chandra (Moon) represents the Manas -- the mind, emotions, instincts, and comfort needs. It governs how you process feelings, what makes you feel safe, and your intuitive responses. It is the fastest-changing influence in the chart, mirroring how emotions shift rapidly.'
-      }
+      actionItem: 'Do a Sun-Moon audit: (1) Rate your current visibility on a 1-10 scale -- are you showing up enough for your goals? (2) Rate your emotional self-care on a 1-10 scale -- are you meeting your comfort and recovery needs? If either score is below 5, identify one specific action to raise it.'
     }
   },
   {
@@ -804,13 +744,7 @@ In the modern economy, both matter enormously. The startup that moves fast (Mars
 
 > Know your Mars-Mercury ratio. If you are all action and no communication, slow down and explain. If you are all analysis and no action, close the laptop and start doing.`,
       keyTakeaway: 'Mars represents your capacity for decisive action and boundary-setting, while Mercury represents your capacity for communication, learning, and adaptability. The most effective people have both -- they act with purpose and communicate with clarity.',
-      actionItem: 'Complete the Mars Audit and Mercury Audit above (4 questions each, scored 1-10). Calculate your total Mars score and Mercury score. Which is stronger? Identify one specific action to strengthen your weaker planet this week -- physical exercise for Mars, or a writing/speaking practice for Mercury.',
-      quiz: {
-        question: 'What happens when someone has strong Mars energy but weak Mercury energy?',
-        options: ['They become excellent communicators', 'They achieve perfect work-life balance', 'They take action effectively but communicate poorly', 'They become creative artists'],
-        correct: 2,
-        explanation: 'Strong Mars with weak Mercury creates someone who can execute and take action (the Mars strength) but struggles to explain their reasoning, adapt their communication, or strategize effectively (the Mercury weakness). This is the "boss who acts but cannot explain why" pattern.'
-      }
+      actionItem: 'Complete the Mars Audit and Mercury Audit above (4 questions each, scored 1-10). Calculate your total Mars score and Mercury score. Which is stronger? Identify one specific action to strengthen your weaker planet this week -- physical exercise for Mars, or a writing/speaking practice for Mercury.'
     }
   },
   {
@@ -889,13 +823,7 @@ Research by Dr. Robert Emmons at UC Davis shows that **gratitude practice** -- a
 
 > Jupiter asks: "How can I grow?" Venus asks: "How can I make this beautiful?" The wise person asks both questions.`,
       keyTakeaway: 'Jupiter represents expansion, wisdom, and growth, while Venus represents refinement, beauty, and value. The best outcomes combine both -- growing (Jupiter) while refining quality (Venus). Excess of either leads to overextension or overindulgence.',
-      actionItem: 'Do a Jupiter-Venus balance check: List three areas where you are currently growing (Jupiter). For each, ask the Venus question: "Is this growth producing quality, or just quantity?" Then list three things that bring you beauty or pleasure (Venus). For each, ask the Jupiter question: "Could this expand into something more meaningful?"',
-      quiz: {
-        question: 'What is the key difference between Jupiter wealth and Venus wealth?',
-        options: ['Jupiter wealth is spiritual, Venus wealth is material', 'Jupiter focuses on expansion and more, Venus focuses on refinement and better', 'Jupiter is for men, Venus is for women', 'Jupiter wealth is earned, Venus wealth is inherited'],
-        correct: 1,
-        explanation: 'Jupiter wealth is about expansion -- more knowledge, more influence, more revenue. Venus wealth is about refinement -- better quality, better relationships, better design. The most effective approach combines both: growing while maintaining quality.'
-      }
+      actionItem: 'Do a Jupiter-Venus balance check: List three areas where you are currently growing (Jupiter). For each, ask the Venus question: "Is this growth producing quality, or just quantity?" Then list three things that bring you beauty or pleasure (Venus). For each, ask the Jupiter question: "Could this expand into something more meaningful?"'
     }
   },
   {
@@ -971,13 +899,7 @@ Successful people who went through major Sade Sati periods report that while the
 
 > Saturn is not your enemy. Saturn is the mentor who tells you the truth you do not want to hear, so you can become the person you need to be.`,
       keyTakeaway: 'Saturn represents time, discipline, and delayed gratification -- the unglamorous but essential foundation of lasting success. Rather than fearing Saturn periods, use them as intensive growth phases that stress-test your foundations and build unshakable competence.',
-      actionItem: 'Identify one area of your life where you have been seeking shortcuts or quick fixes. Design a "Saturn plan" for that area: what would it look like to build a proper foundation over the next 6-12 months? Write down three daily disciplines that would create compound results.',
-      quiz: {
-        question: 'What is the most accurate reframe of Sade Sati (Saturn\'s 7.5-year transit)?',
-        options: ['A period of guaranteed bad luck', 'An intensive growth period that stress-tests your foundations', 'A time when you should avoid all major decisions', 'A punishment for past-life actions'],
-        correct: 1,
-        explanation: 'Sade Sati is best understood as an intensive growth period during which Saturn stress-tests every area of your life. What is built well becomes stronger; what is built on weak foundations is dismantled. Many successful people credit their Sade Sati periods as transformative growth experiences.'
-      }
+      actionItem: 'Identify one area of your life where you have been seeking shortcuts or quick fixes. Design a "Saturn plan" for that area: what would it look like to build a proper foundation over the next 6-12 months? Write down three daily disciplines that would create compound results.'
     }
   },
   {
@@ -1050,13 +972,7 @@ Rahu and Ketu complete a full cycle through the zodiac in approximately **18 yea
 
 > Rahu shows you what you hunger for. Ketu shows you what you need to release. Together, they trace the arc of your evolution.`,
       keyTakeaway: 'Rahu represents your growth edge -- the desires and ambitions pushing you into new territory. Ketu represents your comfort zone -- the skills and patterns you have already mastered. The Rahu-Ketu axis maps your personal evolution from where you have been to where you need to go.',
-      actionItem: 'Map your personal Rahu-Ketu axis: (1) What comes naturally to you -- what is your "comfort zone of competence"? This is your Ketu. (2) What do you secretly crave or feel drawn to, even though it is outside your usual territory? This is your Rahu. Write both down and notice the tension between them.',
-      quiz: {
-        question: 'What are Rahu and Ketu astronomically?',
-        options: ['Physical planets beyond Neptune', 'Asteroids between Mars and Jupiter', 'Mathematical points where the Moon\'s orbit crosses the ecliptic', 'Distant stars visible only with telescopes'],
-        correct: 2,
-        explanation: 'Rahu and Ketu are the North and South Nodes of the Moon -- mathematical points where the Moon\'s orbital plane intersects the ecliptic (the Sun\'s apparent path). These are the points where solar and lunar eclipses occur, which is why they are called "shadow planets."'
-      }
+      actionItem: 'Map your personal Rahu-Ketu axis: (1) What comes naturally to you -- what is your "comfort zone of competence"? This is your Ketu. (2) What do you secretly crave or feel drawn to, even though it is outside your usual territory? This is your Rahu. Write both down and notice the tension between them.'
     }
   },
   {
@@ -1137,13 +1053,7 @@ A weak Mars (action) can be compensated by a strong Saturn (patience) -- you may
 
 > Know your strong planets and lean into them. Know your weak planets and build support systems around them. That is the art of strategic self-awareness.`,
       keyTakeaway: 'Planetary strength in Jyotish translates to a practical nine-domain self-assessment covering leadership, emotional intelligence, action, communication, growth, relationships, discipline, innovation, and letting go. The goal is not to be strong everywhere but to leverage strengths and compensate for weaknesses.',
-      actionItem: 'Complete the Nine-Domain Energy Assessment above honestly. Circle your top 3 scores (strong planets) and your bottom 3 scores (weak planets). For each weak planet, identify one person in your life who is strong in that area. Consider how you might partner with or learn from them.',
-      quiz: {
-        question: 'According to the compensation principle, what should you do about a weak planetary area?',
-        options: ['Ignore it completely and hope it improves', 'Spend all your energy fixing it', 'Either strengthen it through practice or partner with someone strong in that area', 'Accept it as permanent and unchangeable'],
-        correct: 2,
-        explanation: 'The compensation principle teaches that you do not need to be strong in every domain. You can either strengthen a weak area through deliberate practice, or partner with someone who naturally excels there. The key is awareness -- knowing where you are strong and where you need support.'
-      }
+      actionItem: 'Complete the Nine-Domain Energy Assessment above honestly. Circle your top 3 scores (strong planets) and your bottom 3 scores (weak planets). For each weak planet, identify one person in your life who is strong in that area. Consider how you might partner with or learn from them.'
     }
   },
   {
@@ -1226,13 +1136,7 @@ Based on your Nine-Domain Energy Assessment from the previous lesson:
 
 > The best remedy is not worn on your finger. It is practiced in your daily life.`,
       keyTakeaway: 'Traditional Jyotish remedies follow a universal principle: deliberately engage with the energy you lack. Modern behavioral science offers evidence-based equivalents -- exercise for Mars, journaling for Moon, teaching for Jupiter -- that produce measurable improvements when practiced consistently.',
-      actionItem: 'From your Nine-Domain Assessment, pick your weakest planetary area. Choose one modern remedy from the list above and commit to practicing it daily for 21 days. Set a calendar reminder for Day 22 to reassess your score and evaluate the impact.',
-      quiz: {
-        question: 'What is the underlying principle behind all Jyotish planetary remedies?',
-        options: ['Appeasing angry planetary deities', 'Deliberately engaging with the energy you lack through consistent practice', 'Canceling out negative planetary effects with gemstone frequencies', 'Avoiding activities associated with weak planets'],
-        correct: 1,
-        explanation: 'The core principle behind all planetary remedies is deliberately engaging with the energy you are weak in -- through consistent, intentional practice. Whether the medium is traditional (mantras, gemstones) or modern (exercise, journaling, teaching), the mechanism is the same: targeted behavioral engagement.'
-      }
+      actionItem: 'From your Nine-Domain Assessment, pick your weakest planetary area. Choose one modern remedy from the list above and commit to practicing it daily for 21 days. Set a calendar reminder for Day 22 to reassess your score and evaluate the impact.'
     }
   },
 ];
@@ -1329,13 +1233,7 @@ So you might have a Fire Sun (visionary identity) with a Water Moon (emotional d
 
 > The twelve Rashis are not boxes to put people in. They are twelve lenses for understanding the spectrum of human motivation and behavior.`,
       keyTakeaway: 'The twelve Rashis combine four elements (Fire, Earth, Air, Water) and three modalities (Cardinal, Fixed, Mutable) to create a comprehensive personality classification system. Each person has multiple sign placements, making sun-sign-only readings woefully incomplete.',
-      actionItem: 'Identify your element-modality combination for your Sun sign and Moon sign (look them up if needed). Does the description resonate? Now look at which modality you lack -- if you have no Fixed signs, you might struggle with follow-through. If you have no Cardinal signs, you might struggle with initiation.',
-      quiz: {
-        question: 'How many unique sign types does the Rashi system create, and how?',
-        options: ['7 types based on planetary rulers', '12 types from 4 elements x 3 modalities', '27 types from Nakshatras', '9 types from Navagraha'],
-        correct: 1,
-        explanation: 'The Rashi system creates 12 unique types from the combination of 4 elements (Fire, Earth, Air, Water) and 3 modalities (Cardinal, Fixed, Mutable). This ensures each sign has a unique behavioral signature -- there is no other Fire + Cardinal sign besides Aries, for example.'
-      }
+      actionItem: 'Identify your element-modality combination for your Sun sign and Moon sign (look them up if needed). Does the description resonate? Now look at which modality you lack -- if you have no Fixed signs, you might struggle with follow-through. If you have no Cardinal signs, you might struggle with initiation.'
     }
   },
   {
@@ -1416,13 +1314,7 @@ If you need more Fire energy in your life, literally add more warmth and light t
 
 > Fire signs teach us that vision without action is fantasy, action without expression is labor, and expression without meaning is performance. You need all three.`,
       keyTakeaway: 'The three Fire signs represent a complete vision cycle: Aries initiates with courage, Leo sustains with creative leadership, and Sagittarius expands with meaning and philosophy. Fire energy is about transformation -- not accepting the world as it is but changing it.',
-      actionItem: 'Identify which phase of the Fire cycle you are weakest in. If you struggle to start things (weak Aries), commit to one bold initiation this week. If you struggle to lead visibly (weak Leo), present one idea publicly. If you struggle to find meaning (weak Sagittarius), journal about the bigger purpose behind your current work.',
-      quiz: {
-        question: 'What is the core progression of the three Fire signs?',
-        options: ['Think, plan, execute', 'Initiate (Aries), sustain and express (Leo), expand and find meaning (Sagittarius)', 'Research, develop, launch', 'Compete, win, celebrate'],
-        correct: 1,
-        explanation: 'The Fire signs follow a natural progression: Aries sparks the initiative (starting energy), Leo sustains it through creative leadership and self-expression (fixed fire), and Sagittarius expands it by finding meaning and connecting it to the bigger picture (mutable fire).'
-      }
+      actionItem: 'Identify which phase of the Fire cycle you are weakest in. If you struggle to start things (weak Aries), commit to one bold initiation this week. If you struggle to lead visibly (weak Leo), present one idea publicly. If you struggle to find meaning (weak Sagittarius), journal about the bigger purpose behind your current work.'
     }
   },
   {
@@ -1507,13 +1399,7 @@ Ask yourself: "Am I building enough (Earth)? Am I inspired enough (Fire)?"
 
 > Earth signs teach us that the difference between a dream and an achievement is a plan, a process, and the patience to execute.`,
       keyTakeaway: 'The three Earth signs represent a complete building cycle: Taurus creates stable foundations and resources, Virgo optimizes systems and processes, and Capricorn scales strategically toward long-term goals. Earth energy is about making vision tangible and sustainable.',
-      actionItem: 'Assess your current projects through the Earth lens: (1) Do you have a stable foundation of resources? (Taurus check) (2) Are your systems and processes optimized? (Virgo check) (3) Do you have a clear long-term strategy? (Capricorn check). Identify the weakest area and take one action to strengthen it.',
-      quiz: {
-        question: 'Which Earth sign represents the optimization and continuous improvement principle?',
-        options: ['Taurus -- the Stabilizer', 'Virgo -- the Optimizer', 'Capricorn -- the Strategist', 'All Earth signs equally'],
-        correct: 1,
-        explanation: 'Virgo represents the optimization principle -- the drive to analyze, refine, and improve systems and processes. Its mutable modality makes it adaptable and detail-oriented, similar to the Kaizen philosophy of continuous incremental improvement.'
-      }
+      actionItem: 'Assess your current projects through the Earth lens: (1) Do you have a stable foundation of resources? (Taurus check) (2) Are your systems and processes optimized? (Virgo check) (3) Do you have a clear long-term strategy? (Capricorn check). Identify the weakest area and take one action to strengthen it.'
     }
   },
   {
@@ -1590,13 +1476,7 @@ Research on air-related environmental factors:
 
 > Air signs teach us that intelligence is not just what you know, but how well you connect, communicate, and design systems that benefit everyone.`,
       keyTakeaway: 'The three Air signs represent a complete connection cycle: Gemini gathers and communicates information, Libra creates harmony between perspectives, and Aquarius designs innovative systems for the collective good. Air energy is about the power of ideas, relationships, and thoughtful design.',
-      actionItem: 'Rate your three Air capacities: (1) Information gathering and sharing (Gemini) -- do you stay curious? (2) Relationship harmony (Libra) -- do you balance competing needs well? (3) Systems thinking (Aquarius) -- do you consider the bigger picture? Identify which Air skill needs the most development.',
-      quiz: {
-        question: 'What is the key progression across the three Air signs?',
-        options: ['Feel, process, release', 'Gather information (Gemini), create harmony (Libra), design systems (Aquarius)', 'Start, sustain, finish', 'Compete, negotiate, win'],
-        correct: 1,
-        explanation: 'The Air signs progress from information gathering and communication (Gemini) to creating harmony and balance between perspectives (Libra) to designing innovative systems for collective benefit (Aquarius). Each builds on the previous, moving from individual communication to social harmony to systemic design.'
-      }
+      actionItem: 'Rate your three Air capacities: (1) Information gathering and sharing (Gemini) -- do you stay curious? (2) Relationship harmony (Libra) -- do you balance competing needs well? (3) Systems thinking (Aquarius) -- do you consider the bigger picture? Identify which Air skill needs the most development.'
     }
   },
   {
@@ -1680,13 +1560,7 @@ The Water signs collectively describe the full spectrum of **emotional intellige
 
 > Water signs teach us that the deepest strengths are invisible -- empathy, resilience, intuition, and the courage to feel fully.`,
       keyTakeaway: 'The three Water signs represent a complete emotional depth cycle: Cancer creates emotional safety and belonging, Scorpio transforms through deep psychological insight, and Pisces transcends boundaries through compassion and imagination. Water energy is about the power of feeling, depth, and connection.',
-      actionItem: 'Assess your Water sign capacities: (1) Can you create psychological safety for others? (Cancer) (2) Can you go deep into uncomfortable truths? (Scorpio) (3) Can you access your imagination and compassion without losing yourself? (Pisces) Pick the weakest capacity and practice it this week.',
-      quiz: {
-        question: 'Which Water sign is associated with psychological safety and creating a nurturing environment?',
-        options: ['Scorpio -- the Transformer', 'Pisces -- the Mystic', 'Cancer -- the Nurturer', 'All Water signs equally'],
-        correct: 2,
-        explanation: 'Cancer is the Nurturer -- the sign most associated with creating safe emotional containers, building belonging, and fostering psychological safety. Google\'s Project Aristotle finding that psychological safety is the #1 factor in high-performing teams is essentially a validation of Cancer energy in action.'
-      }
+      actionItem: 'Assess your Water sign capacities: (1) Can you create psychological safety for others? (Cancer) (2) Can you go deep into uncomfortable truths? (Scorpio) (3) Can you access your imagination and compassion without losing yourself? (Pisces) Pick the weakest capacity and practice it this week.'
     }
   },
   {
@@ -1767,13 +1641,7 @@ For each major role or activity in your life, assess:
 
 > Knowing your dignity map is the difference between swimming with the current and swimming against it. Both get you somewhere, but one is sustainable and the other is exhausting.`,
       keyTakeaway: 'Planetary dignities create a practical framework for understanding when you are in your element (exalted/own sign) versus struggling against your nature (debilitated). Strategic self-management means maximizing time in your "exalted" activities and environments.',
-      actionItem: 'Create your personal Dignity Map: list your five main roles or activities and rate each as Exalted, Own Sign, Friendly, Neutral, or Enemy. For any "Enemy" activities, ask: can I delegate this, redesign it, or find a way to bring more of my natural strengths to it?',
-      quiz: {
-        question: 'What does it mean when a planet is "exalted" in Jyotish?',
-        options: ['It is in the sign it rules', 'It is performing at its absolute peak in an ideal environment', 'It is weak and struggling', 'It is neutral and unremarkable'],
-        correct: 1,
-        explanation: 'An exalted planet is in the sign where it performs at its absolute peak -- like an athlete on their best day at the Olympics. This is even stronger than being in its own sign (rulership), representing the ideal environment for that particular energy to express itself.'
-      }
+      actionItem: 'Create your personal Dignity Map: list your five main roles or activities and rate each as Exalted, Own Sign, Friendly, Neutral, or Enemy. For any "Enemy" activities, ask: can I delegate this, redesign it, or find a way to bring more of my natural strengths to it?'
     }
   },
   {
@@ -1869,13 +1737,7 @@ This framework works for teams too. A team with all Fire people will have amazin
 
 > Balance is not about having equal amounts of everything. It is about having enough of each element to prevent any critical deficiency.`,
       keyTakeaway: 'The four-element diagnostic provides a rapid assessment tool for identifying what is missing or excessive in any area of your life. Deficits in any element create specific, predictable symptoms, and each has targeted interventions to restore balance.',
-      actionItem: 'Complete the elemental quick scan right now (rate Fire, Earth, Air, Water from 1-10). Identify your lowest-scoring element. Choose one intervention from the prescription list above and practice it every day this week. Re-score yourself after 7 days.',
-      quiz: {
-        question: 'What are the typical symptoms of an Air element deficit?',
-        options: ['Burnout and impulsiveness', 'Isolation, narrow-mindedness, and poor communication', 'Emotional numbness and shallow relationships', 'Financial instability and inconsistent habits'],
-        correct: 1,
-        explanation: 'An Air deficit manifests as isolation, narrow-mindedness, poor communication, and being stuck in routine. Air is the element of connection, ideas, and social engagement. When it is deficient, you become intellectually and socially stagnant.'
-      }
+      actionItem: 'Complete the elemental quick scan right now (rate Fire, Earth, Air, Water from 1-10). Identify your lowest-scoring element. Choose one intervention from the prescription list above and practice it every day this week. Re-score yourself after 7 days.'
     }
   },
   {
@@ -1971,13 +1833,7 @@ Your Rashi profile is not a fixed label. It is a **living document** that you re
 
 > The best use of any personality framework is not to explain who you are, but to show you who you might become.`,
       keyTakeaway: 'Your Rashi profile combines your Sun sign, Moon sign, and Ascendant into a pattern map that reveals your elemental strengths, modality preferences, and natural blind spots. Use it as a living self-reflection document, not a fixed label, and validate it against your actual experience.',
-      actionItem: 'Complete all six steps of the Rashi profile exercise above. Write it out as a one-page document with: (1) Your three key signs, (2) Elemental distribution, (3) Modality distribution, (4) Your narrative pattern, (5) Your validation scores, and (6) Three practical applications for your life right now.',
-      quiz: {
-        question: 'If someone has no Fixed signs in their three key placements (Sun, Moon, Ascendant), what practical challenge might they face?',
-        options: ['Difficulty starting new projects', 'Difficulty following through and sustaining effort', 'Difficulty adapting to change', 'Difficulty communicating clearly'],
-        correct: 1,
-        explanation: 'Fixed signs (Taurus, Leo, Scorpio, Aquarius) represent sustained effort, persistence, and follow-through. Someone with no Fixed placements may find it naturally harder to stick with things long-term and may need external accountability systems to compensate.'
-      }
+      actionItem: 'Complete all six steps of the Rashi profile exercise above. Write it out as a one-page document with: (1) Your three key signs, (2) Elemental distribution, (3) Modality distribution, (4) Your narrative pattern, (5) Your validation scores, and (6) Three practical applications for your life right now.'
     }
   },
 ];
@@ -2159,29 +2015,6 @@ Notice: 5th house creates → 6th house maintains → 7th house shares → 8th h
 Neglect 5? Life becomes drudgery. Neglect 6? Health and routine collapse. Neglect 7? Isolation. Neglect 8? You avoid necessary transformation and stay stuck.`,
       keyTakeaway: 'Houses 5-8 govern creative expression, daily service, partnerships, and transformation -- the relational arc of growth.',
       actionItem: 'Rate houses 5-8 out of 10. Which needs urgent attention? Schedule one action this week to address it.'
-    }
-  },
-  {
-    id: 'jyot-029',
-    title: 'The Partnership-Transformation Axis',
-    type: 'quiz',
-    duration: 12,
-    xpReward: 100,
-    content: {
-      overview: 'Test your understanding of houses 5-8 and their practical applications.',
-      mainContent: `Let\'s verify your grasp of the relational quadrant.`,
-      keyTakeaway: 'Understanding house functions helps you diagnose life imbalances with precision.',
-      quiz: {
-          question: 'You\'re a high-performing founder who works 80-hour weeks, earns well, but feels no joy and has recurring health issues. Which houses are likely neglected?',
-          options: [
-            '5th (creativity/joy) and 6th (health/routine)',
-            '7th (partnerships) and 8th (transformation)',
-            '1st (self) and 2nd (resources)',
-            '9th (philosophy) and 10th (career)'
-          ],
-          correct: 0,
-          explanation: 'Lack of joy points to 5th house neglect (no creative play). Health issues indicate 6th house neglect (unsustainable routines). High achievement without wellbeing or pleasure is a classic 5-6 imbalance.'
-        }
     }
   },
   {
@@ -2635,29 +2468,6 @@ Layer them. You might launch during a Saturn period (knowing to expect obstacles
 Timing isn\'t about finding the perfect moment. It\'s about knowing what you\'re walking into.`,
       keyTakeaway: 'Fast planets create daily/weekly micro-timing, medium planets shape annual themes, slow planets define multi-year developmental arcs.',
       actionItem: 'Identify one fast, one medium, and one slow cycle affecting you now. How do they layer together?'
-    }
-  },
-  {
-    id: 'jyot-037',
-    title: 'Timing Mastery: When to Act, When to Wait',
-    type: 'quiz',
-    duration: 12,
-    xpReward: 100,
-    content: {
-      overview: 'Test your understanding of planetary cycles and timing decisions.',
-      mainContent: `Time to verify your grasp of timing frameworks.`,
-      keyTakeaway: 'Strategic timing means working WITH cycles, not against them.',
-      quiz: {
-          question: 'You\'re in a 2.5-year Saturn period (obstacles, delays, maturation). You also have a favorable Jupiter window this year. What\'s the smartest strategy?',
-          options: [
-            'Launch during Jupiter window but expect Saturn-style obstacles; build sustainably rather than scaling fast',
-            'Don\'t launch at all -- wait until Saturn period ends',
-            'Ignore Saturn and go all-in on Jupiter opportunities',
-            'Only focus on spirituality until both periods pass'
-          ],
-          correct: 0,
-          explanation: 'You can\'t pause life for 2.5 years. Use Jupiter\'s expansion energy within Saturn\'s constraints -- build solid foundations with realistic expectations, not hyper-growth fantasies. Saturn teaches sustainability.'
-        }
     }
   },
   {
@@ -3264,29 +3074,6 @@ Launch in growth seasons. Rest in decline seasons. Pivot at transition points wh
 Most people do the opposite -- forcing action during rest periods and resting during launch windows. Then wondering why everything is hard.`,
       keyTakeaway: 'Strategic timing means launching during growth phases, resting during decline phases, and pivoting at transitions with clear evidence.',
       actionItem: 'Assess: Are you currently in a launch, rest, or pivot moment? Is your action aligned with that truth?'
-    }
-  },
-  {
-    id: 'jyot-045',
-    title: 'Timing Wisdom Quiz',
-    type: 'quiz',
-    duration: 12,
-    xpReward: 100,
-    content: {
-      overview: 'Test your understanding of muhurta principles and strategic timing.',
-      mainContent: `Let\'s verify your grasp of auspicious timing.`,
-      keyTakeaway: 'Practical timing wisdom means matching action type to favorable conditions and avoiding obvious obstacles.',
-      quiz: {
-          question: 'You want to launch a new business. The date options are: (A) Tuesday waxing Moon, (B) Saturday waning Moon, (C) Thursday waxing Moon. Which is most favorable?',
-          options: [
-            'Thursday waxing Moon -- Jupiter day (growth) + waxing (building)',
-            'Tuesday waxing Moon -- Mars day is best for action',
-            'Saturday waning Moon -- Saturn builds strong foundations',
-            'Doesn\'t matter, just pick convenience'
-          ],
-          correct: 0,
-          explanation: 'Thursday (Jupiter = expansion/fortune) + waxing Moon (building energy) is optimal for business launch. Tuesday is Mars (action/conflict -- less stable). Saturday is Saturn (obstacles/delays). Waning Moon favors releasing, not building.'
-        }
     }
   },
   {
@@ -4004,29 +3791,6 @@ These are Vastu principles restated in modern language.`,
     }
   },
   {
-    id: 'jyot-053',
-    title: 'Vastu Wisdom Quiz',
-    type: 'quiz',
-    duration: 12,
-    xpReward: 100,
-    content: {
-      overview: 'Test your understanding of Vastu principles and their practical applications.',
-      mainContent: `Let\'s verify your grasp of spatial design wisdom.`,
-      keyTakeaway: 'Practical Vastu means applying evidence-based spatial principles without mystical dogma.',
-      quiz: {
-          question: 'Why does Vastu recommend placing your home office or study area in the north part of your home?',
-          options: [
-            'North-facing windows provide consistent, non-glare natural light ideal for focused work',
-            'The north direction contains mystical energy for wealth',
-            'All successful people have north offices',
-            'It balances the fire element in the south'
-          ],
-          correct: 0,
-          explanation: 'In the Northern Hemisphere, north light is indirect and consistent throughout the day -- no harsh glare, ideal for detailed work requiring visual focus. It\'s practical lighting design, not mysticism.'
-        }
-    }
-  },
-  {
     id: 'jyot-054',
     title: 'When Vastu Conflicts with Reality',
     type: 'reflection',
@@ -4508,7 +4272,7 @@ Northwest is the secondary option, offering good ventilation and light without t
   {
     id: 'jyot-061',
     title: 'Workspace & Productivity Zones',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -4526,18 +4290,7 @@ Northwest is the secondary option, offering good ventilation and light without t
 **Color Strategy**: Blues and greens enhance focus and reduce stress. Yellow stimulates creativity and optimism. White provides clarity. Avoid excessive red (increases agitation) or black (can feel oppressive over time). Use color strategically: blue for deep work zones, yellow for brainstorming areas, green for balance.
 
 **Organization**: Keep the northeast corner of your desk clear -- this sector represents clarity and new opportunities. Practically, maintaining one clear zone prevents total clutter takeover and provides space for new projects. Place active projects in the east (momentum), reference materials in the west (completion), and administrative items in the south (stability).`,
-      keyTakeaway: 'Workspace Vastu optimizes productivity through orientation (north/east for light and alertness), desk positioning (solid support behind, open space ahead), and element balance (plants, good lighting, organization).',
-      quiz: {
-          question: 'What are the two most favorable directions for a home office or workspace according to Vastu principles?',
-          options: [
-            'North and East (wealth generation, new beginnings, morning light)',
-            'South and West (stability, completion, afternoon focus)',
-            'Northeast and Southwest (purity and grounding)',
-            'Southeast and Northwest (fire and air elements)'
-          ],
-          correct: 0,
-          explanation: 'North and East are optimal for workspaces. North governs analytical thinking and wealth generation while providing good indirect light. East captures morning light that enhances alertness and creativity. Both orientations support circadian rhythms and productivity.'
-        }
+      keyTakeaway: 'Workspace Vastu optimizes productivity through orientation (north/east for light and alertness), desk positioning (solid support behind, open space ahead), and element balance (plants, good lighting, organization).'
     }
   },
   {
@@ -4746,7 +4499,7 @@ The geometry tends toward stability (squares) and opening (lotus petals), creati
   {
     id: 'jyot-069',
     title: 'Mandala Creation & Geometric Meditation',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -4768,18 +4521,7 @@ Carl Jung extensively explored mandalas, noting their spontaneous appearance in 
 **Digital Mandalas**: Modern tools enable digital mandala creation with perfect mathematical precision. Apps and software can generate symmetrical patterns automatically from your strokes, allowing complex creation without drawing skill. Whether traditional or digital, the contemplative benefits remain -- focused attention, pattern creation, aesthetic satisfaction.
 
 **Integration Practice**: Combine mandala creation with journaling. Create a mandala representing your current psychological state, then write about what emerged. Use color symbolically (red for passion/anger, blue for calm/sadness, yellow for optimism/anxiety, green for growth/envy). The mandala externalizes internal states, making them visible and workable.`,
-      keyTakeaway: 'Mandalas provide flexible geometric meditation tools emphasizing circular symmetry and pattern repetition -- their creation induces flow states, integrates emotions, and trains sustained attention through active contemplative practice.',
-      quiz: {
-          question: 'What distinguishes mandalas from yantras as contemplative geometric tools?',
-          options: [
-            'Mandalas are exclusively Buddhist while yantras are Hindu',
-            'Mandalas emphasize circular symmetry with creative flexibility; yantras use precise geometric forms with specific symbolic meanings',
-            'Mandalas are three-dimensional sculptures; yantras are two-dimensional diagrams',
-            'Mandalas must be created by the practitioner; yantras are always pre-made'
-          ],
-          correct: 1,
-          explanation: 'Mandalas offer creative flexibility within the framework of circular symmetry, while yantras tend toward precise geometric forms with specific symbolic meanings. Both serve contemplative purposes but through different approaches to pattern and structure.'
-        }
+      keyTakeaway: 'Mandalas provide flexible geometric meditation tools emphasizing circular symmetry and pattern repetition -- their creation induces flow states, integrates emotions, and trains sustained attention through active contemplative practice.'
     }
   },
   {
@@ -5022,7 +4764,7 @@ Stay open: some traditional claims may eventually be validated through mechanism
   {
     id: 'jyot-077',
     title: 'Combining Jyotish & Vastu with Other Frameworks',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -5050,18 +4792,7 @@ Traditional element philosophy and modern environmental science converge on simi
 **Yantra Meditation + Mindfulness Practices**: Integrate yantra meditation with established mindfulness techniques. Use yantras as meditation objects within broader practices like MBSR (Mindfulness-Based Stress Reduction) or vipassana. Track meditation benefits using research-validated metrics (attention span, stress markers, emotional regulation) rather than purely subjective impressions.
 
 **Integration Principle**: No single system provides complete answers. Jyotish offers self-knowledge and timing awareness. Vastu offers spatial optimization. Modern psychology provides empirical personality models. Neuroscience explains meditation mechanisms. Productivity science offers execution frameworks. Behavior change research guides habit formation. Use all of them. Test everything. Keep what works. Discard what doesn't. Build a personal system synthesizing the best from multiple traditions.`,
-      keyTakeaway: 'Optimal personal development combines Jyotish/Vastu with modern frameworks -- psychology, goal-setting, productivity science, habit research, environmental design -- creating comprehensive toolkits more powerful than any single system.',
-      quiz: {
-          question: 'How can Jyotish birth chart analysis complement modern personality frameworks like Big Five or Myers-Briggs?',
-          options: [
-            'Jyotish replaces these modern frameworks with more accurate cosmic personality measurement',
-            'Jyotish provides archetypal, developmental, and temporal dimensions while modern frameworks offer empirical validation and research-backed interventions',
-            'They cannot be combined because astrology and psychology use incompatible models',
-            'Modern frameworks should only be used when Jyotish readings are unavailable'
-          ],
-          correct: 1,
-          explanation: 'Jyotish and modern personality psychology can complement each other. Jyotish offers archetypal thinking, developmental stages, and temporal dimensions. Modern psychology provides empirical measurement, statistical validation, and research-backed interventions. Together they create richer self-understanding than either alone.'
-        }
+      keyTakeaway: 'Optimal personal development combines Jyotish/Vastu with modern frameworks -- psychology, goal-setting, productivity science, habit research, environmental design -- creating comprehensive toolkits more powerful than any single system.'
     }
   },
   {

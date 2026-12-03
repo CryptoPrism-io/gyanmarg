@@ -75,18 +75,7 @@ Over the coming levels, you\'ll build a complete technical analysis toolkit:
 
 By the end of this module, you\'ll look at a stock chart and see a story -- one written in the language of supply, demand, and human emotion.`,
       keyTakeaway: 'Technical analysis studies price and volume data to forecast future movements, built on three assumptions: the market discounts everything, price moves in trends, and history repeats itself.',
-      actionItem: 'Open any free charting platform (TradingView, Yahoo Finance) and pull up a chart for a stock or ETF you know (e.g., AAPL, SPY). Just look at it. Notice the peaks, valleys, and overall direction. You\'re already doing technical analysis.',
-      quiz: {
-        question: 'Which of the three core assumptions of technical analysis states that all known information is already reflected in the current price?',
-        options: [
-          'The market discounts everything',
-          'Price moves in trends',
-          'History repeats itself',
-          'Volume confirms price'
-        ],
-        correct: 0,
-        explanation: 'The "market discounts everything" assumption is foundational to TA. It means the current price already incorporates all publicly available information -- earnings, news, sentiment -- making the chart itself the most complete data source.'
-      }
+      actionItem: 'Open any free charting platform (TradingView, Yahoo Finance) and pull up a chart for a stock or ETF you know (e.g., AAPL, SPY). Just look at it. Notice the peaks, valleys, and overall direction. You\'re already doing technical analysis.'
     }
   },
   {
@@ -152,18 +141,7 @@ Here\'s a mental checklist every time you open a chart:
 
 The chart is your battlefield map. Before you can plan a strategy, you need to read the terrain.`,
       keyTakeaway: 'Every price chart has the same anatomy: a price axis (Y), a time axis (X), OHLC price data, a volume panel, and an information display. Master these components and you can read any chart on any platform.',
-      actionItem: 'Open TradingView (free account) and hover your cursor over different candles on any stock chart. Watch the OHLCV information panel update in real time. Toggle between linear and log scale to see the difference.',
-      quiz: {
-        question: 'What does the acronym OHLCV stand for in the context of a price chart\'s information panel?',
-        options: [
-          'Order, Hold, Limit, Cancel, Verify',
-          'Open, High, Low, Close, Volume',
-          'Offer, Hedge, Leverage, Collateral, Value',
-          'Open, Halt, Liquidate, Cover, Volatility'
-        ],
-        correct: 1,
-        explanation: 'OHLCV stands for Open (first price), High (highest price), Low (lowest price), Close (last price), and Volume (total units traded) for each time period. This is the fundamental data set behind every price bar or candlestick.'
-      }
+      actionItem: 'Open TradingView (free account) and hover your cursor over different candles on any stock chart. Watch the OHLCV information panel update in real time. Toggle between linear and log scale to see the difference.'
     }
   },
   {
@@ -252,18 +230,7 @@ Here\'s the practical answer: **start with candlesticks**. They\'re the industry
 
 > "Candlestick charts are not just a charting method; they are a window into market psychology." -- Steve Nison`,
       keyTakeaway: 'Line charts show closing prices only (best for big-picture trends), bar charts show OHLC data compactly, and candlestick charts combine full OHLC data with color-coded visual clarity -- making them the default choice for most traders.',
-      actionItem: 'On TradingView, switch the same chart between Line, Bar, and Candlestick views. Notice how much more information becomes visible when you move from line to candlestick. Pick a volatile day and compare what each chart type reveals.',
-      quiz: {
-        question: 'On a standard candlestick chart, what does a candle with a green (or white) body indicate?',
-        options: [
-          'The stock\'s price decreased during that period',
-          'The stock\'s volume was above average',
-          'The closing price was higher than the opening price',
-          'The stock hit a new all-time high'
-        ],
-        correct: 2,
-        explanation: 'A green (or white) candlestick body means the close was higher than the open -- a bullish period. The body represents the range between open and close, while the wicks show the high and low extremes.'
-      }
+      actionItem: 'On TradingView, switch the same chart between Line, Bar, and Candlestick views. Notice how much more information becomes visible when you move from line to candlestick. Pick a volatile day and compare what each chart type reveals.'
     }
   },
   {
@@ -399,18 +366,7 @@ Before acting on any price signal, ask:
 
 > "Volume is the one truly objective data point. It tells you exactly how many people are putting money behind their conviction." -- Alexander Elder`,
       keyTakeaway: 'Volume confirms price moves -- rising price on rising volume is bullish, rising price on falling volume is a warning. Always check that breakouts are supported by above-average volume, and that pullbacks occur on declining volume.',
-      actionItem: 'On your charting platform, add a 20-period volume moving average to the volume panel. Find a recent breakout on any stock and check: was volume above or below the 20-day average? How did the move perform afterward?',
-      quiz: {
-        question: 'A stock breaks above a key resistance level, but volume is significantly below its 20-day average. What does this suggest?',
-        options: [
-          'The breakout is strongly confirmed and you should buy immediately',
-          'The breakout lacks conviction and may be a false breakout',
-          'Volume is irrelevant to breakout analysis',
-          'The stock is about to gap up the next day'
-        ],
-        correct: 1,
-        explanation: 'A breakout on below-average volume lacks the participation (conviction) to sustain the move. It\'s a classic false-breakout setup. Trustworthy breakouts come with volume surges typically 50%+ above the 20-day average.'
-      }
+      actionItem: 'On your charting platform, add a 20-period volume moving average to the volume panel. Find a recent breakout on any stock and check: was volume above or below the 20-day average? How did the move perform afterward?'
     }
   },
   {
@@ -488,18 +444,7 @@ Understanding this mechanism is crucial because it means support and resistance 
 
 > "The market is an auction, not a store. Prices are discovered, not set." -- Anonymous`,
       keyTakeaway: 'Prices form through the bid-ask mechanism where buyers and sellers negotiate. Market orders guarantee execution but not price; limit orders guarantee price but not execution. The bid-ask spread is the cost of trading immediacy.',
-      actionItem: 'Check the bid-ask spread on three different assets: a large-cap stock (AAPL or MSFT), a small-cap stock, and a cryptocurrency. Compare the spreads. Which is easiest to trade and why?',
-      quiz: {
-        question: 'You place a limit buy order at $50.00 for a stock currently trading at $52.00. What happens?',
-        options: [
-          'The order executes immediately at $52.00',
-          'The order waits until the price drops to $50.00 or lower, then executes',
-          'The order is rejected by the broker',
-          'The order executes at the midpoint of $51.00'
-        ],
-        correct: 1,
-        explanation: 'A limit buy order specifies the maximum price you\'re willing to pay. Since $50.00 is below the current market price of $52.00, the order sits in the order book and only executes if/when the price drops to $50.00 or lower.'
-      }
+      actionItem: 'Check the bid-ask spread on three different assets: a large-cap stock (AAPL or MSFT), a small-cap stock, and a cryptocurrency. Compare the spreads. Which is easiest to trade and why?'
     }
   },
   {
@@ -592,89 +537,6 @@ After a week, you\'ll instinctively know the market\'s mood before you look at a
       keyTakeaway: 'Ticker symbols are the language of markets. Every quote panel tells a story -- price change shows direction, volume shows conviction, the day\'s range shows volatility. Build the habit of reading market data daily.',
       actionItem: 'Right now, look up SPY, QQQ, and VIX on any financial site. Write down: (1) Are they up or down today? (2) Is volume above or below average? (3) Is VIX above or below 20? Do this every morning for one week.'
     }
-  },
-  {
-    id: 'ta-008',
-    title: 'Level 1 Checkpoint: Chart Reading Challenge',
-    type: 'quiz',
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: 'Test your understanding of chart anatomy, chart types, timeframes, volume analysis, the bid-ask spread, and ticker reading with this comprehensive checkpoint.',
-      mainContent: `## Chart Reading Foundations: Putting It All Together
-
-You\'ve covered the essential building blocks of reading any price chart. Before moving on to candlestick patterns, let\'s consolidate what you\'ve learned and test your understanding.
-
-### Quick Review: The Six Pillars of Chart Literacy
-
-**Pillar 1: Chart Anatomy**
-Every chart has a price axis (Y), time axis (X), price data area, volume panel, and information panel (OHLCV). Always check the ticker, timeframe, and scale before analyzing.
-
-**Pillar 2: Chart Types**
-- **Line charts**: Close-only, clean, great for big-picture trend spotting
-- **Bar charts**: Full OHLC data, compact, traditional Western format
-- **Candlestick charts**: Full OHLC data, color-coded bodies, best for pattern recognition -- the industry standard
-
-**Pillar 3: Timeframes**
-Match your timeframe to your trading style. Use multi-timeframe analysis: higher timeframe for trend, primary for setup, lower for entry. Markets are fractal -- patterns repeat across all timeframes.
-
-**Pillar 4: Volume**
-Volume confirms or denies price moves. Healthy trends have expanding volume. Breakouts need above-average volume. Pullbacks should occur on declining volume. A volume climax can signal exhaustion and reversal.
-
-**Pillar 5: Bid-Ask and Order Flow**
-Prices form through the bid-ask mechanism. Market orders guarantee execution; limit orders guarantee price. The spread is the cost of immediacy. Order clusters create support and resistance.
-
-**Pillar 6: Market Data Literacy**
-Read ticker symbols, quote panels, and key indices (SPY, QQQ, VIX) to gauge overall market conditions before analyzing individual charts.
-
-### Self-Assessment Checklist
-
-Rate yourself 1-5 on each skill:
-
-| Skill | Question to Ask Yourself |
-|-------|-------------------------|
-| Chart anatomy | Can I identify every component of a chart within 5 seconds? |
-| Chart types | Can I explain the pros/cons of line, bar, and candlestick? |
-| Timeframes | Do I know which timeframe matches my trading style? |
-| Volume | Can I identify whether volume confirms or denies a price move? |
-| Bid-ask | Can I explain how a market order vs. limit order works? |
-| Ticker reading | Can I extract key information from a quote panel in 10 seconds? |
-
-If you scored 4+ on all six, you\'re ready for Level 2. If any skill is below 3, revisit that lesson before continuing.
-
-### The Transition to Candlestick Patterns
-
-Everything you\'ve learned so far is about **reading the chart**. Level 2 is about **interpreting what individual candles and candle combinations tell you about market psychology**. You\'ll learn that a single candle can reveal whether buyers or sellers are winning the battle, and that specific multi-candle formations predict reversals and continuations with measurable reliability.
-
-The foundation you\'ve built -- understanding chart types, timeframes, volume, and order flow -- is what makes candlestick pattern analysis meaningful. Without this context, patterns are just shapes. With this context, they\'re actionable signals.
-
-> "An investment in knowledge pays the best interest." -- Benjamin Franklin
-
-### Your Checkpoint Challenge
-
-Before proceeding, complete this practical exercise: Open a daily candlestick chart of any S&P 500 stock. In 60 seconds, write down:
-
-1. The current trend direction (up, down, or sideways)
-2. Whether today\'s candle is bullish or bearish
-3. Whether today\'s volume is above or below the 20-day average
-4. The approximate bid-ask spread
-5. The stock\'s distance from its 52-week high
-
-If you can do this in under a minute, you have genuine chart literacy. Welcome to Level 2.`,
-      keyTakeaway: 'Chart literacy combines six skills: reading chart anatomy, choosing the right chart type, selecting appropriate timeframes, interpreting volume, understanding order flow, and reading market data. Master these foundations before moving to pattern recognition.',
-      actionItem: 'Complete the 60-second chart reading challenge described above for three different stocks. Time yourself. If it takes longer than 60 seconds per stock, practice until it doesn\'t.',
-      quiz: {
-        question: 'A swing trader primarily uses daily charts. According to multi-timeframe analysis, which additional timeframes should they check?',
-        options: [
-          '1-minute and 5-minute charts',
-          'Weekly chart (higher) and 4-hour chart (lower)',
-          'Monthly chart and yearly chart',
-          'Only the daily chart is needed'
-        ],
-        correct: 1,
-        explanation: 'Multi-timeframe analysis recommends checking one timeframe higher (weekly, for trend context) and one lower (4-hour, for entry timing) than your primary trading timeframe (daily). This gives you the "map, compass, and magnifying glass" approach.'
-      }
-    }
   }
 ];
 
@@ -755,18 +617,7 @@ Over the next seven lessons, you\'ll master the most reliable patterns in each c
 
 > "The real power of candlestick charts is that they can reveal the emotion behind the price movement." -- Steve Nison`,
       keyTakeaway: 'Every candlestick encodes the emotional battle between buyers and sellers through its body size and wick length. A candle\'s meaning depends entirely on context -- the preceding trend, its location on the chart, and volume. Always wait for confirmation from the next candle.',
-      actionItem: 'Open a daily candlestick chart and examine the last 20 candles. For each one, describe the body-to-wick ratio. Which candles show conviction (long bodies, short wicks)? Which show indecision (short bodies, long wicks)?',
-      quiz: {
-        question: 'A candlestick with a very small body and long wicks on both sides appears after a strong uptrend. What is this candle called and what does it suggest?',
-        options: [
-          'A marubozu -- it confirms the uptrend will continue',
-          'A spinning top -- it signals indecision and possible trend weakening',
-          'A hammer -- it signals a bullish reversal',
-          'An engulfing candle -- it signals strong buying pressure'
-        ],
-        correct: 1,
-        explanation: 'A spinning top (small body, long wicks on both sides) signals indecision -- both buyers and sellers fought but neither won. After a strong uptrend, this warns that bullish momentum may be fading and a reversal or consolidation could follow.'
-      }
+      actionItem: 'Open a daily candlestick chart and examine the last 20 candles. For each one, describe the body-to-wick ratio. Which candles show conviction (long bodies, short wicks)? Which show indecision (short bodies, long wicks)?'
     }
   },
   {
@@ -848,18 +699,7 @@ These are the doji that actually matter. Ignore the rest.
 
 > "The doji tells the trader that the market has moved from a period of certainty to one of uncertainty." -- Steve Nison`,
       keyTakeaway: 'Doji candles signal indecision at a decision point. The Dragonfly Doji (long lower wick) is bullish at the bottom of downtrends; the Gravestone Doji (long upper wick) is bearish at the top of uptrends. Always require confirmation from the next candle before acting.',
-      actionItem: 'Scan through the last 3 months of daily charts on any major stock. Find at least one example of each doji type. For each, note: (1) where it appeared in the trend, (2) what the next candle did, and (3) whether it actually led to a reversal.',
-      quiz: {
-        question: 'A Gravestone Doji appears at the top of a 2-week uptrend, right at a known resistance level, on above-average volume. What is the most appropriate interpretation?',
-        options: [
-          'Strong bullish continuation -- buyers are aggressive',
-          'Meaningless -- doji candles have no predictive value',
-          'Bearish warning -- sellers rejected higher prices at resistance; watch for downside confirmation',
-          'Immediately sell all positions -- the reversal is guaranteed'
-        ],
-        correct: 2,
-        explanation: 'A Gravestone Doji (long upper wick, no lower wick) at the top of an uptrend at resistance on high volume is a strong bearish warning. The long upper wick shows buyers tried to push higher but sellers slammed the price back to the open. Wait for downside confirmation (the next candle closing below the doji\'s low) before acting.'
-      }
+      actionItem: 'Scan through the last 3 months of daily charts on any major stock. Find at least one example of each doji type. For each, note: (1) where it appeared in the trend, (2) what the next candle did, and (3) whether it actually led to a reversal.'
     }
   },
   {
@@ -1048,18 +888,7 @@ When you see an engulfing pattern at one of these locations on above-average vol
 
 > "The engulfing pattern is the market\'s way of saying: the old regime is over, and a new one has begun." -- Gregory Morris`,
       keyTakeaway: 'Engulfing patterns occur when a candle\'s body completely covers the previous candle\'s body. Bullish Engulfing (63% reversal rate) appears after downtrends; Bearish Engulfing (79% reversal rate) appears after uptrends. Quality depends on body size ratio, volume, trend context, and chart location.',
-      actionItem: 'Find one Bullish Engulfing and one Bearish Engulfing pattern on daily charts. For each, score it using the quality checklist (0-6). Did the higher-scoring pattern produce a better reversal?',
-      quiz: {
-        question: 'According to Bulkowski\'s research, which engulfing pattern has the higher reversal rate?',
-        options: [
-          'Bullish Engulfing (at the bottom of downtrends)',
-          'Bearish Engulfing (at the top of uptrends)',
-          'Both have identical reversal rates of 50%',
-          'Neither is statistically significant'
-        ],
-        correct: 1,
-        explanation: 'Bearish Engulfing patterns at the top of uptrends have a 79% reversal rate -- significantly higher than the Bullish Engulfing\'s 63%. This asymmetry exists because fear (selling) tends to be a more powerful and sudden emotion than greed (buying).'
-      }
+      actionItem: 'Find one Bullish Engulfing and one Bearish Engulfing pattern on daily charts. For each, score it using the quality checklist (0-6). Did the higher-scoring pattern produce a better reversal?'
     }
   },
   {
@@ -1147,18 +976,7 @@ In stock markets, gaps between Candles 1-2 and 2-3 are common because of overnig
 
 > "The Morning Star is hope emerging from despair. The Evening Star is fear descending on complacency." -- Steve Nison`,
       keyTakeaway: 'Morning Star (78% bullish reversal rate) and Evening Star (72% bearish reversal rate) are three-candle patterns showing trend continuation, indecision, and reversal. The Doji Star variant is even stronger. Look for volume expansion on the third candle to confirm the new trend.',
-      actionItem: 'Search for a Morning Star or Evening Star on any daily chart from the past 6 months. Verify all three candles meet the criteria. Check if volume expanded on Candle 3. Note what happened in the 5 days after the pattern completed.',
-      quiz: {
-        question: 'In a Morning Star pattern, which candle is the "star" and what does it signal?',
-        options: [
-          'Candle 1 -- it signals the downtrend is strong',
-          'Candle 2 -- it signals indecision and a potential shift in the balance of power',
-          'Candle 3 -- it signals the bullish reversal is confirmed',
-          'There is no specific "star" candle in the formation'
-        ],
-        correct: 1,
-        explanation: 'Candle 2 is the "star" -- the small-bodied candle between the bearish Candle 1 and bullish Candle 3. It signals the critical moment of indecision where sellers lose momentum and the balance of power begins to shift. The pattern is named after the morning star (Venus), which appears just before sunrise.'
-      }
+      actionItem: 'Search for a Morning Star or Evening Star on any daily chart from the past 6 months. Verify all three candles meet the criteria. Check if volume expanded on Candle 3. Note what happened in the 5 days after the pattern completed.'
     }
   },
   {
@@ -1373,135 +1191,7 @@ These "degraded" patterns actually flip the meaning: what looks bullish on the s
 
 > "Three soldiers marching in step tell you the army has discipline. Three soldiers stumbling tell you the army is about to break." -- Trading proverb`,
       keyTakeaway: 'Three White Soldiers (82% bullish reversal rate) and Three Black Crows (78% bearish reversal rate) are among the most reliable candlestick patterns. Look for three consecutive candles with long bodies, small wicks, progressive closes, and ideally increasing volume. Watch for "advance block" degradation where bodies shrink and wicks grow.',
-      actionItem: 'Scan the last 6 months of SPY or QQQ daily charts for Three White Soldiers or Three Black Crows. When you find one, check: (1) Were all three bodies similar in size? (2) Were upper/lower wicks small? (3) Was volume increasing? Score the pattern quality.',
-      quiz: {
-        question: 'You spot three consecutive bullish candles after a downtrend, but the second and third candles have progressively smaller bodies and longer upper wicks. What is this pattern called?',
-        options: [
-          'Three White Soldiers -- a strong bullish reversal signal',
-          'An Advance Block -- a warning that bullish momentum is fading',
-          'A Morning Star -- a three-candle reversal pattern',
-          'A Bullish Harami -- a continuation signal'
-        ],
-        correct: 1,
-        explanation: 'An Advance Block occurs when three bullish candles show progressively shrinking bodies and growing upper wicks. Unlike true Three White Soldiers (uniform bodies, tiny wicks), the Advance Block reveals that buyers are losing steam with each candle -- the "soldiers" are stumbling, and the rally may be about to fail.'
-      }
-    }
-  },
-  {
-    id: 'ta-016',
-    title: 'Level 2 Checkpoint: Pattern Recognition Drill',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 100,
-    content: {
-      overview: 'Test your ability to identify, classify, and assess the reliability of all the candlestick patterns covered in Level 2 through scenario-based challenges.',
-      mainContent: `## Candlestick Pattern Mastery: The Acid Test
-
-You\'ve now learned the most important candlestick patterns used by professional traders worldwide. Let\'s consolidate everything and test whether you can apply these patterns in realistic scenarios.
-
-### The Complete Pattern Reference
-
-**Single-Candle Patterns:**
-
-| Pattern | Key Feature | Bullish/Bearish | Reversal Rate |
-|---------|------------|----------------|---------------|
-| Standard Doji | No body, equal wicks | Context-dependent | ~50% |
-| Long-Legged Doji | No body, long wicks | Context-dependent | ~55% |
-| Dragonfly Doji | T-shape (long lower wick) | Bullish at bottom | ~57% |
-| Gravestone Doji | Inverted T (long upper wick) | Bearish at top | ~51% |
-| Hammer | Small body, long lower wick at bottom | Bullish | ~60% |
-| Hanging Man | Small body, long lower wick at top | Bearish | ~59% |
-| Shooting Star | Small body, long upper wick at top | Bearish | ~59% |
-
-**Two-Candle Patterns:**
-
-| Pattern | Key Feature | Bullish/Bearish | Reversal Rate |
-|---------|------------|----------------|---------------|
-| Bullish Engulfing | Green body covers entire red body | Bullish | ~63% |
-| Bearish Engulfing | Red body covers entire green body | Bearish | ~79% |
-| Bullish Harami | Small green body inside large red body | Bullish (weak) | ~53% |
-| Bearish Harami | Small red body inside large green body | Bearish (weak) | ~53% |
-
-**Three-Candle Patterns:**
-
-| Pattern | Key Feature | Bullish/Bearish | Reversal Rate |
-|---------|------------|----------------|---------------|
-| Morning Star | Bearish + Star + Bullish | Bullish | ~78% |
-| Evening Star | Bullish + Star + Bearish | Bearish | ~72% |
-| Three White Soldiers | 3 progressive bullish candles | Bullish | ~82% |
-| Three Black Crows | 3 progressive bearish candles | Bearish | ~78% |
-
-### The Pattern Hierarchy
-
-Based on statistical reliability, here\'s how to prioritize patterns:
-
-**Tier 1 (Most Reliable -- 75%+ reversal rate):**
-- Three White Soldiers (82%)
-- Bearish Engulfing (79%)
-- Three Black Crows (78%)
-- Morning Star (78%)
-
-**Tier 2 (Reliable -- 60-74% reversal rate):**
-- Evening Star (72%)
-- Bullish Engulfing (63%)
-- Hammer (60%)
-
-**Tier 3 (Moderate -- 50-59% reversal rate):**
-- Shooting Star (59%)
-- Hanging Man (59%)
-- Dragonfly Doji (57%)
-- Harami patterns (53%)
-- Gravestone Doji (51%)
-
-### The Five-Point Confirmation Framework
-
-Before trading any candlestick pattern, run through this checklist:
-
-1. **Trend**: Is there a clear preceding trend? (Reversal patterns need a trend to reverse)
-2. **Location**: Is the pattern at a meaningful level (support, resistance, moving average)?
-3. **Volume**: Does volume support the pattern (expanding on the signal candle)?
-4. **Pattern quality**: Does the pattern meet all structural requirements (body size, wick ratios)?
-5. **Confirmation**: Does the next candle confirm the pattern\'s direction?
-
-A pattern that passes all five checks is high-probability. A pattern that fails two or more checks is noise.
-
-### Scenario Challenge
-
-**Scenario 1:** A stock has been falling for 3 weeks. At a known support level, you see a candle with a tiny body, no upper wick, and a lower wick that\'s 3x the body length. Volume is 1.8x the 20-day average. The next day opens with a gap up and closes bullish.
-
-**Analysis:** This is a **Hammer** at support on high volume with bullish confirmation. Tier 2 pattern (60% base rate), but the strong location, volume, and confirmation push the probability higher. This is a high-quality buy signal.
-
-**Scenario 2:** After a 2-month uptrend, you see a long green candle, followed by a small doji that gaps up, followed by a long red candle that closes below the midpoint of Candle 1. Volume spikes on Candle 3.
-
-**Analysis:** This is an **Evening Doji Star** -- the enhanced version of the Evening Star (72% base rate). The doji makes it even more reliable. The volume spike on Candle 3 confirms that sellers are serious. This is a high-quality sell/short signal.
-
-**Scenario 3:** You see a Bearish Harami in the middle of a sideways range, on below-average volume, with no clear preceding uptrend.
-
-**Analysis:** This fails three of the five confirmation checks (no trend, poor location, weak volume). The pattern is **noise** -- ignore it.
-
-### Your Level 2 Graduation Challenge
-
-Over the next 5 trading days, keep a simple log:
-
-| Date | Ticker | Pattern Spotted | Trend | Location | Volume | Confirmed? | Outcome |
-|------|--------|----------------|-------|----------|--------|------------|---------|
-
-The goal isn\'t to trade these patterns yet -- it\'s to **train your eye** to recognize them in real time and evaluate their quality using the five-point framework.
-
-> "An amateur sees a candle. A professional sees a story." -- Market wisdom`,
-      keyTakeaway: 'The most reliable candlestick patterns are Three White Soldiers (82%), Bearish Engulfing (79%), Three Black Crows (78%), and Morning Star (78%). Always validate patterns using the five-point framework: trend, location, volume, pattern quality, and confirmation. Context transforms a shape on a chart into an actionable signal.',
-      actionItem: 'Start your 5-day Pattern Spotting Log. Each day, scan 5-10 daily stock charts and record every candlestick pattern you find. Score each one using the five-point framework. At the end of the week, review which patterns led to actual follow-through.',
-      quiz: {
-        question: 'You find a Bullish Engulfing pattern after a downtrend, but it occurs in the middle of a wide trading range (not at support), volume is below average, and the next candle is a small doji. How would you assess this setup?',
-        options: [
-          'High-probability buy signal -- Bullish Engulfing patterns are always reliable',
-          'Low-quality signal -- it fails the location, volume, and confirmation checks',
-          'Moderate signal -- the pattern structure alone is enough to trade',
-          'This is actually a Bearish Engulfing pattern'
-        ],
-        correct: 1,
-        explanation: 'Despite being a valid Bullish Engulfing pattern structurally, it fails three of the five confirmation checks: poor location (middle of range, not at support), weak volume (below average), and no bullish confirmation (doji is indecision, not confirmation). A pattern that fails this many checks is low-quality and should be skipped.'
-      }
+      actionItem: 'Scan the last 6 months of SPY or QQQ daily charts for Three White Soldiers or Three Black Crows. When you find one, check: (1) Were all three bodies similar in size? (2) Were upper/lower wicks small? (3) Was volume increasing? Score the pattern quality.'
     }
   }
 ];
@@ -1627,18 +1317,7 @@ A trendline break does **not** automatically mean the trend has reversed. It mea
 
 **External trendlines** connect the absolute highs or lows. **Internal trendlines** cut through some price action to capture the majority of touches. Internal trendlines often have more predictive power because they reflect the consensus of the market, not the extremes.`,
       keyTakeaway: 'Trendlines are diagonal support and resistance that reveal trend direction and speed. A valid trendline needs at least two touches, and steeper angles are less sustainable. Trendline breaks signal a change in trend speed, not necessarily a reversal.',
-      actionItem: 'On a daily chart of a trending stock, draw both the steepest trendline and the shallowest trendline you can find. Notice how the steep one breaks first while the shallow one holds longer.',
-      quiz: {
-        question: 'A stock\u2019s trendline angle increases from 30 degrees to 65 degrees over several weeks. What does this most likely indicate?',
-        options: [
-          'The trend is becoming unsustainable and a correction is likely',
-          'The trend is getting stronger and will continue indefinitely',
-          'The stock is entering a sideways consolidation',
-          'Volume is declining and the stock will gap down'
-        ],
-        correct: 0,
-        explanation: 'Trendlines steeper than 60 degrees are considered parabolic and unsustainable. When a trend accelerates to this degree, it almost always ends with a sharp correction or reversal back to a more sustainable angle.'
-      }
+      actionItem: 'On a daily chart of a trending stock, draw both the steepest trendline and the shallowest trendline you can find. Notice how the steep one breaks first while the shallow one holds longer.'
     }
   },
   {
@@ -1775,18 +1454,7 @@ When multiple Fibonacci levels from different swings land in the same price zone
 3. **Forcing Fibonacci onto every move**: Not every move retraces to a clean Fibonacci level—and that\'s fine
 4. **Ignoring the trend**: Fibonacci retracements measure pullbacks within a trend, not reversals against a trend`,
       keyTakeaway: 'Fibonacci retracement levels (38.2%, 50%, 61.8%) predict where pullbacks within a trend are likely to end. They work best when combined with other technical evidence like horizontal support or trendlines. Always draw from significant swing points, not minor moves.',
-      actionItem: 'Find a stock that recently made a strong move up or down. Apply the Fibonacci retracement tool from the swing low to the swing high (or vice versa). Note which Fibonacci level price is currently nearest. Did the pullback stall at one of the key levels?',
-      quiz: {
-        question: 'A stock rallies from $80 to $120, then pulls back. At which Fibonacci retracement level would you most expect the trend to hold if it\u2019s a healthy uptrend?',
-        options: [
-          'The 78.6% level ($88.56)',
-          'The 61.8% level ($95.28)',
-          'The 38.2% level ($104.72)',
-          'The 23.6% level ($110.56)'
-        ],
-        correct: 2,
-        explanation: 'The 38.2% retracement of a $40 move is $15.28, putting the level at $104.72. In a strong, healthy uptrend, the 38.2% retracement is the most common pullback level. If price holds here with a bullish candle, it signals the trend remains strong.'
-      }
+      actionItem: 'Find a stock that recently made a strong move up or down. Apply the Fibonacci retracement tool from the swing low to the swing high (or vice versa). Note which Fibonacci level price is currently nearest. Did the pullback stall at one of the key levels?'
     }
   },
   {
@@ -1855,18 +1523,7 @@ Always know the structure on at least two timeframes:
 - **Higher timeframe** for overall direction
 - **Trading timeframe** for entry/exit timing`,
       keyTakeaway: 'Market structure is defined by the sequence of swing highs and lows: higher highs and higher lows mean bullish, lower highs and lower lows mean bearish. Watch for Break of Structure (BOS) and Change of Character (ChoCH) to spot trend transitions early.',
-      actionItem: 'Take any chart and label the last 6 swing highs and swing lows as HH, HL, LH, or LL. Determine the current market structure. Then find the most recent BOS or ChoCH event and note what happened afterward.',
-      quiz: {
-        question: 'A stock in an uptrend has been making higher highs and higher lows. Price then drops below the most recent higher low. What is this event called?',
-        options: [
-          'A golden cross',
-          'A Change of Character (ChoCH)',
-          'A Break of Structure (BOS)',
-          'A Fibonacci retracement'
-        ],
-        correct: 2,
-        explanation: 'When price violates the most recent higher low in an uptrend, it\u2019s called a Break of Structure (BOS). This is the first warning sign that bullish structure is weakening. A full Change of Character (ChoCH) requires the subsequent formation of a lower high to confirm the structural shift.'
-      }
+      actionItem: 'Take any chart and label the last 6 swing highs and swing lows as HH, HL, LH, or LL. Determine the current market structure. Then find the most recent BOS or ChoCH event and note what happened afterward.'
     }
   },
   {
@@ -2117,18 +1774,7 @@ Combine all your work into a single analysis.
 
 Save your analysis. Check back in one week and one month. Which levels held? Which broke? What did you miss? This review process is how you calibrate your eye for future analysis.`,
       keyTakeaway: 'Real skill in technical analysis comes from integrating all structural tools into a single, clean analysis. The best traders don\u2019t use indicators as crutches\u2014they read the price map first and only add indicators for confirmation.',
-      actionItem: 'Complete the full challenge on a chart of your choice. Spend at least 30 minutes. Take a screenshot of your finished analysis and save it with today\u2019s date. Review it in one week to see how your levels performed.',
-      quiz: {
-        question: 'You\u2019ve drawn a chart with 15 horizontal levels, 4 trendlines, 3 Fibonacci grids, and 6 supply/demand zones. What is the most likely problem with this analysis?',
-        options: [
-          'You need to add more tools for better accuracy',
-          'The chart is overcrowded and you cannot make clear decisions from it',
-          'You should only use Fibonacci and nothing else',
-          'Supply/demand zones and horizontal levels should never be combined'
-        ],
-        correct: 1,
-        explanation: 'An overcrowded chart creates analysis paralysis. The goal is to identify the 3-5 highest-confluence levels, not to mark every possible level. If your chart looks like a barcode, strip it back to only the levels confirmed by multiple tools.'
-      }
+      actionItem: 'Complete the full challenge on a chart of your choice. Spend at least 30 minutes. Take a screenshot of your finished analysis and save it with today\u2019s date. Review it in one week to see how your levels performed.'
     }
   }
 ];
@@ -2282,18 +1928,7 @@ In an uptrend, watch for **pullbacks to the 20 or 50 EMA** as buying opportuniti
 
 This "MA bounce" pattern is one of the most reliable setups in all of technical analysis because it combines trend direction with a precise entry level.`,
       keyTakeaway: 'The 50, 100, and 200-day moving averages serve as institutional anchors. Price above the 200-day is bullish; below is bearish. The stacking order of these MAs reveals trend strength, and pullbacks to key MAs in a trend offer high-probability entry points.',
-      actionItem: 'Add the 50-day SMA (blue), 100-day SMA (orange), and 200-day SMA (red) to a daily chart of the S&P 500. Note the current stack order. Is it bullish, bearish, or tangled? Find the last time price bounced off the 50-day or 200-day SMA.',
-      quiz: {
-        question: 'On a daily chart, the 50-day SMA is above the 100-day SMA, which is above the 200-day SMA, and all three are rising. Price is above all three. What does this indicate?',
-        options: [
-          'The market is in a strong downtrend',
-          'The market is ranging with no clear direction',
-          'The market is in a strong uptrend with all moving averages confirming',
-          'A crash is imminent because the market is overextended'
-        ],
-        correct: 2,
-        explanation: 'When price is above all three major MAs and they are stacked in order (50 > 100 > 200) with all rising, it confirms a strong uptrend. This "perfect stack" is the most bullish moving average configuration and favors trend-following long strategies.'
-      }
+      actionItem: 'Add the 50-day SMA (blue), 100-day SMA (orange), and 200-day SMA (red) to a daily chart of the S&P 500. Note the current stack order. Is it bullish, bearish, or tangled? Find the last time price bounced off the 50-day or 200-day SMA.'
     }
   },
   {
@@ -2362,18 +1997,7 @@ While the 50/200 gets the headlines, other crossovers are useful for different t
 
 The MACD indicator is essentially a moving average crossover system. The MACD line is the difference between the 12-period and 26-period EMAs. When it crosses its signal line (9-period EMA of the MACD), it\'s a crossover signal on a faster timeframe. Understanding MAs deeply means you already understand the foundation of MACD.`,
       keyTakeaway: 'The golden cross (50 SMA above 200 SMA) signals a bullish regime shift; the death cross signals bearish. These are lagging but powerful confirmation signals. They work best in trending markets and should be filtered with slope, volume, and market structure context to avoid whipsaws.',
-      actionItem: 'Find the last golden cross and death cross on the S&P 500 daily chart. Note the date of each and then check what price did in the following 3 months. Was the signal accurate? Was there lag?',
-      quiz: {
-        question: 'The 50-day SMA has just crossed below the 200-day SMA (death cross), but the 200-day SMA is still rising. What does this likely mean?',
-        options: [
-          'A severe bear market has begun',
-          'The signal may be weaker because the long-term trend is still up',
-          'You should immediately sell everything and go to cash',
-          'The golden cross will happen tomorrow'
-        ],
-        correct: 1,
-        explanation: 'A death cross where the 200-day SMA is still rising suggests the longer-term trend hasn\u2019t turned bearish yet. This often occurs during temporary corrections within an uptrend, making the death cross weaker and more prone to being a false signal. Slope context matters.'
-      }
+      actionItem: 'Find the last golden cross and death cross on the S&P 500 daily chart. Note the date of each and then check what price did in the following 3 months. Was the signal accurate? Was there lag?'
     }
   },
   {
@@ -2550,18 +2174,7 @@ Markets trend only about 20-30% of the time. They spend the remaining 70-80% in 
 
 Patience during ranges is not passive—it\'s strategic. You\'re preserving your capital and mental energy for the trending periods where the real opportunities emerge.`,
       keyTakeaway: 'Markets exist in three regimes: trending up, trending down, or ranging. Using the wrong strategy for the current regime is the primary cause of trading losses. Combine market structure, moving average position, MA slope, and higher timeframe analysis to correctly identify the regime before choosing your strategy.',
-      actionItem: 'Open the daily chart of any stock or index. Using the 200-day SMA slope and price position, categorize the current regime as bullish, bearish, or neutral. Then check the weekly chart—does it confirm or contradict your daily assessment? Write down your regime classification and review it weekly.',
-      quiz: {
-        question: 'Markets spend approximately what percentage of time in a trending state versus ranging?',
-        options: [
-          '70% trending, 30% ranging',
-          '50% trending, 50% ranging',
-          '20-30% trending, 70-80% ranging',
-          '90% trending, 10% ranging'
-        ],
-        correct: 2,
-        explanation: 'Markets spend roughly 70-80% of the time in ranges or transitions and only 20-30% in clear trends. This is why patience and capital preservation during ranging periods is crucial—the big profits come from the minority of time when markets are genuinely trending.'
-      }
+      actionItem: 'Open the daily chart of any stock or index. Using the 200-day SMA slope and price position, categorize the current regime as bullish, bearish, or neutral. Then check the weekly chart—does it confirm or contradict your daily assessment? Write down your regime classification and review it weekly.'
     }
   },
   {
@@ -2831,18 +2444,7 @@ The best traders don\'t trade every day. They analyze every day, but they only d
 
 Markets will always be there tomorrow. Your capital might not be if you force trades in unfavorable conditions.`,
       keyTakeaway: 'A complete trading analysis combines moving average stack order, ADX regime identification, multi-timeframe alignment, and precise entry planning. The goal is not to find a trade at all costs—it is to determine whether conditions favor a trade and, if so, to define exact entry, stop, and target levels.',
-      actionItem: 'Complete the full challenge with a real market. Document everything in a trading journal. Review your analysis in one week to see what happened. The practice of writing down your reasoning, then comparing it against reality, is the single fastest way to improve as a technical analyst.',
-      quiz: {
-        question: 'You complete your analysis and find the weekly trend is bullish, the daily shows a pullback to the 50 SMA, but ADX is at 15 and falling. What is the most appropriate action?',
-        options: [
-          'Go all-in on the long trade since the weekly trend is bullish',
-          'Short the market since ADX is falling',
-          'Reduce position size or wait, since low ADX suggests the trend lacks strength and whipsaw risk is high',
-          'Switch to a 1-minute chart for a better entry'
-        ],
-        correct: 2,
-        explanation: 'An ADX of 15 means the market is in a ranging or weakly trending regime. Even though the weekly chart is bullish and the daily shows a pullback to the 50 SMA (normally a good setup), the low ADX warns that trend-following setups have lower reliability in this environment. The smart move is to reduce position size or wait for ADX to rise above 20-25 before committing capital.'
-      }
+      actionItem: 'Complete the full challenge with a real market. Document everything in a trading journal. Review your analysis in one week to see what happened. The practice of writing down your reasoning, then comparing it against reality, is the single fastest way to improve as a technical analyst.'
     }
   }
 ];
@@ -2992,17 +2594,6 @@ The bearish version is the mirror image with the 70 level.
 > "The RSI is not a standalone system. It is a tool that tells you the character of the current price action." -- J. Welles Wilder`,
       keyTakeaway: 'RSI measures the relative strength of recent gains versus losses on a 0-100 scale. Overbought (70+) and oversold (30-) readings indicate momentum extremes, NOT automatic trade signals -- always combine RSI with price context, support/resistance, and the prevailing trend.',
       actionItem: `On your favorite stock chart, set up RSI with 14 periods. Find the last three times RSI crossed below 30 or above 70. For each, note whether the price immediately reversed or whether RSI stayed extreme for an extended period. This exercise builds your intuition for when RSI extremes matter and when they don\'t.`,
-      quiz: {
-        question: 'What does an RSI reading of 75 tell you about a stock?',
-        options: [
-          'You should immediately sell the stock',
-          'Recent gains have significantly outpaced recent losses',
-          'The stock price will reverse within 24 hours',
-          'The stock is fundamentally overvalued'
-        ],
-        correct: 1,
-        explanation: 'RSI measures the ratio of recent gains to recent losses. A reading of 75 means upward momentum has been strong, but it does NOT mean you should sell -- in strong uptrends, RSI can remain elevated for extended periods. Context and additional confirmation are always required.',
-      },
     },
   },
   {
@@ -3087,17 +2678,6 @@ Most traders focus on the crossovers and ignore the histogram. This is a mistake
 > "The MACD is deceptively simple. It combines trend identification and momentum measurement in one elegant indicator." -- Gerald Appel`,
       keyTakeaway: 'The MACD combines two exponential moving averages to create a trend-momentum hybrid indicator. The MACD line shows trend direction, the signal line provides entry/exit triggers, and the histogram reveals momentum acceleration -- making it one of the most versatile tools in technical analysis.',
       actionItem: 'Open any trending stock chart and add MACD with default settings (12, 26, 9). Identify the last three Signal Line crossovers. For each, note: (1) Did the histogram start shrinking before the crossover? (2) Was the crossover above or below zero? (3) How much price movement followed? This will train you to read MACD signals in context.',
-      quiz: {
-        question: 'What does the MACD histogram represent?',
-        options: [
-          'The difference between the MACD line and the signal line',
-          'The volume of shares traded',
-          'The distance between price and the 200-day moving average',
-          'The number of days since the last trend change'
-        ],
-        correct: 0,
-        explanation: 'The MACD histogram plots the difference between the MACD line and the Signal line. When the histogram is shrinking, it signals that momentum is fading -- often predicting a crossover before it actually occurs.',
-      },
     },
   },
   {
@@ -3171,17 +2751,6 @@ The stochastic oscillator shines in specific situations:
 > "The stochastic doesn\'t follow price, and it doesn\'t follow volume. It follows the speed or momentum of price." -- George Lane`,
       keyTakeaway: 'The stochastic oscillator measures where price closes relative to its recent high-low range. It excels in range-bound markets and mean-reversion strategies, using the %K and %D crossover system to generate buy and sell signals at overbought (80+) and oversold (20-) extremes.',
       actionItem: 'Add a slow stochastic (14, 3, 3) to a stock that has been trading in a range for at least a month. Identify instances where %K crossed %D below 20 or above 80. Count how many of these signals resulted in profitable short-term reversals versus false signals. Calculate your hypothetical win rate.',
-      quiz: {
-        question: 'In which market condition does the stochastic oscillator perform best?',
-        options: [
-          'Strong trending markets with clear direction',
-          'Range-bound, sideways markets',
-          'Markets with extremely low volume',
-          'Markets experiencing a crash'
-        ],
-        correct: 1,
-        explanation: 'The stochastic oscillator was designed to measure where price closes within its recent range, making it ideal for range-bound markets where prices oscillate between support and resistance. In strong trending markets, it tends to generate premature reversal signals.',
-      },
     },
   },
   {
@@ -3262,17 +2831,6 @@ Hidden divergence signals **trend continuation** -- the existing trend is about 
 - **Stochastic**: Best for short-term divergence in range-bound markets`,
       keyTakeaway: 'Divergence occurs when price and a momentum indicator move in opposite directions. Regular divergence warns of trend reversals (price makes a new extreme, indicator does not), while hidden divergence signals trend continuation. Always confirm divergence with additional price action before trading.',
       actionItem: 'Open a daily chart of a major index (S&P 500, NASDAQ, or any stock you trade). Add RSI 14. Scan the past year for at least one regular divergence and one hidden divergence. For each, note: (1) How far in advance the divergence appeared before the price reacted, (2) Whether additional confirmation was present (candlestick pattern, support/resistance), (3) How large the subsequent move was.',
-      quiz: {
-        question: 'What is bullish regular divergence?',
-        options: [
-          'Price makes a higher high while the indicator makes a higher high',
-          'Price makes a lower low while the indicator makes a higher low',
-          'Price makes a higher low while the indicator makes a lower low',
-          'Price and the indicator move in the same direction'
-        ],
-        correct: 1,
-        explanation: 'Bullish regular divergence occurs when price makes a lower low but the momentum indicator makes a higher low. This shows that selling pressure is diminishing despite lower prices, signaling a potential reversal to the upside.',
-      },
     },
   },
   {
@@ -3354,17 +2912,6 @@ Follow these steps on a chart of your choice:
 > "I only trade overbought/oversold signals when at least TWO of these three conditions are present: (1) confluence with a key price level, (2) a reversal candlestick, (3) divergence."`,
       keyTakeaway: 'Static overbought (70) and oversold (30) levels are too simplistic for real trading. Use dynamic thresholds that adapt to the current market regime, and only act on extreme readings when confirmed by price level confluence, reversal candlesticks, or momentum divergence.',
       actionItem: 'Using the dynamic threshold table, analyze the current RSI reading on three assets you follow. For each, determine: (1) the current market regime (based on the 50-day MA), (2) the appropriate OB/OS thresholds, and (3) whether the current RSI reading is actionable or neutral under the dynamic framework.',
-      quiz: {
-        question: 'In a strong uptrend, what is the most useful dynamic "oversold" zone for RSI?',
-        options: [
-          'Below 30, the standard textbook level',
-          'Below 20, using an even more extreme threshold',
-          'Around 40-50, adjusted for the bullish regime',
-          'RSI is useless in uptrends'
-        ],
-        correct: 2,
-        explanation: 'In a strong uptrend, RSI typically oscillates between 40 and 90. The dynamic oversold zone shifts to 40-50 because in a bull market, RSI rarely reaches the traditional 30 level. Waiting for 30 means missing most buying opportunities.',
-      },
     },
   },
   {
@@ -3455,17 +3002,6 @@ Rate each trade setup on a simple 1-5 scale:
 > "The goal is not to find the perfect indicator. It\'s to build a system where multiple imperfect indicators confirm each other." -- Alexander Elder`,
       keyTakeaway: 'Effective momentum analysis combines indicators that measure different dimensions: MACD for trend direction, RSI for momentum condition, and stochastic for entry timing. Avoid redundant combinations that measure the same thing, and use a confirmation score to rate setup quality before risking capital.',
       actionItem: 'Set up a chart with MACD, RSI, and slow stochastic. Scan through the last 3 months and find at least two instances where all three filters aligned (MACD direction + RSI condition + stochastic entry trigger). Document the setups and their outcomes. Then find two instances where the indicators conflicted and note what happened -- this builds your skill in reading multi-indicator disagreement.',
-      quiz: {
-        question: 'Why is combining RSI with the stochastic oscillator considered a redundant combination?',
-        options: [
-          'They use different mathematical formulas',
-          'They both measure momentum oscillation in similar ways, providing overlapping information',
-          'One is a leading indicator and the other is lagging',
-          'They cannot be displayed on the same chart'
-        ],
-        correct: 1,
-        explanation: 'RSI and the stochastic oscillator both measure momentum as oscillators between fixed bounds. While their calculations differ slightly, they provide largely overlapping information. A better approach is combining indicators that measure different dimensions -- such as trend (MACD), momentum extreme (RSI), and entry timing (stochastic).',
-      },
     },
   },
   {
@@ -3539,17 +3075,6 @@ Check your primary asset right now. Is it trending or ranging? This determines w
 Your goal is not to master every indicator setting -- it\'s to build a **repeatable system** that you trust and can execute consistently under pressure. The best indicator settings are the ones you\'ve tested, understood, and committed to following.`,
       keyTakeaway: 'Optimize momentum indicator settings to match your specific trading timeframe and style, but beware of curve-fitting to past data. The best settings are ones that work across multiple assets and time periods, not ones that look perfect on a single historical chart. Build a personal momentum playbook with clear rules you can execute under pressure.',
       actionItem: 'Write out your personal momentum playbook by answering all five reflection questions. Then define three specific rules: (1) your standard indicator settings and why, (2) your minimum confirmation requirement for entering a trade, (3) the one momentum mistake you will not repeat. Pin this playbook next to your trading screen.',
-      quiz: {
-        question: 'What is curve-fitting in the context of indicator optimization?',
-        options: [
-          'Using curved lines instead of straight lines on charts',
-          'Optimizing indicator settings to perfectly match past data, which then fails on future data',
-          'A technique for smoothing indicator signals',
-          'Adjusting chart zoom levels to see more data'
-        ],
-        correct: 1,
-        explanation: 'Curve-fitting means tweaking indicator settings until they produce perfect historical results, but those over-optimized settings typically fail going forward because they captured random noise rather than genuine market patterns. Guard against it by testing across multiple assets and using out-of-sample validation.',
-      },
     },
   },
 ];
@@ -3728,17 +3253,6 @@ The trader watching OBV positioned before the breakout. The trader watching only
 - **Best combined with**: Price patterns, support/resistance, and at least one momentum indicator`,
       keyTakeaway: 'On-Balance Volume (OBV) is a cumulative volume indicator that reveals accumulation and distribution before price reacts. When OBV diverges from price -- rising while price is flat or falling -- it signals that smart money is accumulating, often weeks before a breakout occurs.',
       actionItem: 'Add OBV to three stocks on your watchlist. For each, compare the OBV trend to the price trend over the last 3 months. Flag any stock where OBV is trending in a different direction than price -- this divergence may signal an upcoming move. Set an alert for when price confirms the OBV direction.',
-      quiz: {
-        question: 'What does it mean when OBV is rising but the stock price is flat or declining?',
-        options: [
-          'The indicator is broken and should be reset',
-          'Smart money is quietly accumulating (buying) the stock before a potential move higher',
-          'The stock is about to crash because volume is increasing',
-          'There is no meaningful interpretation for this pattern'
-        ],
-        correct: 1,
-        explanation: 'When OBV rises while price remains flat or declines, it indicates accumulation -- institutional investors are quietly buying shares. The rising OBV shows that volume on up days exceeds volume on down days, suggesting buying pressure that has not yet been reflected in price.',
-      },
     },
   },
   {
@@ -3826,17 +3340,6 @@ Anchored VWAP from key events acts as powerful support and resistance on higher 
 > "VWAP is not just an indicator -- it\'s the price that institutions are actively defending or attacking. Trade accordingly." -- Professional trading desk axiom`,
       keyTakeaway: 'VWAP (Volume-Weighted Average Price) represents the average price all participants paid today, making it the institutional benchmark for execution quality. Price above VWAP is bullish, below is bearish. Institutions actively buy dips to VWAP and sell rallies to it, creating reliable support and resistance.',
       actionItem: 'Add VWAP to an intraday chart (5-minute or 15-minute) of an actively traded stock or ETF. Watch for one full session and note: (1) How many times does price touch VWAP? (2) Does VWAP act as support or resistance? (3) At the end of the day, did the stock close above or below VWAP? This exercise builds your VWAP intuition.',
-      quiz: {
-        question: 'Why do institutional traders buy aggressively when a stock dips below VWAP?',
-        options: [
-          'Because VWAP is a guaranteed support level',
-          'Because buying below VWAP gives them better-than-average execution quality',
-          'Because VWAP predicts the stock will go up',
-          'Because regulations require them to buy at VWAP'
-        ],
-        correct: 1,
-        explanation: `Institutional traders are benchmarked against VWAP for execution quality. Buying below VWAP means they acquired shares at a price better than the day\'s average, which is the standard measure of good execution. This incentive creates predictable buying behavior near and below VWAP.`,
-      },
     },
   },
   {
@@ -3924,17 +3427,6 @@ Marc Chaikin also created **Chaikin Money Flow (CMF)**, which normalizes the A/D
 CMF is easier to read than the raw A/D Line because it has clear boundaries and a zero line.`,
       keyTakeaway: 'The Accumulation/Distribution Line improves on OBV by weighting volume based on where price closes within its daily range. A close near the high adds more volume than a close near the low, giving a more accurate picture of institutional buying and selling pressure.',
       actionItem: 'Add both OBV and the A/D Line to the same chart. Compare their readings over the past 2 months. Find at least one instance where they disagree -- where OBV shows one thing and A/D shows another. Analyze which indicator gave the more accurate signal. This comparison helps you understand when each tool is most useful.',
-      quiz: {
-        question: 'How does the A/D Line differ from OBV in its treatment of volume?',
-        options: [
-          'The A/D Line ignores volume entirely',
-          'The A/D Line adds or subtracts ALL volume based on the close, just like OBV',
-          'The A/D Line weights volume proportionally based on where price closes within its high-low range',
-          'The A/D Line only considers volume on days when the stock moves more than 2%'
-        ],
-        correct: 2,
-        explanation: `The A/D Line uses the Close Location Value (CLV) to determine what fraction of the day\'s volume to add or subtract. If price closes near the high of the range, nearly all volume is added. If it closes near the low, most volume is subtracted. This proportional approach is more nuanced than OBV\'s all-or-nothing method.`,
-      },
     },
   },
   {
@@ -4117,17 +3609,6 @@ Volume Profile becomes even more powerful when layered with:
 > "Volume Profile doesn\'t predict the future. It shows you where the market has agreed on value -- and where it hasn\'t. Trade the disagreements."`,
       keyTakeaway: 'Volume Profile displays volume horizontally by price level, revealing the Point of Control (highest-volume price), Value Area (where 70% of volume traded), and Low-Volume Nodes (price levels the market moved through quickly). These levels represent real institutional positions and create far more reliable support and resistance than traditional swing highs and lows.',
       actionItem: 'Add a Visible Range Volume Profile to your primary chart. Identify the POC, VAH, and VAL. Then compare these levels to your existing support/resistance lines drawn from price action alone. Note any areas where Volume Profile reveals support/resistance that price action alone does not show. Trade based on the Volume Profile levels for one week and track the results.',
-      quiz: {
-        question: 'What does a Low-Volume Node (LVN) in a Volume Profile indicate?',
-        options: [
-          'A strong support or resistance level where price will consolidate',
-          'A price area with minimal trading activity where price tends to move through quickly',
-          'The most actively traded price level over the period',
-          'An area where institutions have built large positions'
-        ],
-        correct: 1,
-        explanation: 'Low-Volume Nodes represent price levels where very little trading occurred. Because there are few positions built at these levels, there is minimal support or resistance, causing price to move through LVNs rapidly. They create "air pockets" that produce fast, directional price moves.',
-      },
     },
   },
   {
@@ -4220,17 +3701,6 @@ When you see multiple footprint patterns converging on the same stock:
 - Position early, set reasonable stops, and let the institution\'s capital do the heavy lifting`,
       keyTakeaway: 'Institutional traders always leave volume footprints despite their efforts to trade discreetly. Key footprint patterns include unusual volume without news, end-of-day surges, volume climaxes, quiet accumulation creep, and block trade prints. Identifying these patterns lets you position alongside the biggest and best-informed players in the market.',
       actionItem: `Run the institutional activity scanner exercise today: (1) Find stocks that traded 200%+ of their 50-day average volume with no news, (2) Note their close location within the day\'s range, (3) Check OBV trend. Track these stocks for one week and record whether the institutional footprint predicted the subsequent direction. Build this into a daily routine.`,
-      quiz: {
-        question: 'What does it typically mean when a stock trades 3x its average daily volume on an up day with no news catalyst?',
-        options: [
-          'It is a random statistical occurrence with no significance',
-          'Retail traders are panic-buying based on social media hype',
-          'Institutional investors are likely accumulating the stock',
-          'The stock is about to be delisted'
-        ],
-        correct: 2,
-        explanation: 'Unusual volume (2x-5x average) without a news catalyst is one of the most reliable indicators of institutional activity. When this occurs on an up day with the close near the high of the range, it strongly suggests institutional accumulation -- large investors are building positions before an expected move higher.',
-      },
     },
   },
   {
@@ -4331,17 +3801,6 @@ Write out every step you will complete before entering a trade, incorporating bo
 With momentum (Level 5) and volume (Level 6) now in your arsenal, you have the two most powerful dimensions of market analysis beyond price itself. In the next levels, you\'ll learn chart patterns, risk management, and how to build these skills into a complete trading system. The foundation you\'ve built here will make everything else click faster.`,
       keyTakeaway: `Volume analysis and market internals complete the picture that price and momentum alone cannot provide. Use a layered approach: raw volume for conviction, volume indicators (OBV, A/D, VWAP, Volume Profile) for flow direction, market breadth for environment assessment, and institutional footprint patterns for smart money alignment. Combined with Level 5\'s momentum tools, you now have a professional-grade analytical framework.`,
       actionItem: 'Write out your complete pre-trade checklist incorporating both momentum indicators (from Level 5) and volume tools (from Level 6). Apply this checklist to three potential trade setups this week. For each, score the setup 1-10 based on how many checklist items confirm the trade. Only execute trades scoring 7 or above. Review the results after one week.',
-      quiz: {
-        question: 'In the combined momentum + volume framework, what does an RSI oversold reading with bullish divergence plus a volume climax and rising OBV suggest?',
-        options: [
-          'A high-probability sell signal',
-          'A meaningless coincidence that should be ignored',
-          'A high-probability buy signal with multiple confirming factors',
-          'A signal to wait for more data before making any decision'
-        ],
-        correct: 2,
-        explanation: 'RSI oversold with bullish divergence signals that selling pressure is exhausting (momentum). A volume climax with rising OBV confirms that institutional buying is absorbing the selling (volume). Multiple independent dimensions -- price, momentum, and volume -- all agreeing creates a high-confidence buy setup.',
-      },
     },
   },
 ];
@@ -4407,17 +3866,6 @@ The same pattern flipped upside down signals a **bullish reversal** at the botto
 > "The head and shoulders pattern is not just a chart formation -- it\'s a story about the transfer of power from buyers to sellers." -- Thomas Bulkowski`,
       keyTakeaway: 'The head and shoulders is the most reliable reversal pattern in technical analysis. Wait for a neckline break on strong volume, measure your target from the head-to-neckline distance, and always use the right shoulder as your stop-loss reference.',
       actionItem: 'Pull up a 6-month daily chart of any major stock or ETF. Scan for completed or forming head and shoulders patterns. Practice measuring the target using the head-to-neckline distance method.',
-      quiz: {
-        question: 'In a head and shoulders top pattern, where should you place your entry order?',
-        options: [
-          'At the peak of the right shoulder',
-          'When price closes below the neckline on above-average volume',
-          'At the peak of the head',
-          'When the left shoulder forms'
-        ],
-        correct: 1,
-        explanation: 'The confirmed entry for an H&S top is when price closes below the neckline on above-average volume. Entering before the neckline break is premature and risks the pattern not completing.'
-      },
     },
   },
   {
@@ -4487,17 +3935,6 @@ The **duration between the two peaks/troughs matters**. Patterns that develop ov
 Double tops frequently appear at all-time highs where supply overwhelms demand. Double bottoms often form at key support levels or round numbers where institutional buyers accumulate positions.`,
       keyTakeaway: 'Double tops and bottoms are reliable reversal patterns where price tests a level twice and fails. Always wait for the confirmation line break before entering, and measure your target using the pattern\'s height.',
       actionItem: 'Find three examples of double tops or double bottoms on charts of stocks or indices you follow. Note the volume pattern -- did it decline on the second test? Did the breakout have strong volume?',
-      quiz: {
-        question: 'In a double top pattern, when is the reversal confirmed?',
-        options: [
-          'When the second peak forms',
-          'When price drops below the trough between the two peaks',
-          'When volume increases on the second peak',
-          'When the first peak forms higher than the moving average'
-        ],
-        correct: 1,
-        explanation: 'A double top is only confirmed when price breaks below the trough (confirmation line) between the two peaks. Until that happens, the pattern could still resolve upward.'
-      },
     },
   },
   {
@@ -4564,17 +4001,6 @@ In strong trends, you\'ll sometimes see a series of triangles forming as the tre
 > "The triangle is the market\'s way of taking a breath before the next move. Your job is to be ready when it exhales." -- Martin Pring`,
       keyTakeaway: 'Triangles form when price range narrows, coiling energy for a breakout. Ascending triangles are bullish (77% break up), descending are bearish, and symmetrical are neutral. Always measure the target from the base height and confirm with volume.',
       actionItem: 'On a daily chart, draw trendlines on at least two current consolidation patterns. Classify each as symmetrical, ascending, or descending. Mark the breakout level and calculate the projected target.',
-      quiz: {
-        question: 'An ascending triangle has which structure?',
-        options: [
-          'Declining highs with declining lows',
-          'Flat resistance with rising lows',
-          'Rising highs with flat support',
-          'Converging highs and lows with no flat boundary'
-        ],
-        correct: 1,
-        explanation: 'An ascending triangle has a flat (horizontal) resistance line at the top and rising lows forming an ascending support trendline. This shows buyers getting more aggressive while supply remains fixed.'
-      },
     },
   },
   {
@@ -4715,17 +4141,6 @@ Wedges are fractal -- they appear on 5-minute charts, daily charts, and weekly c
 > "The wedge pattern is the market whispering that the current move is living on borrowed time."`,
       keyTakeaway: 'Rising wedges are bearish (break down) and falling wedges are bullish (break up) -- the resolution goes against the direction of the wedge slope. Both trendlines must slope the same way, and the target equals the widest part of the wedge projected from the breakout.',
       actionItem: 'Compare a wedge pattern and a triangle on actual charts. Practice drawing both trendlines and note the key difference: in wedges, both lines slope the same direction.',
-      quiz: {
-        question: 'A rising wedge pattern is considered:',
-        options: [
-          'Bullish because price is making higher highs',
-          'Bearish because momentum is weakening despite higher prices',
-          'Neutral because it can break either way equally',
-          'Bullish continuation in an uptrend'
-        ],
-        correct: 1,
-        explanation: 'Despite price making higher highs (which looks bullish on the surface), a rising wedge is bearish. The converging trendlines reveal weakening upside momentum, and the pattern breaks downward about 69% of the time.'
-      },
     },
   },
   {
@@ -4804,17 +4219,6 @@ The pattern fails when:
 > "The whole secret to winning in the stock market is to lose the least amount possible when you\'re not right." -- William O\'Neil`,
       keyTakeaway: 'The cup and handle is a bullish continuation pattern with a rounded cup base and a small downward-sloping handle. The buy point is the handle\'s high on a volume surge of at least 50% above average. Use the cup\'s depth for your target and the handle\'s low for your stop.',
       actionItem: 'Search a stock screener for stocks within 5% of their 52-week high that have been building a base for at least 7 weeks. See if any resemble a cup and handle formation.',
-      quiz: {
-        question: 'According to William O\'Neil, what should the handle of a cup and handle pattern do?',
-        options: [
-          'Slope upward to show bullish momentum',
-          'Slope downward or sideways with declining volume',
-          'Form a V-shape for quick resolution',
-          'Retrace at least 50% of the cup\'s depth'
-        ],
-        correct: 1,
-        explanation: 'O\'Neil specified that the handle should slope downward or sideways, not upward. Volume should dry up during the handle, indicating that remaining sellers are exhausted and the stock is ready for its breakout.'
-      },
     },
   },
   {
@@ -4895,17 +4299,6 @@ Once you\'re in a breakout trade:
 If a breakout doesn\'t show follow-through within **3-5 trading days**, be on high alert. Genuine breakouts tend to show continuation quickly. A breakout that stalls and churns sideways right after triggering often fails.`,
       keyTakeaway: 'Successful breakout trading requires a systematic approach: confirm the pattern quality, validate with volume (50%+ above average minimum), choose your entry method (breakout, retest, or partial), set your stop where the pattern is invalidated, and manage the trade with trailing stops and scaled exits.',
       actionItem: 'Paper trade three breakout setups this week using the checklist and partial entry method. Record your entry price, stop level, target, and volume reading for each trade. Review results at week\'s end.',
-      quiz: {
-        question: 'What is the minimum volume level generally required to confirm a genuine breakout?',
-        options: [
-          'Volume should be below average to show controlled buying',
-          'Volume should be at least 50% above the 20-day average',
-          'Volume doesn\'t matter for breakout confirmation',
-          'Volume should be exactly equal to the 20-day average'
-        ],
-        correct: 1,
-        explanation: 'Breakout volume should be at least 50% above the 20-day average to confirm genuine institutional participation. Low-volume breakouts have a significantly higher failure rate because they lack conviction.'
-      },
     },
   },
   {
@@ -4986,17 +4379,6 @@ Some of the strongest moves begin with a false breakout in the opposite directio
 > "The false breakout is the market\'s way of shaking out weak hands before making its real move." -- Peter Brandt`,
       keyTakeaway: 'False breakouts happen because of stop hunting by institutions, insufficient momentum, or conflicting timeframes. Protect yourself with volume confirmation, the 3-bar rule, and close-based (not wick-based) confirmation. Better yet, learn to trade the fakeout reversal -- these can be some of the most profitable setups.',
       actionItem: 'Review your last 10 breakout trades (real or paper). How many were false breakouts? Could the warning signs listed in this lesson have helped you avoid them or trade the reversal? Write a brief post-mortem for each.',
-      quiz: {
-        question: 'Why do institutions sometimes deliberately cause false breakouts?',
-        options: [
-          'To test their trading software',
-          'To trigger retail stop-losses, create liquidity, and fill large orders at better prices',
-          'Because they don\'t understand chart patterns',
-          'To comply with market regulations'
-        ],
-        correct: 1,
-        explanation: 'Institutional players sometimes push price through obvious pattern boundaries to trigger the clusters of retail stop-losses sitting just beyond those levels. This creates a burst of liquidity that allows them to fill their large orders at more favorable prices, after which the market reverses.'
-      },
     },
   },
 ];
@@ -5098,17 +4480,6 @@ The 1-2% rule doesn\'t just protect your capital -- it protects your **psycholog
 > "Risk management is not about avoiding losses. It\'s about ensuring that no single loss -- or streak of losses -- can take you out of the game." -- Van Tharp`,
       keyTakeaway: 'Never risk more than 1-2% of your total trading capital on any single trade. This rule protects you from the devastating math of large losses (a 50% loss requires 100% gain to recover) and preserves your psychological edge through losing streaks.',
       actionItem: 'Calculate 1% and 2% of your current trading capital. For your next three trade ideas, determine exactly how many shares you could buy based on your stop-loss distance and these risk limits.',
-      quiz: {
-        question: 'If you have a $100,000 account and risk 2% per trade, how much can you lose on any single trade?',
-        options: [
-          '$200',
-          '$2,000',
-          '$20,000',
-          '$10,000'
-        ],
-        correct: 1,
-        explanation: '2% of $100,000 = $2,000. This is the maximum amount you should stand to lose if your stop-loss is triggered on any single trade. Your position size is then calculated based on this dollar risk and the distance to your stop-loss.'
-      },
     },
   },
   {
@@ -5218,17 +4589,6 @@ This allows you to evaluate trades consistently regardless of position size. You
 > "It\'s not whether you\'re right or wrong that\'s important, but how much money you make when you\'re right and how much you lose when you\'re wrong." -- George Soros`,
       keyTakeaway: 'Risk/reward ratio matters more than win rate. A 3:1 R:R means you only need to win 25% of the time to break even. Before every trade, know your entry, stop, and target -- and refuse trades below your minimum R:R threshold.',
       actionItem: 'Calculate the R:R ratio for your last five trades (or five trade ideas). Were any of them below 2:1? If so, would skipping those trades have improved your overall results?',
-      quiz: {
-        question: 'A trader with a 35% win rate and a 3:1 risk/reward ratio will be:',
-        options: [
-          'Unprofitable because the win rate is below 50%',
-          'Profitable because the R:R compensates for the low win rate',
-          'Breakeven because 35% and 3:1 cancel out',
-          'It depends entirely on the market conditions'
-        ],
-        correct: 1,
-        explanation: 'With a 3:1 R:R, you only need a 25% win rate to break even. At 35%, the trader has a healthy margin above breakeven. Expectancy = (0.35 x 3R) - (0.65 x 1R) = 1.05R - 0.65R = +0.40R per trade, which is solidly profitable.'
-      },
     },
   },
   {
@@ -5338,17 +4698,6 @@ The only direction your stop should ever move is **toward your entry** (locking 
 > "The stop-loss is not an admission of defeat. It\'s your insurance policy against being wrong." -- Alexander Elder`,
       keyTakeaway: 'Place stops where your trade thesis is invalidated, not where you feel comfortable. Combine structure-based and ATR-based methods for the best results. Never move your stop away from price -- the only acceptable direction is toward your entry to lock in profits.',
       actionItem: 'For your next trade setup, calculate the stop-loss using all five methods discussed. Compare them and choose the one that makes the most sense for the specific chart structure. Verify the R:R ratio works.',
-      quiz: {
-        question: 'Which stop-loss method automatically adjusts to a stock\'s current volatility?',
-        options: [
-          'Percentage-based stops',
-          'Structure-based stops',
-          'ATR-based (volatility) stops',
-          'Time-based stops'
-        ],
-        correct: 2,
-        explanation: 'ATR-based stops use the Average True Range to set stop distances that reflect actual price volatility. A volatile stock gets a wider stop, and a quiet stock gets a tighter stop -- automatically adapting to market conditions.'
-      },
     },
   },
   {
@@ -5470,17 +4819,6 @@ This automatic scaling is one of the great advantages of percentage-based positi
 > "Amateurs focus on which stocks to buy. Professionals focus on how much to buy." -- Mark Minervini`,
       keyTakeaway: 'Position size should always be calculated from your risk tolerance and stop distance, never from gut feel. Use the fixed fractional formula (Account Risk / Per-Share Risk) as your standard, cap positions at 20-25% of your account, and never average down without recalculating total risk.',
       actionItem: 'Create a position sizing spreadsheet (or use the template in this lesson) and calculate the exact position size for three current trade ideas. Practice until the calculation becomes automatic.',
-      quiz: {
-        question: 'With a $100,000 account, 1.5% risk, entry at $50, and stop at $46, how many shares should you buy?',
-        options: [
-          '375 shares',
-          '150 shares',
-          '750 shares',
-          '3,000 shares'
-        ],
-        correct: 0,
-        explanation: 'Account risk = $100,000 x 1.5% = $1,500. Per-share risk = $50 - $46 = $4. Position size = $1,500 / $4 = 375 shares. The total position value would be 375 x $50 = $18,750 (18.75% of account).'
-      },
     },
   },
   {
@@ -5707,17 +5045,6 @@ Positions held overnight or over weekends carry **gap risk** -- the possibility 
 > "Risk management is not a department. It\'s a culture." -- Jamie Dimon`,
       keyTakeaway: 'Portfolio heat is the total dollar risk across all open positions. Keep it between 6-10% of your account, watch for correlated positions that act as a single bet, and reduce heat during high-volatility markets. As positions move to breakeven risk, you free up room for new trades.',
       actionItem: 'Create a portfolio heat tracker (spreadsheet or notebook) and log all your current open positions with their individual risk. Calculate total heat and check for sector/correlation concentration.',
-      quiz: {
-        question: 'If you have five open positions each risking 2% of your account, and three of them are in the same sector, what is the primary concern?',
-        options: [
-          'Total heat of 10% is acceptable regardless of correlation',
-          'The three correlated positions effectively act as one large 6% bet on that sector',
-          'You should always have exactly five positions open',
-          'Sector concentration only matters for long-term investors'
-        ],
-        correct: 1,
-        explanation: 'When three positions are in the same sector, they are highly correlated and will likely move together. If the sector drops, all three hit their stops simultaneously, creating an effective 6% loss in one move -- far beyond the 2% intended per-trade risk.'
-      },
     },
   },
   {
@@ -5825,17 +5152,6 @@ Even if you never use the exact formula, the Kelly Criterion teaches a crucial l
 > "The Kelly Criterion answers the question every trader should ask: how much of my capital deserves to ride on this idea?" -- Ed Thorp`,
       keyTakeaway: 'The Kelly Criterion (K% = W - [(1-W)/R]) gives the mathematically optimal bet size, but full Kelly is too volatile for real trading. Use half-Kelly or quarter-Kelly, cap at 2-3% per trade, and remember that the formula is only as good as your data -- recalculate quarterly.',
       actionItem: 'Calculate the Kelly percentage for your trading system using your actual trade history (or paper trade results). Then determine the half-Kelly and quarter-Kelly values. Compare these to the 1-2% rule -- they should be in a similar range if your system has a genuine edge.',
-      quiz: {
-        question: 'If a trader has a 60% win rate and an average win/loss ratio of 2:1, what is the full Kelly percentage?',
-        options: [
-          '40%',
-          '20%',
-          '10%',
-          '60%'
-        ],
-        correct: 0,
-        explanation: 'Kelly % = W - [(1-W)/R] = 0.60 - [(1-0.60)/2] = 0.60 - [0.40/2] = 0.60 - 0.20 = 0.40 or 40%. In practice, a trader would use half-Kelly (20%) or quarter-Kelly (10%), and likely cap at 2-3% per trade regardless.'
-      },
     },
   },
   {
@@ -5982,17 +5298,6 @@ Print it. Laminate it. Put it next to your trading screen. Follow it without exc
 > "In trading, he who fights risk management and runs lives to trade another day. He who ignores it altogether does not." -- Adapted from the trading wisdom of generations`,
       keyTakeaway: 'A complete risk management system integrates five pillars: per-trade risk (1-2%), portfolio heat (6-10%), drawdown protocols (predefined actions), win/loss management (mechanical rules), and continuous monitoring (weekly metrics review). Build your Personal Risk Management Constitution and follow it without exception -- it is the single greatest determinant of long-term trading success.',
       actionItem: 'Write your one-page Personal Risk Management Constitution covering all five pillars. Include specific numbers for your risk percentage, heat limits, drawdown actions, and R:R minimum. Review it before every trading session for the next 30 days until it becomes second nature.',
-      quiz: {
-        question: 'What should a trader do when their account drawdown reaches 20%?',
-        options: [
-          'Double position sizes to recover faster',
-          'Continue trading normally because drawdowns are expected',
-          'Stop live trading, switch to paper trading, and conduct a full system audit',
-          'Add more capital to the account to reduce the percentage loss'
-        ],
-        correct: 2,
-        explanation: 'At a 20% drawdown, the prescribed action is to stop live trading entirely, switch to paper trading, and conduct a comprehensive system audit. This prevents the drawdown from deepening further and gives you space to identify what went wrong without risking additional capital.'
-      },
     },
   },
 ];
@@ -6055,17 +5360,6 @@ The formula for system expectancy is:
 A positive expectancy means that, over hundreds of trades, the system is expected to generate profit. Even a 40% win rate can be hugely profitable if your average win is 3x your average loss.`,
       keyTakeaway: 'A trading system is a complete rule-based framework covering market selection, entries, exits, position sizing, and risk management. Its power comes from a clearly defined statistical edge executed consistently.',
       actionItem: 'Draft the skeleton of your own trading system by writing one sentence for each of the five pillars: market selection, entry rules, exit rules, position sizing, and risk management.',
-      quiz: {
-        question: 'What is the formula for trading system expectancy?',
-        options: [
-          '(Win Rate x Average Win) - (Loss Rate x Average Loss)',
-          '(Total Wins / Total Losses) x Average Trade',
-          '(Average Win - Average Loss) / Number of Trades',
-          '(Win Rate - Loss Rate) x Total Capital'
-        ],
-        correct: 0,
-        explanation: 'Expectancy = (Win Rate x Average Win) - (Loss Rate x Average Loss). A positive expectancy means the system is expected to generate profit over a large sample of trades.'
-      },
     },
   },
   {
@@ -6132,17 +5426,6 @@ Keep It Simple, Systematic. Research by Perry Kaufman and others shows that **sy
 The choice between **close-based entries** (entering at the close of the signal candle) and **next-bar entries** (waiting for the next bar to open) has meaningful implications. Close-based entries capture the immediate momentum but require real-time monitoring. Next-bar entries are easier to execute and reduce slippage, but they may miss fast-moving breakouts. Backtest both approaches to determine which suits your system.`,
       keyTakeaway: 'Effective entry rules use a three-layer framework: a context filter for direction, a setup condition for timing, and a trigger signal for execution. Keep rules simple -- 2 to 4 conditions outperform complex multi-indicator systems.',
       actionItem: 'Design one complete entry rule using the three-layer framework (context, setup, trigger). Write it in plain English first, then translate it into precise if-then conditions that could be coded.',
-      quiz: {
-        question: 'Which layer in the three-layer entry framework determines the specific event that causes trade execution?',
-        options: [
-          'Context Filter',
-          'Setup Condition',
-          'Trigger Signal',
-          'Risk Filter'
-        ],
-        correct: 2,
-        explanation: 'The Trigger Signal (Layer 3) is the precise candlestick or indicator event that causes actual trade execution. The Context Filter sets the direction, the Setup Condition narrows the timing, and the Trigger is the final execution catalyst.'
-      },
     },
   },
   {
@@ -6216,17 +5499,6 @@ TIME STOP:       Close any remaining position after 20 bars
 This quote captures the essence of good exit design: staying in winning trades long enough to let them pay for the losers.`,
       keyTakeaway: 'Exits matter more than entries for system profitability. Combine initial stop-losses (protective), profit targets (reward), trailing stops (dynamic), and time-based exits for a robust exit framework.',
       actionItem: 'For the entry rule you designed in the previous lesson, define a complete exit strategy using all four exit categories: initial stop-loss, profit target, trailing stop, and time-based exit.',
-      quiz: {
-        question: 'According to Van Tharp\'s research, which has a greater impact on overall system performance?',
-        options: [
-          'Entry signals',
-          'Exit rules',
-          'Indicator selection',
-          'Timeframe choice'
-        ],
-        correct: 1,
-        explanation: 'Van Tharp\'s research demonstrated that exit rules have a greater impact on system performance than entry signals. A random entry with good exits can profit, while a perfect entry with bad exits almost always loses money.'
-      },
     },
   },
   {
@@ -6291,17 +5563,6 @@ Every backtest makes assumptions that may not hold in live trading:
 A backtest is a model. It will never perfectly predict live performance. But a well-conducted backtest is infinitely more useful than no test at all.`,
       keyTakeaway: 'Backtesting applies your trading rules to historical data to evaluate system performance. Always split data into in-sample (development) and out-of-sample (validation) sets, include realistic cost assumptions, and never confuse backtested results with guaranteed future performance.',
       actionItem: 'Choose one instrument you want to trade. Manually backtest your entry and exit rules on the last 50 candles of a daily chart. Record every trade in a spreadsheet with entry date, exit date, entry price, exit price, and profit/loss.',
-      quiz: {
-        question: 'Why should you split historical data into in-sample and out-of-sample sets during backtesting?',
-        options: [
-          'To have more data points for optimization',
-          'To validate that the system works on data it was not designed on',
-          'To reduce the computational time required',
-          'To increase the win rate of the system'
-        ],
-        correct: 1,
-        explanation: 'The out-of-sample (OOS) set is reserved data that was never used during system development. Testing on OOS data validates that the system\'s edge is genuine and not just overfit to the in-sample data.'
-      },
     },
   },
   {
@@ -6464,17 +5725,6 @@ In trading systems: **prefer the simplest system that captures your edge**. A 3-
 7. Only add complexity if it materially improves out-of-sample results`,
       keyTakeaway: 'Optimization becomes curve fitting when you chase backtested perfection instead of robustness. Use parameter plateaus, sensitivity analysis, multi-market validation, and the principle of simplicity to build systems that work in live markets.',
       actionItem: 'Take one parameter from your trading system (e.g., moving average period or ATR multiplier). Test it at 5 different values and create a simple table showing how performance changes. Look for a plateau rather than a peak.',
-      quiz: {
-        question: 'What is a "parameter plateau" in system optimization?',
-        options: [
-          'The single best parameter value that maximizes profit',
-          'A range of parameter values where performance is consistently good',
-          'The point where adding more parameters stops improving results',
-          'The maximum number of trades a system can generate'
-        ],
-        correct: 1,
-        explanation: 'A parameter plateau is a range of values where performance remains consistently good, not just a single optimum. Choosing the middle of a plateau produces more robust systems than picking the absolute best (but fragile) single value.'
-      },
     },
   },
   {
@@ -6565,17 +5815,6 @@ These insights are invisible without a journal but transformative once identifie
 > "The palest ink is better than the best memory." -- Chinese Proverb`,
       keyTakeaway: 'A trading journal is the most powerful improvement tool available. It should capture pre-trade data, post-trade outcomes, and emotional/behavioral reflections. Weekly and monthly reviews transform raw trade data into actionable performance insights.',
       actionItem: 'Create a trading journal template in a spreadsheet with columns for all pre-trade, post-trade, and reflection fields listed in this lesson. Enter your next 5 trades (paper or live) with full documentation.',
-      quiz: {
-        question: 'What psychological mechanism makes trading journaling so effective for skill development?',
-        options: [
-          'Confirmation bias',
-          'Metacognition -- thinking about your own thinking',
-          'Pattern recognition automation',
-          'Emotional suppression through writing'
-        ],
-        correct: 1,
-        explanation: 'Metacognition -- the process of thinking about your own thinking -- creates a structured feedback loop that accelerates learning. Writing forces you to examine your decision-making process, not just the outcomes.'
-      },
     },
   },
   {
@@ -6689,17 +5928,6 @@ Use **2x backtested maximum drawdown** as your kill switch. If your live drawdow
 > "In God we trust; all others must bring data." -- W. Edwards Deming`,
       keyTakeaway: 'Evaluate trading systems using expectancy, profit factor, maximum drawdown, Sharpe ratio, and recovery factor together -- never rely on a single metric. Expect live drawdowns to be 1.5-2x backtested drawdowns, and use 2x MDD as your system kill switch.',
       actionItem: 'Calculate the expectancy and profit factor for your paper trading results so far. Create a system scorecard using the template provided and honestly fill in each metric.',
-      quiz: {
-        question: 'A trading system has a win rate of 40%, average win of $600, and average loss of $200. What is its expectancy per trade?',
-        options: [
-          '$120',
-          '$240',
-          '$160',
-          '$80'
-        ],
-        correct: 0,
-        explanation: 'Expectancy = (Win% x Avg Win) - (Loss% x Avg Loss) = (0.40 x $600) - (0.60 x $200) = $240 - $120 = $120 per trade.'
-      },
     },
   },
 ];
@@ -6777,17 +6005,6 @@ This cycle is why retail traders consistently buy near tops and sell near bottom
 > "The market is a device for transferring money from the impatient to the patient." -- Warren Buffett`,
       keyTakeaway: 'Fear and greed are neurological responses that hijack rational decision-making. Combat them through pre-commitment to rules, physiological regulation (box breathing), cognitive defusion, and judging success by process adherence rather than outcomes.',
       actionItem: 'Practice box breathing (4-4-4-4) for 2 minutes before your next trading session. After each trade, rate your emotional state on a 1-10 scale for both fear and greed, and log it in your journal.',
-      quiz: {
-        question: 'According to the lesson, what is the correct way to judge a trade\'s quality?',
-        options: [
-          'By how much profit it generated',
-          'By whether it followed your rules, regardless of the outcome',
-          'By comparing it to what the best traders would have done',
-          'By whether the market moved in the expected direction'
-        ],
-        correct: 1,
-        explanation: 'A trade that followed your rules perfectly but lost money is a good trade. A trade that broke your rules but made money is a bad trade. Process-focused evaluation is the key to long-term consistency.'
-      },
     },
   },
   {
@@ -6859,17 +6076,6 @@ Professional traders don\'t "hope" trades will recover. They view each trade as 
 > "The best traders have no ego. You have to swallow your pride and get out of the losses." -- Tom Baldwin`,
       keyTakeaway: 'Loss aversion causes traders to hold losers and cut winners -- the opposite of profitable behavior. Combat this with R-multiple thinking, automated stops, the blank slate test, and viewing each trade as one event in a large statistical sample.',
       actionItem: 'Convert your last 10 trades from dollar P&L to R-multiples. Calculate your average R-win and average R-loss. Notice how this reframing changes your emotional relationship to the results.',
-      quiz: {
-        question: 'What did Terrance Odean\'s research on 10,000 trading accounts reveal?',
-        options: [
-          'Most traders have positive expectancy but poor risk management',
-          'Investors were 1.5 times more likely to sell winners than losers',
-          'Professional traders experience less loss aversion than amateurs',
-          'Automated trading systems outperform discretionary traders 90% of the time'
-        ],
-        correct: 1,
-        explanation: 'Odean\'s research found that investors were 1.5 times more likely to sell winning positions than losing ones -- a behavior called the disposition effect. This systematically cuts winners short and lets losers run.'
-      },
     },
   },
   {
@@ -6945,17 +6151,6 @@ After a loss, your brain experiences a **dopamine deficit**. The anticipated rew
 > "After a devastating loss, there is always the temptation of trying to get it all back with one trade. Resist the urge. That is the thinking of a losing trader." -- Martin Schwartz`,
       keyTakeaway: 'FOMO causes you to chase trades outside your system, while revenge trading drives you to recover losses through undisciplined action. Combat both with the 10-minute rule, daily loss limits, the 3-strike rule, and mandatory cool-down periods.',
       actionItem: 'Write a personal "circuit breaker" card with your 3 rules for FOMO and 3 rules for revenge trading. Keep it next to your trading screen. Commit to following these rules for the next 30 trading days.',
-      quiz: {
-        question: 'What is the recommended "3-Strike Rule" for preventing revenge trading?',
-        options: [
-          'Reduce position size by one-third after each loss',
-          'After 3 consecutive losses in a single session, stop trading for the day',
-          'Take 3 deep breaths before each trade entry',
-          'Only risk one-third of your normal position after a losing day'
-        ],
-        correct: 1,
-        explanation: 'The 3-Strike Rule means stopping all trading for the rest of the day after 3 consecutive losses in a single session. This prevents the revenge trading cycle from escalating and gives your emotional brain time to reset.'
-      },
     },
   },
   {
@@ -7173,17 +6368,6 @@ An unexpected benefit of checklists is their calming effect. The act of methodic
 > "The volume and complexity of what we know has exceeded our individual ability to deliver its benefits correctly, safely, or reliably. Knowledge has both saved us and burdened us." -- Atul Gawande`,
       keyTakeaway: 'Trading checklists eliminate errors of inattention -- the most common type of trading mistake. Use three checklists (pre-session, pre-trade, post-session) and enforce them strictly: if every box isn\'t checked, don\'t take the trade.',
       actionItem: 'Create your three personal trading checklists using the templates as a starting point. Print them out and use them for your next 10 trading sessions. After 10 sessions, note which items caught errors and refine accordingly.',
-      quiz: {
-        question: 'According to Atul Gawande\'s research, by what percentage did a simple surgical safety checklist reduce deaths?',
-        options: [
-          '17%',
-          '27%',
-          '47%',
-          '67%'
-        ],
-        correct: 2,
-        explanation: 'Gawande\'s research showed that a simple 19-item surgical safety checklist reduced deaths by 47% and complications by 36%. This demonstrates the immense power of checklists in reducing errors among trained professionals.'
-      },
     },
   },
   {
@@ -7284,17 +6468,6 @@ If you improve your trading by just 1% per month, the compound effect over a yea
 > "We are what we repeatedly do. Excellence, then, is not an act, but a habit." -- Will Durant (summarizing Aristotle)`,
       keyTakeaway: 'Apply Kaizen (continuous improvement) through structured daily, weekly, monthly, and quarterly reviews. Test refinements one at a time with minimum 30-trade observation periods. Focus improvements on the highest-impact areas: risk management, exits, and position sizing.',
       actionItem: 'Schedule your review cadence in your calendar: a 5-minute daily review, 30-minute weekly review on Sunday, and 2-hour monthly review on the first of each month. Block the time and treat it as non-negotiable.',
-      quiz: {
-        question: 'According to the improvement hierarchy, which area has the highest impact on trading performance?',
-        options: [
-          'Entry rules',
-          'Market selection',
-          'Risk management',
-          'Exit rules'
-        ],
-        correct: 2,
-        explanation: 'Risk management has the highest impact on trading performance because it prevents account destruction. No matter how good your entries and exits are, poor risk management can wipe out an account during a normal losing streak.'
-      },
     },
   },
   {
@@ -7414,17 +6587,6 @@ Your integration exercise is to select your tools, assign them to layers, and cr
 > "Simplicity is the ultimate sophistication." -- Leonardo da Vinci`,
       keyTakeaway: 'Integrate technical analysis tools using a layered hierarchy: market structure first, then higher timeframe context, then entry signals, then execution. Seek confluence between 3-5 independent tools rather than using everything at once. Master a few tools deeply rather than many superficially.',
       actionItem: 'Create a one-page "Integration Cheat Sheet" for your trading system. List the 4-6 tools you will use, assign each to a layer (Foundation, Context, Timing, Execution), and write the exact rules for how they combine into trade decisions.',
-      quiz: {
-        question: 'What is "confluence" in technical analysis?',
-        options: [
-          'When multiple timeframes show the same candlestick pattern',
-          'When multiple independent tools point to the same trading conclusion',
-          'When volume and price move in the same direction',
-          'When two different trading systems generate the same signal'
-        ],
-        correct: 1,
-        explanation: 'Confluence occurs when multiple independent analytical tools (such as moving average support, horizontal support, Fibonacci retracement, and RSI) all point to the same conclusion. The more independent reasons supporting a trade, the higher its probability.'
-      },
     },
   },
   {
@@ -7547,17 +6709,6 @@ If you follow your plan consistently for 12 months, here is what typically happe
 You have the knowledge. You have the tools. You have the framework. Now go execute -- one trade, one checklist, one journal entry at a time.`,
       keyTakeaway: 'Technical analysis mastery is a journey through four stages of competence, taking 2-5 years of deliberate practice. Create a personal mastery blueprint with honest self-assessment, process-focused 90-day goals, and a consistent daily practice schedule. The journal is your most powerful teacher.',
       actionItem: 'Complete your Personal Mastery Blueprint: (1) Rate yourself 1-10 in all 8 skill areas, (2) Identify your top 3 weaknesses, (3) Write 3 specific 90-day process goals, and (4) Commit your practice schedule to your calendar. Start tomorrow.',
-      quiz: {
-        question: 'Which stage of trading competence describes a trader who can trade well when focused and deliberate, but it still requires conscious effort?',
-        options: [
-          'Unconscious Incompetence',
-          'Conscious Incompetence',
-          'Conscious Competence',
-          'Unconscious Competence'
-        ],
-        correct: 2,
-        explanation: 'Conscious Competence (Stage 3) describes a trader who can trade well with focused, deliberate effort. The checklists and trading plan are essential tools at this stage. Stage 4 (Unconscious Competence) is when trading becomes automatic, typically after 2-5 years of deliberate practice.'
-      },
     },
   },
 ];

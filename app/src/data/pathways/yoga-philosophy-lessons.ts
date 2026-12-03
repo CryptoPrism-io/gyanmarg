@@ -158,18 +158,7 @@ Today, yoga is practiced by 300+ million people worldwide. But most practice onl
 You\'re about to explore the real thing.
       `,
       keyTakeaway: 'Yoga evolved over 5,000 years as an empirical science of consciousness, culminating in Patanjali\'s systematic framework -- a tested technology for mental mastery, not a belief system.',
-      actionItem: 'Reflect: What if your mind could be trained as systematically as your body? What would you want to develop first -- focus, emotional regulation, or something else?',
-      quiz: {
-        question: 'What is the most accurate description of Patanjali\'s contribution to yoga?',
-        options: [
-          'He systematized centuries of scattered practices into a coherent, testable framework',
-          'He invented yoga as a new religious movement',
-          'He created the physical postures used in modern yoga classes',
-          'He was the first person to meditate in ancient India'
-        ],
-        correct: 0,
-        explanation: 'Patanjali didn\'t invent yoga -- he compiled and organized existing knowledge into the Yoga Sutras, creating a systematic framework. The postures came later, and meditation predated him by centuries.'
-      }
+      actionItem: 'Reflect: What if your mind could be trained as systematically as your body? What would you want to develop first -- focus, emotional regulation, or something else?'
     }
   },
   {
@@ -424,121 +413,7 @@ Yoga doesn\'t say "only sattva is good." The goal is **awareness and intentional
 With practice, you stop being tossed around by your states. You become the conductor of your mental symphony.
       `,
       keyTakeaway: 'The three gunas (sattva/clarity, rajas/activity, tamas/inertia) provide a framework for understanding and intentionally shifting your mental and physical states.',
-      actionItem: 'Map your typical day by guna balance. When are you most sattvic (clear), rajasic (driven), or tamasic (sluggish)? What patterns emerge?',
-      quiz: {
-        question: 'You\'re feeling paralyzed by procrastination, unable to start an important project. According to guna theory, what\'s happening and what\'s the best approach?',
-        options: [
-          'High tamas -- introduce rajas through movement, challenge, or accountability',
-          'High sattva -- you need more meditation to find clarity',
-          'High rajas -- you need to calm down through rest',
-          'Balanced gunas -- no intervention needed'
-        ],
-        correct: 0,
-        explanation: 'Procrastination and paralysis indicate excess tamas (inertia). The solution is to introduce rajas (activity) through movement, energizing practices, or social accountability to overcome the stuck state.'
-      }
-    }
-  },
-  {
-    id: 'yoga-005',
-    title: 'Quiz -- Foundations of Yoga Philosophy',
-    type: 'quiz',
-    duration: 12,
-    xpReward: 100,
-    content: {
-      overview: 'Test your understanding of yoga\'s origins, core definitions, and fundamental concepts.',
-      mainContent: `
-# Quiz -- Foundations of Yoga Philosophy
-
-Let\'s consolidate your understanding of the key concepts from Level 1. These aren\'t just facts to memorize -- they\'re frameworks you\'ll use throughout your practice.
-
-## Question 1: Core Definition
-
-**What does Patanjali define yoga as?**
-
-A) The practice of physical postures to improve flexibility
-B) The cessation of the fluctuations of the mind
-C) The worship of Hindu deities through ritual
-D) The development of supernatural powers
-
-*Take a moment to recall the Sanskrit phrase: Yogas chitta vritti nirodha.*
-
-## Question 2: Historical Context
-
-**Which statement best describes yoga\'s historical development?**
-
-A) It was invented by Patanjali around 200 CE
-B) It began as physical exercise and later added philosophy
-C) It evolved over 5,000 years as an empirical science of consciousness
-D) It was primarily a religious practice with no practical applications
-
-*Consider the archaeological evidence and the evolution from Vedas to Upanishads to Sutras.*
-
-## Question 3: The Eight Limbs
-
-**Where do the physical postures (asana) fit in the eight-limbed system?**
-
-A) They\'re the first limb -- the foundation of everything
-B) They\'re the third limb -- designed to prepare the body for meditation
-C) They\'re the eighth limb -- the ultimate goal
-D) They aren\'t part of the classical system
-
-*Remember: Physical postures are important but not the primary focus of traditional yoga.*
-
-## Question 4: Direct Experience
-
-**In the observation exercise, what was the key insight about thoughts?**
-
-A) You should try to stop all thoughts immediately
-B) Negative thoughts are bad and should be suppressed
-C) You are not your thoughts -- you are the awareness observing them
-D) Thinking more clearly is the goal of yoga
-
-*This experiential distinction is foundational to all yoga practice.*
-
-## Question 5: The Gunas
-
-**You\'re feeling anxious, scattered, and can\'t stop checking your phone. Which guna is dominant?**
-
-A) Sattva (clarity)
-B) Rajas (activity/restlessness)
-C) Tamas (inertia)
-D) None -- this is a balanced state
-
-*Think about the quality of the mental state, not just the presence of movement.*
-
-## Question 6: Practical Application
-
-**According to yoga philosophy, the best way to validate its teachings is:**
-
-A) Reading more books about yoga
-B) Believing what your teacher tells you
-C) Direct personal experience through practice
-D) Understanding the Sanskrit terminology
-
-*Remember: Yoga is empirical, not faith-based.*
-
-## Reflection
-
-These concepts form the foundation of your journey:
-- Yoga as mental training, not just physical practice
-- 5,000 years of empirical refinement
-- Direct experience over belief
-- Understanding mental states through frameworks like gunas
-
-In Level 2, we\'ll dive into Patanjali\'s first chapter -- the Samadhi Pada -- where he details the nature of consciousness and how to master it.
-      `,
-      keyTakeaway: 'Understanding yoga\'s philosophical foundations -- its empirical nature, focus on mental mastery, and experiential approach -- prepares you for deeper practice.',
-      quiz: {
-        question: 'What is the primary purpose of the physical postures (asana) in classical yoga philosophy?',
-        options: [
-          'To prepare the body to sit comfortably for meditation and mental training',
-          'To develop an attractive, flexible physique',
-          'To worship deities through movement',
-          'To achieve supernatural powers through physical discipline'
-        ],
-        correct: 0,
-        explanation: 'In Patanjali\'s system, asana (postures) are the third limb, designed to make the body comfortable and stable enough for prolonged meditation. The physical benefits are secondary to the mental training.'
-      }
+      actionItem: 'Map your typical day by guna balance. When are you most sattvic (clear), rajasic (driven), or tamasic (sluggish)? What patterns emerge?'
     }
   },
   {
@@ -829,18 +704,7 @@ The goal isn\'t to become an ascetic master. It\'s to develop the mental capacit
 That requires balance, not extremes.
       `,
       keyTakeaway: 'Yoga evolved from extreme asceticism to a balanced "middle path" -- sustainable, consistent practice integrated with daily life is more effective than dramatic but unsustainable extremes.',
-      actionItem: 'Assess your current approach to any self-improvement practice. Are you in extreme mode (unsustainable) or avoidance mode? Find one adjustment toward balanced, consistent practice.',
-      quiz: {
-        question: 'What was the key insight that shifted yoga from extreme asceticism to the "middle path" approach?',
-        options: [
-          'Suffering through harsh practices doesn\'t necessarily lead to mental freedom, and unsustainable extremes often create new attachments',
-          'Physical discomfort is unnecessary because only mental practice matters',
-          'Ascetic practices are too difficult for most people to attempt',
-          'Modern science proved that asceticism damages the body'
-        ],
-        correct: 0,
-        explanation: 'The realization was that extreme asceticism could actually create new attachments (to the ascetic identity), was unsustainable, and didn\'t necessarily lead to the actual goal of mental freedom. The middle path emphasizes balanced, consistent practice.'
-      }
+      actionItem: 'Assess your current approach to any self-improvement practice. Are you in extreme mode (unsustainable) or avoidance mode? Find one adjustment toward balanced, consistent practice.'
     }
   },
   {
@@ -1371,18 +1235,7 @@ But you CAN become aware of them. And awareness is the first step to freedom.
 In the next lessons, we\'ll explore how to systematically weaken these patterns through practice.
       `,
       keyTakeaway: 'The five kleshas (ignorance, ego-identification, attachment, aversion, fear of death) are universal mental afflictions that create suffering -- recognizing them in action is the first step to freedom.',
-      actionItem: 'For 3 days, keep a klesha journal. Each time you feel suffering, identify which klesha is active. Just naming it creates space and begins to loosen its grip.',
-      quiz: {
-        question: 'You\'re scrolling social media and feel inadequate seeing others\' highlight reels, then angry at yourself for wasting time. Which kleshas are most active?',
-        options: [
-          'Asmita (ego-identification with self-image) and Dvesha (aversion to feeling inadequate)',
-          'Only Raga (attachment to social media)',
-          'Only Abhinivesha (fear of death)',
-          'Only Avidya (ignorance) with no other kleshas involved'
-        ],
-        correct: 0,
-        explanation: 'You\'re identifying your self-worth with external comparison (Asmita), which creates both attachment to validation and aversion to feeling inadequate (Dvesha). While Avidya underlies all kleshas, the specific mechanisms here are ego-identification and aversion.'
-      }
+      actionItem: 'For 3 days, keep a klesha journal. Each time you feel suffering, identify which klesha is active. Just naming it creates space and begins to loosen its grip.'
     }
   },
   {
@@ -1825,24 +1678,13 @@ Every time you recognize an obstacle and practice anyway, you\'re strengthening 
 That\'s why Patanjali listed them -- not to discourage you, but to normalize the experience and show you the path through.
       `,
       keyTakeaway: 'Patanjali identified nine specific obstacles (illness, dullness, doubt, carelessness, laziness, craving, delusion, non-attainment, instability) -- recognizing them when they arise IS part of the practice.',
-      actionItem: 'For 3 days, when you skip or struggle with practice, identify which of the nine obstacles was active. Name it specifically. Recognition reduces its unconscious power.',
-      quiz: {
-        question: 'You\'ve been meditating for two months. You had a powerful clear session last week, but this week feels scattered and distracted. You\'re discouraged and considering quitting. Which obstacle is most active?',
-        options: [
-          'Anavasthitatva (instability/backsliding) -- progress isn\'t linear, and this discouragement is the obstacle',
-          'Vyadhi (illness) -- you must be physically sick',
-          'Bhranti darshana (false perception) -- you misunderstood meditation entirely',
-          'Avirati (sensual indulgence) -- you\'ve been too distracted by pleasures'
-        ],
-        correct: 0,
-        explanation: 'This is textbook anavasthitatva -- experiencing glimpses of progress followed by apparent regression. The discouragement itself is the obstacle. Non-linear progress is completely normal, and the practice is to continue anyway.'
-      }
+      actionItem: 'For 3 days, when you skip or struggle with practice, identify which of the nine obstacles was active. Name it specifically. Recognition reduces its unconscious power.'
     }
   },
   {
     id: 'yoga-013',
     title: 'Savitarka and Nirvitarka Samadhi -- Levels of Absorption',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -2020,18 +1862,7 @@ Yoga is training to meet reality as it is, not as your thinking says it is.
 
 That\'s where freedom lives.
       `,
-      keyTakeaway: 'Samadhi progresses from savitarka (absorption with thinking) to nirvitarka (absorption without thought) -- you can\'t skip stages, but consistent practice naturally deepens from conceptual focus to direct perception.',
-      quiz: {
-        question: 'During meditation, you\'re focused on breath and occasionally notice "I\'m breathing" or "this is working well" but mostly stay with the breath. Which stage are you in?',
-        options: [
-          'Savitarka samadhi -- absorbed with subtle mental commentary still present',
-          'Nirvitarka samadhi -- completely without thought',
-          'Still in distraction stage -- any thinking means you\'re not meditating',
-          'Savichara samadhi -- focusing on subtle objects'
-        ],
-        correct: 0,
-        explanation: 'This is classic savitarka -- you\'ve achieved concentration on the object (breath) but subtle conceptual commentary is still present. This is completely normal and valuable progress. Nirvitarka would be no verbal commentary at all, just direct experience.'
-      }
+      keyTakeaway: 'Samadhi progresses from savitarka (absorption with thinking) to nirvitarka (absorption without thought) -- you can\'t skip stages, but consistent practice naturally deepens from conceptual focus to direct perception.'
     }
   },
   {
@@ -2440,18 +2271,7 @@ Most find: You actually perform BETTER when not strangled by attachment to outco
 That\'s why Patanjali included it. Not faith, but function.
       `,
       keyTakeaway: 'Ishvara Pranidhana (surrender) is a psychological technique for releasing ego\'s illusion of total control -- accepting what you can\'t change while acting skillfully on what you can, which paradoxically increases effectiveness.',
-      actionItem: 'Choose one area where you\'re controlling or anxious. For 7 days, practice: "I\'ll act skillfully and surrender outcomes." Track if anxiety decreases and effectiveness increases.',
-      quiz: {
-        question: 'You\'re anxious about a presentation, trying to control every detail and losing sleep. How would Ishvara Pranidhana apply?',
-        options: [
-          'Prepare excellently (what you can control), then surrender the outcome (how people react, which you can\'t), reducing anxiety while maintaining performance',
-          'Don\'t prepare at all and just trust that God will handle it for you',
-          'Accept that you\'ll probably fail and just give up trying',
-          'Ignore your anxiety and pretend you don\'t care about the outcome'
-        ],
-        correct: 0,
-        explanation: 'Ishvara Pranidhana isn\'t about not trying -- it\'s about distinguishing what you control (preparation, delivery) from what you don\'t (others\' reactions). You prepare fully, then release attachment to specific outcomes, reducing anxiety while maintaining effectiveness.'
-      }
+      actionItem: 'Choose one area where you\'re controlling or anxious. For 7 days, practice: "I\'ll act skillfully and surrender outcomes." Track if anxiety decreases and effectiveness increases.'
     }
   },
   {
@@ -3786,166 +3606,7 @@ And in the digital age, it\'s not optional.
 It\'s survival.
       `,
       keyTakeaway: 'Pratyahara (sense withdrawal) means your attention is under your control, not hijacked by every stimulus -- especially critical in the digital age of constant notifications and distraction.',
-      actionItem: 'For 7 days: (1) Practice 10-min five-sense withdrawal meditation daily, (2) Pause before checking phone every time, (3) Choose one activity for single-tasking practice. Track how often you react vs. choose.',
-      quiz: {
-        question: 'Your phone buzzes while you\'re doing deep work. You notice it, but consciously choose to continue working and check it later. What level of pratyahara is this?',
-        options: [
-          'Level 2 (Volitional Withdrawal) -- stimulus present but you consciously choose what to attend to',
-          'Level 1 (External Control) -- you removed the stimulus',
-          'Level 3 (Stable Presence) -- complete internal stability',
-          'Not pratyahara -- you should have removed all devices'
-        ],
-        correct: 0,
-        explanation: 'This is Level 2 pratyahara -- the stimulus is present (phone buzzed), but you consciously chose not to let it hijack your attention. Level 1 would be turning off the phone entirely. Level 3 would be unshakeable focus in far more chaotic conditions.'
-      }
-    }
-  },
-  {
-    id: 'yoga-021',
-    title: 'Quiz -- Practical Yoga Systems',
-    type: 'quiz',
-    duration: 12,
-    xpReward: 100,
-    content: {
-      overview: 'Test your understanding of Kriya Yoga, the eight limbs, and practical application of pranayama and pratyahara.',
-      mainContent: `
-# Quiz -- Practical Yoga Systems
-
-Consolidate your understanding of yoga\'s practical frameworks. These aren\'t just concepts -- they\'re tools you\'ll use for life.
-
-## Question 1: Kriya Yoga Balance
-
-**You\'ve been meditating diligently for months (tapas), studying texts intensely (svadhyaya), but feeling proud about how "advanced" you are and judging others as less committed. What\'s the imbalance?**
-
-A) Too much tapas -- you\'re overdoing effort
-B) Too much svadhyaya -- too much learning, not enough practice
-C) Missing Ishvara Pranidhana -- your ego is inflating from practice
-D) Perfect balance -- confidence is good
-
-*Consider how the three elements of Kriya Yoga work together to prevent spiritual ego.*
-
-## Question 2: Eight Limbs Sequence
-
-**Which statement best describes the relationship between the eight limbs?**
-
-A) They must be mastered sequentially -- you can\'t practice meditation until you perfect ethics
-B) They\'re interdependent and practiced simultaneously, though emphasis shifts over time
-C) Only the last three (dharana, dhyana, samadhi) really matter
-D) You choose 2-3 limbs that work for you and ignore the others
-
-*Think about the diamond/orchestra analogy.*
-
-## Question 3: Pranayama Application
-
-**You\'re lying in bed, mind racing with anxiety about tomorrow\'s presentation. Which pranayama technique is most appropriate?**
-
-A) Fast, forceful breathing to energize yourself
-B) Holding breath as long as possible to prove willpower
-C) Extended exhale breathing (longer exhale than inhale) to activate calm
-D) Normal breathing is fine, pranayama only works during meditation
-
-*Remember the different effects of various breathing patterns on the nervous system.*
-
-## Question 4: Pratyahara Understanding
-
-**True pratyahara means:**
-
-A) Avoiding all external stimulation by living in isolation
-B) Your attention is under your control, not automatically hijacked by every stimulus
-C) Becoming numb and unresponsive to sensory input
-D) Never using phones or technology again
-
-*Pratyahara is about control, not avoidance.*
-
-## Question 5: Limb Purpose
-
-**What is the primary purpose of asana (postures) in Patanjali\'s system?**
-
-A) Develop impressive flexibility and strength for Instagram
-B) Make the body comfortable and stable enough for extended meditation
-C) Burn calories and get a workout
-D) Unlock chakras and mystical energy centers
-
-*Remember Patanjali\'s only instruction: sthira sukham asanam.*
-
-## Question 6: Integration
-
-**You\'re designing a complete practice. Which combination best represents integrated yoga?**
-
-A) 90 minutes of physical postures daily
-B) 5 min pranayama → 15 min meditation → live ethically → journal weekly
-C) Read sutras for hours daily
-D) Just sit in lotus and hope for enlightenment
-
-*Consider how all limbs work together in practical application.*
-
-## Reflection Questions
-
-Beyond the quiz, reflect:
-
-### On Kriya Yoga:
-- Which element (tapas, svadhyaya, Ishvara Pranidhana) comes most naturally?
-- Which do you avoid or forget?
-- How can you balance them better?
-
-### On the Eight Limbs:
-- Which limbs are you neglecting?
-- Is your practice balanced or lopsided?
-- What one limb, if developed, would most benefit your practice?
-
-### On Pranayama:
-- Which technique affects you most powerfully?
-- When could you use breath work in daily life?
-- Are you breathing more consciously now?
-
-### On Pratyahara:
-- How often is your attention hijacked vs. under control?
-- What stimuli most easily capture you?
-- Is your capacity for conscious attention growing?
-
-## Integration Challenge
-
-Based on your quiz insights:
-
-**This week, design ONE integrated practice session:**
-
-**Structure:**
-- 5 minutes: Pranayama (choose technique)
-- 2 minutes: Pratyahara (sense withdrawal)
-- 15 minutes: Dharana (concentration practice)
-- 3 minutes: Integration (return to awareness)
-- Daily: Live the yamas/niyamas, practice self-study
-
-**Track:** Do you notice how each limb supports the others?
-
-## The Meta-Learning
-
-These systems aren\'t separate teachings. They\'re facets of one integrated path:
-
-- **Ethics** creates foundation
-- **Physical practice** prepares the body
-- **Breath work** bridges body and mind
-- **Sense withdrawal** directs attention inward
-- **Concentration** develops focus
-- **Meditation** sustains awareness
-- **Absorption** reveals your nature
-
-All leading to one destination: **Freedom from suffering through self-knowledge.**
-
-That\'s yoga.
-      `,
-      keyTakeaway: 'The practical yoga systems -- Kriya Yoga, eight limbs, pranayama, pratyahara -- are integrated tools that work together to create transformation, not isolated techniques to master separately.',
-      quiz: {
-        question: 'You practice meditation daily (tapas), but never examine your patterns or study wisdom teachings. Your practice feels mechanical and you\'re not experiencing insight. What\'s missing from your Kriya Yoga?',
-        options: [
-          'Svadhyaya (self-study) -- you need to investigate patterns and learn from teachings',
-          'More tapas -- you just need to practice even more',
-          'Ishvara Pranidhana -- you need to surrender',
-          'Nothing -- just keep doing what you\'re doing'
-        ],
-        correct: 0,
-        explanation: 'Tapas alone (discipline without understanding) becomes mechanical. Svadhyaya (self-study of both your patterns and wisdom teachings) provides the insight and understanding that transforms mere repetition into actual growth.'
-      }
+      actionItem: 'For 7 days: (1) Practice 10-min five-sense withdrawal meditation daily, (2) Pause before checking phone every time, (3) Choose one activity for single-tasking practice. Track how often you react vs. choose.'
     }
   },
   {
@@ -6311,229 +5972,7 @@ And ironically, when you stop chasing powers...
 That\'s often when they develop naturally.
       `,
       keyTakeaway: 'Yoga\'s "supernatural powers" (siddhis) are best understood as metaphors for psychological capacities, hyperbole emphasizing focus\'s power, or historical context -- the warning is: Don\'t chase powers, they distract from actual liberation.',
-      actionItem: 'Reflect: What capacities have you developed? How do you relate to them (ego-attachment or freedom)? What\'s your honest motivation for practice? If all "powers" were removed, would you still practice?',
-      quiz: {
-        question: 'You\'ve been meditating for a year and notice you can focus far better than most people. You feel proud and slightly superior. According to Patanjali, what\'s happening?',
-        options: [
-          'The siddhi (capacity) developed but ego attached to it, creating a new form of suffering and identification',
-          'This is great progress and you should feel proud of your achievement',
-          'You\'ve achieved the ultimate goal of yoga',
-          'You should hide your ability to avoid pride'
-        ],
-        correct: 0,
-        explanation: 'This is the classic warning: A real capacity developed (improved focus), but ego attached to it and created new identification ("I\'m superior"). The capacity itself isn\'t the problem -- the attachment and superiority are. True practice develops capacities but holds them lightly, without identification.'
-      }
-    }
-  },
-  {
-    id: 'yoga-029',
-    title: 'Quiz -- Advanced Focus and Powers',
-    type: 'quiz',
-    duration: 12,
-    xpReward: 100,
-    content: {
-      overview: 'Test your understanding of samyama, flow states, deliberate practice, and the interpretation of siddhis.',
-      mainContent: `
-# Quiz -- Advanced Focus and Powers
-
-Consolidate your understanding of Level 4\'s advanced teachings about focus, flow, and the so-called powers.
-
-## Question 1: Samyama Composition
-
-**What is samyama?**
-
-A) Concentration (dharana) only, but done very intensely
-B) The simultaneous integration of concentration, meditation, and absorption on one object
-C) A special breathing technique
-D) Supernatural powers that arise from practice
-
-*Remember the three components working together.*
-
-## Question 2: Flow vs. Samadhi
-
-**What\'s the relationship between flow states (modern psychology) and samadhi (yoga)?**
-
-A) They\'re completely unrelated concepts from different traditions
-B) Flow is shallow, samadhi is deep -- they\'re different levels
-C) They describe the same phenomenon of complete absorption in different contexts
-D) Flow is for activities, samadhi is only for meditation
-
-*Think about the characteristics they share.*
-
-## Question 3: Deliberate Practice
-
-**What distinguishes deliberate practice from regular practice?**
-
-A) Deliberate practice focuses on what you\'re bad at with immediate feedback at your edge
-B) Deliberate practice means practicing for longer hours
-C) Deliberate practice requires a professional coach
-D) Deliberate practice is only for elite performers
-
-*Quality vs. quantity of attention.*
-
-## Question 4: The 10,000 Hour Rule
-
-**What did Anders Ericsson actually find about the "10,000 hour rule"?**
-
-A) Exactly 10,000 hours of any practice makes you an expert
-B) 10,000 hours of deliberate, focused practice (not just time) develops expertise
-C) Talent matters more than practice hours
-D) The rule has been completely debunked
-
-*Remember the quality vs. quantity distinction.*
-
-## Question 5: Interpreting Siddhis
-
-**What\'s the most practical interpretation of yoga\'s "supernatural powers"?**
-
-A) They\'re literally real and advanced yogis can levitate, become invisible, etc.
-B) They\'re complete fabrications that should be entirely ignored
-C) They\'re metaphors for psychological capacities or hyperbole emphasizing the power of focus
-D) They prove yoga is a superstitious tradition
-
-*Consider which interpretation is both honest and useful.*
-
-## Question 6: The Siddhi Warning
-
-**Why does Patanjali warn that siddhis (powers) are obstacles?**
-
-A) Because powers don\'t actually exist
-B) Because ego can attach to powers, creating new identification and missing liberation
-C) Because powers are evil and should never be developed
-D) Because only gurus should have powers
-
-*Think about ego-attachment vs. freedom.*
-
-## Reflection: Integration
-
-Beyond the quiz, reflect on these deeper questions:
-
-### On Samyama
-
-**When have you experienced penetrating focus that revealed deep insights?**
-
-**What conditions enabled that depth?**
-
-**How could you intentionally cultivate samyama more regularly?**
-
-### On Flow
-
-**What activities most reliably produce flow states for you?**
-
-**What are the common conditions across those experiences?**
-
-**How is your meditation practice (if any) related to flow capacity?**
-
-### On Deliberate Practice
-
-**Are you currently practicing anything deliberately (with focused attention on weaknesses, feedback, at your edge)?**
-
-**Or are you just "putting in time"?**
-
-**What one skill would most benefit from deliberate practice?**
-
-### On Powers
-
-**What capacities have developed from your practice?**
-
-**How do you relate to them?**
-- Ego-attachment? ("I\'m advanced")
-- Freedom? ("Grateful for capacity, not identified with it")
-
-**What\'s your honest motivation for practice?**
-- To be impressive?
-- To have powers?
-- For freedom itself?
-
-**Would you still practice if no "results" ever came?**
-
-If yes: Your motivation is pure.
-If no: Examine attachment to outcomes.
-
-## The Meta-Question
-
-**What\'s the difference between:**
-
-**A) Developing focus to GET powers (ego-driven)**
-
-**B) Developing focus as practice itself, with capacities arising naturally (freedom-oriented)**
-
-### Answer:
-
-**A** keeps you trapped in achievement/identity.
-**B** practices for its own sake, holding results lightly.
-
-**Both may develop the same capacities.**
-
-**But the relationship is entirely different.**
-
-**One creates new bondage.**
-**One supports liberation.**
-
-## Integration Practice
-
-**This week:**
-
-### Daily (15 min)
-
-**Practice samyama:**
-- Choose one object
-- Dharana (concentrate) → Dhyana (sustain) → Samadhi (absorb)
-
-### 3x This Week (30-60 min)
-
-**Deliberate practice on one skill:**
-- Isolated component
-- Complete focus
-- Immediate feedback
-- At your edge
-
-### Throughout Week
-
-**Notice when flow arises:**
-- What activity?
-- What conditions?
-- How does it relate to meditation practice?
-
-### End of Week Reflection
-
-**Ask yourself:**
-- Is capacity building?
-- What\'s my relationship to progress?
-- Am I attached or free?
-- What\'s my actual motivation?
-
-## The Teaching
-
-**Level 4\'s core insight:**
-
-**Sustained, penetrating focus (samyama) reveals the nature of whatever you direct it toward.**
-
-Apply it to:
-- Meditation objects → Samadhi
-- Skills → Mastery
-- Problems → Solutions
-- Relationships → Understanding
-- Yourself → Self-knowledge
-
-**The "power" isn\'t supernatural.**
-
-**It\'s focus itself.**
-
-**That\'s the real siddhi.**
-      `,
-      keyTakeaway: 'Advanced practice develops real capacities through samyama (integrated focus), flow states (absorption in action), and deliberate practice -- the key is holding these capacities without ego-attachment, practicing for freedom rather than powers.',
-      quiz: {
-        question: 'Two people meditate daily. Person A practices for 2 hours but mind wanders constantly. Person B practices 20 minutes with complete, focused attention. According to yoga and modern research on deliberate practice, who will develop greater capacity?',
-        options: [
-          'Person B -- quality of attention matters more than quantity of time',
-          'Person A -- more hours always means more progress',
-          'They\'ll develop equally since they\'re both practicing',
-          'Neither -- capacity is innate, not trainable'
-        ],
-        correct: 0,
-        explanation: 'Quality of attention trumps quantity of time. Person B\'s 20 minutes of deliberate, focused practice (dharana → dhyana) will produce greater capacity than Person A\'s 2 hours of distracted time. This is both yoga\'s teaching and modern research on deliberate practice.'
-      }
+      actionItem: 'Reflect: What capacities have you developed? How do you relate to them (ego-attachment or freedom)? What\'s your honest motivation for practice? If all "powers" were removed, would you still practice?'
     }
   },
   {
@@ -8477,18 +7916,7 @@ Your nostrils alternate dominance every 90-120 minutes, correlating with brain h
 
 Start with two minutes daily of coherent breathing. Use a timer: 6 seconds in, 6 seconds out. That\'s your minimum effective dose. Everything else builds from this foundation.`,
       keyTakeaway: 'Pranayama isn\'t mystical -- it\'s deliberate nervous system regulation using breath as the interface. Master your breath patterns, master your state.',
-      actionItem: 'Set a timer for 2 minutes. Practice coherent breathing (6-second inhale, 6-second exhale). Notice how you feel after.',
-      quiz: {
-        question: 'Why is breath the most effective tool for nervous system regulation?',
-        options: [
-          'It\'s the only autonomic function under voluntary control',
-          'It provides the most oxygen to the brain',
-          'It\'s the easiest to learn',
-          'It burns the most calories'
-        ],
-        correct: 0,
-        explanation: 'Breath is unique because it bridges voluntary and involuntary systems. While heart rate, digestion, and hormone release are automatic, you can consciously control your breath, which then influences all those automatic systems. This makes it the perfect interface for nervous system regulation.'
-      }
+      actionItem: 'Set a timer for 2 minutes. Practice coherent breathing (6-second inhale, 6-second exhale). Notice how you feel after.'
     }
   },
   {
@@ -8632,18 +8060,7 @@ You don\'t need yoga poses to practice bandhas. Sitting at your desk:
 
 This alignment improves posture, reduces back strain, and keeps you alert without tension.`,
       keyTakeaway: 'Bandhas are sophisticated core stability techniques that enhance breathing efficiency, improve posture, and regulate nervous system states through muscular control.',
-      actionItem: 'Right now: Sit tall, gently engage pelvic floor (mula bandha), draw navel slightly toward spine. Hold for 5 breaths. Notice the stability.',
-      quiz: {
-        question: 'What is the primary modern application of mula bandha (root lock)?',
-        options: [
-          'Core stability and pelvic floor strength',
-          'Improving digestion',
-          'Enhancing cardiovascular endurance',
-          'Increasing flexibility'
-        ],
-        correct: 0,
-        explanation: 'Mula bandha engages the pelvic floor muscles, providing foundational core stability. This is essentially what physical therapists teach as pelvic floor exercises for back pain, incontinence, and core strength. The other benefits exist but are secondary to this primary structural support function.'
-      }
+      actionItem: 'Right now: Sit tall, gently engage pelvic floor (mula bandha), draw navel slightly toward spine. Hold for 5 breaths. Notice the stability.'
     }
   },
   {
@@ -8721,24 +8138,13 @@ Choose one mudra. Use it every time you do a specific activity (reading, meditat
 
 Does cosmic energy actually flow through your fingers? Probably not. Do consistent hand positions create reproducible psychological states through embodied cognition? Research says yes. Use what works, discard the rest.`,
       keyTakeaway: 'Mudras work through embodied cognition -- consistent hand positions become conditioned triggers for specific mental states, creating psychological shortcuts.',
-      actionItem: 'Pick one mudra (recommend Gyan for focus). Use it every time you read or study for the next week. Track if it helps you concentrate.',
-      quiz: {
-        question: 'How do mudras most likely influence mental states according to modern understanding?',
-        options: [
-          'Through embodied cognition and classical conditioning',
-          'By redirecting electromagnetic energy in the body',
-          'Through increased blood flow to the brain',
-          'By activating specific DNA sequences'
-        ],
-        correct: 0,
-        explanation: 'Modern neuroscience explains mudras through embodied cognition (body position influencing mind) and classical conditioning (repeated pairing of gesture with mental state). While traditional explanations invoke energy channels, the measurable effects come from mind-body feedback loops and learned associations, not mystical energy redirection.'
-      }
+      actionItem: 'Pick one mudra (recommend Gyan for focus). Use it every time you read or study for the next week. Track if it helps you concentrate.'
     }
   },
   {
     id: 'yoga-046',
     title: 'Energy Economics: Conservation and Amplification',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -8812,18 +8218,7 @@ Some people drain your energy, others replenish it. Yoga calls this "energetic h
 
 High performers recover hard. You can\'t sprint all day. Yogic rest practices (yoga nidra, shavasana) aren\'t luxury -- they\'re strategic recovery for sustained performance.`,
       keyTakeaway: 'Energy management is the meta-skill. Master it through strategic conservation (eliminate drains), amplification (use yogic techniques), and recovery (rest as hard as you work).',
-      actionItem: 'Map your energy today: What drained you? What energized you? Tomorrow, reduce one drainer by 30 minutes.',
-      quiz: {
-        question: 'What is the modern application of the yogic principle of Tapas?',
-        options: [
-          'Concentrating energy on one priority rather than dispersing it across many',
-          'Practicing hot yoga in heated rooms',
-          'Eating spicy foods for digestive health',
-          'Building physical endurance through exercise'
-        ],
-        correct: 0,
-        explanation: 'Tapas traditionally means "heat" or "discipline," but its modern application is about concentrated energy. Just as a laser focuses light to cut through materials, tapas is about directing your full energy toward worthy goals rather than dispersing it across endless distractions. It\'s the yogic equivalent of deep work and strategic focus.'
-      }
+      actionItem: 'Map your energy today: What drained you? What energized you? Tomorrow, reduce one drainer by 30 minutes.'
     }
   },
   {
@@ -9214,18 +8609,7 @@ Instead of crystals and incense:
 
 Each chakra corresponds to nerve plexuses and endocrine glands. This isn\'t mystical -- it\'s anatomy. The practices associated with each chakra target these physiological areas, creating real effects through nervous system and hormonal changes.`,
       keyTakeaway: 'The chakra system is a psychological development map, not literal energy wheels. Use it as a framework for identifying and addressing developmental needs and psychological blocks.',
-      actionItem: 'Review the seven chakras. Which one most resonates with your current life challenge? That\'s your development focus.',
-      quiz: {
-        question: 'How does the chakra system parallel modern psychology?',
-        options: [
-          'It maps developmental stages and psychological needs similar to Maslow and Erikson',
-          'It provides a medical diagnosis system for physical ailments',
-          'It explains quantum consciousness and energy fields',
-          'It predicts future life events based on birth date'
-        ],
-        correct: 0,
-        explanation: 'The chakra system remarkably parallels modern developmental psychology, with each chakra representing a stage of psychological development and corresponding needs -- from safety (first chakra/Maslow\'s base) to self-transcendence (seventh chakra/Maslow\'s peak). This makes it a practical framework for psychological work, not mystical energy manipulation.'
-      }
+      actionItem: 'Review the seven chakras. Which one most resonates with your current life challenge? That\'s your development focus.'
     }
   },
   {
@@ -9549,24 +8933,13 @@ Intense practices without integration create instability. For every minute of in
 
 In a numb culture, intense experience feels alive. But intensity isn\'t enlightenment. The real work is bringing that aliveness into ordinary life. Peak experiences are valuable, but daily presence is the actual practice.`,
       keyTakeaway: 'Kundalini practices create intense nervous system experiences through breath, movement, and retention. Approach with respect, build gradually, and prioritize integration over intensity.',
-      actionItem: 'Try one minute of Breath of Fire (rapid breathing). Notice the energetic effect. If it feels too intense, stick with gentler pranayama.',
-      quiz: {
-        question: 'What is the most important safety principle when practicing intense kundalini techniques?',
-        options: [
-          'Start small, build gradually, and prioritize integration over intensity',
-          'Practice for as long as possible to achieve breakthrough',
-          'Only practice during full moons for maximum effect',
-          'Avoid all food for 24 hours before practice'
-        ],
-        correct: 0,
-        explanation: 'The key to safe kundalini practice is gradual progression with proper integration. Starting with short durations (1-2 minutes), building slowly (adding 30 seconds weekly), and spending twice as long integrating as practicing prevents overwhelm and instability. Forcing intensity or ignoring warning signs can lead to anxiety, insomnia, or dissociation.'
-      }
+      actionItem: 'Try one minute of Breath of Fire (rapid breathing). Notice the energetic effect. If it feels too intense, stick with gentler pranayama.'
     }
   },
   {
     id: 'yoga-054',
     title: 'Energy Sensitivity: Signal vs. Noise',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -9670,18 +9043,7 @@ When overwhelmed by sensitivity:
 
 Sensitivity is valuable when paired with discernment. Pure sensitivity without grounding becomes neurotic. Pure skepticism without sensitivity misses valuable information. You want both.`,
       keyTakeaway: 'Increased sensitivity requires increased discernment. Check physical, psychological, and environmental factors before attributing experiences to energy or intuition.',
-      actionItem: 'Notice your next "energetic" impression. Before accepting it, check: Am I tired? Hungry? Stressed? Processing something? Test physical factors first.',
-      quiz: {
-        question: 'What should you check FIRST when experiencing what seems like an energetic disturbance?',
-        options: [
-          'Physical factors like sleep, nutrition, hydration, and health',
-          'Whether mercury is in retrograde',
-          'If you need to smudge your space with sage',
-          'Whether your chakras are aligned'
-        ],
-        correct: 0,
-        explanation: 'The discernment framework requires checking physical factors first -- sleep quality, nutrition, hydration, physical health. Most "energetic" disturbances have mundane physical causes. Only after eliminating physical, psychological, and environmental factors should you consider energetic explanations. This prevents magical thinking and ensures you address real needs.'
-      }
+      actionItem: 'Notice your next "energetic" impression. Before accepting it, check: Am I tired? Hungry? Stressed? Processing something? Test physical factors first.'
     }
   },
   {
@@ -10106,18 +9468,7 @@ Humans adapt to positive circumstances quickly (hedonic adaptation). Yesterday\'
 
 Gratitude is like compound interest for well-being. Daily practice doesn\'t dramatically change any single day, but over months it shifts your baseline happiness level. You\'re not aiming for euphoria -- you\'re raising your emotional floor.`,
       keyTakeaway: 'Gratitude practice rewires negativity bias through deliberate attention training, creating measurable improvements in mood, resilience, and relationships.',
-      actionItem: 'Tonight before bed: List three specific things you\'re grateful for today. Make them specific and varied. Notice how you feel after.',
-      quiz: {
-        question: 'Why is gratitude practice effective according to neuroscience?',
-        options: [
-          'It rewires neural pathways, reduces amygdala reactivity, and increases prefrontal cortex activity',
-          'It magically attracts more good things into your life',
-          'It suppresses negative emotions so you never feel sad',
-          'It increases production of stress hormones'
-        ],
-        correct: 0,
-        explanation: 'Gratitude practice works through measurable brain changes: it strengthens neural pathways for positive attention, reduces threat response (amygdala), and enhances emotional regulation centers (prefrontal cortex). This isn\'t magical thinking or emotional suppression -- it\'s deliberate rewiring of evolutionarily ingrained negativity bias through attention training.'
-      }
+      actionItem: 'Tonight before bed: List three specific things you\'re grateful for today. Make them specific and varied. Notice how you feel after.'
     }
   },
   {
@@ -10479,24 +9830,13 @@ Service works by:
 
 This isn\'t mystical. It\'s applied psychology through actionized compassion.`,
       keyTakeaway: 'Seva (selfless service) is mutual transformation -- it benefits recipients while simultaneously breaking your ego isolation, providing purpose, and measurably increasing well-being.',
-      actionItem: 'Commit to one act of service this week -- either a volunteer shift or helping someone specific with something meaningful. Notice how it affects your mental state.',
-      quiz: {
-        question: 'What distinguishes true seva (selfless service) from ego-driven helping?',
-        options: [
-          'Acting from contribution without attachment to recognition or score-keeping',
-          'Serving only people who will thank you publicly',
-          'Always sacrificing yourself to the point of burnout',
-          'Only doing service that makes you feel spiritually superior'
-        ],
-        correct: 0,
-        explanation: 'True seva is characterized by acting from genuine contribution without attachment to recognition, gratitude, or ego validation. You\'d serve even if no one knew, you don\'t keep mental scores, and others\' responses don\'t determine your satisfaction. This differs from ego-driven helping (which seeks validation) and self-sacrifice (which creates burnout rather than sustainable contribution).'
-      }
+      actionItem: 'Commit to one act of service this week -- either a volunteer shift or helping someone specific with something meaningful. Notice how it affects your mental state.'
     }
   },
   {
     id: 'yoga-062',
     title: 'Integrating Love and Action: Your Service Protocol',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -10626,18 +9966,7 @@ Answer monthly:
 
 Service is practice, not project. You\'re not fixing the world -- you\'re developing capacity for contribution. Small consistent service compounds more than heroic bursts followed by burnout.`,
       keyTakeaway: 'Sustainable service integrates emotional connection (bhakti) with skillful action (karma), leverages your strengths, respects your capacity, and maintains healthy boundaries.',
-      actionItem: 'Choose your tier (1, 2, or 3) and design your specific service protocol. Schedule it. Start this week.',
-      quiz: {
-        question: 'What is the key to sustainable service according to karma yoga principles?',
-        options: [
-          'Leveraging your strengths, maintaining boundaries, and releasing attachment to outcomes',
-          'Serving as many hours as possible regardless of personal cost',
-          'Only serving when you feel inspired and energized',
-          'Seeking recognition for your contributions to stay motivated'
-        ],
-        correct: 0,
-        explanation: 'Sustainable service requires three elements: using your actual strengths (not forcing what depletes you), maintaining healthy boundaries (preventing burnout), and releasing attachment to specific outcomes or recognition (karma yoga principle). This differs from both over-giving (martyrdom) and sporadic service (inconsistent), creating lasting contribution without exhaustion.'
-      }
+      actionItem: 'Choose your tier (1, 2, or 3) and design your specific service protocol. Schedule it. Start this week.'
     }
   },
   {
@@ -11139,18 +10468,7 @@ Even if you never do Iyengar yoga, adopt these principles:
 - Progressive adaptation over immediate results
 - Therapeutic individualization over one-size solutions`,
       keyTakeaway: 'Iyengar\'s precision approach teaches that alignment beats force, sustained attention beats frantic activity, and therapeutic individualization beats generic solutions -- principles extending far beyond physical yoga.',
-      actionItem: 'Identify one area of life where you\'re forcing rather than aligning. What would the "proper alignment" look like? What adjustment would make progress sustainable?',
-      quiz: {
-        question: 'What is the core innovation of Iyengar yoga that applies beyond physical practice?',
-        options: [
-          'Precision alignment and therapeutic individualization over forcing achievement',
-          'Doing yoga in the hottest possible room for maximum sweat',
-          'Completing postures as quickly as possible',
-          'Never using props or modifications'
-        ],
-        correct: 0,
-        explanation: 'Iyengar revolutionized yoga by prioritizing precise alignment within current capacity over forcing into postures, using props as precision tools, and individualizing practice therapeutically. This principle -- proper alignment and sustainable progression beats forcing immediate results -- applies to skill development, habit formation, and any complex endeavor, not just physical postures.'
-      }
+      actionItem: 'Identify one area of life where you\'re forcing rather than aligning. What would the "proper alignment" look like? What adjustment would make progress sustainable?'
     }
   },
   {
@@ -11427,18 +10745,7 @@ In Chinese medicine (Yin yoga draws from this), connective tissue holds energy m
 
 Most modern problems come from yang excess, yin deficiency. Yin yoga teaches receptivity.`,
       keyTakeaway: 'Yin yoga\'s passive long holds target connective tissue while training psychological skills of patience, acceptance, and discomfort tolerance -- providing essential balance to yang-dominant modern life.',
-      actionItem: 'Try one Yin pose tonight: Seated forward fold, relaxed, 3-5 minutes. Notice the mental resistance, then the settling. This is yin training.',
-      quiz: {
-        question: 'What makes Yin yoga fundamentally different from most modern yoga styles?',
-        options: [
-          'Long passive holds (3-5 min) targeting connective tissue and training receptivity',
-          'Practicing in extremely hot rooms',
-          'Doing postures as quickly as possible',
-          'Only practicing while standing'
-        ],
-        correct: 0,
-        explanation: 'Yin yoga uniquely emphasizes long passive holds (3-5 minutes) that target connective tissue rather than muscles, requiring patience and stillness rather than active effort. This creates both physical effects (fascial release, joint mobility) and psychological training (discomfort tolerance, acceptance, letting go of control) -- providing essential yin balance to yang-dominant modern practices and lifestyles.'
-      }
+      actionItem: 'Try one Yin pose tonight: Seated forward fold, relaxed, 3-5 minutes. Notice the mental resistance, then the settling. This is yin training.'
     }
   },
   {
@@ -11590,7 +10897,7 @@ Heat amplifies yoga practice -- makes it more intense, more challenging, more ca
   {
     id: 'yoga-070',
     title: 'Choosing Your Path: School Selection Framework',
-    type: 'quiz',
+    type: 'concept',
     duration: 12,
     xpReward: 100,
     content: {
@@ -11727,18 +11034,7 @@ Studios aren\'t required. Many advanced practitioners practice at home:
 
 **Start:** Even 10 minutes daily at home beats inconsistent studio attendance.`,
       keyTakeaway: 'Choose yoga practices strategically by honestly assessing your goals, temperament, and constraints, then experimenting systematically rather than committing to the first style you encounter.',
-      actionItem: 'Complete the decision framework: Define your top 2-3 goals, identify your temperament preferences, list your constraints. This creates your selection criteria.',
-      quiz: {
-        question: 'What is the most important factor in choosing a yoga style?',
-        options: [
-          'Honest alignment between the style and your actual goals, temperament, and constraints',
-          'Choosing the most popular or trendy style',
-          'Picking whatever your friend does',
-          'Selecting the most expensive option'
-        ],
-        correct: 0,
-        explanation: 'Effective yoga practice requires honest alignment between style and your specific situation. Different styles serve different goals (fitness vs. flexibility vs. stress relief vs. philosophy), match different temperaments (structure vs. variety, intensity preferences), and fit different constraints (time, physical limitations, budget). There\'s no "best" style -- only best fit for YOU at this time in your life.'
-      }
+      actionItem: 'Complete the decision framework: Define your top 2-3 goals, identify your temperament preferences, list your constraints. This creates your selection criteria.'
     }
   },
   {
@@ -12391,18 +11687,7 @@ Life changes -- practice adapts:
 
 **Write this down. Commitment to structure enables spontaneity within structure.**`,
       keyTakeaway: 'Sustainable home practice requires modular design (interchangeable components), realistic duration (consistency beats length), adaptation systems (practice evolves with life), and space creation (physical and temporal).',
-      actionItem: 'Design your minimal viable practice: Choose time, duration (start small), basic modules. Practice it tomorrow morning. Adjust based on actual experience, not ideal fantasy.',
-      quiz: {
-        question: 'What is the most important factor in building sustainable home practice?',
-        options: [
-          'Consistency at realistic duration rather than ambitious length done sporadically',
-          'Having expensive props and perfect space',
-          'Practicing for at least 90 minutes every day',
-          'Never modifying your routine regardless of circumstances'
-        ],
-        correct: 0,
-        explanation: 'Sustainable home practice prioritizes consistency over duration -- 10 minutes daily beats 90 minutes occasionally. Starting with realistic commitments you\'ll actually keep, then building gradually, creates lasting practice. Perfect space, props, and long sessions are ideals that often prevent people from starting or maintaining practice through life\'s changes.'
-      }
+      actionItem: 'Design your minimal viable practice: Choose time, duration (start small), basic modules. Practice it tomorrow morning. Adjust based on actual experience, not ideal fantasy.'
     }
   },
   {
@@ -12958,18 +12243,7 @@ When you notice distraction during anchor activity:
 
 **This is advanced yoga. No shortcuts, no quick fixes, no mastery -- just continuous practice.**`,
       keyTakeaway: 'Relationships are ultimate practice ground for yogic ethics. Conscious listening, pausing before reacting, setting boundaries, and recognizing patterns transform interactions more than any formal practice.',
-      actionItem: 'In your next difficult interaction: Pause before reacting, take three breaths, respond consciously. Afterward, journal what was different from your typical pattern.',
-      quiz: {
-        question: 'What is the most important skill for bringing yoga into relationships?',
-        options: [
-          'Pausing between trigger and reaction to create space for conscious response',
-          'Never expressing anger or disagreement',
-          'Doing partner yoga poses together',
-          'Convincing others to practice yoga'
-        ],
-        correct: 0,
-        explanation: 'The pause between trigger and reaction -- even just taking three breaths -- is the essential skill that enables all other relational yoga practices. It shifts you from automatic reactivity to conscious response, allowing you to apply ahimsa (non-harm), satya (truth), and conscious communication. This isn\'t about suppressing emotions or becoming passive -- it\'s about choosing your response rather than being controlled by automatic patterns.'
-      }
+      actionItem: 'In your next difficult interaction: Pause before reacting, take three breaths, respond consciously. Afterward, journal what was different from your typical pattern.'
     }
   },
   {
@@ -13764,54 +13038,7 @@ This isn't a one-time progression -- it's a daily recalibration. Some days you n
 
 Liberation isn't getting the gunas perfectly balanced. It's realizing you're free from all three, even while they dance.`,
       keyTakeaway: 'The three gunas (Tamas, Rajas, Sattva) are qualities of nature that create all experiences. Liberation (Kaivalya) comes from recognizing yourself as the witness of all three, not from perfecting the sattvic state.',
-      actionItem: 'Track the gunas for one full day. In your notes app, mark each activity as T (tamasic), R (rajasic), or S (sattvic). At day\'s end, notice: Which guna dominated? Which transitions were conscious vs automatic? Where did you confuse a sattvic state with your true nature?',
-      quiz: {
-        question: 'Why does Patanjali teach that even Sattva (clarity, peace, purity) must be transcended for true liberation (Kaivalya)?',
-        options: [
-          'Because Sattva is still a quality of nature (Prakriti), and liberation requires recognizing yourself as the witness (Purusha) beyond all qualities of nature',
-          'Because Sattva makes people too passive and peaceful to engage with the world effectively',
-          'Because Sattva is actually a disguised form of spiritual ego that prevents humility',
-          'Because only Rajas provides enough energy to achieve the final breakthrough to enlightenment'
-        ],
-        correct: 0,
-        explanation: 'While Sattva is the most refined and helpful state for spiritual practice, it\'s still a state -- still a quality of Prakriti (nature), not Purusha (consciousness). Many seekers mistake sattvic experiences (peace, clarity, bliss) for liberation itself. True Kaivalya comes from recognizing yourself as the unchanging witness of ALL states, including sattvic ones.'
-      }
-    }
-  },
-  {
-    id: 'yoga-037',
-    title: 'Testing Kaivalya Understanding',
-    type: 'quiz',
-    duration: 12,
-    xpReward: 100,
-    content: {
-      overview: 'A comprehensive quiz testing your understanding of liberation (Kaivalya), witness consciousness, and the path to absolute freedom.',
-      mainContent: `This quiz challenges your grasp of Patanjali's teachings on Kaivalya -- absolute independence, the state where consciousness recognizes its true nature completely free from identification with mind, body, or experience.
-
-**Key concepts tested:**
-- The distinction between Purusha (consciousness) and Prakriti (nature)
-- Witness consciousness versus mental states
-- The role of the three gunas in bondage and liberation
-- Common confusions between advanced practice and actual liberation
-- The practical meaning of Kaivalya in daily life
-
-These aren't just intellectual questions. Each one points to a lived distinction that determines whether you're deepening in freedom or subtly maintaining identification.
-
-If you miss questions, use them as pointers -- areas where conceptual clarity can support direct recognition.
-
-Remember: understanding Kaivalya intellectually is helpful, but Kaivalya itself is the direct recognition of what you are beyond all understanding. Let these questions serve the recognition, not replace it.`,
-      keyTakeaway: 'Liberation (Kaivalya) isn\'t a special state to achieve but the recognition of what you already are -- consciousness itself, free from identification with any content of experience.',
-      quiz: {
-        question: 'You\'ve been meditating for an hour and reach a state of profound peace, clarity, and bliss. According to Patanjali, why is this NOT yet Kaivalya (liberation)?',
-        options: [
-          'Because any state -- even a sattvic state of peace and bliss -- is still an experience in Prakriti (nature), not the recognition of Purusha (consciousness) that witnesses all states',
-          'Because true liberation requires at least three hours of continuous meditation, not just one hour',
-          'Because feeling bliss indicates attachment to pleasure, which prevents liberation',
-          'Because peace and clarity are illusions created by the mind to avoid facing reality'
-        ],
-        correct: 0,
-        explanation: 'Peace, clarity, and bliss are beautiful sattvic states, but they\'re still states -- experiences arising in Prakriti (nature). They come and go. Kaivalya is recognizing yourself as Purusha, the unchanging witness that\'s aware of peaceful states AND agitated states. Liberation isn\'t achieving the best state; it\'s freedom FROM identification with any state.'
-      }
+      actionItem: 'Track the gunas for one full day. In your notes app, mark each activity as T (tamasic), R (rajasic), or S (sattvic). At day\'s end, notice: Which guna dominated? Which transitions were conscious vs automatic? Where did you confuse a sattvic state with your true nature?'
     }
   },
   {
@@ -14021,18 +13248,7 @@ Each of these is a drop of dharma collecting in the cloud. Keep practicing. Keep
 
 One day -- maybe this lifetime, maybe not -- the cloud bursts. And you realize you were never seeking liberation. You were liberation, seeking itself.`,
       keyTakeaway: 'Dharma Megha Samadhi is the final samadhi where consciousness becomes so saturated with truth and virtue that seeking spontaneously ends, revealing permanent recognition of your nature as pure awareness -- the threshold of Kaivalya itself.',
-      actionItem: 'Reflect: Have you experienced even brief moments that might be "drops in the cloud" -- times when seeking paused, witness-awareness was effortless, or you glimpsed your nature as consciousness? Write down three such moments. These aren\'t just memories; they\'re breadcrumbs pointing toward the saturation point.',
-      quiz: {
-        question: 'How is Dharma Megha Samadhi different from other forms of samadhi like Nirvikalpa Samadhi?',
-        options: [
-          'Dharma Megha is not just a temporary state of absorption but a permanent shift in baseline awareness where discriminative wisdom becomes constant and seeking naturally ends',
-          'Dharma Megha is easier to achieve and requires less meditation practice than Nirvikalpa Samadhi',
-          'Dharma Megha focuses on virtuous action while Nirvikalpa focuses only on meditation and withdrawal',
-          'Dharma Megha can be practiced directly through specific techniques while other samadhis happen spontaneously'
-        ],
-        correct: 0,
-        explanation: 'While Savikalpa and Nirvikalpa Samadhi are profound states you enter and exit through meditation, Dharma Megha Samadhi represents a permanent transformation. It\'s the saturation point where accumulated practice yields constant discriminative wisdom (Viveka Khyati), witness-consciousness becomes your default mode, and the compulsion to seek drops away because you recognize what you already are.'
-      }
+      actionItem: 'Reflect: Have you experienced even brief moments that might be "drops in the cloud" -- times when seeking paused, witness-awareness was effortless, or you glimpsed your nature as consciousness? Write down three such moments. These aren\'t just memories; they\'re breadcrumbs pointing toward the saturation point.'
     }
   },
   {

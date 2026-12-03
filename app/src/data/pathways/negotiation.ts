@@ -107,17 +107,6 @@ Them: "Yeah, specifically someone with Python experience..."
 
 This combination is incredibly powerful.`,
           keyTakeaway: 'Mirroring (repeating last words) and labeling (naming emotions) make people feel understood.',
-          quiz: {
-            question: 'What should you do when someone says "We can\'t possibly meet that deadline"?',
-            options: [
-              'Argue that it\'s reasonable',
-              'Offer to extend the deadline',
-              'Mirror: "Can\'t possibly meet it?"',
-              'Give up on the negotiation',
-            ],
-            correct: 2,
-            explanation: 'Mirroring gets them to elaborate on WHY they can\'t, revealing the real constraints.',
-          },
         },
       },
       {
@@ -231,17 +220,6 @@ Frank Luntz tested thousands of word choices. Small changes = big differences.
 - "Free" - Irrational pull
 - "Instantly" - Satisfies impatience`,
           keyTakeaway: 'The words you choose shape how people think. Small changes in language create massive shifts in perception.',
-          quiz: {
-            question: 'Why did "climate change" become preferred over "global warming"?',
-            options: [
-              'It\'s more scientifically accurate',
-              'It sounds less urgent and threatening',
-              'Scientists requested the change',
-              'It\'s shorter to say',
-            ],
-            correct: 1,
-            explanation: 'The term shift made the issue seem more natural and less alarming, changing public perception.',
-          },
         },
       },
     ],

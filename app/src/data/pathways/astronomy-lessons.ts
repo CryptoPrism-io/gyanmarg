@@ -81,31 +81,6 @@ The remnant core becomes either a neutron star (where a teaspoon of material wei
     },
   },
   {
-    id: "astro-004",
-    title: "Quiz: Solar System Fundamentals",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your knowledge of our cosmic neighborhood.",
-      mainContent: `## Knowledge Check
-
-Let's verify your understanding of the solar system's structure and characteristics.`,
-      keyTakeaway: "Reviewing key facts helps solidify your understanding of planetary science.",
-      quiz: {
-        question: "Which planet in our solar system has the most extreme temperature variation between day and night?",
-        options: [
-          "Mercury, with temperature swings exceeding 600°C",
-          "Mars, due to its thin atmosphere",
-          "Venus, despite its thick atmosphere",
-          "Pluto, being farthest from the Sun",
-        ],
-        correct: 0,
-        explanation: "Mercury has virtually no atmosphere to retain heat, causing extreme temperature variations. Its day side reaches 430°C while its night side drops to -180°C, a difference of over 600°C.",
-      },
-    },
-  },
-  {
     id: "astro-005",
     title: "Black Holes: The Ultimate Mystery",
     type: "concept",
@@ -130,31 +105,6 @@ The numbers are staggering. A stellar-mass black hole might contain 10 solar mas
 Black holes are cosmic laboratories where the laws of quantum mechanics and general relativity collide. Understanding them may unlock the secrets of a unified theory of physics.`,
       keyTakeaway: "Black holes are not cosmic vacuum cleaners but rather the universe's most extreme laboratories for testing the limits of physics.",
       actionItem: "Search for the Event Horizon Telescope's image of the M87 black hole. You're looking at a shadow cast by gravity so strong it warps spacetime itself.",
-    },
-  },
-  {
-    id: "astro-006",
-    title: "Quiz: Stellar Evolution",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of how stars live and die.",
-      mainContent: `## Knowledge Check
-
-Verify your grasp of stellar lifecycles and their cosmic significance.`,
-      keyTakeaway: "Understanding stellar evolution reveals how the universe creates the building blocks of life.",
-      quiz: {
-        question: "What determines a star's ultimate fate — whether it becomes a white dwarf, neutron star, or black hole?",
-        options: [
-          "Its initial mass at formation",
-          "Its distance from other stars",
-          "The composition of its atmosphere",
-          "The speed of its rotation",
-        ],
-        correct: 0,
-        explanation: "A star's initial mass is the primary factor determining its fate. Stars under 8 solar masses become white dwarfs, those between 8-25 solar masses become neutron stars, and those above 25 solar masses collapse into black holes.",
-      },
     },
   },
   {
@@ -184,31 +134,6 @@ This means there could be **40 billion Earth-sized planets** in habitable zones 
 Closer to home, subsurface oceans on Jupiter's moon Europa and Saturn's moon Enceladus are prime candidates for microbial life. NASA's Europa Clipper mission will investigate Europa's potential habitability.`,
       keyTakeaway: "The discovery of thousands of exoplanets and potentially habitable moons in our own solar system suggests we may be on the verge of answering whether life exists beyond Earth.",
       actionItem: "Visit the NASA Exoplanet Archive online and explore one confirmed exoplanet. Read about its characteristics and consider what life there might be like.",
-    },
-  },
-  {
-    id: "astro-008",
-    title: "Quiz: The Search for Life",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your knowledge of astrobiology and the search for extraterrestrial life.",
-      mainContent: `## Knowledge Check
-
-Assess your understanding of the scientific search for life beyond Earth.`,
-      keyTakeaway: "The search for extraterrestrial life combines astronomy, biology, chemistry, and physics in humanity's greatest quest.",
-      quiz: {
-        question: "Why are Jupiter's moon Europa and Saturn's moon Enceladus considered prime candidates for extraterrestrial life?",
-        options: [
-          "They both have subsurface liquid water oceans beneath their icy crusts",
-          "They receive enough sunlight for photosynthesis",
-          "They have oxygen-rich atmospheres",
-          "They are closest to Earth and easiest to explore",
-        ],
-        correct: 0,
-        explanation: "Both Europa and Enceladus have subsurface liquid water oceans kept warm by tidal heating from their parent planets. Water is essential for life as we know it, and these oceans may contain the chemical ingredients and energy sources needed for microbial life. Enceladus even shoots geysers of ocean water into space, which spacecraft have sampled.",
-      },
     },
   },
 ];
@@ -242,17 +167,6 @@ Prepare to challenge your perception of scale and complexity as we venture into 
 **Key Concept**: The universe is organized hierarchically, from individual stars to galaxies, and then to vast clusters and superclusters, forming an intricate 'cosmic web' on the largest scales.`,
       keyTakeaway: 'This level introduces the concept of galaxies as fundamental building blocks of the universe, organized into a hierarchical cosmic web, and driven by gravity and dark matter.',
       actionItem: 'Spend a few minutes looking up images of different galaxies online. Can you spot any differences in their shapes or colors?',
-      quiz: {
-        question: 'What was a crucial discovery that proved the existence of galaxies beyond the Milky Way?',
-        options: [
-          'Edwin Hubble\'s identification of Cepheid variables in the Andromeda Nebula',
-          'Vera Rubin\'s observations of galaxy rotation curves',
-          'The detection of the Cosmic Microwave Background radiation',
-          'The first image of a black hole by the Event Horizon Telescope',
-        ],
-        correct: 0,
-        explanation: 'Edwin Hubble\'s meticulous observations of Cepheid variable stars in the Andromeda Nebula (M31) allowed him to determine its immense distance, proving it was a separate galaxy far beyond our own, thus expanding the known universe.',
-      },
     },
   },
   {
@@ -283,17 +197,6 @@ The Hubble classification system, while descriptive, also provides clues about g
 **Key Concept**: Galaxies are classified into elliptical, spiral, and irregular types based on their visual morphology, with each type providing insights into their stellar populations, gas content, and evolutionary history.`,
       keyTakeaway: 'Galaxies are categorized into elliptical, spiral (including barred spirals), and irregular types based on Edwin Hubble\'s classification system, reflecting their diverse shapes and compositions.',
       actionItem: 'Find images of the Andromeda Galaxy (M31), Messier 87 (M87), and the Large Magellanic Cloud. Identify which classification type each belongs to based on their appearance.',
-      quiz: {
-        question: 'Which type of galaxy is characterized by a smooth, featureless, ellipsoidal shape and typically contains older, redder stars with little ongoing star formation?',
-        options: [
-          'Elliptical galaxy',
-          'Spiral galaxy',
-          'Irregular galaxy',
-          'Barred spiral galaxy',
-        ],
-        correct: 0,
-        explanation: 'Elliptical galaxies are known for their smooth, oval shapes and lack of active star formation, leading to a population dominated by older, redder stars. Spiral and irregular galaxies typically have ongoing star formation and distinct structural features.',
-      },
     },
   },
   {
@@ -326,17 +229,6 @@ Dark matter is thought to make up about 27% of the universe's total mass-energy 
 **Key Concept**: The Milky Way is a barred spiral galaxy with a central bulge, a disk with spiral arms, and a vast halo, largely composed of mysterious dark matter, which is essential for holding the galaxy together and explaining its observed rotation.`,
       keyTakeaway: 'The Milky Way is a barred spiral galaxy whose structure and rotation are dominated by a vast, invisible dark matter halo, an entity whose existence is inferred from gravitational effects like galaxy rotation curves.',
       actionItem: 'Research the work of Vera Rubin and her contribution to the discovery of dark matter. How did her observations change our understanding of galaxies?',
-      quiz: {
-        question: 'What observational evidence led Vera Rubin and her colleagues to conclude the existence of dark matter halos around galaxies?',
-        options: [
-          'The unexpected flatness of galaxy rotation curves at large distances from the galactic center',
-          'The detection of gravitational waves from merging black holes',
-          'The expansion of the universe at an accelerating rate',
-          'The presence of supermassive black holes at the centers of galaxies',
-        ],
-        correct: 0,
-        explanation: 'Vera Rubin\'s work on galaxy rotation curves showed that stars and gas far from the galactic center orbit much faster than expected based on visible matter alone. This implied the presence of a large amount of unseen mass – dark matter – extending far beyond the visible galaxy.',
-      },
     },
   },
   {
@@ -376,17 +268,6 @@ The cosmic web is the largest known structure in the universe, providing a frame
 **Key Concept**: Galaxies are organized into a hierarchical structure, from groups and gravitationally bound clusters to the vast, loosely bound superclusters, which together form the interconnected 'cosmic web' of filaments, walls, and voids, driven by gravity and dark matter.`,
       keyTakeaway: 'The universe\'s large-scale structure is a hierarchical "cosmic web" of galaxy groups, clusters, and superclusters, interconnected by filaments and separated by voids, with its formation dictated by gravity and the distribution of dark matter.',
       actionItem: 'Search for images or videos of the "Cosmic Web" or the "Laniakea Supercluster." Observe the intricate, filamentary patterns and reflect on the immense scale.',
-      quiz: {
-        question: 'What term describes the largest known structures in the universe, characterized by vast interconnected filaments and walls of galaxies and galaxy clusters surrounding immense, empty regions?',
-        options: [
-          'The Cosmic Web',
-          'A galaxy cluster',
-          'A supercluster',
-          'The Local Group',
-        ],
-        correct: 0,
-        explanation: 'The Cosmic Web refers to the largest-scale structure of the universe, where galaxies and clusters are arranged in a network of filaments and walls enclosing vast voids. Superclusters are components of this web, and galaxy clusters and groups are smaller, gravitationally bound structures within it.',
-      },
     },
   },
   {
@@ -425,17 +306,6 @@ Take screenshots or jot down notes about what you find. This hands-on exploratio
 **Key Takeaway**: Using online astronomical databases like SDSS SkyServer allows anyone to directly observe and classify galaxies, providing a practical understanding of their diverse forms and distribution within the universe.`,
       keyTakeaway: 'Virtual observatories and online astronomical databases provide powerful tools for directly exploring and classifying galaxies, enhancing understanding of cosmic structures.',
       actionItem: 'Using the SDSS SkyServer (skyserver.sdss.org/dr18/en/tools/chart/navi.aspx), find and identify one spiral, one elliptical, and one irregular galaxy. Note their names/coordinates and one distinguishing feature for each.',
-      quiz: {
-        question: 'What is a primary benefit of using online astronomical databases like the SDSS SkyServer for learning about galaxies?',
-        options: [
-          'It provides access to real observational data, allowing for direct exploration and classification of galaxies.',
-          'It allows users to control powerful ground-based telescopes in real-time.',
-          'It generates entirely fictional galaxies for educational purposes.',
-          'It is the only way for professional astronomers to publish their research.',
-        ],
-        correct: 0,
-        explanation: 'Online astronomical databases like SDSS SkyServer provide public access to vast amounts of real observational data and images. This enables anyone to explore, identify, and classify actual galaxies, fostering a deeper understanding of cosmic structures without needing to operate a physical telescope.',
-      },
     },
   },
   {
@@ -471,17 +341,6 @@ Different types of AGN are essentially the same phenomenon viewed from different
 **Key Concept**: Galaxies evolve through mergers and interactions, which can transform their morphology and trigger star formation, while active supermassive black holes (Active Galactic Nuclei or AGN) at their centers can significantly influence their host galaxies through powerful feedback mechanisms.`,
       keyTakeaway: 'Galaxies undergo significant evolution through mergers and interactions, often leading to morphological changes and star formation, while Active Galactic Nuclei (AGN) powered by supermassive black holes play a crucial role in regulating their host galaxy\'s growth and development.',
       actionItem: 'Watch a video simulation of two spiral galaxies merging (e.g., the Milky Way and Andromeda collision simulation). Observe how their shapes distort and how the stars and gas interact.',
-      quiz: {
-        question: 'What is the primary mechanism by which Active Galactic Nuclei (AGN) are believed to influence the evolution of their host galaxies?',
-        options: [
-          'AGN feedback, where powerful radiation and jets heat and expel gas, suppressing star formation.',
-          'The direct gravitational pull of the supermassive black hole on distant stars.',
-          'The creation of new stars by the intense radiation from the accretion disk.',
-          'AGN provide the primary source of dark matter for the galaxy\'s halo.',
-        ],
-        correct: 0,
-        explanation: 'AGN feedback is a crucial process where the intense energy output (radiation and jets) from the active supermassive black hole can heat and expel gas from the host galaxy. This process can suppress star formation and significantly impact the galaxy\'s overall growth and evolution.',
-      },
     },
   },
   {
@@ -513,17 +372,6 @@ This level encourages us to appreciate the intricate beauty and immense scale of
 **Key Takeaway**: Reflecting on galaxies and cosmic structures reveals a universe of immense scale, intricate organization, and profound mysteries, highlighting the ongoing quest to understand the fundamental forces that shape our cosmos.`,
       keyTakeaway: 'Reflecting on the hierarchical structure of the universe, from galaxies to the cosmic web, emphasizes the profound influence of dark matter and cosmic evolution, while acknowledging the many mysteries that still challenge our understanding.',
       actionItem: 'Write a short paragraph (3-5 sentences) describing what aspect of galaxies or cosmic structures you found most surprising or awe-inspiring, and why.',
-      quiz: {
-        question: 'Which of the following concepts from this level represents the largest known structure in the universe?',
-        options: [
-          'The Cosmic Web',
-          'A supercluster like Laniakea',
-          'A galaxy cluster like Virgo',
-          'A barred spiral galaxy like the Milky Way',
-        ],
-        correct: 0,
-        explanation: 'The Cosmic Web, composed of interconnected filaments and walls of galaxies and clusters, is the largest known structure in the universe. Superclusters, galaxy clusters, and individual galaxies are progressively smaller components within this grand structure.',
-      },
     },
   },
   {
@@ -558,17 +406,6 @@ Think critically about how all the pieces of information – galaxy type, enviro
 **Key Takeaway**: Understanding the universe's large-scale architecture requires synthesizing knowledge about galaxy types, dark matter, cosmic structures, and evolutionary processes, revealing the complex interplay of forces that shape the cosmos.`,
       keyTakeaway: 'This challenge demonstrates that a comprehensive understanding of cosmic structures requires integrating knowledge of galaxy types, dark matter, cosmic web formation, and galaxy evolution, as applied to new astronomical discoveries.',
       actionItem: 'Write down your answers to the challenge questions for Galaxia Nova. Try to connect at least two different concepts from this level in each answer.',
-      quiz: {
-        question: 'In the "Galaxia Nova" challenge scenario, the galaxy is described as having an active central region emitting strong X-rays and radio waves. What does this strongly suggest about the galaxy\'s core?',
-        options: [
-          'It hosts an Active Galactic Nucleus (AGN) powered by an accreting supermassive black hole.',
-          'It is undergoing a period of extremely rapid star formation across its entire disk.',
-          'It is a rare type of galaxy that does not contain any dark matter.',
-          'It is about to merge with a much larger galaxy, triggering a supernova explosion.',
-        ],
-        correct: 0,
-        explanation: 'Strong X-ray and radio emissions from a galaxy\'s central region are classic indicators of an Active Galactic Nucleus (AGN). This activity is powered by a supermassive black hole at the galaxy\'s core, accreting surrounding matter and emitting intense radiation.',
-      },
     },
   },
 ];
@@ -604,17 +441,6 @@ The theory isn't just a hypothesis; it's supported by a wealth of observational 
 Over the course of this level, we will delve into each of these pieces of evidence, explore the early moments of the universe, and understand the groundbreaking discoveries that have shaped our current cosmic understanding. Prepare to journey back in time to the very beginning of everything!`,
       keyTakeaway: 'Cosmology is the scientific study of the universe as a whole, with the Big Bang theory serving as the leading model for its origin and evolution, supported by multiple lines of strong evidence.',
       actionItem: 'Take a moment to consider what questions you have about the universe\'s origin. Write down one or two questions you hope to answer by the end of this level.',
-      quiz: {
-        question: 'Which of the following best describes the primary focus of cosmology?',
-        options: [
-          'The scientific study of the universe\'s origin, evolution, and large-scale structure.',
-          'The study of individual galaxies and their formation.',
-          'The philosophical contemplation of extraterrestrial life.',
-          'The analysis of planetary systems and their habitability.',
-        ],
-        correct: 0,
-        explanation: 'Cosmology is a broad scientific field dedicated to understanding the universe as a whole, encompassing its beginning, its development over billions of years, and its overall structure. It seeks to answer fundamental questions about existence on the grandest scale.',
-      },
     },
   },
   {
@@ -646,17 +472,6 @@ These three independent lines of evidence converge to form a remarkably consiste
 **Key Concept**: The Big Bang theory describes the universe's evolution from a hot, dense state, supported by the observed expansion, the Cosmic Microwave Background, and the abundance of light elements.`,
       keyTakeaway: 'The Big Bang theory is the leading model for the universe\'s evolution, substantiated by the expansion of the universe, the Cosmic Microwave Background, and the precise abundance of light elements.',
       actionItem: 'Research one of the three pillars of evidence (Expansion, CMB, or Nucleosynthesis) in more detail. Find a scientific article or reputable video explaining its discovery and significance.',
-      quiz: {
-        question: 'Which of the following is NOT considered a primary pillar of evidence supporting the Big Bang theory?',
-        options: [
-          'The observed expansion of the universe.',
-          'The existence of dark matter and dark energy.',
-          'The cosmic microwave background radiation.',
-          'The abundance of light elements (hydrogen, helium, lithium).',
-        ],
-        correct: 1,
-        explanation: 'While dark matter and dark energy are crucial components of our current cosmological model, their existence is inferred from gravitational effects and accelerated expansion, not direct evidence for the Big Bang\'s initial conditions in the same way as expansion, CMB, and light element abundance are.',
-      },
     },
   },
   {
@@ -684,17 +499,6 @@ The CMB originated about **380,000 years after the Big Bang**, a period known as
 The CMB has a nearly perfect **blackbody spectrum** at a temperature of about **2.725 Kelvin**. This is exactly what is expected from a universe that started hot and then cooled as it expanded. Furthermore, the CMB is remarkably uniform in temperature across the sky, but with tiny temperature fluctuations (anisotropies) on the order of parts per 100,000. These minute variations, first precisely mapped by the **COBE** satellite in the 1990s, then by **WMAP** (Wilkinson Microwave Anisotropy Probe) in the 2000s, and most recently by the **Planck** satellite (2009-2013), are crucial. They represent the seeds of all future structure in the universe – the slightly denser regions where gravity would eventually pull together matter to form galaxies, clusters, and superclusters. Studying these anisotropies allows cosmologists to determine fundamental cosmological parameters with incredible precision, like the age of the universe, its composition (dark matter, dark energy), and its geometry.`,
       keyTakeaway: 'The Cosmic Microwave Background is the leftover radiation from the early universe (recombination epoch), discovered by Penzias and Wilson, and its temperature fluctuations provide crucial data about the universe\'s age, composition, and structure formation.',
       actionItem: 'Explore the images and data maps from the Planck satellite mission. Observe the subtle color variations representing the CMB anisotropies and reflect on what these tiny fluctuations imply for the large-scale structure of the universe today.',
-      quiz: {
-        question: 'What event approximately 380,000 years after the Big Bang led to the formation of the Cosmic Microwave Background?',
-        options: [
-          'The first stars began to fuse hydrogen into helium.',
-          'Protons and electrons combined to form neutral atoms, making the universe transparent.',
-          'Dark matter began to dominate the universe\'s energy density.',
-          'The universe underwent a period of rapid cosmic inflation.',
-        ],
-        correct: 1,
-        explanation: 'The CMB formed during the epoch of recombination, when the universe cooled enough for charged protons and electrons to combine into neutral hydrogen atoms. This allowed photons to decouple from matter and travel freely, creating the "first light" we observe as the CMB today.',
-      },
     },
   },
   {
@@ -733,17 +537,6 @@ Hubble's Law not only confirmed the expansion of the universe but also provided 
 By measuring the rate of expansion (H₀), we can infer how long it took for the universe to reach its current size. Current estimates, largely refined by CMB observations from missions like Planck, place the age of the universe at approximately **13.8 billion years**. This consistent age derived from multiple lines of evidence reinforces the validity of the Big Bang model.`,
       keyTakeaway: 'Hubble\'s Law, v = H₀d, describes the universe\'s expansion where galaxies recede at a speed proportional to their distance, providing direct evidence for the Big Bang and allowing for the estimation of the universe\'s age.',
       actionItem: 'Consider the "Hubble tension" – the discrepancy in H₀ values measured by different methods (e.g., CMB vs. local supernovae). Research why this tension exists and what it might imply for our understanding of cosmology.',
-      quiz: {
-        question: 'According to Hubble\'s Law, what does a greater redshift in a distant galaxy\'s light indicate?',
-        options: [
-          'The galaxy is moving towards us at a faster speed.',
-          'The galaxy is older and contains more heavy elements.',
-          'The galaxy is farther away and receding faster from us.',
-          'The galaxy is experiencing stronger gravitational lensing effects.',
-        ],
-        correct: 2,
-        explanation: 'A greater redshift implies that the light waves have been stretched more significantly due to the expansion of space. This stretching directly correlates with a greater distance and a faster recessional velocity, as described by Hubble\'s Law.',
-      },
     },
   },
   {
@@ -791,17 +584,6 @@ While powerful, Hubble's Law has important limitations:
 Despite these nuances, Hubble's Law remains an indispensable tool for astronomers, providing a fundamental connection between a galaxy's motion and its distance, and serving as a key piece of evidence for the Big Bang.`,
       keyTakeaway: 'Hubble\'s Law (d = v / H₀) allows astronomers to estimate galaxy distances from their recessional velocities, but its application has limitations due to local gravity, the time-varying nature of the Hubble Constant, and the influence of dark energy at vast distances.',
       actionItem: '**Calculate the Distance**: A hypothetical galaxy is observed to have a recessional velocity of 2100 km/s. Using H₀ = 70 km/s/Mpc, calculate its distance in megaparsecs (Mpc) and then convert it to light-years. Show your work!',
-      quiz: {
-        question: 'Why does Hubble\'s Law generally NOT apply to galaxies within our own Local Group, like the Andromeda galaxy?',
-        options: [
-          'These galaxies are moving faster than the speed of light, violating the law.',
-          'Hubble\'s Law only applies to galaxies that are actively forming new stars.',
-          'Local gravitational forces between nearby galaxies are stronger than the cosmic expansion.',
-          'The light from these galaxies is not redshifted, making velocity measurements impossible.',
-        ],
-        correct: 2,
-        explanation: 'For galaxies in close proximity, such as those within the Local Group, their mutual gravitational attraction can overcome the general expansion of the universe, causing them to move towards each other. Hubble\'s Law is most accurate for galaxies far enough away that the cosmic expansion is the dominant factor in their relative motion.',
-      },
     },
   },
   {
@@ -840,17 +622,6 @@ Heavier elements, like carbon or oxygen, were not formed during BBN because the 
 The predictions of BBN for the cosmic abundance of these light elements (roughly 75% hydrogen, 25% helium-4 by mass, and trace amounts of deuterium and lithium) are in excellent agreement with observations of the most pristine, oldest parts of the universe. This remarkable concordance is another powerful piece of evidence supporting the Big Bang model and our understanding of the early universe.`,
       keyTakeaway: 'Cosmic inflation explains the universe\'s flatness, uniformity, and lack of monopoles through an ultra-rapid early expansion, while Big Bang Nucleosynthesis describes the formation of the first light elements (H, He, Li) in the universe\'s first minutes, whose predicted abundances match observations.',
       actionItem: 'Consider the "monopole problem" and how inflation solves it. Imagine a scenario where magnetic monopoles *were* abundant in the present universe. How might this affect physics and technology as we know it?',
-      quiz: {
-        question: 'What is the primary reason why heavier elements like carbon and oxygen were NOT formed during Big Bang Nucleosynthesis?',
-        options: [
-          'The universe was too cold to allow any nuclear fusion to occur.',
-          'Magnetic monopoles interfered with the fusion processes of heavier elements.',
-          'The universe cooled and expanded too quickly to sustain the reactions needed for heavier elements.',
-          'Dark matter particles prevented the heavier elements from forming stable nuclei.',
-        ],
-        correct: 2,
-        explanation: 'Big Bang Nucleosynthesis lasted only for a few minutes. While hot enough for light element fusion, the universe rapidly expanded and cooled, preventing the sustained conditions necessary for the formation of elements heavier than lithium. These heavier elements are primarily forged much later in the cores of stars.',
-      },
     },
   },
   {
@@ -891,17 +662,6 @@ Reflecting on this timeline emphasizes both the profound age and scale of the un
 This journey through cosmology provides not just scientific knowledge, but also a unique perspective on our existence, encouraging humility, wonder, and a deeper appreciation for the universe we inhabit. Our ongoing quest to understand the cosmos is, in many ways, the universe trying to understand itself.`,
       keyTakeaway: 'The cosmic timeline details the universe\'s 13.8-billion-year evolution through distinct epochs, from inflation and nucleosynthesis to recombination and galaxy formation, highlighting the intricate processes that led to our existence from "star-stuff."',
       actionItem: 'Imagine you are creating a short documentary about the cosmic timeline. What three key events would you highlight as the most crucial for the existence of life as we know it, and why?',
-      quiz: {
-        question: 'Which event on the cosmic timeline marks the end of the "Dark Ages" and the beginning of the formation of the first stars?',
-        options: [
-          'Big Bang Nucleosynthesis',
-          'The recombination epoch and release of the CMB',
-          'Reionization, where the first stars and quasars emitted UV light',
-          'The epoch of cosmic inflation',
-        ],
-        correct: 2,
-        explanation: 'The Dark Ages were a period after recombination when the universe was filled with neutral hydrogen and helium, and no stars existed. The end of this period, marked by reionization, occurred when the first stars and quasars formed, emitting ultraviolet light that reionized the neutral gas.',
-      },
     },
   },
   {
@@ -930,17 +690,6 @@ These questions represent the frontiers of modern cosmology. Scientists are usin
 **Key Challenge**: The Big Bang theory provides a robust framework, but the existence of dark matter and dark energy, and the very initial conditions of the universe, remain profound mysteries.`,
       keyTakeaway: 'While the Big Bang theory provides a strong framework for understanding cosmic evolution, fundamental mysteries like the nature of dark matter and dark energy, and the ultimate origins of the Big Bang, continue to drive cosmological research.',
       actionItem: 'Choose one of the "enduring mysteries" (Dark Matter, Dark Energy, The Nature of the Big Bang, or The Ultimate Fate of the Universe). Research current scientific theories or experiments aimed at solving this mystery and summarize their main approaches.',
-      quiz: {
-        question: 'A distant galaxy is observed to have a very high redshift and appears to be receding from us at an accelerating rate. Which two concepts from cosmology are most directly relevant to understanding this observation?',
-        options: [
-          'Big Bang Nucleosynthesis and the formation of the first stars.',
-          'The Cosmic Microwave Background and the Dark Ages.',
-          'Hubble\'s Law and the influence of Dark Energy.',
-          'Cosmic Inflation and the elimination of magnetic monopoles.',
-        ],
-        correct: 2,
-        explanation: 'A high redshift and recessional speed directly relate to Hubble\'s Law, which describes the expansion of the universe. The *accelerating* rate of recession is attributed to the influence of dark energy, a mysterious force causing the universe\'s expansion to speed up over time.',
-      },
     },
   },
 ];
@@ -972,17 +721,6 @@ The discovery of **dark energy** came much later, in 1998, and was even more sur
 **Key Concept**: Dark matter and dark energy are invisible, dominant components of the universe, with dark matter providing extra gravity for structure formation and dark energy driving the accelerating cosmic expansion.`,
       keyTakeaway: 'Most of the universe is composed of invisible dark matter and dark energy, which govern its structure and expansion.',
       actionItem: 'Look up at the night sky and reflect on how much of the universe remains unseen and unknown to us.',
-      quiz: {
-        question: 'What percentage of the universe\'s total mass and energy is estimated to be composed of visible matter (stars, planets, gas)?',
-        options: [
-          'Approximately 5%',
-          'Approximately 27%',
-          'Approximately 68%',
-          'Approximately 95%',
-        ],
-        correct: 0,
-        explanation: 'Visible matter, including stars, planets, and gas, accounts for only about 5% of the universe\'s total mass and energy. The remaining 95% is attributed to dark matter and dark energy.',
-      },
     },
   },
   {
@@ -1010,17 +748,6 @@ Finally, the **Cosmic Microwave Background (CMB)**, the faint afterglow of the B
 **Key Concept**: Multiple independent lines of evidence, including galaxy rotation curves, galaxy cluster dynamics, gravitational lensing, and the Cosmic Microwave Background, consistently point to the existence and gravitational influence of dark matter.`,
       keyTakeaway: 'Dark matter\'s existence is inferred from its strong gravitational effects on visible matter and light across various cosmic scales.',
       actionItem: 'Research the Bullet Cluster in more detail. How does it uniquely demonstrate the existence of dark matter?',
-      quiz: {
-        question: 'Which of the following phenomena provides direct evidence for dark matter by showing a separation between visible and invisible mass after a cosmic collision?',
-        options: [
-          'Galaxy rotation curves',
-          'Cosmic Microwave Background (CMB)',
-          'Gravitational lensing in the Bullet Cluster',
-          'The accelerating expansion of the universe',
-        ],
-        correct: 2,
-        explanation: 'The Bullet Cluster provides compelling evidence for dark matter through gravitational lensing, which shows the dark matter passing through the collision while the visible gas is slowed down and separated, demonstrating that dark matter is a distinct entity.',
-      },
     },
   },
   {
@@ -1051,17 +778,6 @@ Other candidates include **sterile neutrinos**, a hypothetical type of neutrino 
 **Key Concept**: Dark matter is thought to consist of exotic, non-baryonic particles like WIMPs or axions, with experiments actively searching for their direct or indirect signatures.`,
       keyTakeaway: 'The search for dark matter involves advanced experiments looking for hypothetical particles like WIMPs and axions, which interact only weakly with ordinary matter.',
       actionItem: 'Choose one dark matter detection experiment (e.g., XENONnT, LZ, ADMX) and learn about its specific methodology and current results.',
-      quiz: {
-        question: 'What is the primary reason why Massive Astrophysical Compact Halo Objects (MACHOs) are largely ruled out as the main component of dark matter?',
-        options: [
-          'They interact too strongly with light, making them visible.',
-          'They are too light to provide the necessary gravitational pull.',
-          'Microlensing surveys have found too few of them to account for the observed dark matter.',
-          'They would have decayed into visible particles by now.',
-        ],
-        correct: 2,
-        explanation: 'Microlensing surveys, designed to detect MACHOs, observed far fewer events than would be required if MACHOs constituted a significant fraction of dark matter. This suggests they are not the primary component.',
-      },
     },
   },
   {
@@ -1097,17 +813,6 @@ Gravitational lensing provides a unique, model-independent way to "see" the tota
 **Key Concept**: Gravitational lensing, observed as strong, weak, or microlensing, is a powerful technique that uses the bending of light by massive objects to map the distribution of total mass in the universe, including its invisible dark matter component.`,
       keyTakeaway: 'Gravitational lensing directly demonstrates the presence of unseen mass by bending light, allowing astronomers to map dark matter distributions through strong and weak lensing effects.',
       actionItem: 'Search online for images of "Einstein Rings" or "gravitational lensing arcs" captured by the Hubble Space Telescope. Observe how the background galaxies are distorted.',
-      quiz: {
-        question: 'Which type of gravitational lensing is characterized by subtle, systematic distortions in the shapes of millions of distant galaxies, used to map large-scale dark matter distribution?',
-        options: [
-          'Strong lensing',
-          'Microlensing',
-          'Weak lensing',
-          'Reflective lensing',
-        ],
-        correct: 2,
-        explanation: 'Weak lensing involves tiny, systematic distortions of background galaxy shapes, which, when analyzed statistically over large areas, allow astronomers to map the distribution of dark matter on cosmic scales.',
-      },
     },
   },
   {
@@ -1144,17 +849,6 @@ By comparing the observed lensing effects to models of mass distribution, astron
 This exercise highlights how astronomers don't directly "see" dark matter, but rather infer its presence and map its distribution through its gravitational interactions with light from distant objects. It's a testament to the power of indirect observation and theoretical modeling in modern astrophysics.`,
       keyTakeaway: 'By interpreting strong and weak gravitational lensing patterns, astronomers can map the distribution of dark matter, revealing its pervasive influence far beyond visible matter.',
       actionItem: 'Describe in your own words how the hypothetical strong and weak lensing observations described above would lead you to conclude that dark matter is present and how you might start to map its distribution.',
-      quiz: {
-        question: 'If a galaxy cluster exhibits strong gravitational lensing, creating prominent arcs and multiple images of background galaxies, what does this primarily indicate about the cluster?',
-        options: [
-          'The cluster is primarily composed of visible gas and dust.',
-          'The cluster is rapidly expanding due to dark energy.',
-          'The cluster possesses a significantly large total mass, including a substantial dark matter component.',
-          'The cluster is very old and has ceased forming new stars.',
-        ],
-        correct: 2,
-        explanation: 'Strong gravitational lensing effects, such as arcs and multiple images, are direct consequences of a very strong gravitational field. This implies that the lensing cluster has a very large total mass, far exceeding what can be accounted for by its visible matter alone, thus pointing to a substantial dark matter component.',
-      },
     },
   },
   {
@@ -1186,17 +880,6 @@ Dark energy now accounts for approximately 68% of the universe's total mass-ener
 **Key Concept**: The accelerating expansion of the universe, discovered through observations of distant Type Ia supernovae, implies the existence of dark energy, a mysterious repulsive force dominating the cosmos.`,
       keyTakeaway: 'The universe\'s expansion is accelerating, driven by dark energy, a repulsive force discovered through the unexpected dimness of distant Type Ia supernovae.',
       actionItem: 'Research the 2011 Nobel Prize in Physics awarded for the discovery of the accelerating expansion of the universe. Who were the recipients and what was their key contribution?',
-      quiz: {
-        question: 'What type of celestial object was used as a "standard candle" to discover the accelerating expansion of the universe?',
-        options: [
-          'Cepheid variable stars',
-          'Type Ia supernovae',
-          'Quasars',
-          'Gamma-ray bursts',
-        ],
-        correct: 1,
-        explanation: 'Type Ia supernovae are stellar explosions that reach a consistent peak luminosity, making them excellent "standard candles" for measuring cosmic distances and, ultimately, the expansion rate of the universe.',
-      },
     },
   },
   {
@@ -1227,17 +910,6 @@ The existence of dark matter and dark energy underscores how much we still have 
 **Key Concept**: Dark energy dictates the ultimate fate of the universe, most likely leading to a "Big Freeze" (Heat Death), while the nature of both dark matter and dark energy continues to challenge our fundamental understanding of physics.`,
       keyTakeaway: 'Dark energy\'s accelerating expansion strongly suggests a "Big Freeze" as the universe\'s ultimate fate, highlighting profound unanswered questions in cosmology and fundamental physics.',
       actionItem: 'Ponder the implications of an ever-expanding, cooling universe. How does this ultimate fate compare to earlier cosmological predictions?',
-      quiz: {
-        question: 'According to the ΛCDM model and the observed accelerating expansion, what is the most likely ultimate fate of the universe?',
-        options: [
-          'A "Big Crunch," where the universe collapses back on itself.',
-          'A "Big Rip," where dark energy tears apart all matter.',
-          'A "Big Freeze" (Heat Death), where the universe expands indefinitely, becoming cold and empty.',
-          'It will reach a static equilibrium, neither expanding nor contracting.',
-        ],
-        correct: 2,
-        explanation: 'The accelerating expansion driven by dark energy suggests that the universe will continue to expand indefinitely, leading to a "Big Freeze" or Heat Death, where it becomes increasingly cold, dark, and empty as stars die out and matter disperses.',
-      },
     },
   },
   {
@@ -1274,17 +946,6 @@ Your explanation should demonstrate a comprehensive understanding of Level 4's c
 This challenge asks you to synthesize complex scientific ideas into a coherent narrative, much like scientists must do when presenting their findings and educating the public. It's a testament to humanity's ongoing quest to map the cosmos, even its most mysterious, unseen parts.`,
       keyTakeaway: 'Dark matter and dark energy are inferred from compelling gravitational evidence, dominating the universe\'s composition and dictating its structure and accelerating expansion.',
       actionItem: 'Draft a short essay (200-300 words) addressing the challenge points above, explaining to a curious friend why dark matter and dark energy are considered fundamental to our understanding of the universe.',
-      quiz: {
-        question: 'Which statement accurately describes the primary roles of both dark matter and dark energy in the universe?',
-        options: [
-          'Dark matter causes the universe to expand, while dark energy holds galaxies together.',
-          'Dark matter provides extra gravity for structure formation, and dark energy drives the universe\'s accelerating expansion.',
-          'Both dark matter and dark energy are forms of exotic visible matter that emit faint light.',
-          'Dark matter is a relic of the Big Bang, and dark energy is a hypothetical particle we hope to find soon.',
-        ],
-        correct: 1,
-        explanation: 'Dark matter\'s gravitational pull is essential for the formation and stability of galaxies and clusters, while dark energy is the mysterious repulsive force responsible for the observed accelerating expansion of the universe.',
-      },
     },
   },
 ];
@@ -1318,17 +979,6 @@ We'll delve into the iconic Apollo missions that landed humans on the Moon, a mo
 Prepare to be inspired by the visionaries, engineers, and astronauts who dared to dream big and reached for the stars, forever altering the course of human history.`,
       keyTakeaway: 'Space exploration is a multifaceted human endeavor driven by curiosity, innovation, and a desire to understand our universe, profoundly impacting technology and society.',
       actionItem: 'Reflect on what "space exploration" means to you personally. What\'s the first image or idea that comes to mind?',
-      quiz: {
-        question: 'Which of the following best describes the overarching theme of space exploration history?',
-        options: [
-          'A story of human curiosity, technological innovation, and international cooperation.',
-          'Primarily a military competition between superpowers to gain strategic advantage.',
-          'Mainly an effort to find new planets for human colonization.',
-          'Exclusively focused on sending humans to distant galaxies.',
-        ],
-        correct: 0,
-        explanation: 'Space exploration history is a rich tapestry of human curiosity and ingenuity, driven by scientific discovery, technological advancement, and increasingly, international collaboration, rather than solely military or colonization goals.',
-      },
     },
   },
   {
@@ -1353,17 +1003,6 @@ The Space Race pushed the boundaries of engineering, materials science, and huma
 
 **Key Concept**: The Space Race was a pivotal period where geopolitical rivalry accelerated technological development, leading to the first human forays into space and setting the stage for lunar exploration.`,
       keyTakeaway: 'The Space Race, fueled by Cold War rivalry, saw the Soviet Union achieve initial milestones like Sputnik and Yuri Gagarin\'s flight, prompting the U.S. to commit to landing a human on the Moon.',
-      quiz: {
-        question: 'What event officially marked the beginning of the Space Race?',
-        options: [
-          'The launch of Sputnik 1 by the Soviet Union.',
-          'Yuri Gagarin becoming the first human in space.',
-          'President Kennedy\'s speech committing to a Moon landing.',
-          'The establishment of NASA in the United States.',
-        ],
-        correct: 0,
-        explanation: 'The launch of Sputnik 1 on October 4, 1957, by the Soviet Union, was the first successful artificial satellite and is widely considered the start of the Space Race, demonstrating Soviet technological superiority.',
-      },
     },
   },
   {
@@ -1388,17 +1027,6 @@ The Apollo program continued with five more successful lunar landings, culminati
 
 The legacy of Apollo extends far beyond the Moon landings, inspiring generations and fostering advancements in countless fields of science and technology.`,
       keyTakeaway: 'The Apollo program successfully landed humans on the Moon, with Apollo 11 achieving the first lunar walk, and demonstrated immense human ingenuity and resilience through both triumphs and challenges like Apollo 13.',
-      quiz: {
-        question: 'Which Apollo mission was the first to successfully land humans on the Moon?',
-        options: [
-          'Apollo 11',
-          'Apollo 8',
-          'Apollo 13',
-          'Apollo 1',
-        ],
-        correct: 0,
-        explanation: 'Apollo 11, with astronauts Neil Armstrong and Buzz Aldrin, made history on July 20, 1969, by being the first mission to land humans on the Moon. Apollo 8 orbited the Moon, Apollo 13 experienced a major in-flight emergency, and Apollo 1 was a tragic fire during a ground test.',
-      },
     },
   },
   {
@@ -1423,17 +1051,6 @@ The Shuttle program had many successes, including deploying and repairing satell
 
 These developments laid essential groundwork for future international collaborations and the ongoing construction of the International Space Station, proving that humanity could live and work in space for extended periods.`,
       keyTakeaway: 'After Apollo, space exploration focused on establishing long-term orbital presence with space stations like Skylab and Mir, and developing reusable Space Shuttles for more routine and economical access to space, though both endeavors faced significant challenges and tragedies.',
-      quiz: {
-        question: 'What was a primary goal of the Space Shuttle program?',
-        options: [
-          'To make access to space more routine and less costly through reusability.',
-          'To land humans on Mars by the end of the 20th century.',
-          'To establish permanent human settlements on the Moon.',
-          'To develop faster-than-light travel for interstellar missions.',
-        ],
-        correct: 0,
-        explanation: 'The Space Shuttle program\'s primary objective was to provide a reusable spacecraft that could make access to Earth orbit more routine and economical, contrasting with the single-use rockets of previous eras. It was not designed for Mars landings or lunar settlements.',
-      },
     },
   },
   {
@@ -1459,17 +1076,6 @@ Life aboard the ISS is a unique blend of scientific work, maintenance, and daily
 The ISS continues to operate today, serving as a beacon of global collaboration and a vital platform for pushing the boundaries of scientific discovery and human endurance in space.`,
       keyTakeaway: 'The International Space Station (ISS) is a continuously inhabited orbiting research laboratory, built through the unprecedented collaboration of multiple international space agencies, primarily for scientific experimentation in microgravity.',
       actionItem: 'Research a specific scientific experiment or technology development currently being conducted on the International Space Station. How might this research benefit life on Earth or future space missions?',
-      quiz: {
-        question: 'Which of the following is NOT a primary participating space agency in the International Space Station (ISS) program?',
-        options: [
-          'CNSA (China National Space Administration)',
-          'NASA (United States)',
-          'Roscosmos (Russia)',
-          'ESA (European Space Agency)',
-        ],
-        correct: 0,
-        explanation: 'While China has its own space station program (Tiangong), the China National Space Administration (CNSA) is not a primary participating agency in the International Space Station (ISS) program. The main partners are NASA, Roscosmos, ESA, JAXA, and CSA.',
-      },
     },
   },
   {
@@ -1494,17 +1100,6 @@ More recently, the **Mars Science Laboratory Curiosity** (landed 2012) and **Mar
 
 These robotic trailblazers continue to push the boundaries of exploration, proving that even without human presence, our curiosity can reach the farthest corners of our cosmic neighborhood.`,
       keyTakeaway: 'Robotic missions like the Voyager probes (exploring outer planets and interstellar space) and Mars rovers (searching for signs of past water and life on Mars) have significantly expanded our understanding of the solar system and beyond.',
-      quiz: {
-        question: 'What unique achievement did Voyager 2 accomplish that Voyager 1 did not?',
-        options: [
-          'It visited Uranus and Neptune.',
-          'It was the first spacecraft to enter interstellar space.',
-          'It carried the "Golden Record" with sounds and images from Earth.',
-          'It discovered active volcanoes on Jupiter\'s moon Io.',
-        ],
-        correct: 0,
-        explanation: 'Voyager 2 is the only spacecraft to have visited the ice giant planets Uranus and Neptune, completing a "Grand Tour" of the outer solar system. Voyager 1 visited Jupiter and Saturn and was the first to enter interstellar space, and both Voyagers carried Golden Records and observed Io.',
-      },
     },
   },
   {
@@ -1532,17 +1127,6 @@ However, the future also presents significant challenges: the immense costs of d
 Our cosmic journey is far from over. The next chapters promise to be as thrilling and transformative as the ones we've explored, continuing to expand our understanding of the universe and our place within it.`,
       keyTakeaway: 'Space exploration history showcases humanity\'s innovation and inspires future endeavors, facing new challenges and evolving goals with increasing private sector involvement and a focus on returning to the Moon and sending humans to Mars.',
       actionItem: 'Consider a future space exploration goal (e.g., Mars colonization, asteroid mining, searching for alien life). What do you think would be the biggest challenge to achieving it, and what benefit might it bring to humanity?',
-      quiz: {
-        question: 'Which of the following is NOT a common "spin-off" benefit from space exploration technologies?',
-        options: [
-          'The invention of the internal combustion engine for cars.',
-          'Advancements in satellite communication and GPS.',
-          'Development of improved materials like memory foam.',
-          'Medical imaging techniques and water purification systems.',
-        ],
-        correct: 0,
-        explanation: 'The internal combustion engine predates the space age by many decades. However, technologies like satellite communication, GPS, memory foam, and various medical and environmental technologies have indeed been developed or significantly advanced through space exploration research and development.',
-      },
     },
   },
   {
@@ -1568,17 +1152,6 @@ Beyond human exploration, robotic missions have extended our senses far into the
 This challenge will test your ability to recall and contextualize these critical moments, demonstrating your grasp of the incredible journey that has taken us from Earth's cradle to the frontiers of the cosmos.`,
       keyTakeaway: 'The history of space exploration is a timeline of escalating achievements, from Sputnik and human spaceflight to Moon landings, space stations, and robotic deep-space missions, all contributing to our understanding of the universe.',
       actionItem: 'Create a personal timeline (mental or written) of the five most impactful events in space exploration history according to you, and briefly explain why you chose each one.',
-      quiz: {
-        question: 'Which of these events occurred EARLIEST in the history of space exploration?',
-        options: [
-          'Yuri Gagarin becoming the first human in space.',
-          'The first crewed mission to orbit the Moon (Apollo 8).',
-          'The launch of the first module of the International Space Station (ISS).',
-          'The deployment of the Hubble Space Telescope by the Space Shuttle.',
-        ],
-        correct: 0,
-        explanation: 'Yuri Gagarin\'s flight occurred on April 12, 1961. Apollo 8 was in December 1968, Hubble was deployed in 1990, and the first ISS module (Zarya) launched in 1998. Gagarin\'s flight was one of the earliest major milestones after Sputnik 1.',
-      },
     },
   },
 ];
@@ -1612,17 +1185,6 @@ Beyond Mars, the focus is expanding to ocean worlds like Europa and Titan, where
 **Key Concept**: The current era of space exploration is characterized by advanced technology, international collaboration, and significant commercial involvement, pushing boundaries in scientific discovery and human expansion.`,
       keyTakeaway: 'Modern space missions are characterized by advanced technology, diverse goals ranging from fundamental science to human expansion, and a growing partnership between government and commercial entities.',
       actionItem: 'Research one current or upcoming space mission not mentioned in this lesson (e.g., Psyche, JUICE) and identify its primary scientific objective.',
-      quiz: {
-        question: 'Which of the following best describes a key characteristic of the current era of space exploration?',
-        options: [
-          'Exclusive reliance on government-funded, single-nation missions.',
-          'A shift towards commercial ventures and international partnerships alongside scientific goals.',
-          'Focus solely on robotic missions to the outer solar system.',
-          'Decreased interest in human spaceflight due to high costs.',
-        ],
-        correct: 1,
-        explanation: 'The current era is defined by a significant increase in commercial spaceflight, international collaboration, and a broadened scope that includes both scientific discovery and human expansion beyond Earth.',
-      },
     },
   },
   {
@@ -1648,17 +1210,6 @@ Furthermore, JWST is revolutionizing the study of **exoplanets**. Its spectrosco
 **Key Concept**: The James Webb Space Telescope's large infrared capabilities allow it to penetrate dust, observe the earliest galaxies, study star formation, and analyze exoplanet atmospheres with unprecedented detail.`,
       keyTakeaway: 'The James Webb Space Telescope is an infrared observatory designed to study the early universe, star and planet formation, and exoplanet atmospheres with unparalleled sensitivity and resolution.',
       actionItem: 'Visit the NASA Webb Telescope website (webbtelescope.org) and explore the latest image releases and scientific findings, then write down one new fact you learned about a specific observation.',
-      quiz: {
-        question: 'What is the primary advantage of the James Webb Space Telescope\'s ability to observe in infrared light?',
-        options: [
-          'It allows for higher resolution imaging of visible light objects.',
-          'It enables the telescope to penetrate dust clouds and observe highly redshifted, distant objects.',
-          'It provides clearer images of planets within our solar system.',
-          'It allows for direct detection of dark matter.',
-        ],
-        correct: 1,
-        explanation: 'Infrared light can pass through cosmic dust clouds that block visible light, and it is the wavelength at which highly redshifted light from the early universe is observed, making it crucial for studying distant galaxies and star formation.',
-      },
     },
   },
   {
@@ -1686,17 +1237,6 @@ The ultimate goal of many of these missions, particularly Perseverance's sample 
 **Key Concept**: Recent Mars missions, particularly NASA's Perseverance and Ingenuity, focus on searching for biosignatures, characterizing Martian geology and climate, and demonstrating technologies crucial for future human exploration and sample return.`,
       keyTakeaway: 'Current Mars missions like Perseverance and Tianwen-1 are actively searching for signs of ancient life and demonstrating technologies (like Ingenuity\'s flight and MOXIE\'s oxygen production) essential for future human missions and sample return.',
       actionItem: 'Imagine you are a mission planner for a future Mars rover. Based on what Perseverance and Ingenuity have achieved, what new capability or instrument would you prioritize for the next robotic mission to Mars and why?',
-      quiz: {
-        question: 'What was a significant technological first achieved by the Ingenuity helicopter on Mars?',
-        options: [
-          'It successfully drilled for subsurface water ice.',
-          'It demonstrated the production of oxygen from the Martian atmosphere.',
-          'It performed the first powered, controlled flight on another planet.',
-          'It collected the first rock samples for return to Earth.',
-        ],
-        correct: 2,
-        explanation: 'Ingenuity\'s primary achievement was demonstrating the feasibility of powered, controlled flight in Mars\' thin atmosphere, paving the way for future aerial exploration of other worlds.',
-      },
     },
   },
   {
@@ -1724,17 +1264,6 @@ The primary scientific objectives of Europa Clipper are to determine if there ar
 **Key Concept**: The Europa Clipper mission will conduct multiple close flybys of Jupiter's moon Europa to investigate its subsurface ocean, ice shell, and composition, specifically searching for conditions that could support life.`,
       keyTakeaway: 'The Europa Clipper mission aims to determine Europa\'s habitability by studying its subsurface ocean, ice shell, and potential plumes through a series of close flybys, making it a cornerstone in the search for extraterrestrial life.',
       actionItem: 'Research another "ocean world" in our solar system (e.g., Enceladus, Titan). Compare and contrast its potential for life with Europa, noting similarities and differences in their environments and proposed exploration missions.',
-      quiz: {
-        question: 'Why is Europa considered a prime target in the search for extraterrestrial life?',
-        options: [
-          'It has a thick atmosphere rich in oxygen.',
-          'It is known to have active volcanoes on its surface.',
-          'It is believed to harbor a vast, salty ocean beneath its icy crust, potentially in contact with a rocky seafloor.',
-          'It is the closest moon to Jupiter, making it easy to study.',
-        ],
-        correct: 2,
-        explanation: 'Europa is compelling because evidence strongly suggests a subsurface ocean in contact with a rocky core, a condition that on Earth provides the chemical energy and environment necessary to support life.',
-      },
     },
   },
   {
@@ -1765,17 +1294,6 @@ The Artemis program is not just about returning to the Moon; it's about learning
 **Key Concept**: The Artemis program aims to return humans to the Moon, establish a sustainable lunar presence, and develop technologies and operational experience necessary for future human missions to Mars, focusing on the lunar South Pole for its water ice reserves.`,
       keyTakeaway: 'The Artemis program is NASA\'s ambitious plan to return humans to the Moon, establish a sustainable presence at the lunar South Pole, and use this experience as a critical stepping stone for future human missions to Mars.',
       actionItem: 'Imagine you are part of the Artemis III crew preparing for a long-duration stay at the lunar South Pole. List three essential items or technologies you would want to bring or develop to ensure survival and scientific success, and briefly explain why each is important.',
-      quiz: {
-        question: 'What is a primary long-term goal of the Artemis program beyond simply landing humans on the Moon?',
-        options: [
-          'To establish a permanent research station on Venus.',
-          'To develop technologies and experience for future human missions to Mars.',
-          'To deploy a large optical telescope on the lunar far side.',
-          'To mine asteroids for precious metals.',
-        ],
-        correct: 1,
-        explanation: 'While lunar exploration is a primary goal, Artemis is fundamentally designed to serve as a proving ground for the technologies and operational experience needed for human missions to Mars and other deep-space destinations.',
-      },
     },
   },
   {
@@ -1807,17 +1325,6 @@ The development of Starship has been characterized by rapid prototyping and iter
 **Key Concept**: Commercial spaceflight, exemplified by SpaceX's fully reusable Starship, is dramatically reducing launch costs and increasing payload capacity, enabling ambitious goals like large-scale lunar/Mars colonization, advanced science missions, and widespread satellite deployment.`,
       keyTakeaway: 'Commercial spaceflight, particularly SpaceX\'s Starship, is revolutionizing space access through reusable rockets and high payload capacity, making large-scale deep-space missions and human colonization more feasible.',
       actionItem: 'Consider the impact of fully reusable rockets like Starship. Besides cost reduction, what are two other significant benefits and one major challenge that this technology introduces for the future of space exploration?',
-      quiz: {
-        question: 'What is the primary design philosophy behind SpaceX\'s Starship system that sets it apart from many traditional rockets?',
-        options: [
-          'It is designed for single-use, high-power launches only.',
-          'It relies on solid rocket boosters for all stages.',
-          'It is designed to be fully and rapidly reusable for both its booster and spacecraft stages.',
-          'It is exclusively designed for launching small satellites into low Earth orbit.',
-        ],
-        correct: 2,
-        explanation: 'Starship\'s distinguishing feature is its design for full and rapid reusability of both its Super Heavy booster and Starship spacecraft, aiming to drastically reduce launch costs and enable frequent flights.',
-      },
     },
   },
   {
@@ -1845,17 +1352,6 @@ Looking even further, interstellar travel remains a dream, but precursor mission
 **Key Concept**: Asteroid mining offers the potential for sustainable space resource utilization, providing materials and propellants for future missions, while future scientific endeavors include further exploration of ocean worlds, ice giants, and conceptual interstellar probes.`,
       keyTakeaway: 'Future space endeavors include the potential for asteroid mining to provide essential resources for sustainable space operations, alongside ambitious scientific missions to explore distant planets, ocean worlds, and even the possibility of interstellar travel.',
       actionItem: 'Reflect on the ethical implications of asteroid mining. What are two potential benefits to humanity and two potential risks or challenges that need to be addressed before widespread asteroid mining begins?',
-      quiz: {
-        question: 'What is a primary resource that asteroid mining could provide to significantly aid future space exploration?',
-        options: [
-          'Atmospheric gases for terraforming planets.',
-          'Large quantities of water ice for propellants and life support.',
-          'Direct energy from asteroid cores.',
-          'Exotic alien artifacts for study.',
-        ],
-        correct: 1,
-        explanation: 'Water ice from asteroids is a crucial resource because it can be processed into breathable air, drinking water, and rocket fuel (hydrogen and oxygen), essential for long-duration missions and sustainable space infrastructure.',
-      },
     },
   },
   {
@@ -1885,17 +1381,6 @@ The challenges are immense – technical hurdles, financial constraints, and the
 **Key Concept**: Modern space exploration is characterized by the synergistic integration of scientific discovery, human expansion, and commercial enterprise, collectively driving humanity towards a multi-planetary future.`,
       keyTakeaway: 'The future of space exploration is an integrated effort, combining scientific discovery, human expansion, and commercial innovation to achieve ambitious goals like understanding the universe, establishing off-world colonies, and making space more accessible.',
       actionItem: 'Imagine you are leading a new international space agency. Propose one integrated mission concept that combines a scientific objective (e.g., exoplanet research, deep-space probe), a human exploration goal (e.g., lunar outpost, Mars transit), and relies heavily on commercial space capabilities. Briefly describe its overall goal and how these elements intertwine.',
-      quiz: {
-        question: 'Which of the following best exemplifies the integrated nature of modern space missions?',
-        options: [
-          'Government agencies exclusively funding and operating all scientific missions.',
-          'Commercial companies solely focusing on satellite deployment without scientific objectives.',
-          'The use of commercial launch vehicles to deploy scientific telescopes and transport components for human lunar missions.',
-          'Scientific missions operating entirely independently of human exploration goals.',
-        ],
-        correct: 2,
-        explanation: 'Modern space exploration is characterized by the synergy between government and commercial entities, where commercial capabilities like launch services are crucial for deploying scientific instruments and supporting human exploration endeavors like the Artemis program.',
-      },
     },
   },
 ];
@@ -1929,17 +1414,6 @@ The search for exoplanets is not just about finding other Earths; it's about und
 **Key Concept**: Exoplanets are planets orbiting stars other than our Sun. Their study is crucial for understanding planet formation and the potential for life beyond Earth.`,
       keyTakeaway: 'Exoplanets are planets outside our solar system, and their study helps us understand how planets form and if life might exist elsewhere in the universe.',
       actionItem: 'Take a moment to imagine what it would be like to live on a planet orbiting a different star. What would the sky look like?',
-      quiz: {
-        question: 'What significant event marked the beginning of the modern era of exoplanet discovery?',
-        options: [
-          'The confirmation of 51 Pegasi b in 1995',
-          'The launch of the Hubble Space Telescope in 1990',
-          'The first manned moon landing in 1969',
-          'The discovery of Pluto in 1930',
-        ],
-        correct: 0,
-        explanation: 'The confirmation of 51 Pegasi b in 1995 by Michel Mayor and Didier Queloz was the first unequivocal detection of an exoplanet orbiting a sun-like star, fundamentally changing our understanding and opening the floodgates for further discoveries.',
-      },
     },
   },
   {
@@ -1971,17 +1445,6 @@ This method is incredibly powerful because it allows astronomers to determine th
 **Key Takeaway**: The radial velocity method detects a star's wobble to infer a planet's mass, while the transit method detects a star's dimming to infer a planet's size. These complementary techniques are crucial for characterizing exoplanets.`,
       keyTakeaway: 'The transit method measures a star\'s dimming to find a planet\'s size, while the radial velocity method measures a star\'s wobble to find a planet\'s mass.',
       actionItem: 'Research the difference between a "blueshift" and a "redshift" in astronomy, and how they relate to the Doppler effect for light.',
-      quiz: {
-        question: 'Which exoplanet detection method is best suited for determining a planet\'s radius?',
-        options: [
-          'Transit method',
-          'Radial velocity method',
-          'Direct imaging',
-          'Gravitational microlensing',
-        ],
-        correct: 0,
-        explanation: 'The transit method measures the dip in a star\'s brightness as a planet passes in front, and the depth of this dip is directly proportional to the square of the planet\'s radius relative to the star\'s radius, allowing for direct size determination.',
-      },
     },
   },
   {
@@ -2009,17 +1472,6 @@ While Kepler's primary mission concluded in 2013 and its K2 mission in 2018, its
 **Key Concept**: The Kepler Space Telescope revolutionized exoplanet science by using the transit method to discover thousands of planets, demonstrating their commonality and diversity across the galaxy.`,
       keyTakeaway: 'The Kepler Space Telescope used the transit method to discover thousands of exoplanets, proving that planets are abundant in our galaxy and come in a wide variety of types.',
       actionItem: 'Look up the "Kepler-186f" system. Why was this particular discovery considered significant for the search for life?',
-      quiz: {
-        question: 'What was the primary method used by the Kepler Space Telescope to detect exoplanets?',
-        options: [
-          'Radial velocity method',
-          'Transit method',
-          'Direct imaging',
-          'Gravitational microlensing',
-        ],
-        correct: 1,
-        explanation: 'The Kepler Space Telescope was specifically designed to use the transit method, continuously monitoring the brightness of thousands of stars to detect the slight dimming caused by planets passing in front of them.',
-      },
     },
   },
   {
@@ -2058,17 +1510,6 @@ It's important to remember that the habitable zone is a simplified concept. Whil
 **Key Concept**: The habitable zone is the region around a star where a planet could support liquid water on its surface, influenced by the star's luminosity, the planet's atmosphere, and its orbital characteristics.`,
       keyTakeaway: 'The habitable zone is the region around a star where a planet can have liquid water on its surface, a critical condition for life as we know it, but its boundaries depend on the star and the planet\'s atmosphere.',
       actionItem: 'Consider Earth\'s position in our Sun\'s habitable zone. If Earth were slightly closer or further from the Sun, how might its climate and potential for life be different?',
-      quiz: {
-        question: 'What is the primary characteristic that defines a star\'s habitable zone?',
-        options: [
-          'The region where a planet can have a breathable oxygen atmosphere.',
-          'The region where a planet can support liquid water on its surface.',
-          'The region where a planet experiences minimal stellar radiation.',
-          'The region where a planet is tidally locked to its star.',
-        ],
-        correct: 1,
-        explanation: 'The habitable zone is defined as the range of orbital distances from a star where a planet\'s surface temperature would allow for the presence of liquid water, which is considered essential for life as we know it.',
-      },
     },
   },
   {
@@ -2098,17 +1539,6 @@ The sheer variety of exoplanets, including types not seen in our solar system, i
 **Key Concept**: Exoplanet discoveries have revealed a vast diversity of planetary types, such as Hot Jupiters and Super-Earths, challenging our solar system-centric view and expanding our understanding of planet formation.`,
       keyTakeaway: 'Exoplanet discoveries have revealed diverse planetary types like Hot Jupiters (gas giants close to their stars) and Super-Earths (rocky planets larger than Earth), broadening our understanding of planet formation.',
       actionItem: 'Imagine you\'ve discovered a new exoplanet. It has a mass 5 times Earth\'s and a radius 1.5 times Earth\'s. Would you classify it as a Super-Earth or a Mini-Neptune, and why?',
-      quiz: {
-        question: 'Which type of exoplanet is characterized by being a gas giant orbiting very close to its host star, often with orbital periods of just a few days?',
-        options: [
-          'Super-Earth',
-          'Hot Jupiter',
-          'Mini-Neptune',
-          'Ice Giant',
-        ],
-        correct: 1,
-        explanation: 'Hot Jupiters are massive gas giants that orbit extremely close to their stars, often completing an orbit in just a few Earth days. Their existence challenged early planet formation theories, leading to concepts like planetary migration.',
-      },
     },
   },
   {
@@ -2141,17 +1571,6 @@ A particularly exciting target for atmospheric characterization and the search f
 **Key Concept**: Transit spectroscopy allows astronomers to analyze exoplanet atmospheres for chemical compositions and to search for biosignatures – gases that, in specific contexts, could indicate the presence of life.`,
       keyTakeaway: 'Astronomers use transit spectroscopy to analyze exoplanet atmospheres, searching for chemical **biosignatures** like oxygen and methane, which, when found in specific combinations, could indicate the presence of life.',
       actionItem: 'Research the common false positives for biosignatures. Why is it so difficult to definitively prove the existence of life based solely on atmospheric composition?',
-      quiz: {
-        question: 'What is a "biosignature" in the context of exoplanet research?',
-        options: [
-          'A unique geological feature on an exoplanet\'s surface.',
-          'A chemical compound or combination of compounds in an atmosphere that strongly suggests the presence of life.',
-          'A specific type of exoplanet that is guaranteed to host life.',
-          'A pattern of radio signals detected from an exoplanet.',
-        ],
-        correct: 1,
-        explanation: 'A biosignature is an observable feature, such as a specific gas in an atmosphere (e.g., oxygen or methane in specific abundances), that is thought to be produced by biological processes and serves as evidence for the past or present existence of life.',
-      },
     },
   },
   {
@@ -2180,17 +1599,6 @@ This journey into exoplanets is a testament to human curiosity and ingenuity, co
 **Key Takeaway**: The study of exoplanets has dramatically expanded our cosmic perspective, suggesting that planets and potentially life are common, leading us to profound reflections about our place in the universe.`,
       keyTakeaway: 'Exoplanet discoveries have profoundly impacted our understanding of planetary systems and the potential for life, compelling us to reflect on humanity\'s place in a vast and diverse cosmos.',
       actionItem: 'Write a short paragraph reflecting on how the discovery of thousands of exoplanets, some potentially habitable, changes your personal view on the likelihood of extraterrestrial life.',
-      quiz: {
-        question: 'What is a significant philosophical implication of the discovery of thousands of exoplanets, including potentially habitable ones?',
-        options: [
-          'It confirms that Earth is the only planet capable of supporting life.',
-          'It suggests that the conditions for life might be widespread, prompting questions about our uniqueness.',
-          'It proves that all planetary systems are identical to our solar system.',
-          'It indicates that all exoplanets are uninhabitable.',
-        ],
-        correct: 1,
-        explanation: 'The discovery of numerous exoplanets, especially those in habitable zones, challenges the notion of Earth\'s uniqueness and suggests that the conditions for life might be common, leading to profound reflections on whether we are alone in the universe.',
-      },
     },
   },
   {
@@ -2236,17 +1644,6 @@ This exercise requires you to integrate concepts from all previous lessons, from
 **Key Takeaway**: Analyzing exoplanet data requires integrating knowledge of detection methods, planetary properties, stellar characteristics, and the search for habitability to build a comprehensive picture of a distant world.`,
       keyTakeaway: 'Analyzing hypothetical exoplanet data challenges you to integrate knowledge of detection methods, planetary properties, and habitability to assess a new world.',
       actionItem: 'Work through the calculations and questions in the challenge. Write down your answers and justifications for each part.',
-      quiz: {
-        question: 'Given an exoplanet with a mass of 8 Earth masses and a radius of 2 Earth radii, what type of planet is it most likely to be, and what is its approximate density compared to Earth?',
-        options: [
-          'Hot Jupiter; much less dense than Earth',
-          'Super-Earth; slightly less dense than Earth',
-          'Mini-Neptune; much denser than Earth',
-          'Super-Earth; much denser than Earth',
-        ],
-        correct: 1,
-        explanation: 'A planet with 8 Earth masses and 2 Earth radii would have a density of (8 / (2^3)) = 1 Earth density, meaning it\'s roughly as dense as Earth. This fits the description of a Super-Earth, which are rocky planets larger than Earth but smaller than Neptune, often with densities similar to or slightly less than Earth\'s.',
-      },
     },
   },
 ];
@@ -2284,17 +1681,6 @@ Over the course of this level, we will explore the two pillars of Einstein's wor
 **Key Concept**: Astrophysics uses the principles of physics to explain the universe, and Einstein's theories of relativity are fundamental to understanding extreme cosmic environments and phenomena.`,
       keyTakeaway: 'Einstein\'s theories of relativity are crucial for understanding the universe\'s extreme phenomena and have practical applications like GPS, challenging our classical views of space and time.',
       actionItem: 'Before proceeding, take a moment to reflect on what you currently believe about the nature of time and space. Do you think they are absolute, or can they change?',
-      quiz: {
-        question: 'Why are Einstein\'s theories of relativity essential for modern astrophysics?',
-        options: [
-          'They accurately describe phenomena at high speeds and strong gravitational fields, where classical physics fails.',
-          'They primarily explain the chemical composition of stars and galaxies.',
-          'They provide a simpler mathematical framework for planetary motion than Newton\'s laws.',
-          'They are only relevant for understanding subatomic particles, not large-scale cosmic structures.',
-        ],
-        correct: 0,
-        explanation: 'Einstein\'s theories of relativity are crucial because classical physics, like Newton\'s laws, breaks down when dealing with objects moving near the speed of light or in regions with extremely strong gravity, such as near black holes or neutron stars.',
-      },
     },
   },
   {
@@ -2333,17 +1719,6 @@ The **twin paradox** is a famous thought experiment illustrating time dilation. 
 **Key Concept**: Special Relativity's postulates lead to time dilation (moving clocks run slower) and length contraction (moving objects appear shorter), demonstrating that space and time are not absolute but relative to an observer's motion.`,
       keyTakeaway: 'Special Relativity shows that time and space are relative, not absolute, leading to phenomena like time dilation where moving clocks run slower, as famously illustrated by the twin paradox.',
       actionItem: 'Research how GPS satellites account for time dilation and how this impacts their precision. Why is it not just an academic curiosity but a practical necessity?',
-      quiz: {
-        question: 'Which of the following is a direct consequence of the Special Theory of Relativity?',
-        options: [
-          'Time dilation, where moving clocks run slower relative to stationary ones.',
-          'Gravity is a curvature of spacetime caused by mass and energy.',
-          'The universe is expanding at an accelerating rate.',
-          'All celestial bodies orbit the Sun in elliptical paths.',
-        ],
-        correct: 0,
-        explanation: 'Time dilation is a direct consequence of Special Relativity, which posits that the speed of light is constant for all observers, leading to relative measurements of time and length. Gravity as spacetime curvature is a concept from General Relativity. The expansion of the universe and elliptical orbits are distinct astronomical observations/laws.',
-      },
     },
   },
   {
@@ -2373,17 +1748,6 @@ Just as motion causes time dilation in special relativity, gravity also causes t
 **Key Concept**: General Relativity describes gravity not as a force, but as the curvature of spacetime caused by mass and energy, leading to phenomena like gravitational lensing and gravitational time dilation.`,
       keyTakeaway: 'General Relativity posits that gravity is a manifestation of spacetime curvature caused by mass and energy, fundamentally altering our understanding of gravitational interactions and predicting phenomena like gravitational lensing and time dilation in strong gravitational fields.',
       actionItem: 'Consider the "rubber sheet" analogy for spacetime. What are its strengths in explaining spacetime curvature, and what are its limitations (e.g., why is it imperfect for a 4D concept)?',
-      quiz: {
-        question: 'According to General Relativity, what causes the phenomenon we perceive as gravity?',
-        options: [
-          'A fundamental attractive force between all objects with mass.',
-          'The curvature of spacetime caused by the presence of mass and energy.',
-          'The emission of gravitons, a hypothetical elementary particle.',
-          'The expansion of the universe pulling objects together.',
-        ],
-        correct: 1,
-        explanation: 'General Relativity explains gravity as the warping or curvature of the four-dimensional fabric of spacetime due to the presence of mass and energy. Objects then follow the shortest paths (geodesics) through this curved spacetime, which we interpret as gravitational attraction.',
-      },
     },
   },
   {
@@ -2415,17 +1779,6 @@ The twin paradox is not a contradiction of Special Relativity but rather a demon
 **Key Concept**: Time dilation is a real physical effect where time passes differently for observers in relative motion or different gravitational fields, and the twin paradox is resolved by recognizing the asymmetry in the twins' experiences due to acceleration.`,
       keyTakeaway: 'Time dilation is a verified physical effect where relative motion causes clocks to run slower, and the twin paradox is resolved by acknowledging the asymmetry of acceleration experienced by the traveling twin, confirming that time is relative.',
       actionItem: 'If you were designing a space mission that required a crew to age as little as possible during a long interstellar journey, what would be the primary relativistic effect you would try to maximize or utilize?',
-      quiz: {
-        question: 'What is the primary reason the twin paradox is not a true paradox in Special Relativity?',
-        options: [
-          'The traveling twin experiences acceleration, placing them in a non-inertial frame of reference for parts of the journey.',
-          'Both twins actually age the same amount; the perception is just an optical illusion.',
-          'The paradox only applies if the speed of light is not constant.',
-          'It is resolved by applying principles from General Relativity, not Special Relativity.',
-        ],
-        correct: 0,
-        explanation: 'The twin paradox is resolved because the traveling twin undergoes acceleration when turning around and returning, breaking the symmetry between the two frames of reference. Special Relativity applies to inertial frames, and the acceleration makes the traveling twin\'s experience different from the stationary twin\'s.',
-      },
     },
   },
   {
@@ -2455,17 +1808,6 @@ On **September 14, 2015**, LIGO made history by directly detecting gravitational
 **Key Concept**: Gravitational waves are ripples in spacetime, predicted by General Relativity, generated by accelerating massive objects, and directly detected by observatories like LIGO, opening a new era of astronomical observation.`,
       keyTakeaway: 'Gravitational waves are ripples in spacetime caused by accelerating massive objects, and their direct detection by LIGO in 2015 confirmed a major prediction of General Relativity, opening the field of gravitational-wave astronomy.',
       actionItem: 'Watch a short video (e.g., from LIGO\'s official channels or an educational science communicator) explaining how a laser interferometer works to detect gravitational waves. Try to explain the core principle in your own words.',
-      quiz: {
-        question: 'What type of cosmic event was responsible for the first direct detection of gravitational waves by LIGO in 2015?',
-        options: [
-          'The merger of two black holes.',
-          'A powerful supernova explosion in a nearby galaxy.',
-          'The collision of two neutron stars.',
-          'The Big Bang echo from the early universe.',
-        ],
-        correct: 0,
-        explanation: 'The first direct detection of gravitational waves (GW150914) was caused by the inspiral and merger of two stellar-mass black holes, approximately 1.3 billion light-years away. This landmark event confirmed a key prediction of Einstein\'s General Relativity.',
-      },
     },
   },
   {
@@ -2501,17 +1843,6 @@ This confirmed a long-standing hypothesis that neutron star mergers are a primar
 **Key Concept**: The detection of gravitational waves from a neutron star merger (GW170817), simultaneously observed across the electromagnetic spectrum, inaugurated multi-messenger astronomy and provided direct evidence that these mergers are the primary cosmic factories for heavy elements like gold and platinum.`,
       keyTakeaway: 'The neutron star merger GW170817 was a watershed moment, marking the first multi-messenger observation of a cosmic event and confirming that these mergers are the primary source of heavy elements in the universe.',
       actionItem: 'Research the concept of "kilonova" in more detail. How does it differ from a supernova, and what specific observational signatures did astronomers look for to confirm GW170817 was a kilonova?',
-      quiz: {
-        question: 'What significant discovery was made as a result of the multi-messenger observation of the neutron star merger GW170817?',
-        options: [
-          'Direct evidence that neutron star mergers are the primary cosmic factories for heavy elements like gold and platinum.',
-          'Confirmation of the existence of dark matter and dark energy.',
-          'The first image of a black hole\'s event horizon.',
-          'Proof that the universe is not expanding but contracting.',
-        ],
-        correct: 0,
-        explanation: 'The multi-messenger observations of GW170817 provided direct evidence of a kilonova, an explosion rich in heavy elements, confirming that neutron star mergers are the primary cosmic source for elements heavier than iron, such as gold and platinum.',
-      },
     },
   },
   {
@@ -2545,17 +1876,6 @@ Reflect on how these concepts challenge your everyday assumptions. The universe 
 **Key Takeaway**: Einstein's theories of relativity fundamentally redefined space, time, and gravity as interconnected and dynamic, profoundly altering our understanding of the universe and our place within it, with real-world applications and philosophical implications.`,
       keyTakeaway: 'Einstein\'s theories of relativity fundamentally redefined space, time, and gravity as interconnected and dynamic, profoundly altering our understanding of the universe and our place within it, with real-world applications and philosophical implications.',
       actionItem: 'Consider a science fiction scenario where relativistic effects (like extreme time dilation) are central to the plot. How would the characters\' experiences of time, distance, and aging differ, and what challenges would this create?',
-      quiz: {
-        question: 'Which of the following statements best encapsulates the philosophical impact of Einstein\'s theories of relativity?',
-        options: [
-          'They reinforced the classical view of an absolute and unchanging space and time.',
-          'They revealed space and time as malleable and interdependent, challenging our intuitive perceptions of reality.',
-          'They proved that the universe is entirely deterministic and predictable.',
-          'They showed that gravity is a universal force, but its effects are limited to massive objects.',
-        ],
-        correct: 1,
-        explanation: 'Einstein\'s theories of relativity fundamentally changed our understanding by demonstrating that space and time are not absolute but are relative, dynamic, and interconnected, forming spacetime, which is warped by mass and energy. This challenges our everyday intuition and has profound philosophical implications.',
-      },
     },
   },
   {
@@ -2590,17 +1910,6 @@ Take your time to formulate comprehensive answers, connecting the dots between t
 **Key Concept**: Successfully navigating and understanding extreme cosmic events like neutron star mergers requires a comprehensive application of both Special and General Relativity, including time dilation, spacetime curvature, and gravitational wave detection, enabling multi-messenger astronomy and discoveries about element formation.`,
       keyTakeaway: 'This challenge integrates concepts of special and general relativity, spacetime curvature, time dilation, and gravitational waves, demonstrating their combined importance in understanding extreme cosmic events like neutron star mergers and their implications for multi-messenger astronomy and nucleosynthesis.',
       actionItem: 'Write down your answers to the challenge questions. Then, compare your answers with the lesson content to refine your understanding and ensure you\'ve covered all aspects of the relativistic effects involved.',
-      quiz: {
-        question: 'In the challenge scenario, why would the starship\'s clock run slower compared to an Earth-based clock?',
-        options: [
-          'Due to both gravitational time dilation (stronger gravity near neutron stars) and special relativistic time dilation (the ship\'s high speed).',
-          'Only due to the ship\'s high speed, as gravitational effects are negligible.',
-          'Only due to the strong gravitational field of the neutron stars, as the ship\'s speed is irrelevant.',
-          'The ship\'s clock would actually run faster due to being closer to the neutron stars.',
-        ],
-        correct: 0,
-        explanation: 'The starship\'s clock would run slower due to two relativistic effects: special relativistic time dilation because the ship is moving at high speeds relative to Earth, and gravitational time dilation because the ship is in a stronger gravitational field near the neutron stars compared to Earth.',
-      },
     },
   },
 ];
@@ -2632,17 +1941,6 @@ Different celestial objects emit different types of radiation depending on their
 **Key Concept**: Telescopes are not just magnifiers; they are collectors of electromagnetic radiation across the entire spectrum, each wavelength revealing different aspects of cosmic phenomena.`,
       keyTakeaway: 'Modern astronomy relies on a diverse range of telescopes to detect various forms of electromagnetic radiation, allowing us to study the universe far beyond what is visible to the human eye.',
       actionItem: 'Research Galileo Galilei\'s first astronomical observations and note down three key discoveries he made with his telescope.',
-      quiz: {
-        question: 'What fundamental principle drives the need for different types of telescopes in modern astronomy?',
-        options: [
-          'Different celestial objects emit radiation across the entire electromagnetic spectrum, requiring specialized instruments to detect each part.',
-          'Astronomers prefer to build many small telescopes rather than one large one for redundancy.',
-          'Magnification levels vary significantly between different telescope designs, necessitating choice.',
-          'The Earth\'s atmosphere only allows certain types of light to pass through, so telescopes must be adapted.',
-        ],
-        correct: 0,
-        explanation: 'The universe emits radiation across the entire electromagnetic spectrum. Different telescopes are designed to detect specific wavelengths (like radio, infrared, X-ray) to gather unique information about various cosmic phenomena that are invisible to the human eye.',
-      },
     },
   },
   {
@@ -2671,17 +1969,6 @@ The performance of an optical telescope is primarily defined by three characteri
 Modern optical observatories, like the European Southern Observatory's (ESO) Very Large Telescope (VLT) in Chile or the Gran Telescopio Canarias in the Canary Islands, utilize multiple large mirrors or segmented mirrors to achieve enormous light-gathering capabilities, pushing the boundaries of what we can see in the visible universe. These instruments are often located at high altitudes with clear, dark skies to minimize atmospheric interference.`,
       keyTakeaway: 'Optical telescopes, primarily reflectors, use mirrors to gather and focus visible light, with their performance defined by light-gathering power and resolving power, enabling detailed observations of distant celestial objects.',
       actionItem: 'Compare the advantages and disadvantages of refracting and reflecting telescopes. Which type is preferred for professional astronomy and why?',
-      quiz: {
-        question: 'What is the primary advantage of reflecting telescopes over refracting telescopes for large-scale astronomical observations?',
-        options: [
-          'Reflecting telescopes do not suffer from chromatic aberration and can be built with much larger apertures.',
-          'Refracting telescopes are more expensive to manufacture due to their complex lens grinding.',
-          'Reflecting telescopes can operate efficiently in space, unlike refractors.',
-          'Refracting telescopes provide better light-gathering power due to their solid glass lenses.',
-        ],
-        correct: 0,
-        explanation: 'Reflecting telescopes use mirrors, which do not cause chromatic aberration (color fringing) and can be made significantly larger and lighter than lenses, allowing for superior light-gathering and resolving power critical for observing faint, distant objects.',
-      },
     },
   },
   {
@@ -2705,17 +1992,6 @@ To overcome the limitations of single dishes and achieve even higher resolution,
 Radio astronomy has led to groundbreaking discoveries. In 1964, Arno Penzias and Robert Wilson famously detected the **Cosmic Microwave Background (CMB)** radiation, the afterglow of the Big Bang, earning them the Nobel Prize. In 1967, Jocelyn Bell Burnell and Antony Hewish discovered **pulsars**, rapidly rotating neutron stars that emit beams of radio waves. More recently, arrays like the Atacama Large Millimeter/submillimeter Array (ALMA) in Chile are revolutionizing our understanding of planet formation in protoplanetary disks and the chemistry of the early universe. By 'listening' to the universe, radio telescopes provide an unparalleled window into the cold, dark, and energetic processes that shape galaxies and form stars and planets.`,
       keyTakeaway: 'Radio telescopes detect long-wavelength radiation, allowing astronomers to penetrate cosmic dust and gas, revealing phenomena like star formation, galactic structures, and the Cosmic Microwave Background, often using interferometry for enhanced resolution.',
       actionItem: 'Research the Event Horizon Telescope (EHT) project. What specific challenge did it aim to overcome, and how did it achieve its groundbreaking result?',
-      quiz: {
-        question: 'What unique advantage do radio telescopes offer compared to optical telescopes when observing distant celestial objects?',
-        options: [
-          'They can penetrate thick clouds of interstellar dust and gas that block visible light.',
-          'They provide significantly higher magnification for much fainter objects.',
-          'They are less affected by light pollution on Earth, making them easier to operate in urban areas.',
-          'They can detect gravitational waves emitted by black holes and neutron stars.',
-        ],
-        correct: 0,
-        explanation: 'Radio waves have longer wavelengths and can pass through cosmic dust and gas clouds that are opaque to visible light. This allows radio telescopes to observe obscured regions of star formation, galactic centers, and other phenomena hidden from optical view.',
-      },
     },
   },
   {
@@ -2743,17 +2019,6 @@ At the opposite end of the spectrum are **X-ray** and **gamma-ray** telescopes, 
 Each of these wavelength ranges requires specialized detector technology and often space-based platforms to overcome atmospheric absorption. By combining data from these different 'eyes' on the sky, astronomers build a multi-wavelength picture, allowing a much deeper and more complete understanding of cosmic objects and events.`,
       keyTakeaway: 'Infrared, X-ray, and gamma-ray telescopes probe the universe\'s coolest and hottest phenomena, often requiring space-based placement due to atmospheric absorption, and provide critical data for a comprehensive understanding of cosmic processes.',
       actionItem: 'Choose one space-based observatory (e.g., JWST, Chandra, Fermi) and explain how its specific wavelength range allows it to study phenomena inaccessible to ground-based optical telescopes.',
-      quiz: {
-        question: 'Why are X-ray and gamma-ray telescopes almost exclusively space-based observatories?',
-        options: [
-          'Earth\'s atmosphere completely absorbs X-rays and gamma rays, preventing them from reaching the ground.',
-          'Space provides a colder environment, which is essential for the sensitive detectors used in high-energy astronomy.',
-          'The vacuum of space is necessary to prevent these high-energy photons from interacting with air molecules.',
-          'Ground-based X-ray and gamma-ray telescopes are too large and heavy to be constructed economically.',
-        ],
-        correct: 0,
-        explanation: 'X-rays and gamma rays are high-energy forms of electromagnetic radiation that are effectively blocked by Earth\'s atmosphere. To detect these cosmic messengers, telescopes must be placed in orbit above the atmosphere, allowing them to directly observe these energetic phenomena.',
-      },
     },
   },
   {
@@ -2780,17 +2045,6 @@ The true power of multi-messenger astronomy was demonstrated on August 17, 2017,
 This event marked the dawn of true multi-messenger astrophysics, demonstrating how combining these different signals can reveal unprecedented details about the most energetic phenomena in the universe.`,
       keyTakeaway: 'Multi-messenger astronomy combines observations from photons, gravitational waves, and neutrinos to provide a comprehensive understanding of extreme cosmic events like merging black holes and neutron stars, offering insights unattainable by single-messenger approaches.',
       actionItem: 'Research the GW170817 event. List at least three different types of observatories (e.g., space telescopes, ground-based optical telescopes, gravitational wave detectors) that contributed to its multi-messenger detection and explain what each contributed.',
-      quiz: {
-        question: 'What was the significance of the GW170817 event for multi-messenger astronomy?',
-        options: [
-          'It was the first time gravitational waves were detected simultaneously with electromagnetic radiation (photons) from the same cosmic event.',
-          'It confirmed the existence of dark matter through the detection of gravitational waves from its interactions.',
-          'It was the first detection of neutrinos from a supernova, proving their existence.',
-          'It demonstrated that optical telescopes are no longer necessary for cutting-edge astronomical research.',
-        ],
-        correct: 0,
-        explanation: 'GW170817 was a landmark event because it was the first time a gravitational wave signal (from merging neutron stars) was observed in conjunction with a gamma-ray burst and subsequent optical and other electromagnetic emissions. This provided unprecedented insights into the event and validated the power of multi-messenger astronomy.',
-      },
     },
   },
   {
@@ -2822,17 +2076,6 @@ The rise of the internet has further amplified amateur contributions through **c
 These projects not only accelerate scientific discovery but also foster a deeper public engagement with science. With accessible telescopes, cameras, and online platforms, the opportunity to contribute to real astronomical research is available to more people than ever before, blurring the lines between amateur and professional astronomy.`,
       keyTakeaway: 'Amateur astronomers and citizen science projects significantly contribute to astronomical discovery through comet/supernova hunting, variable star observation, and data analysis, demonstrating that valuable research can be conducted outside professional institutions.',
       actionItem: 'Visit the Zooniverse website (zooniverse.org) and participate in an astronomy-related citizen science project for at least 15 minutes. Describe the project and what kind of data you were analyzing.',
-      quiz: {
-        question: 'Which of the following is a significant contribution often made by amateur astronomers?',
-        options: [
-          'Discovering new comets and supernovae in distant galaxies.',
-          'Designing and building multi-billion dollar space telescopes like the James Webb Space Telescope.',
-          'Developing new theories of quantum gravity and dark energy.',
-          'Operating and maintaining the world\'s largest professional observatories.',
-        ],
-        correct: 0,
-        explanation: 'Amateur astronomers, with their dedication and widespread coverage, are frequently the first to discover new comets, supernovae, and variable stars. Their observations provide crucial early data that professional astronomers then follow up on with more powerful instruments.',
-      },
     },
   },
   {
@@ -2865,17 +2108,6 @@ However, these advancements come with significant challenges:
 The quest to understand the universe is a continuous journey of discovery. By developing ever more sensitive and versatile instruments, and by combining different observational messengers, astronomers are constantly refining our cosmic address and our place within it. The universe remains full of mysteries, and the telescopes of tomorrow are being built today to help us unravel them.`,
       keyTakeaway: 'The future of observational astronomy involves building larger, more sensitive ground- and space-based telescopes and fostering international collaboration to overcome challenges like light pollution and data management, ultimately aiming to unlock deeper cosmic mysteries.',
       actionItem: 'Reflect on the impact of light pollution on amateur and professional astronomy. What are some potential solutions or mitigation strategies being explored?',
-      quiz: {
-        question: 'What is one of the primary scientific goals for next-generation extremely large optical telescopes like the ELT?',
-        options: [
-          'Directly imaging exoplanets and characterizing their atmospheres for potential biosignatures.',
-          'Detecting gravitational waves from merging black holes in distant galaxies.',
-          'Mapping the distribution of cosmic microwave background radiation with unprecedented precision.',
-          'Discovering new subatomic particles produced in the cores of neutron stars.',
-        ],
-        correct: 0,
-        explanation: 'Extremely Large Telescopes (ELTs) are designed with immense light-gathering and resolving power, making them ideal for the challenging task of directly imaging faint exoplanets and analyzing the chemical composition of their atmospheres, which is crucial for the search for life beyond Earth.',
-      },
     },
   },
   {
@@ -2909,17 +2141,6 @@ You've journeyed through the diverse world of telescopes and observational techn
 By thinking critically about these scenarios, you're practicing the core skill of modern astrophysicists: selecting the most appropriate tools from our vast observational toolkit to unravel the universe's many puzzles. The better you understand the strengths and limitations of each technique, the more effectively you can decode the cosmic signals.`,
       keyTakeaway: 'Effectively studying cosmic phenomena requires selecting the appropriate observational technique (e.g., optical, radio, X-ray, gravitational wave) based on the specific characteristics and emissions of the object or event being investigated.',
       actionItem: 'For each of the four scenarios in the "mainContent" above, write down which type of telescope(s) or observational technique(s) you would use and provide a brief justification for each choice.',
-      quiz: {
-        question: 'You want to study the distribution of cold molecular gas clouds where new stars are actively forming, deep within the dusty spiral arms of a galaxy. Which type of telescope would be most effective?',
-        options: [
-          'A radio telescope array (e.g., ALMA) operating at millimeter wavelengths.',
-          'A ground-based optical reflecting telescope with adaptive optics.',
-          'A space-based X-ray observatory (e.g., Chandra).',
-          'A gamma-ray space telescope (e.g., Fermi).',
-        ],
-        correct: 0,
-        explanation: 'Cold molecular gas clouds are best observed using radio telescopes, particularly at millimeter and submillimeter wavelengths. Radio waves can penetrate the thick dust clouds that obscure visible light, allowing astronomers to map the distribution and dynamics of the gas where stars are born.',
-      },
     },
   },
 ];
@@ -2955,17 +2176,6 @@ Finally, we'll confront the **deepest cosmic mysteries** that continue to elude 
 Join us as we explore the exciting, challenging, and awe-inspiring future that awaits us in the study of the cosmos.`,
       keyTakeaway: 'The future of astronomy promises revolutionary discoveries through advanced technology, bold exploration concepts, and a deeper understanding of fundamental cosmic mysteries.',
       actionItem: 'Consider what cosmic mystery you are most curious about, and why you think it\'s important for humanity to solve it.',
-      quiz: {
-        question: 'Which of the following is NOT a primary focus area for the future of astronomy as introduced in this lesson?',
-        options: [
-          'Next-generation observational technology',
-          'Concepts for interstellar travel',
-          'The history of ancient human civilizations',
-          'Hypothetical advanced alien civilizations and cosmic mysteries',
-        ],
-        correct: 2,
-        explanation: 'This lesson introduces next-generation telescopes, interstellar travel, advanced alien civilizations, and cosmic mysteries as key areas for the future of astronomy. The history of ancient human civilizations, while important, falls outside the scope of future astronomical study.',
-      },
     },
   },
   {
@@ -2991,17 +2201,6 @@ Looking even further ahead, missions like the **Laser Interferometer Space Anten
 These future observatories are not just tools; they are our extended senses, allowing humanity to explore the cosmos with a clarity and depth previously unimaginable, poised to uncover secrets that will redefine our understanding of the universe.`,
       keyTakeaway: 'Future telescopes like the ELT, GMT, TMT, Nancy Grace Roman Space Telescope, and LISA will provide unparalleled views of the cosmos, enabling discoveries from the first galaxies to gravitational waves.',
       actionItem: 'Research one specific scientific goal of the European Extremely Large Telescope (ELT) and explain how its design will help achieve that goal.',
-      quiz: {
-        question: 'Which next-generation space telescope is primarily designed to study dark energy, dark matter, and discover exoplanets using a wide field of view?',
-        options: [
-          'James Webb Space Telescope (JWST)',
-          'Nancy Grace Roman Space Telescope',
-          'Laser Interferometer Space Antenna (LISA)',
-          'Hubble Space Telescope (HST)',
-        ],
-        correct: 1,
-        explanation: 'The Nancy Grace Roman Space Telescope (formerly WFIRST) is designed with a wide field of view to survey large areas of the sky, making it ideal for studying dark energy, dark matter, and discovering exoplanets via microlensing. JWST is optimized for infrared observations of the early universe, and LISA for gravitational waves.',
-      },
     },
   },
   {
@@ -3029,17 +2228,6 @@ Other concepts include **interstellar ramjets**, which scoop up hydrogen from th
 While true human interstellar travel remains a distant dream, projects like Breakthrough Starshot demonstrate humanity's persistent drive to explore beyond our immediate cosmic neighborhood, pushing the boundaries of physics and engineering.`,
       keyTakeaway: 'Interstellar travel faces extreme challenges in distance and speed, with solutions ranging from theoretical warp drives to the ambitious Breakthrough Starshot project, which aims to send laser-propelled nanocraft to Alpha Centauri.',
       actionItem: 'Imagine you are designing an interstellar probe for Breakthrough Starshot. What kind of miniature scientific instrument would you prioritize for a flyby mission to another star system, and why?',
-      quiz: {
-        question: 'What is the primary method of propulsion proposed by the Breakthrough Starshot project to reach Alpha Centauri?',
-        options: [
-          'Nuclear pulse propulsion via atomic bombs',
-          'Ion engines with a long acceleration period',
-          'Powerful ground-based lasers pushing light sails',
-          'Warp drive technology manipulating spacetime',
-        ],
-        correct: 2,
-        explanation: 'Breakthrough Starshot proposes using powerful ground-based lasers to push ultra-light "nanocraft" equipped with light sails to relativistic speeds, enabling them to reach Alpha Centauri within a few decades. Nuclear pulse propulsion was part of Project Orion, ion engines are for slower, longer-duration missions, and warp drives are highly theoretical.',
-      },
     },
   },
   {
@@ -3068,17 +2256,6 @@ These classifications offer a framework for considering the technological progre
 While purely speculative, the concepts of Dyson spheres and the Kardashev scale provide a powerful lens through which to consider the ultimate potential of intelligent life and guide our search for it in the vast cosmos.`,
       keyTakeaway: 'Dyson spheres are hypothetical megastructures built by advanced Type II civilizations to harness their star\'s full energy output, serving as a potential target for SETI within the Kardashev scale of technological advancement.',
       actionItem: 'If humanity were to become a Type I civilization, what are two major technological advancements or societal changes you think would be necessary to achieve it?',
-      quiz: {
-        question: 'According to the Kardashev scale, what defines a Type II civilization?',
-        options: [
-          'A civilization capable of utilizing all the energy available on its home planet.',
-          'A civilization capable of harnessing all the energy from its home star.',
-          'A civilization capable of controlling the energy output of an entire galaxy.',
-          'A civilization capable of interstellar travel to multiple star systems.',
-        ],
-        correct: 1,
-        explanation: 'A Type II civilization, as defined by the Kardashev scale, is capable of harnessing and utilizing all the energy output of its home star, often hypothesized through megastructures like Dyson spheres. A Type I civilization uses all energy on its home planet, and a Type III uses galactic-scale energy.',
-      },
     },
   },
   {
@@ -3111,17 +2288,6 @@ Think about what a Dyson sphere *does* (captures star light) and what its *conse
 **Key Concept**: SETI efforts search for technosignatures, such as radio signals, laser pulses, or the waste heat of Dyson spheres, across the electromagnetic spectrum, facing challenges of distance and the unknown nature of alien technology.`,
       keyTakeaway: 'SETI involves searching for technosignatures like radio signals or Dyson sphere waste heat, requiring sophisticated observational strategies and the ability to interpret anomalous data.',
       actionItem: 'Based on the exercise scenario, write down a three-step strategy for detecting a Dyson sphere, specifying the type of observation and the anomaly you\'d look for at each step.',
-      quiz: {
-        question: 'Which of the following is considered a "technosignature" that SETI specifically looks for?',
-        options: [
-          'The presence of liquid water on an exoplanet',
-          'Evidence of past volcanic activity on a moon',
-          'Unusual infrared radiation patterns from a star',
-          'The detection of complex organic molecules in a nebula',
-        ],
-        correct: 2,
-        explanation: 'Technosignatures are measurable properties or effects of technology used by extraterrestrial life. Unusual infrared radiation patterns could be interpreted as waste heat from a Dyson sphere or other large-scale engineering, making it a technosignature. The other options relate to the conditions for life or natural astrophysical phenomena.',
-      },
     },
   },
   {
@@ -3153,17 +2319,6 @@ Multiverse theories offer potential solutions to the **fine-tuning problem** (wh
 While still at the forefront of theoretical physics and largely unprovable with current technology, multiverse concepts profoundly challenge our understanding of reality, our place in the cosmos, and the very nature of existence.`,
       keyTakeaway: 'Multiverse theories, from infinite universes to mathematical structures, propose that our universe is one of many, offering potential explanations for cosmic fine-tuning but remaining largely speculative.',
       actionItem: 'Consider the "fine-tuning problem" – why the physical constants of our universe seem perfectly suited for life. How might a Level II (bubble universe) multiverse offer a solution to this problem?',
-      quiz: {
-        question: 'Which type of multiverse theory suggests that every possible outcome of a quantum measurement occurs in a different, parallel universe?',
-        options: [
-          'Level I: The Infinite Universe',
-          'Level II: Bubble Universes',
-          'Level III: Many-Worlds Interpretation',
-          'Level IV: Mathematical Universes',
-        ],
-        correct: 2,
-        explanation: 'The Many-Worlds Interpretation (Level III) of quantum mechanics posits that every time a quantum event occurs, all possible outcomes are realized in separate, parallel universes. Level I relates to infinite space, Level II to eternal inflation, and Level IV to mathematical structures.',
-      },
     },
   },
   {
@@ -3193,17 +2348,6 @@ These mysteries are not just scientific puzzles; they are existential questions 
 **Key Takeaway**: Despite technological advancements, fundamental cosmic mysteries like dark matter, dark energy, the origin of life, and the universe\'s ultimate fate persist, driving humanity\'s ongoing quest for knowledge and shaping our cosmic future.`,
       keyTakeaway: 'Profound cosmic mysteries such as dark matter, dark energy, the origin of life, and the universe\'s ultimate fate continue to challenge humanity, driving our ongoing exploration and shaping our future in the cosmos.',
       actionItem: 'Choose one of the unsolved cosmic mysteries discussed (e.g., dark matter, origin of life, fate of the universe) and briefly explain why you find it the most compelling to solve.',
-      quiz: {
-        question: 'Which of the following cosmic mysteries accounts for approximately 95% of the universe\'s mass-energy content but remains largely unknown?',
-        options: [
-          'The origin of life on Earth',
-          'The nature of dark matter and dark energy',
-          'The mechanism of planetary formation',
-          'The existence of black holes',
-        ],
-        correct: 1,
-        explanation: 'Dark matter and dark energy collectively make up about 95% of the universe\'s mass-energy content, yet their fundamental nature is one of the biggest unsolved mysteries in cosmology. The other options are significant but do not account for such a large proportion of the universe\'s composition.',
-      },
     },
   },
   {
@@ -3235,17 +2379,6 @@ This challenge requires you to think holistically, blending technological soluti
 This exercise isn't just about technology; it's about envisioning humanity's ultimate future as a spacefaring species, confronting the unknown, and preserving our values across cosmic distances and vast spans of time.`,
       keyTakeaway: 'Designing a multi-generational mission to a distant exoplanet requires integrating advanced propulsion, sophisticated detection methods, sustainable onboard systems, and addressing profound ethical challenges.',
       actionItem: 'Outline a 3-point plan for the multi-generational mission to Elysium, focusing on your chosen propulsion, a key scientific goal upon arrival, and one ethical consideration.',
-      quiz: {
-        question: 'In a multi-generational mission to a distant exoplanet, which of the following challenges would be most critical for the long-term survival and success of the human crew?',
-        options: [
-          'Developing a warp drive capable of near-instantaneous travel',
-          'Maintaining a stable and self-sustaining onboard ecosystem and social structure',
-          'Detecting gravitational waves from distant black holes during transit',
-          'Building a telescope powerful enough to image the exoplanet from Earth before launch',
-        ],
-        correct: 1,
-        explanation: 'While all options relate to future astronomy, maintaining a stable and self-sustaining onboard ecosystem and social structure is paramount for the survival of multiple generations of humans over centuries of interstellar travel. Warp drives are highly theoretical, gravitational wave detection is not directly related to crew survival, and pre-launch imaging is important but not a long-term survival challenge during transit.',
-      },
     },
   },
 ];

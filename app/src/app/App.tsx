@@ -1,0 +1,59 @@
+import { lazy } from 'react';
+import { BrowserRouter, Navigate, Route, Routes, useParams } from 'react-router-dom';
+import { ErrorBoundary } from '@/components/atoms/ErrorBoundary';
+import { NotFound } from '@/screens/NotFound';
+import { Shell } from './Shell';
+
+const Library = lazy(() => import('@/screens/Library').then((m) => ({ default: m.Library })));
+const Module = lazy(() => import('@/screens/Module').then((m) => ({ default: m.Module })));
+const Reader = lazy(() => import('@/screens/Reader').then((m) => ({ default: m.Reader })));
+const Settings = lazy(() => import('@/screens/Settings').then((m) => ({ default: m.Settings })));
+const PrivacyPolicy = lazy(() => import('@/screens/PrivacyPolicy').then((m) => ({ default: m.PrivacyPolicy })));
+const TermsOfService = lazy(() => import('@/screens/TermsOfService').then((m) => ({ default: m.TermsOfService })));
+
+const REDIRECTS: Record<string, string> = {
+  '/pathway': '/',
+  '/dashboard': '/',
+  '/explore': '/',
+  '/lab': '/',
+  '/onboarding': '/',
+  '/challenges': '/',
+  '/connections': '/',
+  '/visualizations': '/',
+  '/profile': '/settings',
+  '/saved': '/settings',
+  '/review': '/settings',
+};
+
+/** Old lesson and module links: `/pathway/:m/:level/:lesson`, `/lab/:mode/:m/:lesson`, `/preview/:m/:lesson`. */
+function LegacyLink() {
+  const { moduleId, lessonId } = useParams();
+  return <Navigate to={lessonId ? `/m/${moduleId}/${lessonId}` : `/m/${moduleId}`} replace />;
+}
+
+export function App() {
+  return (
+    <BrowserRouter>
+      <ErrorBoundary>
+        <Routes>
+          {Object.entries(REDIRECTS).map(([from, to]) => (
+            <Route key={from} path={from} element={<Navigate to={to} replace />} />
+          ))}
+          <Route path="/pathway/:moduleId/:levelId?/:lessonId?" element={<LegacyLink />} />
+          <Route path="/lab/:mode/:moduleId/:lessonId" element={<LegacyLink />} />
+          <Route path="/preview/:moduleId/:lessonId" element={<LegacyLink />} />
+
+          <Route element={<Shell />}>
+            <Route path="/" element={<Library />} />
+            <Route path="/m/:moduleId" element={<Module />} />
+            <Route path="/m/:moduleId/:lessonId" element={<Reader />} />
+            <Route path="/settings" element={<Settings />} />
+            <Route path="/privacy" element={<PrivacyPolicy />} />
+            <Route path="/terms" element={<TermsOfService />} />
+            <Route path="*" element={<NotFound />} />
+          </Route>
+        </Routes>
+      </ErrorBoundary>
+    </BrowserRouter>
+  );
+}

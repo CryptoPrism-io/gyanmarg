@@ -1,0 +1,849 @@
+{
+ "solve-002": {
+  "question": "What is the primary purpose of the 5 Whys technique in problem-solving?",
+  "options": [
+   "To drill past surface symptoms and identify fundamental systemic root causes",
+   "To assign blame for problems to specific individuals",
+   "To generate creative solutions through repetitive questioning",
+   "To document problems for legal compliance purposes"
+  ],
+  "correct": 0,
+  "explanation": "The 5 Whys technique, developed by Toyota's Sakichi Toyoda, systematically peels back layers of symptoms by repeatedly asking 'why?' until reaching the fundamental cause. This enables solving the actual problem rather than treating symptoms."
+ },
+ "solve-003": {
+  "question": "Why does the 'rubber duck technique' work for solving complex problems?",
+  "options": [
+   "Explaining the problem out loud forces linear thinking and exposes unconscious assumptions",
+   "The duck provides emotional support that reduces stress",
+   "Speaking activates brain regions that silent reading doesn't",
+   "It's a form of procrastination that allows time for solutions to emerge"
+  ],
+  "correct": 0,
+  "explanation": "Rubber duck debugging works because articulating a problem clearly enough to explain to a naive listener forces structured thinking, reveals hidden assumptions, and often exposes the solution through the very act of explanation."
+ },
+ "solve-005": {
+  "question": "What is functional fixedness, and why does it limit problem-solving ability?",
+  "options": [
+   "The inability to see objects beyond their typical use, blocking creative solutions",
+   "The tendency to fixate on functional rather than aesthetic solutions",
+   "A focus on fixing functions instead of replacing entire systems",
+   "The preference for practical solutions over theoretical ones"
+  ],
+  "correct": 0,
+  "explanation": "Functional fixedness is a cognitive bias where people can only see objects in their traditional roles (like seeing a box only as a container, not as a platform). This mental constraint blocks creative problem-solving by preventing us from imagining alternative uses."
+ },
+ "solve-006": {
+  "question": "According to the Cynefin framework, what is the appropriate approach for complex problems with emergent solutions?",
+  "options": [
+   "Probe with small experiments, sense the results, then respond and adapt",
+   "Apply established best practices from similar situations",
+   "Seek expert analysis to identify the correct solution",
+   "Act immediately and decisively to establish control"
+  ],
+  "correct": 0,
+  "explanation": "In the complex domain of Cynefin, solutions emerge through experimentation rather than analysis. The approach is probe-sense-respond: run small experiments, observe what happens, then adapt based on results. This differs from simple (best practice), complicated (expert analysis), or chaotic (immediate action) domains."
+ },
+ "solve-008": {
+  "question": "According to the growth trajectory outlined, what distinguishes competent problem solvers from expert ones?",
+  "options": [
+   "Experts develop intuitive pattern recognition and create novel techniques, while competent solvers apply systematic methods",
+   "Experts work faster than competent problem solvers",
+   "Experts have access to better tools and resources",
+   "Experts solve more complex problems but use the same methods"
+  ],
+  "correct": 0,
+  "explanation": "The distinction is qualitative, not quantitative. Competent solvers (1.5-3 years) systematically apply learned frameworks. Experts (7+ years) intuitively recognize patterns and innovate new techniques. The difference is from deliberate practice with reflection, not just time."
+ },
+ "solve-009": {
+  "question": "What is the primary goal of Root Cause Analysis (RCA)?",
+  "options": [
+   "To identify and address the fundamental, underlying reasons for problems to prevent recurrence.",
+   "To quickly apply temporary fixes to immediate issues and restore functionality.",
+   "To assign blame to individuals responsible for errors or failures.",
+   "To document all observable symptoms of a problem for future reference."
+  ],
+  "correct": 0,
+  "explanation": "The primary goal of RCA is to identify the fundamental, underlying causes of problems. This allows for the implementation of long-term solutions that prevent recurrence, rather than just patching symptoms or assigning blame."
+ },
+ "solve-010": {
+  "question": "What is the primary purpose of the \"Five Whys\" technique in Root Cause Analysis?",
+  "options": [
+   "To identify the immediate symptom of a problem.",
+   "To iteratively explore cause-and-effect relationships until a root cause is found.",
+   "To assign responsibility for a problem to a specific individual or team.",
+   "To gather statistical data on problem frequency."
+  ],
+  "correct": 1,
+  "explanation": "The Five Whys technique is designed to iteratively explore the chain of cause-and-effect relationships by repeatedly asking \"Why?\" This process helps peel back layers of symptoms to uncover the true, underlying root cause of a problem."
+ },
+ "solve-011": {
+  "question": "Which of the following is NOT a typical major category used in a Fishbone (Ishikawa) Diagram for analyzing manufacturing problems?",
+  "options": [
+   "Manpower",
+   "Marketing",
+   "Materials",
+   "Methods"
+  ],
+  "correct": 1,
+  "explanation": "The common \"6 Ms\" categories for manufacturing in a Fishbone Diagram are Manpower, Machines, Materials, Methods, Measurement, and Environment. \"Marketing\" is not a standard, general category for direct cause analysis of operational problems, although marketing issues could be a specific cause under \"Methods\" or \"People\" in some contexts."
+ },
+ "solve-012": {
+  "question": "What is the core principle behind Pareto Analysis?",
+  "options": [
+   "That 80% of problems can be solved by addressing 20% of the causes.",
+   "That all causes contribute equally to a problem's overall impact.",
+   "That complex problems require exactly 80 steps to solve, taking 20 hours.",
+   "That 20% of problems are easy to fix, while 80% are difficult."
+  ],
+  "correct": 0,
+  "explanation": "The core principle of Pareto Analysis (the 80/20 Rule) states that roughly 80% of effects (problems) come from 20% of causes. This helps prioritize efforts by focusing on the \"vital few\" causes that yield the greatest improvement when addressed."
+ },
+ "solve-013": {
+  "question": "What is the primary benefit of Causal Chain Mapping in Root Cause Analysis?",
+  "options": [
+   "It provides a visual representation of the sequence of events and contributing factors leading to a problem.",
+   "It focuses solely on identifying the single, most direct cause of an incident.",
+   "It categorizes potential causes into predefined groups like \"Manpower\" or \"Methods\".",
+   "It quantifies the frequency of different problem types using a bar chart."
+  ],
+  "correct": 0,
+  "explanation": "Causal Chain Mapping excels at visually representing the chronological and logical sequence of events and the various contributing factors that ultimately lead to a problem. This helps in understanding complex interdependencies and identifying multiple points for intervention."
+ },
+ "solve-014": {
+  "question": "What is a key characteristic that distinguishes Fault Tree Analysis (FTA) from other RCA methods like the Five Whys or Fishbone Diagrams?",
+  "options": [
+   "FTA is a top-down, deductive method that uses logical gates to represent failure pathways.",
+   "FTA primarily relies on brainstorming and categorizing causes into predefined categories.",
+   "FTA focuses on iteratively asking \"Why?\" to uncover a single root cause.",
+   "FTA is a qualitative method that does not involve any probability calculations."
+  ],
+  "correct": 0,
+  "explanation": "FTA is distinct because it is a top-down, deductive method that starts with an undesirable \"top event\" and systematically breaks it down into basic causes using logical AND/OR gates. This allows for rigorous analysis of failure pathways and even quantitative probability calculations, unlike the more inductive or qualitative nature of Five Whys or Fishbone Diagrams."
+ },
+ "solve-015": {
+  "question": "Which of the following scenarios would most appropriately call for the use of Fault Tree Analysis (FTA)?",
+  "options": [
+   "Analyzing the potential failure modes of a critical safety system in a nuclear power plant.",
+   "Brainstorming all possible reasons for low employee morale in a small team meeting.",
+   "Identifying the most frequent types of customer complaints from a large dataset.",
+   "Understanding why a child repeatedly forgets their homework."
+  ],
+  "correct": 0,
+  "explanation": "FTA is a rigorous, deductive method best suited for high-stakes, safety-critical systems where understanding all potential failure pathways and their probabilities is essential. Analyzing a nuclear power plant's safety system fits this description perfectly, unlike the other scenarios which would be better suited for Five Whys, Fishbone, or Pareto analysis."
+ },
+ "solve-016": {
+  "question": "In the \"Recurring Software Bugs\" challenge, if you wanted to identify the most frequently occurring types of bugs or the development phases where most critical bugs are introduced, which RCA tool would be most effective?",
+  "options": [
+   "Pareto Analysis",
+   "Five Whys",
+   "Fault Tree Analysis",
+   "Causal Chain Mapping"
+  ],
+  "correct": 0,
+  "explanation": "Pareto Analysis is specifically designed to identify the \"vital few\" causes that contribute to the majority of problems. By quantifying the frequency or impact of different bug types or their introduction points, a Pareto chart would clearly highlight where to focus efforts for maximum impact on reducing recurring bugs."
+ },
+ "solve-017": {
+  "question": "What is the primary distinction between traditional analytical problem solving and creative problem solving?",
+  "options": [
+   "Traditional focuses on convergent thinking, while creative emphasizes divergent thinking.",
+   "Traditional relies on intuition, while creative uses structured methods.",
+   "Traditional is only for simple problems, creative is for complex ones.",
+   "Traditional avoids assumptions, while creative intentionally makes them."
+  ],
+  "correct": 0,
+  "explanation": "Traditional analytical problem solving often involves convergent thinking, narrowing down options to find the best solution. Creative problem solving, conversely, emphasizes divergent thinking to generate a wide range of novel ideas before evaluation."
+ },
+ "solve-018": {
+  "question": "Which of the following is NOT a core principle or technique associated with Edward de Bono's Lateral Thinking?",
+  "options": [
+   "Vertical progression towards a single best solution.",
+   "Challenging underlying assumptions.",
+   "Using random entry to spark new ideas.",
+   "Applying provocation to disrupt thought patterns."
+  ],
+  "correct": 0,
+  "explanation": "Lateral Thinking focuses on generating new ideas by moving \"sideways\" and disrupting patterns, not on a vertical, sequential progression towards a single best solution, which is characteristic of vertical thinking."
+ },
+ "solve-019": {
+  "question": "When using the SCAMPER technique, which action encourages you to find new applications or markets for an existing product?",
+  "options": [
+   "Put to Another Use",
+   "Adapt",
+   "Combine",
+   "Modify"
+  ],
+  "correct": 0,
+  "explanation": "The 'P' in SCAMPER stands for 'Put to Another Use', which specifically prompts you to consider how an existing product, service, or process could be utilized for new purposes or in new contexts."
+ },
+ "solve-020": {
+  "question": "According to Alex Osborn's rules for brainstorming, what is the primary emphasis during the initial idea generation phase?",
+  "options": [
+   "Quantity of ideas over quality.",
+   "Critical evaluation of each idea as it arises.",
+   "Focusing only on highly practical and feasible solutions.",
+   "Ensuring all ideas are unique and not built upon others."
+  ],
+  "correct": 0,
+  "explanation": "Osborn's first rule of brainstorming is to \"Focus on Quantity,\" meaning the goal is to generate as many ideas as possible without immediate judgment, rather than critically evaluating them for quality or practicality during the initial phase."
+ },
+ "solve-021": {
+  "question": "What is the primary purpose of applying \"random stimulation\" in creative problem solving?",
+  "options": [
+   "To bypass logical pathways and trigger unexpected connections.",
+   "To systematically evaluate the feasibility of existing solutions.",
+   "To identify and eliminate all irrelevant information from a problem.",
+   "To ensure all generated ideas are directly related to the problem's core."
+  ],
+  "correct": 0,
+  "explanation": "Random stimulation is used to deliberately introduce unrelated elements, forcing the mind to make new, unexpected connections that can lead to novel insights by bypassing typical logical thought patterns."
+ },
+ "solve-022": {
+  "question": "The design of the Japanese Shinkansen bullet train's nose cone was inspired by the beak of a Kingfisher bird. This is a prime example of which creative problem-solving technique?",
+  "options": [
+   "Analogical thinking",
+   "Forced connections",
+   "Random stimulation",
+   "Constraint removal"
+  ],
+  "correct": 0,
+  "explanation": "This is an example of analogical thinking, where a solution from one domain (nature, the Kingfisher's beak) is used to inspire a solution in a completely different domain (engineering, train design) due to shared functional principles like aerodynamics."
+ },
+ "solve-023": {
+  "question": "Which of the following attitudes is most central to cultivating a creative problem-solving mindset?",
+  "options": [
+   "Embracing ambiguity and uncertainty as opportunities.",
+   "Relying solely on established, proven methods for efficiency.",
+   "Critically evaluating every idea as soon as it is generated.",
+   "Avoiding failure at all costs to maintain productivity."
+  ],
+  "correct": 0,
+  "explanation": "A creative mindset thrives on ambiguity and uncertainty, viewing them as fertile ground for new ideas rather than obstacles. It encourages exploration and experimentation, contrasting with rigid adherence to proven methods or immediate criticism."
+ },
+ "solve-024": {
+  "question": "When attempting to reinvent the daily commute for 2040, which of the following approaches is most aligned with creative problem solving principles?",
+  "options": [
+   "Challenging the assumption that people must physically travel to a central office.",
+   "Optimizing existing car routes through advanced GPS technology.",
+   "Conducting a survey to identify the most popular existing commute methods.",
+   "Focusing solely on reducing the cost of current public transportation tickets."
+  ],
+  "correct": 0,
+  "explanation": "Challenging fundamental assumptions (a core tenet of lateral thinking) is crucial for truly reinventing a system. The other options represent incremental improvements or analytical approaches, rather than generating fundamentally new ways of thinking about the problem."
+ },
+ "solve-025": {
+  "question": "Which of the following best describes the primary benefit of a hypothesis-driven approach in problem solving?",
+  "options": [
+   "It provides a clear direction for investigation, making the process more efficient and focused.",
+   "It guarantees the correct solution from the outset, eliminating the need for further analysis.",
+   "It encourages gathering all available data before forming any initial conclusions.",
+   "It relies solely on intuition and past experience to identify the root cause."
+  ],
+  "correct": 0,
+  "explanation": "The hypothesis-driven approach provides a clear direction by establishing a testable theory early on. This focus helps prioritize data collection and analysis, making the problem-solving process much more efficient and targeted, rather than an unfocused search for answers."
+ },
+ "solve-026": {
+  "question": "A company is trying to understand why its website conversion rate has decreased. Which of the following sets of potential causes is MECE?",
+  "options": [
+   "Technical issues (e.g., slow loading), User experience issues (e.g., confusing navigation), Marketing message issues (e.g., unclear call to action).",
+   "Slow loading times, Poor design, High bounce rate, Low click-through rate.",
+   "Issues with product pricing, Issues with product quality, Issues with product availability.",
+   "Too many steps in checkout, Not enough payment options, Customers leaving the site before checkout."
+  ],
+  "correct": 0,
+  "explanation": "Option A provides categories that are distinct (Mutually Exclusive) and together cover the main areas affecting conversion (Collectively Exhaustive). Options B, C, and D contain overlaps or omissions or are not at a consistent level of abstraction."
+ },
+ "solve-027": {
+  "question": "What is the primary difference between an issue tree and a logic tree?",
+  "options": [
+   "An issue tree primarily decomposes a problem into its causes, while a logic tree can decompose any complex topic, including solutions or strategies.",
+   "An issue tree is used for quantitative analysis, while a logic tree is used for qualitative analysis.",
+   "An issue tree focuses on solutions, while a logic tree focuses on identifying root causes.",
+   "An issue tree is always built bottom-up, while a logic tree is built top-down."
+  ],
+  "correct": 0,
+  "explanation": "Issue trees specifically aim to break down a central problem into its constituent causes in a MECE way. Logic trees are a broader concept that can apply to decomposing problems, solutions, strategies, or any complex topic into its logical components, also typically in a MECE fashion."
+ },
+ "solve-028": {
+  "question": "In the hypothesis-driven problem-solving process, what is the most appropriate action if your initial data analysis contradicts your hypothesis?",
+  "options": [
+   "Discard or significantly modify the hypothesis, forming a new, more informed one.",
+   "Search for additional data that might support the original hypothesis.",
+   "Conclude that the problem is unsolvable with the current information.",
+   "Adjust the analysis methods until they confirm the original hypothesis."
+  ],
+  "correct": 0,
+  "explanation": "If data contradicts your hypothesis, the scientific and efficient approach is to learn from it. You should either discard the hypothesis entirely or refine it based on the new evidence, then continue the iterative process. Trying to force data to fit a hypothesis or giving up are counterproductive."
+ },
+ "solve-029": {
+  "question": "Why is quantitative analysis particularly important in the later stages of a hypothesis-driven problem-solving process?",
+  "options": [
+   "It provides empirical evidence to validate or refute hypotheses, moving from assumptions to facts.",
+   "It helps in generating initial creative ideas and brainstorming potential solutions.",
+   "It is primarily used to identify qualitative trends and customer sentiments.",
+   "It replaces the need for any qualitative data collection or expert opinions."
+  ],
+  "correct": 0,
+  "explanation": "Quantitative analysis is crucial in the later stages because it provides the objective, numerical evidence needed to rigorously test the hypotheses formulated earlier. This allows problem solvers to confirm or reject their theories based on data, leading to more reliable and defensible decisions, rather than relying solely on intuition or assumptions."
+ },
+ "solve-030": {
+  "question": "What is the primary goal of conducting a sensitivity analysis?",
+  "options": [
+   "To identify which input variables have the greatest impact on an outcome or decision.",
+   "To definitively predict the exact future outcome of a project.",
+   "To eliminate all uncertainty from a financial model.",
+   "To simplify a complex model by removing less important variables."
+  ],
+  "correct": 0,
+  "explanation": "The primary goal of sensitivity analysis is to understand how sensitive an outcome is to changes in its input variables. This helps identify the key drivers and areas of highest uncertainty, allowing decision-makers to focus their efforts and manage risk more effectively, rather than making exact predictions or eliminating all uncertainty."
+ },
+ "solve-031": {
+  "question": "Which of the following is NOT a direct benefit of applying analytical problem-solving tools like MECE and hypothesis-driven thinking?",
+  "options": [
+   "Eliminating the need for any qualitative data or expert opinions.",
+   "Improving the quality and robustness of decisions.",
+   "Increasing the efficiency and focus of investigation.",
+   "Enhancing clarity and communication of complex issues."
+  ],
+  "correct": 0,
+  "explanation": "While analytical tools prioritize quantitative data, they do not eliminate the need for qualitative data or expert opinions. Qualitative insights are often crucial for formulating initial hypotheses and providing context. The other options are direct benefits of employing these rigorous analytical approaches."
+ },
+ "solve-032": {
+  "question": "In the Urban Outfitters Co. challenge, if you hypothesize that \"Declining revenue is primarily due to decreased foot traffic in physical stores,\" which of the following would be the most relevant initial quantitative analysis to perform?",
+  "options": [
+   "Analyze year-over-year foot traffic data for all stores and correlate it with revenue per store.",
+   "Conduct customer surveys to understand brand perception and loyalty.",
+   "Review the company's marketing spend on online advertising campaigns.",
+   "Benchmark competitor pricing strategies across key product categories."
+  ],
+  "correct": 0,
+  "explanation": "To test the hypothesis about decreased foot traffic directly impacting revenue, the most relevant quantitative analysis would be to examine actual foot traffic data and its correlation with revenue. This provides direct evidence for or against the specific hypothesized cause. The other options are relevant to the overall problem but do not directly address the chosen hypothesis about foot traffic."
+ },
+ "solve-033": {
+  "question": "Which of the following best describes the primary characteristic of Design Thinking?",
+  "options": [
+   "It is a human-centered, iterative process for creative problem-solving.",
+   "It is a linear process focused solely on technological innovation.",
+   "It prioritizes speed of execution over understanding user needs.",
+   "It is a methodology exclusively used by product designers."
+  ],
+  "correct": 0,
+  "explanation": "Design Thinking is fundamentally human-centered, meaning it starts and ends with the user. It's also iterative, allowing teams to cycle back through phases as they learn more, and it's applicable beyond just product design to any complex problem."
+ },
+ "solve-034": {
+  "question": "Which activity is central to the Empathize phase of Design Thinking?",
+  "options": [
+   "Brainstorming potential solutions to a problem.",
+   "Conducting in-depth interviews and observations with target users.",
+   "Developing a low-fidelity prototype of a product.",
+   "Analyzing sales data to identify market trends."
+  ],
+  "correct": 1,
+  "explanation": "The Empathize phase is all about understanding the user. This is primarily achieved through direct engagement methods like interviews, observations, and immersion, which provide rich qualitative data about their experiences."
+ },
+ "solve-035": {
+  "question": "What is the primary output or goal of the Define phase in Design Thinking?",
+  "options": [
+   "To generate a wide array of potential solutions.",
+   "To create a clear, actionable problem statement focused on user needs.",
+   "To build a physical prototype of a product.",
+   "To conduct user testing and gather feedback."
+  ],
+  "correct": 1,
+  "explanation": "The Define phase is where all the insights from the Empathize phase are synthesized into a clear, human-centered problem statement. This statement then serves as the foundation for ideation and subsequent phases, ensuring the team is focused on solving the right problem for the user."
+ },
+ "solve-036": {
+  "question": "Which principle is NOT encouraged during the Ideate phase of Design Thinking?",
+  "options": [
+   "Deferring judgment on ideas.",
+   "Prioritizing quality over quantity of ideas.",
+   "Building on others' ideas.",
+   "Encouraging wild and unconventional ideas."
+  ],
+  "correct": 1,
+  "explanation": "The Ideate phase emphasizes quantity over quality. The goal is to generate as many ideas as possible without immediate judgment, as even seemingly \"bad\" ideas can spark truly innovative ones. Quality evaluation comes later."
+ },
+ "solve-037": {
+  "question": "What is the main benefit of creating a low-fidelity prototype in the Design Thinking process?",
+  "options": [
+   "It provides a fully functional version of the final product.",
+   "It allows for quick, inexpensive testing of core concepts and assumptions.",
+   "It is primarily used for marketing and sales demonstrations.",
+   "It ensures the product is aesthetically pleasing before development."
+  ],
+  "correct": 1,
+  "explanation": "Low-fidelity prototypes are designed to be quick and cheap. Their main benefit is to allow teams to test fundamental ideas, user flows, and assumptions with minimal investment, enabling rapid learning and iteration before committing to more complex development."
+ },
+ "solve-038": {
+  "question": "What is the primary purpose of the Test phase in Design Thinking?",
+  "options": [
+   "To finalize the product design and prepare for market launch.",
+   "To gather user feedback on prototypes and identify areas for improvement.",
+   "To generate new ideas for unrelated problems.",
+   "To secure funding from investors based on a polished prototype."
+  ],
+  "correct": 1,
+  "explanation": "The Test phase is crucial for learning. Its main purpose is to put prototypes in front of real users to observe their interactions, gather feedback, and identify what works well and what needs improvement. This feedback then informs further iterations of the design."
+ },
+ "solve-039": {
+  "question": "How does Design Thinking typically benefit businesses?",
+  "options": [
+   "By reducing the need for customer feedback during product development.",
+   "By focusing solely on cost reduction and operational efficiency.",
+   "By fostering innovation, increasing customer satisfaction, and reducing development risk.",
+   "By strictly adhering to a linear, waterfall development model."
+  ],
+  "correct": 2,
+  "explanation": "Design Thinking benefits businesses by promoting a human-centered approach that leads to innovative solutions, higher customer satisfaction due to a focus on real needs, and reduced risk through early and continuous testing and iteration."
+ },
+ "solve-040": {
+  "question": "A team is stuck because their initial solution for improving the commute experience failed miserably in user testing. According to the iterative nature of Design Thinking, what should they do next?",
+  "options": [
+   "Scrap the entire project and start over with a new problem.",
+   "Analyze the feedback, determine the root cause of the failure, and potentially loop back to any earlier phase (Empathize, Define, or Ideate) to refine their approach.",
+   "Force the users to adopt the solution, as they simply don't understand its benefits.",
+   "Immediately build a completely new high-fidelity prototype without further analysis."
+  ],
+  "correct": 1,
+  "explanation": "Design Thinking is highly iterative. A failure in testing is a learning opportunity. The team should analyze the feedback to understand *why* it failed and then strategically loop back to the most appropriate earlier phase – whether it's to better understand user needs (Empathize), refine the problem definition (Define), or generate new ideas (Ideate) – before prototyping and testing again."
+ },
+ "solve-041": {
+  "question": "What is the primary difference between a reductionist approach and systems thinking in problem solving?",
+  "options": [
+   "Reductionist focuses on individual parts; systems thinking focuses on interconnections.",
+   "Reductionist is only for simple problems; systems thinking is only for complex problems.",
+   "Reductionist breaks problems down; systems thinking ignores details.",
+   "Reductionist seeks immediate solutions; systems thinking seeks long-term solutions."
+  ],
+  "correct": 0,
+  "explanation": "The reductionist approach breaks problems into smaller, isolated parts, whereas systems thinking emphasizes understanding the relationships and interactions between these parts within a larger whole. While systems thinking often leads to more sustainable long-term solutions, its core distinction lies in its holistic perspective."
+ },
+ "solve-042": {
+  "question": "In a causal loop diagram, what does a '+' sign on an arrow connecting two variables (A -> B) indicate?",
+  "options": [
+   "If A increases, B increases; if A decreases, B decreases.",
+   "If A increases, B decreases; if A decreases, B increases.",
+   "A and B are unrelated.",
+   "A directly causes B, but the magnitude is unknown."
+  ],
+  "correct": 0,
+  "explanation": "A '+' sign (same direction) on an arrow indicates that if the first variable increases, the second variable also increases, and if the first variable decreases, the second variable also decreases. This signifies a direct, reinforcing influence."
+ },
+ "solve-043": {
+  "question": "Which type of feedback loop is characterized by its ability to amplify change, leading to exponential growth or decline?",
+  "options": [
+   "Reinforcing (Positive) Feedback Loop",
+   "Balancing (Negative) Feedback Loop",
+   "Stabilizing Feedback Loop",
+   "Corrective Feedback Loop"
+  ],
+  "correct": 0,
+  "explanation": "Reinforcing (Positive) Feedback Loops are known for amplifying initial changes, leading to either rapid growth or accelerating decline. Balancing loops, conversely, work to counteract changes and maintain stability."
+ },
+ "solve-044": {
+  "question": "According to Donella Meadows' hierarchy, which of the following is considered a higher leverage point for intervention in a system?",
+  "options": [
+   "Changing the goals of the system.",
+   "Adjusting numerical parameters like taxes or subsidies.",
+   "Modifying the length of delays in information flow.",
+   "Increasing the size of buffers or reserves."
+  ],
+  "correct": 0,
+  "explanation": "Changing the goals of the system is a much higher leverage point than adjusting parameters, delays, or buffers. Higher leverage points address the fundamental purpose and underlying structure of the system, leading to more profound and lasting changes."
+ },
+ "solve-045": {
+  "question": "What is a primary reason why unintended consequences often arise from problem-solving interventions?",
+  "options": [
+   "Failure to understand the complex interconnections within the system.",
+   "Lack of sufficient funding for the intervention.",
+   "The problem was not severe enough to warrant intervention.",
+   "Interventions are always inherently flawed."
+  ],
+  "correct": 0,
+  "explanation": "Unintended consequences frequently occur because interventions are implemented without fully considering how they will ripple through the intricate web of relationships within a complex system. A thorough understanding of these interconnections is vital to foresee potential negative outcomes."
+ },
+ "solve-046": {
+  "question": "Which statement best describes an \"emergent problem\" in a complex system?",
+  "options": [
+   "A problem that arises from the interactions of many components, not from a single faulty part.",
+   "A problem that is easily solved by isolating and fixing individual components.",
+   "A problem that appears suddenly and without any identifiable cause.",
+   "A problem that only affects a small, isolated part of the system."
+  ],
+  "correct": 0,
+  "explanation": "Emergent problems are characteristics of the entire system that arise from the complex interplay and interactions between its many parts. They cannot be understood or solved by simply analyzing individual components in isolation, making them distinct from simple, linear problems."
+ },
+ "solve-047": {
+  "question": "Which concept emphasizes that a small, well-placed intervention in a system can lead to significant and lasting changes?",
+  "options": [
+   "Leverage Points",
+   "Linear Causality",
+   "Emergent Properties",
+   "Unintended Consequences"
+  ],
+  "correct": 0,
+  "explanation": "Leverage points, as defined by Donella Meadows, are specific places within a system where a small shift can produce large changes throughout the entire system. Understanding and targeting these points is key to effective systemic problem solving."
+ },
+ "solve-048": {
+  "question": "In the urban food desert scenario, if a policy is introduced to provide substantial subsidies for new grocery stores to open in the area, what type of feedback loop might this primarily aim to strengthen or create?",
+  "options": [
+   "A reinforcing loop of economic development and food access.",
+   "A balancing loop that reduces crime rates.",
+   "A reinforcing loop of public transportation usage.",
+   "A balancing loop that stabilizes food prices."
+  ],
+  "correct": 0,
+  "explanation": "Subsidies for new grocery stores would likely strengthen a reinforcing loop. More stores could lead to more access, potentially attracting more investment, creating jobs, and further improving the local economy, which in turn supports more businesses and better food access. While it might indirectly affect other aspects, its primary direct aim is to initiate a positive growth cycle for food access and local economy."
+ },
+ "solve-049": {
+  "question": "What is a key differentiator of technical problem-solving compared to general problem-solving?",
+  "options": [
+   "It primarily involves abstract philosophical dilemmas.",
+   "It focuses on intricate systems, tangible failures, and precise diagnosis.",
+   "It only requires creative thinking without logical deduction.",
+   "It is exclusively about interpersonal conflicts in a technical team."
+  ],
+  "correct": 1,
+  "explanation": "Technical problem-solving is characterized by its focus on tangible failures within complex systems, demanding precise diagnosis and targeted interventions, unlike abstract or interpersonal problems."
+ },
+ "solve-050": {
+  "question": "What is the most critical first step in systematic debugging?",
+  "options": [
+   "Formulate a hypothesis about the bug's cause.",
+   "Reproduce the bug reliably.",
+   "Start changing random lines of code to see what happens.",
+   "Document the bug for future reference."
+  ],
+  "correct": 1,
+  "explanation": "The most critical first step is to reliably reproduce the bug. Without being able to make the bug happen consistently, it's impossible to effectively isolate, fix, or verify the solution."
+ },
+ "solve-051": {
+  "question": "What is the primary benefit of using binary search debugging?",
+  "options": [
+   "It eliminates the need for any testing.",
+   "It guarantees a fix without understanding the root cause.",
+   "It rapidly narrows down the search space to find the bug's origin.",
+   "It only works for very small codebases."
+  ],
+  "correct": 2,
+  "explanation": "Binary search debugging's primary benefit is its efficiency in rapidly narrowing down the search space, allowing you to pinpoint the exact commit or code section responsible for a bug with minimal effort."
+ },
+ "solve-052": {
+  "question": "What is the primary benefit of \"rubber duck debugging\"?",
+  "options": [
+   "It provides automated bug fixes without human intervention.",
+   "It forces the debugger to articulate the problem, often revealing the solution.",
+   "It allows inanimate objects to provide code suggestions.",
+   "It replaces the need for any formal testing procedures."
+  ],
+  "correct": 1,
+  "explanation": "Rubber duck debugging's primary benefit is that the act of explaining the code and problem aloud forces the debugger to structure their thoughts and often identify their own logical flaws or misunderstandings, leading to a self-discovery of the solution."
+ },
+ "solve-053": {
+  "question": "What does the \"D\" in the FMEA RPN calculation (S x O x D) represent?",
+  "options": [
+   "The duration of the failure.",
+   "The difficulty of the fix.",
+   "The ease of detection of the failure mode or its cause.",
+   "The design complexity of the system."
+  ],
+  "correct": 2,
+  "explanation": "In the FMEA RPN calculation, \"D\" stands for Detection, representing how easily the failure mode or its cause can be detected before it impacts the end-user. A lower \"D\" score indicates easier detection and thus lower risk."
+ },
+ "solve-054": {
+  "question": "Which of the following best describes an engineering trade-off?",
+  "options": [
+   "The ability to achieve all design goals simultaneously without compromise.",
+   "A situation where improving one aspect of a system requires sacrificing another.",
+   "A problem that has only one correct and optimal solution.",
+   "A design choice that is always universally beneficial."
+  ],
+  "correct": 1,
+  "explanation": "An engineering trade-off describes a situation where optimizing one desirable quality (e.g., performance) necessitates a compromise or reduction in another (e.g., cost or reliability), as perfect solutions rarely exist."
+ },
+ "solve-055": {
+  "question": "According to Ward Cunningham's metaphor, what is the consequence of accumulating technical debt?",
+  "options": [
+   "It always leads to immediate system failure.",
+   "It accrues \"interest\" in the form of increased complexity and slower future development.",
+   "It automatically resolves itself over time as technology advances.",
+   "It primarily impacts financial accounting, not software quality."
+  ],
+  "correct": 1,
+  "explanation": "Ward Cunningham's metaphor implies that accumulating technical debt, like financial debt, accrues \"interest\" over time. This interest manifests as increased complexity, slower future development, and more effort required for maintenance or new feature implementation."
+ },
+ "solve-056": {
+  "question": "When facing an intermittent, hard-to-reproduce bug in a complex system after recent deployments, which strategy would be most effective for quickly narrowing down the problematic change?",
+  "options": [
+   "Rewriting the entire system from scratch immediately.",
+   "Implementing a comprehensive FMEA on all system components before any debugging.",
+   "Utilizing a binary search approach (e.g., `git bisect`) on recent code deployments.",
+   "Solely relying on user reports without any internal investigation."
+  ],
+  "correct": 2,
+  "explanation": "For intermittent bugs linked to recent deployments, a binary search approach (like `git bisect`) is highly effective. It efficiently narrows down the specific change or commit that introduced the bug by repeatedly testing the midpoint of the deployment history, saving significant diagnostic time."
+ },
+ "solve-057": {
+  "question": "Which of the following is NOT a primary benefit of collaborative problem solving?",
+  "options": [
+   "Increased creativity and innovation",
+   "Broader understanding of the problem space",
+   "Reduced need for individual accountability",
+   "Greater commitment to implemented solutions"
+  ],
+  "correct": 2,
+  "explanation": "While collaboration shares responsibility, it doesn't reduce the need for individual accountability; rather, it often increases it through shared ownership. Collaboration primarily enhances creativity, understanding, and commitment."
+ },
+ "solve-058": {
+  "question": "Which facilitation technique is specifically designed to prevent dominant personalities from monopolizing idea generation and decision-making?",
+  "options": [
+   "Brainstorming",
+   "Affinity Mapping",
+   "Nominal Group Technique (NGT)",
+   "DOT Voting"
+  ],
+  "correct": 2,
+  "explanation": "The Nominal Group Technique (NGT) ensures that all participants have an equal opportunity to contribute ideas by having them silently generate ideas first, then share them in a structured round-robin, and finally vote privately. This minimizes the influence of more vocal individuals."
+ },
+ "solve-059": {
+  "question": "According to Mary Parker Follett, what should be the ultimate goal when navigating conflict in problem solving?",
+  "options": [
+   "Compromise, where both parties give up something",
+   "Dominance, where one party's solution is chosen",
+   "Integration, creating a new solution satisfying all legitimate interests",
+   "Avoidance, to maintain group harmony"
+  ],
+  "correct": 2,
+  "explanation": "Mary Parker Follett advocated for \"integration,\" which involves finding a completely new solution that addresses the legitimate interests and concerns of all parties involved, rather than simply compromising or one side winning. This approach leads to more creative and satisfying outcomes."
+ },
+ "solve-060": {
+  "question": "According to the Power/Interest Grid, how should you engage with stakeholders who have \"High Power\" but \"Low Interest\" in your problem or project?",
+  "options": [
+   "Engage them fully and manage closely",
+   "Keep them satisfied with sufficient engagement",
+   "Keep them informed and consult them",
+   "Monitor them with minimal effort"
+  ],
+  "correct": 1,
+  "explanation": "Stakeholders with high power but low interest can be very influential if they become dissatisfied. The strategy is to \"keep them satisfied\" by engaging them enough to ensure they don't become an obstacle, but without over-engaging them on every detail."
+ },
+ "solve-061": {
+  "question": "In the Product Launch Delay Dilemma, what is a likely underlying interest for the Sales department, beyond simply hitting their quarterly targets?",
+  "options": [
+   "To prove their department is the most important",
+   "To ensure customer satisfaction and long-term relationships",
+   "To avoid any additional work for their team",
+   "To solely focus on maximizing short-term revenue at any cost"
+  ],
+  "correct": 1,
+  "explanation": "While hitting targets is a position, the underlying interest for Sales often includes ensuring customer satisfaction and maintaining long-term relationships. Launching a buggy product or constantly delaying without clear communication can damage these relationships, impacting future sales."
+ },
+ "solve-062": {
+  "question": "Which concept is considered foundational for a strong problem-solving culture, enabling employees to speak up and admit mistakes without fear?",
+  "options": [
+   "Strict hierarchical control",
+   "Individual performance bonuses",
+   "Psychological safety",
+   "Competitive internal metrics"
+  ],
+  "correct": 2,
+  "explanation": "Psychological safety, a concept extensively researched by Amy Edmondson, is foundational. It's the belief that one can speak up, take risks, and even make mistakes without being punished or humiliated. Without it, problems are hidden, and learning is severely hindered."
+ },
+ "solve-063": {
+  "question": "What is the primary benefit of reflecting on past collaborative problem-solving failures?",
+  "options": [
+   "To assign blame and identify underperforming team members",
+   "To avoid similar problems in the future by isolating responsibility",
+   "To extract valuable lessons and identify areas for process or skill improvement",
+   "To confirm that some problems are simply unsolvable collaboratively"
+  ],
+  "correct": 2,
+  "explanation": "The primary benefit of reflecting on failures is to learn from them. This involves understanding the root causes of the difficulties, identifying what could have been done differently, and pinpointing areas for process or skill improvement, rather than focusing on blame."
+ },
+ "solve-064": {
+  "question": "In a global system outage scenario with a distributed team, which of the following is the MOST critical immediate action for the lead?",
+  "options": [
+   "Immediately assign blame to the team that pushed the last update",
+   "Wait for individual teams to report their findings before convening",
+   "Convene a cross-functional incident bridge call, establish ground rules, and ensure psychological safety",
+   "Focus solely on the technical aspects and ignore communication with non-technical stakeholders"
+  ],
+  "correct": 2,
+  "explanation": "In a critical distributed incident, the most vital immediate action is to quickly convene the necessary cross-functional team on a common platform, establish clear communication protocols, and set a tone of psychological safety. This ensures coordinated diagnosis and problem-solving, preventing siloed efforts and fostering trust, which is essential under pressure."
+ },
+ "solve-065": {
+  "question": "According to Rittel and Webber, which of the following is a defining characteristic of a \"wicked problem\"?",
+  "options": [
+   "There is no definitive formulation of the problem.",
+   "Solutions are definitively true or false.",
+   "There is a clear stopping rule indicating when the problem is solved.",
+   "Past solutions are directly transferable to similar problems."
+  ],
+  "correct": 0,
+  "explanation": "Wicked problems are characterized by their ill-defined nature; you can't fully formulate them before attempting a solution. Solutions are not true or false, there's no clear stopping rule, and each wicked problem is unique, making past solutions less directly applicable."
+ },
+ "solve-066": {
+  "question": "What is the primary characteristic that distinguishes Adaptive Management from traditional \"command and control\" approaches?",
+  "options": [
+   "It treats management interventions as experiments for continuous learning.",
+   "It relies on a fixed, unchangeable plan once objectives are set.",
+   "It assumes complete knowledge of the system from the outset.",
+   "It focuses solely on short-term problem resolution without long-term monitoring."
+  ],
+  "correct": 0,
+  "explanation": "Adaptive Management's core principle is to treat actions as hypotheses, systematically monitoring their effects to learn and adapt. This contrasts sharply with traditional approaches that assume a predictable system and rely on fixed plans."
+ },
+ "solve-067": {
+  "question": "In the Cynefin framework, what is the recommended approach for problems falling into the \"Complex\" domain?",
+  "options": [
+   "Probe-Sense-Respond",
+   "Sense-Categorize-Respond",
+   "Sense-Analyze-Respond",
+   "Act-Sense-Respond"
+  ],
+  "correct": 0,
+  "explanation": "For Complex domains, where cause-and-effect are only coherent in retrospect, the prescribed approach is Probe-Sense-Respond. This involves conducting small experiments (probe), observing the patterns (sense), and then adapting actions (respond)."
+ },
+ "solve-068": {
+  "question": "What is the primary purpose of a \"safe-to-fail\" experiment in a complex environment?",
+  "options": [
+   "To generate learning and insight into system behavior, even if the initial intervention is unsuccessful.",
+   "To guarantee success on a small scale before a full-scale implementation.",
+   "To prove a hypothesis without any risk of negative outcomes.",
+   "To avoid any form of failure at all costs."
+  ],
+  "correct": 0,
+  "explanation": "Safe-to-fail experiments are designed to explore complex systems and generate learning. The goal is to gain insight into how the system responds, making any \"failure\" a valuable data point rather than a catastrophic setback, allowing for adaptation."
+ },
+ "solve-069": {
+  "question": "When addressing a complex problem like declining park usage, why would a large-scale, fixed infrastructure project be less effective than a complexity-appropriate approach?",
+  "options": [
+   "It fails to account for emergent properties and interconnected factors, leading to unpredictable and potentially negative unintended consequences.",
+   "It is too expensive for most city budgets, regardless of its effectiveness.",
+   "It is generally too slow to implement to address urgent community needs.",
+   "It only works for simple problems, not for complicated ones."
+  ],
+  "correct": 0,
+  "explanation": "Large-scale, fixed projects assume a predictable cause-and-effect, which is absent in complex systems. They often fail to address underlying dynamics, leading to unintended consequences because they don't allow for iterative learning and adaptation based on how the system actually responds."
+ },
+ "solve-070": {
+  "question": "According to Barry Johnson's Polarity Management, what is the fundamental difference between a \"problem\" and a \"polarity\"?",
+  "options": [
+   "A problem can be solved and eliminated, while a polarity is an ongoing, unresolvable dilemma that must be managed.",
+   "A problem only has negative consequences, while a polarity only has positive benefits.",
+   "A problem is always simple, while a polarity is always complex.",
+   "A problem requires individual effort, while a polarity requires team collaboration."
+  ],
+  "correct": 0,
+  "explanation": "A problem has a clear solution that, once implemented, removes the problem. A polarity, however, is an interdependent pair of forces (like stability and change) where both are necessary for long-term success; you can't eliminate one without suffering the downsides of neglecting it. Polarities must be continuously managed, not definitively solved."
+ },
+ "solve-071": {
+  "question": "What does \"meta-problem solving\" primarily involve in the context of complex and wicked problems?",
+  "options": [
+   "Diagnosing the nature of the problem itself before attempting to solve it.",
+   "Applying a single, definitive solution to all types of problems.",
+   "Delegating the problem to a more experienced problem solver.",
+   "Ignoring the problem until it resolves itself naturally."
+  ],
+  "correct": 0,
+  "explanation": "Meta-problem solving is about understanding *what kind* of problem you're facing (e.g., simple, complicated, complex, wicked) to determine the most appropriate approach. This diagnostic step is crucial because applying the wrong type of solution can be ineffective or even harmful."
+ },
+ "solve-072": {
+  "question": "When addressing the wicked problem of global food waste and insecurity, which combination of approaches would be most effective?",
+  "options": [
+   "Using Cynefin to categorize problem domains, implementing adaptive management cycles, running safe-to-fail experiments, and managing key polarities.",
+   "Developing a single, comprehensive global policy and enforcing it strictly across all nations.",
+   "Focusing solely on technological innovations to extend food shelf life and reduce spoilage.",
+   "Primarily relying on expert analysis and traditional supply chain optimization techniques."
+  ],
+  "correct": 0,
+  "explanation": "A wicked problem requires a multi-faceted, adaptive approach. Categorizing with Cynefin helps apply appropriate methods. Adaptive management ensures continuous learning. Safe-to-fail experiments allow for exploration without catastrophic risk. Polarity management acknowledges inherent tensions. A single policy or purely technical/analytical solutions would likely fail due to the problem's complex and interconnected nature."
+ },
+ "solve-073": {
+  "question": "Which of the following best defines \"problem-solving mastery\" as introduced in this lesson?",
+  "options": [
+   "A holistic state of intuitive understanding, efficient execution, adaptive method application, and the ability to teach.",
+   "The ability to quickly apply a single, preferred problem-solving methodology to any situation.",
+   "Memorizing a vast library of problem solutions and their corresponding steps.",
+   "Consistently being the first person to identify a problem in a team setting."
+  ],
+  "correct": 0,
+  "explanation": "Problem-solving mastery is a comprehensive concept that goes beyond mere technique. It encompasses intuition, efficiency, adaptability in applying diverse methods, and the deep understanding required to effectively teach others, making it a holistic approach."
+ },
+ "solve-074": {
+  "question": "According to research by Herbert A. Simon, how do experts like chess grandmasters primarily differ from novices in problem-solving?",
+  "options": [
+   "They think \"wider\" by recognizing vast numbers of complex patterns or \"chunks.\"",
+   "They think \"deeper\" by analyzing more moves ahead than novices.",
+   "They rely solely on algorithmic approaches rather than intuition.",
+   "They possess superior innate intelligence that makes problem-solving effortless."
+  ],
+  "correct": 0,
+  "explanation": "Herbert Simon's research indicated that experts primarily excel due to their ability to recognize vast numbers of complex patterns or \"chunks.\" This allows them to quickly understand the situation and access relevant strategies, rather than just thinking deeper in a linear fashion."
+ },
+ "solve-075": {
+  "question": "According to Gerd Gigerenzer's research, what is a key benefit of \"fast and frugal heuristics\" in problem-solving?",
+  "options": [
+   "They allow for quick decision-making that can be as effective as complex algorithms, especially with limited information.",
+   "They guarantee optimal solutions in all problem-solving scenarios.",
+   "They eliminate all cognitive biases from decision-making processes.",
+   "They are primarily used by novices who lack extensive domain knowledge."
+  ],
+  "correct": 0,
+  "explanation": "Gerd Gigerenzer's work highlights that \"fast and frugal heuristics\" enable rapid decision-making. In many real-world situations, these simple rules of thumb can lead to effective solutions, sometimes even outperforming complex methods, particularly under time constraints or when information is incomplete."
+ },
+ "solve-076": {
+  "question": "What is the \"protégé effect\" and how does it relate to problem-solving mastery?",
+  "options": [
+   "It's a phenomenon where teaching others significantly enhances the teacher's own learning and understanding.",
+   "It describes the tendency for students to prefer learning from a master rather than from a peer.",
+   "It refers to the ability of a mentor to solve problems for their protégés more effectively.",
+   "It's a cognitive bias where individuals overestimate their own problem-solving abilities after teaching."
+  ],
+  "correct": 0,
+  "explanation": "The \"protégé effect\" describes the well-documented phenomenon where the act of teaching others leads to greater gains in the teacher's own learning and understanding. This happens because teaching forces deeper engagement with the material, structured articulation, and metacognitive reflection, all of which solidify mastery."
+ },
+ "solve-077": {
+  "question": "What is the primary benefit of developing a personalized problem-solving toolkit?",
+  "options": [
+   "It enhances efficiency and adaptability by allowing you to quickly select the most appropriate method for a given problem.",
+   "It ensures that you always use the most complex and robust problem-solving frameworks available.",
+   "It eliminates the need for any further learning or adaptation in problem-solving.",
+   "It guarantees a perfect solution for every problem you encounter, regardless of its complexity."
+  ],
+  "correct": 0,
+  "explanation": "A personalized toolkit allows for greater efficiency and adaptability. By curating methods that work best for your specific challenges, you can more quickly select and apply the most appropriate approach, rather than wasting time on unsuitable tools or starting from scratch."
+ },
+ "solve-078": {
+  "question": "What is a core characteristic of integrating problem-solving methods and interdisciplinary thinking?",
+  "options": [
+   "Strategically combining diverse approaches and knowledge from different fields to tackle complex problems.",
+   "Exclusively using one highly specialized method for all problems within a particular domain.",
+   "Randomly applying various tools until one eventually yields a solution.",
+   "Focusing solely on technological solutions, ignoring human or social factors."
+  ],
+  "correct": 0,
+  "explanation": "Integration across methods involves a strategic and deliberate combination of diverse problem-solving approaches and knowledge from various disciplines. This allows for a more comprehensive and holistic understanding of complex problems, leading to more robust solutions."
+ },
+ "solve-079": {
+  "question": "Which of the following best characterizes \"wisdom in problem solving\"?",
+  "options": [
+   "Considering ethical implications, long-term impact, and knowing when not to intervene, alongside effective solutions.",
+   "The ability to solve problems faster than anyone else, regardless of the solution's broader impact.",
+   "Strictly adhering to a single problem-solving methodology without deviation.",
+   "Prioritizing immediate, tangible results over any potential future consequences."
+  ],
+  "correct": 0,
+  "explanation": "Wisdom in problem solving extends beyond just finding a solution. It involves a holistic consideration of ethical implications, long-term consequences, and the humility to understand when intervention is appropriate or even detrimental. It's about making responsible and sustainable choices."
+ },
+ "solve-080": {
+  "question": "According to Carol Dweck's research, what mindset is crucial for lifelong problem-solving mastery and adaptability?",
+  "options": [
+   "A growth mindset, believing abilities can be developed through dedication and hard work.",
+   "A fixed mindset, believing abilities are innate and unchangeable.",
+   "A competitive mindset, focused solely on outperforming others in problem-solving.",
+   "A passive mindset, waiting for problems to be solved by external forces."
+  ],
+  "correct": 0,
+  "explanation": "Carol Dweck's research on the growth mindset highlights its importance for continuous learning and development. Believing that one's abilities can be cultivated through effort is crucial for embracing new challenges, learning from failures, and adapting to an ever-evolving problem landscape, which are all essential for lifelong mastery."
+ }
+}

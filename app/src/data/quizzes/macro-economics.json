@@ -1,0 +1,794 @@
+{
+ "macro-009": {
+  "question": "What are the two primary macroeconomic goals often targeted by central banks through monetary policy?",
+  "options": [
+   "Price stability and maximum sustainable employment",
+   "Government budget balance and trade surplus",
+   "Income equality and environmental protection",
+   "Low taxes and high government spending"
+  ],
+  "correct": 0,
+  "explanation": "Central banks like the Federal Reserve typically aim for price stability (low and stable inflation) and maximum sustainable employment as their core objectives, forming their \"dual mandate.\""
+ },
+ "macro-010": {
+  "question": "Which of the following Federal Reserve tools is used to directly influence the interest rate at which commercial banks lend their excess reserves to each other overnight?",
+  "options": [
+   "The federal funds rate target",
+   "The discount rate",
+   "Reserve requirements",
+   "Quantitative easing"
+  ],
+  "correct": 0,
+  "explanation": "The federal funds rate is the target interest rate for overnight lending between banks. The Fed uses various operations, including Interest on Reserve Balances and open market operations, to guide the actual federal funds rate toward this target."
+ },
+ "macro-011": {
+  "question": "Which of the following is NOT considered a primary channel of the interest rate transmission mechanism?",
+  "options": [
+   "Market interest rates (e.g., mortgages, business loans)",
+   "Asset prices (e.g., stocks, housing)",
+   "Exchange rates (e.g., currency appreciation/depreciation)",
+   "Government tax revenue collection"
+  ],
+  "correct": 3,
+  "explanation": "While monetary policy can indirectly affect government revenue through economic growth, government tax revenue collection is primarily a component of fiscal policy, not a direct channel of monetary policy transmission."
+ },
+ "macro-012": {
+  "question": "What is the primary objective of Quantitative Easing (QE) when a central bank implements it?",
+  "options": [
+   "To directly increase government spending and reduce taxes",
+   "To lower long-term interest rates and inject liquidity into the financial system",
+   "To raise the short-term policy interest rate to combat inflation",
+   "To directly regulate the prices of consumer goods and services"
+  ],
+  "correct": 1,
+  "explanation": "QE is used to lower long-term interest rates by purchasing long-term assets, thereby stimulating investment and consumption, and to increase liquidity in the banking system, especially when short-term rates are already near zero."
+ },
+ "macro-013": {
+  "question": "What is \"forward guidance\" in the context of central bank communication?",
+  "options": [
+   "A directive from the government telling the central bank what to do next.",
+   "A central bank's announcement of its likely future monetary policy path, often conditioned on economic outcomes.",
+   "A historical review of past monetary policy decisions and their effects.",
+   "A prediction of stock market movements based on economic data."
+  ],
+  "correct": 1,
+  "explanation": "Forward guidance is a communication strategy where central banks provide indications about the future direction of monetary policy, often tied to specific economic conditions, to influence market expectations and enhance policy effectiveness."
+ },
+ "macro-014": {
+  "question": "What is the primary objective of a central bank initiating a \"tightening cycle\"?",
+  "options": [
+   "To stimulate economic growth and reduce unemployment",
+   "To combat high or rising inflation and prevent the economy from overheating",
+   "To increase government spending and reduce taxes",
+   "To directly regulate the prices of individual goods and services"
+  ],
+  "correct": 1,
+  "explanation": "A tightening cycle involves raising interest rates and potentially reducing the central bank's balance sheet, specifically to cool an overheating economy and bring inflation back down to its target level."
+ },
+ "macro-015": {
+  "question": "Which of the following is a significant challenge faced by central banks in conducting monetary policy?",
+  "options": [
+   "The ability to perfectly predict future economic conditions with real-time data.",
+   "The absence of any political pressure on their decision-making process.",
+   "Long and variable lags between policy actions and their full economic effects.",
+   "A simple, one-size-fits-all solution for all economic problems."
+  ],
+  "correct": 2,
+  "explanation": "Monetary policy operates with significant time lags, meaning the full impact of a central bank's decision is not felt immediately, making it challenging to time policy effectively and requiring forward-looking judgment based on imperfect data."
+ },
+ "macro-016": {
+  "question": "In a stagflation scenario (high inflation, high unemployment, stagnant growth), if a central bank decides to primarily focus on bringing down inflation, what is the most likely immediate action it would take with its policy interest rate?",
+  "options": [
+   "Significantly lower the policy interest rate to stimulate growth.",
+   "Hold the policy interest rate steady to observe further data.",
+   "Significantly raise the policy interest rate to curb demand.",
+   "Introduce a new program of quantitative easing to increase liquidity."
+  ],
+  "correct": 2,
+  "explanation": "To combat high inflation, a central bank would typically raise its policy interest rate to make borrowing more expensive, thereby reducing aggregate demand. This action, however, risks further dampening economic growth and potentially increasing unemployment, highlighting the stagflation dilemma."
+ },
+ "macro-017": {
+  "question": "Which of the following best describes the primary goal of fiscal policy?",
+  "options": [
+   "To influence aggregate demand and stabilize the economy through government spending and taxation.",
+   "To control the money supply and interest rates to manage inflation.",
+   "To regulate international trade and currency exchange rates.",
+   "To manage the national debt by reducing government expenditures only."
+  ],
+  "correct": 0,
+  "explanation": "Fiscal policy primarily uses government spending and taxation to influence overall demand in the economy, aiming for goals like full employment, price stability, and economic growth. Controlling the money supply is monetary policy, and managing trade is part of international economic policy."
+ },
+ "macro-018": {
+  "question": "If the Marginal Propensity to Consume (MPC) is 0.8, what is the value of the simple spending multiplier?",
+  "options": [
+   "5",
+   "4",
+   "2.5",
+   "1.25"
+  ],
+  "correct": 0,
+  "explanation": "The simple spending multiplier is calculated as 1 / (1 - MPC). If MPC = 0.8, then the multiplier = 1 / (1 - 0.8) = 1 / 0.2 = 5."
+ },
+ "macro-019": {
+  "question": "Which of the following statements accurately distinguishes between a budget deficit and government debt?",
+  "options": [
+   "A budget deficit is the annual shortfall of government revenue, while government debt is the cumulative sum of past deficits.",
+   "A budget deficit refers to the total amount of money a government owes, while government debt is the annual excess of spending over revenue.",
+   "Both terms refer to the same concept: the total amount a government spends in a year.",
+   "A budget deficit is only caused by increased government spending, whereas government debt is only caused by reduced tax revenue."
+  ],
+  "correct": 0,
+  "explanation": "A budget deficit is a flow concept, representing the difference between government spending and revenue in a single fiscal year. Government debt, on the other hand, is a stock concept, representing the accumulated total of all past deficits (minus surpluses) that the government owes."
+ },
+ "macro-020": {
+  "question": "Which of the following is a core tenet of austerity measures?",
+  "options": [
+   "Prioritizing the reduction of government debt through spending cuts and/or tax increases.",
+   "Increasing government spending during recessions to stimulate aggregate demand.",
+   "Lowering interest rates to encourage private investment and consumption.",
+   "Implementing widespread tax cuts without corresponding spending reductions."
+  ],
+  "correct": 0,
+  "explanation": "Austerity measures are fiscal policies primarily focused on reducing government budget deficits and national debt. This is typically achieved through sharp cuts in government spending, increases in taxes, or a combination of both, in contrast to Keynesian stimulus which aims to boost demand."
+ },
+ "macro-021": {
+  "question": "Which of the following is an example of an automatic stabilizer in action?",
+  "options": [
+   "During a recession, more people become eligible for unemployment benefits, increasing government payouts.",
+   "The government passes a new law to build several major highways to create jobs.",
+   "The central bank lowers interest rates to encourage borrowing and investment.",
+   "A presidential executive order reduces corporate tax rates for a specific industry."
+  ],
+  "correct": 0,
+  "explanation": "Unemployment benefits are an automatic stabilizer because they automatically increase government spending during a recession without the need for new legislation. The other options represent discretionary fiscal policy (highway construction, corporate tax cuts) or monetary policy (lowering interest rates)."
+ },
+ "macro-022": {
+  "question": "According to Modern Monetary Theory (MMT), what is the primary constraint on government spending for a country that issues its own fiat currency?",
+  "options": [
+   "The availability of real resources and the risk of inflation.",
+   "The amount of tax revenue collected by the government.",
+   "The national debt ceiling set by legislative bodies.",
+   "The willingness of foreign investors to buy government bonds."
+  ],
+  "correct": 0,
+  "explanation": "MMT argues that a sovereign currency issuer can always create money to meet its obligations, so financial constraints like tax revenue or debt ceilings are not the primary limits. Instead, the real constraint is the availability of resources in the economy; if spending exceeds productive capacity, it will lead to inflation."
+ },
+ "macro-023": {
+  "question": "Which of the following best describes a key challenge in implementing effective discretionary fiscal policy?",
+  "options": [
+   "The presence of significant recognition, legislative, and implementation lags.",
+   "The inability of governments to influence aggregate demand through spending or taxation.",
+   "The automatic stabilization effects always being too strong or too weak.",
+   "The complete absence of political considerations in fiscal decision-making."
+  ],
+  "correct": 0,
+  "explanation": "Discretionary fiscal policy is often hampered by various lags. It takes time to recognize an economic problem (recognition lag), for policymakers to agree on and pass legislation (legislative lag), and for the implemented policy to have its full effect on the economy (implementation lag)."
+ },
+ "macro-024": {
+  "question": "Considering Aethel's stagflation scenario (high inflation, low growth, high unemployment, high debt), what is the most significant trade-off the government faces when choosing between Group A's (Keynesian) and Group B's (Austerity) proposals?",
+  "options": [
+   "The trade-off between stimulating economic growth and employment versus controlling inflation and reducing debt.",
+   "The trade-off between increasing exports and decreasing imports.",
+   "The trade-off between short-term interest rates and long-term bond yields.",
+   "The trade-off between supporting domestic industries and promoting free trade."
+  ],
+  "correct": 0,
+  "explanation": "Group A's Keynesian stimulus aims to boost growth and employment but risks exacerbating inflation and increasing debt. Group B's austerity aims to curb inflation and reduce debt but risks deepening the recession and increasing unemployment. This highlights the core trade-off between managing the business cycle and ensuring fiscal sustainability in a stagflationary environment."
+ },
+ "macro-025": {
+  "question": "Which of the following best describes inflation?",
+  "options": [
+   "A sustained increase in the general price level of goods and services.",
+   "A decrease in the overall supply of money in an economy.",
+   "An increase in the value of a country's currency relative to others.",
+   "A temporary surge in prices due to seasonal demand."
+  ],
+  "correct": 0,
+  "explanation": "Inflation is defined as a sustained increase in the general price level, which means that money's purchasing power decreases over time. The other options describe different economic phenomena."
+ },
+ "macro-026": {
+  "question": "Which of the following is a limitation of the Consumer Price Index (CPI)?",
+  "options": [
+   "It accurately reflects consumer substitution towards cheaper goods when prices rise.",
+   "It tends to understate the true cost of living increases due to quality improvements.",
+   "It may overstate inflation because it doesn't fully account for consumer substitution or quality improvements.",
+   "It only measures price changes for a select few luxury items."
+  ],
+  "correct": 2,
+  "explanation": "The CPI has limitations such as substitution bias (consumers switch to cheaper goods) and quality bias (goods improve over time), both of which can lead to an overstatement of the true increase in the cost of living if not adequately adjusted for."
+ },
+ "macro-027": {
+  "question": "Which scenario is most likely to cause cost-push inflation?",
+  "options": [
+   "A significant increase in government spending during a period of full employment.",
+   "A sudden global shortage of microchips, leading to higher production costs for electronics.",
+   "The central bank sharply cuts interest rates, making borrowing much cheaper.",
+   "Consumers experience a surge in confidence and dramatically increase their spending on luxury goods."
+  ],
+  "correct": 1,
+  "explanation": "A global shortage of microchips represents a supply shock that increases the cost of a key input for many industries. Businesses facing these higher costs will likely pass them on to consumers through higher prices, which is the definition of cost-push inflation. The other options describe scenarios that would primarily lead to demand-pull inflation."
+ },
+ "macro-028": {
+  "question": "Which of the following is a primary cause of hyperinflation?",
+  "options": [
+   "A sudden increase in consumer savings and reduced spending.",
+   "A central bank significantly reducing the money supply to combat inflation.",
+   "Governments financing large expenditures by printing excessive amounts of money.",
+   "A global economic recession leading to decreased aggregate demand."
+  ],
+  "correct": 2,
+  "explanation": "Hyperinflation is almost always caused by governments printing excessive amounts of money to finance their spending, particularly when they cannot raise sufficient tax revenue or borrow from markets. This rapid increase in the money supply devalues the currency, leading to an exponential rise in prices."
+ },
+ "macro-029": {
+  "question": "A country experiences a sudden and widespread increase in minimum wage, combined with a severe drought impacting agricultural output. What types of inflation are most likely to occur?",
+  "options": [
+   "Primarily demand-pull inflation.",
+   "Primarily cost-push inflation.",
+   "A combination of demand-pull and cost-push inflation.",
+   "Neither inflation nor deflation, as the effects would cancel out."
+  ],
+  "correct": 2,
+  "explanation": "The increased minimum wage represents a rise in labor costs for businesses, a classic cause of cost-push inflation. The severe drought impacting agricultural output is a supply shock that increases the cost of food, also leading to cost-push inflation. While the minimum wage increase could also boost demand, the primary drivers here are cost-related, making it a combination, with strong cost-push elements. However, an increase in minimum wage can also boost overall purchasing power for lower-income households, which can contribute to demand-pull pressure."
+ },
+ "macro-030": {
+  "question": "Why is deflation generally considered more dangerous than moderate inflation by economists?",
+  "options": [
+   "It encourages consumers to spend more, leading to overheating of the economy.",
+   "It increases the real burden of debt and can lead to a harmful deflationary spiral.",
+   "It makes exports cheaper, boosting a country's trade surplus unsustainably.",
+   "It simplifies economic planning by making future prices predictable."
+  ],
+  "correct": 1,
+  "explanation": "Deflation increases the real value of debt, making it harder for debtors to repay and potentially leading to widespread defaults. It also encourages delayed consumption, which reduces aggregate demand, leading to lower production, job losses, and a self-reinforcing \"deflationary spiral\" that is very difficult to escape."
+ },
+ "macro-031": {
+  "question": "What is the primary goal of central banks regarding inflation and deflation?",
+  "options": [
+   "To achieve the lowest possible inflation rate, ideally zero.",
+   "To promote moderate deflation to increase consumer purchasing power.",
+   "To maintain price stability, typically a low, stable, and positive inflation rate.",
+   "To prioritize economic growth at all costs, regardless of inflation levels."
+  ],
+  "correct": 2,
+  "explanation": "Central banks aim for price stability, which generally means maintaining a low, stable, and positive inflation rate (e.g., 2%). This avoids the dangers of both high inflation (eroding purchasing power) and deflation (stifling economic activity and increasing real debt burdens), creating an environment conducive to sustainable economic growth."
+ },
+ "macro-032": {
+  "question": "In the \"Post-Global Shock\" economy of Aethelgard, which factor primarily contributes to **demand-pull** inflation?",
+  "options": [
+   "The political turmoil in energy-producing regions.",
+   "Widespread factory closures and supply chain disruptions.",
+   "Massive fiscal stimulus and accumulated consumer savings leading to eager spending.",
+   "Businesses struggling to find enough workers, pushing up wages."
+  ],
+  "correct": 2,
+  "explanation": "Massive fiscal stimulus and accumulated consumer savings directly boost aggregate demand. When consumers are eager to spend their increased funds, and supply cannot keep pace, it \"pulls\" prices higher, which is the definition of demand-pull inflation. The other options are related to cost-push factors or supply-side issues."
+ },
+ "macro-033": {
+  "question": "Which of the following best describes the primary function of the foreign exchange (FX) market?",
+  "options": [
+   "To facilitate international trade and investment by determining currency exchange rates.",
+   "To set global interest rates for all major currencies.",
+   "To regulate international banking and financial services.",
+   "To provide a centralized exchange for trading government bonds."
+  ],
+  "correct": 0,
+  "explanation": "The primary function of the FX market is to enable the conversion of one currency into another, which is essential for international trade, capital flows, and investment. It does not directly set interest rates or regulate banking."
+ },
+ "macro-034": {
+  "question": "According to the theory of Purchasing Power Parity (PPP), if a specific basket of goods costs $200 in the US and ¥25,000 in Japan, what should the PPP exchange rate be?",
+  "options": [
+   "$1 = ¥125",
+   "$1 = ¥200",
+   "¥1 = $0.008",
+   "¥1 = $0.004"
+  ],
+  "correct": 0,
+  "explanation": "The PPP exchange rate is calculated by dividing the price of the basket in one currency by the price in the other. If $200 buys the same as ¥25,000, then $1 should buy ¥125 ($25,000 / $200)."
+ },
+ "macro-035": {
+  "question": "According to Covered Interest Rate Parity (CIRP), if the interest rate in Country A is 4% and in Country B is 2%, and the spot exchange rate is 1 unit of A's currency per unit of B's currency, what would you expect for the forward exchange rate?",
+  "options": [
+   "The forward rate would show Country A's currency at a premium.",
+   "The forward rate would show Country A's currency at a discount.",
+   "The forward rate would be equal to the spot rate.",
+   "CIRP does not make predictions about forward rates."
+  ],
+  "correct": 1,
+  "explanation": "If Country A has a higher interest rate, its currency should trade at a forward discount to offset the higher return from investing in Country A. This ensures that an investor hedging their foreign investment receives the same return as a domestic investment, preventing arbitrage."
+ },
+ "macro-036": {
+  "question": "What is the primary risk associated with a carry trade strategy?",
+  "options": [
+   "The target currency depreciating by more than the interest rate differential.",
+   "The funding currency appreciating significantly.",
+   "A sudden increase in the interest rate of the funding currency.",
+   "The target currency's interest rate falling below the funding currency's rate."
+  ],
+  "correct": 0,
+  "explanation": "The biggest risk in a carry trade is that the target currency (the one you invested in) depreciates significantly against the funding currency (the one you borrowed). If this depreciation is greater than the interest rate differential, the trade will result in a loss, even if the interest rate differential was initially positive."
+ },
+ "macro-037": {
+  "question": "If Country Z experiences a sudden surge in Foreign Direct Investment (FDI), what is the most likely immediate impact on its currency?",
+  "options": [
+   "The currency will appreciate due to increased demand.",
+   "The currency will depreciate due to increased supply.",
+   "The currency will remain stable, as FDI has no immediate impact.",
+   "The central bank will immediately intervene to devalue the currency."
+  ],
+  "correct": 0,
+  "explanation": "FDI inflows require foreign investors to convert their home currency into Country Z's currency, thereby increasing the demand for Country Z's currency. This increased demand will cause the currency to appreciate in value."
+ },
+ "macro-038": {
+  "question": "Which of the following is NOT typically considered a major contributing factor to a currency crisis?",
+  "options": [
+   "A consistently large current account surplus.",
+   "Excessive foreign currency-denominated debt.",
+   "A fixed exchange rate regime with dwindling foreign exchange reserves.",
+   "Significant political instability and policy uncertainty."
+  ],
+  "correct": 0,
+  "explanation": "A large current account surplus means a country is exporting more than it imports, accumulating foreign currency. This generally strengthens a currency and builds reserves, making a crisis less likely. The other options are well-known triggers for currency crises."
+ },
+ "macro-039": {
+  "question": "Which of the following is considered a primary reason for the US Dollar's continued dominance as the world's reserve currency?",
+  "options": [
+   "The US has the highest interest rates globally, attracting capital.",
+   "Its lack of convertibility makes it stable.",
+   "The unparalleled liquidity and depth of US financial markets.",
+   "It is exclusively backed by gold reserves."
+  ],
+  "correct": 2,
+  "explanation": "The unparalleled liquidity and depth of US financial markets, particularly its bond markets, make the USD highly attractive for central banks and investors. While interest rates play a role in capital flows, they are not the sole or primary reason for reserve status. The dollar is fully convertible and has not been backed by gold since 1971."
+ },
+ "macro-040": {
+  "question": "In the Republic of Aethel challenge scenario, what is the most immediate and pressing indicator of an unsustainable fixed exchange rate peg?",
+  "options": [
+   "The high domestic inflation rate compared to the US.",
+   "The persistent current account deficit.",
+   "The significant decline in the CBA's foreign exchange reserves.",
+   "The slowdown in Foreign Direct Investment (FDI)."
+  ],
+  "correct": 2,
+  "explanation": "While all options indicate problems, the critical low level of foreign exchange reserves (only 3 months of imports) is the most immediate and pressing indicator that the central bank's ability to defend the fixed peg is rapidly diminishing. Without reserves, the peg cannot be maintained against speculative pressure or capital flight."
+ },
+ "macro-041": {
+  "question": "Which of the following best describes the \"peak\" phase of a business cycle?",
+  "options": [
+   "The highest point of economic activity, signaling the end of an expansion.",
+   "A period of significant economic decline and rising unemployment.",
+   "The lowest point of economic activity before a recovery begins.",
+   "A phase characterized by increasing employment and industrial production."
+  ],
+  "correct": 0,
+  "explanation": "The peak phase represents the highest point of economic activity, marking the transition from an expansionary period to a contraction. It's the turning point where growth begins to slow down or reverse."
+ },
+ "macro-042": {
+  "question": "What does a negative output gap primarily indicate about an economy?",
+  "options": [
+   "The economy is growing at a rate that is unsustainable and inflationary.",
+   "The economy is operating below its full potential, with underutilized resources.",
+   "The economy has achieved its maximum sustainable output without inflation.",
+   "Nominal GDP is growing faster than real GDP due to high inflation."
+  ],
+  "correct": 1,
+  "explanation": "A negative output gap means that Actual GDP is less than Potential GDP. This indicates that the economy is not using all its available resources efficiently, leading to underperformance and potentially higher unemployment."
+ },
+ "macro-043": {
+  "question": "Which of the following is considered a classic leading economic indicator?",
+  "options": [
+   "The unemployment rate.",
+   "Corporate profits.",
+   "New building permits.",
+   "The Consumer Price Index (CPI)."
+  ],
+  "correct": 2,
+  "explanation": "New building permits are a leading indicator because they reflect future construction activity and investment decisions, which precede actual economic growth or contraction. The other options are generally considered lagging indicators."
+ },
+ "macro-044": {
+  "question": "Which of the following is a classic example of a lagging economic indicator?",
+  "options": [
+   "New orders for durable goods.",
+   "The S&P 500 stock index.",
+   "The unemployment rate.",
+   "Building permits."
+  ],
+  "correct": 2,
+  "explanation": "The unemployment rate is a lagging indicator because changes in employment typically occur after broader economic shifts have already taken place. Businesses usually adjust staffing levels only after observing sustained changes in demand or economic conditions."
+ },
+ "macro-045": {
+  "question": "An ISM Manufacturing PMI reading of 48.5 for the current month would indicate:",
+  "options": [
+   "A strong expansion in the manufacturing sector.",
+   "A period of contraction in the manufacturing sector.",
+   "No significant change in manufacturing activity.",
+   "An acceleration of inflation in the manufacturing sector."
+  ],
+  "correct": 1,
+  "explanation": "A PMI or ISM reading below 50 indicates contraction in the sector. Therefore, 48.5 suggests that the manufacturing sector is shrinking compared to the previous month. The further below 50, the faster the contraction."
+ },
+ "macro-046": {
+  "question": "Which of the following housing market indicators is generally considered a strong leading indicator for the overall economy?",
+  "options": [
+   "Existing Home Sales.",
+   "Median Home Prices (e.g., Case-Shiller Index).",
+   "Housing Starts and Building Permits.",
+   "Mortgage Interest Rates."
+  ],
+  "correct": 2,
+  "explanation": "Housing starts and building permits are strong leading indicators because they represent future construction activity, which involves significant investment, job creation, and consumption of materials, all preceding broader economic growth."
+ },
+ "macro-047": {
+  "question": "Why is it crucial to synthesize multiple economic indicators rather than relying on just one?",
+  "options": [
+   "Because individual indicators are often too complex for general understanding.",
+   "To ensure that forecasts are always perfectly accurate, eliminating all uncertainty.",
+   "Because no single indicator provides a complete or perfectly reliable picture of the economy.",
+   "To avoid political bias in economic reporting."
+  ],
+  "correct": 2,
+  "explanation": "Relying on a single indicator can be misleading due to its limitations, potential for false signals, or revisions. Synthesizing multiple indicators provides a more comprehensive, nuanced, and reliable understanding of the complex and dynamic economy."
+ },
+ "macro-048": {
+  "question": "Given the scenario in the lesson, which set of indicators most strongly suggests an impending economic contraction or recession?",
+  "options": [
+   "Low unemployment rate and slight uptick in consumer confidence.",
+   "Slowed GDP growth and positive, but slowing, non-farm payrolls.",
+   "Inverted yield curve, declining ISM PMI (especially New Orders), and falling housing starts.",
+   "Moderate upward trend in initial jobless claims and stable unemployment rate."
+  ],
+  "correct": 2,
+  "explanation": "The inverted yield curve is a historically strong leading indicator of recession. The ISM PMI (especially New Orders) falling below 50 signals manufacturing contraction, and declining housing starts also point to future economic weakness. These three leading indicators collectively provide a strong signal for an impending contraction, despite some lagging indicators still showing resilience."
+ },
+ "macro-049": {
+  "question": "Which economist is credited with developing the theory of comparative advantage?",
+  "options": [
+   "David Ricardo",
+   "Adam Smith",
+   "John Maynard Keynes",
+   "Milton Friedman"
+  ],
+  "correct": 0,
+  "explanation": "David Ricardo, in his 1817 work, developed the theory of comparative advantage, which explains how countries can benefit from trade even if one is more productive in all goods. Adam Smith focused on absolute advantage."
+ },
+ "macro-050": {
+  "question": "What is the primary factor that determines comparative advantage between two countries?",
+  "options": [
+   "The opportunity cost of producing a good",
+   "The absolute cost of producing a good",
+   "The total amount of resources available",
+   "The size of the country's population"
+  ],
+  "correct": 0,
+  "explanation": "Comparative advantage is determined by the opportunity cost of producing a good. A country has a comparative advantage in producing a good if it can do so at a lower opportunity cost than another country."
+ },
+ "macro-051": {
+  "question": "Which of the following is NOT typically included in the Current Account of the Balance of Payments?",
+  "options": [
+   "Foreign Direct Investment (FDI)",
+   "Exports and imports of goods",
+   "Tourism receipts and payments",
+   "Remittances from overseas workers"
+  ],
+  "correct": 0,
+  "explanation": "Foreign Direct Investment (FDI) is a component of the Capital Account (or Financial Account), representing long-term investment in productive assets. Exports, tourism, and remittances are all components of the Current Account."
+ },
+ "macro-052": {
+  "question": "What is the fundamental relationship between the Current Account (CA) and the Capital Account (KA) in the Balance of Payments?",
+  "options": [
+   "CA + KA = 0 (excluding statistical discrepancies)",
+   "CA - KA = 0",
+   "CA = KA always",
+   "CA and KA are unrelated"
+  ],
+  "correct": 0,
+  "explanation": "The fundamental identity of the Balance of Payments states that the Current Account plus the Capital Account (or Financial Account) must sum to zero. This reflects the double-entry accounting nature where every international transaction has both a real and a financial component."
+ },
+ "macro-053": {
+  "question": "If a country has a Current Account deficit of $100 billion, what would you expect its Capital Account balance to be (ignoring statistical discrepancies)?",
+  "options": [
+   "A surplus of $100 billion",
+   "A deficit of $100 billion",
+   "A surplus of $50 billion",
+   "A deficit of $50 billion"
+  ],
+  "correct": 0,
+  "explanation": "According to the fundamental identity of the Balance of Payments (CA + KA = 0), a Current Account deficit must be offset by an equal and opposite Capital Account surplus. Therefore, a $100 billion deficit in the Current Account implies a $100 billion surplus in the Capital Account."
+ },
+ "macro-054": {
+  "question": "What is a primary economic consequence of imposing tariffs on imported goods?",
+  "options": [
+   "Higher prices for consumers and reduced choice",
+   "Increased global trade volume and efficiency",
+   "Lower production costs for domestic industries",
+   "Greater innovation among protected domestic firms"
+  ],
+  "correct": 0,
+  "explanation": "Tariffs increase the cost of imported goods, which typically leads to higher prices for consumers. Reduced competition from imports can also lead to less choice and less incentive for domestic firms to innovate, rather than greater innovation."
+ },
+ "macro-055": {
+  "question": "Which international organization primarily facilitates multilateral trade negotiations and resolves trade disputes?",
+  "options": [
+   "The World Trade Organization (WTO)",
+   "The International Monetary Fund (IMF)",
+   "The World Bank",
+   "The United Nations (UN)"
+  ],
+  "correct": 0,
+  "explanation": "The World Trade Organization (WTO) is the primary international organization that deals with the rules of trade between nations. Its main functions are to help trade flow as smoothly, predictably, and freely as possible, and to provide a forum for trade negotiations and dispute resolution."
+ },
+ "macro-056": {
+  "question": "If a country has a persistent Current Account surplus, what does this generally imply about its domestic savings and investment, and how is this reflected in its Capital Account?",
+  "options": [
+   "Domestic savings exceed domestic investment, leading to a net outflow of capital (Capital Account deficit).",
+   "Domestic investment exceeds domestic savings, leading to a net inflow of capital (Capital Account surplus).",
+   "Domestic savings equal domestic investment, with no impact on the Capital Account.",
+   "The Current Account surplus is unrelated to domestic savings or the Capital Account."
+  ],
+  "correct": 0,
+  "explanation": "A Current Account surplus means a country is earning more from abroad than it's spending, implying that its domestic savings exceed its domestic investment. This excess saving is then used to acquire foreign assets or lend to other countries, resulting in a net outflow of capital, which is recorded as a Capital Account deficit."
+ },
+ "macro-057": {
+  "question": "Why is it crucial for investors and policymakers to understand the relationship between financial markets and macroeconomics?",
+  "options": [
+   "Because financial markets are completely independent of economic conditions, allowing for diversification.",
+   "Because macroeconomic factors only influence financial markets in developing countries, not developed ones.",
+   "Because financial markets act as both indicators and drivers of economic activity, reflecting and anticipating macroeconomic trends.",
+   "Because policymakers solely focus on financial market stability, disregarding broader economic indicators."
+  ],
+  "correct": 2,
+  "explanation": "Financial markets are deeply intertwined with macroeconomics. They reflect current and future economic conditions, and policy decisions impact them significantly. Understanding this dynamic is essential for informed decision-making in both investment and governance."
+ },
+ "macro-058": {
+  "question": "How do rising interest rates typically affect equity market valuations?",
+  "options": [
+   "They make future corporate earnings more valuable, increasing stock prices.",
+   "They decrease the cost of borrowing for companies, boosting profitability and stock prices.",
+   "They increase the discount rate used in valuation models, making future earnings less valuable and potentially decreasing stock prices.",
+   "They have no significant impact on equity valuations, as stocks are valued based on earnings alone."
+  ],
+  "correct": 2,
+  "explanation": "Rising interest rates increase the cost of capital for companies and make future earnings less attractive when discounted back to the present. They also make fixed-income investments more appealing relative to equities, leading investors to demand higher returns from stocks."
+ },
+ "macro-059": {
+  "question": "What does an inverted yield curve typically signal for the economy?",
+  "options": [
+   "Strong economic growth and rising inflation in the near future.",
+   "A period of economic expansion followed by increasing interest rates.",
+   "A potential recession or significant economic slowdown in the coming months.",
+   "That investors are demanding higher compensation for holding long-term bonds due to high risk."
+  ],
+  "correct": 2,
+  "explanation": "An inverted yield curve, where short-term bond yields are higher than long-term yields, has historically been a reliable predictor of recessions. It suggests that investors expect central banks to cut interest rates in the future to combat a slowing economy, making long-term bonds relatively more attractive today."
+ },
+ "macro-060": {
+  "question": "Which of the following is most characteristic of the expansion phase of a credit cycle?",
+  "options": [
+   "Tightening lending standards, falling asset prices, and widespread debt defaults.",
+   "Economic stagnation, high unemployment, and a general reluctance to borrow or lend.",
+   "Strong economic growth, increasing lender willingness to extend credit, and rising asset prices.",
+   "Central banks aggressively raising interest rates to combat rampant inflation."
+  ],
+  "correct": 2,
+  "explanation": "The expansion phase of a credit cycle is marked by robust economic growth, high confidence, and eager lenders. This leads to increased borrowing, often at attractive interest rates, which fuels investment, consumption, and consequently, rising asset prices."
+ },
+ "macro-061": {
+  "question": "During a \"risk-off\" environment, which of the following asset class movements would you most likely observe?",
+  "options": [
+   "Rising equity prices, falling government bond prices, and strengthening commodity prices.",
+   "Falling equity prices, rising government bond prices, and strengthening safe-haven currencies.",
+   "Rising equity prices, rising government bond prices, and a weakening U.S. Dollar.",
+   "Falling commodity prices, falling safe-haven currencies, and stable equity markets."
+  ],
+  "correct": 1,
+  "explanation": "In a \"risk-off\" environment, investors seek safety. This typically means selling riskier assets like equities (causing prices to fall) and buying safe-haven assets like government bonds (causing prices to rise and yields to fall) and safe-haven currencies (causing them to strengthen)."
+ },
+ "macro-062": {
+  "question": "Which factor is a primary driver of commodity supercycles?",
+  "options": [
+   "Daily fluctuations in stock market indices.",
+   "Short-term interest rate changes by central banks.",
+   "Large-scale, multi-decade structural shifts in global supply and demand, such as industrialization waves.",
+   "Individual company earnings reports for commodity producers."
+  ],
+  "correct": 2,
+  "explanation": "Commodity supercycles are long-term phenomena, lasting many decades, driven by fundamental structural shifts in global supply and demand. These include massive industrialization in emerging economies or significant underinvestment in new supply over extended periods."
+ },
+ "macro-063": {
+  "question": "What is a key characteristic of a market regime change?",
+  "options": [
+   "A temporary fluctuation in a single stock price due to company-specific news.",
+   "A persistent shift in underlying macroeconomic conditions that alters asset correlations and effective investment strategies.",
+   "A short-term correction in the stock market that quickly reverts to the mean.",
+   "An unexpected, one-off event that has no lasting impact on economic fundamentals."
+  ],
+  "correct": 1,
+  "explanation": "A market regime change signifies a fundamental and persistent alteration in the macroeconomic environment. This shift often breaks down traditional asset correlations and means that investment strategies effective in the previous regime may no longer be suitable, requiring adaptation."
+ },
+ "macro-064": {
+  "question": "A country reports accelerating inflation, an inverted yield curve, falling consumer confidence, and a central bank committed to aggressive interest rate hikes. What is the most likely overall market outlook based on these combined signals?",
+  "options": [
+   "A bullish outlook for equities and commodities, as inflation boosts corporate revenues.",
+   "A \"risk-on\" environment, with strong demand for high-yield corporate bonds and emerging market equities.",
+   "A bearish outlook, with high potential for a recession, declining equity markets, and a flight to safety in government bonds and gold.",
+   "A stable market regime, with moderate growth and low volatility across all asset classes."
+  ],
+  "correct": 2,
+  "explanation": "Accelerating inflation combined with an inverted yield curve strongly signals a potential recession. Central bank rate hikes to combat inflation would further dampen economic activity and corporate profits, leading to a bearish equity market. Falling consumer confidence reinforces a negative outlook, driving investors to seek safety in government bonds and gold, indicative of a \"risk-off\" environment."
+ },
+ "macro-065": {
+  "question": "Which of the following is NOT a primary reason for the existence of diverse economic schools of thought?",
+  "options": [
+   "The inherent complexity and non-linearity of economic systems.",
+   "Differences in economists' personal values, ideologies, and philosophical assumptions.",
+   "The emergence of new schools as responses to specific historical crises or intellectual paradigms.",
+   "A universal consensus among economists that only one school can accurately explain all economic phenomena."
+  ],
+  "correct": 3,
+  "explanation": "Diverse economic schools exist precisely because there is *no* universal consensus. Economists often disagree on fundamental principles, leading to different interpretations and policy recommendations. The other options are all valid reasons for this diversity."
+ },
+ "macro-066": {
+  "question": "According to Keynesian economics, what is the primary reason an economy might experience prolonged high unemployment during a recession?",
+  "options": [
+   "Excessive government regulation stifling business investment.",
+   "A deficiency in aggregate demand combined with sticky wages and prices.",
+   "An oversupply of money in the economy leading to inflation.",
+   "Rational expectations of individuals leading to self-correcting market adjustments."
+  ],
+  "correct": 1,
+  "explanation": "Keynesian economics emphasizes that a lack of overall spending (aggregate demand) is the root cause of recessions. Coupled with sticky wages and prices that prevent quick adjustments, this can lead to an economy operating below its full potential with high unemployment for extended periods."
+ },
+ "macro-067": {
+  "question": "According to Monetarism, what is the primary cause of sustained inflation?",
+  "options": [
+   "Excessive government spending leading to budget deficits.",
+   "Powerful labor unions demanding higher wages.",
+   "The money supply growing faster than the rate of economic output.",
+   "Supply-side shocks, such as increases in oil prices."
+  ],
+  "correct": 2,
+  "explanation": "Milton Friedman famously asserted that \"Inflation is always and everywhere a monetary phenomenon.\" Monetarists believe that sustained inflation occurs when the central bank expands the money supply at a rate exceeding the economy's capacity to produce goods and services, leading to too much money chasing too few goods."
+ },
+ "macro-068": {
+  "question": "Which concept is most closely associated with Supply-Side economics?",
+  "options": [
+   "The paradox of thrift.",
+   "The Quantity Theory of Money.",
+   "The Laffer Curve.",
+   "Underemployment equilibrium."
+  ],
+  "correct": 2,
+  "explanation": "The Laffer Curve is a core concept of Supply-Side economics, illustrating the theoretical relationship between tax rates and the amount of tax revenue collected by governments. It suggests that tax rates beyond a certain point could lead to a decrease in tax revenue because they reduce the incentive to produce."
+ },
+ "macro-069": {
+  "question": "Which of the following concepts is most strongly associated with Institutional Economics?",
+  "options": [
+   "The Laffer Curve.",
+   "The Quantity Theory of Money.",
+   "Transaction costs and property rights.",
+   "The paradox of thrift."
+  ],
+  "correct": 2,
+  "explanation": "Institutional economics focuses on how formal and informal rules, such as property rights and legal systems, influence economic behavior and reduce transaction costs, enabling complex economic interactions. The other options are linked to Supply-Side, Monetarist, and Keynesian economics, respectively."
+ },
+ "macro-070": {
+  "question": "Which of the following is a core tenet of Post-Keynesian economics?",
+  "options": [
+   "The belief that economies always tend towards full employment equilibrium.",
+   "Emphasis on the neutrality of money in both the short and long run.",
+   "The concept of fundamental uncertainty, where the future is unknowable.",
+   "Advocacy for fixed rules for monetary policy to stabilize the money supply."
+  ],
+  "correct": 2,
+  "explanation": "Post-Keynesian economics heavily emphasizes the concept of fundamental uncertainty (or radical uncertainty), arguing that agents cannot rationally calculate future outcomes due to the unknowable nature of the future. This contrasts sharply with neoclassical views of risk and known probabilities."
+ },
+ "macro-071": {
+  "question": "What is the primary benefit of adopting a pluralistic approach to economic schools of thought?",
+  "options": [
+   "It guarantees the discovery of a single, universally correct economic theory.",
+   "It allows for a more comprehensive and nuanced understanding of complex economic phenomena.",
+   "It simplifies economic analysis by reducing the number of variables to consider.",
+   "It ensures that all economic problems have a clear, immediate policy solution."
+  ],
+  "correct": 1,
+  "explanation": "A pluralistic approach acknowledges that no single school perfectly explains all economic realities. By considering multiple perspectives, one gains a more holistic, nuanced, and robust understanding of economic problems, their causes, and potential solutions, rather than seeking a singular, simple answer."
+ },
+ "macro-072": {
+  "question": "In the \"Post-Pandemic Stagflation Scenario,\" which school of thought would primarily blame the high inflation on excessive growth in the money supply during the pandemic stimulus?",
+  "options": [
+   "Keynesian Economics.",
+   "Monetarism.",
+   "Austrian Economics.",
+   "Institutional Economics."
+  ],
+  "correct": 1,
+  "explanation": "Monetarism, led by Milton Friedman, fundamentally argues that \"inflation is always and everywhere a monetary phenomenon.\" A Monetarist would primarily attribute the high inflation in Econoland to the central bank's expansion of the money supply, likely during the pandemic stimulus, exceeding the economy's real growth potential."
+ },
+ "macro-073": {
+  "question": "Which of the following best describes the core characteristic of global macro strategy?",
+  "options": [
+   "It focuses on identifying and profiting from broad macroeconomic trends across various asset classes.",
+   "It specializes in long-term investments in specific industry sectors with high growth potential.",
+   "It involves arbitrage opportunities between closely related securities in different markets.",
+   "It primarily uses quantitative models to exploit short-term market inefficiencies."
+  ],
+  "correct": 0,
+  "explanation": "Global macro strategy is defined by its top-down approach, focusing on major economic themes (like inflation, interest rates, or geopolitical shifts) and expressing those views across a wide range of global asset classes, rather than being confined to specific sectors or short-term inefficiencies."
+ },
+ "macro-074": {
+  "question": "According to Ray Dalio's Economic Machine framework, which of the following is the primary long-term driver of living standards?",
+  "options": [
+   "Productivity growth",
+   "The short-term debt cycle",
+   "Central bank interest rate policies",
+   "Government fiscal stimulus"
+  ],
+  "correct": 0,
+  "explanation": "Dalio posits that productivity growth, driven by innovation and efficiency, is the most crucial factor for increasing living standards over the long run. The debt cycles and policy actions primarily influence shorter-term fluctuations around this underlying trend."
+ },
+ "macro-075": {
+  "question": "What is the core idea behind George Soros's principle of reflexivity?",
+  "options": [
+   "Market participants' perceptions can influence and alter the fundamental reality they are observing.",
+   "Markets always gravitate towards an efficient equilibrium where prices reflect all available information.",
+   "Economic indicators are always accurate predictors of future market movements.",
+   "Government intervention is the sole cause of market disequilibrium."
+  ],
+  "correct": 0,
+  "explanation": "Reflexivity posits a two-way feedback loop: market participants' biased understanding influences the market, and the market's movement then influences the underlying fundamentals or perceptions, creating a dynamic, often unstable, interaction. It directly challenges the idea of efficient equilibrium."
+ },
+ "macro-076": {
+  "question": "Which economic regime is generally considered most challenging for traditional equity and bond portfolios, often favoring commodities and real assets?",
+  "options": [
+   "Falling Growth / Rising Inflation (Stagflation)",
+   "Rising Growth / Falling Inflation (Goldilocks)",
+   "Rising Growth / Rising Inflation",
+   "Falling Growth / Falling Inflation (Deflationary Recession)"
+  ],
+  "correct": 0,
+  "explanation": "Stagflation, characterized by slow or negative economic growth combined with high inflation, is particularly difficult for investors. Equities suffer from poor earnings prospects, and bonds are hurt by rising inflation eroding their real value. Commodities and real assets, which can act as inflation hedges, often fare better in such environments."
+ },
+ "macro-077": {
+  "question": "Which of the following is a fundamental characteristic of global macro portfolio construction?",
+  "options": [
+   "Dynamic allocation and the ability to take both long and short positions across diverse global asset classes.",
+   "Strict adherence to a fixed asset allocation model, rebalanced annually.",
+   "Exclusive focus on long-term investments in a single geographic region.",
+   "Primarily investing in passive index funds to match market performance."
+  ],
+  "correct": 0,
+  "explanation": "Global macro portfolios are characterized by their flexibility and dynamism. They actively shift allocations, take both long and short positions, and invest across a wide range of asset classes and geographies to capitalize on a specific macroeconomic outlook, rather than adhering to static models or single regions."
+ },
+ "macro-078": {
+  "question": "Which of the following factors is a particularly significant macroeconomic risk for many emerging market economies?",
+  "options": [
+   "High dependence on commodity exports and volatile capital flows.",
+   "Over-reliance on advanced manufacturing and stable domestic demand.",
+   "Excessively low interest rates and strong, stable currencies.",
+   "Large foreign exchange reserves and diversified export bases."
+  ],
+  "correct": 0,
+  "explanation": "Many emerging markets are vulnerable due to their reliance on commodity exports, making them susceptible to price swings, and their dependence on often volatile foreign capital flows, which can reverse quickly and cause currency crises. Strong reserves and diversified exports would be strengths, not risks."
+ },
+ "macro-079": {
+  "question": "Which of the following is LEAST helpful in developing strong macro intuition?",
+  "options": [
+   "Strictly adhering to a single economic theory regardless of new data.",
+   "Studying historical economic crises and policy responses.",
+   "Applying interdisciplinary thinking, considering politics and technology.",
+   "Actively seeking out and analyzing data that challenges your initial assumptions."
+  ],
+  "correct": 0,
+  "explanation": "Strong macro intuition requires adaptability and a willingness to integrate new information, even if it contradicts previous beliefs. Strictly adhering to a single theory without considering new data or alternative perspectives would hinder, not help, the development of robust intuition."
+ },
+ "macro-080": {
+  "question": "Given the challenge scenario (persistent DM inflation with slowing growth, China slowdown, EM vulnerabilities), what is the most likely prevailing economic regime for developed markets?",
+  "options": [
+   "Stagflationary concerns (Falling Growth / Rising Inflation)",
+   "Goldilocks (Rising Growth / Falling Inflation)",
+   "Strong Growth / High Inflation",
+   "Deflationary Recession (Falling Growth / Falling Inflation)"
+  ],
+  "correct": 0,
+  "explanation": "Developed markets are experiencing persistently high inflation coupled with signs of slowing growth (PMIs below 50, rising unemployment). This combination aligns with the definition of stagflation, a challenging regime where economic activity slows while prices continue to rise."
+ }
+}

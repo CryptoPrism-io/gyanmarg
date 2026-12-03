@@ -137,18 +137,7 @@ Neuroplasticity is neutral—it strengthens whatever you practice:
 - Emotional engagement (strong emotions strengthen encoding)
       `,
       keyTakeaway: 'Your brain physically rewires based on what you repeatedly do, think, and feel. This power can be harnessed deliberately through focused practice, or it works against you through mindless habits.',
-      actionItem: 'Choose one skill you want to develop. Commit to 20 minutes of focused, deliberate practice daily for the next 2 weeks. Track your subjective sense of improvement—you\'re literally building new neural architecture.',
-      quiz: {
-        question: 'What does "neurons that fire together, wire together" mean?',
-        options: [
-          'Brain cells are connected by wires',
-          'Repeated activation of neural pathways strengthens their connections',
-          'Neurons communicate through electrical wires',
-          'The brain generates electricity like a power plant'
-        ],
-        correct: 1,
-        explanation: 'Hebbian learning describes how repeated co-activation of neurons strengthens their synaptic connections, forming the basis of learning and memory.'
-      }
+      actionItem: 'Choose one skill you want to develop. Commit to 20 minutes of focused, deliberate practice daily for the next 2 weeks. Track your subjective sense of improvement—you\'re literally building new neural architecture.'
     }
   },
   {
@@ -331,18 +320,7 @@ Different tasks require different brain states:
 - Flow triggers (clear goals, immediate feedback)
       `,
       keyTakeaway: 'Your brain operates in distinct electrical states, each optimal for different activities. Learning to deliberately shift between states is a meta-skill that enhances all other skills.',
-      actionItem: 'Track your brain states for one day. Note when you feel in Beta (active thinking), Alpha (relaxed), or flow. Identify your natural rhythms and experiment with state-shifting techniques.',
-      quiz: {
-        question: 'Which brainwave state is associated with creativity and relaxed awareness?',
-        options: [
-          'Beta waves (13-30 Hz)',
-          'Alpha waves (8-13 Hz)',
-          'Delta waves (0.5-4 Hz)',
-          'Gamma waves (30-100 Hz)'
-        ],
-        correct: 1,
-        explanation: 'Alpha waves (8-13 Hz) are associated with relaxed awareness and creativity. This is why creative insights often come during relaxed states like showering or walking.'
-      }
+      actionItem: 'Track your brain states for one day. Note when you feel in Beta (active thinking), Alpha (relaxed), or flow. Identify your natural rhythms and experiment with state-shifting techniques.'
     }
   },
   {
@@ -633,18 +611,7 @@ Re-reading creates a dangerous illusion:
 Active recall saves time AND improves results.
       `,
       keyTakeaway: 'Active recall (testing yourself) is approximately twice as effective as passive re-reading. The struggle of retrieval is what strengthens memory—embrace the difficulty.',
-      actionItem: 'Transform your next study session: After reading each section, close the material and write down everything you can remember. Only then review what you missed. Track how this changes your retention.',
-      quiz: {
-        question: 'Why is active recall more effective than re-reading?',
-        options: [
-          'It takes more time',
-          'It strengthens retrieval pathways and identifies knowledge gaps',
-          'It\'s more relaxing',
-          'It requires less effort'
-        ],
-        correct: 1,
-        explanation: 'Active recall strengthens the neural pathways used to retrieve information and reveals what you actually know versus what feels familiar. The productive struggle of retrieval enhances memory formation.'
-      }
+      actionItem: 'Transform your next study session: After reading each section, close the material and write down everything you can remember. Only then review what you missed. Track how this changes your retention.'
     }
   },
   {
@@ -954,18 +921,7 @@ Sleep stages serve different functions:
 - Maximum alertness boost
       `,
       keyTakeaway: 'Sleep is when your brain consolidates memories, clears toxins, and restores itself. There is no hack that replaces quality sleep—it\'s the foundation of all cognitive performance.',
-      actionItem: 'Audit your sleep: Track sleep times, quality, and next-day cognitive performance for one week. Identify your biggest sleep disruptor and address it.',
-      quiz: {
-        question: 'What happens in your brain during deep sleep (N3)?',
-        options: [
-          'The brain shuts down completely',
-          'Rapid eye movements and dreaming occur',
-          'Memory consolidation and glymphatic cleaning occur',
-          'The brain becomes more active than during waking'
-        ],
-        correct: 2,
-        explanation: 'During deep sleep (N3), the brain consolidates declarative memories by replaying learning from the day, and the glymphatic system clears metabolic waste including beta-amyloid proteins.'
-      }
+      actionItem: 'Audit your sleep: Track sleep times, quality, and next-day cognitive performance for one week. Identify your biggest sleep disruptor and address it.'
     }
   },
 
@@ -1599,18 +1555,7 @@ Combined cardio + learning: ↑↑↑↑ Neurons that survive and integrate
 - Daily movement (10,000 steps)
       `,
       keyTakeaway: 'Exercise is the most powerful intervention for brain health, increasing BDNF, promoting neurogenesis, and protecting against cognitive decline. No supplement or drug comes close to its comprehensive brain benefits.',
-      actionItem: 'Schedule 3 exercise sessions this week: one 30+ min Zone 2 cardio, one strength training, one HIIT or intense activity. After each session, note your mental clarity and focus for the next few hours.',
-      quiz: {
-        question: 'What is BDNF and why is it important for the brain?',
-        options: [
-          'A type of brain cell that stores memories',
-          'A protein that promotes neuron growth and supports learning',
-          'A hormone that causes sleepiness',
-          'A neurotransmitter for focus'
-        ],
-        correct: 1,
-        explanation: 'Brain-Derived Neurotrophic Factor (BDNF) is a protein that supports neuron survival, promotes growth of new neurons and synapses, and enhances learning and memory. Exercise dramatically increases BDNF production.'
-      }
+      actionItem: 'Schedule 3 exercise sessions this week: one 30+ min Zone 2 cardio, one strength training, one HIIT or intense activity. After each session, note your mental clarity and focus for the next few hours.'
     }
   },
   {
@@ -1931,18 +1876,7 @@ Research shows believing stress is harmful makes it harmful. Viewing stress as e
 **If multiple: stress reduction is priority #1 for cognitive performance.**
       `,
       keyTakeaway: 'Chronic stress physically damages the brain, shrinking the hippocampus and prefrontal cortex while enlarging the reactive amygdala. Managing stress isn\'t optional—it\'s essential for cognitive function.',
-      actionItem: 'Practice the physiological sigh (double inhale, long exhale) 5 times today when you notice stress. Keep a brief log: situation, stress level before (1-10), stress level after. This builds the habit for automatic use.',
-      quiz: {
-        question: 'How does chronic stress affect the hippocampus?',
-        options: [
-          'It makes the hippocampus grow larger',
-          'It has no effect on the hippocampus',
-          'It causes the hippocampus to shrink, impairing memory',
-          'It only affects the hippocampus during sleep'
-        ],
-        correct: 2,
-        explanation: 'Chronic high cortisol levels cause hippocampal atrophy (shrinkage), impairing memory formation and recall. This is why chronic stress makes it hard to learn and remember.'
-      }
+      actionItem: 'Practice the physiological sigh (double inhale, long exhale) 5 times today when you notice stress. Keep a brief log: situation, stress level before (1-10), stress level after. This builds the habit for automatic use.'
     }
   },
   {

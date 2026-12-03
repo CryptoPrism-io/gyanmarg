@@ -142,17 +142,6 @@ Small consistent gains create exponential results.
 - 1% better daily = 37x better yearly
 - Applies to money, skills, relationships`,
           keyTakeaway: 'Mental models are thinking tools. The more you have, the better you can understand reality.',
-          quiz: {
-            question: 'What mental model suggests you should ask "How would I guarantee failure?" before planning?',
-            options: [
-              'Inertia',
-              'Inversion',
-              'Leverage',
-              'Opportunity Cost',
-            ],
-            correct: 1,
-            explanation: 'Inversion flips the problem - avoiding guaranteed failure paths often reveals the path to success.',
-          },
         },
       },
       {

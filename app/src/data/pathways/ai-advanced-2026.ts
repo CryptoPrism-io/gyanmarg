@@ -143,18 +143,7 @@ Autonomy Levels:
 4. Fully autonomous (rare)
 \`\`\``,
       keyTakeaway: 'AI agents go beyond chatbots by combining planning, tool use, reflection, and memory to autonomously complete multi-step tasks while still requiring human oversight.',
-      actionItem: 'Experiment with an AI agent platform (OpenAI Assistants, Claude with tool use, or AutoGPT). Give it a multi-step task and observe how it plans and executes.',
-      quiz: {
-        question: 'What is the key difference between a chatbot and an AI agent?',
-        options: [
-          'Agents are faster at responding',
-          'Agents can plan, use tools, and iterate autonomously across multiple steps',
-          'Agents use larger language models',
-          'Agents work offline'
-        ],
-        correct: 1,
-        explanation: 'AI agents combine planning, tool use, reflection, and memory to autonomously complete multi-step tasks, unlike chatbots which respond to single queries reactively.'
-      }
+      actionItem: 'Experiment with an AI agent platform (OpenAI Assistants, Claude with tool use, or AutoGPT). Give it a multi-step task and observe how it plans and executes.'
     }
   },
   {
@@ -329,18 +318,7 @@ Vector database (Pinecone, Chroma)
 - Sensitive data handling
 - Human approval workflows`,
       keyTakeaway: 'Building effective AI agents requires orchestrating an LLM brain, tools, memory systems, and planning modules with robust error handling and safety rails.',
-      actionItem: 'Design an agent for a specific use case in your work. Identify: the goal, required tools, memory needs, and what safety rails you\'d implement.',
-      quiz: {
-        question: 'What are the four key components of an AI agent system?',
-        options: [
-          'CPU, RAM, Storage, GPU',
-          'Orchestrator (LLM), Tools, Memory, Planning',
-          'Frontend, Backend, Database, API',
-          'Input, Processing, Output, Feedback'
-        ],
-        correct: 1,
-        explanation: 'AI agents require an orchestrator (LLM) for decision-making, tools for actions, memory for context, and planning modules for multi-step task execution.'
-      }
+      actionItem: 'Design an agent for a specific use case in your work. Identify: the goal, required tools, memory needs, and what safety rails you\'d implement.'
     }
   },
   {
@@ -516,18 +494,7 @@ Solutions: Locking, turn-taking, merge strategies
 - Visualizer creates charts
 - Narrator explains insights`,
       keyTakeaway: 'Multi-agent systems enable complex task completion through specialized agents collaborating via hierarchical, peer, assembly line, or debate patterns.',
-      actionItem: 'Design a multi-agent system for a complex task in your domain. Identify 3-4 specialist roles, their tools, and how they would communicate.',
-      quiz: {
-        question: 'What is the main advantage of the "debate/adversarial" multi-agent pattern?',
-        options: [
-          'It\'s the fastest approach',
-          'Agents arguing different positions help find more accurate or robust answers',
-          'It requires fewer agents',
-          'It doesn\'t need coordination'
-        ],
-        correct: 1,
-        explanation: 'The debate pattern has agents argue different perspectives, which helps surface flaws, consider alternatives, and arrive at more accurate or robust conclusions.'
-      }
+      actionItem: 'Design a multi-agent system for a complex task in your domain. Identify 3-4 specialist roles, their tools, and how they would communicate.'
     }
   },
   {
@@ -668,18 +635,7 @@ Moving from digital to physical world:
 - AI-powered prosthetics
 - Collaborative manufacturing`,
       keyTakeaway: 'AI is extending from conversation to controlling computers visually and into physical robots, though significant challenges remain in safety, real-time operation, and generalization.',
-      actionItem: 'Try Claude\'s computer use feature (if available) or watch demos. Consider: What tasks in your workflow would benefit from AI that can operate your screen?',
-      quiz: {
-        question: 'What is the "sim-to-real" gap in robotics?',
-        options: [
-          'The gap between simple and realistic simulations',
-          'The difficulty of transferring AI trained in simulation to real-world physical environments',
-          'The gap between simulation speed and real-time requirements',
-          'The difference between simulated and real data storage'
-        ],
-        correct: 1,
-        explanation: 'The sim-to-real gap refers to the challenge of transferring AI trained in simulated environments to the real physical world, where conditions differ in subtle but important ways.'
-      }
+      actionItem: 'Try Claude\'s computer use feature (if available) or watch demos. Consider: What tasks in your workflow would benefit from AI that can operate your screen?'
     }
   },
 
@@ -826,18 +782,7 @@ User uploads receipt image
 → Updates accounting system
 \`\`\``,
       keyTakeaway: 'Multi-modal AI models natively understand text, images, audio, and video together, enabling applications from document processing to real-time voice assistants.',
-      actionItem: 'Upload an image to a multi-modal AI (GPT-4o, Claude) and ask it to analyze the image in detail. Try a chart, a document, and a photo to see different capabilities.',
-      quiz: {
-        question: 'What is the advantage of native multi-modal models over multi-step pipelines?',
-        options: [
-          'They are always faster',
-          'They preserve information across modalities without lossy intermediate steps',
-          'They are cheaper to run',
-          'They don\'t require training'
-        ],
-        correct: 1,
-        explanation: 'Native multi-modal models understand all modalities together without converting between them, avoiding information loss that occurs when passing through separate specialized models.'
-      }
+      actionItem: 'Upload an image to a multi-modal AI (GPT-4o, Claude) and ask it to analyze the image in detail. Try a chart, a document, and a photo to see different capabilities.'
     }
   },
   {
@@ -993,18 +938,7 @@ Allocate more thinking time to harder problems:
 ### Self-Improving Reasoning
 Models that learn better reasoning strategies from their successes and failures.`,
       keyTakeaway: 'Reasoning models like o1/o3 dramatically improve AI performance on complex tasks by "thinking" longer before answering, though they trade off latency and cost.',
-      actionItem: 'Compare a standard model and a reasoning model (if accessible) on the same complex problem. Note differences in approach, accuracy, and time taken.',
-      quiz: {
-        question: 'What is the key innovation in reasoning models like o1?',
-        options: [
-          'They are much larger models',
-          'They allocate extended compute time to "think" through problems before answering',
-          'They use special hardware',
-          'They are trained on more data'
-        ],
-        correct: 1,
-        explanation: 'Reasoning models allocate more compute time to work through problems step-by-step before producing an answer, dramatically improving accuracy on complex reasoning tasks.'
-      }
+      actionItem: 'Compare a standard model and a reasoning model (if accessible) on the same complex problem. Note differences in approach, accuracy, and time taken.'
     }
   },
   {
@@ -1168,18 +1102,7 @@ Best of both worlds
 - Evaluation infrastructure
 - Maintenance/retraining`,
       keyTakeaway: 'Fine-tuning customizes AI model behavior and style for specific domains, with LoRA making it efficient, though many use cases are better served by prompt engineering or RAG.',
-      actionItem: 'Evaluate your use case: Would fine-tuning help, or would better prompts or RAG suffice? If fine-tuning seems valuable, identify 10-20 example input/output pairs you\'d use.',
-      quiz: {
-        question: 'What is the main advantage of LoRA over full fine-tuning?',
-        options: [
-          'It produces better results',
-          'It trains only ~0.1% of parameters, making it cheaper while preserving base knowledge',
-          'It works with any model size',
-          'It doesn\'t require any training data'
-        ],
-        correct: 1,
-        explanation: 'LoRA trains small adapter layers (~0.1% of parameters) while keeping the base model frozen, making it much cheaper and preserving the original model\'s general capabilities.'
-      }
+      actionItem: 'Evaluate your use case: Would fine-tuning help, or would better prompts or RAG suffice? If fine-tuning seems valuable, identify 10-20 example input/output pairs you\'d use.'
     }
   },
   {
@@ -1352,18 +1275,7 @@ Route based on complexity.
 - Community fine-tunes
 - Specialized variants`,
       keyTakeaway: 'Open-source AI models like LLaMA 3.1 and Mistral enable running capable AI locally with privacy, cost, and customization benefits, though hardware requirements and setup complexity are trade-offs.',
-      actionItem: 'Install Ollama and run a local model (llama3.1:8b or mistral). Try a conversation and notice the latency and quality compared to cloud APIs.',
-      quiz: {
-        question: 'What is quantization in the context of local AI models?',
-        options: [
-          'Making the model answer faster',
-          'Reducing model size by using lower precision numbers, trading some quality for efficiency',
-          'Encrypting the model weights',
-          'Splitting the model across multiple computers'
-        ],
-        correct: 1,
-        explanation: 'Quantization reduces model size by representing weights with lower precision (e.g., 4-bit instead of 16-bit), allowing larger models to run on consumer hardware with some quality trade-off.'
-      }
+      actionItem: 'Install Ollama and run a local model (llama3.1:8b or mistral). Try a conversation and notice the latency and quality compared to cloud APIs.'
     }
   },
 
@@ -1550,18 +1462,7 @@ Customer support AI:
 - Quality metrics
 - Business impact metrics`,
       keyTakeaway: 'Successful AI implementation requires strategic use case identification, build vs. buy decisions, phased implementation, and clear ROI measurement beyond just technology deployment.',
-      actionItem: 'Identify 3 potential AI use cases in your organization. For each, estimate: implementation effort, expected benefit, and strategic importance. Prioritize based on this analysis.',
-      quiz: {
-        question: 'When should an organization BUILD their own AI solution vs. BUY?',
-        options: [
-          'Always build for lower costs',
-          'Build when it\'s a core competitive advantage with unique data; buy for commodity functionality',
-          'Always buy for faster implementation',
-          'Build only if you have AI PhDs'
-        ],
-        correct: 1,
-        explanation: 'Build when the AI capability represents core competitive advantage with unique data; buy when it\'s standard functionality where speed to market and proven solutions matter more.'
-      }
+      actionItem: 'Identify 3 potential AI use cases in your organization. For each, estimate: implementation effort, expected benefit, and strategic importance. Prioritize based on this analysis.'
     }
   },
   {
@@ -1724,18 +1625,7 @@ Technical Implementation
 - Incident reporting
 - Regular re-evaluation`,
       keyTakeaway: 'Responsible AI requires addressing bias, privacy, misinformation, and safety through intentional practices including red teaming, evaluation standards, governance, and regulatory compliance.',
-      actionItem: 'For an AI system you use or develop, create a simple ethical checklist: What biases might exist? What privacy concerns? What could go wrong? How would you know?',
-      quiz: {
-        question: 'What is the "alignment problem" in AI safety?',
-        options: [
-          'Making sure AI code runs without errors',
-          'Making AI systems actually do what humans want them to do',
-          'Aligning AI with computer hardware',
-          'Making multiple AI systems work together'
-        ],
-        correct: 1,
-        explanation: 'The alignment problem refers to the challenge of making AI systems that actually do what humans want - including handling specification gaming, goal misgeneralization, and reward hacking.'
-      }
+      actionItem: 'For an AI system you use or develop, create a simple ethical checklist: What biases might exist? What privacy concerns? What could go wrong? How would you know?'
     }
   },
   {
@@ -1904,18 +1794,7 @@ The AI field offers diverse career opportunities across technical and non-techni
 - Network continuously
 - Embrace change`,
       keyTakeaway: 'AI careers span technical (ML engineers, researchers) and non-technical (ethics, product) roles, with skills development requiring 6-12+ months of focused learning and portfolio building.',
-      actionItem: 'Identify which AI career path interests you most. Create a 6-month learning plan with specific courses, projects, and networking goals.',
-      quiz: {
-        question: 'What is the recommended first step for someone without a CS background breaking into AI?',
-        options: [
-          'Immediately start with deep learning theory',
-          'Start with AI applications (prompting, tools), then learn Python basics',
-          'Get a PhD in machine learning',
-          'Apply directly for ML engineer roles'
-        ],
-        correct: 1,
-        explanation: 'Those without CS background should start by using AI tools and prompting to understand capabilities, then learn Python basics before gradually going deeper into technical ML concepts.'
-      }
+      actionItem: 'Identify which AI career path interests you most. Create a 6-month learning plan with specific courses, projects, and networking goals.'
     }
   },
   {
@@ -2076,18 +1955,7 @@ The one constant: Change will be faster than expected in some areas, slower in o
 
 Stay curious. Stay adaptable. Stay engaged.`,
       keyTakeaway: 'AI 2025-2030 will bring agentic systems, native multimodality, and enterprise adoption as near-certainties, while AGI timelines remain debated and human skills in judgment, creativity, and relationships remain valuable.',
-      actionItem: 'Write your personal 2025-2027 AI strategy: How will you use AI in your work? What skills will you develop? What opportunities will you pursue? Review and update quarterly.',
-      quiz: {
-        question: 'What career strategy is recommended for the AI-transformed future?',
-        options: [
-          'Focus only on technical AI skills',
-          'Avoid AI entirely',
-          'Develop AI fluency plus human skills like complex problem framing, relationship building, and ethical judgment',
-          'Wait until AI stabilizes'
-        ],
-        correct: 2,
-        explanation: 'The recommended strategy combines AI fluency (working effectively with AI) with uniquely human skills that AI struggles with: complex problem framing, cross-domain synthesis, relationship building, and ethical judgment.'
-      }
+      actionItem: 'Write your personal 2025-2027 AI strategy: How will you use AI in your work? What skills will you develop? What opportunities will you pursue? Review and update quarterly.'
     }
   }
 ];

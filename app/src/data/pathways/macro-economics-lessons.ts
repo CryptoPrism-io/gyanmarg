@@ -273,31 +273,6 @@ Investors who heeded the signal reduced equity exposure, avoided the 2022 crash,
     }
   },
   {
-    id: "macro-004",
-    title: "Quiz: Central Banks & Yield Curves",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of central bank policy and yield curve interpretation.",
-      mainContent: `## Knowledge Check
-
-Central banks and the yield curve are the foundation of macro analysis. Let's verify you've mastered these critical concepts.`,
-      keyTakeaway: "Understanding monetary policy and yield curve signals gives you a significant edge in market timing.",
-      quiz: {
-        question: "The Federal Reserve raises interest rates from 0.5% to 5% over 18 months to combat inflation. Simultaneously, the 10-year Treasury yield rises from 1.5% to only 4%. What does this signal?",
-        options: [
-          "Strong economic growth expectations and no recession risk",
-          "Yield curve inversion and potential recession ahead",
-          "Inflation is under control and rate hikes are working",
-          "International investors are fleeing US Treasuries"
-        ],
-        correct: 1,
-        explanation: "When short-term rates (controlled by the Fed) rise faster than long-term rates, the curve flattens and potentially inverts. If the 2-year yield is near 5% (tracking Fed Funds) but the 10-year is only 4%, you have inversion -- short rates above long rates. This is the classic recession warning: the bond market expects the Fed will eventually need to cut rates due to economic weakness, driving long yields down despite high current short rates."
-      }
-    }
-  },
-  {
     id: "macro-005",
     title: "Economic Indicators: Reading the Data Flow",
     type: "concept",
@@ -514,31 +489,6 @@ Argentina's peso collapsed from 20 per dollar in 2018 to 350 in 2023 -- a 94% lo
     }
   },
   {
-    id: "macro-007",
-    title: "Quiz: Economic Indicators & Currency",
-    type: "quiz",
-    duration: 8,
-    xpReward: 100,
-    content: {
-      overview: "Test your understanding of economic data interpretation and currency dynamics.",
-      mainContent: `## Assess Your Macro Knowledge
-
-Economic indicators and currency movements are the language of macro investing. Let's ensure you're fluent.`,
-      keyTakeaway: "Reading data releases and understanding currency impacts separates macro-aware investors from the herd.",
-      quiz: {
-        question: "The Federal Reserve raises interest rates to 5% while the European Central Bank keeps rates at 2%. Simultaneously, the US dollar strengthens 10% vs. the euro. What is the likely impact on a US company earning 40% of revenue from Europe?",
-        options: [
-          "Positive -- higher interest rates boost profitability",
-          "Negative -- European revenues translate to fewer dollars",
-          "Neutral -- currency effects are offset by interest rates",
-          "Positive -- stronger dollar reduces import costs"
-        ],
-        correct: 1,
-        explanation: "When the dollar strengthens vs. the euro, European revenues (earned in euros) translate to fewer dollars when repatriated. If the company earned €100M and the exchange rate moves from $1.10/euro to $1.00/euro, that revenue falls from $110M to $100M -- a $10M hit purely from currency. This is why US multinationals often underperform during strong dollar periods, despite strong overseas sales growth in local currencies."
-      }
-    }
-  },
-  {
     id: "macro-008",
     title: "Building a Macro Framework: Putting It All Together",
     type: "exercise",
@@ -732,17 +682,6 @@ In response to the 2008 financial crisis and subsequent economic downturns, cent
 This level will delve into how these tools work, their impact on the economy, and the challenges central banks face in their critical mission.`,
       keyTakeaway: 'Monetary policy, conducted by independent central banks, aims to manage the economy through controlling money and credit to achieve goals like price stability and full employment.',
       actionItem: 'Research the central bank of your home country or a country you\'re interested in. Identify its primary mandate(s) and its current leader.',
-      quiz: {
-        question: 'What are the two primary macroeconomic goals often targeted by central banks through monetary policy?',
-        options: [
-          'Price stability and maximum sustainable employment',
-          'Government budget balance and trade surplus',
-          'Income equality and environmental protection',
-          'Low taxes and high government spending',
-        ],
-        correct: 0,
-        explanation: 'Central banks like the Federal Reserve typically aim for price stability (low and stable inflation) and maximum sustainable employment as their core objectives, forming their "dual mandate."',
-      },
     },
   },
   {
@@ -784,17 +723,6 @@ Post-2008, the Fed introduced **Interest on Reserve Balances (IORB)**. This is t
 Understanding these mechanics is crucial for grasping how the Fed steers the economy and impacts financial markets.`,
       keyTakeaway: 'The Federal Reserve uses tools like the federal funds rate target, discount rate, and interest on reserve balances (IORB) to influence short-term interest rates and manage the money supply.',
       actionItem: 'Track the next Federal Open Market Committee (FOMC) meeting date. Before the meeting, try to predict whether they will raise, lower, or keep the federal funds rate target steady, based on recent economic news.',
-      quiz: {
-        question: 'Which of the following Federal Reserve tools is used to directly influence the interest rate at which commercial banks lend their excess reserves to each other overnight?',
-        options: [
-          'The federal funds rate target',
-          'The discount rate',
-          'Reserve requirements',
-          'Quantitative easing',
-        ],
-        correct: 0,
-        explanation: 'The federal funds rate is the target interest rate for overnight lending between banks. The Fed uses various operations, including Interest on Reserve Balances and open market operations, to guide the actual federal funds rate toward this target.',
-      },
     },
   },
   {
@@ -842,17 +770,6 @@ Perhaps one of the most powerful channels is the impact on economic agents' expe
 The effectiveness and speed of these channels can vary depending on economic conditions, financial market structure, and public confidence in the central bank.`,
       keyTakeaway: 'Monetary policy transmits its effects to the real economy through multiple channels, including market interest rates, asset prices, exchange rates, credit availability, and economic expectations.',
       actionItem: 'Imagine the Federal Reserve suddenly cuts its policy rate significantly. Trace the likely impact through each of the five transmission channels discussed, considering how it might affect your personal finances or a business you know.',
-      quiz: {
-        question: 'Which of the following is NOT considered a primary channel of the interest rate transmission mechanism?',
-        options: [
-          'Market interest rates (e.g., mortgages, business loans)',
-          'Asset prices (e.g., stocks, housing)',
-          'Exchange rates (e.g., currency appreciation/depreciation)',
-          'Government tax revenue collection',
-        ],
-        correct: 3,
-        explanation: 'While monetary policy can indirectly affect government revenue through economic growth, government tax revenue collection is primarily a component of fiscal policy, not a direct channel of monetary policy transmission.',
-      },
     },
   },
   {
@@ -901,17 +818,6 @@ The Federal Reserve implemented several rounds of QE following the 2008 crisis (
 QE fundamentally altered the way central banks operate and remains a critical tool in their arsenal for managing severe economic crises.`,
       keyTakeaway: 'Quantitative Easing (QE) is an unconventional monetary policy where central banks buy long-term assets to lower long-term interest rates and inject liquidity, primarily used when short-term rates hit the zero lower bound.',
       actionItem: 'Research the history of Quantitative Easing in the U.S. or the Eurozone. Identify the periods when it was implemented and try to find a news article from that time discussing its intended effects or initial market reactions.',
-      quiz: {
-        question: 'What is the primary objective of Quantitative Easing (QE) when a central bank implements it?',
-        options: [
-          'To directly increase government spending and reduce taxes',
-          'To lower long-term interest rates and inject liquidity into the financial system',
-          'To raise the short-term policy interest rate to combat inflation',
-          'To directly regulate the prices of consumer goods and services',
-        ],
-        correct: 1,
-        explanation: 'QE is used to lower long-term interest rates by purchasing long-term assets, thereby stimulating investment and consumption, and to increase liquidity in the banking system, especially when short-term rates are already near zero.',
-      },
     },
   },
   {
@@ -952,17 +858,6 @@ When analyzing a central bank's statement (like the Federal Open Market Committe
 By carefully dissecting these communications, analysts, investors, and policymakers gain insights into the central bank's thinking and the likely trajectory of monetary policy.`,
       keyTakeaway: 'Central bank statements provide crucial insights into economic assessments, policy decisions, and future intentions (forward guidance), which are vital for market participants and economic forecasting.',
       actionItem: 'Find the most recent FOMC statement (or the latest monetary policy statement from the central bank of your choice). Read through it and identify specific phrases related to inflation, employment, and any forward guidance about future interest rate policy.',
-      quiz: {
-        question: 'What is "forward guidance" in the context of central bank communication?',
-        options: [
-          'A directive from the government telling the central bank what to do next.',
-          'A central bank\'s announcement of its likely future monetary policy path, often conditioned on economic outcomes.',
-          'A historical review of past monetary policy decisions and their effects.',
-          'A prediction of stock market movements based on economic data.',
-        ],
-        correct: 1,
-        explanation: 'Forward guidance is a communication strategy where central banks provide indications about the future direction of monetary policy, often tied to specific economic conditions, to influence market expectations and enhance policy effectiveness.',
-      },
     },
   },
   {
@@ -1009,17 +904,6 @@ Research by economists like Alberto Alesina and Lawrence Summers in the 1990s de
 The interplay of these elements defines how modern central banks manage the delicate balance between economic growth and price stability.`,
       keyTakeaway: 'Central banks use tightening cycles (raising rates, QT) to control inflation within a framework of inflation targeting, with their independence being crucial for credibility and long-term economic stability.',
       actionItem: 'Compare the stated inflation target and recent inflation performance of two different central banks (e.g., the Federal Reserve and the European Central Bank). How have their approaches or outcomes differed recently?',
-      quiz: {
-        question: 'What is the primary objective of a central bank initiating a "tightening cycle"?',
-        options: [
-          'To stimulate economic growth and reduce unemployment',
-          'To combat high or rising inflation and prevent the economy from overheating',
-          'To increase government spending and reduce taxes',
-          'To directly regulate the prices of individual goods and services',
-        ],
-        correct: 1,
-        explanation: 'A tightening cycle involves raising interest rates and potentially reducing the central bank\'s balance sheet, specifically to cool an overheating economy and bring inflation back down to its target level.',
-      },
     },
   },
   {
@@ -1059,17 +943,6 @@ Economies are constantly evolving, with changes in technology, demographics, and
 These challenges underscore why central banking is as much an art as it is a science, requiring constant adaptation, careful judgment, and robust communication.`,
       keyTakeaway: 'Central banks face inherent challenges such as policy lags, data dependency, global spillovers, political pressures, and balancing multiple objectives, making their role incredibly complex and demanding.',
       actionItem: 'Consider a recent major economic event (e.g., a supply chain shock, a sudden surge in energy prices). How might this event have complicated the central bank\'s ability to achieve its inflation and employment mandates? What trade-offs might they have faced?',
-      quiz: {
-        question: 'Which of the following is a significant challenge faced by central banks in conducting monetary policy?',
-        options: [
-          'The ability to perfectly predict future economic conditions with real-time data.',
-          'The absence of any political pressure on their decision-making process.',
-          'Long and variable lags between policy actions and their full economic effects.',
-          'A simple, one-size-fits-all solution for all economic problems.',
-        ],
-        correct: 2,
-        explanation: 'Monetary policy operates with significant time lags, meaning the full impact of a central bank\'s decision is not felt immediately, making it challenging to time policy effectively and requiring forward-looking judgment based on imperfect data.',
-      },
     },
   },
   {
@@ -1115,17 +988,6 @@ Considering the tools and challenges we've discussed, you need to formulate a mo
 There is no single "correct" answer, but a well-reasoned justification based on economic principles and the central bank's mandate is paramount. Consider the historical responses to similar situations, such as the aggressive rate hikes by Paul Volcker's Fed in the late 1970s, which ultimately broke the back of inflation but at the cost of a severe recession.`,
       keyTakeaway: 'In a stagflation scenario, central banks face a critical dilemma of balancing inflation control with employment support, requiring careful policy choices, clear communication, and an understanding of inherent trade-offs.',
       actionItem: 'Formulate a detailed monetary policy plan for the Central Bank of Economia. Justify your choices for interest rates, balance sheet actions, and communication strategy, explicitly addressing the trade-offs involved in managing stagflation.',
-      quiz: {
-        question: 'In a stagflation scenario (high inflation, high unemployment, stagnant growth), if a central bank decides to primarily focus on bringing down inflation, what is the most likely immediate action it would take with its policy interest rate?',
-        options: [
-          'Significantly lower the policy interest rate to stimulate growth.',
-          'Hold the policy interest rate steady to observe further data.',
-          'Significantly raise the policy interest rate to curb demand.',
-          'Introduce a new program of quantitative easing to increase liquidity.',
-        ],
-        correct: 2,
-        explanation: 'To combat high inflation, a central bank would typically raise its policy interest rate to make borrowing more expensive, thereby reducing aggregate demand. This action, however, risks further dampening economic growth and potentially increasing unemployment, highlighting the stagflation dilemma.',
-      },
     },
   },
 ];
@@ -1170,17 +1032,6 @@ Understanding how these tools are deployed and their potential effects is crucia
 `,
       keyTakeaway: 'Fiscal policy involves government spending and taxation decisions aimed at influencing economic activity, particularly aggregate demand and the business cycle.',
       actionItem: 'Research a recent fiscal policy decision made by your country\'s government. Identify whether it was primarily a spending measure or a tax measure, and what its stated economic goal was.',
-      quiz: {
-        question: 'Which of the following best describes the primary goal of fiscal policy?',
-        options: [
-          'To influence aggregate demand and stabilize the economy through government spending and taxation.',
-          'To control the money supply and interest rates to manage inflation.',
-          'To regulate international trade and currency exchange rates.',
-          'To manage the national debt by reducing government expenditures only.',
-        ],
-        correct: 0,
-        explanation: 'Fiscal policy primarily uses government spending and taxation to influence overall demand in the economy, aiming for goals like full employment, price stability, and economic growth. Controlling the money supply is monetary policy, and managing trade is part of international economic policy.',
-      },
     },
   },
   {
@@ -1221,17 +1072,6 @@ Understanding the fiscal multiplier is crucial for policymakers. It helps them e
 **Key Takeaway**: The fiscal multiplier demonstrates how an initial change in government spending or taxation can generate a larger change in GDP, with its magnitude largely determined by the marginal propensity to consume and various economic conditions.`,
       keyTakeaway: 'The fiscal multiplier describes how an initial change in government spending or taxation can lead to a magnified change in GDP, influenced primarily by the Marginal Propensity to Consume (MPC).',
       actionItem: 'Calculate the spending multiplier if the MPC in an economy is 0.6, 0.7, and 0.9. Reflect on how a small change in MPC can significantly alter the overall impact of fiscal policy.',
-      quiz: {
-        question: 'If the Marginal Propensity to Consume (MPC) is 0.8, what is the value of the simple spending multiplier?',
-        options: [
-          '5',
-          '4',
-          '2.5',
-          '1.25',
-        ],
-        correct: 0,
-        explanation: 'The simple spending multiplier is calculated as 1 / (1 - MPC). If MPC = 0.8, then the multiplier = 1 / (1 - 0.8) = 1 / 0.2 = 5.',
-      },
     },
   },
   {
@@ -1280,17 +1120,6 @@ While moderate debt can be managed, especially if it funds productive investment
 **Key Takeaway**: A budget deficit is a single-year shortfall of government revenue relative to spending, while government debt is the accumulated total of past deficits, with both having significant implications for economic stability and future generations.`,
       keyTakeaway: 'A budget deficit is a yearly shortfall of government revenue, while government debt is the cumulative total of these shortfalls over time, with both influencing economic stability and future fiscal capacity.',
       actionItem: 'Find the current national debt and budget deficit for your country. Compare these figures to previous years and consider what factors might be contributing to their trends.',
-      quiz: {
-        question: 'Which of the following statements accurately distinguishes between a budget deficit and government debt?',
-        options: [
-          'A budget deficit is the annual shortfall of government revenue, while government debt is the cumulative sum of past deficits.',
-          'A budget deficit refers to the total amount of money a government owes, while government debt is the annual excess of spending over revenue.',
-          'Both terms refer to the same concept: the total amount a government spends in a year.',
-          'A budget deficit is only caused by increased government spending, whereas government debt is only caused by reduced tax revenue.',
-        ],
-        correct: 0,
-        explanation: 'A budget deficit is a flow concept, representing the difference between government spending and revenue in a single fiscal year. Government debt, on the other hand, is a stock concept, representing the accumulated total of all past deficits (minus surpluses) that the government owes.',
-      },
     },
   },
   {
@@ -1333,17 +1162,6 @@ Empirical evidence on the effectiveness of each approach is mixed and highly dep
 **Key Takeaway**: Keynesian policy advocates for government stimulus during downturns to boost demand, while austerity prioritizes reducing debt through spending cuts, with both approaches having distinct theoretical foundations and economic implications.`,
       keyTakeaway: 'Keynesian policy promotes active government intervention with spending and tax adjustments to stabilize the economy, especially during recessions, whereas austerity focuses on reducing government debt through spending cuts and tax increases.',
       actionItem: 'Research a country that implemented significant austerity measures after the 2008 financial crisis (e.g., Greece, UK). Analyze the immediate economic impacts (GDP, unemployment) and the long-term consequences of these policies.',
-      quiz: {
-        question: 'Which of the following is a core tenet of austerity measures?',
-        options: [
-          'Prioritizing the reduction of government debt through spending cuts and/or tax increases.',
-          'Increasing government spending during recessions to stimulate aggregate demand.',
-          'Lowering interest rates to encourage private investment and consumption.',
-          'Implementing widespread tax cuts without corresponding spending reductions.',
-        ],
-        correct: 0,
-        explanation: 'Austerity measures are fiscal policies primarily focused on reducing government budget deficits and national debt. This is typically achieved through sharp cuts in government spending, increases in taxes, or a combination of both, in contrast to Keynesian stimulus which aims to boost demand.',
-      },
     },
   },
   {
@@ -1386,17 +1204,6 @@ Consider an economy experiencing a sharp economic downturn, characterized by ris
 **Key Takeaway**: Automatic stabilizers automatically adjust government spending and taxation to counteract economic fluctuations, while discretionary fiscal stimulus involves deliberate policy decisions like new spending programs or tax cuts to address specific economic conditions.`,
       keyTakeaway: 'Automatic stabilizers are built-in government programs that automatically adjust to economic conditions, while discretionary fiscal stimulus involves active, legislative decisions to influence the economy.',
       actionItem: 'For each of the three scenarios in the main content, identify whether it represents an automatic stabilizer or a discretionary fiscal stimulus. Explain your reasoning for each.',
-      quiz: {
-        question: 'Which of the following is an example of an automatic stabilizer in action?',
-        options: [
-          'During a recession, more people become eligible for unemployment benefits, increasing government payouts.',
-          'The government passes a new law to build several major highways to create jobs.',
-          'The central bank lowers interest rates to encourage borrowing and investment.',
-          'A presidential executive order reduces corporate tax rates for a specific industry.',
-        ],
-        correct: 0,
-        explanation: 'Unemployment benefits are an automatic stabilizer because they automatically increase government spending during a recession without the need for new legislation. The other options represent discretionary fiscal policy (highway construction, corporate tax cuts) or monetary policy (lowering interest rates).',
-      },
     },
   },
   {
@@ -1442,17 +1249,6 @@ Proponents of MMT, such as economists Stephanie Kelton and L. Randall Wray, argu
 **Key Takeaway**: Sovereign debt crises occur when governments lose investor confidence and struggle to repay debt, while Modern Monetary Theory (MMT) proposes that sovereign currency issuers cannot default and should use fiscal policy to achieve full employment, with inflation as the primary constraint.`,
       keyTakeaway: 'Sovereign debt crises arise from a government\'s inability or unwillingness to service its debt, contrasting with Modern Monetary Theory (MMT), which posits that a currency-issuing government is not financially constrained and can spend to achieve full employment, limited only by inflation.',
       actionItem: 'Research a country that has experienced hyperinflation in its history. Analyze the role of government spending and currency printing in contributing to that hyperinflation, and compare it to MMT\'s claims about inflation as the primary constraint.',
-      quiz: {
-        question: 'According to Modern Monetary Theory (MMT), what is the primary constraint on government spending for a country that issues its own fiat currency?',
-        options: [
-          'The availability of real resources and the risk of inflation.',
-          'The amount of tax revenue collected by the government.',
-          'The national debt ceiling set by legislative bodies.',
-          'The willingness of foreign investors to buy government bonds.',
-        ],
-        correct: 0,
-        explanation: 'MMT argues that a sovereign currency issuer can always create money to meet its obligations, so financial constraints like tax revenue or debt ceilings are not the primary limits. Instead, the real constraint is the availability of resources in the economy; if spending exceeds productive capacity, it will lead to inflation.',
-      },
     },
   },
   {
@@ -1486,17 +1282,6 @@ Ultimately, effective fiscal policy requires a nuanced understanding of economic
 **Key Takeaway**: Fiscal policy involves complex trade-offs between short-term economic stabilization and long-term debt sustainability, compounded by political considerations, implementation lags, and evolving economic theories like MMT.`,
       keyTakeaway: 'Fiscal policy decisions require navigating complex trade-offs between immediate economic stabilization and long-term fiscal sustainability, often influenced by political factors, implementation challenges, and diverse economic theories.',
       actionItem: 'Consider a current economic challenge (e.g., high inflation, potential recession) in your country. Based on what you\'ve learned, outline one Keynesian fiscal response and one austerity-focused response. Briefly explain the potential pros and cons of each in this specific context.',
-      quiz: {
-        question: 'Which of the following best describes a key challenge in implementing effective discretionary fiscal policy?',
-        options: [
-          'The presence of significant recognition, legislative, and implementation lags.',
-          'The inability of governments to influence aggregate demand through spending or taxation.',
-          'The automatic stabilization effects always being too strong or too weak.',
-          'The complete absence of political considerations in fiscal decision-making.',
-        ],
-        correct: 0,
-        explanation: 'Discretionary fiscal policy is often hampered by various lags. It takes time to recognize an economic problem (recognition lag), for policymakers to agree on and pass legislation (legislative lag), and for the implemented policy to have its full effect on the economy (implementation lag).',
-      },
     },
   },
   {
@@ -1535,17 +1320,6 @@ As an independent economic advisor, you must evaluate these proposals. There are
 **Key Takeaway**: Navigating a stagflationary environment with high debt requires a careful balancing act, considering the immediate needs for growth and employment against the risks of worsening inflation and unsustainable public finances, with different economic theories offering contrasting approaches.`,
       keyTakeaway: 'The Republic of Aethel\'s stagflation scenario highlights the complex trade-offs in fiscal policy, where addressing high inflation, stagnant growth, and rising debt requires weighing Keynesian stimulus against austerity, or considering MMT\'s alternative approach to government finance.',
       actionItem: 'Analyze each group\'s proposal for Aethel, considering the potential impacts on inflation, unemployment, GDP growth, and government debt. Which group\'s approach do you think is most appropriate for Aethel\'s situation, and why? What are the biggest risks of your chosen approach?',
-      quiz: {
-        question: 'Considering Aethel\'s stagflation scenario (high inflation, low growth, high unemployment, high debt), what is the most significant trade-off the government faces when choosing between Group A\'s (Keynesian) and Group B\'s (Austerity) proposals?',
-        options: [
-          'The trade-off between stimulating economic growth and employment versus controlling inflation and reducing debt.',
-          'The trade-off between increasing exports and decreasing imports.',
-          'The trade-off between short-term interest rates and long-term bond yields.',
-          'The trade-off between supporting domestic industries and promoting free trade.',
-        ],
-        correct: 0,
-        explanation: 'Group A\'s Keynesian stimulus aims to boost growth and employment but risks exacerbating inflation and increasing debt. Group B\'s austerity aims to curb inflation and reduce debt but risks deepening the recession and increasing unemployment. This highlights the core trade-off between managing the business cycle and ensuring fiscal sustainability in a stagflationary environment.',
-      },
     },
   },
 ];
@@ -1581,17 +1355,6 @@ Understanding these concepts is crucial because they influence everything from i
 **Key Concept**: Inflation is the rate at which the general level of prices for goods and services is rising, and subsequently, purchasing power is falling. Deflation is the opposite: a general decline in prices and an increase in purchasing power.`,
       keyTakeaway: 'Inflation is the decrease in money\'s purchasing power due to rising prices, while deflation is the increase in purchasing power due to falling prices, with both having significant economic consequences.',
       actionItem: 'Observe the prices of a few common items you buy regularly (e.g., coffee, groceries, gasoline). How have they changed over the past year? Reflect on whether you\'ve noticed inflation or deflation in your daily life.',
-      quiz: {
-        question: 'Which of the following best describes inflation?',
-        options: [
-          'A sustained increase in the general price level of goods and services.',
-          'A decrease in the overall supply of money in an economy.',
-          'An increase in the value of a country\'s currency relative to others.',
-          'A temporary surge in prices due to seasonal demand.',
-        ],
-        correct: 0,
-        explanation: 'Inflation is defined as a sustained increase in the general price level, which means that money\'s purchasing power decreases over time. The other options describe different economic phenomena.',
-      },
     },
   },
   {
@@ -1630,17 +1393,6 @@ Beyond CPI, other indices provide a broader or more specific view of price chang
 **Key Takeaway**: The Consumer Price Index (CPI) is the primary tool for measuring inflation by tracking the cost of a fixed basket of goods, but it faces challenges like substitution and quality bias, leading economists to also consider measures like the PCE Price Index.`,
       keyTakeaway: 'Explore the fundamental concepts of inflation and deflation, understanding their impact on purchasing power and economic stability.',
       actionItem: 'Find the latest CPI report for your country (e.g., from the BLS in the US, Eurostat for Europe). Identify the annual inflation rate and which categories (e.g., food, energy, housing) contributed most to the change.',
-      quiz: {
-        question: 'Which of the following is a limitation of the Consumer Price Index (CPI)?',
-        options: [
-          'It accurately reflects consumer substitution towards cheaper goods when prices rise.',
-          'It tends to understate the true cost of living increases due to quality improvements.',
-          'It may overstate inflation because it doesn\'t fully account for consumer substitution or quality improvements.',
-          'It only measures price changes for a select few luxury items.',
-        ],
-        correct: 2,
-        explanation: 'The CPI has limitations such as substitution bias (consumers switch to cheaper goods) and quality bias (goods improve over time), both of which can lead to an overstatement of the true increase in the cost of living if not adequately adjusted for.',
-      },
     },
   },
   {
@@ -1680,17 +1432,6 @@ Understanding whether inflation is demand-pull or cost-push is vital for central
 **Key Takeaway**: Demand-pull inflation is caused by excessive aggregate demand, while cost-push inflation results from increased production costs, both leading to higher prices but requiring different policy responses.`,
       keyTakeaway: 'Learn how inflation is measured using key indicators like the Consumer Price Index (CPI) and understand the nuances and limitations of these metrics.',
       actionItem: 'Read a recent economic news article about inflation. Try to identify whether the reported inflationary pressures are primarily demand-pull (e.g., strong consumer spending, government stimulus) or cost-push (e.g., supply chain issues, rising energy costs).',
-      quiz: {
-        question: 'Which scenario is most likely to cause cost-push inflation?',
-        options: [
-          'A significant increase in government spending during a period of full employment.',
-          'A sudden global shortage of microchips, leading to higher production costs for electronics.',
-          'The central bank sharply cuts interest rates, making borrowing much cheaper.',
-          'Consumers experience a surge in confidence and dramatically increase their spending on luxury goods.',
-        ],
-        correct: 1,
-        explanation: 'A global shortage of microchips represents a supply shock that increases the cost of a key input for many industries. Businesses facing these higher costs will likely pass them on to consumers through higher prices, which is the definition of cost-push inflation. The other options describe scenarios that would primarily lead to demand-pull inflation.',
-      },
     },
   },
   {
@@ -1730,17 +1471,6 @@ The common thread in nearly all hyperinflationary episodes is a drastic increase
 **Key Takeaway**: Wage-price spirals create a dangerous feedback loop of rising wages and prices, while hyperinflation, often caused by excessive money printing, leads to a catastrophic loss of currency value and economic collapse, as seen in historical cases like Weimar Germany and Zimbabwe.`,
       keyTakeaway: 'Differentiate between demand-pull and cost-push inflation, understanding the distinct economic forces that drive each type of price increase.',
       actionItem: 'Research the current economic situation in a country that has experienced or is currently experiencing high inflation (e.g., Turkey, Argentina, Venezuela). Identify specific policies or events that are contributing to the inflationary pressures.',
-      quiz: {
-        question: 'Which of the following is a primary cause of hyperinflation?',
-        options: [
-          'A sudden increase in consumer savings and reduced spending.',
-          'A central bank significantly reducing the money supply to combat inflation.',
-          'Governments financing large expenditures by printing excessive amounts of money.',
-          'A global economic recession leading to decreased aggregate demand.',
-        ],
-        correct: 2,
-        explanation: 'Hyperinflation is almost always caused by governments printing excessive amounts of money to finance their spending, particularly when they cannot raise sufficient tax revenue or borrow from markets. This rapid increase in the money supply devalues the currency, leading to an exponential rise in prices.',
-      },
     },
   },
   {
@@ -1775,17 +1505,6 @@ After years of stagnant wages, a coalition of powerful labor unions successfully
 By breaking down each scenario, you can better understand the underlying economic mechanisms at play and anticipate the likely inflationary outcomes. This analytical skill is vital for investors, business leaders, and policymakers alike.`,
       keyTakeaway: 'Analyzing inflationary scenarios involves identifying whether price increases are primarily driven by excessive aggregate demand (demand-pull) or rising production costs (cost-push), often recognizing that both can be present simultaneously.',
       actionItem: 'Choose one of the scenarios above and write a short paragraph explaining how a central bank might respond to mitigate the inflationary pressures, considering the specific type of inflation identified.',
-      quiz: {
-        question: 'A country experiences a sudden and widespread increase in minimum wage, combined with a severe drought impacting agricultural output. What types of inflation are most likely to occur?',
-        options: [
-          'Primarily demand-pull inflation.',
-          'Primarily cost-push inflation.',
-          'A combination of demand-pull and cost-push inflation.',
-          'Neither inflation nor deflation, as the effects would cancel out.',
-        ],
-        correct: 2,
-        explanation: 'The increased minimum wage represents a rise in labor costs for businesses, a classic cause of cost-push inflation. The severe drought impacting agricultural output is a supply shock that increases the cost of food, also leading to cost-push inflation. While the minimum wage increase could also boost demand, the primary drivers here are cost-related, making it a combination, with strong cost-push elements. However, an increase in minimum wage can also boost overall purchasing power for lower-income households, which can contribute to demand-pull pressure.',
-      },
     },
   },
   {
@@ -1821,17 +1540,6 @@ Understanding inflation expectations is paramount for central banks, as managing
 **Key Takeaway**: Deflation is dangerous because it encourages delayed consumption, increases real debt burdens, and can lead to a damaging spiral, while stable and anchored inflation expectations, fostered by central bank credibility, are crucial for economic stability and effective monetary policy.`,
       keyTakeaway: 'Apply your knowledge of demand-pull and cost-push inflation to analyze various economic scenarios and predict their likely inflationary impact.',
       actionItem: 'Research a country that has recently experienced deflation (e.g., Japan, parts of the Eurozone). What were the main causes, and what actions did its central bank take to combat it?',
-      quiz: {
-        question: 'Why is deflation generally considered more dangerous than moderate inflation by economists?',
-        options: [
-          'It encourages consumers to spend more, leading to overheating of the economy.',
-          'It increases the real burden of debt and can lead to a harmful deflationary spiral.',
-          'It makes exports cheaper, boosting a country\'s trade surplus unsustainably.',
-          'It simplifies economic planning by making future prices predictable.',
-        ],
-        correct: 1,
-        explanation: 'Deflation increases the real value of debt, making it harder for debtors to repay and potentially leading to widespread defaults. It also encourages delayed consumption, which reduces aggregate demand, leading to lower production, job losses, and a self-reinforcing "deflationary spiral" that is very difficult to escape.',
-      },
     },
   },
   {
@@ -1868,17 +1576,6 @@ Ultimately, the central bank's role is a continuous tightrope walk, requiring ca
 **Key Takeaway**: Central banks aim for price stability, typically a low positive inflation rate, navigating the risks of both destructive high inflation and economically damaging deflation, while balancing policy trade-offs and maintaining credibility to anchor inflation expectations.`,
       keyTakeaway: 'Understand why deflation can be more economically damaging than inflation and explore the critical role of inflation expectations and central bank credibility in economic stability.',
       actionItem: 'Imagine you are the head of a central bank. An unexpected global event causes both supply chain disruptions (cost-push) and a surge in consumer savings (potential demand-pull). What would be your immediate policy considerations?',
-      quiz: {
-        question: 'What is the primary goal of central banks regarding inflation and deflation?',
-        options: [
-          'To achieve the lowest possible inflation rate, ideally zero.',
-          'To promote moderate deflation to increase consumer purchasing power.',
-          'To maintain price stability, typically a low, stable, and positive inflation rate.',
-          'To prioritize economic growth at all costs, regardless of inflation levels.',
-        ],
-        correct: 2,
-        explanation: 'Central banks aim for price stability, which generally means maintaining a low, stable, and positive inflation rate (e.g., 2%). This avoids the dangers of both high inflation (eroding purchasing power) and deflation (stifling economic activity and increasing real debt burdens), creating an environment conducive to sustainable economic growth.',
-      },
     },
   },
   {
@@ -1922,17 +1619,6 @@ Based on this scenario, analyze the current inflationary environment in Aethelga
 This challenge requires you to integrate concepts from all the lessons in this level. There isn't one single "right" answer, but rather a well-reasoned and evidence-based analysis. This kind of multi-faceted problem-solving is what macroeconomists do every day.`,
       keyTakeaway: 'Analyzing complex inflationary scenarios requires identifying multiple demand-pull and cost-push drivers, assessing the risks of unanchored expectations and spirals, and understanding the central bank\'s trade-offs in restoring price stability.',
       actionItem: 'Write a brief analysis (2-3 paragraphs) addressing the three points of the challenge (identifying drivers, assessing risks, considering the central bank\'s dilemma).',
-      quiz: {
-        question: 'In the "Post-Global Shock" economy of Aethelgard, which factor primarily contributes to **demand-pull** inflation?',
-        options: [
-          'The political turmoil in energy-producing regions.',
-          'Widespread factory closures and supply chain disruptions.',
-          'Massive fiscal stimulus and accumulated consumer savings leading to eager spending.',
-          'Businesses struggling to find enough workers, pushing up wages.',
-        ],
-        correct: 2,
-        explanation: 'Massive fiscal stimulus and accumulated consumer savings directly boost aggregate demand. When consumers are eager to spend their increased funds, and supply cannot keep pace, it "pulls" prices higher, which is the definition of demand-pull inflation. The other options are related to cost-push factors or supply-side issues.',
-      },
     },
   },
 ];
@@ -1979,17 +1665,6 @@ Understanding how these rates are determined and what influences them is fundame
 **Key Concept**: The foreign exchange market provides the mechanism for converting one currency into another, establishing exchange rates that are vital for international trade, investment, and capital flows.`,
       keyTakeaway: 'The foreign exchange market is the world\'s largest financial market, facilitating global transactions by determining the price of one currency relative to another, known as the exchange rate.',
       actionItem: 'Look up the current exchange rate between your local currency and three major global currencies (e.g., USD, EUR, JPY). Consider how a 5% change in these rates would impact your daily life if you were importing or exporting goods.',
-      quiz: {
-        question: 'Which of the following best describes the primary function of the foreign exchange (FX) market?',
-        options: [
-          'To facilitate international trade and investment by determining currency exchange rates.',
-          'To set global interest rates for all major currencies.',
-          'To regulate international banking and financial services.',
-          'To provide a centralized exchange for trading government bonds.',
-        ],
-        correct: 0,
-        explanation: 'The primary function of the FX market is to enable the conversion of one currency into another, which is essential for international trade, capital flows, and investment. It does not directly set interest rates or regulate banking.',
-      },
     },
   },
   {
@@ -2030,17 +1705,6 @@ Despite its limitations, PPP remains a fundamental concept in international econ
 **Key Takeaway**: Purchasing Power Parity theory suggests that exchange rates should ultimately adjust so that an identical basket of goods costs the same in two different countries, though real-world factors often cause deviations.`,
       keyTakeaway: 'Purchasing Power Parity (PPP) posits that exchange rates should equalize the price of a common basket of goods across countries, serving as a long-run determinant of currency values despite short-term deviations.',
       actionItem: 'Using the latest Big Mac Index data (available online from The Economist), calculate the implied PPP exchange rate between two countries of your choice and compare it to the actual market exchange rate. What does the difference suggest about the valuation of their currencies?',
-      quiz: {
-        question: 'According to the theory of Purchasing Power Parity (PPP), if a specific basket of goods costs $200 in the US and ¥25,000 in Japan, what should the PPP exchange rate be?',
-        options: [
-          '$1 = ¥125',
-          '$1 = ¥200',
-          '¥1 = $0.008',
-          '¥1 = $0.004',
-        ],
-        correct: 0,
-        explanation: 'The PPP exchange rate is calculated by dividing the price of the basket in one currency by the price in the other. If $200 buys the same as ¥25,000, then $1 should buy ¥125 ($25,000 / $200).',
-      },
     },
   },
   {
@@ -2089,17 +1753,6 @@ The concept of IRP was significantly developed in the early 20th century, with e
 **Key Takeaway**: Interest Rate Parity asserts that the interest rate differential between two countries should equal the differential between the forward and spot exchange rates, preventing risk-free arbitrage opportunities and linking global financial markets.`,
       keyTakeaway: 'Interest Rate Parity (IRP) is a no-arbitrage condition dictating that interest rate differentials between two countries must be offset by the difference between their spot and forward exchange rates, or by an expected future change in the spot rate.',
       actionItem: 'Imagine you have $1 million. Research the current 3-month interest rates in the US and the Eurozone, along with the current USD/EUR spot rate and 3-month forward rate. Describe a hypothetical covered interest arbitrage strategy if CIRP *didn\'t* hold, and explain how it would be executed to profit.',
-      quiz: {
-        question: 'According to Covered Interest Rate Parity (CIRP), if the interest rate in Country A is 4% and in Country B is 2%, and the spot exchange rate is 1 unit of A\'s currency per unit of B\'s currency, what would you expect for the forward exchange rate?',
-        options: [
-          'The forward rate would show Country A\'s currency at a premium.',
-          'The forward rate would show Country A\'s currency at a discount.',
-          'The forward rate would be equal to the spot rate.',
-          'CIRP does not make predictions about forward rates.',
-        ],
-        correct: 1,
-        explanation: 'If Country A has a higher interest rate, its currency should trade at a forward discount to offset the higher return from investing in Country A. This ensures that an investor hedging their foreign investment receives the same return as a domestic investment, preventing arbitrage.',
-      },
     },
   },
   {
@@ -2151,17 +1804,6 @@ While potentially profitable, carry trades are inherently risky and are often as
 **Key Takeaway**: A carry trade is a strategy that exploits interest rate differentials by borrowing in a low-yield currency and investing in a high-yield currency, but it carries significant exchange rate risk, particularly from adverse currency movements.`,
       keyTakeaway: 'Carry trades involve borrowing in low-interest-rate currencies and investing in high-interest-rate currencies, aiming to profit from the interest rate differential, but are highly susceptible to exchange rate risk.',
       actionItem: 'Research a historical period (e.g., 2000s or post-2008) where the Japanese Yen or Swiss Franc was a popular funding currency for carry trades. Identify which currencies were typically the target currencies during that time and explain the economic rationale behind those choices.',
-      quiz: {
-        question: 'What is the primary risk associated with a carry trade strategy?',
-        options: [
-          'The target currency depreciating by more than the interest rate differential.',
-          'The funding currency appreciating significantly.',
-          'A sudden increase in the interest rate of the funding currency.',
-          'The target currency\'s interest rate falling below the funding currency\'s rate.',
-        ],
-        correct: 0,
-        explanation: 'The biggest risk in a carry trade is that the target currency (the one you invested in) depreciates significantly against the funding currency (the one you borrowed). If this depreciation is greater than the interest rate differential, the trade will result in a loss, even if the interest rate differential was initially positive.',
-      },
     },
   },
   {
@@ -2218,17 +1860,6 @@ Understanding these dynamics is crucial for policymakers attempting to manage ex
 **Key Takeaway**: Capital flows, driven by factors like interest rate differentials and economic prospects, are powerful determinants of exchange rate movements, influencing a nation's currency demand and supply.`,
       keyTakeaway: 'Capital flows, encompassing FDI and portfolio investments, are critical drivers of exchange rate movements, with inflows leading to appreciation and outflows causing depreciation, influenced by economic prospects, interest rates, and political stability.',
       actionItem: 'Analyze a recent news article about significant capital flows into or out of a particular country. Identify the type of capital flow (FDI, portfolio, etc.), the likely drivers (e.g., interest rates, growth, political event), and predict the immediate and potential long-term impact on that country\'s exchange rate.',
-      quiz: {
-        question: 'If Country Z experiences a sudden surge in Foreign Direct Investment (FDI), what is the most likely immediate impact on its currency?',
-        options: [
-          'The currency will appreciate due to increased demand.',
-          'The currency will depreciate due to increased supply.',
-          'The currency will remain stable, as FDI has no immediate impact.',
-          'The central bank will immediately intervene to devalue the currency.',
-        ],
-        correct: 0,
-        explanation: 'FDI inflows require foreign investors to convert their home currency into Country Z\'s currency, thereby increasing the demand for Country Z\'s currency. This increased demand will cause the currency to appreciate in value.',
-      },
     },
   },
   {
@@ -2277,17 +1908,6 @@ Currency crises highlight the fragility of global financial systems and the comp
 **Key Takeaway**: A currency crisis typically involves a sharp depreciation of a country's currency, often triggered by unsustainable economic policies, large current account deficits, or speculative attacks, leading to severe economic disruption.`,
       keyTakeaway: 'Currency crises are characterized by sharp, sudden currency depreciations, often resulting from unsustainable economic policies, large current account deficits, speculative attacks, and a rapid depletion of foreign exchange reserves, leading to severe economic and financial instability.',
       actionItem: 'Research the specific policies implemented by the International Monetary Fund (IMF) during the Asian Financial Crisis in response to the currency depreciations. Evaluate their effectiveness and any criticisms they received regarding their impact on the affected economies.',
-      quiz: {
-        question: 'Which of the following is NOT typically considered a major contributing factor to a currency crisis?',
-        options: [
-          'A consistently large current account surplus.',
-          'Excessive foreign currency-denominated debt.',
-          'A fixed exchange rate regime with dwindling foreign exchange reserves.',
-          'Significant political instability and policy uncertainty.',
-        ],
-        correct: 0,
-        explanation: 'A large current account surplus means a country is exporting more than it imports, accumulating foreign currency. This generally strengthens a currency and builds reserves, making a crisis less likely. The other options are well-known triggers for currency crises.',
-      },
     },
   },
   {
@@ -2336,17 +1956,6 @@ Most economists agree that while the dollar's share in global reserves and trans
 **Key Takeaway**: The US Dollar's dominance as the world's primary reserve, trade, and financial currency stems from its stability, liquidity, and deep financial markets, though discussions around de-dollarization persist due to geopolitical shifts and the gradual rise of alternative currencies.`,
       keyTakeaway: 'The US Dollar\'s long-standing dominance in global finance is rooted in its roles as a reserve, invoicing, and safe-haven currency, sustained by deep, liquid markets, though de-dollarization efforts are emerging amidst geopolitical shifts and the rise of alternative currencies.',
       actionItem: 'Reflect on the future of global currency dynamics. Do you believe de-dollarization is a realistic prospect in the next decade? Justify your answer by citing at least two specific economic, financial, or geopolitical trends you\'ve observed.',
-      quiz: {
-        question: 'Which of the following is considered a primary reason for the US Dollar\'s continued dominance as the world\'s reserve currency?',
-        options: [
-          'The US has the highest interest rates globally, attracting capital.',
-          'Its lack of convertibility makes it stable.',
-          'The unparalleled liquidity and depth of US financial markets.',
-          'It is exclusively backed by gold reserves.',
-        ],
-        correct: 2,
-        explanation: 'The unparalleled liquidity and depth of US financial markets, particularly its bond markets, make the USD highly attractive for central banks and investors. While interest rates play a role in capital flows, they are not the sole or primary reason for reserve status. The dollar is fully convertible and has not been backed by gold since 1971.',
-      },
     },
   },
   {
@@ -2384,17 +1993,6 @@ This challenge requires you to synthesize knowledge from all lessons in this lev
 **Key Takeaway**: Understanding currency markets requires integrating multiple economic theories and indicators, as exchange rates are influenced by a complex interplay of interest rates, trade balances, capital flows, and market expectations.`,
       keyTakeaway: 'This challenge demonstrates that navigating currency markets requires a holistic application of PPP, IRP, carry trade mechanics, capital flow dynamics, and currency crisis indicators to analyze complex real-world economic scenarios and formulate effective policy responses.',
       actionItem: 'Based on the challenge scenario, formulate a short policy recommendation (1-2 paragraphs) for the Republic of Aethel\'s central bank to stabilize its currency, considering the trade-offs between different policy tools (e.g., maintaining the peg, devaluing, raising rates further, capital controls).',
-      quiz: {
-        question: 'In the Republic of Aethel challenge scenario, what is the most immediate and pressing indicator of an unsustainable fixed exchange rate peg?',
-        options: [
-          'The high domestic inflation rate compared to the US.',
-          'The persistent current account deficit.',
-          'The significant decline in the CBA\'s foreign exchange reserves.',
-          'The slowdown in Foreign Direct Investment (FDI).',
-        ],
-        correct: 2,
-        explanation: 'While all options indicate problems, the critical low level of foreign exchange reserves (only 3 months of imports) is the most immediate and pressing indicator that the central bank\'s ability to defend the fixed peg is rapidly diminishing. Without reserves, the peg cannot be maintained against speculative pressure or capital flight.',
-      },
     },
   },
 ];
@@ -2432,17 +2030,6 @@ Why do these cycles occur? They are driven by a complex interplay of factors inc
 To navigate these cycles, economists and analysts rely on **economic indicators**. These are statistical data points that measure various aspects of the economy. They provide insights into the current health of the economy, confirm past trends, and, crucially, offer clues about future direction. In this level, we'll delve into specific indicators and learn how to interpret them to make informed economic assessments.`,
       keyTakeaway: 'Business cycles describe the natural ebb and flow of economic activity, and economic indicators are vital tools for understanding and forecasting these phases.',
       actionItem: 'Reflect on a recent news article about the economy. Can you identify which phase of the business cycle it seems to be describing (e.g., "robust growth" for expansion or "sluggish demand" for contraction)?',
-      quiz: {
-        question: 'Which of the following best describes the "peak" phase of a business cycle?',
-        options: [
-          'The highest point of economic activity, signaling the end of an expansion.',
-          'A period of significant economic decline and rising unemployment.',
-          'The lowest point of economic activity before a recovery begins.',
-          'A phase characterized by increasing employment and industrial production.',
-        ],
-        correct: 0,
-        explanation: 'The peak phase represents the highest point of economic activity, marking the transition from an expansionary period to a contraction. It\'s the turning point where growth begins to slow down or reverse.',
-      },
     },
   },
   {
@@ -2471,17 +2058,6 @@ The difference between actual GDP and potential GDP is known as the **Output Gap
 Measuring potential GDP is challenging, as it's not directly observable. Economists use various models, often involving estimates of the natural rate of unemployment and capital utilization, to approximate it. For instance, the Congressional Budget Office (CBO) in the U.S. regularly publishes its estimates for potential GDP. Understanding the output gap is critical for central banks like the Federal Reserve, as it informs decisions on monetary policy aimed at stabilizing the economy and achieving full employment with price stability.`,
       keyTakeaway: 'Real GDP measures economic output, while the output gap compares actual GDP to potential GDP, revealing if an economy is overheating (positive gap) or underperforming (negative gap).',
       actionItem: 'Research the current real GDP growth rate for the United States or your home country. Based on this number, would you classify the economy as being in expansion or contraction, and what does it suggest about the potential output gap?',
-      quiz: {
-        question: 'What does a negative output gap primarily indicate about an economy?',
-        options: [
-          'The economy is growing at a rate that is unsustainable and inflationary.',
-          'The economy is operating below its full potential, with underutilized resources.',
-          'The economy has achieved its maximum sustainable output without inflation.',
-          'Nominal GDP is growing faster than real GDP due to high inflation.',
-        ],
-        correct: 1,
-        explanation: 'A negative output gap means that Actual GDP is less than Potential GDP. This indicates that the economy is not using all its available resources efficiently, leading to underperformance and potentially higher unemployment.',
-      },
     },
   },
   {
@@ -2509,17 +2085,6 @@ Other key leading indicators include:
 While leading indicators offer valuable foresight, it's crucial to remember they are not infallible. They can sometimes give false signals, predicting a downturn that never fully materializes, or they might not predict the *timing* or *severity* of an economic event with precision. Therefore, economists typically look at a composite of several leading indicators, such as The Conference Board's Leading Economic Index (LEI), for a more robust signal.`,
       keyTakeaway: 'Leading indicators, such as the inverted yield curve, stock market performance, and building permits, offer early signals of future economic shifts but should be interpreted collectively and cautiously.',
       actionItem: 'Research the current state of the 10-year minus 3-month Treasury yield spread for the United States. Is it positive, negative, or flat? What might this suggest about the near-term economic outlook?',
-      quiz: {
-        question: 'Which of the following is considered a classic leading economic indicator?',
-        options: [
-          'The unemployment rate.',
-          'Corporate profits.',
-          'New building permits.',
-          'The Consumer Price Index (CPI).',
-        ],
-        correct: 2,
-        explanation: 'New building permits are a leading indicator because they reflect future construction activity and investment decisions, which precede actual economic growth or contraction. The other options are generally considered lagging indicators.',
-      },
     },
   },
   {
@@ -2554,17 +2119,6 @@ Important coincident indicators include:
 The Conference Board's Coincident Economic Index (CEI) combines several of these indicators to provide a comprehensive measure of current economic activity. By analyzing leading, coincident, and lagging indicators together, economists and policymakers gain a more complete and nuanced understanding of the economy's position within the business cycle. This multi-indicator approach helps to avoid overreacting to single data points and provides a more reliable basis for forecasting and decision-making.`,
       keyTakeaway: 'Lagging indicators confirm established economic trends, while coincident indicators provide a real-time view of current economic activity, both crucial for a comprehensive understanding of the business cycle.',
       actionItem: 'Find the latest reported unemployment rate and industrial production data for a major economy. How do these numbers reflect the current economic phase, and are they confirming or contradicting any leading indicators you\'ve observed?',
-      quiz: {
-        question: 'Which of the following is a classic example of a lagging economic indicator?',
-        options: [
-          'New orders for durable goods.',
-          'The S&P 500 stock index.',
-          'The unemployment rate.',
-          'Building permits.',
-        ],
-        correct: 2,
-        explanation: 'The unemployment rate is a lagging indicator because changes in employment typically occur after broader economic shifts have already taken place. Businesses usually adjust staffing levels only after observing sustained changes in demand or economic conditions.',
-      },
     },
   },
   {
@@ -2604,17 +2158,6 @@ For example, if the ISM Manufacturing PMI comes in at 58.0, it suggests a strong
 Analyzing the sub-indices can provide deeper insights. For instance, if New Orders are strong but Inventories are also rising rapidly, it might suggest that demand is not as robust as initially thought, or that companies are anticipating future supply chain issues. Conversely, strong New Orders combined with falling Inventories could indicate robust demand that outstrips current production.`,
       keyTakeaway: 'PMI and ISM reports gauge business health, with a reading above 50 indicating expansion and below 50 signaling contraction, providing timely insights into economic trends and business sentiment.',
       actionItem: 'Find the latest ISM Manufacturing PMI report (or a global PMI for your region). Identify the headline number and at least two key sub-indices (e.g., New Orders, Employment). Based on these, describe the current state of the manufacturing sector.',
-      quiz: {
-        question: 'An ISM Manufacturing PMI reading of 48.5 for the current month would indicate:',
-        options: [
-          'A strong expansion in the manufacturing sector.',
-          'A period of contraction in the manufacturing sector.',
-          'No significant change in manufacturing activity.',
-          'An acceleration of inflation in the manufacturing sector.',
-        ],
-        correct: 1,
-        explanation: 'A PMI or ISM reading below 50 indicates contraction in the sector. Therefore, 48.5 suggests that the manufacturing sector is shrinking compared to the previous month. The further below 50, the faster the contraction.',
-      },
     },
   },
   {
@@ -2650,17 +2193,6 @@ The housing market is highly sensitive to interest rates, consumer confidence, a
 The interconnectedness of these indicators is crucial. For instance, a rise in initial jobless claims will likely dampen consumer confidence, which could then lead to fewer housing starts and existing home sales, ultimately impacting overall GDP growth. Monitoring these signals provides a comprehensive understanding of the forces driving the economy.`,
       keyTakeaway: 'Employment data like non-farm payrolls and initial jobless claims, alongside housing indicators such as building permits and existing home sales, are crucial signals for assessing consumer health, business confidence, and future economic direction.',
       actionItem: 'Find the latest release for U.S. Non-farm Payrolls and Initial Jobless Claims. How do these numbers compare to expectations, and what do they suggest about the current strength or weakness of the labor market?',
-      quiz: {
-        question: 'Which of the following housing market indicators is generally considered a strong leading indicator for the overall economy?',
-        options: [
-          'Existing Home Sales.',
-          'Median Home Prices (e.g., Case-Shiller Index).',
-          'Housing Starts and Building Permits.',
-          'Mortgage Interest Rates.',
-        ],
-        correct: 2,
-        explanation: 'Housing starts and building permits are strong leading indicators because they represent future construction activity, which involves significant investment, job creation, and consumption of materials, all preceding broader economic growth.',
-      },
     },
   },
   {
@@ -2691,17 +2223,6 @@ Consider the official dating of recessions by the **National Bureau of Economic 
 Ultimately, synthesizing economic signals requires critical thinking, a deep understanding of each indicator's strengths and weaknesses, and an awareness of the broader economic context. It's about building a robust argument based on a preponderance of evidence, rather than latching onto a single headline number.`,
       keyTakeaway: 'Effective economic analysis requires synthesizing a wide array of leading, coincident, and lagging indicators, understanding their interdependencies, and recognizing that no single data point tells the complete story of the business cycle.',
       actionItem: 'Choose three leading and three lagging indicators you\'ve learned about. Track their recent trends (e.g., over the last 6-12 months). Do they align in their signals, or do you observe any significant divergences? What does this suggest about the current economic phase?',
-      quiz: {
-        question: 'Why is it crucial to synthesize multiple economic indicators rather than relying on just one?',
-        options: [
-          'Because individual indicators are often too complex for general understanding.',
-          'To ensure that forecasts are always perfectly accurate, eliminating all uncertainty.',
-          'Because no single indicator provides a complete or perfectly reliable picture of the economy.',
-          'To avoid political bias in economic reporting.',
-        ],
-        correct: 2,
-        explanation: 'Relying on a single indicator can be misleading due to its limitations, potential for false signals, or revisions. Synthesizing multiple indicators provides a more comprehensive, nuanced, and reliable understanding of the complex and dynamic economy.',
-      },
     },
   },
   {
@@ -2734,17 +2255,6 @@ This exercise highlights the inherent difficulty in economic forecasting. You'll
 Successful economic analysts continuously monitor data, reassess their models, and communicate the inherent uncertainties. The goal is not perfect prediction, but robust, evidence-based reasoning.`,
       keyTakeaway: 'Anticipating economic shifts requires continuously analyzing diverse and often conflicting indicators, applying critical thinking to weigh their significance, and understanding the inherent uncertainties in economic forecasting.',
       actionItem: 'Based on the scenario presented in the main content, write a brief paragraph (3-5 sentences) outlining your assessment of the current economic situation and your most likely prediction for the next 6-12 months, justifying your reasoning with specific indicators.',
-      quiz: {
-        question: 'Given the scenario in the lesson, which set of indicators most strongly suggests an impending economic contraction or recession?',
-        options: [
-          'Low unemployment rate and slight uptick in consumer confidence.',
-          'Slowed GDP growth and positive, but slowing, non-farm payrolls.',
-          'Inverted yield curve, declining ISM PMI (especially New Orders), and falling housing starts.',
-          'Moderate upward trend in initial jobless claims and stable unemployment rate.',
-        ],
-        correct: 2,
-        explanation: 'The inverted yield curve is a historically strong leading indicator of recession. The ISM PMI (especially New Orders) falling below 50 signals manufacturing contraction, and declining housing starts also point to future economic weakness. These three leading indicators collectively provide a strong signal for an impending contraction, despite some lagging indicators still showing resilience.',
-      },
     },
   },
 ];
@@ -2782,17 +2292,6 @@ The Balance of Payments is typically divided into two main accounts: the **Curre
 This level will delve into these concepts, exploring how trade balances are formed, the dynamics of capital flows, and the implications of trade policies like tariffs.`,
       keyTakeaway: 'International trade is essential for global economic prosperity, driven by comparative advantage, and its transactions are systematically recorded in the Balance of Payments.',
       actionItem: 'Identify five products you own or use daily and research their country of origin. Reflect on how international trade impacts your everyday life.',
-      quiz: {
-        question: 'Which economist is credited with developing the theory of comparative advantage?',
-        options: [
-          'David Ricardo',
-          'Adam Smith',
-          'John Maynard Keynes',
-          'Milton Friedman',
-        ],
-        correct: 0,
-        explanation: 'David Ricardo, in his 1817 work, developed the theory of comparative advantage, which explains how countries can benefit from trade even if one is more productive in all goods. Adam Smith focused on absolute advantage.',
-      },
     },
   },
   {
@@ -2823,17 +2322,6 @@ This theory, first articulated by Ricardo in 1817, forms the bedrock of modern t
 **Key Concept**: Comparative advantage dictates that countries should specialize in producing goods with the lowest opportunity cost, leading to increased overall production and mutual gains from trade.`,
       keyTakeaway: 'Comparative advantage, based on opportunity cost, explains why specialization and international trade benefit all participating nations, even if one is more productive across the board.',
       actionItem: 'Consider two simple tasks you perform regularly (e.g., cooking and cleaning). Calculate your approximate opportunity cost for each task. Which task do you have a comparative advantage in?',
-      quiz: {
-        question: 'What is the primary factor that determines comparative advantage between two countries?',
-        options: [
-          'The opportunity cost of producing a good',
-          'The absolute cost of producing a good',
-          'The total amount of resources available',
-          'The size of the country\'s population',
-        ],
-        correct: 0,
-        explanation: 'Comparative advantage is determined by the opportunity cost of producing a good. A country has a comparative advantage in producing a good if it can do so at a lower opportunity cost than another country.',
-      },
     },
   },
   {
@@ -2867,17 +2355,6 @@ Conversely, a **current account surplus** indicates that a country is exporting 
 Understanding these dynamics is crucial for evaluating a country's external economic position and its sustainability in the global financial system. Policymakers monitor the current account closely as an indicator of economic health and international competitiveness.`,
       keyTakeaway: 'The Current Account tracks a nation\'s international transactions in goods, services, investment income, and transfers, with surpluses indicating net lending and deficits indicating net borrowing from the rest of the world.',
       actionItem: 'Research the most recent current account balance for your home country. Identify which components (goods, services, primary income, secondary income) contribute most significantly to its overall balance.',
-      quiz: {
-        question: 'Which of the following is NOT typically included in the Current Account of the Balance of Payments?',
-        options: [
-          'Foreign Direct Investment (FDI)',
-          'Exports and imports of goods',
-          'Tourism receipts and payments',
-          'Remittances from overseas workers',
-        ],
-        correct: 0,
-        explanation: 'Foreign Direct Investment (FDI) is a component of the Capital Account (or Financial Account), representing long-term investment in productive assets. Exports, tourism, and remittances are all components of the Current Account.',
-      },
     },
   },
   {
@@ -2910,17 +2387,6 @@ Conversely, a **current account surplus** implies that a country is earning more
 Understanding the interplay between the current and capital accounts is vital for assessing a nation's financial stability, exchange rate dynamics, and long-term economic prospects. It highlights how trade imbalances inevitably lead to corresponding financial flows.`,
       keyTakeaway: 'The Capital Account records international financial asset transactions, balancing the Current Account, with its main components being Foreign Direct Investment, portfolio investment, and other investments.',
       actionItem: 'Imagine a country has a large and persistent current account deficit. Describe how this deficit would likely be financed through the Capital Account, giving specific examples of capital inflows.',
-      quiz: {
-        question: 'What is the fundamental relationship between the Current Account (CA) and the Capital Account (KA) in the Balance of Payments?',
-        options: [
-          'CA + KA = 0 (excluding statistical discrepancies)',
-          'CA - KA = 0',
-          'CA = KA always',
-          'CA and KA are unrelated',
-        ],
-        correct: 0,
-        explanation: 'The fundamental identity of the Balance of Payments states that the Current Account plus the Capital Account (or Financial Account) must sum to zero. This reflects the double-entry accounting nature where every international transaction has both a real and a financial component.',
-      },
     },
   },
   {
@@ -2969,17 +2435,6 @@ This exercise will help you see how the various components you've learned about 
 **Key Concept**: Practical application of Balance of Payments components reveals a country's external financial position and how its trade imbalances are financed by capital flows.`,
       keyTakeaway: 'Analyzing real-world Balance of Payments data allows for a comprehensive understanding of a nation\'s international economic standing and the interplay between its current and capital accounts.',
       actionItem: 'Using official sources (e.g., IMF, World Bank, national central bank websites), find the most recent Balance of Payments data for a country of your choice. Calculate its Current Account and Financial Account balances, and explain the relationship between them.',
-      quiz: {
-        question: 'If a country has a Current Account deficit of $100 billion, what would you expect its Capital Account balance to be (ignoring statistical discrepancies)?',
-        options: [
-          'A surplus of $100 billion',
-          'A deficit of $100 billion',
-          'A surplus of $50 billion',
-          'A deficit of $50 billion',
-        ],
-        correct: 0,
-        explanation: 'According to the fundamental identity of the Balance of Payments (CA + KA = 0), a Current Account deficit must be offset by an equal and opposite Capital Account surplus. Therefore, a $100 billion deficit in the Current Account implies a $100 billion surplus in the Capital Account.',
-      },
     },
   },
   {
@@ -3026,17 +2481,6 @@ GVCs complicate traditional trade policy. Imposing a tariff on 'imported goods' 
 **Key Concept**: Protectionism, through tariffs and quotas, aims to shield domestic industries but typically leads to higher consumer prices, reduced choice, and potential trade wars, further complicated by the interconnectedness of Global Value Chains.`,
       keyTakeaway: 'Protectionist measures like tariffs and quotas aim to protect domestic industries but often result in higher prices, reduced competition, and can severely disrupt modern global value chains, potentially leading to trade wars.',
       actionItem: 'Research a historical or recent example of a trade war or significant tariff imposition. Analyze its stated goals and its actual economic consequences for the involved countries and their consumers.',
-      quiz: {
-        question: 'What is a primary economic consequence of imposing tariffs on imported goods?',
-        options: [
-          'Higher prices for consumers and reduced choice',
-          'Increased global trade volume and efficiency',
-          'Lower production costs for domestic industries',
-          'Greater innovation among protected domestic firms',
-        ],
-        correct: 0,
-        explanation: 'Tariffs increase the cost of imported goods, which typically leads to higher prices for consumers. Reduced competition from imports can also lead to less choice and less incentive for domestic firms to innovate, rather than greater innovation.',
-      },
     },
   },
   {
@@ -3064,17 +2508,6 @@ The future of global trade will likely be shaped by how nations navigate these c
 **Key Takeaway**: The global trading system, built on principles of free trade and facilitated by institutions like the WTO, faces significant contemporary challenges from protectionism, evolving trade structures (GVCs, digitalization), and new priorities like climate change, demanding adaptive policy responses.`,
       keyTakeaway: 'Examine the tools of protectionism like tariffs and quotas, their economic consequences, and how global value chains complicate modern trade policy.',
       actionItem: 'Research a specific regional or multilateral trade agreement (e.g., USMCA, EU, CPTPP). Identify its main objectives, key provisions, and any recent controversies or impacts on member countries.',
-      quiz: {
-        question: 'Which international organization primarily facilitates multilateral trade negotiations and resolves trade disputes?',
-        options: [
-          'The World Trade Organization (WTO)',
-          'The International Monetary Fund (IMF)',
-          'The World Bank',
-          'The United Nations (UN)',
-        ],
-        correct: 0,
-        explanation: 'The World Trade Organization (WTO) is the primary international organization that deals with the rules of trade between nations. Its main functions are to help trade flow as smoothly, predictably, and freely as possible, and to provide a forum for trade negotiations and dispute resolution.',
-      },
     },
   },
   {
@@ -3117,17 +2550,6 @@ This challenge requires you to integrate concepts from multiple lessons. Think c
 **Key Takeaway**: A comprehensive understanding of international trade requires synthesizing knowledge of comparative advantage, Balance of Payments components, and the economic impacts of trade policies within a global context.`,
       keyTakeaway: 'Analyzing complex international economic scenarios demands a holistic application of comparative advantage, Balance of Payments dynamics, and the consequences of trade policies like tariffs.',
       actionItem: 'Imagine you are an economic advisor to Innovatia. Based on your analysis, propose an alternative policy to boost domestic consumption and employment that avoids the pitfalls of tariffs, and explain its potential benefits and drawbacks.',
-      quiz: {
-        question: 'If a country has a persistent Current Account surplus, what does this generally imply about its domestic savings and investment, and how is this reflected in its Capital Account?',
-        options: [
-          'Domestic savings exceed domestic investment, leading to a net outflow of capital (Capital Account deficit).',
-          'Domestic investment exceeds domestic savings, leading to a net inflow of capital (Capital Account surplus).',
-          'Domestic savings equal domestic investment, with no impact on the Capital Account.',
-          'The Current Account surplus is unrelated to domestic savings or the Capital Account.',
-        ],
-        correct: 0,
-        explanation: 'A Current Account surplus means a country is earning more from abroad than it\'s spending, implying that its domestic savings exceed its domestic investment. This excess saving is then used to acquire foreign assets or lend to other countries, resulting in a net outflow of capital, which is recorded as a Capital Account deficit.',
-      },
     },
   },
 ];
@@ -3165,17 +2587,6 @@ This level will equip you with the tools to interpret these signals, understand 
 **Key Concept**: Financial markets are intrinsically linked to macroeconomic conditions, acting as both indicators and drivers of economic activity, demanding an integrated analytical approach.`,
       keyTakeaway: 'Macroeconomic forces are fundamental drivers of financial market performance, and understanding their interplay is crucial for comprehensive economic analysis.',
       actionItem: 'Observe a major financial news headline today and try to identify the underlying macroeconomic factor being discussed (e.g., inflation, interest rates, GDP growth).',
-      quiz: {
-        question: 'Why is it crucial for investors and policymakers to understand the relationship between financial markets and macroeconomics?',
-        options: [
-          'Because financial markets are completely independent of economic conditions, allowing for diversification.',
-          'Because macroeconomic factors only influence financial markets in developing countries, not developed ones.',
-          'Because financial markets act as both indicators and drivers of economic activity, reflecting and anticipating macroeconomic trends.',
-          'Because policymakers solely focus on financial market stability, disregarding broader economic indicators.',
-        ],
-        correct: 2,
-        explanation: 'Financial markets are deeply intertwined with macroeconomics. They reflect current and future economic conditions, and policy decisions impact them significantly. Understanding this dynamic is essential for informed decision-making in both investment and governance.',
-      },
     },
   },
   {
@@ -3203,17 +2614,6 @@ Equity markets, representing ownership stakes in companies, are inherently forwa
 **Key Concept**: Equity markets are highly sensitive to macroeconomic indicators such as GDP growth, inflation, interest rates, and consumer confidence, as these factors directly shape expectations for corporate profitability and valuation.`,
       keyTakeaway: 'Equity markets are forward-looking indicators often reflecting expectations of future economic growth, corporate profitability, and the impact of central bank policies.',
       actionItem: 'Analyze a recent stock market movement (e.g., a significant daily gain or loss) and identify potential macroeconomic drivers cited by financial analysts or news reports.',
-      quiz: {
-        question: 'How do rising interest rates typically affect equity market valuations?',
-        options: [
-          'They make future corporate earnings more valuable, increasing stock prices.',
-          'They decrease the cost of borrowing for companies, boosting profitability and stock prices.',
-          'They increase the discount rate used in valuation models, making future earnings less valuable and potentially decreasing stock prices.',
-          'They have no significant impact on equity valuations, as stocks are valued based on earnings alone.',
-        ],
-        correct: 2,
-        explanation: 'Rising interest rates increase the cost of capital for companies and make future earnings less attractive when discounted back to the present. They also make fixed-income investments more appealing relative to equities, leading investors to demand higher returns from stocks.',
-      },
     },
   },
   {
@@ -3241,17 +2641,6 @@ An **inverted yield curve**, where short-term yields are higher than long-term y
 **Key Concept**: The shape of the bond yield curve, particularly the spread between short-term and long-term government bond yields, is a crucial leading indicator of economic recessions and reflects market expectations for future growth and inflation.`,
       keyTakeaway: 'The bond market, through its yield curve and inflation expectations, offers crucial insights into future economic conditions and investor sentiment, often predicting recessions with remarkable accuracy.',
       actionItem: 'Research the current shape of the U.S. Treasury yield curve (e.g., 10-year minus 2-year or 3-month yields) and consider what it might be signaling about the economy based on historical patterns.',
-      quiz: {
-        question: 'What does an inverted yield curve typically signal for the economy?',
-        options: [
-          'Strong economic growth and rising inflation in the near future.',
-          'A period of economic expansion followed by increasing interest rates.',
-          'A potential recession or significant economic slowdown in the coming months.',
-          'That investors are demanding higher compensation for holding long-term bonds due to high risk.',
-        ],
-        correct: 2,
-        explanation: 'An inverted yield curve, where short-term bond yields are higher than long-term yields, has historically been a reliable predictor of recessions. It suggests that investors expect central banks to cut interest rates in the future to combat a slowing economy, making long-term bonds relatively more attractive today.',
-      },
     },
   },
   {
@@ -3283,17 +2672,6 @@ Economists like **Hyman Minsky** extensively studied financial instability and t
 **Key Concept**: Credit cycles are self-reinforcing patterns of credit expansion and contraction, driven by interest rates, risk appetite, and economic sentiment, fundamentally influencing asset prices and the overall health of the economy.`,
       keyTakeaway: 'Credit cycles are fundamental drivers of economic booms and busts, influencing investment, consumption, and asset prices through the expansion and contraction of lending.',
       actionItem: 'Consider how changes in central bank interest rates (e.g., a series of rate hikes or cuts) might influence the current phase of the credit cycle in a major economy.',
-      quiz: {
-        question: 'Which of the following is most characteristic of the expansion phase of a credit cycle?',
-        options: [
-          'Tightening lending standards, falling asset prices, and widespread debt defaults.',
-          'Economic stagnation, high unemployment, and a general reluctance to borrow or lend.',
-          'Strong economic growth, increasing lender willingness to extend credit, and rising asset prices.',
-          'Central banks aggressively raising interest rates to combat rampant inflation.',
-        ],
-        correct: 2,
-        explanation: 'The expansion phase of a credit cycle is marked by robust economic growth, high confidence, and eager lenders. This leads to increased borrowing, often at attractive interest rates, which fuels investment, consumption, and consequently, rising asset prices.',
-      },
     },
   },
   {
@@ -3328,17 +2706,6 @@ By observing these intermarket relationships, you can identify underlying econom
 **Key Takeaway**: Intermarket analysis helps identify underlying economic narratives and investor sentiment by observing correlations and divergences across different asset classes, particularly through 'risk-on' and 'risk-off' dynamics.`,
       keyTakeaway: 'Intermarket analysis helps identify underlying economic narratives and investor sentiment by observing correlations across different asset classes, providing a holistic view of market dynamics.',
       actionItem: 'Choose two different asset classes (e.g., S&P 500 and the price of Gold, or 10-year Treasury yields and the U.S. Dollar Index) and track their movements over a week. Note any apparent correlations or divergences and try to explain them using macroeconomic reasoning.',
-      quiz: {
-        question: 'During a "risk-off" environment, which of the following asset class movements would you most likely observe?',
-        options: [
-          'Rising equity prices, falling government bond prices, and strengthening commodity prices.',
-          'Falling equity prices, rising government bond prices, and strengthening safe-haven currencies.',
-          'Rising equity prices, rising government bond prices, and a weakening U.S. Dollar.',
-          'Falling commodity prices, falling safe-haven currencies, and stable equity markets.',
-        ],
-        correct: 1,
-        explanation: 'In a "risk-off" environment, investors seek safety. This typically means selling riskier assets like equities (causing prices to fall) and buying safe-haven assets like government bonds (causing prices to rise and yields to fall) and safe-haven currencies (causing them to strengthen).',
-      },
     },
   },
   {
@@ -3381,17 +2748,6 @@ There have been several recognized supercycles in history, including the one lin
 **Key Concept**: Commodity and real estate markets exhibit distinct cyclical patterns driven by a confluence of supply, demand, macroeconomic factors (like interest rates and economic growth), and long-term structural shifts.`,
       keyTakeaway: 'Commodity and real estate markets exhibit distinct cyclical patterns driven by a confluence of supply, demand, and macroeconomic factors, often with significant long-term implications.',
       actionItem: 'Research the historical prices of a major commodity (e.g., crude oil, copper) over the last 30-50 years, or analyze your local real estate market data (e.g., median home prices) over 20-30 years. Try to identify past cyclical trends and potential drivers.',
-      quiz: {
-        question: 'Which factor is a primary driver of commodity supercycles?',
-        options: [
-          'Daily fluctuations in stock market indices.',
-          'Short-term interest rate changes by central banks.',
-          'Large-scale, multi-decade structural shifts in global supply and demand, such as industrialization waves.',
-          'Individual company earnings reports for commodity producers.',
-        ],
-        correct: 2,
-        explanation: 'Commodity supercycles are long-term phenomena, lasting many decades, driven by fundamental structural shifts in global supply and demand. These include massive industrialization in emerging economies or significant underinvestment in new supply over extended periods.',
-      },
     },
   },
   {
@@ -3422,17 +2778,6 @@ Successful investors like **Ray Dalio** emphasize the importance of identifying 
 **Key Takeaway**: Recognizing and adapting to market regime changes is crucial for successful long-term investing, as underlying macroeconomic shifts can fundamentally alter asset correlations and render previously effective strategies obsolete.`,
       keyTakeaway: 'Recognizing and adapting to market regime changes is crucial for successful long-term investing, as past correlations and strategies may no longer hold.',
       actionItem: 'Consider a major macroeconomic shift currently unfolding (e.g., a sustained rise in inflation, a shift in global power dynamics, or significant technological disruption). Brainstorm how this might alter the "winning" investment strategies compared to the previous decade.',
-      quiz: {
-        question: 'What is a key characteristic of a market regime change?',
-        options: [
-          'A temporary fluctuation in a single stock price due to company-specific news.',
-          'A persistent shift in underlying macroeconomic conditions that alters asset correlations and effective investment strategies.',
-          'A short-term correction in the stock market that quickly reverts to the mean.',
-          'An unexpected, one-off event that has no lasting impact on economic fundamentals.',
-        ],
-        correct: 1,
-        explanation: 'A market regime change signifies a fundamental and persistent alteration in the macroeconomic environment. This shift often breaks down traditional asset correlations and means that investment strategies effective in the previous regime may no longer be suitable, requiring adaptation.',
-      },
     },
   },
   {
@@ -3462,17 +2807,6 @@ The goal is not just to identify individual trends but to build a coherent narra
 **Key Concept**: Mastering the interplay between macroeconomic forces and financial markets enables a more robust and informed approach to investment and economic analysis, requiring the synthesis of multiple market signals into a coherent narrative.`,
       keyTakeaway: 'Mastering the interplay between macroeconomic forces and financial markets enables a more robust and informed approach to investment and economic analysis by synthesizing multiple market signals.',
       actionItem: 'Given a hypothetical economic report (e.g., Q1 GDP growth at 0.5%, CPI inflation at 6%, unemployment rising to 5.5%, and the 10-year Treasury yield falling below the 2-year yield), outline potential impacts on equities, bonds, and commodities, and suggest whether the overall market sentiment is "risk-on" or "risk-off".',
-      quiz: {
-        question: 'A country reports accelerating inflation, an inverted yield curve, falling consumer confidence, and a central bank committed to aggressive interest rate hikes. What is the most likely overall market outlook based on these combined signals?',
-        options: [
-          'A bullish outlook for equities and commodities, as inflation boosts corporate revenues.',
-          'A "risk-on" environment, with strong demand for high-yield corporate bonds and emerging market equities.',
-          'A bearish outlook, with high potential for a recession, declining equity markets, and a flight to safety in government bonds and gold.',
-          'A stable market regime, with moderate growth and low volatility across all asset classes.',
-        ],
-        correct: 2,
-        explanation: 'Accelerating inflation combined with an inverted yield curve strongly signals a potential recession. Central bank rate hikes to combat inflation would further dampen economic activity and corporate profits, leading to a bearish equity market. Falling consumer confidence reinforces a negative outlook, driving investors to seek safety in government bonds and gold, indicative of a "risk-off" environment.',
-      },
     },
   },
 ];
@@ -3510,17 +2844,6 @@ The emergence of distinct schools largely stems from different interpretations o
 In this level, we'll delve into the core tenets of major economic schools, from the demand-side focus of Keynesianism to the free-market emphasis of Austrian economics, and the cutting-edge insights of behavioral and complexity economics. By understanding their foundations, strengths, and weaknesses, you'll gain a richer, more nuanced perspective on macroeconomics.`,
       keyTakeaway: 'Economic schools of thought provide diverse frameworks for interpreting economic phenomena and proposing solutions, reflecting different assumptions about human behavior, market mechanisms, and the role of government.',
       actionItem: 'Reflect on a recent economic news story (e.g., inflation, a recession, a new government policy). Which economic school\'s perspective do you think is most evident in the reporting or in the proposed solutions?',
-      quiz: {
-        question: 'Which of the following is NOT a primary reason for the existence of diverse economic schools of thought?',
-        options: [
-          'The inherent complexity and non-linearity of economic systems.',
-          'Differences in economists\' personal values, ideologies, and philosophical assumptions.',
-          'The emergence of new schools as responses to specific historical crises or intellectual paradigms.',
-          'A universal consensus among economists that only one school can accurately explain all economic phenomena.',
-        ],
-        correct: 3,
-        explanation: 'Diverse economic schools exist precisely because there is *no* universal consensus. Economists often disagree on fundamental principles, leading to different interpretations and policy recommendations. The other options are all valid reasons for this diversity.',
-      },
     },
   },
   {
@@ -3545,17 +2868,6 @@ Keynesian economics, named after the British economist John Maynard Keynes, revo
 Keynesian ideas profoundly influenced economic policy for decades, leading to the adoption of counter-cyclical fiscal policies in many developed nations. The post-World War II era, marked by relatively stable growth and low unemployment in many Western economies, is often attributed to the widespread adoption of Keynesian principles. While facing critiques from other schools, its influence remains significant, especially during economic crises like the 2008 financial crisis and the COVID-19 pandemic, where large-scale government stimulus packages were implemented.`,
       keyTakeaway: 'Keynesian economics asserts that aggregate demand drives economic activity, and due to sticky wages and prices, economies can suffer prolonged underemployment, necessitating active government fiscal and monetary intervention to stabilize the business cycle.',
       actionItem: 'Research a recent government stimulus package or infrastructure bill. Identify specific elements that align with Keynesian principles (e.g., direct spending, tax cuts aimed at boosting demand).',
-      quiz: {
-        question: 'According to Keynesian economics, what is the primary reason an economy might experience prolonged high unemployment during a recession?',
-        options: [
-          'Excessive government regulation stifling business investment.',
-          'A deficiency in aggregate demand combined with sticky wages and prices.',
-          'An oversupply of money in the economy leading to inflation.',
-          'Rational expectations of individuals leading to self-correcting market adjustments.',
-        ],
-        correct: 1,
-        explanation: 'Keynesian economics emphasizes that a lack of overall spending (aggregate demand) is the root cause of recessions. Coupled with sticky wages and prices that prevent quick adjustments, this can lead to an economy operating below its full potential with high unemployment for extended periods.',
-      },
     },
   },
   {
@@ -3580,17 +2892,6 @@ Monetarism emerged as a significant counter-movement to Keynesian economics, par
 Monetarism's influence peaked in the late 1970s and early 1980s when central banks, notably the U.S. Federal Reserve under Paul Volcker, adopted strict money supply targeting to combat high inflation. While pure money supply targeting has largely been abandoned by central banks today in favor of inflation targeting, the Monetarist emphasis on the long-run link between money supply and inflation, and the dangers of excessive monetary expansion, remains a cornerstone of modern macroeconomic thought. Friedman's work also significantly contributed to the understanding of the importance of independent central banks.`,
       keyTakeaway: 'Monetarism, championed by Milton Friedman, posits that the money supply is the primary driver of inflation in the long run and advocates for stable, rules-based monetary policy over discretionary intervention, emphasizing the long-run neutrality of money.',
       actionItem: 'Research the historical inflation rates of your country or a major economy (e.g., the U.S.) during the 1970s and 1980s. How might a Monetarist explain the economic policies pursued during these periods?',
-      quiz: {
-        question: 'According to Monetarism, what is the primary cause of sustained inflation?',
-        options: [
-          'Excessive government spending leading to budget deficits.',
-          'Powerful labor unions demanding higher wages.',
-          'The money supply growing faster than the rate of economic output.',
-          'Supply-side shocks, such as increases in oil prices.',
-        ],
-        correct: 2,
-        explanation: 'Milton Friedman famously asserted that "Inflation is always and everywhere a monetary phenomenon." Monetarists believe that sustained inflation occurs when the central bank expands the money supply at a rate exceeding the economy\'s capacity to produce goods and services, leading to too much money chasing too few goods.',
-      },
     },
   },
   {
@@ -3627,17 +2928,6 @@ Supply-side economics, gaining prominence in the 1970s and 1980s with figures li
 While both schools advocate for less government intervention and more market freedom, Austrians typically emphasize the dynamic, uncertain nature of market processes and the impossibility of central planning, while Supply-siders focus more on the measurable impact of tax rates and regulations on aggregate production incentives. Both have significantly influenced conservative economic policy worldwide, particularly during the Reagan and Thatcher administrations.`,
       keyTakeaway: 'Austrian economics champions methodological individualism, subjective value, and spontaneous market order, while Supply-Side economics focuses on incentives, advocating for tax cuts and deregulation to boost production and long-run economic growth.',
       actionItem: 'Consider a proposed government policy (e.g., a new tax, a subsidy, a regulation). How would an Austrian economist analyze its potential impact on individual choices and market processes? How would a supply-side economist analyze its impact on incentives for production and investment?',
-      quiz: {
-        question: 'Which concept is most closely associated with Supply-Side economics?',
-        options: [
-          'The paradox of thrift.',
-          'The Quantity Theory of Money.',
-          'The Laffer Curve.',
-          'Underemployment equilibrium.',
-        ],
-        correct: 2,
-        explanation: 'The Laffer Curve is a core concept of Supply-Side economics, illustrating the theoretical relationship between tax rates and the amount of tax revenue collected by governments. It suggests that tax rates beyond a certain point could lead to a decrease in tax revenue because they reduce the incentive to produce.',
-      },
     },
   },
   {
@@ -3682,17 +2972,6 @@ Now, answer the following questions, applying insights from both Institutional a
 *   **Behavioral Macro Perspective**: What cognitive biases or psychological factors might be influencing the decisions of individuals (consumers, investors, workers, policymakers) within this phenomenon? How do 'animal spirits' or herd behavior contribute to its dynamics? How might behavioral 'nudges' be used to alter outcomes?
 
 Write a short paragraph for each perspective (Institutional and Behavioral) explaining your analysis.`,
-      quiz: {
-        question: 'Which of the following concepts is most strongly associated with Institutional Economics?',
-        options: [
-          'The Laffer Curve.',
-          'The Quantity Theory of Money.',
-          'Transaction costs and property rights.',
-          'The paradox of thrift.',
-        ],
-        correct: 2,
-        explanation: 'Institutional economics focuses on how formal and informal rules, such as property rights and legal systems, influence economic behavior and reduce transaction costs, enabling complex economic interactions. The other options are linked to Supply-Side, Monetarist, and Keynesian economics, respectively.',
-      },
     },
   },
   {
@@ -3730,17 +3009,6 @@ While drawing inspiration from John Maynard Keynes, Post-Keynesian economics goe
 Both Complexity and Post-Keynesian economics challenge the neoclassical paradigm by embracing the messiness, unpredictability, and evolving nature of real-world economies, offering powerful tools for understanding crises and long-term change.`,
       keyTakeaway: 'Complexity economics views economies as adaptive, non-equilibrium systems where emergent patterns arise from heterogeneous agent interactions, while Post-Keynesian thought emphasizes fundamental uncertainty, the non-neutrality of money, and the importance of income distribution and power dynamics.',
       actionItem: 'Research a financial crisis (e.g., the 2008 crisis, the dot-com bust). How might a Complexity economist explain the emergence of the crisis from interacting agents and feedback loops? How would a Post-Keynesian economist explain it, focusing on fundamental uncertainty, financial fragility (Minsky), and credit creation?',
-      quiz: {
-        question: 'Which of the following is a core tenet of Post-Keynesian economics?',
-        options: [
-          'The belief that economies always tend towards full employment equilibrium.',
-          'Emphasis on the neutrality of money in both the short and long run.',
-          'The concept of fundamental uncertainty, where the future is unknowable.',
-          'Advocacy for fixed rules for monetary policy to stabilize the money supply.',
-        ],
-        correct: 2,
-        explanation: 'Post-Keynesian economics heavily emphasizes the concept of fundamental uncertainty (or radical uncertainty), arguing that agents cannot rationally calculate future outcomes due to the unknowable nature of the future. This contrasts sharply with neoclassical views of risk and known probabilities.',
-      },
     },
   },
   {
@@ -3768,17 +3036,6 @@ It's tempting to seek a single, "correct" school of thought, but the reality of 
 Ultimately, mastering macroeconomics isn't about memorizing one doctrine, but about developing the critical thinking skills to analyze economic problems from multiple angles, appreciating the ongoing intellectual conversation that shapes our understanding of the world.`,
       keyTakeaway: 'A pluralistic approach to economic schools of thought provides a more comprehensive understanding of complex economic phenomena by leveraging the unique insights and recognizing the limitations of each perspective, fostering better analysis and policy decisions.',
       actionItem: 'Choose a current major economic issue (e.g., rising national debt, housing affordability, climate change policy). Briefly outline how at least three different economic schools of thought (e.g., Keynesian, Austrian, Institutional) would diagnose the problem and propose solutions.',
-      quiz: {
-        question: 'What is the primary benefit of adopting a pluralistic approach to economic schools of thought?',
-        options: [
-          'It guarantees the discovery of a single, universally correct economic theory.',
-          'It allows for a more comprehensive and nuanced understanding of complex economic phenomena.',
-          'It simplifies economic analysis by reducing the number of variables to consider.',
-          'It ensures that all economic problems have a clear, immediate policy solution.',
-        ],
-        correct: 1,
-        explanation: 'A pluralistic approach acknowledges that no single school perfectly explains all economic realities. By considering multiple perspectives, one gains a more holistic, nuanced, and robust understanding of economic problems, their causes, and potential solutions, rather than seeking a singular, simple answer.',
-      },
     },
   },
   {
@@ -3812,17 +3069,6 @@ As an economic advisor, you need to analyze this situation and propose a coheren
 This exercise challenges you to move beyond simply defining each school to applying their frameworks to a complex, multi-faceted economic problem. There's no single "right" answer, but your ability to articulate and justify your reasoning based on the principles of each school is key.`,
       keyTakeaway: 'Analyzing complex economic crises requires applying insights from multiple economic schools of thought to diagnose problems and propose policy solutions, understanding their underlying assumptions and potential trade-offs.',
       actionItem: 'Complete the "Post-Pandemic Stagflation Scenario" challenge. Write down your diagnosis and policy recommendations for each school, followed by your synthesized approach.',
-      quiz: {
-        question: 'In the "Post-Pandemic Stagflation Scenario," which school of thought would primarily blame the high inflation on excessive growth in the money supply during the pandemic stimulus?',
-        options: [
-          'Keynesian Economics.',
-          'Monetarism.',
-          'Austrian Economics.',
-          'Institutional Economics.',
-        ],
-        correct: 1,
-        explanation: 'Monetarism, led by Milton Friedman, fundamentally argues that "inflation is always and everywhere a monetary phenomenon." A Monetarist would primarily attribute the high inflation in Econoland to the central bank\'s expansion of the money supply, likely during the pandemic stimulus, exceeding the economy\'s real growth potential.',
-      },
     },
   },
 ];
@@ -3858,17 +3104,6 @@ This level will delve into the frameworks, tools, and mindset required to develo
 **Key Concept**: Global macro strategy is a top-down, unconstrained investment approach focused on profiting from broad macroeconomic trends across diverse asset classes.`,
       keyTakeaway: 'Global macro strategy allows investors to capitalize on major economic and geopolitical trends by taking positions across various global markets, requiring a deep understanding of interconnected economic forces.',
       actionItem: 'Research a prominent global macro hedge fund (e.g., Bridgewater Associates, Soros Fund Management) and identify one of their publicly discussed investment themes or strategies from the past year.',
-      quiz: {
-        question: 'Which of the following best describes the core characteristic of global macro strategy?',
-        options: [
-          'It focuses on identifying and profiting from broad macroeconomic trends across various asset classes.',
-          'It specializes in long-term investments in specific industry sectors with high growth potential.',
-          'It involves arbitrage opportunities between closely related securities in different markets.',
-          'It primarily uses quantitative models to exploit short-term market inefficiencies.',
-        ],
-        correct: 0,
-        explanation: 'Global macro strategy is defined by its top-down approach, focusing on major economic themes (like inflation, interest rates, or geopolitical shifts) and expressing those views across a wide range of global asset classes, rather than being confined to specific sectors or short-term inefficiencies.',
-      },
     },
   },
   {
@@ -3894,17 +3129,6 @@ These three forces interact constantly. The short-term debt cycle moves around t
 **Key Concept**: Dalio's economic machine framework simplifies economic dynamics into three interacting forces: steady productivity growth, the cyclical short-term debt cycle (business cycle), and the longer-term debt cycle, with debt playing a crucial role in amplifying economic swings.`,
       keyTakeaway: 'Ray Dalio\'s economic machine framework highlights how productivity growth, short-term debt cycles, and long-term debt cycles interact to drive economic performance, providing a lens for understanding market movements.',
       actionItem: 'Watch Ray Dalio\'s animated video "How The Economic Machine Works" and identify how current economic news (e.g., inflation, interest rate changes, government spending) fits into his short-term debt cycle framework.',
-      quiz: {
-        question: 'According to Ray Dalio\'s Economic Machine framework, which of the following is the primary long-term driver of living standards?',
-        options: [
-          'Productivity growth',
-          'The short-term debt cycle',
-          'Central bank interest rate policies',
-          'Government fiscal stimulus',
-        ],
-        correct: 0,
-        explanation: 'Dalio posits that productivity growth, driven by innovation and efficiency, is the most crucial factor for increasing living standards over the long run. The debt cycles and policy actions primarily influence shorter-term fluctuations around this underlying trend.',
-      },
     },
   },
   {
@@ -3932,17 +3156,6 @@ Reflexivity implies that market prices are not merely passive reflections of rea
 **Key Concept**: Reflexivity describes a two-way feedback loop where participants' biased perceptions influence market prices, which then fundamentally alter the underlying reality, often leading to disequilibrium and self-reinforcing trends.`,
       keyTakeaway: 'George Soros\'s principle of reflexivity explains how market participants\' perceptions and actions can create self-reinforcing cycles that fundamentally alter economic realities, leading to disequilibrium rather than simple equilibrium.',
       actionItem: 'Identify a current market trend (e.g., in a specific stock, cryptocurrency, or commodity) and analyze whether elements of reflexivity might be at play, where price movements are reinforcing investor sentiment.',
-      quiz: {
-        question: 'What is the core idea behind George Soros\'s principle of reflexivity?',
-        options: [
-          'Market participants\' perceptions can influence and alter the fundamental reality they are observing.',
-          'Markets always gravitate towards an efficient equilibrium where prices reflect all available information.',
-          'Economic indicators are always accurate predictors of future market movements.',
-          'Government intervention is the sole cause of market disequilibrium.',
-        ],
-        correct: 0,
-        explanation: 'Reflexivity posits a two-way feedback loop: market participants\' biased understanding influences the market, and the market\'s movement then influences the underlying fundamentals or perceptions, creating a dynamic, often unstable, interaction. It directly challenges the idea of efficient equilibrium.',
-      },
     },
   },
   {
@@ -3970,17 +3183,6 @@ The challenge lies in the dynamic nature of regimes. They are not static; econom
 **Key Concept**: Economic regimes are distinct periods of macroeconomic conditions that dictate the performance of different asset classes. Identifying the current and anticipated regime is crucial for dynamic global macro portfolio allocation.`,
       keyTakeaway: 'Identifying economic regimes, characterized by specific combinations of growth and inflation, is critical for global macro investors to strategically position portfolios, as different asset classes perform optimally in different regimes.',
       actionItem: 'Choose two major economic indicators (e.g., CPI and GDP growth rate) for your home country or a major economy like the US. Track their trends over the last 12-24 months and attempt to characterize the prevailing economic regime using the four categories (Rising/Falling Growth, Rising/Falling Inflation).',
-      quiz: {
-        question: 'Which economic regime is generally considered most challenging for traditional equity and bond portfolios, often favoring commodities and real assets?',
-        options: [
-          'Falling Growth / Rising Inflation (Stagflation)',
-          'Rising Growth / Falling Inflation (Goldilocks)',
-          'Rising Growth / Rising Inflation',
-          'Falling Growth / Falling Inflation (Deflationary Recession)',
-        ],
-        correct: 0,
-        explanation: 'Stagflation, characterized by slow or negative economic growth combined with high inflation, is particularly difficult for investors. Equities suffer from poor earnings prospects, and bonds are hurt by rising inflation eroding their real value. Commodities and real assets, which can act as inflation hedges, often fare better in such environments.',
-      },
     },
   },
   {
@@ -4011,17 +3213,6 @@ Key principles for global macro portfolio construction include:
 **Key Concept**: A global macro portfolio is a dynamically managed, diversified collection of long and short positions across global asset classes, designed to capitalize on specific macroeconomic themes and regime shifts.`,
       keyTakeaway: 'Global macro portfolio construction involves dynamically allocating capital across various asset classes and geographies, taking both long and short positions to profit from identified macroeconomic themes and regime shifts.',
       actionItem: 'Given the scenario in the main content (stubborn inflation, central bank pause, China recovery), outline a hypothetical global macro portfolio with at least two long positions and two short positions across different asset classes (e.g., currencies, commodities, equities, bonds). Justify each position briefly.',
-      quiz: {
-        question: 'Which of the following is a fundamental characteristic of global macro portfolio construction?',
-        options: [
-          'Dynamic allocation and the ability to take both long and short positions across diverse global asset classes.',
-          'Strict adherence to a fixed asset allocation model, rebalanced annually.',
-          'Exclusive focus on long-term investments in a single geographic region.',
-          'Primarily investing in passive index funds to match market performance.',
-        ],
-        correct: 0,
-        explanation: 'Global macro portfolios are characterized by their flexibility and dynamism. They actively shift allocations, take both long and short positions, and invest across a wide range of asset classes and geographies to capitalize on a specific macroeconomic outlook, rather than adhering to static models or single regions.',
-      },
     },
   },
   {
@@ -4051,17 +3242,6 @@ When analyzing an EM, investors often look at a combination of these factors. Fo
 **Key Concept**: Emerging market macro analysis requires careful consideration of unique vulnerabilities such as currency risk, commodity dependence, capital flow volatility, political instability, and debt levels, which can significantly amplify economic shocks.`,
       keyTakeaway: 'Emerging market macro analysis demands a focus on unique vulnerabilities like currency volatility, commodity dependence, and capital flow sensitivity, alongside political and debt risks, to accurately assess investment opportunities and risks.',
       actionItem: 'Choose one emerging market economy (e.g., Brazil, India, Turkey, South Africa). Research its current account balance, foreign exchange reserves, and primary exports. Identify one major macroeconomic risk and one potential opportunity for that economy.',
-      quiz: {
-        question: 'Which of the following factors is a particularly significant macroeconomic risk for many emerging market economies?',
-        options: [
-          'High dependence on commodity exports and volatile capital flows.',
-          'Over-reliance on advanced manufacturing and stable domestic demand.',
-          'Excessively low interest rates and strong, stable currencies.',
-          'Large foreign exchange reserves and diversified export bases.',
-        ],
-        correct: 0,
-        explanation: 'Many emerging markets are vulnerable due to their reliance on commodity exports, making them susceptible to price swings, and their dependence on often volatile foreign capital flows, which can reverse quickly and cause currency crises. Strong reserves and diversified exports would be strengths, not risks.',
-      },
     },
   },
   {
@@ -4092,17 +3272,6 @@ Ultimately, macro intuition is about developing a robust mental map of the globa
 **Key Concept**: Macro intuition is a cultivated skill involving pattern recognition, critical thinking, interdisciplinary analysis, application of mental models, and an understanding of human psychology to anticipate complex economic shifts.`,
       keyTakeaway: 'Developing strong macro intuition involves a blend of historical pattern recognition, critical thinking, interdisciplinary analysis, and an understanding of psychological biases to effectively anticipate complex global economic shifts.',
       actionItem: 'Reflect on a recent significant economic event (e.g., a central bank policy decision, a major commodity price swing). How did your initial intuition compare to the actual outcome? What factors might you have overlooked, and how could you integrate them into your future analysis?',
-      quiz: {
-        question: 'Which of the following is LEAST helpful in developing strong macro intuition?',
-        options: [
-          'Strictly adhering to a single economic theory regardless of new data.',
-          'Studying historical economic crises and policy responses.',
-          'Applying interdisciplinary thinking, considering politics and technology.',
-          'Actively seeking out and analyzing data that challenges your initial assumptions.',
-        ],
-        correct: 0,
-        explanation: 'Strong macro intuition requires adaptability and a willingness to integrate new information, even if it contradicts previous beliefs. Strictly adhering to a single theory without considering new data or alternative perspectives would hinder, not help, the development of robust intuition.',
-      },
     },
   },
   {
@@ -4134,17 +3303,6 @@ You've learned about Ray Dalio's economic machine, George Soros's reflexivity, i
 This exercise requires you to synthesize the knowledge from this entire level, applying frameworks and critical thinking to a dynamic, interconnected global economic environment.`,
       keyTakeaway: 'Mastering global macro involves integrating frameworks like Dalio\'s economic machine, Soros\'s reflexivity, and regime identification to analyze complex global scenarios and formulate comprehensive, actionable investment strategies.',
       actionItem: 'Address the five challenge questions presented in the main content, providing a concise analysis for each and outlining your proposed global macro trades with justifications.',
-      quiz: {
-        question: 'Given the challenge scenario (persistent DM inflation with slowing growth, China slowdown, EM vulnerabilities), what is the most likely prevailing economic regime for developed markets?',
-        options: [
-          'Stagflationary concerns (Falling Growth / Rising Inflation)',
-          'Goldilocks (Rising Growth / Falling Inflation)',
-          'Strong Growth / High Inflation',
-          'Deflationary Recession (Falling Growth / Falling Inflation)',
-        ],
-        correct: 0,
-        explanation: 'Developed markets are experiencing persistently high inflation coupled with signs of slowing growth (PMIs below 50, rising unemployment). This combination aligns with the definition of stagflation, a challenging regime where economic activity slows while prices continue to rise.',
-      },
     },
   },
 ];

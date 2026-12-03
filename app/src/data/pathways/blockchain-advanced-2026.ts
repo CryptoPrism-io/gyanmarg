@@ -98,18 +98,7 @@ Potential future products:
 - 1-5% allocation becoming standard
 - Sharpe ratio improvement historically`,
       keyTakeaway: 'Bitcoin ETFs bridged traditional finance and crypto, enabling $50B+ institutional investment while raising questions about centralization and alignment with decentralization values.',
-      actionItem: 'Research the expense ratios and structures of 3 different Bitcoin ETFs. Understand how they differ and which might suit different investment strategies.',
-      quiz: {
-        question: 'What was the primary barrier that spot Bitcoin ETFs removed for institutional investors?',
-        options: [
-          'Making Bitcoin more decentralized',
-          'Eliminating the need for crypto exchange accounts and enabling investment through traditional brokerages',
-          'Reducing Bitcoin\'s price volatility',
-          'Allowing anonymous purchases'
-        ],
-        correct: 1,
-        explanation: 'Spot Bitcoin ETFs allowed institutional investors to gain Bitcoin exposure through existing brokerage accounts, avoiding the complexity of crypto exchanges and meeting regulatory mandates.'
-      }
+      actionItem: 'Research the expense ratios and structures of 3 different Bitcoin ETFs. Understand how they differ and which might suit different investment strategies.'
     }
   },
   {
@@ -220,18 +209,7 @@ Token standard specifically for RWAs:
 - Institutional-grade custody
 - Market maker incentives`,
       keyTakeaway: 'RWA tokenization is bringing traditional assets like Treasuries, real estate, and private credit onto blockchain, creating 24/7 markets with fractional ownership and instant settlement.',
-      actionItem: 'Explore one RWA platform (like Ondo Finance or RealT). Understand how they structure legal ownership and what yields they offer compared to traditional equivalents.',
-      quiz: {
-        question: 'Why have tokenized US Treasuries been the fastest-growing RWA category?',
-        options: [
-          'They offer the highest returns',
-          'They have the clearest regulatory status, low risk, and simple structure',
-          'They require no legal framework',
-          'They are completely anonymous'
-        ],
-        correct: 1,
-        explanation: 'US Treasuries became the first major RWA success because they have clear regulatory status, low risk profiles, simple structures, and institutional familiarity - making them an ideal "first step" for tokenization.'
-      }
+      actionItem: 'Explore one RWA platform (like Ondo Finance or RealT). Understand how they structure legal ownership and what yields they offer compared to traditional equivalents.'
     }
   },
   {
@@ -345,18 +323,7 @@ Multiple regulators, unclear jurisdiction:
 - **Comply**: Automated compliance
 - **Identity protocols**: On-chain KYC solutions`,
       keyTakeaway: 'Global crypto regulation is crystallizing around frameworks like MiCA in Europe, while the US remains fragmented. Businesses must navigate jurisdiction-specific requirements and evolving DeFi regulations.',
-      actionItem: 'Identify which regulatory jurisdiction(s) apply to you based on your location. Research the current licensing requirements for crypto activities in your region.',
-      quiz: {
-        question: 'What is MiCA in the context of cryptocurrency regulation?',
-        options: [
-          'A cryptocurrency exchange',
-          'The EU\'s comprehensive crypto-asset regulatory framework',
-          'A type of stablecoin',
-          'A US regulatory agency'
-        ],
-        correct: 1,
-        explanation: 'MiCA (Markets in Crypto-Assets) is the European Union\'s comprehensive regulatory framework for crypto-assets, establishing clear rules for licensing, stablecoins, and consumer protection.'
-      }
+      actionItem: 'Identify which regulatory jurisdiction(s) apply to you based on your location. Research the current licensing requirements for crypto activities in your region.'
     }
   },
   {
@@ -478,18 +445,7 @@ Growing: Fastest-growing category
 - Bridge exploits
 - Oracle manipulation`,
       keyTakeaway: 'Stablecoins with $150B+ supply have become crypto\'s primary use case, enabling trading, cross-border payments, DeFi, and financial access for billions.',
-      actionItem: 'Compare the reserve transparency reports of USDC, USDT, and one algorithmic/hybrid stablecoin. Note differences in transparency and backing quality.',
-      quiz: {
-        question: 'What is a yield-bearing stablecoin?',
-        options: [
-          'A stablecoin that decreases in value over time',
-          'A stablecoin backed by yield-generating assets that automatically earns interest',
-          'A stablecoin only used for yield farming',
-          'An unstable cryptocurrency'
-        ],
-        correct: 1,
-        explanation: 'Yield-bearing stablecoins like sDAI and USDY are backed by yield-generating assets (like Treasuries or lending protocols), automatically accruing interest for holders.'
-      }
+      actionItem: 'Compare the reserve transparency reports of USDC, USDT, and one algorithmic/hybrid stablecoin. Note differences in transparency and backing quality.'
     }
   },
 
@@ -618,18 +574,7 @@ L2 for L2s:
 - Some have been exploited
 - Use established bridges only`,
       keyTakeaway: 'Layer 2 rollups (optimistic and ZK) scale Ethereum by processing transactions off-chain while inheriting mainnet security, reducing costs 10-100x.',
-      actionItem: 'Bridge a small amount to Arbitrum or Base using the native bridge. Execute a transaction and compare the experience to Ethereum mainnet.',
-      quiz: {
-        question: 'What is the main difference between optimistic rollups and ZK rollups?',
-        options: [
-          'Optimistic rollups are slower than ZK rollups in all cases',
-          'Optimistic rollups assume validity with fraud proof window; ZK rollups cryptographically prove validity',
-          'ZK rollups cannot run smart contracts',
-          'Optimistic rollups are more expensive'
-        ],
-        correct: 1,
-        explanation: 'Optimistic rollups assume transactions are valid unless challenged (fraud proofs, ~7 day window). ZK rollups generate cryptographic proofs that mathematically verify all transactions are valid.'
-      }
+      actionItem: 'Bridge a small amount to Arbitrum or Base using the native bridge. Execute a transaction and compare the experience to Ethereum mainnet.'
     }
   },
   {
@@ -759,18 +704,7 @@ UserOp    UserOps      executes ops     logic          (optional)
 2. Use app immediately
 **(30 seconds, familiar flow)**`,
       keyTakeaway: 'Account abstraction transforms wallets into smart contracts, enabling social recovery, gas sponsorship, and familiar Web2 experiences while maintaining Web3 self-custody.',
-      actionItem: 'Try a wallet with account abstraction features (Coinbase Smart Wallet, Argent, or a dApp using ZeroDev). Experience gasless transactions or social login firsthand.',
-      quiz: {
-        question: 'What is a "Paymaster" in the context of account abstraction?',
-        options: [
-          'A user who pays for others\' transactions',
-          'A smart contract that can sponsor gas fees for users',
-          'The person who created ERC-4337',
-          'A type of cryptocurrency'
-        ],
-        correct: 1,
-        explanation: 'A Paymaster is a smart contract that can pay for users\' transaction fees, enabling gasless experiences where apps pay gas or users pay in any token.'
-      }
+      actionItem: 'Try a wallet with account abstraction features (Coinbase Smart Wallet, Argent, or a dApp using ZeroDev). Experience gasless transactions or social login firsthand.'
     }
   },
   {
@@ -909,18 +843,7 @@ App automatically:
 User just clicks "buy"
 \`\`\``,
       keyTakeaway: 'Cross-chain interoperability through bridges and messaging protocols connects fragmented blockchain ecosystems, though security remains a significant concern given $2B+ in historical exploits.',
-      actionItem: 'Research the security model of one major bridge (LayerZero, Wormhole, or CCIP). Understand how it validates cross-chain messages and what trust assumptions are involved.',
-      quiz: {
-        question: 'Why have blockchain bridges been particularly vulnerable to exploits?',
-        options: [
-          'They use obsolete technology',
-          'They are centralized chokepoints holding large amounts of value',
-          'They are too decentralized',
-          'They don\'t use smart contracts'
-        ],
-        correct: 1,
-        explanation: 'Bridges are attractive targets because they hold concentrated value as the "meeting point" between chains, and their complex validation logic has historically contained exploitable bugs.'
-      }
+      actionItem: 'Research the security model of one major bridge (LayerZero, Wormhole, or CCIP). Understand how it validates cross-chain messages and what trust assumptions are involved.'
     }
   },
   {
@@ -1068,18 +991,7 @@ Sovereign Rollup:
 - Fragmented liquidity
 \`\`\``,
       keyTakeaway: 'Modular blockchain architecture separates execution, settlement, data availability, and consensus into specialized layers, dramatically reducing costs and increasing scalability.',
-      actionItem: 'Compare the transaction costs of using Ethereum mainnet vs. a rollup before and after EIP-4844. Calculate the actual savings for a typical DeFi transaction.',
-      quiz: {
-        question: 'What is the primary function of a Data Availability (DA) layer like Celestia?',
-        options: [
-          'Processing smart contract transactions',
-          'Providing cheap, reliable storage for rollup transaction data',
-          'Generating zero-knowledge proofs',
-          'Validating cross-chain messages'
-        ],
-        correct: 1,
-        explanation: 'Data Availability layers specialize in storing rollup transaction data cheaply and reliably, enabling rollups to reduce their costs by 10-100x compared to posting data to Ethereum directly.'
-      }
+      actionItem: 'Compare the transaction costs of using Ethereum mainnet vs. a rollup before and after EIP-4844. Calculate the actual savings for a typical DeFi transaction.'
     }
   },
 
@@ -1217,18 +1129,7 @@ GMX, dYdX:
 | Leverage stacking | Amplified crash risk |
 | Algorithmic rebases | Mathematical instability |`,
       keyTakeaway: 'DeFi 2.0 shifted from unsustainable token emission yields to real yield from actual economic activity: trading fees, lending interest, staking rewards, and protocol-owned liquidity.',
-      actionItem: 'Analyze one DeFi protocol\'s token economics. Identify whether yields come from real revenue or token emissions. Calculate the sustainable APY without emissions.',
-      quiz: {
-        question: 'What is "Real Yield" in DeFi 2.0 terminology?',
-        options: [
-          'Yield that is very high',
-          'Yield generated from actual protocol revenue like trading fees, not token emissions',
-          'Yield paid in stablecoins',
-          'Yield from staking only'
-        ],
-        correct: 1,
-        explanation: 'Real Yield refers to returns generated from actual economic activity (trading fees, lending interest, liquidations) rather than from printing and distributing new protocol tokens.'
-      }
+      actionItem: 'Analyze one DeFi protocol\'s token economics. Identify whether yields come from real revenue or token emissions. Calculate the sustainable APY without emissions.'
     }
   },
   {
@@ -1355,18 +1256,7 @@ Prove attributes without revealing data:
 - ZK social (anonymous reputation)
 - ZK compliance (prove regulation without revealing details)`,
       keyTakeaway: 'Zero-knowledge proofs enable proving statements true without revealing underlying data, powering both blockchain scaling (ZK rollups) and privacy applications.',
-      actionItem: 'Try using a ZK-powered application. Bridge to zkSync Era or Starknet and make a transaction. Notice how the proof generation works behind the scenes.',
-      quiz: {
-        question: 'What are the three required properties of a zero-knowledge proof?',
-        options: [
-          'Fast, cheap, and secure',
-          'Complete, sound, and zero-knowledge',
-          'Private, public, and verified',
-          'Encrypted, decrypted, and hashed'
-        ],
-        correct: 1,
-        explanation: 'A ZK proof must be: Complete (true statements can be proven), Sound (false statements cannot be proven), and Zero-Knowledge (verifier learns nothing except that the statement is true).'
-      }
+      actionItem: 'Try using a ZK-powered application. Bridge to zkSync Era or Starknet and make a transaction. Notice how the proof generation works behind the scenes.'
     }
   },
   {
@@ -1526,18 +1416,7 @@ How do you know an AI gave the right answer?
 - Who's liable for AI agent actions?
 - How to prevent AI-powered attacks?`,
       keyTakeaway: 'AI and blockchain are converging through AI agents with wallets, decentralized compute networks, and on-chain AI verification, creating new possibilities for autonomous systems.',
-      actionItem: 'Research one project at the AI × Blockchain intersection (Render, Akash, or an AI agent platform). Understand their model for combining AI capabilities with crypto economics.',
-      quiz: {
-        question: 'What is "zkML" (Zero-Knowledge Machine Learning)?',
-        options: [
-          'An AI model that runs offline',
-          'A technique to prove AI inference was correct without revealing model weights',
-          'Machine learning for privacy coins',
-          'A cryptocurrency focused on AI'
-        ],
-        correct: 1,
-        explanation: 'zkML uses zero-knowledge proofs to verify that an AI model\'s inference (output) was computed correctly without revealing the model\'s weights or parameters.'
-      }
+      actionItem: 'Research one project at the AI × Blockchain intersection (Render, Akash, or an AI agent platform). Understand their model for combining AI capabilities with crypto economics.'
     }
   },
   {
@@ -1702,18 +1581,7 @@ Whether you want to build dApps or understand the technology deeply, here's your
 4. **Week 7-8**: Simple DeFi (staking contract)
 5. **Week 9-12**: Full dApp with frontend`,
       keyTakeaway: 'Blockchain development centers on Solidity/Foundry for EVM chains, with growing Rust ecosystems. Start with fundamentals, prioritize security, build projects, and engage with the community.',
-      actionItem: 'Complete your first smart contract: Write a simple "Greeting" contract in Remix that stores and retrieves a message. Deploy it to a testnet.',
-      quiz: {
-        question: 'Which smart contract development framework is considered the modern standard in 2025?',
-        options: [
-          'Truffle',
-          'Brownie',
-          'Foundry',
-          'Web3.js'
-        ],
-        correct: 2,
-        explanation: 'Foundry has become the modern standard for Solidity development, offering fast compilation, powerful testing with Forge, and a Rust-based toolchain that\'s become the industry preference.'
-      }
+      actionItem: 'Complete your first smart contract: Write a simple "Greeting" contract in Remix that stores and retrieves a message. Deploy it to a testnet.'
     }
   }
 ];

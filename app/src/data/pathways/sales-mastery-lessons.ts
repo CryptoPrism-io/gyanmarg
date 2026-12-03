@@ -71,17 +71,6 @@ Modern sales excellence rests on three pillars:
 Throughout this module, you will build proficiency in all three areas, drawing from the most researched and proven sales methodologies ever developed.`,
       keyTakeaway: 'Sales is not about pushing products -- it is the art of understanding problems and serving solutions, a skill that 40% of all professional work already involves.',
       actionItem: 'List three times in the past week where you "sold" something without money changing hands (an idea, a restaurant choice, a project proposal). Note what worked and what didn\'t.',
-      quiz: {
-        question: 'According to Daniel Pink\'s research in "To Sell Is Human," what percentage of working time do people spend in non-sales selling?',
-        options: [
-          'About 10%',
-          'About 25%',
-          'About 40%',
-          'About 60%'
-        ],
-        correct: 2,
-        explanation: 'Pink\'s study of over 7,000 respondents found that people spend roughly 40% of their working time persuading, influencing, and convincing others -- even when their job title has nothing to do with sales.'
-      },
     },
   },
   {
@@ -142,17 +131,6 @@ Tracy distills decades of research into seven principles:
 The most successful sales organizations understand this psychology. **Salesforce** embeds "mental fitness" training into their onboarding, including meditation sessions and growth mindset workshops. **HubSpot** requires all new sales hires to keep a "wins journal" for their first 90 days, documenting every small success to build positive momentum.`,
       keyTakeaway: 'Eighty percent of sales success comes from your inner game -- self-concept, fear management, and positive expectancy are more predictive of results than any technique.',
       actionItem: 'For the next 7 days, start each morning by writing this affirmation 10 times: "I am an excellent, confident professional who creates massive value for the people I serve." Track how your energy shifts.',
-      quiz: {
-        question: 'According to Dr. Martin Seligman\'s study of MetLife insurance salespeople, how much more did optimistic salespeople outsell pessimistic ones by in the second year?',
-        options: [
-          '22%',
-          '37%',
-          '56%',
-          '88%'
-        ],
-        correct: 3,
-        explanation: 'Seligman\'s landmark study found that optimistic salespeople outsold pessimistic ones by 37% in the first year and an astonishing 88% in the second year, proving the power of positive expectancy in sales.'
-      },
     },
   },
   {
@@ -249,17 +227,6 @@ The Challenger approach has three pillars:
 The master salesperson understands all five and blends elements based on the specific situation.`,
       keyTakeaway: 'There is no single "best" sales methodology -- SPIN, Challenger, Sandler, Solution, and Gap Selling each excel in different contexts, and the best salespeople blend elements from all five.',
       actionItem: 'Think about your most recent selling situation (even an informal one). Which of the five methodologies would have been most effective? Write down why and what specific techniques you would apply.',
-      quiz: {
-        question: 'In the CEB study behind "The Challenger Sale," which salesperson profile was found to be the WORST performer in complex B2B sales?',
-        options: [
-          'Hard Worker',
-          'Lone Wolf',
-          'Relationship Builder',
-          'Problem Solver'
-        ],
-        correct: 2,
-        explanation: 'Despite conventional wisdom that relationships win deals, the CEB study of 6,000 salespeople found that Relationship Builders were the worst performers in complex sales environments. Challengers, who teach and push back constructively, outperformed all others.'
-      },
     },
   },
   {
@@ -340,17 +307,6 @@ Top sales professionals operate by a personal code. Here is a starting framework
 > "There is no such thing as a small act of integrity." -- Zig Ziglar`,
       keyTakeaway: 'Ethical persuasion is not just morally right -- it is strategically superior, producing 2.5x to 4x more revenue over five years than manipulative selling through referrals, retention, and trust.',
       actionItem: 'Write your personal "Ethical Sales Code" -- 5 principles you commit to following in every persuasion situation. Post it somewhere visible.',
-      quiz: {
-        question: 'In David Maister\'s Trust Equation (Trust = Credibility + Reliability + Intimacy / Self-Orientation), which element is in the denominator?',
-        options: [
-          'Credibility',
-          'Reliability',
-          'Intimacy',
-          'Self-Orientation'
-        ],
-        correct: 3,
-        explanation: 'Self-Orientation is the denominator of the Trust Equation, meaning even high credibility, reliability, and intimacy are undermined if the buyer perceives you are focused on your own interests rather than theirs.'
-      },
     },
   },
   {
@@ -495,17 +451,6 @@ The master salesperson combines all three:
 3. **Creates clarity** by helping buyers see their problems and opportunities in a new light`,
       keyTakeaway: 'The modern ABCs of selling are Attunement (seeing the buyer\'s world), Buoyancy (staying resilient through rejection), and Clarity (helping buyers see problems they didn\'t know they had).',
       actionItem: 'Practice the "E test" with a friend. Then, for your next persuasion attempt, prepare one interrogative self-talk question ("Can I find the right approach for this person?") instead of a declarative pump-up.',
-      quiz: {
-        question: 'According to research cited by Daniel Pink, interrogative self-talk ("Can I do this?") outperforms declarative self-talk ("I am the best!") by approximately how much?',
-        options: [
-          '10%',
-          '25%',
-          '50%',
-          '75%'
-        ],
-        correct: 2,
-        explanation: 'Ibrahim Senay\'s research at the University of Illinois (2010) found that interrogative self-talk improved performance by roughly 50% because it triggers preparation and problem-solving rather than false confidence.'
-      },
     },
   },
   {
@@ -584,84 +529,6 @@ The salespeople who dominate their industries are not 10x more talented than the
 Your journey starts here. The exercises above are your first 1% improvement.`,
       keyTakeaway: 'Building a personal Sales Operating System -- identity statement, honest self-assessment, and a 30-day plan -- transforms abstract knowledge into concrete daily practice.',
       actionItem: 'Complete all four exercises above in a notebook or document. Spend at least 20 minutes on this. Your Sales Operating System draft will serve as your roadmap for the rest of this module.',
-    },
-  },
-  {
-    id: 'sm-008',
-    title: 'Sales Foundations: Integration Quiz',
-    type: 'quiz',
-    duration: 10,
-    xpReward: 150,
-    content: {
-      overview: 'Test your mastery of the foundational sales concepts from Level 1 with a comprehensive assessment covering all major frameworks.',
-      mainContent: `## Level 1 Integration: Putting It All Together
-
-You have now completed the foundational level of Sales Mastery. Let's assess what you've absorbed and identify any areas that need reinforcement.
-
-### Key Concepts Review
-
-Before taking the quiz, review these core principles from Level 1:
-
-**From "What Sales Really Is":**
-- Sales is service, not manipulation
-- 40% of all professional work is "non-sales selling" (Pink)
-- Rackham's study of 35,000 calls proved that hard selling reduces close rates in complex sales
-
-**From "The Psychology of Selling":**
-- Self-concept acts as a thermostat for performance (Tracy)
-- The two killers: fear of rejection and fear of failure
-- Optimistic salespeople outsell pessimists by 88% in Year 2 (Seligman/MetLife)
-
-**From "Five Major Sales Methodologies":**
-- SPIN = Situation, Problem, Implication, Need-Payoff (Rackham)
-- Challenger = Teach, Tailor, Take Control (Dixon & Adamson)
-- Sandler = Pain Funnel, Up-Front Contracts, Reversing
-- Gap Selling = Current State vs. Future State (Keenan)
-- No single methodology is best for every situation
-
-**From "Ethical Persuasion":**
-- Cialdini's 6 principles: Reciprocity, Commitment, Social Proof, Authority, Liking, Scarcity
-- Trust = (Credibility + Reliability + Intimacy) / Self-Orientation (Maister)
-- Ethical selling produces 2.5-4x more revenue over 5 years
-
-**From "The Straight Line System":**
-- Every sale moves along a straight line from open to close
-- The Three Tens: Product, You, Company
-- Tonality matters more than words
-- Looping pattern for objection handling
-
-**From "Daniel Pink's ABCs":**
-- Attunement, Buoyancy, Clarity replace "Always Be Closing"
-- Interrogative self-talk > Declarative self-talk
-- Problem-finding > Problem-solving
-- The contrast principle creates clarity
-
-### Synthesis Questions
-
-Consider these deeper questions as you reflect:
-
-1. **How do SPIN Selling and Gap Selling complement each other?** Both focus on uncovering buyer pain, but SPIN provides the questioning sequence while Gap provides the framework for quantifying the distance between current and future states.
-
-2. **Why does Challenger outperform Relationship Builder in complex sales?** Because in complex sales with multiple stakeholders, no single relationship can carry the deal. Challengers create value through insight, which spreads across the buying committee.
-
-3. **How does Brian Tracy's self-concept theory connect to Daniel Pink's Buoyancy?** Both address the internal narrative of the salesperson. Tracy focuses on the identity level (who you believe you are), while Pink focuses on the attributional level (how you explain events). Together, they create a complete inner game.
-
-4. **What would an ethical application of Belfort's Straight Line look like in practice?** Using the structure to efficiently guide a qualified buyer through a decision process, while being willing to step off the line entirely if the product isn't a genuine fit.
-
-You are now ready for Level 2, where we dive deep into the buyer's psychology -- because the best salespeople don't just understand selling, they understand *buying*.`,
-      keyTakeaway: 'Mastering sales foundations means integrating multiple frameworks -- self-concept, methodology selection, ethical principles, conversation structure, and modern ABCs -- into a coherent personal approach.',
-      actionItem: 'Write a one-page "Sales Foundations Summary" in your own words, covering the single most important insight from each of the 7 previous lessons. Teaching what you\'ve learned is the fastest way to cement it.',
-      quiz: {
-        question: 'Neil Rackham\'s SPIN Selling research analyzed approximately how many sales calls across how many countries?',
-        options: [
-          '5,000 calls across 8 countries',
-          '15,000 calls across 15 countries',
-          '35,000 calls across 23 countries',
-          '50,000 calls across 30 countries'
-        ],
-        correct: 2,
-        explanation: 'Rackham\'s team at Huthwaite conducted the largest observational study of sales behavior ever, analyzing 35,000 sales calls across 23 countries over 12 years. This massive dataset gave SPIN Selling its scientific credibility.'
-      },
     },
   },
 ];
@@ -743,17 +610,6 @@ One of the most powerful forces working against every salesperson is **status qu
 This is why Gap Selling (Keenan) is so effective: it quantifies the *cost* of the status quo, making inaction feel more painful than change.`,
       keyTakeaway: 'Ninety-five percent of buying decisions are made subconsciously by System 1 (emotion), then justified by System 2 (logic) -- so effective selling must engage the emotional brain before the rational brain.',
       actionItem: 'Think of a recent purchase over $100. Write down the emotional reason you bought it, then the logical reason you told yourself (or others). Notice the gap between the two.',
-      quiz: {
-        question: 'According to McKinsey\'s Consumer Decision Journey research, what percentage of the buyer\'s journey is typically completed before they contact a salesperson?',
-        options: [
-          '25%',
-          '45%',
-          '67%',
-          '85%'
-        ],
-        correct: 2,
-        explanation: 'McKinsey found that 67% of the buyer\'s journey is completed independently through online research, reviews, and peer conversations before the buyer ever engages with a sales representative.'
-      },
     },
   },
   {
@@ -841,17 +697,6 @@ The Challenger Sale calls this **Tailoring** -- customizing your message for eac
 4. **Selling to an I like a C**: Too many details, not enough stories. They'll tune out.`,
       keyTakeaway: 'Identifying a buyer\'s DISC style within the first 2-3 minutes and adapting your communication accordingly can increase close rates by 35% -- sell the way they want to buy.',
       actionItem: 'Identify the DISC style of three people you interact with regularly (colleagues, friends, or clients). Practice adjusting one conversation this week to match their dominant style.',
-      quiz: {
-        question: 'Which DISC profile is most likely to ask "Who else uses this?" and make decisions based on how they feel about the salesperson?',
-        options: [
-          'D -- Dominance',
-          'I -- Influence',
-          'S -- Steadiness',
-          'C -- Conscientiousness'
-        ],
-        correct: 1,
-        explanation: 'The "I" (Influence) profile is motivated by social approval and recognition. They decide based on relationships and feelings, often asking for social proof ("Who else uses this?") and responding to enthusiasm and stories.'
-      },
     },
   },
   {
@@ -1019,17 +864,6 @@ When **Slack** moved upmarket from self-serve to enterprise sales, they faced th
 This bottom-up strategy helped Slack grow enterprise revenue from $0 to over **$1 billion ARR** in under 5 years.`,
       keyTakeaway: 'Complex sales involve an average of 6.8 decision-makers -- mapping Economic Buyers, Technical Buyers, User Buyers, Champions, and Blockers is essential because every unmapped stakeholder is a potential deal-killer.',
       actionItem: 'For your most important current opportunity (or a recent decision you were involved in), draw a stakeholder map identifying who fills each of the five roles. Identify any unmapped roles.',
-      quiz: {
-        question: 'According to CEB research, what happens to the purchase probability when the number of stakeholders in a B2B deal increases from 1-2 to 6 or more?',
-        options: [
-          'It stays roughly the same',
-          'It drops from about 81% to about 31%',
-          'It increases because more people means more buy-in',
-          'It drops from about 60% to about 45%'
-        ],
-        correct: 1,
-        explanation: 'CEB research showed that purchase probability drops dramatically from ~81% with 1-2 stakeholders to just ~31% with 6+ stakeholders. This is primarily due to the difficulty of achieving consensus among many parties with different priorities.'
-      },
     },
   },
   {
@@ -1112,17 +946,6 @@ Kahneman also identified the **endowment effect** -- people value things they al
 This is why **Slack, Dropbox, and Zoom** all built billion-dollar businesses on free trials. By the time the trial ended, the product had become part of the user's identity.`,
       keyTakeaway: 'Your biggest competitor is the status quo -- 60% of deals die from "no decision." Overcoming loss aversion requires amplifying the cost of inaction and reducing the anxiety of change, not just selling the dream.',
       actionItem: 'Calculate the "cost of inaction" for something you\'re currently procrastinating on. Write down the dollar amount, time wasted, and emotional toll of maintaining the status quo. Notice how the calculation itself motivates change.',
-      quiz: {
-        question: 'According to Kahneman and Tversky\'s Prospect Theory, how much more painful do losses feel compared to equivalent gains?',
-        options: [
-          'Losses feel about 1.2x more painful',
-          'Losses feel about 2x more painful',
-          'Losses feel about 5x more painful',
-          'Losses and gains feel equally impactful'
-        ],
-        correct: 1,
-        explanation: 'Prospect Theory, which won Kahneman the Nobel Prize, demonstrates that losses feel approximately 2x more painful than equivalent gains feel good. This "loss aversion" is why buyers need to see potential benefits of at least 2x the perceived risks to switch from the status quo.'
-      },
     },
   },
   {
@@ -1303,17 +1126,6 @@ Most people discover that their emotional and logical reasons are different. **T
 Notice that four of the five are emotional states. Address those, and the sale becomes almost inevitable.`,
       keyTakeaway: 'Every purchase is driven by one of 10 universal emotional triggers -- Fear of Loss, Desire for Gain, Belonging, Status, Convenience, Security, Curiosity, Instant Gratification, Identity, and Altruism -- with logic serving as post-hoc justification.',
       actionItem: 'Identify the #1 emotional trigger for something you sell or advocate for. Write one sentence that activates that trigger. Test it in your next conversation and observe the response.',
-      quiz: {
-        question: 'According to Maslow\'s hierarchy applied to buying, which level of need makes buyers LEAST price-sensitive?',
-        options: [
-          'Physiological (survival)',
-          'Safety (security)',
-          'Belonging (connection)',
-          'Self-Actualization (growth and purpose)'
-        ],
-        correct: 3,
-        explanation: 'The higher up Maslow\'s hierarchy a product addresses, the less price-sensitive buyers become. Self-actualization purchases (education, coaching, creative tools) command the highest premiums because they address fundamental human drives for growth and meaning.'
-      },
     },
   },
   {
@@ -1397,17 +1209,6 @@ The winning strategy for this deal requires:
 This is what professional selling looks like in practice -- a chess game where every move is informed by buyer psychology, stakeholder dynamics, and emotional intelligence.`,
       keyTakeaway: 'Complex sales require integrating every buyer psychology framework simultaneously -- DISC profiling, emotional journey mapping, DMU analysis, loss aversion tactics, and emotional trigger identification -- for each stakeholder.',
       actionItem: 'Complete the full analysis for Maria Santos, Kevin Park, and Jennifer Wu using the frameworks from this level. Then identify the single riskiest assumption in your analysis -- that\'s where you need more information.',
-      quiz: {
-        question: 'In a complex B2B deal, who is typically the most dangerous unmapped stakeholder?',
-        options: [
-          'The Economic Buyer, because they control the budget',
-          'The Technical Buyer, because they can veto on feasibility',
-          'The Blocker, because they can derail the deal without your knowledge',
-          'The User Buyer, because they can refuse adoption'
-        ],
-        correct: 2,
-        explanation: 'Blockers are the most dangerous unmapped stakeholders because they can work behind the scenes to derail a deal through passive resistance, political maneuvering, or escalating concerns -- all without the salesperson knowing. This is why every DMU map must identify and address Blockers.'
-      },
     },
   },
 ];
@@ -1499,12 +1300,6 @@ This *disarms* the prospect. Now they're curious: "Where is he going with this?"
 **Then**: "Here's what I'd like to do. I'll share one idea in 90 seconds. If it makes sense, we can schedule a proper conversation. If not, I'll let you get back to your day. Sound fair?"`,
       keyTakeaway: 'The first 10 seconds determine if you get 5 minutes—pattern interrupt, relevance, and permission are your weapons.',
       actionItem: 'Write your 27-second cold call opener for your top prospect. Record yourself saying it 5 times and pick the best take.',
-      quiz: {
-        question: 'According to Gong.io research, what is the average length of a successful cold call?',
-        options: ['2:15 minutes', '5:50 minutes', '8:30 minutes', '11:00 minutes'],
-        correct: 1,
-        explanation: 'Successful cold calls average 5:50, while failed calls average just 11 seconds. The key is surviving the first 10 seconds to earn the full conversation.'
-      },
     },
   },
   {
@@ -1607,12 +1402,6 @@ Marcus"
 **Why it works**: Studies show "breakup emails" get 33% reply rate. It's the ultimate pattern interrupt.`,
       keyTakeaway: 'High-reply email sequences use personalization, value-first content, and the strategic breakup email to create urgency.',
       actionItem: 'Draft a 3-email sequence for one prospect. Send email 1 today, schedule emails 2 and 3 in your CRM.',
-      quiz: {
-        question: 'According to Yesware research, which subject line type has the highest open rate?',
-        options: ['Question format (21.3%)', 'Personalized (22.1%)', 'Following up (8.9%)', 'Quick question (7.2%)'],
-        correct: 1,
-        explanation: 'Personalized subject lines achieve 22.1% open rates, narrowly beating question-format subject lines at 21.3%. Generic pitches get just 4.1%.'
-      },
     },
   },
   {
@@ -1685,12 +1474,6 @@ Worth a 15-min Zoom?"
 **The Numbers**: This approach gets 12-18% reply rates vs. 2-4% for generic pitches.`,
       keyTakeaway: 'LinkedIn selling succeeds when you build micro-relationships before pitching—likes, comments, value-adds, then the ask.',
       actionItem: 'Rewrite your LinkedIn headline and About section using the formulas above. Then identify 10 prospects and engage with their content this week.',
-      quiz: {
-        question: 'According to LinkedIn data, how much more likely are personalized connection requests to be accepted?',
-        options: ['2x higher', '3x higher', '5x higher', '10x higher'],
-        correct: 1,
-        explanation: 'Personalized connection requests get 3x higher acceptance rates than generic ones. The key is referencing specific posts or shared connections.'
-      },
     },
   },
   {
@@ -1766,12 +1549,6 @@ Marcus—I'll let you take it from here.
 **Why it works**: You've removed all friction. They just hit "forward."`,
       keyTakeaway: 'Referrals don\'t happen by accident—manufacture them through specific asks, perfect timing, and effortless introductions.',
       actionItem: 'Identify 3 satisfied customers and craft specific referral asks using the tier framework. Send them this week.',
-      quiz: {
-        question: 'According to Sales Benchmark Index, what is the close rate for referred leads compared to cold outreach?',
-        options: ['10-20% vs 5-10%', '30-40% vs 5-20%', '50-70% vs 5-20%', '80-90% vs 5-20%'],
-        correct: 2,
-        explanation: 'Referred leads close at 50-70% compared to just 5-20% for cold outreach. This 10x difference makes referrals the highest-ROI prospecting activity.'
-      },
     },
   },
   {
@@ -1867,12 +1644,6 @@ Hormozi's rule: **100 personalized outreaches per day** for 30 days before evalu
 **Math**: 100 outreaches × 7% reply × 25% book = 1.75 calls/day × 20 work days = 35 calls/month`,
       keyTakeaway: 'Hormozi\'s framework prioritizes warm outreach first, then scales with content and volume-based cold outreach—all tracked religiously.',
       actionItem: 'Choose one method (warm, content, or cold) and commit to Hormozi\'s minimum—100 warm contacts, 100 posts, or 100 daily outreaches for 30 days.',
-      quiz: {
-        question: 'In Hormozi\'s $100M Leads framework, which method has the highest ROI despite lowest volume?',
-        options: ['Cold outreach', 'Paid ads', 'Warm outreach', 'Content posting'],
-        correct: 2,
-        explanation: 'Warm outreach has 50x higher ROI than other methods, despite lower volume. The quality and trust factor make each conversation far more likely to convert.'
-      },
     },
   },
   {
@@ -1964,12 +1735,6 @@ Hormozi's rule: **100 personalized outreaches per day** for 30 days before evalu
 **Time saved**: 10-15 hours/week once configured`,
       keyTakeaway: 'The right 5-tool stack, used consistently with automation, generates 10x more pipeline than 20 unused tools.',
       actionItem: 'Audit your current tools. Pick your core 5 (CRM, email finder, LinkedIn tool, sequencer, scheduler) and delete everything else. Set up 2 automations today.',
-      quiz: {
-        question: 'What is the weekly limit for LinkedIn connection requests to avoid platform flags?',
-        options: ['50 requests/week', '80 requests/week', '100 requests/week', '150 requests/week'],
-        correct: 1,
-        explanation: 'While LinkedIn officially limits 100 requests/week, staying under 80 prevents triggering spam filters and account restrictions. Quality over quantity.'
-      },
     },
   },
   {
@@ -2054,12 +1819,6 @@ This challenge will force you to apply every framework from Level 3. The goal: *
 **The Compound Effect**: If you run this sprint weekly, you'll generate 15-25 meetings/month. At 20% close rate, that's 3-5 new deals monthly.`,
       keyTakeaway: 'Volume + personalization + consistency = predictable pipeline. This sprint proves it.',
       actionItem: 'Block your calendar for the 5-day sprint starting Monday. Build your 100-prospect list today. Set your success metrics and start Day 1 at 8am sharp.',
-      quiz: {
-        question: 'In the 5-day prospecting blitz, what is the minimum viable success target for meetings booked?',
-        options: ['1-2 meetings', '3-5 meetings', '8-10 meetings', '15-20 meetings'],
-        correct: 1,
-        explanation: 'Minimum viable success is 3-5 meetings booked from 100 touches. This represents a 3-5% conversion rate, which is realistic for well-executed cold outreach.'
-      },
     },
   },
 ];
@@ -2235,12 +1994,6 @@ Rackham's insight: **When prospects verbalize value, close rates double**
 Each question type builds on the last. Skip one, the sequence breaks.`,
       keyTakeaway: 'SPIN moves prospects from "we have a problem" to "we MUST solve this NOW" by making them articulate the cost of inaction.',
       actionItem: 'Write 5 questions for each SPIN category for your product/service. Practice them on a colleague, then use them in your next discovery call.',
-      quiz: {
-        question: 'In Neil Rackham\'s SPIN framework, which question type has been shown to increase close rates by 17%?',
-        options: ['Situation questions', 'Problem questions', 'Implication questions', 'Need-Payoff questions'],
-        correct: 2,
-        explanation: 'Implication questions increased close rates by 17% across Rackham\'s research. They work by amplifying pain and making the cost of inaction crystal clear.'
-      },
     },
   },
   {
@@ -2343,12 +2096,6 @@ For mid-market deals ($25K-$100K), use **BANT + Champion**:
 - MEDDPICC/BANT+Champion: 42%`,
       keyTakeaway: 'BANT works for simple sales, MEDDPICC for enterprise deals—but the presence of a champion is the single best predictor across all frameworks.',
       actionItem: 'Choose your framework based on your average deal size. Write out all qualification questions and add them to your CRM as required fields before moving to demo stage.',
-      quiz: {
-        question: 'According to research, what is the close rate for deals WITH an internal champion versus those WITHOUT?',
-        options: ['30% vs 15%', '45% vs 20%', '67% vs 12%', '80% vs 25%'],
-        correct: 2,
-        explanation: 'Deals with internal champions close at 67% compared to just 12% without. The champion is the single best predictor of deal success.'
-      },
     },
   },
   {
@@ -2451,12 +2198,6 @@ Sandler's research shows that **people buy on emotion, justify with logic**. Lay
 **Why they'll answer**: You've earned trust by layers 1-6. Now they'll open up.`,
       keyTakeaway: 'The Sandler Pain Funnel transforms surface problems into emotional, quantified pain—the kind that drives urgent buying decisions.',
       actionItem: 'Memorize the 7 layers. In your next discovery call, commit to going through all 7 before moving to solution discussion. Track what you learn.',
-      quiz: {
-        question: 'In the Sandler Pain Funnel, which layer asks "How do you personally feel about this?"',
-        options: ['Layer 3: The Impact', 'Layer 5: The History', 'Layer 7: The Personal Impact', 'Layer 4: The Quantification'],
-        correct: 2,
-        explanation: 'Layer 7 (The Personal Impact) asks about feelings. This emotional layer is critical because people buy on emotion and justify with logic.'
-      },
     },
   },
   {
@@ -2562,12 +2303,6 @@ At the end of discovery, summarize in THEIR words:
 - Sets up your pitch perfectly`,
       keyTakeaway: 'Elite sellers listen 57% of the time and use mirroring, labeling, and calibrated questions to uncover deeper truths than surface answers reveal.',
       actionItem: 'In your next discovery call, practice one technique: mirroring, labeling, or calibrated questions. Record the call and count how many times you used it.',
-      quiz: {
-        question: 'According to Gong.io research on 67,000 sales calls, what percentage of the call do top performers spend talking?',
-        options: ['30%', '43%', '50%', '68%'],
-        correct: 1,
-        explanation: 'Top performers talk 43% of the time (listen 57%), while average reps talk 68% (listen only 32%). The inverse relationship between talking and closing is clear.'
-      },
     },
   },
   {
@@ -2682,17 +2417,6 @@ Once you've diagnosed the gap, your pitch becomes:
 **The Test**: After discovery, write a 1-paragraph summary of their gap. Send it to them. If they respond "yes, exactly!"—you've diagnosed correctly. If they say "not quite..."—you need more discovery.`,
       keyTakeaway: 'Gap Selling shifts focus from "why buy my product?" to "why change at all?"—and quantifies the cost of staying in current state.',
       actionItem: 'For your next discovery call, draw the Current State → Gap → Future State visual. Fill it in during the conversation and quantify the gap before pitching.',
-      quiz: {
-        question: 'In Keenan\'s Gap Selling framework, what is the formula for calculating Gap Cost?',
-        options: [
-          'Future State - Current State',
-          'Current State Loss + Future State Opportunity Cost',
-          'Total Revenue × Conversion Rate',
-          'Problem Cost × Urgency Factor'
-        ],
-        correct: 1,
-        explanation: 'Gap Cost = Current State Loss (what they\'re losing now) + Future State Opportunity Cost (what they could gain). This creates the total cost of inaction.'
-      },
     },
   },
   {
@@ -2806,12 +2530,6 @@ Never meet with one stakeholder—always request a group call:
 4. Builds consensus in real-time`,
       keyTakeaway: 'Deals die when you\'re single-threaded. Map the committee, tailor your message to each stakeholder, and build multiple champions.',
       actionItem: 'For your current top deal, create the stakeholder mapping table. Identify who you haven\'t spoken to yet and request an introduction this week.',
-      quiz: {
-        question: 'According to Gartner research, how many stakeholders are involved in the average B2B purchase decision?',
-        options: ['2-3 stakeholders', '4-5 stakeholders', '6-10 stakeholders', '11-15 stakeholders'],
-        correct: 2,
-        explanation: 'The average B2B purchase involves 6-10 stakeholders. This is why multi-threading is essential—relying on a single champion is high-risk.'
-      },
     },
   },
   {
@@ -2930,12 +2648,6 @@ Does that make sense?"
 **If you can't answer all 5 clearly, you didn't do discovery—you did small talk.**`,
       keyTakeaway: 'Discovery mastery means earning such deep understanding that presenting your solution becomes inevitable, not pushy.',
       actionItem: 'Schedule a discovery call this week using this exact structure. Record it, then score yourself on the success criteria. Aim for 4/5 or better.',
-      quiz: {
-        question: 'In the 45-minute discovery framework, how much time should be spent on Current State diagnosis before moving to Gap + Implications?',
-        options: ['5-10 minutes', '15-20 minutes', '25-30 minutes', '35-40 minutes'],
-        correct: 1,
-        explanation: '15-20 minutes should be spent on Current State (SPIN Situation + Problem). This builds foundation before moving to Implications (minutes 20-30) and Future State (minutes 30-35).'
-      },
     },
   },
 ];
@@ -2996,17 +2708,6 @@ Carmine Gallo's analysis of 500+ TED Talks (*Talk Like TED*) found the most-view
 The data is clear: stories are remembered 22x more than facts alone (Stanford GSB study).`,
       keyTakeaway: 'Great pitches bypass rational resistance by speaking to the croc brain through story, novelty, and contrast.',
       actionItem: 'Outline your next pitch using the three-act structure: What Is, What Could Be, New Bliss.',
-      quiz: {
-        question: 'According to Oren Klaff, which part of the brain evaluates sales pitches first?',
-        options: [
-          'The neocortex (rational brain)',
-          'The limbic system (emotional brain)',
-          'The croc brain (basal ganglia)',
-          'The prefrontal cortex (planning brain)',
-        ],
-        correct: 2,
-        explanation: 'Klaff\'s research shows the croc brain (basal ganglia) filters pitches within 3 seconds, responding to novelty, status, and threat—not rational arguments.',
-      },
     },
   },
   {
@@ -3071,17 +2772,6 @@ A simplified Hero's Journey for short-form sales content:
 Donald Miller's *Building a StoryBrand* framework uses this structure to help companies clarify their messaging.`,
       keyTakeaway: 'The Hero\'s Journey works in sales because the customer is the hero and your solution is the mentor guiding their transformation.',
       actionItem: 'Write a one-page Hero\'s Journey story for your top prospect, focusing on their transformation (not your product features).',
-      quiz: {
-        question: 'In the Hero\'s Journey sales framework, what role should your company play?',
-        options: [
-          'The hero who saves the day',
-          'The mentor who guides the hero',
-          'The villain who creates urgency',
-          'The reward at the end',
-        ],
-        correct: 1,
-        explanation: 'Donald Miller and StoryBrand framework emphasize: the customer is the hero, your company is the mentor/guide. Making yourself the hero diminishes the customer\'s agency.',
-      },
     },
   },
   {
@@ -3155,17 +2845,6 @@ Avoid these demo killers:
 - Ignoring cues of confusion (they're quiet = lost, not engaged)`,
       keyTakeaway: 'Winning demos show business transformation first, product features second, and make the prospect an active participant.',
       actionItem: 'Restructure your demo to start with the end result (outcome) and work backward to show how you got there.',
-      quiz: {
-        question: 'According to Gong.io\'s analysis of 67,000+ demos, what percentage of time should winning demos spend on business impact vs. features?',
-        options: [
-          '50% impact, 50% features',
-          '35% impact, 65% features',
-          '65% impact, 35% features',
-          '80% impact, 20% features',
-        ],
-        correct: 2,
-        explanation: 'Winning demos spend 65% of time on business impact and only 35% on product features, while losing demos do the opposite (72% features).',
-      },
     },
   },
   {
@@ -3246,17 +2925,6 @@ Four validation questions:
 4. **Does it lead with outcome, not process?** (transformation, not methodology)`,
       keyTakeaway: 'An irresistible value proposition quantifies the transformation, contrasts with alternatives, and is specific enough to be defensible.',
       actionItem: 'Write your UVP using the "Only" statement formula and test it with three customers for clarity.',
-      quiz: {
-        question: 'According to Neil Rackham\'s SPIN Selling research, what makes a value proposition 3x more credible?',
-        options: [
-          'Using industry buzzwords and technical terms',
-          'Including specific quantified metrics and numbers',
-          'Making broad, ambitious claims about transformation',
-          'Focusing on features rather than benefits',
-        ],
-        correct: 1,
-        explanation: 'Rackham found that value propositions with specific numbers (e.g., "reduce time from 4 hours to 15 minutes") have 3x higher credibility than vague claims.',
-      },
     },
   },
   {
@@ -3343,17 +3011,6 @@ Challengers teach *insights*, not *features*:
 **Right**: "Let me show you why 73% of companies are measuring the wrong metrics—and how the top performers think about analytics differently"`,
       keyTakeaway: 'Challenger sellers win by teaching customers something new about their business, tailoring insights to specific stakeholders, and taking control of the sale.',
       actionItem: 'Identify one widely-held belief in your industry that your data/experience contradicts, and build a "teaching pitch" around it.',
-      quiz: {
-        question: 'In The Challenger Sale study of 6,000+ sales reps, which profile was the WORST performing?',
-        options: [
-          'Hard Worker',
-          'Lone Wolf',
-          'Relationship Builder',
-          'Reactive Problem Solver',
-        ],
-        correct: 2,
-        explanation: 'Relationship Builders made up 27% of reps but only 7% of high performers—the worst ratio. The focus on "being liked" doesn\'t drive complex sales.',
-      },
     },
   },
   {
@@ -3435,17 +3092,6 @@ Create a spreadsheet with three columns:
 Walk the prospect through this in real-time during your call.`,
       keyTakeaway: 'Urgency comes from quantifying the cost of inaction, not from arbitrary deadlines or pushy closing tactics.',
       actionItem: 'Build a Cost of Delay calculator for your product with 3-5 key metrics your prospects care about.',
-      quiz: {
-        question: 'According to Forrester Research, what percentage of lost sales opportunities are due to "no decision" rather than choosing a competitor?',
-        options: [
-          '25%',
-          '40%',
-          '60%',
-          '85%',
-        ],
-        correct: 2,
-        explanation: 'Forrester found that 60% of lost opportunities result from the customer choosing the status quo ("no decision"), not selecting a competitor.',
-      },
     },
   },
   {
@@ -3552,17 +3198,6 @@ Neuroscience research on learning retention suggests:
 This repetition increases retention by 65%.`,
       keyTakeaway: 'Persuasive presentations follow the contrast principle (what is vs. what could be), use assertion-evidence structure, and minimize cognitive load.',
       actionItem: 'Audit your current sales deck: cut it to 10 slides maximum and replace every bullet list with a visual + one-sentence headline.',
-      quiz: {
-        question: 'What is Guy Kawasaki\'s 10/20/30 Rule for presentations?',
-        options: [
-          '10 minutes, 20 slides, 30-point font',
-          '10 slides, 20 minutes, 30-point font',
-          '10 speakers, 20 topics, 30 slides',
-          '10 questions, 20 answers, 30 seconds each',
-        ],
-        correct: 1,
-        explanation: 'Kawasaki\'s rule is 10 slides maximum, 20 minutes maximum (even in an hour slot), and 30-point font minimum to force clarity and simplicity.',
-      },
     },
   },
   {
@@ -3764,17 +3399,6 @@ Instead of dreading objections, top performers track them:
 This reframes objections as items on a checklist, not roadblocks.`,
       keyTakeaway: 'Objections are buying signals, not rejections. They reveal engagement, knowledge gaps, and hidden concerns that—when addressed—move deals forward.',
       actionItem: 'List the 5 most common objections you hear and categorize each as reflex, skepticism, misunderstanding, or real objection.',
-      quiz: {
-        question: 'According to Jeb Blount\'s analysis of 10,000+ sales calls, prospects who object multiple times are more or less likely to buy?',
-        options: [
-          'Much less likely—objections signal rejection',
-          'About the same likelihood',
-          'Significantly more likely—62% more likely to buy',
-          'Slightly more likely, but not statistically significant',
-        ],
-        correct: 2,
-        explanation: 'Blount found that prospects who object 3-5 times are 62% more likely to buy because objections signal engagement and consideration, not rejection.',
-      },
     },
   },
   {
@@ -3873,17 +3497,6 @@ This technique doesn't work for:
 In these cases, qualify out gracefully rather than force the technique.`,
       keyTakeaway: 'Feel-Felt-Found works because it validates emotion, normalizes the concern through social proof, and introduces evidence—all without being defensive.',
       actionItem: 'Script Feel-Felt-Found responses for your top 3 objections and practice delivering them until they sound conversational, not rehearsed.',
-      quiz: {
-        question: 'In the Feel-Felt-Found framework, why is it important to say "others felt" rather than "I felt"?',
-        options: [
-          'It sounds more professional and formal',
-          'It leverages social proof and removes the salesperson\'s bias',
-          'It\'s grammatically more correct',
-          'It makes the objection seem less important',
-        ],
-        correct: 1,
-        explanation: 'Using "others felt" (past customers, peers) provides social proof and removes your personal bias from the equation, making the response more credible.',
-      },
     },
   },
   {
@@ -3992,17 +3605,6 @@ When you do answer after reversing, use softening language:
 This shows you listened and understood, not just waited for your turn to talk.`,
       keyTakeaway: 'Sandler\'s reversing technique uncovers the real objection by asking questions instead of immediately answering, revealing hidden concerns and decision criteria.',
       actionItem: 'Practice the negative reverse: write 3 common objections and script a response that agrees first, then reverses with a clarifying question.',
-      quiz: {
-        question: 'What is the primary purpose of Sandler\'s "reversing" technique when handling objections?',
-        options: [
-          'To avoid answering difficult questions',
-          'To make the prospect feel uncomfortable',
-          'To uncover the hidden concern behind the surface objection',
-          'To demonstrate your superior knowledge',
-        ],
-        correct: 2,
-        explanation: 'Reversing uncovers the real objection hidden beneath the surface statement, allowing you to address the actual concern rather than a smoke screen.',
-      },
     },
   },
   {
@@ -4121,17 +3723,6 @@ When facing multiple objections:
 This technique condenses a messy objection conversation into a clear path forward.`,
       keyTakeaway: 'Tactical empathy (labeling emotions, calibrated questions, accusation audits) disarms objections by addressing the emotional brain and creating collaborative problem-solving.',
       actionItem: 'Write an "accusation audit" script for your next sales call—list every objection the prospect might have and voice them proactively before they do.',
-      quiz: {
-        question: 'In Chris Voss\'s tactical empathy framework, what phrase signals that you\'ve accurately understood the prospect\'s perspective?',
-        options: [
-          '"You\'re absolutely right"',
-          '"I agree completely"',
-          '"That\'s right"',
-          '"Exactly what I thought"',
-        ],
-        correct: 2,
-        explanation: 'Voss found that "That\'s right" (said by the prospect) is the breakthrough moment—it means you\'ve accurately summarized their worldview and emotions, creating trust.',
-      },
     },
   },
   {
@@ -4254,17 +3845,6 @@ These micro-commitments keep the prospect engaged and agreeing.
 **Warning**: Overuse sounds manipulative. Use sparingly and only when genuinely checking for understanding.`,
       keyTakeaway: 'The Straight Line system treats objections as loops away from the close—handle them by building certainty, then loop back to forward momentum.',
       actionItem: 'Map your sales process as a "straight line" and identify where objections typically create loops. For each loop, script how to address the certainty gap and return to the line.',
-      quiz: {
-        question: 'In Jordan Belfort\'s Straight Line System, what are the three core certainties a prospect needs before buying?',
-        options: [
-          'Price, timing, and features',
-          'Product, company, and self',
-          'Value, trust, and urgency',
-          'ROI, implementation, and support',
-        ],
-        correct: 1,
-        explanation: 'Belfort identified three certainties: certainty about the product (does it work?), certainty about you/company (can I trust you?), and certainty about themselves (am I making the right call?).',
-      },
     },
   },
   {
@@ -4387,17 +3967,6 @@ HubSpot trained reps on a three-tier response:
 This framework increased objection-to-close rate by 38%.`,
       keyTakeaway: 'Price objections are rarely about price—they\'re about value perception, risk, or comparison. Reframe to ROI, isolate the real concern, and quantify the cost of inaction.',
       actionItem: 'Calculate the Cost of Inaction for your top 3 customer personas: what does their problem cost them monthly? Use this as your price objection reframe.',
-      quiz: {
-        question: 'What is the "Columbo Close" technique for handling price objections?',
-        options: [
-          'Offering a discount if they commit immediately',
-          'Asking "If price weren\'t an issue, is this the right solution?" to isolate price from other concerns',
-          'Presenting three pricing tiers and recommending the middle one',
-          'Comparing your price to competitors\' higher prices',
-        ],
-        correct: 1,
-        explanation: 'The Columbo Close asks "If price weren\'t an issue, is this the right solution?" to determine if price is the real objection or a smokescreen for other concerns.',
-      },
     },
   },
   {
@@ -4521,17 +4090,6 @@ Research from Gong.io shows:
 Never let "think it over" sit for more than a day without action.`,
       keyTakeaway: 'The "think it over" objection is a stall, not a decision. Use negative reverses, isolation questions, and assumptive next steps to uncover and address the real concern immediately.',
       actionItem: 'Create your "Think It Over Playbook" with scripted responses for the negative reverse, isolation technique, and 48-hour follow-up sequence.',
-      quiz: {
-        question: 'According to CSO Insights, what percentage of deals that enter "think it over" status never close?',
-        options: [
-          '28%',
-          '41%',
-          '58%',
-          '73%',
-        ],
-        correct: 2,
-        explanation: 'CSO Insights found that 58% of deals that stall in "think it over" status never close, making it critical to address this objection in the moment rather than letting it linger.',
-      },
     },
   },
   {
@@ -4711,18 +4269,7 @@ Studies show that 80% of sales require 5 or more follow-up attempts, yet 44% of 
 
 Closing begins when you recognize buying signals: questions about implementation, requests for specific details, positive body language, or asking about next steps. Master closers develop sensitivity to these micro-expressions and verbal cues, using them to time their close perfectly.`,
       keyTakeaway: 'Closing is not manipulation—it\'s facilitating a decision the prospect is ready to make by building on small commitments and reading buying signals.',
-      actionItem: 'Record your next 3 sales calls and count how many times you ask for the sale. Top performers ask 3-5 times per conversation.',
-      quiz: {
-        question: 'According to Gartner research, what percentage of the purchase decision is made before a customer talks to sales?',
-        options: [
-          '35% - Most decisions require sales interaction',
-          '57% - Over half the decision is already made',
-          '78% - Sales barely influences the outcome',
-          '92% - Buyers have completely decided before contact'
-        ],
-        correct: 1,
-        explanation: 'Gartner found that 57% of the purchase decision is made before sales contact, meaning closing is about facilitating an already-forming decision, not creating desire from scratch.'
-      }
+      actionItem: 'Record your next 3 sales calls and count how many times you ask for the sale. Top performers ask 3-5 times per conversation.'
     }
   },
   {
@@ -4770,18 +4317,7 @@ The assumptive close only works with congruent delivery. Your voice, body langua
 
 The assumptive close fails when you haven't built sufficient rapport or identified genuine need. Used prematurely, it feels pushy. The prospect must be at least 70% sold before you assume the final 30%.`,
       keyTakeaway: 'The assumptive close works by confidently treating the purchase as a foregone conclusion, shifting focus to implementation details rather than the decision itself.',
-      actionItem: 'Rewrite 5 of your current closing questions into assumptive statements. Practice delivering them with complete certainty.',
-      quiz: {
-        question: 'What is the psychological principle that makes assumptive closes effective?',
-        options: [
-          'Fear of missing out drives urgent action',
-          'Confidence signals that buying is normal and reduces decision anxiety',
-          'Confusion causes prospects to agree to end discomfort',
-          'Authority figures can command obedience through demands'
-        ],
-        correct: 1,
-        explanation: 'Assumptive closes work because your confidence signals that buying is the normal, expected outcome. This reduces the prospect\'s decision anxiety and bypasses the "should I buy?" internal debate.'
-      }
+      actionItem: 'Rewrite 5 of your current closing questions into assumptive statements. Practice delivering them with complete certainty.'
     }
   },
   {
@@ -4833,18 +4369,7 @@ Top performers use questioning to have the prospect create their own urgency:
 
 When prospects articulate their own pain and calculate their own costs, they generate internal urgency that no salesperson could manufacture.`,
       keyTakeaway: 'Legitimate urgency comes from real constraints and the measurable cost of inaction, not artificial scarcity or pressure tactics.',
-      actionItem: 'Identify 3 sources of real urgency in your product/service: price changes, availability constraints, opportunity costs, or seasonal factors.',
-      quiz: {
-        question: 'According to Daniel Kahneman\'s prospect theory, how much more intensely do people feel losses compared to gains?',
-        options: [
-          'About the same intensity',
-          'Approximately twice as intensely',
-          'Approximately three times as intensely',
-          'Five times as intensely'
-        ],
-        correct: 1,
-        explanation: 'Kahneman\'s Nobel Prize-winning research found that people feel losses roughly twice as intensely as equivalent gains, which is why framing urgency around the cost of inaction is more powerful than emphasizing potential benefits.'
-      }
+      actionItem: 'Identify 3 sources of real urgency in your product/service: price changes, availability constraints, opportunity costs, or seasonal factors.'
     }
   },
   {
@@ -4906,18 +4431,7 @@ Before asking for the decision, summarize every point of agreement:
 
 This creates a psychological weight of accumulated "yes" responses, making the final "yes" feel consistent and logical.`,
       keyTakeaway: 'Ziglar\'s closing techniques work because they\'re built on timeless psychological principles: reducing choices, breaking down barriers, trading concessions for commitments, and building momentum through accumulated agreements.',
-      actionItem: 'Choose 2 Ziglar techniques that fit your selling style. Script them out word-for-word and practice until they feel natural.',
-      quiz: {
-        question: 'What psychological principle makes the "Reduce to the Ridiculous" close effective?',
-        options: [
-          'Scarcity makes small amounts seem more valuable',
-          'Anchoring bias makes the daily cost seem trivial compared to the annual price',
-          'Social proof validates the small daily investment',
-          'Authority figures can justify any price breakdown'
-        ],
-        correct: 1,
-        explanation: 'The technique works through anchoring bias—$3,600 per year feels expensive, but when reframed as $10/day, it seems trivial. The actual cost hasn\'t changed, but the psychological perception has.'
-      }
+      actionItem: 'Choose 2 Ziglar techniques that fit your selling style. Script them out word-for-word and practice until they feel natural.'
     }
   },
   {
@@ -4988,18 +4502,7 @@ Place trial closes after demonstrating each major benefit:
 
 Each affirmative response is a psychological micro-commitment, building a chain of consistency that makes the final decision feel inevitable.`,
       keyTakeaway: 'Trial closes are strategic temperature checks that test readiness, uncover hidden objections, and build psychological momentum through accumulated micro-commitments.',
-      actionItem: 'In your next 5 sales conversations, use at least 3 trial closes. Note which language patterns generate the strongest buying signals.',
-      quiz: {
-        question: 'According to Tom Hopkins, what are the three purposes of trial closes?',
-        options: [
-          'Test readiness, uncover objections, build momentum',
-          'Create urgency, establish authority, overcome resistance',
-          'Qualify budget, confirm need, schedule follow-up',
-          'Demonstrate value, prove ROI, justify pricing'
-        ],
-        correct: 0,
-        explanation: 'Hopkins identifies three functions: testing whether the prospect is ready to buy, uncovering objections that haven\'t been voiced, and building momentum through small commitments that lead to the final decision.'
-      }
+      actionItem: 'In your next 5 sales conversations, use at least 3 trial closes. Note which language patterns generate the strongest buying signals.'
     }
   },
   {
@@ -5057,18 +4560,7 @@ Master closers create a consistency loop:
 
 The sale becomes not a new decision, but a logical extension of commitments already made.`,
       keyTakeaway: 'People are psychologically driven to act consistently with prior commitments. Strategic use of small commitments throughout the sales process creates unstoppable momentum toward the final decision.',
-      actionItem: 'Map your sales process and identify 5 points where you can gain small commitments before asking for the final decision.',
-      quiz: {
-        question: 'In the Freedman and Fraser study, how much more likely were people who made a small initial commitment to agree to a larger request?',
-        options: [
-          '50% more likely—small increase',
-          '150% more likely—modest increase',
-          '400% more likely—massive increase',
-          '1000% more likely—dramatic increase'
-        ],
-        correct: 2,
-        explanation: 'The study found that people who agreed to the small request (placing a postcard) were 400% more likely to agree to the large request (placing an ugly sign). The initial commitment changed their self-perception, making the larger action feel consistent.'
-      }
+      actionItem: 'Map your sales process and identify 5 points where you can gain small commitments before asking for the final decision.'
     }
   },
   {
@@ -5125,18 +4617,7 @@ After presenting your final offer or addressing the final objection, master clos
 
 This feels uncomfortable, but silence creates psychological pressure. The prospect must fill the void—and their response reveals their true position. Most salespeople talk themselves out of sales by breaking the silence too soon.`,
       keyTakeaway: 'Final resistance is usually emotional (fear of loss, change, or making the wrong decision) rather than logical. Address the emotion while reinforcing value and using strategic silence.',
-      actionItem: 'Practice the silence close: Ask for the sale, then count to 30 in your head before speaking again. Track how often prospects commit during the silence.',
-      quiz: {
-        question: 'What is the psychological principle behind the "takeaway close"?',
-        options: [
-          'Scarcity creates desire for limited availability',
-          'Loss aversion makes people fear losing something they were considering',
-          'Social proof demonstrates others have already chosen',
-          'Authority establishes credibility through expertise'
-        ],
-        correct: 1,
-        explanation: 'The takeaway close triggers loss aversion—the prospect suddenly faces losing the solution they were considering. The pain of that loss often motivates immediate commitment to prevent it.'
-      }
+      actionItem: 'Practice the silence close: Ask for the sale, then count to 30 in your head before speaking again. Track how often prospects commit during the silence.'
     }
   },
   {
@@ -5217,18 +4698,7 @@ Use Ziglar's response:
 3. Which closing technique felt most natural to your style?
 4. What buying signals did you miss in past conversations that you'll now recognize?`,
       keyTakeaway: 'Masterful closing is a choreographed sequence: test temperature, create urgency, assume the sale, summarize agreements, ask directly, and use strategic silence.',
-      actionItem: 'Record yourself role-playing this complete closing sequence. Identify which components feel smooth and which need more practice.',
-      quiz: {
-        question: 'In the challenge scenario, what is the strategic purpose of asking "For the implementation kickoff, would your team prefer morning or afternoon sessions?"',
-        options: [
-          'To gather logistical information for planning',
-          'To use assumptive language that treats the purchase as decided',
-          'To create scarcity around implementation availability',
-          'To test whether they have authority to make scheduling decisions'
-        ],
-        correct: 1,
-        explanation: 'This question uses assumptive language—it assumes they\'re moving forward and focuses on implementation details rather than the purchase decision itself. This psychologically shifts the conversation past "should we buy?" to "how will we implement?"'
-      }
+      actionItem: 'Record yourself role-playing this complete closing sequence. Identify which components feel smooth and which need more practice.'
     }
   }
 ];
@@ -5295,18 +4765,7 @@ Neil Rackham's research in *SPIN Selling* found that top performers in complex B
 
 This identity shift changes everything: your research intensity, your question quality, your willingness to walk away from bad-fit deals, and your long-term strategic thinking.`,
       keyTakeaway: 'Relationship selling shifts focus from closing individual transactions to becoming a trusted advisor, creating customer lifetime value that far exceeds any single sale.',
-      actionItem: 'Calculate the lifetime value of your top 5 customers (total revenue over relationship duration). Compare this to your average first-sale value.',
-      quiz: {
-        question: 'According to Harvard Business Review research, how much more expensive is acquiring a new customer compared to retaining an existing one?',
-        options: [
-          '2-3x more expensive',
-          '5-25x more expensive',
-          '30-50x more expensive',
-          'About the same cost'
-        ],
-        correct: 1,
-        explanation: 'HBR research found that new customer acquisition costs 5-25x more than retention, yet most organizations focus primarily on acquisition. This makes nurturing existing relationships one of the highest-ROI activities in sales.'
-      }
+      actionItem: 'Calculate the lifetime value of your top 5 customers (total revenue over relationship duration). Compare this to your average first-sale value.'
     }
   },
   {
@@ -5379,18 +4838,7 @@ These behaviors don't generate immediate sales—they generate trust, which gene
 - Refer more (warm introductions)
 - Forgive more (when you make mistakes)`,
       keyTakeaway: 'Deep trust is built through consistent demonstration of expertise (credibility), keeping every commitment (reliability), creating safety (intimacy), and prioritizing client interests over your own (low self-orientation).',
-      actionItem: 'Audit your last 10 client interactions. For each, identify one trust deposit you made and one missed opportunity to build deeper trust.',
-      quiz: {
-        question: 'In Michael Hyatt\'s research, what percentage of people identified reliability as the most important factor in business relationships?',
-        options: [
-          '67% - A strong majority',
-          '78% - A clear preference',
-          '94% - An overwhelming consensus',
-          '51% - A slim majority'
-        ],
-        correct: 2,
-        explanation: 'Hyatt found that 94% identified reliability as most important, yet only 63% consistently deliver on commitments. This gap represents a massive opportunity—simply doing what you say will differentiate you from most competitors.'
-      }
+      actionItem: 'Audit your last 10 client interactions. For each, identify one trust deposit you made and one missed opportunity to build deeper trust.'
     }
   },
   {
@@ -5478,18 +4926,7 @@ Strategic accounts require risk monitoring:
 **Competitive threats:** Monitor for RFPs or competitor conversations
 **Satisfaction scores:** Any NPS below 7 is a churn risk requiring intervention`,
       keyTakeaway: 'Strategic account management requires systematic planning: mapping relationships, building multi-threaded connections, demonstrating ongoing value through QBRs, and executing structured expansion strategies.',
-      actionItem: 'Choose your top 3 strategic accounts. For each, create an organizational map identifying your current contacts and 3 additional stakeholders you should build relationships with.',
-      quiz: {
-        question: 'According to Jeff Hoffmann\'s research, how much more likely are multi-threaded deals (4+ stakeholders) to close compared to single-threaded deals?',
-        options: [
-          '50% more likely to close',
-          '2x more likely to close',
-          '3x more likely to close',
-          '5x more likely to close'
-        ],
-        correct: 2,
-        explanation: 'Hoffmann found that deals with relationships across 4 or more stakeholders close at 3x the rate of single-threaded deals. This makes multi-threading one of the highest-impact activities in strategic selling.'
-      }
+      actionItem: 'Choose your top 3 strategic accounts. For each, create an organizational map identifying your current contacts and 3 additional stakeholders you should build relationships with.'
     }
   },
   {
@@ -5591,18 +5028,7 @@ Should you offer financial incentives for referrals? Research is mixed:
 
 **Best practice:** Over-deliver on service quality and ask strategically. Let organic goodwill drive most referrals. Reserve incentives for formal partner/affiliate programs.`,
       keyTakeaway: 'Systematic referral generation requires removing barriers (make it specific, timely, and frictionless), giving referrals first, and building referral requests into your standard process.',
-      actionItem: 'Identify your top 5 satisfied clients. This week, send each one a specific referral request using the framework: "I\'m looking to connect with [specific role] in [specific industry] facing [specific problem]."',
-      quiz: {
-        question: 'According to Wharton School research, what is the lifetime value difference between referred and non-referred customers?',
-        options: [
-          '5% higher lifetime value',
-          '16% higher lifetime value',
-          '37% higher lifetime value',
-          '52% higher lifetime value'
-        ],
-        correct: 1,
-        explanation: 'Wharton found that referred customers have 16% higher lifetime value and 37% higher retention rates. This makes referrals not just easier to close, but more valuable over time—double ROI.'
-      }
+      actionItem: 'Identify your top 5 satisfied clients. This week, send each one a specific referral request using the framework: "I\'m looking to connect with [specific role] in [specific industry] facing [specific problem]."'
     }
   },
   {
@@ -5706,18 +5132,7 @@ Track these indicators to prevent churn before it happens:
 
 Create alerts that trigger proactive outreach when any metric degrades.`,
       keyTakeaway: 'Lifetime customers result from mastering onboarding, responding exceptionally to problems, creating surprise value beyond the product, and proactively monitoring relationship health.',
-      actionItem: 'Map the "moments of truth" in your customer lifecycle. For each, document your current process and identify one way to exceed expectations.',
-      quiz: {
-        question: 'According to Keller Fay Group research, what percentage of sales come from word-of-mouth recommendations?',
-        options: [
-          '3% - A small but meaningful portion',
-          '13% - A significant revenue driver',
-          '27% - A major channel',
-          '41% - The largest single source'
-        ],
-        correct: 1,
-        explanation: 'Keller Fay found that 13% of sales come from word-of-mouth, making customer advocacy a significant revenue driver. Creating "raving fans" through surprise and delight directly impacts your bottom line.'
-      }
+      actionItem: 'Map the "moments of truth" in your customer lifecycle. For each, document your current process and identify one way to exceed expectations.'
     }
   },
   {
@@ -5821,18 +5236,7 @@ Becoming a trusted advisor is a long-term investment. Maister's research suggest
 
 This is why relationship selling requires patience and a long-term orientation. You're building an asset that compounds over decades.`,
       keyTakeaway: 'Trusted advisors earn the right to strategic influence by diagnosing deeply, offering fresh perspectives, bringing industry knowledge, and sometimes recommending against their own products when it serves the client.',
-      actionItem: 'Identify one strategic question you could ask your top 3 clients that goes beyond your product domain. Schedule calls specifically to discuss their business strategy.',
-      quiz: {
-        question: 'According to David Maister\'s research, how long does it typically take to build full trusted advisor status with a client?',
-        options: [
-          '3-6 months of consistent delivery',
-          '6-12 months of strategic engagement',
-          '18-36 months of consistent value delivery',
-          '5+ years of relationship building'
-        ],
-        correct: 2,
-        explanation: 'Maister found it takes 18-36 months of consistent value delivery before clients fully trust you at the strategic level. This requires patience and long-term orientation—relationship selling is measured in years, not quarters.'
-      }
+      actionItem: 'Identify one strategic question you could ask your top 3 clients that goes beyond your product domain. Schedule calls specifically to discuss their business strategy.'
     }
   },
   {
@@ -5946,18 +5350,7 @@ Attend industry events not to collect business cards, but to deepen existing rel
 
 Quality of networking beats quantity by orders of magnitude.`,
       keyTakeaway: 'Systematic relationship maintenance requires tiered segmentation, scheduled touchpoints providing consistent value, CRM-enabled tracking, and annual audits to ensure no relationship atrophies.',
-      actionItem: 'Segment your current relationships into Tiers 1-4. Create a weekly touchpoint schedule that ensures each tier receives appropriate attention.',
-      quiz: {
-        question: 'According to Bob Burg, what percentage of salespeople regularly send handwritten notes?',
-        options: [
-          'Fewer than 5% - a rare practice',
-          'About 15% - a small minority',
-          'Around 30% - less than a third',
-          'Approximately 50% - half of salespeople'
-        ],
-        correct: 0,
-        explanation: 'Burg estimates fewer than 5% of salespeople send handwritten notes regularly. In a digital world, this physical touchpoint creates disproportionate impact and differentiates you from 95% of competitors.'
-      }
+      actionItem: 'Segment your current relationships into Tiers 1-4. Create a weekly touchpoint schedule that ensures each tier receives appropriate attention.'
     }
   },
   {
@@ -6108,18 +5501,7 @@ Sales mastery isn't a destination—it's a practice. You'll continue refining th
 
 Sign this mentally. You've earned your sales mastery certification—now go build relationships that change lives.`,
       keyTakeaway: 'Sales mastery integrates eight levels of skills into a personal system that balances closing effectiveness with relationship depth, measured by customer lifetime value rather than quarterly quota.',
-      actionItem: 'Write your personal sales system blueprint: select your preferred techniques from each level, create your 90-day mastery plan, and identify 3 customers you\'ll transform into lifetime advocates.',
-      quiz: {
-        question: 'What is the ultimate measure of sales mastery according to this framework?',
-        options: [
-          'Quarterly quota attainment and commission earned',
-          'Number of deals closed and win rate percentage',
-          'Customer lifetime value and relationship depth',
-          'Market share growth and competitive displacement'
-        ],
-        correct: 2,
-        explanation: 'While transactional metrics matter, true sales mastery is measured by customer lifetime value and relationship depth. This reflects the shift from transactional to relationship selling—building assets that compound over decades.'
-      }
+      actionItem: 'Write your personal sales system blueprint: select your preferred techniques from each level, create your 90-day mastery plan, and identify 3 customers you\'ll transform into lifetime advocates.'
     }
   }
 ];
@@ -6164,18 +5546,7 @@ Over the next eight lessons, you'll learn:
 
 A Stanford study found that salespeople who understand cognitive biases close 37% more deals and command 23% higher prices. You're not learning tricks—you're developing a scientific understanding of how humans make decisions under uncertainty.`,
       keyTakeaway: 'Elite salespeople understand that buying decisions are emotional processes rationalized with logic, and they use behavioral science to ethically guide those decisions.',
-      actionItem: 'Review your last three sales conversations and identify which emotional factors (fear, desire, social proof) influenced the outcome more than rational product comparisons.',
-      quiz: {
-        question: 'According to neuroscience research, which part of the brain makes purchasing decisions first?',
-        options: [
-          'The prefrontal cortex (rational brain)',
-          'The limbic system (emotional brain)',
-          'The hippocampus (memory center)',
-          'The cerebellum (motor control)'
-        ],
-        correct: 1,
-        explanation: 'The limbic system makes emotional decisions milliseconds before the prefrontal cortex rationalizes them with logic. This is why emotional appeals are so powerful in sales.'
-      }
+      actionItem: 'Review your last three sales conversations and identify which emotional factors (fear, desire, social proof) influenced the outcome more than rational product comparisons.'
     }
   },
   {
@@ -6220,18 +5591,7 @@ Robert Cialdini's 35 years of research identified six psychological shortcuts th
 
 Don't apply these in isolation. Layer them: Provide value (reciprocity), get small agreements (commitment), reference similar customers (social proof), demonstrate expertise (authority), build genuine connection (liking), and acknowledge constraints (scarcity).`,
       keyTakeaway: 'Cialdini\'s six principles work because they trigger automatic cognitive shortcuts—use them ethically by ensuring they serve the customer\'s genuine interests.',
-      actionItem: 'Audit your current sales process and identify where you can authentically incorporate each of Cialdini\'s six principles without manipulation.',
-      quiz: {
-        question: 'Which principle is activated when you provide a free diagnostic report before proposing a solution?',
-        options: [
-          'Social Proof',
-          'Scarcity',
-          'Reciprocity',
-          'Authority'
-        ],
-        correct: 2,
-        explanation: 'Reciprocity is triggered when you provide value first. People feel psychologically obligated to return favors, making them more receptive to your proposal.'
-      }
+      actionItem: 'Audit your current sales process and identify where you can authentically incorporate each of Cialdini\'s six principles without manipulation.'
     }
   },
   {
@@ -6281,18 +5641,7 @@ Research by Columbia University shows that precise numbers are perceived as more
 
 Anchoring works even when buyers know about it—it's a cognitive bias, not a trick. Use it ethically by anchoring to genuine value delivered, not inflated numbers you'll discount later.`,
       keyTakeaway: 'The first number mentioned in a sales conversation disproportionately influences all subsequent judgments—control the anchor to control the negotiation.',
-      actionItem: 'Rewrite your pricing presentation to lead with your highest-value option, and replace all round numbers with precise figures that imply thoughtful calculation.',
-      quiz: {
-        question: 'According to MIT research, anchoring to ROI instead of price increases close rates by what percentage?',
-        options: [
-          '15%',
-          '28%',
-          '42%',
-          '55%'
-        ],
-        correct: 1,
-        explanation: 'MIT found that anchoring to ROI instead of price increases close rates by 28% and deal sizes by 34%, because it shifts focus from cost to value delivered.'
-      }
+      actionItem: 'Rewrite your pricing presentation to lead with your highest-value option, and replace all round numbers with precise figures that imply thoughtful calculation.'
     }
   },
   {
@@ -6351,18 +5700,7 @@ Loss aversion is powerful—use it responsibly. Only highlight genuine losses th
 
 Dan Ariely's research in *Predictably Irrational* shows that when loss framing reveals genuine costs, it helps people make better decisions. When it manufactures fear, it destroys trust.`,
       keyTakeaway: 'People are twice as motivated to avoid losses as to acquire gains—frame your solution in terms of what prospects are currently losing, not just what they\'ll gain.',
-      actionItem: 'Rewrite your value proposition to lead with loss framing: identify three tangible costs or opportunities your prospect loses every day without your solution.',
-      quiz: {
-        question: 'According to Kahneman\'s Prospect Theory, people feel the pain of losing money how much more intensely than the pleasure of gaining it?',
-        options: [
-          'Equally intense',
-          'Twice as intensely',
-          'Three times as intensely',
-          'Five times as intensely'
-        ],
-        correct: 1,
-        explanation: 'Research shows that people feel losses approximately twice as intensely as equivalent gains, which is why loss framing is such a powerful sales tool when used ethically.'
-      }
+      actionItem: 'Rewrite your value proposition to lead with loss framing: identify three tangible costs or opportunities your prospect loses every day without your solution.'
     }
   },
   {
@@ -6438,18 +5776,7 @@ Take your current value proposition and reframe it five ways:
 
 Present the version that resonates most with each prospect's priorities.`,
       keyTakeaway: 'The same information framed differently drives dramatically different decisions—master framing to guide prospects toward yes without changing the facts.',
-      actionItem: 'Rewrite your pricing page or proposal template using five different frames for the same price point, then A/B test which drives the highest conversion.',
-      quiz: {
-        question: 'In Thaler\'s classic surgery study, what percentage more people chose surgery when presented with "90% survive" vs. "10% die"?',
-        options: [
-          '20% more',
-          '40% more',
-          '60% more',
-          '80% more'
-        ],
-        correct: 2,
-        explanation: 'The positive frame ("90% survive") led to 60% more people choosing surgery compared to the negative frame ("10% die"), despite being identical information. This demonstrates the power of framing.'
-      }
+      actionItem: 'Rewrite your pricing page or proposal template using five different frames for the same price point, then A/B test which drives the highest conversion.'
     }
   },
   {
@@ -6520,18 +5847,7 @@ These techniques work because they align with how brains evolved. Use them to ma
 
 As Dooley writes: "Neuromarketing is most powerful when it helps customers get what they already want more easily."`,
       keyTakeaway: '95% of purchase decisions happen subconsciously—master the neuroscience of persuasion to influence the parts of the brain that actually make buying decisions.',
-      actionItem: 'Restructure your next sales presentation using the three-brain sequence: start with a visual/contrast (reptilian), tell a story (limbic), then provide data (neocortex).',
-      quiz: {
-        question: 'According to neuroscience research, what percentage of purchase decisions happen in the subconscious mind?',
-        options: [
-          '50%',
-          '70%',
-          '85%',
-          '95%'
-        ],
-        correct: 3,
-        explanation: 'Research shows that 95% of purchase decisions happen subconsciously, which is why traditional sales training that only addresses the rational brain is ineffective.'
-      }
+      actionItem: 'Restructure your next sales presentation using the three-brain sequence: start with a visual/contrast (reptilian), tell a story (limbic), then provide data (neocortex).'
     }
   },
   {
@@ -6616,18 +5932,7 @@ Pre-suasion happens in three phases:
 
 The goal: They're already mentally aligned with your solution before you formally present it.`,
       keyTakeaway: 'Pre-suasion is about creating the optimal mental state before making your pitch—prime prospects to evaluate you on the dimensions where you excel.',
-      actionItem: 'Map your next sales conversation: identify three specific pre-suasive questions or stories you\'ll use to prime the prospect before discussing your solution.',
-      quiz: {
-        question: 'In Cialdini\'s cloud and money study, what did pre-suasive images accomplish?',
-        options: [
-          'They made products seem more expensive',
-          'They primed different evaluation criteria',
-          'They increased overall purchase intent',
-          'They shortened decision time'
-        ],
-        correct: 1,
-        explanation: 'The images primed different evaluation criteria—clouds led to comfort prioritization, money led to price prioritization—showing that pre-suasion shapes what people value before they even see the product.'
-      }
+      actionItem: 'Map your next sales conversation: identify three specific pre-suasive questions or stories you\'ll use to prime the prospect before discussing your solution.'
     }
   },
   {
@@ -6713,18 +6018,7 @@ If yes to all three, you've built an ethical, scientifically-grounded sales fram
 2. Which principle feels most powerful for your specific sales context?
 3. How will you ensure you use these ethically rather than manipulatively?`,
       keyTakeaway: 'The PRIMAL framework integrates behavioral economics into a systematic sales approach that ethically accelerates decisions by aligning with how the human brain actually makes choices.',
-      actionItem: 'Complete the PRIMAL Sales Audit for a current opportunity and implement the redesigned approach in your next sales conversation. Track whether your close rate or deal size improves.',
-      quiz: {
-        question: 'What is the optimal sequence for appealing to the three brain systems in a sales presentation?',
-        options: [
-          'Neocortex → Limbic → Reptilian',
-          'Limbic → Neocortex → Reptilian',
-          'Reptilian → Limbic → Neocortex',
-          'Reptilian → Neocortex → Limbic'
-        ],
-        correct: 2,
-        explanation: 'The optimal sequence is Reptilian (grab attention with visuals/contrast) → Limbic (build emotional connection with stories) → Neocortex (justify with logic/data). Most salespeople reverse this, leading with features instead of engagement.'
-      }
+      actionItem: 'Complete the PRIMAL Sales Audit for a current opportunity and implement the redesigned approach in your next sales conversation. Track whether your close rate or deal size improves.'
     }
   }
 ];
@@ -6795,18 +6089,7 @@ By the end of this level, you should be able to:
 - Create a coaching framework that develops talent systematically
 - Scale revenue operations without proportional headcount increases`,
       keyTakeaway: 'Sales leadership is about building systems that make average performers successful, not about being the best closer—shift from personal capacity to scalable processes.',
-      actionItem: 'List the three biggest bottlenecks in your current sales process. For each, ask: "Is this a people problem, a process problem, or a performance measurement problem?"',
-      quiz: {
-        question: 'According to Jason Jordan\'s research, what percentage of sales managers mistakenly focus on outcomes instead of activities?',
-        options: [
-          '45%',
-          '65%',
-          '85%',
-          '95%'
-        ],
-        correct: 2,
-        explanation: '85% of sales managers focus on lagging indicators (revenue outcomes) instead of leading indicators (activities and behaviors), which leads to reactive management instead of proactive coaching.'
-      }
+      actionItem: 'List the three biggest bottlenecks in your current sales process. For each, ask: "Is this a people problem, a process problem, or a performance measurement problem?"'
     }
   },
   {
@@ -6901,18 +6184,7 @@ Roberge's weekly coaching framework:
 
 *Rule*: Spend 50% of management time on coaching, not firefighting.`,
       keyTakeaway: 'Treat hiring as a science with quantified success criteria—Roberge\'s five-trait framework predicts performance better than gut feel or experience alone.',
-      actionItem: 'Create a hiring scorecard for your next sales role with specific interview questions for each of Roberge\'s five traits, weighted by importance in your sales context.',
-      quiz: {
-        question: 'In Mark Roberge\'s hiring framework, which trait carries the highest weight in predicting sales success?',
-        options: [
-          'Prior Success',
-          'Work Ethic',
-          'Intelligence',
-          'Coachability'
-        ],
-        correct: 3,
-        explanation: 'Coachability carries 40% of the total weight because it determines how quickly someone improves. A coachable person with average skills outperforms an uncoachable person with great skills over time.'
-      }
+      actionItem: 'Create a hiring scorecard for your next sales role with specific interview questions for each of Roberge\'s five traits, weighted by importance in your sales context.'
     }
   },
   {
@@ -7012,18 +6284,7 @@ Most CRM dashboards show vanity metrics. Build dashboards that drive action:
 
 *Principle*: Every metric should trigger a specific action. If you can't act on it, don't track it.`,
       keyTakeaway: 'Elite CRMs define pipeline stages by buyer commitment (not seller activity), enforce qualification frameworks, and surface predictive metrics that drive action.',
-      actionItem: 'Audit your current CRM pipeline stages. Redefine each stage with specific buyer commitments required to advance, and add required fields that enforce qualification rigor.',
-      quiz: {
-        question: 'According to Aaron Ross\'s research, deals with 3+ decision-maker interactions close at what rate compared to those with fewer touchpoints?',
-        options: [
-          '1.5x',
-          '2.0x',
-          '2.7x',
-          '3.5x'
-        ],
-        correct: 2,
-        explanation: 'Deals with 3+ decision-maker interactions close at 2.7x the rate of those with fewer touchpoints, which is why tracking decision-maker engagement is a critical leading indicator in your CRM.'
-      }
+      actionItem: 'Audit your current CRM pipeline stages. Redefine each stage with specific buyer commitments required to advance, and add required fields that enforce qualification rigor.'
     }
   },
   {
@@ -7135,18 +6396,7 @@ Mike Weinberg's research in *Sales Management Simplified* found that top perform
 4. **Tie to compensation**: What gets rewarded gets repeated
 5. **Celebrate leading indicators**: Praise activity before it produces results`,
       keyTakeaway: 'Manage activities (controllable) that influence objectives (leading indicators) that drive results (lagging indicators)—most managers work backward and fail.',
-      actionItem: 'Identify your team\'s top three performance gaps this quarter, then map which KPI (activity, objective, or result) most directly measures that gap. Build weekly accountability around those KPIs.',
-      quiz: {
-        question: 'According to Gong.io data, what pipeline coverage ratio do reps who hit quota 87% of the time maintain?',
-        options: [
-          '2x or higher',
-          '3x or higher',
-          '4x or higher',
-          '5x or higher'
-        ],
-        correct: 2,
-        explanation: 'Reps who maintain 4x or higher pipeline coverage hit quota 87% of the time, compared to only 34% for those below 3x coverage, making pipeline coverage one of the most predictive leading indicators.'
-      }
+      actionItem: 'Identify your team\'s top three performance gaps this quarter, then map which KPI (activity, objective, or result) most directly measures that gap. Build weekly accountability around those KPIs.'
     }
   },
   {
@@ -7262,18 +6512,7 @@ New reps study these before making calls. Struggling reps reference them during 
 
 **Step 5**: Measure improvement. Did the metric change? Did the skill improve?`,
       keyTakeaway: 'Elite coaching is systematic—use the GROW model for goal-setting, focus on one skill at a time, and role-play until new behaviors become automatic.',
-      actionItem: 'Conduct a GROW coaching session with one underperforming rep this week. Record it, and evaluate whether you followed the model or fell into directive "telling" mode.',
-      quiz: {
-        question: 'According to SiriusDecisions research, focused coaching on one skill at a time produces how much faster improvement than generalized feedback?',
-        options: [
-          '1.5x faster',
-          '2.3x faster',
-          '3.2x faster',
-          '4.1x faster'
-        ],
-        correct: 2,
-        explanation: 'Focused coaching on one skill at a time produces 3.2x faster improvement than generalized feedback because it prevents overwhelm and allows for deliberate practice and mastery.'
-      }
+      actionItem: 'Conduct a GROW coaching session with one underperforming rep this week. Record it, and evaluate whether you followed the model or fell into directive "telling" mode.'
     }
   },
   {
@@ -7409,18 +6648,7 @@ Scale headcount based on unit economics:
 
 Now you have a data-driven hiring plan instead of guesswork.`,
       keyTakeaway: 'RevOps separates revenue functions (marketing, SDRs, AEs, CS) so each specializes in what they do best—this enables efficient scaling without chaos.',
-      actionItem: 'Map your current revenue process and identify the biggest bottleneck in function handoffs (marketing to sales, SDR to AE, or AE to CS). Design a systematic handoff process with clear criteria and SLAs.',
-      quiz: {
-        question: 'According to Aaron Ross\'s Predictable Revenue model, what was Salesforce\'s revenue growth using the specialized RevOps approach?',
-        options: [
-          '$5M to $25M in five years',
-          '$5M to $50M in five years',
-          '$5M to $75M in five years',
-          '$5M to $100M in five years'
-        ],
-        correct: 3,
-        explanation: 'Salesforce grew from $5M to $100M ARR in five years by separating revenue functions so each could specialize and optimize for their role, rather than having everyone do everything.'
-      }
+      actionItem: 'Map your current revenue process and identify the biggest bottleneck in function handoffs (marketing to sales, SDR to AE, or AE to CS). Design a systematic handoff process with clear criteria and SLAs.'
     }
   },
   {
@@ -7539,18 +6767,7 @@ Track before/after metrics:
 
 *Success metric*: Playbook adoption should reduce performance variance—your worst reps should improve, bringing the team average up.`,
       keyTakeaway: 'A sales playbook captures the tribal knowledge of your top performers and scales it across the team, reducing variance and accelerating new hire productivity.',
-      actionItem: 'Schedule interviews with your top three performers this week. Record and transcribe their best calls, then identify the top five patterns that differentiate their approach.',
-      quiz: {
-        question: 'What is the primary goal of a sales playbook?',
-        options: [
-          'To create documentation for compliance purposes',
-          'To reduce performance variance by scaling best practices',
-          'To provide talking points for marketing materials',
-          'To justify headcount increases to leadership'
-        ],
-        correct: 1,
-        explanation: 'The primary goal is to reduce performance variance by capturing top performer tribal knowledge and scaling it across the team, which improves average performance and accelerates new hire ramp time.'
-      }
+      actionItem: 'Schedule interviews with your top three performers this week. Record and transcribe their best calls, then identify the top five patterns that differentiate their approach.'
     }
   },
   {
@@ -7665,18 +6882,7 @@ Elite leaders don't carry the team on their back—they build systems that make 
 
 Go build your revenue engine.`,
       keyTakeaway: 'Elite sales leadership is about building integrated systems—hiring, CRM, metrics, coaching, and RevOps—that predictably generate revenue through process, not heroics.',
-      actionItem: 'Start with Part 1 of the challenge this week: create a hiring scorecard and capacity model for your team. Once that\'s complete, move sequentially through Parts 2-5 over the next 90 days.',
-      quiz: {
-        question: 'What is the fundamental difference between average and elite sales leaders according to this framework?',
-        options: [
-          'Elite leaders are better closers',
-          'Elite leaders work longer hours',
-          'Elite leaders build systems that make everyone successful',
-          'Elite leaders hire more experienced reps'
-        ],
-        correct: 2,
-        explanation: 'Elite leaders build systems (hiring frameworks, CRM architecture, coaching models, RevOps processes) that make everyone successful, rather than relying on personal heroics or carrying the team.'
-      }
+      actionItem: 'Start with Part 1 of the challenge this week: create a hiring scorecard and capacity model for your team. Once that\'s complete, move sequentially through Parts 2-5 over the next 90 days.'
     }
   }
 ];

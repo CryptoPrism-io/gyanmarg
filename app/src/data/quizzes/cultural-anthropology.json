@@ -1,0 +1,794 @@
+{
+ "anthro-009": {
+  "question": "Which anthropologist is known for his pioneering work comparing kinship terminologies across diverse cultures?",
+  "options": [
+   "Lewis Henry Morgan",
+   "Bronisław Malinowski",
+   "Franz Boas",
+   "Margaret Mead"
+  ],
+  "correct": 0,
+  "explanation": "Lewis Henry Morgan's 1871 work, *Systems of Consanguinity and Affinity of the Human Family*, was a groundbreaking study that compared kinship terms and laid the foundation for the anthropological study of kinship."
+ },
+ "anthro-010": {
+  "question": "In which kinship terminology system are parallel cousins (mother's sister's children or father's brother's children) often referred to by the same terms as siblings?",
+  "options": [
+   "Eskimo System",
+   "Hawaiian System",
+   "Iroquois System",
+   "Sudanese System"
+  ],
+  "correct": 2,
+  "explanation": "The Iroquois system, characteristic of unilineal descent, distinguishes between parallel and cross-cousins. Parallel cousins are often grouped with siblings, while cross-cousins have distinct terms, reflecting different social relationships and marriage possibilities."
+ },
+ "anthro-011": {
+  "question": "In a matrilineal descent system, who typically holds authority over a woman's children?",
+  "options": [
+   "The children's biological father",
+   "The children's maternal uncle (mother's brother)",
+   "The children's mother's mother",
+   "The children's father's sister"
+  ],
+  "correct": 1,
+  "explanation": "In matrilineal societies, authority over a woman's children typically rests with her brother, who is the most senior male of her own lineage. The biological father belongs to a different lineage and has less formal authority over his children."
+ },
+ "anthro-012": {
+  "question": "Which form of marriage involves one woman married to multiple men, often practiced to keep landholdings intact?",
+  "options": [
+   "Monogamy",
+   "Polygyny",
+   "Polyandry",
+   "Group Marriage"
+  ],
+  "correct": 2,
+  "explanation": "Polyandry is the rare practice of one woman marrying multiple men. Fraternal polyandry, where a woman marries a group of brothers, is sometimes found in regions like Nepal and Tibet, serving to prevent the division of family land and limit population growth."
+ },
+ "anthro-013": {
+  "question": "In a kinship diagram, what does a square symbol (☐) typically represent?",
+  "options": [
+   "An individual of unspecified sex",
+   "A female relative",
+   "A male relative",
+   "A deceased individual"
+  ],
+  "correct": 2,
+  "explanation": "In standard anthropological kinship diagrams, a square symbol represents a male relative, while a circle represents a female relative. A triangle is sometimes used for unspecified sex, and a crossed-out symbol indicates someone who is deceased."
+ },
+ "anthro-014": {
+  "question": "In which type of society are differences in prestige and status present, but not necessarily significant differences in wealth or power?",
+  "options": [
+   "Egalitarian societies",
+   "Ranked societies",
+   "Stratified societies",
+   "Caste societies"
+  ],
+  "correct": 1,
+  "explanation": "Ranked societies are characterized by differences in prestige or status, often inherited, but these differences do not necessarily translate into significant disparities in wealth or political power. Chiefs in ranked societies often redistribute resources rather than accumulate them."
+ },
+ "anthro-015": {
+  "question": "Which statement best describes the anthropological understanding of \"gender\"?",
+  "options": [
+   "Gender is solely determined by biological sex characteristics.",
+   "Gender refers to the socially constructed roles, behaviors, and identities associated with different sexes.",
+   "Gender is a universal, unchanging concept across all human cultures.",
+   "Gender is primarily about sexual orientation, not social roles."
+  ],
+  "correct": 1,
+  "explanation": "Anthropologically, gender is understood as a cultural construct, referring to the social roles, behaviors, expressions, and identities that a society associates with being male, female, or other gender categories. It is distinct from biological sex and varies significantly across cultures."
+ },
+ "anthro-016": {
+  "question": "Based on the provided description, what type of descent system do the Sky-River People primarily practice?",
+  "options": [
+   "Patrilineal descent",
+   "Bilateral descent",
+   "Matrilineal descent",
+   "Double descent"
+  ],
+  "correct": 2,
+  "explanation": "The Sky-River People primarily practice matrilineal descent. This is indicated by land, livestock, and ritual knowledge passing through the mother's line, children belonging to their mother's clan, and the maternal uncle holding primary authority over children, which are all hallmarks of matrilineal systems."
+ },
+ "anthro-017": {
+  "question": "Which of the following best describes the anthropological approach to studying religion?",
+  "options": [
+   "To understand religion as a cultural system that provides meaning and shapes social behavior.",
+   "To evaluate the theological truth and moral superiority of different religious doctrines.",
+   "To identify the single, universal origin point of all religious beliefs and practices.",
+   "To promote a specific religious viewpoint by analyzing its cultural impact."
+  ],
+  "correct": 0,
+  "explanation": "Anthropologists study religion as a cultural system, focusing on its role in providing meaning, shaping social structures, and influencing behavior, without making judgments about its truth or origins. This allows for an objective and comparative analysis of diverse belief systems."
+ },
+ "anthro-018": {
+  "question": "According to Émile Durkheim, what does a totem primarily represent?",
+  "options": [
+   "A specific animal spirit that guides an individual's destiny.",
+   "The collective identity and moral authority of the clan or society itself.",
+   "A purely decorative symbol with no deeper religious meaning.",
+   "The individual's personal connection to the natural world."
+  ],
+  "correct": 1,
+  "explanation": "Durkheim argued that the totem was a symbolic representation of the clan or society, embodying its unity and the collective sentiments generated during communal rituals. Worshipping the totem was, in essence, worshipping society itself."
+ },
+ "anthro-019": {
+  "question": "According to Victor Turner, what is the most significant characteristic of the liminal stage in a rite of passage?",
+  "options": [
+   "The formal acceptance of the individual into their new social status.",
+   "The complete isolation of the individual from all social contact.",
+   "A transitional, \"in-between\" phase characterized by ambiguity and often communitas.",
+   "The public announcement of the individual's separation from their old status."
+  ],
+  "correct": 2,
+  "explanation": "Turner emphasized the liminal stage as the crucial transitional period where individuals are \"betwixt and between,\" no longer holding their old status but not yet fully integrated into their new one. This stage is often marked by ambiguity, humility, and the formation of communitas among participants."
+ },
+ "anthro-020": {
+  "question": "What is the primary function of a myth in a cultural context, according to anthropologists like Malinowski and Lévi-Strauss?",
+  "options": [
+   "To provide historical records of past events and genealogies.",
+   "To entertain children with fantastical stories and characters.",
+   "To explain origins, justify social customs, and mediate contradictions within a society's worldview.",
+   "To serve as a form of ancient poetry with no practical cultural relevance."
+  ],
+  "correct": 2,
+  "explanation": "Anthropologists view myths not as false stories, but as sacred narratives that serve crucial functions: explaining the origins of the world and humanity, justifying social norms and rituals, and providing a framework for understanding and mediating cultural contradictions. They are foundational to a society's worldview."
+ },
+ "anthro-021": {
+  "question": "In the Sky-Dwellers' \"Coming of Age\" ceremony, which element *most strongly* represents the liminal stage?",
+  "options": [
+   "The initial separation from homes and wearing identical loincloths.",
+   "The public feast and formal introduction as \"Guardians of the Sky.\"",
+   "The 24-hour vigil on the sacred mountain, exposed to elements and forbidden sleep.",
+   "The teaching of secret songs and stories by elder shamans in the secluded hut."
+  ],
+  "correct": 2,
+  "explanation": "The 24-hour vigil on the mountain, where the initiates are \"betwixt and between\" (no longer children, not yet adults), enduring hardship and seeking spiritual connection, is a quintessential example of the liminal stage. It is a period of intense transition, ambiguity, and transformation."
+ },
+ "anthro-022": {
+  "question": "According to E.E. Evans-Pritchard's study of the Azande, what is the primary distinction between witchcraft and sorcery?",
+  "options": [
+   "Witchcraft is a conscious act performed with rituals, while sorcery is an unconscious, innate power.",
+   "Witchcraft is an innate, often unconscious power, while sorcery is a conscious manipulation of magic through rituals.",
+   "Witchcraft is practiced by women, and sorcery is practiced by men.",
+   "Witchcraft causes good fortune, and sorcery causes misfortune."
+  ],
+  "correct": 1,
+  "explanation": "Evans-Pritchard's work among the Azande clearly distinguished witchcraft as an innate, often unconscious psychic power residing within a person, while sorcery was described as a conscious, learned practice involving the manipulation of objects and spells to cause harm. This distinction helped explain different types of misfortune and social responses."
+ },
+ "anthro-023": {
+  "question": "What does the secularization thesis primarily predict regarding the future of religion?",
+  "options": [
+   "A global increase in religious fundamentalism and conflict.",
+   "The inevitable decline of religion's influence in public and private life as societies modernize.",
+   "The complete disappearance of all religious beliefs worldwide.",
+   "The transformation of all religions into a single, unified global faith."
+  ],
+  "correct": 1,
+  "explanation": "The secularization thesis, in its original form, predicted that modernization, rationalization, and scientific progress would lead to a decline in the public and private influence of religion, eventually making it less significant in society. While this has been challenged, it remains the core prediction of the thesis."
+ },
+ "anthro-024": {
+  "question": "Which anthropological concept best integrates the idea of sacred narratives, social structure, and moral order within a specific worldview?",
+  "options": [
+   "Secularization, as it describes the decline of religious influence.",
+   "Animism, as it focuses solely on individual spiritual beings.",
+   "Cosmology and Myth, as they provide foundational explanations and justification for social life.",
+   "Witchcraft, as it explains individual misfortune."
+  ],
+  "correct": 2,
+  "explanation": "Cosmology, supported by myths, provides a comprehensive framework for a society's understanding of the universe, its origins, and its moral order. These narratives often justify social structures, rituals, and ethical behaviors, thus integrating sacred stories with social organization and meaning."
+ },
+ "anthro-025": {
+  "question": "What is a core distinction between economic anthropology and classical Western economics?",
+  "options": [
+   "Economic anthropology emphasizes that economic behavior is embedded in social and cultural institutions.",
+   "Economic anthropology focuses exclusively on market-based economies in non-Western societies.",
+   "Economic anthropology assumes universal rational actors maximizing utility under scarcity.",
+   "Economic anthropology primarily studies monetary systems and global trade."
+  ],
+  "correct": 0,
+  "explanation": "Economic anthropology highlights that economic activities are deeply intertwined with social, cultural, and political contexts, unlike classical economics which often treats the economy as a distinct, universal sphere driven by rational, self-interested individuals."
+ },
+ "anthro-026": {
+  "question": "Which type of reciprocity is characterized by an immediate expectation of an equivalent return?",
+  "options": [
+   "Balanced reciprocity",
+   "Generalized reciprocity",
+   "Negative reciprocity",
+   "Market reciprocity"
+  ],
+  "correct": 0,
+  "explanation": "Balanced reciprocity involves a clear expectation of a return of equivalent value within a specific timeframe, such as trading goods or exchanging birthday gifts. Generalized reciprocity has no immediate expectation, and negative reciprocity seeks to get more than given."
+ },
+ "anthro-027": {
+  "question": "Which of the following is a key characteristic of a redistributive economic system?",
+  "options": [
+   "Goods and services are collected by a central authority and then reallocated.",
+   "Prices are primarily determined by supply and demand in an open market.",
+   "Exchanges are based on immediate, equivalent returns between individuals.",
+   "The primary motivation for exchange is individual profit maximization."
+  ],
+  "correct": 0,
+  "explanation": "Redistribution involves a central authority collecting resources and then distributing them throughout the community, often serving social, political, or welfare functions rather than solely market-driven profit or immediate individual exchange."
+ },
+ "anthro-028": {
+  "question": "Which perspective argues that economic behavior is primarily driven by social and cultural institutions, rather than universal rational choice?",
+  "options": [
+   "Substantivism",
+   "Formalism",
+   "Neoclassical economics",
+   "Market theory"
+  ],
+  "correct": 0,
+  "explanation": "Substantivism, championed by Karl Polanyi, argues that economic behavior is \"embedded\" in social, cultural, and political institutions, and therefore cannot be adequately understood using universal, formal economic models that assume rational choice and scarcity."
+ },
+ "anthro-029": {
+  "question": "Which subsistence strategy is typically associated with small, mobile groups and egalitarian social structures?",
+  "options": [
+   "Foraging",
+   "Agriculture",
+   "Pastoralism",
+   "Horticulture"
+  ],
+  "correct": 0,
+  "explanation": "Foraging, or hunting and gathering, is characterized by reliance on wild resources, requiring mobility and often leading to small group sizes and relatively egalitarian social structures due to the lack of significant surplus accumulation."
+ },
+ "anthro-030": {
+  "question": "According to the concept of \"moral economy,\" what primarily guides economic actions?",
+  "options": [
+   "Shared cultural norms, ethics, and expectations of fairness.",
+   "Individual rational choice and profit maximization.",
+   "Government regulations and market forces.",
+   "The principles of supply and demand."
+  ],
+  "correct": 0,
+  "explanation": "The moral economy suggests that economic activities are deeply influenced by shared cultural values, ethics, and a collective sense of fairness and justice, particularly concerning basic needs and community welfare, rather than solely individual economic rationality."
+ },
+ "anthro-031": {
+  "question": "What is a primary contribution of economic anthropology to understanding human societies?",
+  "options": [
+   "It demonstrates the profound cultural variability and embeddedness of economic systems.",
+   "It proves the universal applicability of Western market theories to all cultures.",
+   "It primarily focuses on the history of monetary systems and global trade.",
+   "It suggests that all traditional societies are inherently less efficient than market economies."
+  ],
+  "correct": 0,
+  "explanation": "Economic anthropology's core contribution is showing that economic life is deeply integrated into social and cultural institutions, varying greatly across different societies, thereby challenging ethnocentric assumptions about universal economic rationality and market dominance."
+ },
+ "anthro-032": {
+  "question": "In designing a community's economy focused on social cohesion and sustainability, which concept would be most crucial for ensuring basic needs are met without purely individualistic profit motives?",
+  "options": [
+   "The principles of moral economy and redistribution.",
+   "Strict adherence to a disembedded market exchange system.",
+   "Relying solely on negative reciprocity for all transactions.",
+   "Ignoring all forms of debt and obligation."
+  ],
+  "correct": 0,
+  "explanation": "The moral economy emphasizes fairness and mutual aid, while redistribution ensures resources are allocated to meet community needs, both crucial for social cohesion and sustainability. Disembedded markets and negative reciprocity would likely undermine these goals, and ignoring debt would remove a key social mechanism."
+ },
+ "anthro-033": {
+  "question": "Which of the following best describes the primary focus of linguistic anthropology?",
+  "options": [
+   "Studying the relationship between language and culture, and how communication shapes social life.",
+   "Analyzing the grammatical structures and historical evolution of languages.",
+   "Investigating the biological basis of language acquisition in humans.",
+   "Developing universal translation tools for all human languages."
+  ],
+  "correct": 0,
+  "explanation": "Linguistic anthropology primarily focuses on the intricate connections between language, culture, and social behavior. It examines how language is used in social contexts and how it reflects and influences cultural norms, values, and worldviews."
+ },
+ "anthro-034": {
+  "question": "Which statement best represents the \"weak version\" (linguistic relativity) of the Sapir-Whorf hypothesis?",
+  "options": [
+   "Language influences, but does not strictly determine, how its speakers perceive and think about the world.",
+   "Language completely dictates and controls all aspects of human thought and perception.",
+   "All human languages are fundamentally structured in the same way, leading to universal thought patterns.",
+   "Culture is entirely shaped by language, with no reciprocal influence."
+  ],
+  "correct": 0,
+  "explanation": "The weak version, or linguistic relativity, states that language influences thought and perception, making certain concepts or distinctions more salient. The strong version, linguistic determinism, claims language strictly determines thought, which is largely unsupported by evidence."
+ },
+ "anthro-035": {
+  "question": "According to Dell Hymes's SPEAKING framework, which component refers to the tone, manner, or spirit in which communication is carried out?",
+  "options": [
+   "Key",
+   "Setting",
+   "Ends",
+   "Norms"
+  ],
+  "correct": 0,
+  "explanation": "The \"Key\" component of the SPEAKING framework refers to the tone, manner, or spirit of a communicative act, such as whether it's serious, playful, ironic, or formal. This helps to understand the emotional and attitudinal aspects of the interaction."
+ },
+ "anthro-036": {
+  "question": "Which of the following is NOT a common reason for individuals to engage in code-switching?",
+  "options": [
+   "To intentionally confuse listeners and prevent understanding.",
+   "To express group identity or solidarity with others.",
+   "To emphasize a point or clarify meaning in a conversation.",
+   "To fill a lexical gap when a word is more readily available in another language."
+  ],
+  "correct": 0,
+  "explanation": "Code-switching is typically a strategic and meaningful linguistic practice, not an attempt to confuse. It serves various social functions like identity expression, emphasis, or adapting to context. While it might be unintelligible to monolinguals, that's usually not its primary intent."
+ },
+ "anthro-037": {
+  "question": "Which aspect of nonverbal communication focuses on the use and perception of personal space in social interactions?",
+  "options": [
+   "Proxemics",
+   "Kinesics",
+   "Haptics",
+   "Paralanguage"
+  ],
+  "correct": 0,
+  "explanation": "Proxemics, a term coined by Edward T. Hall, specifically refers to the study of how people use and perceive space to communicate. This includes personal space, territoriality, and the distance maintained between individuals in various social contexts."
+ },
+ "anthro-038": {
+  "question": "Which of the following naming practices involves parents being named after their children, emphasizing the parental role?",
+  "options": [
+   "Teknonymy",
+   "Patronymics",
+   "Matronymics",
+   "Descriptive Naming"
+  ],
+  "correct": 0,
+  "explanation": "Teknonymy is the practice where parents are referred to by the name of their child (e.g., \"Mother of John\"). This highlights the importance of parenthood and the child's role in defining the parent's social identity within the community."
+ },
+ "anthro-039": {
+  "question": "What is a significant consequence of language endangerment, beyond the loss of the language itself?",
+  "options": [
+   "The loss of unique cultural knowledge systems and traditional ecological wisdom.",
+   "A universal adoption of a single global language, simplifying communication.",
+   "Increased global understanding due to fewer linguistic barriers.",
+   "A decrease in the overall human capacity for learning new languages."
+  ],
+  "correct": 0,
+  "explanation": "When a language becomes endangered or extinct, it often takes with it unique cultural knowledge systems, traditional ecological knowledge, and distinct worldviews that were encoded within that language. This represents an irreplaceable loss for humanity's collective knowledge."
+ },
+ "anthro-040": {
+  "question": "In the Kaya-Kaya scenario, Jabu's use of code-switching when discussing technical details of the irrigation project most likely serves which purpose?",
+  "options": [
+   "To effectively convey specialized information that might be more readily available or precise in the regional trade language.",
+   "To intentionally exclude some villagers from understanding the technical aspects.",
+   "To demonstrate his superior linguistic ability over other villagers.",
+   "To challenge Mama Ntombi's authority by using a different language."
+  ],
+  "correct": 0,
+  "explanation": "Code-switching often serves practical purposes, such as filling lexical gaps or accessing more precise terminology that exists in one language but not another. In this case, the regional trade language likely has more developed vocabulary for technical concepts related to irrigation, making it a pragmatic choice for Jabu."
+ },
+ "anthro-041": {
+  "question": "Which of the following best describes the primary focus of political anthropology?",
+  "options": [
+   "Analyzing how power and governance are organized and contested across all types of human societies.",
+   "Primarily studying the formal institutions and electoral processes of modern nation-states.",
+   "Developing universal laws of political behavior applicable to all species.",
+   "Focusing exclusively on the economic systems that underpin political power."
+  ],
+  "correct": 0,
+  "explanation": "Political anthropology broadly examines how power and governance are structured, maintained, and challenged in all human societies, including those without centralized state institutions, unlike political science which often focuses on formal state structures."
+ },
+ "anthro-042": {
+  "question": "In band societies, how is leadership typically exercised?",
+  "options": [
+   "Through inherited positions and coercive power over group members.",
+   "By a formally elected council that makes all major decisions.",
+   "Informally, based on an individual's skills, wisdom, and ability to persuade, rather than coercion.",
+   "By a religious figure who dictates all political and social rules."
+  ],
+  "correct": 2,
+  "explanation": "Leadership in band societies is generally informal and achieved through personal qualities like skill, wisdom, or charisma, with decisions often made by consensus rather than through coercive power or formal positions."
+ },
+ "anthro-043": {
+  "question": "Which of the following is a key characteristic that distinguishes an early state from a chiefdom?",
+  "options": [
+   "The absence of social stratification and egalitarian decision-making.",
+   "Leadership based solely on an individual's charisma and persuasive skills.",
+   "A centralized government with a monopoly on legitimate force, a specialized bureaucracy, and formal laws.",
+   "Economic organization primarily through informal gift-giving and reciprocity."
+  ],
+  "correct": 2,
+  "explanation": "Early states are characterized by highly centralized governments with a monopoly on force, specialized bureaucracies, and formal legal systems, which are absent or less developed in chiefdoms."
+ },
+ "anthro-044": {
+  "question": "According to political anthropology, what is a primary function of political rituals like inaugurations or national parades?",
+  "options": [
+   "To efficiently manage daily administrative tasks of the government.",
+   "To provide entertainment and leisure for the general public.",
+   "To legitimize authority, reinforce social hierarchies, and create a sense of collective identity.",
+   "To serve as a direct platform for policy debates and legislative decisions."
+  ],
+  "correct": 2,
+  "explanation": "Political rituals are crucial for reinforcing the legitimacy of leaders, solidifying social hierarchies, and fostering a shared sense of identity and belonging among a populace, rather than for administrative or legislative purposes."
+ },
+ "anthro-045": {
+  "question": "In the \"River Valley Dispute\" scenario, what is the primary source of the Highlander elders' authority?",
+  "options": [
+   "Their control over the main irrigation canals.",
+   "A formal electoral process established by the national government.",
+   "Respect for customary law, ancestral knowledge, and consensus-based mediation.",
+   "Coercive power enforced by a standing army."
+  ],
+  "correct": 2,
+  "explanation": "The Highlander elders' authority stems from traditional sources, including respect for their wisdom, customary law, and their ability to mediate disputes through consensus, reflecting a decentralized political structure."
+ },
+ "anthro-046": {
+  "question": "What was a significant political consequence of colonial powers drawing arbitrary borders in colonized territories?",
+  "options": [
+   "It universally led to the immediate and peaceful formation of strong, unified nation-states.",
+   "It simplified governance by ensuring all ethnic groups within a border shared a common language and culture.",
+   "It often grouped disparate ethnic and cultural groups together or divided existing communities, leading to post-independence conflicts and instability.",
+   "It exclusively resulted in the equitable distribution of resources among all newly formed nations."
+  ],
+  "correct": 2,
+  "explanation": "Colonial border drawing often disregarded pre-existing cultural and ethnic boundaries, leading to the forced cohabitation of antagonistic groups or the division of unified communities, which contributed significantly to post-independence conflicts and political instability."
+ },
+ "anthro-047": {
+  "question": "What is a common point of tension between nationalism and indigenous rights movements?",
+  "options": [
+   "Nationalism universally promotes cultural diversity, while indigenous movements seek uniformity.",
+   "Indigenous movements prioritize economic development over cultural preservation, unlike nationalism.",
+   "Nationalism often seeks to unify under a single state identity, potentially marginalizing or suppressing the distinct political and cultural claims of indigenous peoples.",
+   "Nationalism and indigenous rights movements always work in perfect harmony to achieve common goals."
+  ],
+  "correct": 2,
+  "explanation": "Nationalism typically promotes a unified national identity within a state, which can clash with the distinct political, cultural, and land rights claims of indigenous peoples who often predate the nation-state and seek various forms of self-determination."
+ },
+ "anthro-048": {
+  "question": "In the \"Melting Arctic and Indigenous Rights\" scenario, what primary source of power do indigenous communities leverage to challenge nation-states and corporations?",
+  "options": [
+   "Their superior military capabilities and advanced weaponry.",
+   "Exclusive control over global financial institutions and markets.",
+   "Traditional ecological knowledge, claims to ancestral land stewardship, and moral/legal authority through international indigenous rights movements.",
+   "Their ability to impose tariffs and trade sanctions on the involved nation-states."
+  ],
+  "correct": 2,
+  "explanation": "Indigenous communities in the Arctic primarily leverage their traditional ecological knowledge, their long-standing claims to ancestral lands, and the moral and legal authority gained through international indigenous rights movements to advocate for their interests against powerful state and corporate actors."
+ },
+ "anthro-049": {
+  "question": "Which of the following best describes the core focus of medical anthropology?",
+  "options": [
+   "Studying how cultural factors influence health, illness, and healing practices.",
+   "Analyzing the biological mechanisms of disease in different populations.",
+   "Documenting traditional herbal remedies for pharmaceutical development.",
+   "Comparing the effectiveness of various medical technologies globally."
+  ],
+  "correct": 0,
+  "explanation": "Medical anthropology primarily focuses on the interplay between cultural factors and health, illness, and healing practices, recognizing that these are culturally constructed experiences rather than purely biological phenomena. It examines how societies understand and respond to sickness."
+ },
+ "anthro-050": {
+  "question": "What is a defining characteristic of \"Koro\" as a culture-bound syndrome?",
+  "options": [
+   "Intense anxiety about genital retraction into the body.",
+   "Sudden, indiscriminate outbursts of homicidal violence.",
+   "Persistent feelings of fright or soul loss leading to depression.",
+   "An overwhelming desire to consume non-nutritive substances."
+  ],
+  "correct": 0,
+  "explanation": "Koro is a culture-bound syndrome, primarily found in parts of Asia, characterized by an acute anxiety that one's genitals are retracting into the body, which is believed to be fatal. The other options describe different culture-bound syndromes or unrelated conditions."
+ },
+ "anthro-051": {
+  "question": "According to psychological anthropology, what is a significant limitation of applying Western diagnostic categories like the DSM globally?",
+  "options": [
+   "They often fail to account for the unique cultural expressions and explanatory models of distress.",
+   "They are exclusively focused on biological causes and ignore social factors.",
+   "They are too flexible and lack consistent criteria for diagnosis.",
+   "They only recognize severe mental illnesses, overlooking common conditions."
+  ],
+  "correct": 0,
+  "explanation": "Western diagnostic categories often struggle to capture the nuances of mental distress as experienced and expressed in different cultural contexts. Psychological anthropology emphasizes that symptoms, their interpretations, and preferred coping mechanisms are deeply shaped by cultural beliefs and social structures, leading to the need for culturally sensitive approaches."
+ },
+ "anthro-052": {
+  "question": "What is a key function of healing rituals in many cultures?",
+  "options": [
+   "To create a liminal space that facilitates psychological processing and community support.",
+   "To strictly adhere to biomedical protocols for disease eradication.",
+   "To replace all forms of conventional medical treatment with spiritual practices.",
+   "To solely provide entertainment and distraction for the ill."
+  ],
+  "correct": 0,
+  "explanation": "Healing rituals often create a liminal, transformative space where individuals can process illness, receive community support, and reinforce their belief in the healing process. They are not meant to replace all biomedical treatment but to complement it through psychosocial and spiritual means."
+ },
+ "anthro-053": {
+  "question": "In many non-Western cultures, why might a family make healthcare decisions for an individual, challenging the Western principle of individual autonomy?",
+  "options": [
+   "Because individual well-being is often seen as intertwined with family or community well-being.",
+   "Due to a lack of understanding of medical information among individuals.",
+   "To ensure that the most expensive treatments are always chosen.",
+   "Because individuals are legally prohibited from making their own choices."
+  ],
+  "correct": 0,
+  "explanation": "In many collectivistic cultures, the well-being and decision-making of an individual are deeply connected to the family or community. Decisions are often made collectively to prioritize group harmony and welfare, which differs from the individualistic focus of Western autonomy."
+ },
+ "anthro-054": {
+  "question": "Which concept best describes the anthropological understanding that disability is not solely an individual's impairment but also a product of societal barriers?",
+  "options": [
+   "The social model of disability.",
+   "The biomedical model of disability.",
+   "The impairment-focused model.",
+   "The individual deficit model."
+  ],
+  "correct": 0,
+  "explanation": "The social model of disability is a key anthropological concept that emphasizes how societal barriers, attitudes, and lack of accessibility create disability, rather than solely attributing it to an individual's physical or mental impairment. This contrasts with purely medical or individual deficit models."
+ },
+ "anthro-055": {
+  "question": "Which of the following best summarizes the main contribution of medical and psychological anthropology?",
+  "options": [
+   "They highlight that health, illness, and mental well-being are profoundly shaped by cultural contexts, not just biological factors.",
+   "They prove that Western biomedicine is universally superior to all other healing systems.",
+   "They primarily focus on documenting rare diseases in isolated populations.",
+   "They argue that all illnesses are purely psychological with no biological basis."
+  ],
+  "correct": 0,
+  "explanation": "The core contribution of medical and psychological anthropology is to demonstrate that health, illness, and mental well-being are complex biocultural phenomena. They emphasize the crucial role of cultural contexts in shaping experiences, interpretations, and responses to sickness, moving beyond a narrow biological view."
+ },
+ "anthro-056": {
+  "question": "When designing a mental health intervention for a community like 'Arava', why is it crucial to understand their local explanatory models for distress?",
+  "options": [
+   "To ensure the intervention uses language and concepts that are meaningful and acceptable to the community.",
+   "To prove that Western diagnostic categories are always superior.",
+   "To replace all traditional healing practices with biomedical ones.",
+   "To solely focus on individualistic treatments, disregarding family involvement."
+  ],
+  "correct": 0,
+  "explanation": "Understanding local explanatory models is crucial because it allows the intervention to be framed in terms that are culturally meaningful, acceptable, and understandable to the community. This facilitates trust, engagement, and the integration of interventions into existing belief systems, making them more effective and respectful."
+ },
+ "anthro-057": {
+  "question": "Which of the following best describes the primary reason for the emergence of urban and digital anthropology?",
+  "options": [
+   "To adapt ethnographic methods to study the complexities of cities and online environments as distinct cultural sites.",
+   "To replace traditional anthropology, which was deemed irrelevant in modern societies.",
+   "To focus exclusively on the economic impacts of globalization in urban and digital spaces.",
+   "To develop new technologies for observing human behavior in virtual reality."
+  ],
+  "correct": 0,
+  "explanation": "Urban and digital anthropology emerged as anthropologists realized that traditional methods needed adaptation to understand the unique cultural dynamics, social structures, and identity formations occurring in dense urban settings and increasingly prevalent digital realms. They are expansions, not replacements, of anthropological inquiry."
+ },
+ "anthro-058": {
+  "question": "What is a key methodological adaptation often employed by urban anthropologists due to the complex nature of cities?",
+  "options": [
+   "Multi-sited ethnography, following people or phenomena across different locations.",
+   "Exclusive reliance on quantitative surveys to capture large urban populations.",
+   "Focusing solely on isolated, self-contained communities within the city.",
+   "Avoiding direct interaction with informants to maintain objectivity."
+  ],
+  "correct": 0,
+  "explanation": "Due to the interconnected and fragmented nature of cities, urban anthropologists often use multi-sited ethnography. This approach allows them to follow social connections, cultural practices, or economic processes as they traverse different neighborhoods, cities, or even countries, providing a more holistic understanding of urban life."
+ },
+ "anthro-059": {
+  "question": "What is the primary characteristic of \"transnationalism\" in the context of migration studies?",
+  "options": [
+   "Migrants maintaining sustained social, economic, and cultural ties between their homelands and new places of residence.",
+   "The complete assimilation of migrants into their host country's culture, abandoning their previous ties.",
+   "Exclusive focus on the economic impact of remittances sent by migrants to their home countries.",
+   "The forced displacement of populations due to political conflict, without any intention of return."
+  ],
+  "correct": 0,
+  "explanation": "Transnationalism emphasizes the ongoing, multi-stranded connections that migrants maintain across national borders. It highlights how individuals and communities live lives that bridge two or more societies, actively participating in and influencing both their places of origin and settlement, often facilitated by modern communication technologies."
+ },
+ "anthro-060": {
+  "question": "What is \"netnography\" as defined in digital anthropology?",
+  "options": [
+   "An ethnographic research method adapted for studying online communities and digital cultures.",
+   "The study of physical networks and infrastructure that support the internet.",
+   "A form of digital art that uses ethnographic themes.",
+   "A quantitative survey method for analyzing large datasets from social media platforms."
+  ],
+  "correct": 0,
+  "explanation": "Netnography, coined by Robert Kozinets, is an ethnographic research methodology specifically designed for studying online communities and cultures. It involves observing digital interactions, analyzing online content, and engaging with participants in virtual spaces, applying anthropological principles to the digital realm."
+ },
+ "anthro-061": {
+  "question": "When conducting an ethnographic observation of an online community, what is a crucial ethical consideration?",
+  "options": [
+   "Always obtaining explicit consent from individuals before quoting or identifying them.",
+   "Only observing communities that are entirely anonymous and untraceable.",
+   "Actively participating in all discussions to gather the most data.",
+   "Ignoring the community's rules to gain an unbiased perspective."
+  ],
+  "correct": 0,
+  "explanation": "Ethical research in digital spaces requires respecting privacy and anonymity. When observing online communities, it is crucial to obtain explicit consent if you intend to quote or identify individuals, especially if the community is not explicitly public or if the content is sensitive. Anonymizing data and focusing on general patterns are also key practices."
+ },
+ "anthro-062": {
+  "question": "Which concept best describes the process where global cultural forces are adapted and transformed by local cultures, leading to unique hybrid forms?",
+  "options": [
+   "Glocalization",
+   "Homogenization",
+   "Assimilation",
+   "Isolationism"
+  ],
+  "correct": 0,
+  "explanation": "Glocalization is a key concept in anthropology that describes how global products, ideas, or practices are adapted and reinterpreted by local cultures, resulting in unique hybrid forms. It challenges the idea of simple cultural homogenization by demonstrating the active role local contexts play in shaping global influences."
+ },
+ "anthro-063": {
+  "question": "Which of the following best describes how urban and digital environments influence personal identity according to this reflection?",
+  "options": [
+   "They profoundly shape and are deeply integrated with our sense of self, social connections, and community.",
+   "They are separate and distinct realms that have little to no impact on our core identity.",
+   "They primarily lead to cultural homogenization, making all identities identical.",
+   "They only affect our professional lives, leaving personal identity untouched."
+  ],
+  "correct": 0,
+  "explanation": "The reflection emphasizes that urban and digital environments are not separate from our lives but are deeply integrated, profoundly shaping our personal identities, social connections, and understanding of community. They offer dynamic spaces where identities are formed, expressed, and negotiated, often leading to complex and multi-faceted selves."
+ },
+ "anthro-064": {
+  "question": "When studying a hybrid community that exists both physically and digitally, what is the most crucial aspect of the research design?",
+  "options": [
+   "Analyzing the interconnections and mutual influences between their physical and digital lives.",
+   "Treating the physical and digital realms as entirely separate and unrelated fields of study.",
+   "Focusing exclusively on the digital interactions, as they are easier to track and quantify.",
+   "Prioritizing only the physical interactions, as they represent \"real\" culture."
+  ],
+  "correct": 0,
+  "explanation": "The essence of studying a hybrid community lies in understanding how the physical and digital aspects are deeply interconnected and mutually influential. A robust research design must analyze this interplay, recognizing that activities and identities in one realm significantly impact the other, creating a holistic cultural experience."
+ },
+ "anthro-065": {
+  "question": "Which of the following best describes the primary goal of Applied Anthropology?",
+  "options": [
+   "To use anthropological data and methods to solve contemporary societal problems.",
+   "To document ancient civilizations through archaeological excavations.",
+   "To analyze linguistic structures and their evolution across different cultures.",
+   "To develop theoretical frameworks for understanding human cognitive processes."
+  ],
+  "correct": 0,
+  "explanation": "Applied Anthropology's core purpose is to leverage anthropological knowledge and methodologies to address current challenges in various practical domains, from healthcare to development."
+ },
+ "anthro-066": {
+  "question": "What is a common critique leveled against early development anthropology?",
+  "options": [
+   "It failed to collect sufficient quantitative data.",
+   "It was overly focused on technological solutions without considering human factors.",
+   "It often reinforced colonial power structures and imposed Western models of progress.",
+   "It did not adequately document the economic impact of projects."
+  ],
+  "correct": 2,
+  "explanation": "Early development anthropology often faced criticism for its association with colonial administrations and for promoting development models that were culturally insensitive or harmful, reinforcing existing power imbalances."
+ },
+ "anthro-067": {
+  "question": "What is a primary ethical concern for museum anthropologists regarding historical collections?",
+  "options": [
+   "Ensuring all artifacts are aesthetically pleasing for public display.",
+   "Maximizing the financial value of the collection for the institution.",
+   "The repatriation of cultural artifacts and human remains to their communities of origin.",
+   "Developing new methods for preserving artifacts using advanced technology."
+  ],
+  "correct": 2,
+  "explanation": "A major ethical challenge in museum anthropology is the process of repatriation, which involves returning cultural items and human remains to the descendant communities from which they were originally taken, acknowledging past injustices and promoting cultural sovereignty."
+ },
+ "anthro-068": {
+  "question": "Which filmmaker is closely associated with the development of \"cinema vérité\" in ethnographic film, emphasizing the filmmaker's presence and interaction?",
+  "options": [
+   "Robert Flaherty",
+   "Jean Rouch",
+   "Margaret Mead",
+   "Bronislaw Malinowski"
+  ],
+  "correct": 1,
+  "explanation": "Jean Rouch was a pioneer of cinema vérité, advocating for a filmmaking style that acknowledged the filmmaker's influence and interaction with subjects, aiming to reveal truths through dynamic engagement rather than objective observation."
+ },
+ "anthro-069": {
+  "question": "Which method in visual ethnography specifically involves training community members to use cameras to document their own lives and perspectives?",
+  "options": [
+   "Observational photography",
+   "PhotoVoice",
+   "Archival research",
+   "Ethno-cinematography"
+  ],
+  "correct": 1,
+  "explanation": "PhotoVoice is a well-known participatory visual method where community members are given cameras and training to photograph aspects of their lives, empowering them to tell their own stories and advocate for change through their images."
+ },
+ "anthro-070": {
+  "question": "What is a primary contribution of anthropology to the field of design?",
+  "options": [
+   "Developing new engineering techniques for product manufacturing.",
+   "Conducting in-depth ethnographic research to understand user needs and cultural contexts.",
+   "Creating marketing campaigns based on demographic statistics.",
+   "Focusing solely on the aesthetic appeal of products."
+  ],
+  "correct": 1,
+  "explanation": "Design anthropology leverages ethnographic research to gain a deep understanding of how users interact with products and services in their natural cultural contexts, leading to more user-centered and culturally appropriate designs."
+ },
+ "anthro-071": {
+  "question": "Which ethical consideration is particularly crucial in visual anthropology regarding the people being documented?",
+  "options": [
+   "Ensuring the film is commercially successful.",
+   "Obtaining informed consent for filming and dissemination, and respecting subjects' agency in their representation.",
+   "Using only black and white photography for historical accuracy.",
+   "Minimizing the overall duration of the visual project."
+  ],
+  "correct": 1,
+  "explanation": "In visual anthropology, it is paramount to obtain informed consent from subjects for both the filming process and the subsequent use of their images, ensuring they have agency in how their lives and cultures are represented to avoid exploitation or misrepresentation."
+ },
+ "anthro-072": {
+  "question": "In the scenario of an indigenous community facing deforestation, what would be the *most crucial* initial step for an anthropologist to ensure a culturally sensitive and effective intervention?",
+  "options": [
+   "Immediately develop a documentary film about the logging to raise international awareness.",
+   "Conduct extensive interviews with logging company executives to understand their operations.",
+   "Establish deep engagement with the community to understand their perspectives, priorities, and traditional land management practices.",
+   "Present the community with pre-designed solutions for land protection from other regions."
+  ],
+  "correct": 2,
+  "explanation": "A culturally sensitive and effective intervention *must* begin with deep ethnographic engagement with the affected community. Understanding their unique perspectives, priorities, and traditional knowledge is foundational to developing any meaningful and sustainable solution, ensuring it is community-driven rather than externally imposed."
+ },
+ "anthro-073": {
+  "question": "Which of the following best characterizes the shift in contemporary anthropological debates?",
+  "options": [
+   "A move towards purely theoretical discussions, detached from real-world issues.",
+   "An expansion of focus beyond human-centric views and a critical re-evaluation of the discipline's colonial past.",
+   "A return to grand theories of cultural evolution and universal human stages.",
+   "An exclusive focus on Western cultures and their technological advancements."
+  ],
+  "correct": 1,
+  "explanation": "Contemporary anthropological debates are marked by a critical self-reflection on anthropology's colonial history and an expansion of its subject matter to include non-human entities and global challenges, moving beyond purely human-centric perspectives."
+ },
+ "anthro-074": {
+  "question": "Which of the following is a primary aim of decolonizing anthropology?",
+  "options": [
+   "To solely focus on the historical analysis of colonial empires.",
+   "To remove all Western anthropologists from fieldwork in non-Western contexts.",
+   "To challenge Western epistemological dominance and center indigenous voices and knowledge systems.",
+   "To establish a universal set of research methods applicable to all cultures."
+  ],
+  "correct": 2,
+  "explanation": "Decolonizing anthropology aims to critically examine and dismantle the colonial legacies within the discipline, specifically by challenging the dominance of Western ways of knowing and elevating the perspectives and knowledge systems of indigenous and marginalized communities."
+ },
+ "anthro-075": {
+  "question": "What is a core characteristic of multi-species ethnography?",
+  "options": [
+   "It focuses exclusively on human-made technologies and their cultural impact.",
+   "It studies how different human cultures interact with each other in diverse environments.",
+   "It investigates the intricate, co-constitutive relationships between humans and other species, recognizing non-human agency.",
+   "It aims to categorize and classify all species based on their economic value to humans."
+  ],
+  "correct": 2,
+  "explanation": "Multi-species ethnography moves beyond human-centric perspectives to explore the complex, reciprocal relationships between humans and various other species, acknowledging that non-human entities also have agency and shape cultural worlds."
+ },
+ "anthro-076": {
+  "question": "What is the main idea behind the anthropological \"ontological turn\"?",
+  "options": [
+   "That all cultures share a fundamental, universal understanding of reality.",
+   "That anthropology should focus solely on the philosophical study of being.",
+   "That different cultures may constitute fundamentally different realities or \"worlds,\" not just different interpretations of one world.",
+   "That human consciousness is the sole determinant of all reality."
+  ],
+  "correct": 2,
+  "explanation": "The ontological turn argues that cultural differences are not just about varying interpretations of a single objective reality, but about different ways of constituting reality itself. This means acknowledging the possibility of multiple co-existing \"worlds\" or ontologies, challenging Western universalist assumptions."
+ },
+ "anthro-077": {
+  "question": "Which of the following is a key ethical consideration for an anthropologist conducting fieldwork in a community heavily impacted by climate change?",
+  "options": [
+   "Ensuring the research solely benefits the anthropologist's career advancement.",
+   "Minimizing interaction with community members to maintain objectivity.",
+   "Prioritizing reciprocity, community benefit, and ensuring data stewardship aligns with community preferences.",
+   "Collecting as much data as possible without regard for the community's consent process."
+  ],
+  "correct": 2,
+  "explanation": "In communities affected by climate change, ethical fieldwork requires more than just basic consent; it demands prioritizing how the research can benefit the community, practicing reciprocity, and ensuring that data is managed and used in ways that respect community preferences and well-being."
+ },
+ "anthro-078": {
+  "question": "What new area of study does the rise of AI and digital technologies introduce for anthropologists?",
+  "options": [
+   "The exclusive study of ancient civilizations and their technological advancements.",
+   "Investigating the cultural biases embedded in algorithms and the new forms of human-AI sociality.",
+   "Focusing solely on the engineering and programming aspects of AI development.",
+   "Analyzing only the economic impact of AI on global markets."
+  ],
+  "correct": 1,
+  "explanation": "Anthropologists are uniquely positioned to study the cultural aspects of AI, including how algorithms perpetuate biases, how humans interact with AI, and how digital technologies create new forms of social organization and cultural practices, moving beyond purely technical or economic analyses."
+ },
+ "anthro-079": {
+  "question": "How do contemporary anthropological debates influence an anthropologist's self-perception and role?",
+  "options": [
+   "They reinforce the idea of the anthropologist as a purely objective, detached observer of exotic cultures.",
+   "They encourage anthropologists to become more specialized in single, isolated cultural groups.",
+   "They transform the role into a more engaged, reflexive, collaborative, and often public-facing scholar addressing global challenges.",
+   "They lead anthropologists to abandon fieldwork entirely in favor of purely theoretical speculation."
+  ],
+  "correct": 2,
+  "explanation": "Contemporary debates, particularly decolonization and engagement with global issues, push anthropologists to adopt a more engaged, reflexive, and collaborative role, moving beyond detached observation to become active participants and advocates in addressing complex challenges."
+ },
+ "anthro-080": {
+  "question": "In the Amazon scenario, which approach best integrates multiple contemporary anthropological perspectives?",
+  "options": [
+   "The NGO unilaterally implements its \"sustainable development\" project based solely on Western scientific data and AI monitoring.",
+   "The NGO focuses exclusively on documenting the community's spiritual beliefs without any practical intervention.",
+   "The NGO engages in collaborative knowledge co-production, respects the community's animist ontology, considers the forest's non-human inhabitants as active agents, and critically evaluates AI tools for potential biases and cultural impacts.",
+   "The NGO prioritizes only the economic benefits of the project for the community, ignoring cultural and environmental dimensions."
+  ],
+  "correct": 2,
+  "explanation": "An integrated approach would involve deep collaboration, respecting indigenous ontologies (animism), acknowledging the agency of non-human entities (multi-species), and critically assessing the ethical and cultural implications of technology (AI and decolonization) rather than imposing external solutions. This holistic perspective is central to contemporary anthropology."
+ }
+}

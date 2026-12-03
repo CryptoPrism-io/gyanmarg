@@ -1,0 +1,794 @@
+{
+ "earth-009": {
+  "question": "Which historical hypothesis first proposed that continents move across the Earth's surface?",
+  "options": [
+   "Continental Drift",
+   "Seafloor Spreading",
+   "Plate Tectonics",
+   "Isostasy"
+  ],
+  "correct": 0,
+  "explanation": "Alfred Wegener proposed the Continental Drift hypothesis in the early 20th century, suggesting that continents were once joined and have since moved apart. Seafloor Spreading and Plate Tectonics later provided the mechanism and comprehensive theory."
+ },
+ "earth-010": {
+  "question": "Which of the following was NOT a piece of evidence supporting Alfred Wegener's hypothesis of Continental Drift?",
+  "options": [
+   "Matching fossil distributions across continents",
+   "Similar rock types and mountain ranges on separated continents",
+   "Symmetrical magnetic stripes on the ocean floor",
+   "Evidence of ancient glaciations in tropical regions"
+  ],
+  "correct": 2,
+  "explanation": "Symmetrical magnetic stripes on the ocean floor were crucial evidence for Seafloor Spreading, which came decades after Wegener's initial proposal and provided the mechanism for continental movement. The other options were all part of Wegener's original evidence for Continental Drift."
+ },
+ "earth-011": {
+  "question": "Which type of plate boundary is characterized by the formation of deep ocean trenches and volcanic island arcs?",
+  "options": [
+   "Divergent boundary",
+   "Continental-continental convergent boundary",
+   "Oceanic-oceanic convergent boundary",
+   "Transform boundary"
+  ],
+  "correct": 2,
+  "explanation": "Oceanic-oceanic convergent boundaries involve one oceanic plate subducting beneath another, leading to the formation of a deep ocean trench and a parallel chain of volcanic islands known as an island arc (e.g., the Mariana Islands)."
+ },
+ "earth-012": {
+  "question": "Which type of volcano is typically associated with subduction zones and is known for explosive eruptions of viscous lava and ash?",
+  "options": [
+   "Shield volcano",
+   "Fissure volcano",
+   "Stratovolcano (Composite volcano)",
+   "Cinder cone"
+  ],
+  "correct": 2,
+  "explanation": "Stratovolcanoes, also known as composite volcanoes, are characteristic of subduction zones. Their magma is typically more viscous, leading to a buildup of pressure and explosive eruptions of ash, lava, and pyroclastic flows, forming steep-sided cones."
+ },
+ "earth-013": {
+  "question": "You observe a map showing a linear chain of active volcanoes running parallel to a deep oceanic trench, with earthquakes occurring at varying depths from shallow near the trench to very deep beneath the volcanoes. What type of plate boundary does this describe?",
+  "options": [
+   "Divergent boundary",
+   "Continental-continental convergent boundary",
+   "Oceanic-oceanic convergent boundary",
+   "Transform boundary"
+  ],
+  "correct": 2,
+  "explanation": "This scenario perfectly describes an oceanic-oceanic convergent boundary. One oceanic plate subducts beneath another, forming a deep trench and an island arc of explosive volcanoes, with deep earthquakes indicating the descending slab."
+ },
+ "earth-014": {
+  "question": "Which type of rock is formed when existing rocks are subjected to intense heat and pressure without melting, often found in mountain ranges formed by continental collision?",
+  "options": [
+   "Igneous rock",
+   "Sedimentary rock",
+   "Metamorphic rock",
+   "Extrusive rock"
+  ],
+  "correct": 2,
+  "explanation": "Metamorphic rocks are formed when existing rocks (igneous, sedimentary, or other metamorphic rocks) are transformed by heat, pressure, or chemical alteration without melting. This process is common in the deep roots of mountain ranges formed by continental collisions."
+ },
+ "earth-015": {
+  "question": "Which of the following phenomena is NOT directly explained or influenced by the theory of plate tectonics?",
+  "options": [
+   "The formation of the Himalayan Mountains",
+   "The occurrence of deep-sea trenches",
+   "The daily cycle of tides in the oceans",
+   "The distribution of active volcanoes along the Pacific Rim"
+  ],
+  "correct": 2,
+  "explanation": "The daily cycle of tides is primarily caused by the gravitational pull of the Moon and, to a lesser extent, the Sun on Earth's oceans, not by plate tectonic movements. All other options are direct consequences or features explained by plate tectonics."
+ },
+ "earth-016": {
+  "question": "In the \"Dragon's Back\" scenario, the presence of a deep ocean trench, a parallel chain of explosive volcanoes, and earthquakes increasing in depth inland most strongly indicates which type of plate boundary?",
+  "options": [
+   "Divergent boundary with a continental rift",
+   "Continental-continental convergent boundary",
+   "Oceanic-continental convergent boundary",
+   "Transform boundary"
+  ],
+  "correct": 2,
+  "explanation": "This combination of features is characteristic of an oceanic-continental convergent boundary. The oceanic plate subducts beneath the continental plate, creating a deep trench, melting in the mantle wedge to form explosive continental arc volcanoes, and producing a Wadati-Benioff zone of earthquakes that deepens inland."
+ },
+ "earth-017": {
+  "question": "Which two gases make up the vast majority (approximately 99%) of Earth's atmosphere?",
+  "options": [
+   "Nitrogen and Oxygen",
+   "Oxygen and Carbon Dioxide",
+   "Nitrogen and Argon",
+   "Carbon Dioxide and Methane"
+  ],
+  "correct": 0,
+  "explanation": "Nitrogen (about 78%) and Oxygen (about 21%) are the two most abundant gases in Earth's atmosphere, together comprising nearly 99% of its volume. Other gases like argon, carbon dioxide, and water vapor exist in much smaller, yet significant, quantities."
+ },
+ "earth-018": {
+  "question": "Which atmospheric layer contains the ozone layer and experiences a temperature increase with increasing altitude?",
+  "options": [
+   "Troposphere",
+   "Stratosphere",
+   "Mesosphere",
+   "Thermosphere"
+  ],
+  "correct": 1,
+  "explanation": "The stratosphere is unique because it contains the ozone layer, which absorbs harmful UV radiation from the sun. This absorption causes the temperature to increase with altitude in this layer, unlike the troposphere and mesosphere where temperature decreases with height."
+ },
+ "earth-019": {
+  "question": "Which type of atmospheric pressure system is typically associated with clear skies, calm winds, and stable weather conditions?",
+  "options": [
+   "Low-pressure system",
+   "High-pressure system",
+   "Tropical depression",
+   "Monsoon trough"
+  ],
+  "correct": 1,
+  "explanation": "High-pressure systems are characterized by descending air, which warms and dries, suppressing cloud formation and leading to fair, stable weather. Low-pressure systems, conversely, involve rising air, leading to cloud formation and often stormy conditions."
+ },
+ "earth-020": {
+  "question": "Which type of weather front is typically associated with a rapid drop in temperature, a shift in wind direction, and often intense, short-lived thunderstorms?",
+  "options": [
+   "Warm front",
+   "Stationary front",
+   "Cold front",
+   "Occluded front"
+  ],
+  "correct": 2,
+  "explanation": "A cold front occurs when cold air rapidly displaces warm air, forcing it to rise quickly. This often leads to the development of cumulonimbus clouds, resulting in thunderstorms, heavy precipitation, and a noticeable temperature drop after the front passes."
+ },
+ "earth-021": {
+  "question": "On a weather map, what do tightly spaced isobars typically indicate?",
+  "options": [
+   "Light winds and calm conditions",
+   "Strong winds and a steep pressure gradient",
+   "High humidity and potential for fog",
+   "Rapidly rising temperatures"
+  ],
+  "correct": 1,
+  "explanation": "Isobars connect points of equal atmospheric pressure. When they are tightly spaced, it signifies a rapid change in pressure over a short distance, known as a steep pressure gradient, which results in stronger winds as air moves quickly from high to low pressure."
+ },
+ "earth-022": {
+  "question": "Which of the following conditions is essential for the formation of a tropical cyclone (hurricane)?",
+  "options": [
+   "Very cold ocean waters below 10°C (50°F)",
+   "Strong vertical wind shear that tears storms apart",
+   "Warm ocean waters of at least 26.5°C (80°F) to a significant depth",
+   "Formation directly on the Earth's equator"
+  ],
+  "correct": 2,
+  "explanation": "Tropical cyclones require warm ocean waters (at least 26.5°C or 80°F) to a sufficient depth to provide the necessary moisture and latent heat energy. They also need low vertical wind shear and the Coriolis effect (which is absent at the equator) to develop and organize."
+ },
+ "earth-023": {
+  "question": "What is the primary difference between \"weather\" and \"climate\"?",
+  "options": [
+   "Weather refers to atmospheric conditions over a specific short period, while climate is the average weather patterns over a long period.",
+   "Weather describes conditions in the troposphere, while climate describes conditions in the stratosphere.",
+   "Weather is influenced by human activities, while climate is entirely natural.",
+   "Weather focuses on temperature and humidity, while climate focuses only on precipitation."
+  ],
+  "correct": 0,
+  "explanation": "Weather describes the atmospheric conditions (temperature, precipitation, wind, etc.) at a particular place and time. Climate, on the other hand, refers to the long-term average of these weather patterns in a region, typically calculated over decades."
+ },
+ "earth-024": {
+  "question": "A meteorologist observes a rapidly developing low-pressure system, a strong cold front advancing into warm, moist air, and significant upper-level wind shear. What severe weather phenomenon is most likely to be a primary concern in this scenario?",
+  "options": [
+   "A prolonged period of light drizzle from a stationary front",
+   "Widespread clear skies and calm conditions from a high-pressure system",
+   "The formation of supercell thunderstorms and potential for tornadoes",
+   "The development of a tropical cyclone in a mid-latitude landlocked area"
+  ],
+  "correct": 2,
+  "explanation": "The combination of a strong low-pressure system, a cold front forcing warm, moist air to rise rapidly (instability), and significant wind shear are classic ingredients for the development of severe supercell thunderstorms, which are the primary producers of tornadoes. Tropical cyclones require warm ocean waters, and the other options describe conditions contrary to a rapidly developing severe weather event."
+ },
+ "earth-025": {
+  "question": "Which percentage best represents the Earth's surface covered by oceans?",
+  "options": [
+   "71%",
+   "50%",
+   "85%",
+   "60%"
+  ],
+  "correct": 0,
+  "explanation": "Oceans cover approximately 71% of the Earth's surface, making our planet truly the \"Blue Planet.\" This vast expanse of water plays a critical role in regulating global climate and supporting life."
+ },
+ "earth-026": {
+  "question": "What is the primary force that initiates most ocean surface currents?",
+  "options": [
+   "Wind friction on the ocean surface",
+   "Gravitational pull of the Moon",
+   "Differences in water density",
+   "Underwater volcanic activity"
+  ],
+  "correct": 0,
+  "explanation": "Ocean surface currents are primarily initiated by the friction between global winds and the ocean's surface. These winds transfer energy to the water, setting it in motion, which is then influenced by other factors like the Coriolis effect."
+ },
+ "earth-027": {
+  "question": "What two properties of seawater primarily drive thermohaline circulation?",
+  "options": [
+   "Temperature and salinity",
+   "Wind speed and direction",
+   "Ocean depth and pressure",
+   "Lunar and solar gravitational pull"
+  ],
+  "correct": 0,
+  "explanation": "Thermohaline circulation is driven by differences in water density, which are primarily controlled by temperature (thermo) and salinity (haline). Cold, salty water is denser and sinks, initiating the deep ocean currents."
+ },
+ "earth-028": {
+  "question": "What is the primary cause of coral bleaching?",
+  "options": [
+   "Ocean warming causing corals to expel symbiotic algae",
+   "Increased ocean salinity due to evaporation",
+   "Overfishing of herbivorous fish species",
+   "Volcanic eruptions releasing ash into the ocean"
+  ],
+  "correct": 0,
+  "explanation": "Coral bleaching occurs when rising ocean temperatures cause corals to expel the symbiotic algae (zooxanthellae) living in their tissues. Without these algae, corals lose their primary food source and color, leading to their eventual death if conditions persist."
+ },
+ "earth-029": {
+  "question": "What is the primary source of energy for ecosystems found around deep-sea hydrothermal vents?",
+  "options": [
+   "Chemosynthesis performed by bacteria",
+   "Photosynthesis from sunlight penetrating deep water",
+   "Energy derived from decaying organic matter falling from the surface",
+   "Geothermal heat directly consumed by organisms"
+  ],
+  "correct": 0,
+  "explanation": "Deep-sea hydrothermal vent ecosystems rely on chemosynthesis, where specialized bacteria convert chemical compounds, primarily hydrogen sulfide, into energy. This process forms the base of the food web in environments completely devoid of sunlight."
+ },
+ "earth-030": {
+  "question": "What is the primary cause of ocean acidification?",
+  "options": [
+   "Absorption of excess atmospheric carbon dioxide (CO2) by the ocean",
+   "Runoff of acidic pollutants from land into coastal waters",
+   "Increased volcanic activity releasing sulfur into the ocean",
+   "Decomposition of organic matter in deep-sea trenches"
+  ],
+  "correct": 0,
+  "explanation": "Ocean acidification is primarily caused by the ocean absorbing excess carbon dioxide (CO2) from the atmosphere, largely from human activities. This CO2 reacts with seawater to form carbonic acid, increasing the ocean's acidity and lowering its pH."
+ },
+ "earth-031": {
+  "question": "Which of the following is NOT a primary cause of global sea level rise?",
+  "options": [
+   "Increased evaporation of ocean water",
+   "Thermal expansion of ocean water",
+   "Melting of glaciers and ice sheets",
+   "Changes in land ice storage"
+  ],
+  "correct": 0,
+  "explanation": "Increased evaporation of ocean water does not directly cause global sea level rise, as the evaporated water eventually returns to the Earth's surface as precipitation. The primary drivers are thermal expansion and the melting of land-based ice."
+ },
+ "earth-032": {
+  "question": "Which of the following best describes the primary challenge in addressing global ocean health issues?",
+  "options": [
+   "The interconnectedness of ocean systems and the global nature of human impacts requiring international cooperation.",
+   "The lack of advanced technology to study deep-sea environments effectively.",
+   "The inherent stability of ocean systems, making them resistant to change.",
+   "The limited number of species found in ocean ecosystems."
+  ],
+  "correct": 0,
+  "explanation": "The primary challenge lies in the complex interconnectedness of ocean systems and the global scale of human impacts, such as climate change and pollution. This necessitates widespread international cooperation and integrated solutions, rather than isolated efforts."
+ },
+ "earth-033": {
+  "question": "Which of the following best describes the difference between climate and weather?",
+  "options": [
+   "Climate is the average weather over decades, while weather is the atmospheric conditions at a specific time and place.",
+   "Climate refers to daily temperature fluctuations, while weather refers to seasonal patterns.",
+   "Weather is predictable, while climate is entirely unpredictable.",
+   "Climate only considers temperature, while weather considers all atmospheric factors."
+  ],
+  "correct": 0,
+  "explanation": "Climate represents the long-term average of weather patterns in a region, typically over 30 years or more, including averages, variations, and extremes. Weather, in contrast, describes the immediate atmospheric conditions at a particular location and time, which can change rapidly."
+ },
+ "earth-034": {
+  "question": "What is the primary difference between the natural and enhanced greenhouse effect?",
+  "options": [
+   "The enhanced greenhouse effect is caused by human activities increasing greenhouse gas concentrations, while the natural one is a vital Earth process.",
+   "The natural greenhouse effect traps shortwave radiation, while the enhanced one traps longwave radiation.",
+   "The natural greenhouse effect involves only water vapor, while the enhanced one involves CO₂.",
+   "The enhanced greenhouse effect cools the planet, while the natural one warms it."
+  ],
+  "correct": 0,
+  "explanation": "The natural greenhouse effect is a fundamental process involving naturally occurring greenhouse gases that keeps Earth warm enough for life. The enhanced greenhouse effect refers to the additional warming caused by human activities that significantly increase the concentration of these gases, primarily CO₂, CH₄, and N₂O, leading to global warming."
+ },
+ "earth-035": {
+  "question": "Which of the following is NOT a primary source of proxy data used in paleoclimatology?",
+  "options": [
+   "Satellite imagery from the last 5 years",
+   "Ice cores from Antarctica",
+   "Tree rings from ancient forests",
+   "Ocean sediment cores"
+  ],
+  "correct": 0,
+  "explanation": "Satellite imagery provides direct, modern observations, not proxy data for ancient climates. Ice cores, tree rings, and ocean sediment cores are all crucial sources of proxy data, offering indirect evidence of past atmospheric composition, temperature, and environmental conditions over thousands to millions of years."
+ },
+ "earth-036": {
+  "question": "Which Milankovitch cycle describes the wobble of Earth's axis, affecting the timing of seasons relative to Earth's orbital position?",
+  "options": [
+   "Precession",
+   "Eccentricity",
+   "Obliquity",
+   "Insolation"
+  ],
+  "correct": 0,
+  "explanation": "Precession refers to the wobble of Earth's axis, changing its orientation relative to the stars and the timing of the solstices and equinoxes in Earth's orbit. Eccentricity describes the shape of Earth's orbit, and obliquity describes the tilt of Earth's axis."
+ },
+ "earth-037": {
+  "question": "Which of the following human activities contributes most significantly to the rapid increase of CO₂ in the atmosphere?",
+  "options": [
+   "Burning of fossil fuels for energy",
+   "Volcanic eruptions",
+   "Ocean absorption of CO₂",
+   "Photosynthesis by plants"
+  ],
+  "correct": 0,
+  "explanation": "The burning of fossil fuels (coal, oil, natural gas) releases carbon that has been sequestered in the Earth's crust for millions of years, rapidly adding large quantities of CO₂ to the atmosphere. Volcanic eruptions are a natural, slower source; ocean absorption and photosynthesis are natural sinks, though their capacity is being overwhelmed."
+ },
+ "earth-038": {
+  "question": "What is the primary function of the Intergovernmental Panel on Climate Change (IPCC)?",
+  "options": [
+   "To synthesize and assess peer-reviewed scientific information on climate change for policymakers.",
+   "To conduct original climate research and experiments.",
+   "To enforce international climate change policies and regulations.",
+   "To develop and run Earth system models for climate projections."
+  ],
+  "correct": 0,
+  "explanation": "The IPCC's primary function is to provide objective, comprehensive scientific assessments of climate change by synthesizing thousands of peer-reviewed papers. It does not conduct its own research, enforce policies, or directly develop models, although it uses the outputs of climate modeling research."
+ },
+ "earth-039": {
+  "question": "Why is the current rate of global warming considered unprecedented despite Earth's history of natural climate changes?",
+  "options": [
+   "The current warming is driven primarily by human-induced greenhouse gas emissions, occurring much faster than natural cycles.",
+   "Past climate changes, like ice ages, were much less severe than current warming trends.",
+   "Milankovitch cycles are currently causing rapid warming, which is a new phenomenon.",
+   "Paleoclimatology only studies cooling periods, not warming periods."
+  ],
+  "correct": 0,
+  "explanation": "While Earth has experienced natural climate changes throughout its history, the current warming trend is unique due to its rapid rate and its primary driver: human-induced increases in greenhouse gas concentrations. Natural cycles like Milankovitch cycles operate over tens to hundreds of thousands of years, far slower than the warming observed in the last century."
+ },
+ "earth-040": {
+  "question": "Based on the challenge scenario, what is the most compelling evidence that the recent warming trend is distinct from natural climate cycles?",
+  "options": [
+   "The unprecedented rapid increase in CO₂ concentrations above 420 ppm, deviating sharply from the historical 180-280 ppm range and the 100,000-year cycle.",
+   "The regular 100,000-year oscillations in oxygen isotope ratios.",
+   "The presence of pollen from tundra species in colder layers.",
+   "The fact that deep-sea sediment cores preserve climate records."
+  ],
+  "correct": 0,
+  "explanation": "The most compelling evidence is the dramatic and rapid increase in CO₂ concentrations to over 420 ppm in the most recent layers, far exceeding the natural range (180-280 ppm) observed over the preceding 500,000 years and breaking from the natural 100,000-year cycle. This indicates an external, non-natural forcing, consistent with human-induced emissions."
+ },
+ "earth-041": {
+  "question": "Which of the following best defines a natural disaster?",
+  "options": [
+   "An extreme natural hazard that causes significant loss of life, property damage, and societal disruption.",
+   "Any natural event, regardless of its impact on human populations.",
+   "A predictable geological event that occurs regularly in specific regions.",
+   "A human-caused environmental catastrophe mistaken for a natural event."
+  ],
+  "correct": 0,
+  "explanation": "A natural disaster is specifically defined by its significant negative impact on human populations and infrastructure, distinguishing it from general natural hazards that may not cause widespread harm."
+ },
+ "earth-042": {
+  "question": "What is the primary reason why precise earthquake prediction (time, location, magnitude) remains an elusive goal?",
+  "options": [
+   "The highly complex and unpredictable nature of fault ruptures and stress accumulation.",
+   "Lack of advanced seismic monitoring equipment globally.",
+   "Scientists have not yet developed any theoretical models for earthquake behavior.",
+   "Earthquakes are entirely random events with no geological precursors."
+  ],
+  "correct": 0,
+  "explanation": "The complexity of fault mechanics, including rock properties and stress interactions, makes it extremely difficult to pinpoint when and where a fault will rupture with precision. While precursors exist, they are often inconsistent."
+ },
+ "earth-043": {
+  "question": "Which of the following is NOT a primary method used by volcanologists to monitor active volcanoes for signs of an impending eruption?",
+  "options": [
+   "Monitoring changes in ocean currents around the volcano.",
+   "Measuring ground deformation using GPS and tiltmeters.",
+   "Analyzing changes in the composition and volume of volcanic gases.",
+   "Detecting increased seismic activity beneath the volcano."
+  ],
+  "correct": 0,
+  "explanation": "While ocean currents can be influenced by large-scale geological events, they are not a direct or primary indicator of an impending volcanic eruption. The other options are standard and effective volcanic monitoring techniques."
+ },
+ "earth-044": {
+  "question": "Which of the following is a primary cause of hydrological drought?",
+  "options": [
+   "Reduced water levels in reservoirs, lakes, and rivers due to prolonged low rainfall.",
+   "An immediate overflow of river banks after a sudden heavy downpour.",
+   "Insufficient soil moisture specifically impacting agricultural crops.",
+   "A persistent high-pressure system diverting all storm tracks from a region."
+  ],
+  "correct": 0,
+  "explanation": "Hydrological drought specifically refers to the impact on surface and subsurface water supplies, manifesting as reduced water levels in natural and artificial storage bodies. While low rainfall (meteorological drought) is the precursor, hydrological drought describes the resulting water deficit in these systems."
+ },
+ "earth-045": {
+  "question": "Which of the following factors would generally cause a wildfire to spread *faster*?",
+  "options": [
+   "Strong winds and uphill slopes.",
+   "High humidity and dense, moist vegetation.",
+   "Flat terrain and light rain.",
+   "A lack of oxygen due to smoke accumulation."
+  ],
+  "correct": 0,
+  "explanation": "Strong winds significantly increase fire spread by pushing flames and carrying embers, while uphill slopes allow flames to preheat fuels above them more effectively, accelerating the fire's ascent. The other options describe conditions that would slow or suppress a fire."
+ },
+ "earth-046": {
+  "question": "According to the UN Office for Disaster Risk Reduction (UNDRR), which of the following is NOT one of the four key elements of an effective Early Warning System?",
+  "options": [
+   "Complete elimination of all natural disaster risks.",
+   "Risk knowledge, including data collection and assessment.",
+   "Monitoring and warning services with scientific capacity.",
+   "Dissemination and communication of warnings to at-risk populations."
+  ],
+  "correct": 0,
+  "explanation": "An effective EWS aims to mitigate risks and provide timely warnings, but it cannot completely eliminate natural disaster risks. The other options are indeed fundamental components of a robust early warning system according to UNDRR guidelines."
+ },
+ "earth-047": {
+  "question": "Which of the following best describes the concept of \"resilience\" in the context of natural disasters?",
+  "options": [
+   "The capacity of communities and systems to adapt, withstand, and rapidly recover from disruptions.",
+   "The complete elimination of all natural hazards through advanced technology.",
+   "The ability of a region to predict the exact timing and magnitude of future disasters.",
+   "The immediate and spontaneous response of individuals without prior planning or coordination."
+  ],
+  "correct": 0,
+  "explanation": "Resilience is about the ability to bounce back and adapt. It acknowledges that hazards will occur but focuses on minimizing their impact and enabling a quick recovery, rather than preventing them entirely or relying on unproven prediction methods."
+ },
+ "earth-048": {
+  "question": "Given the scenario in Port Resilience, what would be the *absolute top priority* for the Chief of Emergency Management immediately after the Magnitude 8.5 earthquake and tsunami warning?",
+  "options": [
+   "Issuing an immediate tsunami evacuation order for all coastal areas.",
+   "Deploying all firefighting resources to suppress the brush fires in the hills.",
+   "Assessing structural damage to critical city infrastructure like bridges.",
+   "Coordinating with utility companies to restore power as quickly as possible."
+  ],
+  "correct": 0,
+  "explanation": "With a confirmed M8.5 offshore earthquake and a 45-minute tsunami arrival time, the most immediate and critical priority is life safety through mass evacuation of coastal zones. While other issues are important, the tsunami poses the most immediate and widespread threat to human life in this specific timeframe."
+ },
+ "earth-049": {
+  "question": "Which of the following is an example of a non-renewable resource?",
+  "options": [
+   "Solar energy",
+   "Wind energy",
+   "Crude oil",
+   "Freshwater from rain"
+  ],
+  "correct": 2,
+  "explanation": "Crude oil is a fossil fuel, formed over millions of years from organic matter. Once extracted and burned, it cannot be replenished on a human timescale, making it a non-renewable resource. Solar and wind energy are continuous, and freshwater replenishes through the hydrological cycle."
+ },
+ "earth-050": {
+  "question": "What is the primary geological process responsible for the formation of coal?",
+  "options": [
+   "Volcanic eruption and cooling of lava",
+   "Erosion and deposition of sand in deserts",
+   "Burial and compaction of ancient plant matter in oxygen-poor swamps",
+   "Sublimation of ice in polar regions"
+  ],
+  "correct": 2,
+  "explanation": "Coal forms from the accumulation of dead plant matter in swampy, anoxic conditions. Over millions of years, this organic material is buried, compacted, and subjected to heat and pressure, transforming it into various grades of coal through a process called coalification."
+ },
+ "earth-051": {
+  "question": "Which geological process is primarily responsible for the formation of placer deposits of gold?",
+  "options": [
+   "Crystallization from cooling magma deep within the Earth's crust",
+   "Evaporation of ancient seawater in arid basins",
+   "Weathering, erosion, and concentration by water currents in rivers or beaches",
+   "Intense heat and pressure altering existing rock formations"
+  ],
+  "correct": 2,
+  "explanation": "Placer deposits form when heavy, resistant minerals like gold are weathered out of their original rock, then transported and concentrated by the action of water (like rivers or ocean currents) in specific locations such as riverbeds or coastal zones."
+ },
+ "earth-052": {
+  "question": "Which component of the hydrological cycle involves water seeping into the ground to replenish underground reserves?",
+  "options": [
+   "Evaporation",
+   "Precipitation",
+   "Runoff",
+   "Infiltration"
+  ],
+  "correct": 3,
+  "explanation": "Infiltration is the process where water on the ground surface enters the soil and rock, moving downwards to replenish groundwater aquifers. Evaporation is water turning into vapor, precipitation is water falling from clouds, and runoff is water flowing over the land surface."
+ },
+ "earth-053": {
+  "question": "What does the term \"virtual water\" refer to in the context of water footprints?",
+  "options": [
+   "Water stored in underground aquifers",
+   "Water used directly for drinking and sanitation",
+   "Water embedded in the production of goods and services",
+   "Water lost to evaporation from reservoirs"
+  ],
+  "correct": 2,
+  "explanation": "Virtual water refers to the hidden water used throughout the production process of an item, from agriculture and manufacturing to transport. For example, the virtual water in a t-shirt includes all the water used to grow the cotton, dye the fabric, and produce the finished garment."
+ },
+ "earth-054": {
+  "question": "What is a primary challenge associated with relying heavily on solar and wind energy for electricity generation?",
+  "options": [
+   "They produce significant amounts of greenhouse gas emissions during operation.",
+   "They require large amounts of water for cooling, leading to scarcity.",
+   "They are intermittent, meaning their output fluctuates with weather conditions.",
+   "They have extremely high operating costs compared to fossil fuels."
+  ],
+  "correct": 2,
+  "explanation": "Solar and wind energy are intermittent; solar panels only produce electricity when the sun shines, and wind turbines only when the wind blows. This variability requires advanced grid management and energy storage solutions to ensure a stable power supply, which is a key challenge for widespread adoption."
+ },
+ "earth-055": {
+  "question": "Which of the following best describes the core principle of a \"circular economy\"?",
+  "options": [
+   "Maximizing the extraction of non-renewable resources to boost economic growth.",
+   "Focusing solely on recycling waste materials after single use.",
+   "Designing products for durability, reuse, and recycling to minimize waste and resource input.",
+   "Prioritizing the use of fossil fuels due to their high energy density."
+  ],
+  "correct": 2,
+  "explanation": "The circular economy is an economic system aimed at eliminating waste and the continual use of resources. It involves designing products to be durable, reusable, and recyclable, keeping materials in use for as long as possible, rather than the traditional linear \"take-make-dispose\" model."
+ },
+ "earth-056": {
+  "question": "In the Aethelgard scenario, if the government decides to heavily invest in solar energy, what is a likely challenge they would need to address regarding mineral resources?",
+  "options": [
+   "A decreased demand for coal, leading to economic collapse in mining regions.",
+   "Increased demand for minerals like copper and rare earth elements for solar panel manufacturing and grid infrastructure.",
+   "A surplus of freshwater due to reduced reliance on hydropower.",
+   "The need to import more fossil fuels to support the solar energy infrastructure."
+  ],
+  "correct": 1,
+  "explanation": "Solar panels and the associated grid infrastructure (transmission lines, energy storage) require significant amounts of various minerals, including copper, silicon, and certain rare earth elements. A large-scale solar transition would therefore increase demand for these minerals, potentially impacting Aethelgard's mineral stewardship strategies."
+ },
+ "earth-057": {
+  "question": "Which of the following best describes the primary focus of environmental science?",
+  "options": [
+   "Studying the interactions between human societies and the natural environment to solve problems.",
+   "Primarily focusing on the study of geological processes and Earth's history.",
+   "Exclusively examining the biological diversity of ecosystems.",
+   "Developing new technologies for resource extraction."
+  ],
+  "correct": 0,
+  "explanation": "Environmental science is an interdisciplinary field that specifically focuses on the complex interactions between humans and the environment, aiming to identify and solve environmental problems, integrating various scientific disciplines."
+ },
+ "earth-058": {
+  "question": "According to the IPBES 2019 report, approximately how many species are threatened with extinction?",
+  "options": [
+   "Around 1 million species",
+   "Around 100,000 species",
+   "Around 10,000 species",
+   "Around 10 million species"
+  ],
+  "correct": 0,
+  "explanation": "The 2019 IPBES Global Assessment Report on Biodiversity and Ecosystem Services stated that around 1 million animal and plant species are now threatened with extinction, many within decades."
+ },
+ "earth-059": {
+  "question": "What is considered the single largest driver of global deforestation?",
+  "options": [
+   "Large-scale commercial agriculture",
+   "Illegal logging for timber",
+   "Mining operations",
+   "Urbanization and infrastructure development"
+  ],
+  "correct": 0,
+  "explanation": "Large-scale commercial agriculture, particularly for commodities like palm oil, soy, and cattle, is by far the leading cause, accounting for approximately 80% of global deforestation."
+ },
+ "earth-060": {
+  "question": "Which international agreement successfully phased out chlorofluorocarbons (CFCs) to protect the ozone layer?",
+  "options": [
+   "The Montreal Protocol",
+   "The Kyoto Protocol",
+   "The Paris Agreement",
+   "The Convention on Biological Diversity"
+  ],
+  "correct": 0,
+  "explanation": "The Montreal Protocol on Substances that Deplete the Ozone Layer, signed in 1987, is widely considered one of the most successful international environmental treaties, as it led to the global phase-out of CFCs and other ozone-depleting substances."
+ },
+ "earth-061": {
+  "question": "What percentage of global plastic waste is estimated to be recycled annually?",
+  "options": [
+   "Approximately 9%",
+   "Approximately 25%",
+   "Approximately 50%",
+   "Approximately 75%"
+  ],
+  "correct": 0,
+  "explanation": "Globally, only about 9% of plastic waste is recycled. The vast majority ends up in landfills, incinerators, or leaks into the environment."
+ },
+ "earth-062": {
+  "question": "Which of the following is an example of an \"ex situ\" conservation strategy?",
+  "options": [
+   "Maintaining a species in a zoo or botanical garden.",
+   "Establishing a new national park for habitat protection.",
+   "Implementing a ban on logging in old-growth forests.",
+   "Creating wildlife corridors between fragmented habitats."
+  ],
+  "correct": 0,
+  "explanation": "Ex situ conservation refers to the conservation of species outside their natural habitats, such as in zoos, botanical gardens, or seed banks. In situ conservation involves protecting species within their natural environments."
+ },
+ "earth-063": {
+  "question": "What concept emphasizes identifying nine Earth system processes critical for human stability and warns against crossing their thresholds?",
+  "options": [
+   "Planetary Boundaries",
+   "Ecosystem Services",
+   "The Gaia Hypothesis",
+   "The Tragedy of the Commons"
+  ],
+  "correct": 0,
+  "explanation": "The concept of Planetary Boundaries, developed by Johan Rockström and colleagues, identifies nine Earth system processes that have limits, beyond which there is a risk of irreversible environmental change. It highlights the interconnectedness of global environmental issues."
+ },
+ "earth-064": {
+  "question": "In the Port Verde eco-challenge scenario, which proposed solution would best address both coastal erosion and biodiversity loss simultaneously?",
+  "options": [
+   "Restoring and protecting coastal mangrove forests.",
+   "Implementing stricter limits on offshore fishing.",
+   "Building a large concrete seawall along the entire coastline.",
+   "Introducing new species to replace those lost from overfishing."
+  ],
+  "correct": 0,
+  "explanation": "Restoring and protecting mangrove forests provides a natural barrier against coastal erosion and storm surges, while also serving as critical habitats for numerous marine species, thus addressing both issues simultaneously and enhancing biodiversity."
+ },
+ "earth-065": {
+  "question": "Which of the following is NOT typically considered a primary trigger for mass extinction events in Earth's history?",
+  "options": [
+   "Massive volcanic eruptions",
+   "Asteroid or comet impacts",
+   "Periods of rapid continental drift",
+   "Sudden and significant climate change"
+  ],
+  "correct": 2,
+  "explanation": "While continental drift can lead to gradual climate shifts and habitat changes, rapid continental drift itself is not typically a direct, immediate trigger for the catastrophic, widespread species loss seen in mass extinction events. Volcanic eruptions, impacts, and rapid climate changes are far more commonly cited as direct causes."
+ },
+ "earth-066": {
+  "question": "What geological evidence strongly supports the idea that glaciers extended into tropical latitudes during the Snowball Earth events?",
+  "options": [
+   "Abundant fossilized tropical plants found in polar regions",
+   "Presence of vast coal deposits in equatorial areas",
+   "Glacial tillites and striated bedrock found in paleomagnetically low-latitude rocks",
+   "Extensive desert sand dunes covering ancient continental interiors"
+  ],
+  "correct": 2,
+  "explanation": "Glacial tillites (deposits) and striated bedrock (scratches from moving ice) are direct evidence of glaciation. When found in rocks that paleomagnetic data indicate were formed at low, tropical latitudes, it strongly supports the idea of widespread, near-equatorial glaciation during Snowball Earth."
+ },
+ "earth-067": {
+  "question": "Which of the following is a key characteristic that distinguishes a mass extinction from background extinction rates?",
+  "options": [
+   "The gradual disappearance of species over millions of years due to natural competition.",
+   "A rapid and widespread decrease in the diversity and abundance of life across multiple ecosystems.",
+   "The extinction of a single, highly specialized species due to habitat loss.",
+   "A localized event causing species loss only in a small geographical region."
+  ],
+  "correct": 1,
+  "explanation": "Mass extinctions are defined by their rapidity and global scale, affecting a significant portion of Earth's biodiversity across various ecosystems in a relatively short geological timeframe, unlike the slower, more localized process of background extinction."
+ },
+ "earth-068": {
+  "question": "What is considered the primary geological event responsible for triggering the Permian-Triassic extinction?",
+  "options": [
+   "A massive asteroid impact in the Pacific Ocean",
+   "A rapid decrease in global temperatures leading to an ice age",
+   "Widespread volcanic eruptions from the Siberian Traps",
+   "The sudden formation of a supercontinent blocking ocean currents"
+  ],
+  "correct": 2,
+  "explanation": "Scientific consensus points to the massive volcanic eruptions of the Siberian Traps as the primary driver of the Permian-Triassic extinction. These eruptions released enormous amounts of greenhouse gases and other harmful substances, leading to a cascade of environmental crises including global warming, ocean acidification, and anoxia."
+ },
+ "earth-069": {
+  "question": "What crucial information can scientists directly extract from air bubbles trapped within ice cores?",
+  "options": [
+   "The exact species of ancient plants and animals present in the environment.",
+   "Direct measurements of past atmospheric greenhouse gas concentrations like CO2.",
+   "The precise timing and magnitude of ancient asteroid impacts.",
+   "Evidence of past tectonic plate movements and continental drift."
+  ],
+  "correct": 1,
+  "explanation": "Air bubbles trapped in the ice cores are literally samples of ancient air. Analyzing these bubbles allows scientists to directly measure the concentrations of gases like CO2 and methane from hundreds of thousands of years ago, providing invaluable data for climate reconstruction."
+ },
+ "earth-070": {
+  "question": "What is the primary evidence that led scientists to propose an asteroid impact as the cause of the K-Pg extinction?",
+  "options": [
+   "The discovery of large dinosaur fossils with impact-related injuries.",
+   "A global layer of unusually high iridium concentrations at the K-Pg boundary.",
+   "Ancient texts describing a large \"star\" falling from the sky.",
+   "Widespread evidence of a sudden, massive increase in global volcanic activity."
+  ],
+  "correct": 1,
+  "explanation": "The discovery of a global layer of iridium, an element rare in Earth's crust but abundant in asteroids, at the K-Pg boundary was the initial key evidence. This, combined with other impact indicators and the eventual discovery of the Chicxulub crater, solidified the asteroid impact hypothesis."
+ },
+ "earth-071": {
+  "question": "What event is currently the most favored candidate for the \"golden spike\" marking the start of the Anthropocene epoch?",
+  "options": [
+   "The invention of agriculture about 10,000 years ago.",
+   "The Industrial Revolution in the late 18th century.",
+   "The \"Great Acceleration\" of human impacts beginning around the mid-20th century.",
+   "The first human migration out of Africa."
+  ],
+  "correct": 2,
+  "explanation": "The \"Great Acceleration,\" starting around the mid-20th century, is currently the most favored candidate. This period saw a dramatic surge in human population, industrialization, and global impacts, leaving a clear and globally synchronous geological signature, including radionuclide fallout from nuclear tests."
+ },
+ "earth-072": {
+  "question": "Which statement best summarizes the overarching lesson learned from studying Earth's deep history, including ice ages and mass extinctions?",
+  "options": [
+   "Earth's climate and ecosystems have remained relatively stable over geological timescales, with only minor fluctuations.",
+   "Life on Earth has always progressed linearly towards greater complexity without significant setbacks.",
+   "Earth is a dynamic planet with interconnected systems, where extreme environmental changes have repeatedly reshaped life and climate, providing crucial context for present-day challenges.",
+   "Humanity's impact on Earth is negligible compared to natural geological processes, so there is no need for concern."
+  ],
+  "correct": 2,
+  "explanation": "The study of Earth's deep history reveals a planet constantly undergoing dramatic transformations, driven by interconnected geological, climatic, and biological processes. Understanding these past events, including their causes and consequences, is essential for interpreting current environmental changes and appreciating the planet's dynamic nature."
+ },
+ "earth-073": {
+  "question": "Which of the following best describes the scope of \"Earth's Future\" as discussed in this introduction?",
+  "options": [
+   "It primarily focuses on the next 100 years and human-induced climate change.",
+   "It exclusively deals with geological processes over millions of years.",
+   "It encompasses both short-term human impacts and long-term natural/astronomical transformations.",
+   "It is limited to the study of potential asteroid impacts and supervolcanoes."
+  ],
+  "correct": 2,
+  "explanation": "The introduction highlights that Earth's future involves both immediate human-induced changes, like climate change, and vast long-term natural processes, such as plate tectonics and the Sun's evolution, covering a wide range of timescales."
+ },
+ "earth-074": {
+  "question": "According to IPCC projections, what are the primary drivers of global mean sea-level rise?",
+  "options": [
+   "Increased volcanic activity and tectonic plate movements.",
+   "Thermal expansion of ocean water and melting of glaciers/ice sheets.",
+   "Changes in Earth's orbital parameters and solar radiation.",
+   "Increased groundwater extraction and reservoir construction."
+  ],
+  "correct": 1,
+  "explanation": "The primary drivers of global mean sea-level rise are the thermal expansion of ocean water as it warms and the melting of glaciers and ice sheets, which add water to the oceans. Volcanic activity, orbital changes, and groundwater extraction have negligible or localized effects on global mean sea level."
+ },
+ "earth-075": {
+  "question": "Which geoengineering approach primarily aims to reflect sunlight back into space?",
+  "options": [
+   "Direct Air Capture (DAC)",
+   "Stratospheric Aerosol Injection (SAI)",
+   "Bioenergy with Carbon Capture and Storage (BECCS)",
+   "Afforestation and reforestation"
+  ],
+  "correct": 1,
+  "explanation": "Stratospheric Aerosol Injection (SAI) is a Solar Radiation Management (SRM) technique designed to inject reflective particles into the atmosphere to reflect sunlight. DAC, BECCS, and afforestation are all Carbon Dioxide Removal (CDR) methods that aim to remove CO2 from the atmosphere."
+ },
+ "earth-076": {
+  "question": "Which of the following is considered a primary challenge for widespread adoption of solar and wind energy?",
+  "options": [
+   "High fuel costs for operation.",
+   "Limited geographical availability of sunlight and wind.",
+   "Intermittency and the need for effective energy storage solutions.",
+   "The inability to connect to existing electrical grids."
+  ],
+  "correct": 2,
+  "explanation": "The intermittency of solar (day/night, cloudy weather) and wind (variable wind speeds) is a major challenge, requiring robust energy storage solutions and smart grid management to ensure a stable power supply. Fuel costs are minimal or non-existent, and they are widely available and connectable to grids."
+ },
+ "earth-077": {
+  "question": "What was the primary purpose of NASA's DART mission in 2022?",
+  "options": [
+   "To collect samples from a comet's tail.",
+   "To study the composition of Mars's atmosphere.",
+   "To test technology for deflecting potentially hazardous asteroids.",
+   "To observe a supervolcano eruption from space."
+  ],
+  "correct": 2,
+  "explanation": "The DART (Double Asteroid Redirection Test) mission was a demonstration of kinetic impact technology, designed to test if a spacecraft could successfully alter the trajectory of an asteroid, thereby providing a potential defense strategy against future Earth-bound asteroids."
+ },
+ "earth-078": {
+  "question": "What is the primary reason Earth will become uninhabitable in approximately 1 billion years?",
+  "options": [
+   "A catastrophic asteroid impact.",
+   "The Sun's expansion into a red giant, causing extreme heat and ocean loss.",
+   "A runaway greenhouse effect due to increased solar luminosity, leading to ocean evaporation.",
+   "The cessation of plate tectonics, leading to a geologically dead planet."
+  ],
+  "correct": 2,
+  "explanation": "In about 1 billion years, the Sun's luminosity will have increased enough to cause a runaway greenhouse effect on Earth, leading to the evaporation of its oceans and rendering the planet uninhabitable long before the Sun actually expands into a red giant (which occurs much later, around 5-7 billion years)."
+ },
+ "earth-079": {
+  "question": "Which concept best describes the proposed geological epoch characterized by significant human impact on Earth's systems?",
+  "options": [
+   "The Holocene",
+   "The Pleistocene",
+   "The Anthropocene",
+   "The Mesozoic"
+  ],
+  "correct": 2,
+  "explanation": "The Anthropocene is a proposed geological epoch that acknowledges the profound and lasting impact of human activities on Earth's geology and ecosystems. The Holocene is the current geological epoch, and the Pleistocene and Mesozoic are much older epochs."
+ },
+ "earth-080": {
+  "question": "In the context of designing a \"Future City\" for sustainability, which approach best addresses the challenge of intermittent renewable energy sources like solar and wind?",
+  "options": [
+   "Solely relying on fossil fuel backup plants during periods of low output.",
+   "Investing heavily in large-scale energy storage solutions and smart grid technologies.",
+   "Limiting energy consumption only to daylight hours and windy days.",
+   "Building more nuclear power plants to supplement renewable sources."
+  ],
+  "correct": 1,
+  "explanation": "To address the intermittency of solar and wind power, a sustainable \"Future City\" would primarily invest in advanced energy storage solutions (like batteries or pumped hydro) and implement smart grid technologies to balance supply and demand efficiently. While nuclear power is low-carbon, it introduces other challenges, and relying on fossil fuels defeats the purpose of renewable transition."
+ }
+}

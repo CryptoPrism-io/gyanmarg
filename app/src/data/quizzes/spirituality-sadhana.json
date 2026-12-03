@@ -1,0 +1,35 @@
+{
+ "spirit-002": {
+  "question": "What happens to the amygdala with regular meditation practice?",
+  "options": [
+   "It grows larger to handle more emotions",
+   "It shrinks, reducing stress reactivity",
+   "It remains unchanged",
+   "It moves to a different brain location"
+  ],
+  "correct": 1,
+  "explanation": "Research shows regular meditation practice reduces gray matter in the amygdala, the brain's fear and stress response center, resulting in decreased reactivity to stressors."
+ },
+ "spirit-006": {
+  "question": "What does the word \"mantra\" literally mean?",
+  "options": [
+   "Sacred prayer",
+   "Mind protection/instrument",
+   "Holy chant",
+   "Spiritual song"
+  ],
+  "correct": 1,
+  "explanation": "Mantra comes from \"manas\" (mind) and \"tra\" (protection or instrument), meaning an instrument for protecting or focusing the mind through repetition of sound."
+ },
+ "spirit-015": {
+  "question": "What makes Bhakti Yoga unique among spiritual paths?",
+  "options": [
+   "It requires the most intellectual study",
+   "It uses love and emotion as the vehicle for spiritual growth",
+   "It focuses only on physical postures",
+   "It requires complete renunciation of the world"
+  ],
+  "correct": 1,
+  "explanation": "Bhakti Yoga is the path of devotion that transforms the heart's natural capacity for love into a spiritual practice. It uses emotion—rather than intellect or action—as the primary vehicle for awakening."
+ }
+}

@@ -52,21 +52,13 @@ export interface HabitCompletion {
 }
 
 // Lesson & Pathway Types - Define base types first
-export type LessonType = 'intro' | 'concept' | 'exercise' | 'quiz' | 'reflection' | 'challenge';
-
-export interface QuizQuestion {
-  question: string;
-  options: string[];
-  correct: number;
-  explanation: string;
-}
+export type LessonType = 'intro' | 'concept' | 'exercise' | 'reflection' | 'challenge';
 
 export interface LessonContent {
   overview: string;
   mainContent: string;
   keyTakeaway: string;
   actionItem?: string;
-  quiz?: QuizQuestion;
 }
 
 // Now define PathwayLesson after its dependencies
@@ -79,25 +71,6 @@ export interface PathwayLesson {
   content: LessonContent;
 }
 
-// Extended Lesson type for module-specific lessons
-export interface LessonQuizQuestion {
-  id: string;
-  question: string;
-  options: string[];
-  correctAnswer: number;
-  explanation: string;
-}
-
-export interface Lesson {
-  id: string;
-  title: string;
-  type: LessonType;
-  duration: number;
-  xpReward: number;
-  content: LessonContent;
-  quiz?: LessonQuizQuestion[];
-}
-
 export interface PathwayLevel {
   id: string;
   title: string;
@@ -108,23 +81,9 @@ export interface PathwayLevel {
   unlockRequirement: number;
 }
 
-// Book & Content Types
-export interface BookContent {
-  title: string;
-  author: string;
-  color: string;
-  icon: string;
-  coreConcepts: CoreConcept[];
-}
-
-export interface CoreConcept {
-  id: string;
-  title: string;
-  summary: string;
-  insight: string;
-  exercise: string;
-  quiz: QuizQuestion;
-}
+// Content-free shapes the app reads from data/pathway-titles.generated.ts.
+export type PathwayLessonSummary = Pick<PathwayLesson, 'id' | 'title' | 'duration'>;
+export type PathwayLevelSummary = Pick<PathwayLevel, 'id' | 'title' | 'description'> & { lessons: PathwayLessonSummary[] };
 
 // Achievement Types
 export interface Achievement {

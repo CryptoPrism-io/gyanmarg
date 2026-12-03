@@ -1,0 +1,101 @@
+{
+ "neg-mirroring": {
+  "question": "What should you do when someone says \"We can't possibly meet that deadline\"?",
+  "options": [
+   "Argue that it's reasonable",
+   "Offer to extend the deadline",
+   "Mirror: \"Can't possibly meet it?\"",
+   "Give up on the negotiation"
+  ],
+  "correct": 2,
+  "explanation": "Mirroring gets them to elaborate on WHY they can't, revealing the real constraints."
+ },
+ "neg-words": {
+  "question": "Why did \"climate change\" become preferred over \"global warming\"?",
+  "options": [
+   "It's more scientifically accurate",
+   "It sounds less urgent and threatening",
+   "Scientists requested the change",
+   "It's shorter to say"
+  ],
+  "correct": 1,
+  "explanation": "The term shift made the issue seem more natural and less alarming, changing public perception."
+ },
+ "neg-fbi-001": {
+  "question": "Why does leading with an accusation audit work psychologically?",
+  "options": [
+   "It confuses the other party",
+   "Labeling negative emotions reduces amygdala activity and defuses fear",
+   "It shows you are smarter than them",
+   "It wastes their time preparing objections"
+  ],
+  "correct": 1,
+  "explanation": "When you label negative emotions, it activates the rational prefrontal cortex and reduces fear-based amygdala responses, making the other party more receptive."
+ },
+ "neg-fbi-003": {
+  "question": "Why does Chris Voss recommend asking \"Have you given up on this project?\" instead of \"Are you still interested?\"",
+  "options": [
+   "It's more aggressive",
+   "\"No\" makes people feel safe and in control, leading to more honest engagement",
+   "It confuses them into agreeing",
+   "It's a manipulation technique"
+  ],
+  "correct": 1,
+  "explanation": "Saying \"no\" feels protective and empowering. When they say \"no, I haven't given up,\" they've committed to continuing the conversation."
+ },
+ "neg-fbi-004": {
+  "question": "In the Ackerman model, why should your final offer be a precise number like $74,853 instead of $75,000?",
+  "options": [
+   "It's easier to calculate",
+   "It confuses the other party",
+   "Precise numbers signal careful calculation and credibility, suggesting a firm limit",
+   "Banks prefer odd numbers"
+  ],
+  "correct": 2,
+  "explanation": "Precise numbers signal that you've carefully calculated what you can afford. Round numbers seem arbitrary and negotiable."
+ },
+ "neg-fbi-006": {
+  "question": "According to loss aversion research, losing $100 feels emotionally equivalent to:",
+  "options": [
+   "Gaining $100",
+   "Gaining $50",
+   "Gaining $200-250",
+   "Gaining $500"
+  ],
+  "correct": 2,
+  "explanation": "Losses are felt 2-2.5x more intensely than equivalent gains. This is why framing around loss is so powerful."
+ },
+ "neg-fbi-008": {
+  "question": "What is the \"Rule of Three\" in guaranteeing execution?",
+  "options": [
+   "Get the agreement signed by three people",
+   "Wait three days before following up",
+   "Get them to agree to the same thing three different ways to test real commitment",
+   "Send three reminder emails"
+  ],
+  "correct": 2,
+  "explanation": "If someone won't commit to the same thing three different ways (initial agreement, summary confirmation, implementation details), they likely aren't truly committed."
+ },
+ "neg-fbi-010": {
+  "question": "If someone agrees quickly to everything but doesn't follow through, they're likely a(n):",
+  "options": [
+   "Analyst",
+   "Accommodator",
+   "Assertive",
+   "Bad faith negotiator"
+  ],
+  "correct": 1,
+  "explanation": "Accommodators value relationships and dislike conflict, so they often agree to avoid friction, even when they can't or won't deliver. Use calibrated questions to surface their real concerns."
+ },
+ "neg-fbi-012": {
+  "question": "What's the key moment you're listening for during the discovery phase?",
+  "options": [
+   "When they say \"yes\"",
+   "When they make a concession",
+   "When they say \"that's right\"",
+   "When they reveal their budget"
+  ],
+  "correct": 2,
+  "explanation": "\"That's right\" means they feel fully understood - you've broken through. It's different from \"you're right\" (which is dismissive) and indicates real rapport."
+ }
+}

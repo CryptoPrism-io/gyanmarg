@@ -1,0 +1,156 @@
+{
+ "ai-neural-basics": {
+  "question": "What does \"training\" a neural network actually mean?",
+  "options": [
+   "Teaching it with human instructions",
+   "Adjusting weights based on prediction errors",
+   "Adding more layers",
+   "Making it run faster"
+  ],
+  "correct": 1,
+  "explanation": "Training means iteratively adjusting the weights to minimize prediction errors (loss). It's a process of trial and error at massive scale."
+ },
+ "ai-types": {
+  "question": "What type of learning does ChatGPT primarily use?",
+  "options": [
+   "Pure supervised learning",
+   "Reinforcement learning only",
+   "Supervised + Reinforcement (RLHF)",
+   "Unsupervised only"
+  ],
+  "correct": 2,
+  "explanation": "LLMs like ChatGPT use supervised pre-training followed by Reinforcement Learning from Human Feedback (RLHF)."
+ },
+ "ai-adv-001": {
+  "question": "What is the key difference between a chatbot and an AI agent?",
+  "options": [
+   "Agents are faster at responding",
+   "Agents can plan, use tools, and iterate autonomously across multiple steps",
+   "Agents use larger language models",
+   "Agents work offline"
+  ],
+  "correct": 1,
+  "explanation": "AI agents combine planning, tool use, reflection, and memory to autonomously complete multi-step tasks, unlike chatbots which respond to single queries reactively."
+ },
+ "ai-adv-002": {
+  "question": "What are the four key components of an AI agent system?",
+  "options": [
+   "CPU, RAM, Storage, GPU",
+   "Orchestrator (LLM), Tools, Memory, Planning",
+   "Frontend, Backend, Database, API",
+   "Input, Processing, Output, Feedback"
+  ],
+  "correct": 1,
+  "explanation": "AI agents require an orchestrator (LLM) for decision-making, tools for actions, memory for context, and planning modules for multi-step task execution."
+ },
+ "ai-adv-003": {
+  "question": "What is the main advantage of the \"debate/adversarial\" multi-agent pattern?",
+  "options": [
+   "It's the fastest approach",
+   "Agents arguing different positions help find more accurate or robust answers",
+   "It requires fewer agents",
+   "It doesn't need coordination"
+  ],
+  "correct": 1,
+  "explanation": "The debate pattern has agents argue different perspectives, which helps surface flaws, consider alternatives, and arrive at more accurate or robust conclusions."
+ },
+ "ai-adv-004": {
+  "question": "What is the \"sim-to-real\" gap in robotics?",
+  "options": [
+   "The gap between simple and realistic simulations",
+   "The difficulty of transferring AI trained in simulation to real-world physical environments",
+   "The gap between simulation speed and real-time requirements",
+   "The difference between simulated and real data storage"
+  ],
+  "correct": 1,
+  "explanation": "The sim-to-real gap refers to the challenge of transferring AI trained in simulated environments to the real physical world, where conditions differ in subtle but important ways."
+ },
+ "ai-adv-005": {
+  "question": "What is the advantage of native multi-modal models over multi-step pipelines?",
+  "options": [
+   "They are always faster",
+   "They preserve information across modalities without lossy intermediate steps",
+   "They are cheaper to run",
+   "They don't require training"
+  ],
+  "correct": 1,
+  "explanation": "Native multi-modal models understand all modalities together without converting between them, avoiding information loss that occurs when passing through separate specialized models."
+ },
+ "ai-adv-006": {
+  "question": "What is the key innovation in reasoning models like o1?",
+  "options": [
+   "They are much larger models",
+   "They allocate extended compute time to \"think\" through problems before answering",
+   "They use special hardware",
+   "They are trained on more data"
+  ],
+  "correct": 1,
+  "explanation": "Reasoning models allocate more compute time to work through problems step-by-step before producing an answer, dramatically improving accuracy on complex reasoning tasks."
+ },
+ "ai-adv-007": {
+  "question": "What is the main advantage of LoRA over full fine-tuning?",
+  "options": [
+   "It produces better results",
+   "It trains only ~0.1% of parameters, making it cheaper while preserving base knowledge",
+   "It works with any model size",
+   "It doesn't require any training data"
+  ],
+  "correct": 1,
+  "explanation": "LoRA trains small adapter layers (~0.1% of parameters) while keeping the base model frozen, making it much cheaper and preserving the original model's general capabilities."
+ },
+ "ai-adv-008": {
+  "question": "What is quantization in the context of local AI models?",
+  "options": [
+   "Making the model answer faster",
+   "Reducing model size by using lower precision numbers, trading some quality for efficiency",
+   "Encrypting the model weights",
+   "Splitting the model across multiple computers"
+  ],
+  "correct": 1,
+  "explanation": "Quantization reduces model size by representing weights with lower precision (e.g., 4-bit instead of 16-bit), allowing larger models to run on consumer hardware with some quality trade-off."
+ },
+ "ai-adv-009": {
+  "question": "When should an organization BUILD their own AI solution vs. BUY?",
+  "options": [
+   "Always build for lower costs",
+   "Build when it's a core competitive advantage with unique data; buy for commodity functionality",
+   "Always buy for faster implementation",
+   "Build only if you have AI PhDs"
+  ],
+  "correct": 1,
+  "explanation": "Build when the AI capability represents core competitive advantage with unique data; buy when it's standard functionality where speed to market and proven solutions matter more."
+ },
+ "ai-adv-010": {
+  "question": "What is the \"alignment problem\" in AI safety?",
+  "options": [
+   "Making sure AI code runs without errors",
+   "Making AI systems actually do what humans want them to do",
+   "Aligning AI with computer hardware",
+   "Making multiple AI systems work together"
+  ],
+  "correct": 1,
+  "explanation": "The alignment problem refers to the challenge of making AI systems that actually do what humans want - including handling specification gaming, goal misgeneralization, and reward hacking."
+ },
+ "ai-adv-011": {
+  "question": "What is the recommended first step for someone without a CS background breaking into AI?",
+  "options": [
+   "Immediately start with deep learning theory",
+   "Start with AI applications (prompting, tools), then learn Python basics",
+   "Get a PhD in machine learning",
+   "Apply directly for ML engineer roles"
+  ],
+  "correct": 1,
+  "explanation": "Those without CS background should start by using AI tools and prompting to understand capabilities, then learn Python basics before gradually going deeper into technical ML concepts."
+ },
+ "ai-adv-012": {
+  "question": "What career strategy is recommended for the AI-transformed future?",
+  "options": [
+   "Focus only on technical AI skills",
+   "Avoid AI entirely",
+   "Develop AI fluency plus human skills like complex problem framing, relationship building, and ethical judgment",
+   "Wait until AI stabilizes"
+  ],
+  "correct": 2,
+  "explanation": "The recommended strategy combines AI fluency (working effectively with AI) with uniquely human skills that AI struggles with: complex problem framing, cross-domain synthesis, relationship building, and ethical judgment."
+ }
+}
