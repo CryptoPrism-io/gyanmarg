@@ -1,0 +1,42 @@
+import { create } from 'zustand';
+import { persist } from 'zustand/middleware';
+import { KEYS, STORE_VERSION } from './keys';
+import { EMPTY_PREFS, mergePrefs, toPrefsData, type PrefsData, type ReaderPrefs } from './migrate';
+
+interface PrefsActions {
+  setReader: (patch: Partial<ReaderPrefs>) => void;
+  toggleFavorite: (moduleId: string) => void;
+  mergeIn: (other: PrefsData) => void;
+  reset: () => void;
+}
+
+export type PrefsState = PrefsData & PrefsActions;
+
+export const prefsData = (s: PrefsState): PrefsData => ({ name: s.name, favoriteModules: s.favoriteModules, reader: s.reader });
+
+export const usePrefs = create<PrefsState>()(
+  persist(
+    (set) => ({
+      ...EMPTY_PREFS,
+
+      setReader: (patch) => set((s) => ({ reader: toPrefsData({ reader: { ...s.reader, ...patch } }).reader })),
+
+      toggleFavorite: (moduleId) =>
+        set((s) => ({
+          favoriteModules: s.favoriteModules.includes(moduleId)
+            ? s.favoriteModules.filter((id) => id !== moduleId)
+            : [...s.favoriteModules, moduleId],
+        })),
+
+      mergeIn: (other) => set((s) => mergePrefs(prefsData(s), other)),
+
+      reset: () => set(EMPTY_PREFS),
+    }),
+    {
+      name: KEYS.prefs,
+      version: STORE_VERSION,
+      migrate: (persisted) => toPrefsData(persisted),
+      partialize: prefsData,
+    },
+  ),
+);

@@ -1,0 +1,173 @@
+// Proves that a reader on the pre-version stores keeps every completed lesson, their XP and their streak
+// after this version loads, and that a sync can never shrink the cloud copy.
+// Run from app/: node scripts/check-migration.mts
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+
+const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const { createServer } = await import(path.join(APP, 'node_modules/vite/dist/node/index.js'));
+
+const disk = new Map<string, string>();
+(globalThis as Record<string, unknown>).localStorage = {
+  getItem: (k: string) => disk.get(k) ?? null,
+  setItem: (k: string, v: string) => void disk.set(k, String(v)),
+  removeItem: (k: string) => void disk.delete(k),
+};
+(globalThis as Record<string, unknown>).window = {};
+
+// The shapes below are what store/progressStore.ts and store/userStore.ts persisted at 20c923a,
+// including the state this version drops. Zustand wrote them as { state, version: 0 }.
+const legacyProgress = {
+  userProgress: {
+    xp: 1730, level: 4, habitsCompleted: 3, deepWorkMinutes: 45,
+    lessonsCompleted: ['stoic-001', 'stoic-002', 'eq-001', 'gita-viz-level1'],
+    achievements: ['first-lesson'], currentStreak: 6, lastActivityDate: '2026-12-02',
+  },
+  pathwayProgress: {
+    completedLessons: ['stoic-002', 'eq-001', 'eq-002', 'mm-habits-001'],
+    currentLesson: null, totalXP: 1500, streakDays: 0, lastActivity: '2026-12-02T09:10:00.000Z',
+  },
+  achievements: [],
+  bookmarks: [{ lessonId: 'eq-001', pathwayId: 'eq-level1', moduleId: 'emotional-intelligence', scrollPosition: 120, timestamp: '2026-11-30T10:00:00.000Z', completed: true }],
+  lastViewedLesson: { lessonId: 'stoic-002', pathwayId: 'stoic-level1', moduleId: 'stoicism', scrollPosition: 0, timestamp: '2026-12-02T09:00:00.000Z', completed: true },
+  weeklyChallenge: { id: 'weekly-2026-11-29', title: 'Knowledge Seeker', description: 'Complete 7 lessons this week', target: 7, metric: 'lessons', xpReward: 500, current: 4, startDate: '2026-11-29', endDate: '2026-12-05', completed: false, claimed: false },
+  challengeCompletions: [{ challengeId: 'c1', response: 'did the thing', completedAt: '2026-11-20T00:00:00.000Z', xpEarned: 50 }],
+  starredCards: [
+    { cardId: 'stoic-001-content-2', lessonId: 'stoic-001', moduleId: 'stoicism', cardType: 'content', title: 'The Basics', content: 'Some **text**', starredAt: '2026-12-01T08:00:00.000Z' },
+    { cardId: 'eq-001-takeaway-9', lessonId: 'eq-001', moduleId: 'emotional-intelligence', cardType: 'takeaway', title: 'Key Takeaway', content: 'Name it to tame it', starredAt: '2026-12-01T09:00:00.000Z' },
+  ],
+  unlockedBadges: [{ id: 'streak-3', name: 'Spark', unlockedAt: '2026-11-29T00:00:00.000Z' }],
+  unlockedVisualizations: ['habit-loop'],
+  pendingVizUnlock: { vizId: 'habit-loop', moduleId: 'personal-development', levelId: 'pd-level1' },
+  longestStreak: 11, streakFreezes: 1, lastFreezeUsed: null, freezeRefreshDate: '2026-11-29',
+  notificationSchedule: { enabled: true, scheduledTime: '09:00' },
+  pendingLevelUp: 4,
+};
+
+const legacyUser = {
+  profile: { name: 'Asha', primaryGoal: '', learningStyle: '', dailyTime: 15, selectedDomains: [], createdAt: '2026-01-05T00:00:00.000Z' },
+  isOnboarded: true,
+  onboardingProgress: null,
+  settings: { theme: 'light', notifications: true, soundEnabled: true, dailyReminder: null },
+  notificationPermission: 'granted',
+  reviewReminder: null,
+  pendingAchievement: { id: 'first-lesson', name: 'First Steps', xpReward: 50 },
+  freeModules: ['stoicism', 'emotional-intelligence'],
+  purchasedModules: ['astronomy'],
+  hasLifetimeAccess: false,
+  favoriteModules: ['stoicism', 'bhagavad-gita'],
+  trialStartDate: '2026-10-01T00:00:00.000Z',
+};
+
+const spacedBlob = JSON.stringify({ state: { unlockedCards: [{ id: 'fc-1', front: 'q', back: 'a' }], reviewHistory: [], lastReviewDate: '2026-11-01', totalReviews: 12 }, version: 0 });
+const v0 = (state: unknown) => JSON.stringify({ state, version: 0 });
+
+let failed = 0;
+const assert = (ok: boolean, msg: string) => {
+  console.log(`${ok ? 'PASS' : 'FAIL'} ${msg}`);
+  if (!ok) failed++;
+};
+const stable = (v: unknown): string => JSON.stringify(v, (_k, val) =>
+  val !== null && typeof val === 'object' && !Array.isArray(val) ? Object.fromEntries(Object.entries(val).sort(([a], [b]) => a.localeCompare(b))) : val);
+const same = (a: unknown, b: unknown) => stable(a) === stable(b);
+const sorted = (a: string[]) => [...a].sort();
+
+const server = await createServer({
+  root: APP,
+  configFile: path.join(APP, 'vite.config.ts'),
+  server: { middlewareMode: true, fs: { strict: false } },
+  appType: 'custom',
+  logLevel: 'error',
+});
+
+try {
+  const { KEYS } = await server.ssrLoadModule('/src/state/keys.ts');
+  const m = await server.ssrLoadModule('/src/state/migrate.ts');
+  const wire = await server.ssrLoadModule('/src/sync/wire.ts');
+
+  assert(KEYS.progress === 'gyanmarg-progress' && KEYS.prefs === 'gyanmarg-user' && KEYS.spacedRepetition === 'gyanmarg-spaced-repetition-v3', 'storage key names are unchanged');
+
+  disk.set(KEYS.progress, v0(legacyProgress));
+  disk.set(KEYS.prefs, v0(legacyUser));
+  disk.set(KEYS.spacedRepetition, spacedBlob);
+  disk.set('gyanmarg-habits', v0({ habits: [], completions: [] }));
+
+  // Loading the real stores runs zustand's persist with the seeded storage, as a browser would on first open.
+  const { useProgress } = await server.ssrLoadModule('/src/state/progress.ts');
+  const { usePrefs } = await server.ssrLoadModule('/src/state/prefs.ts');
+  await useProgress.persist.rehydrate();
+  await usePrefs.persist.rehydrate();
+  const p = useProgress.getState();
+  const prefs = usePrefs.getState();
+
+  const union = sorted(['stoic-001', 'stoic-002', 'eq-001', 'gita-viz-level1', 'eq-002', 'mm-habits-001']);
+  assert(same(sorted(p.completed), union), `completed lessons are the union of both old arrays (${p.completed.length} of 6)`);
+  assert(new Set(p.completed).size === p.completed.length, 'no lesson is stored twice');
+  assert(p.xp === 1730, `XP is kept (${p.xp})`);
+  assert(p.level === 4, `level is kept (${p.level})`);
+  assert(p.streak.current === 6 && p.streak.longest === 11 && p.streak.lastActiveDate === '2026-12-02', `streak, longest streak and its date are kept (${JSON.stringify(p.streak)})`);
+  assert(same(p.starredCards, legacyProgress.starredCards), 'starred cards are kept');
+  assert(same(p.bookmarks, legacyProgress.bookmarks), 'lesson bookmarks are kept');
+  assert(p.lastRead?.moduleId === 'stoicism' && p.lastRead?.lessonId === 'stoic-002', 'last viewed lesson becomes the Continue target');
+  assert(prefs.name === 'Asha' && same(prefs.favoriteModules, ['stoicism', 'bhagavad-gita']), 'name and favourite modules are kept');
+  assert(same(prefs.reader, m.DEFAULT_READER) && prefs.reader.mode === 'reels' && prefs.reader.autoNext === true && prefs.reader.quizzes === false, 'reader prefs start at their defaults');
+
+  const storedProgress = JSON.parse(disk.get(KEYS.progress)!);
+  const storedPrefs = JSON.parse(disk.get(KEYS.prefs)!);
+  assert(storedProgress.version === 1 && storedPrefs.version === 1, 'both keys are rewritten at version 1');
+  assert(same(sorted(storedProgress.state.completed), union) && storedProgress.state.xp === 1730, 'the rewritten progress key holds the migrated data');
+  const dead = ['pendingLevelUp', 'pendingVizUnlock', 'unlockedVisualizations', 'weeklyChallenge', 'notificationSchedule', 'userProgress', 'pathwayProgress'];
+  assert(dead.every((k) => !(k in storedProgress.state)), 'dead state is gone from the progress key');
+  assert(disk.get(KEYS.spacedRepetition) === spacedBlob, 'the flashcard key is byte-identical');
+  assert(disk.has('gyanmarg-habits'), 'the habits key is still there');
+
+  await useProgress.persist.rehydrate();
+  assert(same(sorted(useProgress.getState().completed), union) && useProgress.getState().xp === 1730, 'a second load of the version 1 key changes nothing');
+
+  useProgress.getState().completeLesson('stoic-001', 100);
+  assert(useProgress.getState().xp === 1730, 'finishing an already completed lesson adds no XP');
+  useProgress.getState().completeLesson('stoic-003', 100);
+  assert(useProgress.getState().xp === 1830 && useProgress.getState().completed.includes('stoic-003'), 'finishing a new lesson adds it and its XP');
+
+  const purchased = m.toProgressData({ ...legacyProgress, userProgress: { ...legacyProgress.userProgress, xp: 230, level: 11 } });
+  assert(purchased.level === 11 && purchased.xp === 230, 'a level above what XP implies (after an XP purchase) is not lowered');
+  const cloudWritten = m.toProgressData({ userProgress: legacyProgress.userProgress, pathwayProgress: legacyProgress.pathwayProgress, longestStreak: 2 });
+  assert(cloudWritten.completed.length === 6 && cloudWritten.streak.longest === 6 && cloudWritten.starredCards.length === 0, 'the shape the old cloud hydrate wrote (no starred cards) migrates');
+  for (const junk of [undefined, null, 7, 'x', [], {}, { userProgress: null, starredCards: 'no' }]) {
+    const out = m.toProgressData(junk);
+    if (!same(out, m.EMPTY_PROGRESS)) assert(false, `junk input ${JSON.stringify(junk)} yields empty progress`);
+  }
+  assert(same(m.toPrefsData(undefined), m.EMPTY_PREFS), 'missing or junk storage yields empty state, not a crash');
+
+  const migrated = m.toProgressData(legacyProgress);
+  const cloudDoc = { uid: 'u1', user: legacyUser, progress: legacyProgress, habits: { habits: [], completions: [] }, spacedRepetition: JSON.parse(spacedBlob).state };
+
+  const fresh = wire.planSync({ progress: m.EMPTY_PROGRESS, prefs: m.EMPTY_PREFS, spacedRepetition: null }, cloudDoc);
+  assert(same(sorted(fresh.local.progress.completed), union) && fresh.local.progress.xp === 1730 && fresh.local.progress.streak.current === 6, 'an empty device pulls the full cloud copy');
+  const pushedBack = m.toProgressData(fresh.push?.progress ?? cloudDoc.progress);
+  assert(same(sorted(pushedBack.completed), union) && pushedBack.xp === 1730, 'an empty device cannot shrink the cloud copy');
+  assert(fresh.local.prefs.name === 'Asha' && fresh.local.spacedRepetition !== null, 'an empty device also receives the name and the flashcard data');
+
+  const ahead = { ...migrated, completed: [...migrated.completed, 'astro-001'], xp: 2000, streak: { current: 1, longest: 11, lastActiveDate: '2026-12-03' } };
+  const plan = wire.planSync({ progress: ahead, prefs: m.toPrefsData(legacyUser), spacedRepetition: null }, cloudDoc);
+  const cloudAfter = plan.push!.progress as { userProgress: { lessonsCompleted: string[]; xp: number; currentStreak: number; achievements: string[] }; pathwayProgress: { completedLessons: string[] }; weeklyChallenge: unknown };
+  assert(cloudAfter.userProgress.lessonsCompleted.length === 7 && cloudAfter.pathwayProgress.completedLessons.length === 7, 'a device that is ahead pushes the union in the shape old app versions read');
+  assert(cloudAfter.userProgress.xp === 2000 && cloudAfter.userProgress.currentStreak === 1, 'XP is the higher value and the streak follows the later date');
+  assert(same(cloudAfter.userProgress.achievements, ['first-lesson']) && cloudAfter.weeklyChallenge !== null, 'cloud fields this version no longer tracks are left in place');
+  assert((plan.push!.user as { purchasedModules: string[] }).purchasedModules[0] === 'astronomy', 'cloud user fields this version no longer tracks are left in place');
+
+  const settled = wire.planSync(plan.local, { ...cloudDoc, ...plan.push });
+  assert(settled.push === null, 'a second sync with nothing new sends nothing');
+
+  const firstEver = wire.planSync({ progress: migrated, prefs: m.toPrefsData(legacyUser), spacedRepetition: JSON.parse(spacedBlob).state }, null);
+  assert(m.toProgressData(firstEver.push!.progress).completed.length === 6 && (firstEver.push!.spacedRepetition as { totalReviews: number }).totalReviews === 12, 'a first sign-in uploads this device as the cloud copy');
+
+  assert(m.liveStreak({ current: 6, longest: 6, lastActiveDate: '2026-12-02' }, new Date('2026-12-03T10:00:00Z')) === 6 && m.liveStreak({ current: 6, longest: 6, lastActiveDate: '2026-11-30' }, new Date('2026-12-03T10:00:00Z')) === 0, 'a streak not kept up since the day before yesterday shows as 0');
+  const next = m.streakAfterReading({ current: 6, longest: 6, lastActiveDate: '2026-12-02' }, new Date('2026-12-03T10:00:00Z'));
+  assert(next.current === 7 && next.longest === 7, 'reading the day after extends the streak');
+} finally {
+  await server.close();
+}
+
+console.log(failed ? `${failed} FAILED` : 'all migration checks passed');
+process.exit(failed ? 1 : 0);
