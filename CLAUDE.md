@@ -42,7 +42,7 @@ Assets are deployed **before** the HTML that references them, and the asset sync
 
 ## Tech Stack
 
-React 19, TypeScript (strict), Vite 7.2, TailwindCSS 3.4, Zustand 4.5, Framer Motion, React Router DOM 7.1, Lucide React, Firebase (sync stub).
+React 19, TypeScript (strict), Vite 7.2, TailwindCSS 3.4, Zustand 4.5, Framer Motion (visualizations only), React Router DOM 7.1, Lucide React, Firebase (optional sign-in).
 
 ## Architecture
 
@@ -50,34 +50,37 @@ React 19, TypeScript (strict), Vite 7.2, TailwindCSS 3.4, Zustand 4.5, Framer Mo
 
 `@/` → `src/`, `@/components`, `@/features`, `@/store`, `@/data`, `@/types`, `@/hooks`, `@/lib`, `@/styles`
 
-### Component Hierarchy (Atomic Design)
+### Layout
 
-`components/atoms/` → `molecules/` → `organisms/` → `templates/PageLayout`
+- `src/app/` — `App.tsx` (routes and redirects), `Shell.tsx` (the one layout: header with quiet XP and streak, search, settings; the reader gets the full viewport), `SearchDialog.tsx`
+- `src/screens/` — `Library`, `Module`, `Reader`, `Settings`, `PrivacyPolicy`, `TermsOfService`, `NotFound`
+- `src/reader/` — `useCardStack.ts` (lesson to `Card[]`, only through `splitIntoCards` in `lib/lessonCards.ts`), `ReelStack.tsx` (the reels layout and end card), `slides.tsx`, `Markdown.tsx`, `Viz.tsx`, `layouts.ts` (one layout per `ReaderMode`; modes not built yet render as reels)
+- `src/lib/catalog.ts` — lookups over the lesson index: shelves, lesson places, next stop, resume point
 
-### Routing (App.tsx)
+### Routing (src/app/App.tsx)
 
-One `Shell` layout route wraps every screen (nav on or off). No route is gated.
+One `Shell` layout route wraps every screen. No route is gated, and no route transition remounts the page.
 
-- `/` Library (`LearningPathway`), `/pathway/:moduleId/:levelId?/:lessonId?` module, level and lesson
-- `/profile` profile, saved cards, settings and export; `/privacy`, `/terms`
-- Redirects: `/dashboard`, `/explore`, `/lab`, `/pathway` and other retired paths go to `/`; `/settings`, `/saved`, `/review` go to `/profile`; `/lab/:mode/:m/:l` and `/preview/:m/:l` go to the lesson deep link
-- Unknown paths render `features/not-found/NotFound`
+- `/` Library, `/m/:moduleId` module, `/m/:moduleId/:lessonId` reader, `/settings`, `/privacy`, `/terms`
+- Redirects: `/pathway/:m/:level/:lesson`, `/lab/:mode/:m/:lesson`, `/preview/:m/:lesson` go to `/m/:m/:lesson`; `/pathway/:m` to `/m/:m`; `/pathway`, `/dashboard`, `/explore` and other retired paths to `/`; `/profile`, `/saved`, `/review` to `/settings`
+- Unknown paths render `screens/NotFound`
 
 ### State Management
 
-Persisted to localStorage with the `gyanmarg-*` prefix:
+Two Zustand stores in `src/state/`, each `version: 1` with a `migrate` that reads every older shape (`state/migrate.ts`). Key names live in `state/keys.ts`.
 
 | Store | Key | Purpose |
 |-------|-----|---------|
-| `userStore` | `gyanmarg-user` | Profile, settings, favoriteModules |
-| `progressStore` | `gyanmarg-progress` | XP, level, completedLessons, achievements, streaks, bookmarks, starred cards |
-| `firebaseSync` | — | Sync trigger (`triggerSync()`) |
+| `useProgress` | `gyanmarg-progress` | completed lessons (one list), XP, level, streak, last read, starred cards, bookmarks |
+| `usePrefs` | `gyanmarg-user` | name, favourite modules, `reader` (mode, quizzes, showXp, showStreak, celebrations, autoNext, endless, fontScale) |
 
-`gyanmarg-spaced-repetition-v3` has no store any more (flashcards were removed), but existing users still have it. Never clear or rename it; sync and export still carry it.
+`gyanmarg-spaced-repetition-v3` has no store any more (flashcards were removed), but existing users still have it. Never clear or rename it; sync and export still carry it. `node scripts/check-migration.mts` proves the old shapes migrate.
+
+Sync (`src/sync/`) is opt-in from Settings, merges by union, updates the stores in place and never reloads the page.
 
 ### Gamification
 
-- 500 XP per level, streak tracking, badges (`data/badges.ts`)
+- 500 XP per level and a daily streak, shown as quiet numbers the reader can hide in Settings
 - No modals: nothing may interrupt "next lesson"
 
 ## Content System
@@ -146,6 +149,10 @@ interface PathwayLevel {
 
 | Script | Purpose |
 |--------|---------|
+| `check-cards.mts` | Proves splitting lessons into cards loses no text |
+| `check-migration.mts` | Proves stored progress from older versions survives |
+| `smoke-routes.cjs` | Every screen, redirect and a full lesson read at desktop and phone width, against `vite preview` |
+| `bench-routes.cjs` | Cold-load timing per route on a throttled phone |
 | `generate-ai-images.py` | Generate module/level images via Gemini API |
 | `compress-images.py` | Batch compress images |
 | `convert-to-webp.mjs` | Convert images to WebP |
@@ -153,9 +160,9 @@ interface PathwayLevel {
 
 ## Design System
 
-**Dark theme**: Background `#0A0A0B`, Surface `#111113`, Amber primary `#F59E0B`, Sage success `#22C55E`
+**Dark theme only** (tokens in `src/index.css`): base `rgb(18 17 16)`, elevated `rgb(30 28 26)`, gold accent `#C5A368` / `#E6C183`, sage `#98D3B9`
 
-**Typography**: Outfit (headlines), Inter (body), DM Mono (code)
+**Typography**: Playfair Display (serif headings), Inter (body), Outfit (display)
 
 ## Known Gotchas
 

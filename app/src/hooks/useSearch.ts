@@ -1,79 +1,63 @@
-import { useEffect, useMemo, useState, useCallback } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { modulesMeta } from '@/data/modules-meta';
 
 export interface SearchResult {
   moduleId: string;
   moduleName: string;
-  moduleIcon: string;
-  levelId: string;
   levelName: string;
   lessonId: string;
   lessonTitle: string;
-  lessonType: string;
-  xpReward: number;
 }
 
 // Built the first time search opens, from the content-free index, so search covers every
-// module without downloading lesson text. The Navbar mounts this hook on every screen,
-// so the index itself is a dynamic import.
-let _searchIndex: SearchResult[] | null = null;
-let _searchIndexLoad: Promise<SearchResult[]> | null = null;
+// lesson without downloading lesson text.
+let searchIndex: SearchResult[] | null = null;
+let searchIndexLoad: Promise<SearchResult[]> | null = null;
 
 function loadSearchIndex(): Promise<SearchResult[]> {
-  _searchIndexLoad ??= import('@/data/pathway-index.generated').then(({ pathwayIndex }) => {
+  searchIndexLoad ??= import('@/data/pathway-index.generated').then(({ pathwayIndex }) => {
     const index: SearchResult[] = [];
     for (const mod of modulesMeta) {
-      const levels = pathwayIndex[mod.id];
-      if (!mod.isAvailable || !levels) continue;
-      for (const level of levels) {
+      if (!mod.isAvailable) continue;
+      for (const level of pathwayIndex[mod.id] ?? []) {
         for (const lesson of level.lessons) {
-          index.push({
-            moduleId: mod.id,
-            moduleName: mod.title,
-            moduleIcon: mod.icon,
-            levelId: level.id,
-            levelName: level.title,
-            lessonId: lesson.id,
-            lessonTitle: lesson.title,
-            lessonType: lesson.type,
-            xpReward: lesson.xpReward,
-          });
+          index.push({ moduleId: mod.id, moduleName: mod.title, levelName: level.title, lessonId: lesson.id, lessonTitle: lesson.title });
         }
       }
     }
-    _searchIndex = index;
+    searchIndex = index;
     return index;
   });
   // A failed download must not stick: the next time search opens it tries again.
-  _searchIndexLoad.catch(() => {
-    _searchIndexLoad = null;
+  searchIndexLoad.catch(() => {
+    searchIndexLoad = null;
   });
-  return _searchIndexLoad;
+  return searchIndexLoad;
 }
 
-// Simple fuzzy match — case-insensitive substring
 function matchScore(text: string, query: string): number {
   const lower = text.toLowerCase();
-  const q = query.toLowerCase();
-  if (lower === q) return 100;
-  if (lower.startsWith(q)) return 80;
-  if (lower.includes(q)) return 60;
-  // Check individual words
-  const words = q.split(/\s+/);
-  const matchedWords = words.filter(w => lower.includes(w));
-  if (matchedWords.length === words.length) return 50;
-  if (matchedWords.length > 0) return 30 * (matchedWords.length / words.length);
-  return 0;
+  if (lower === query) return 100;
+  if (lower.startsWith(query)) return 80;
+  if (lower.includes(query)) return 60;
+  const words = query.split(/\s+/);
+  const matched = words.filter((w) => lower.includes(w)).length;
+  if (matched === words.length) return 50;
+  return matched > 0 ? 30 * (matched / words.length) : 0;
 }
 
-export function useSearch() {
-  const [query, setQuery] = useState('');
-  const [isOpen, setIsOpen] = useState(false);
+export interface ModuleHit {
+  id: string;
+  title: string;
+  subtitle: string;
+}
 
-  const [index, setIndex] = useState<SearchResult[] | null>(_searchIndex);
+/** Lesson and module matches for `query`. The index loads once `active` is true. */
+export function useSearch(active: boolean, query: string) {
+  const [index, setIndex] = useState<SearchResult[] | null>(searchIndex);
 
   useEffect(() => {
-    if (!isOpen || index) return;
+    if (!active || index) return;
     let stale = false;
     loadSearchIndex().then(
       (loaded) => {
@@ -84,52 +68,21 @@ export function useSearch() {
     return () => {
       stale = true;
     };
-  }, [isOpen, index]);
+  }, [active, index]);
 
-  const results = useMemo(() => {
-    if (!index || !query || query.length < 2) return [];
-
+  return useMemo(() => {
+    const q = query.trim().toLowerCase();
+    if (q.length < 2) return { modules: [] as ModuleHit[], lessons: [] as SearchResult[], total: index?.length ?? 0 };
+    const modules = modulesMeta
+      .filter((m) => m.isAvailable && matchScore(`${m.title} ${m.subtitle}`, q) >= 50)
+      .slice(0, 5)
+      .map(({ id, title, subtitle }) => ({ id, title, subtitle }));
     const scored: { result: SearchResult; score: number }[] = [];
-
-    for (const item of index) {
-      // Score on title (highest weight) and module name
-      const titleScore = matchScore(item.lessonTitle, query) * 3;
-      const moduleScore = matchScore(item.moduleName, query) * 2;
-      const totalScore = titleScore + moduleScore;
-
-      if (totalScore > 0) {
-        scored.push({ result: item, score: totalScore });
-      }
+    for (const item of index ?? []) {
+      const score = matchScore(item.lessonTitle, q) * 3 + matchScore(item.moduleName, q) * 2;
+      if (score > 0) scored.push({ result: item, score });
     }
-
-    // Sort by score descending, limit to 20
     scored.sort((a, b) => b.score - a.score);
-    return scored.slice(0, 20).map(s => s.result);
+    return { modules, lessons: scored.slice(0, 20).map((s) => s.result), total: index?.length ?? 0 };
   }, [query, index]);
-
-  // Group results by module
-  const groupedResults = useMemo(() => {
-    const groups: Record<string, { moduleName: string; moduleIcon: string; results: SearchResult[] }> = {};
-    for (const r of results) {
-      if (!groups[r.moduleId]) {
-        groups[r.moduleId] = { moduleName: r.moduleName, moduleIcon: r.moduleIcon, results: [] };
-      }
-      groups[r.moduleId].results.push(r);
-    }
-    return Object.entries(groups);
-  }, [results]);
-
-  const open = useCallback(() => setIsOpen(true), []);
-  const close = useCallback(() => { setIsOpen(false); setQuery(''); }, []);
-
-  return {
-    query,
-    setQuery,
-    results,
-    groupedResults,
-    isOpen,
-    open,
-    close,
-    totalIndexed: index?.length ?? 0,
-  };
 }
