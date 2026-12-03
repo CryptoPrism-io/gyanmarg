@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**Polymind** (Gyanmarg) — Gamified learning platform transforming 45+ ebooks into interactive experiences using spaced repetition, active recall, and interleaving.
+**Polymind** (Gyanmarg) — Learning app that turns 45+ ebooks into short lessons read as swipeable cards. Flow: Library, module, lesson, next lesson.
 
 **Live**: https://ai-polymind.web.app
 
@@ -56,29 +56,29 @@ React 19, TypeScript (strict), Vite 7.2, TailwindCSS 3.4, Zustand 4.5, Framer Mo
 
 ### Routing (App.tsx)
 
-**Protected** (require onboarding): `/dashboard`, `/pathway`, `/review`, `/challenges`, `/connections`, `/settings`, `/lab`, `/saved`, `/modules`, `/modules/:moduleId`
+One `Shell` layout route wraps every screen (nav on or off). No route is gated.
 
-**Public**: `/`, `/science`, `/books`, `/blog`, `/blog/:articleId`, `/how-to`, `/brand-kit`
+- `/` Library (`LearningPathway`), `/pathway/:moduleId/:levelId?/:lessonId?` module, level and lesson
+- `/profile` profile, saved cards, settings and export; `/privacy`, `/terms`
+- Redirects: `/dashboard`, `/explore`, `/lab`, `/pathway` and other retired paths go to `/`; `/settings`, `/saved`, `/review` go to `/profile`; `/lab/:mode/:m/:l` and `/preview/:m/:l` go to the lesson deep link
+- Unknown paths render `features/not-found/NotFound`
 
-### State Management — 5 Zustand Stores
+### State Management
 
-All persisted to localStorage with `gyanmarg-*` prefix:
+Persisted to localStorage with the `gyanmarg-*` prefix:
 
 | Store | Key | Purpose |
 |-------|-----|---------|
-| `userStore` | `gyanmarg-user` | Profile, onboarding, settings, favoriteModules, pendingAchievement |
-| `progressStore` | `gyanmarg-progress` | XP, level, completedLessons, achievements, streaks, streak freezes, bookmarks, starred cards, weekly challenges, pendingLevelUp |
-| `spacedRepetitionStore` | `gyanmarg-spaced-repetition` | SM-2 algorithm: unlockedCards, reviewHistory, easeFactor, intervals |
-| `gameStore` | `gyanmarg-games` | Post-lesson mini-game scores, totalGamesPlayed, totalGameXP |
-| `firebaseSync` | — | Sync trigger stub (`triggerSync()`) |
+| `userStore` | `gyanmarg-user` | Profile, settings, favoriteModules |
+| `progressStore` | `gyanmarg-progress` | XP, level, completedLessons, achievements, streaks, bookmarks, starred cards |
+| `firebaseSync` | — | Sync trigger (`triggerSync()`) |
+
+`gyanmarg-spaced-repetition-v3` has no store any more (flashcards were removed), but existing users still have it. Never clear or rename it; sync and export still carry it.
 
 ### Gamification
 
-- 500 XP per level
-- Achievements with XP rewards (`data/achievements.ts`)
-- Streak tracking with 1 freeze/week
-- Weekly auto-generated challenges
-- LevelUpModal + AchievementUnlock trigger globally via store flags
+- 500 XP per level, streak tracking, badges (`data/badges.ts`)
+- No modals: nothing may interrupt "next lesson"
 
 ## Content System
 
@@ -91,7 +91,7 @@ Defined in `app/src/data/modules.ts` (metadata only; lesson content loads per mo
 ### Pathway Content Types
 
 ```typescript
-type LessonType = 'intro' | 'concept' | 'exercise' | 'quiz' | 'reflection' | 'challenge';
+type LessonType = 'intro' | 'concept' | 'exercise' | 'reflection' | 'challenge';
 
 interface PathwayLesson {
   id: string;              // e.g., "eq-001", "gita-042"
@@ -104,7 +104,6 @@ interface PathwayLesson {
     mainContent: string;   // markdown
     keyTakeaway: string;
     actionItem?: string;
-    quiz?: QuizQuestion;   // { question, options[], correct (0-indexed), explanation }
   };
 }
 
@@ -124,7 +123,7 @@ interface PathwayLevel {
 1. `data/pathways/{module-id}-lessons.ts` — exports named arrays: `{prefix}LessonsLevel1[]`, `{prefix}LessonsLevel2[]`, etc.
 2. `data/pathways/{module-id}.ts` — imports lesson arrays, exports `PathwayLevel[]` as default
 
-**ID conventions**: Level IDs `{prefix}-level{n}`, Lesson IDs `{prefix}-{nnn}`. Typically 8 lessons/level, 6-8 quizzes per level.
+**ID conventions**: Level IDs `{prefix}-level{n}`, Lesson IDs `{prefix}-{nnn}`. Typically 8 lessons/level. Lessons have no quizzes; `node scripts/strip-quizzes.mts` removes any that generated content brings back.
 
 ### Image System (`lib/moduleImages.ts`)
 
@@ -137,12 +136,11 @@ interface PathwayLevel {
 
 1. **Create** `data/pathways/{module-id}-lessons.ts` — export `PathwayLesson[]` arrays per level
 2. **Create** `data/pathways/{module-id}.ts` — import lessons, export `PathwayLevel[]` default
-3. **Update** `data/pathways/index.ts` — add export
-4. **Update** `data/modules.ts` — add module config with `isAvailable: true` (metadata only, no pathway import)
-5. **Update** `data/pathway-loader.ts` — add one `'module-id': () => import('./pathways/...')` line to the registry
-6. **Run** `node scripts/gen-pathway-index.mts` — regenerates `data/pathway-index.generated.ts` (counts, titles, XP, search); `--check` verifies it matches the content
-7. **Update** `lib/moduleImages.ts` — import + register module image and all level images
-8. **Create** image files in `assets/ai-images/levels/` and `assets/ai-images/modules/`
+3. **Update** `data/modules.ts` — add module config with `isAvailable: true` (metadata only, no pathway import)
+4. **Update** `data/pathway-loader.ts` — add one `'module-id': () => import('./pathways/...')` line to the registry
+5. **Run** `node scripts/gen-pathway-index.mts` — regenerates `data/pathway-index.generated.ts` (counts, titles, XP, search); `--check` verifies it matches the content and fails on a repeated lesson id or a lesson that swallowed the next one
+6. **Update** `lib/moduleImages.ts` — import + register module image and all level images
+7. **Create** image files in `assets/ai-images/levels/` and `assets/ai-images/modules/`
 
 ## Utility Scripts (`app/scripts/`)
 
@@ -170,5 +168,5 @@ interface PathwayLevel {
 - NEVER use dummy/synthetic data without explicit user permission
 - ALWAYS prefer editing existing files over creating new ones
 - Persist all user progress via Zustand stores
-- Maintain the gamification loop (XP, achievements, celebrations)
+- Keep XP and streak as quiet numbers; no celebration modals, gates or paywalls
 - Keep lesson content in `data/pathways/` — never hardcode
