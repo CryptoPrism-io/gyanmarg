@@ -1,4 +1,5 @@
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useVoice } from './voices';
 import { Pause, Play } from 'lucide-react';
 import { usePrefs } from '@/state/prefs';
 import { EndCard } from './EndCard';
@@ -45,6 +46,7 @@ export default function Listen({ moduleId, lesson, cards, onComplete, next, star
   useReportCard(current < sentences.length ? owner[current] : cards.length);
   const [playing, setPlaying] = useState(() => keepListening && speechSupported);
   const [rate, setRate] = useState<number>(1);
+  const { voices, voice, choose } = useVoice();
   const [problem, setProblem] = useState<string | null>(speechSupported ? null : 'This browser cannot read aloud. The text is all here to read.');
   const [done, setDone] = useState(false);
   const autoNext = usePrefs((s) => s.reader.autoNext);
@@ -78,7 +80,10 @@ export default function Listen({ moduleId, lesson, cards, onComplete, next, star
     let live = true;
     const utterance = new SpeechSynthesisUtterance(sentences[current]);
     utterance.rate = rate;
-    utterance.lang = document.documentElement.lang || 'en';
+    if (voice) {
+      utterance.voice = voice;
+      utterance.lang = voice.lang;
+    } else utterance.lang = document.documentElement.lang || 'en';
     utterance.onend = () => {
       if (!live) return;
       if (current + 1 < sentences.length) {
@@ -102,7 +107,7 @@ export default function Listen({ moduleId, lesson, cards, onComplete, next, star
       live = false;
       speechSynthesis.cancel();
     };
-  }, [playing, held, current, rate, sentences, finish, autoNext, next.kind]);
+  }, [playing, held, current, rate, voice, sentences, finish, autoNext, next.kind]);
 
   useEffect(() => {
     keepListening = false;
@@ -180,6 +185,23 @@ export default function Listen({ moduleId, lesson, cards, onComplete, next, star
               </button>
             ))}
           </div>
+          {voices.length > 1 && (
+            <label className="flex min-h-11 items-center gap-1.5 text-sm text-ink-2">
+              <span>Voice</span>
+              <select
+                value={voice?.name ?? ''}
+                onChange={(e) => choose(e.target.value)}
+                data-testid="listen-voice"
+                className="max-w-[11rem] truncate rounded-md border border-rule bg-bg px-2 py-1.5 text-ink"
+              >
+                {voices.map((v) => (
+                  <option key={v.name} value={v.name}>
+                    {v.name.replace(/\s*\(.*\)$/, '')} ({v.lang.replace(/^en-/, '')})
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
           <span className="text-xs text-ink-2" role="status" data-testid="listen-status">
             {problem ?? `${Math.min(current + 1, sentences.length)} of ${sentences.length}`}
           </span>
