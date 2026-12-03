@@ -2,9 +2,10 @@
 // Then reads a lesson into the next one in every reading mode, with quiz checks off and on, and works the
 // quick settings sheet: mode switch at the same card, text size, holding timed modes, Read twice into the next lesson.
 // First it runs a theme pass: both device schemes on Auto, then a choice from Settings, which must paint before the app script runs.
-// Fails on any page error. Optional third argument: a directory for screenshots. --modes runs only the reading modes.
+// Then the You screen in both themes: a seeded month of reading (opened from the header pill, Review 5, a path pick) and a new reader.
+// Fails on any page error. Optional third argument: a directory for screenshots. --modes runs only the reading modes, --you only the You screen.
 //   npm run build && npx vite preview --port 4173
-//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes]
+//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you]
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -13,6 +14,7 @@ const args = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 const BASE = args[0] || 'http://localhost:4173';
 const SHOTS = args[1];
 const ONLY_MODES = process.argv.includes('--modes');
+const ONLY_YOU = process.argv.includes('--you');
 const WIDTHS = [
   { name: 'desktop', viewport: { width: 1440, height: 900 }, isMobile: false },
   { name: 'phone', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
@@ -381,10 +383,133 @@ async function checkThemes(browser, w) {
   }
 }
 
+const DAY_MS = 86_400_000;
+
+/** A month of reading: stoicism most days, a few habit lessons, two left early, a saved quote. Synthetic, for the smoke only. */
+function seededProgress() {
+  const now = Date.now();
+  const lessons = [...Array.from({ length: 10 }, (_, i) => ['stoicism', `stoic-${String(i + 1).padStart(3, '0')}`]), ...[1, 2, 3, 4].map((i) => ['personal-development', `mm-habits-00${i}`])];
+  const modes = ['reels', 'reels', 'pages', 'article', 'reels', 'focus', 'speed'];
+  const hours = [7, 13, 20, 22, 8, 19, 21];
+  const sessions = lessons.map(([moduleId, lessonId], i) => {
+    const start = new Date(now - (lessons.length - i) * 2 * DAY_MS);
+    start.setHours(hours[i % hours.length], 15, 0, 0);
+    const activeSeconds = 280 + (i % 5) * 60;
+    const completed = i !== 4 && i !== 9;
+    return {
+      lessonId, moduleId, startedAt: start.toISOString(), endedAt: new Date(start.getTime() + activeSeconds * 1000).toISOString(),
+      activeSeconds, cardsSeen: completed ? 10 : 6, totalCards: 10, mode: modes[i % modes.length], completed, wordsRead: Math.round(activeSeconds * 3.6),
+    };
+  });
+  const completed = sessions.filter((v) => v.completed).map((v) => v.lessonId);
+  const today = new Date(now).toISOString().slice(0, 10);
+  return JSON.stringify({
+    state: {
+      completed, xp: completed.length * 50, level: 1, streak: { current: 2, longest: 5, lastActiveDate: today },
+      lastRead: { moduleId: 'stoicism', lessonId: 'stoic-010', at: new Date(now - DAY_MS).toISOString() },
+      starredCards: [{ cardId: 'stoic-001#q', lessonId: 'stoic-001', moduleId: 'stoicism', cardType: 'quote', title: 'Epictetus', content: 'Make the best use of what is in your power, and take the rest as it happens.', starredAt: new Date(now - DAY_MS).toISOString() }],
+      bookmarks: [], readingLog: { sessions, rollups: [], rolledBefore: null }, reviewedAt: {},
+    },
+    version: 2,
+  });
+}
+
+async function youShot(page, name) {
+  if (!SHOTS) return;
+  const dir = path.join(SHOTS, 'you');
+  fs.mkdirSync(dir, { recursive: true });
+  await page.locator('#app-loader').waitFor({ state: 'detached', timeout: 10000 }).catch(() => {});
+  await page.waitForTimeout(250);
+  await page.screenshot({ path: path.join(dir, `${name}.png`), fullPage: true });
+}
+
+/** The You screen in both themes: seeded with a month of reading, then as a brand-new reader. */
+async function checkYou(browser, w) {
+  for (const scheme of ['dark', 'light']) {
+    const tag = (msg) => `[${w.name} you ${scheme}] ${msg}`;
+    const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce', colorScheme: scheme });
+    let page = await ctx.newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+    const name = (state, tab) => `${w.name}-${scheme}-${state}-${tab}`;
+
+    await page.goto(BASE + '/');
+    await page.evaluate((seed) => { localStorage.clear(); localStorage.setItem('gyanmarg-progress', seed); }, seededProgress());
+    await page.goto(BASE + '/');
+    const pill = page.getByTestId('header-stats');
+    await pill.waitFor();
+    const box = await pill.boundingBox();
+    const label = await pill.getAttribute('aria-label');
+    check(box.height >= 44 && box.width >= 44 && /^You: 2 days, 600 XP$/.test(label), tag(`the header pill is a labelled 44px link (${Math.round(box.width)}x${Math.round(box.height)}, "${label}")`));
+    await pill.click();
+    await page.waitForURL((u) => u.pathname === '/you');
+    check(await page.locator('h1', { hasText: 'Your reading' }).waitFor().then(() => true, () => false), tag('the pill opens You'));
+
+    const totals = (await page.getByTestId('you-totals').textContent()).replace(/\s+/g, ' ');
+    check(/Lessons read\s*12/.test(totals) && /Minutes read\s*[1-9]/.test(totals) && /Days active\s*14/.test(totals) && /Longest streak\s*5 days/.test(totals), tag(`Reading shows the seeded totals (${totals})`));
+    const cells = await page.getByTestId('you-calendar').locator('span').count();
+    check(cells === 84, tag(`the calendar has twelve weeks of days (${cells})`));
+    check((await page.getByTestId('you-top-modules').locator('li').count()) === 2 && /\d+%/.test(await page.getByTestId('you-pace').textContent()), tag('most-read modules and the completion rate show'));
+    await youShot(page, name('seeded', 'reading'));
+
+    await page.getByTestId('you-tab-remember').click();
+    check(new URL(page.url()).searchParams.get('tab') === 'remember', tag('the tab is kept in the URL'));
+    const first = (await page.getByTestId('you-review').locator('h3').textContent()).trim();
+    await page.getByTestId('you-review-show').click();
+    await page.waitForFunction(() => !document.querySelector('[data-testid="you-review-note"]').textContent.includes('Loading'), null, { timeout: 10000 }).catch(() => {});
+    const note = await page.getByTestId('you-review-note').textContent();
+    check(note.length > 20 && !note.includes('Loading'), tag(`Review 5 shows the lesson's note ("${first}": ${note.trim().slice(0, 40)})`));
+    await page.getByTestId('you-review-next').click();
+    const reviewed = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state.reviewedAt);
+    check(Object.keys(reviewed).length === 1 && (await page.getByTestId('you-review').textContent()).includes('2 of 5'), tag(`Reviewed, next marks the note reviewed and moves on (${Object.keys(reviewed).join(', ')})`));
+    check((await page.getByTestId('you-saved').textContent()).includes('Make the best use'), tag('the saved quote is listed'));
+    await page.waitForFunction(() => [...document.querySelectorAll('[data-testid="you-notes"]')].every((g) => !g.textContent.includes('Loading')), null, { timeout: 10000 }).catch(() => {});
+    const groups = await page.getByTestId('you-notes').allTextContents();
+    check(groups.length === 2 && groups.every((g) => !g.includes('Loading')), tag(`notes are grouped by module (${groups.length} groups)`));
+    await youShot(page, name('seeded', 'remember'));
+
+    await page.getByTestId('you-tab-path').click();
+    const bal = await page.getByTestId('you-balance').textContent();
+    check(/Reading feels (too easy|just right|too hard)/.test(bal) && bal.includes('You finished'), tag(`Your path states the balance with its evidence (${bal.replace(/\s+/g, ' ').slice(0, 90)})`));
+    const picks = page.getByTestId('you-pick');
+    const kinds = await picks.evaluateAll((els) => els.map((e) => e.dataset.kind));
+    check(kinds.join() === 'comfort,just right,stretch', tag(`three picks: ${kinds.join(', ')}`));
+    await youShot(page, name('seeded', 'path'));
+    const start = picks.first().getByTestId('you-pick-start');
+    const target = await start.getAttribute('href');
+    const pickTitle = (await picks.first().locator('h3').textContent()).trim();
+    await start.click();
+    await page.waitForURL((u) => u.pathname === target);
+    check(await page.locator('h1', { hasText: pickTitle }).waitFor().then(() => true, () => false), tag(`Start opens the pick's lesson (${target}, "${pickTitle}")`));
+    check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+    await ctx.close();
+
+    const fresh = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce', colorScheme: scheme });
+    page = await fresh.newPage();
+    errors.length = 0;
+    page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+    await page.goto(BASE + '/you');
+    check((await page.getByTestId('you-empty').textContent()).includes('Finish your first lesson'), tag('a new reader sees what to do first on Reading'));
+    check((await page.getByTestId('you-empty-start').getAttribute('href')).startsWith('/m/'), tag('the empty state starts a lesson'));
+    await youShot(page, name('empty', 'reading'));
+    await page.getByTestId('you-tab-remember').click();
+    check(await page.getByTestId('you-empty').filter({ hasText: 'your notes start here' }).waitFor().then(() => true, () => false), tag('a new reader sees an empty Things to remember'));
+    await youShot(page, name('empty', 'remember'));
+    await page.getByTestId('you-tab-path').click();
+    await page.getByTestId('you-balance').waitFor();
+    check((await page.getByTestId('you-pick').count()) === 3 && (await page.getByTestId('you-balance').textContent()).includes('opened 0 lessons'), tag('a new reader gets three first lessons and a plain note on the balance'));
+    await youShot(page, name('empty', 'path'));
+
+    check(errors.length === 0, tag(`new reader: no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+    await fresh.close();
+  }
+}
+
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome' });
-  for (const w of WIDTHS) await checkThemes(browser, w);
-  for (const w of WIDTHS) {
+  if (!ONLY_YOU) for (const w of WIDTHS) await checkThemes(browser, w);
+  if (!ONLY_MODES) for (const w of WIDTHS) await checkYou(browser, w);
+  for (const w of ONLY_YOU ? [] : WIDTHS) {
     const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce' });
     const page = await ctx.newPage();
     const errors = [];
@@ -462,15 +587,21 @@ async function checkThemes(browser, w) {
     check((await page.getByTestId('continue').getAttribute('href')) === '/m/stoicism/stoic-080', tag('the Continue row resumes the last lesson read'));
     check(/XP/.test(await page.getByTestId('header-stats').textContent()), tag('the header shows XP'));
 
-    await page.goto(BASE + '/you');
+    await page.goto(BASE + '/you?tab=remember');
     const notes = page.getByTestId('you-notes').first();
     await notes.waitFor();
     await page.waitForFunction(() => !document.querySelector('[data-testid="you-notes"]').textContent.includes('Loading'), null, { timeout: 10000 }).catch(() => {});
     const notesText = await notes.textContent();
     check(notesText.includes('Stoicism') && !notesText.includes('Loading') && notesText.length > 200, tag(`You lists the takeaways of finished lessons (${notesText.trim().slice(0, 60)})`));
+    await page.getByTestId('you-tab-reading').click();
     const totalsText = await page.getByTestId('you-totals').textContent();
     check(/Lessons read[^0-9]*[1-9]/.test(totalsText) && !/Minutes read0/.test(totalsText.replace(/\s/g, '')), tag(`You counts lessons and minutes from the log (${totalsText.replace(/\s+/g, ' ').slice(0, 80)})`));
+    await page.getByTestId('you-tab-path').click();
+    await page.getByTestId('you-balance').waitFor();
     check((await page.getByTestId('you-pick').count()) === 3, tag('You offers a comfort, a just-right and a stretch pick'));
+
+    await page.goto(BASE + '/');
+    await page.getByTestId('continue').waitFor();
     await shot(page, w.name, 'library');
 
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
