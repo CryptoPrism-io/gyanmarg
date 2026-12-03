@@ -7,7 +7,7 @@ import type { ReaderLayout } from './types';
 export const READER_LAYOUTS: Record<ReaderMode, ReaderLayout> = {
   reels: ReelStack,
   pages: lazy(() => import('./PageStack')),
-  article: ReelStack,
+  article: lazy(() => import('./Article')),
   feed: ReelStack,
   stories: ReelStack,
   focus: ReelStack,
