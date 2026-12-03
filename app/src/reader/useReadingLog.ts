@@ -42,6 +42,10 @@ export function useReadingLog(moduleId: string, lessonId: string, cards: Card[],
   });
   const visit = useRef<Visit | null>(null);
   const startRef = useRef(start);
+  // The Lesson stays mounted across auto-next, so each lesson's opening card is read fresh; this effect runs before the visit effect below.
+  useEffect(() => {
+    startRef.current = start;
+  });
 
   const logger = useMemo(() => {
     const tick = (v: Visit) => {

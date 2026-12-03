@@ -57,8 +57,8 @@ export function PrivacyPolicy() {
           <p className="mt-3"><strong className="text-ink">2.3 Usage &amp; Learning Data</strong></p>
           <ul className="list-disc list-inside space-y-1 pl-2">
             <li>Lessons completed, XP earned, streaks, and level progress</li>
-            <li>Flashcard review history and spaced-repetition intervals</li>
-            <li>Achievement badges and challenge records</li>
+            <li>A reading log of each lesson visit: when you started and stopped, time the page was visible, cards and words read, and the reading mode, used only to show your own stats and suggest what to read next</li>
+            <li>Dates you reviewed your lesson notes</li>
             <li>Bookmarks and starred cards</li>
           </ul>
 

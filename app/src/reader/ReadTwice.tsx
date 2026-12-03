@@ -91,7 +91,10 @@ function HoldBar({ ms, running, onDone }: { ms: number; running: boolean; onDone
 export default function ReadTwice({ moduleId, lesson, cards, onComplete, next, start }: ReaderLayoutProps) {
   const { wpm, reviewSeconds } = usePrefs((s) => s.reader);
   const plans = useMemo(() => cards.map((card) => planOf(card, reviewSeconds)), [cards, reviewSeconds]);
-  const [step, setStep] = useState<Step>(() => enter(plans, start, 0));
+  const [stored, setStep] = useState<Step>(() => enter(plans, start, 0));
+  // Cards can shrink under an open step (quiz checks turned off in the quick sheet on the quiz card),
+  // so a step past the last card reads as the end.
+  const step = stored.phase !== 'end' && !plans[stored.card] ? enter(plans, stored.card, stored.visit) : stored;
   const [playing, setPlaying] = useState(true);
   const held = useHeld();
   const running = playing && !held;
