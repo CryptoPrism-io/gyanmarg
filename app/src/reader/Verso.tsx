@@ -18,7 +18,7 @@ export function Verso({ moduleId, lesson, folio }: { moduleId: string; lesson: P
       <span className="plate plate-hero w-full shrink-0" style={{ aspectRatio: '3 / 2' }}>
         <img src={levelPlate(place.level.id, moduleId, theme)} alt="" width={480} height={320} decoding="async" />
       </span>
-      <p className="mt-5 text-[20px] font-medium leading-tight text-ink">{levelName(place.level)}</p>
+      <p className="mt-5 text-[20px] font-medium leading-tight text-head">{levelName(place.level)}</p>
       <ol className="mt-3 min-h-0 flex-1 overflow-y-auto text-[14.5px] leading-snug">
         {place.level.lessons.map((l, i) => (
           <li key={l.id}>

@@ -15,6 +15,7 @@ export default {
         surface: token('surface'),
         'surface-2': token('surface-2'),
         ink: token('text'),
+        head: token('heading'),
         'ink-2': token('text-2'),
         'ink-3': token('text-3'),
         rule: token('rule'),

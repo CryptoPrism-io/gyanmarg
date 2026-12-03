@@ -26,10 +26,10 @@ function PostBody({ card }: { card: Card }) {
     case 'overview':
     case 'takeaway':
     case 'action':
-      return <p className="text-[calc(1.0625rem*var(--reader-scale))] leading-[1.65] text-ink-2">{card.content}</p>;
+      return <p className="r-text text-ink">{card.content}</p>;
     default:
       return (
-        <div className="reader-prose text-[calc(1.0625rem*var(--reader-scale))] leading-[1.65] text-ink-2">
+        <div className="reader-prose r-text text-ink">
           <Markdown content={card.content} />
         </div>
       );
@@ -59,7 +59,7 @@ function Post({ entry, card, index }: { entry: LoadedLesson; card: Card; index: 
         </Link>
       </p>
       {heading && !interactive && (
-        <h3 className={`mb-2 font-medium leading-snug text-ink ${card.type === 'overview' ? 'text-[1.625rem]' : 'text-[1.25rem]'}`}>{parseInline(heading)}</h3>
+        <h3 className={`mb-2 font-medium leading-snug text-head ${card.type === 'overview' ? 'text-[1.625rem]' : 'text-[1.25rem]'}`}>{parseInline(heading)}</h3>
       )}
       {card.type === 'overview' && <DrawsOn moduleId={entry.moduleId} lessonId={entry.lesson.id} className="mb-3 text-[15px]" />}
       <PostBody card={card} />
@@ -134,7 +134,7 @@ export default function Feed({ moduleId, lesson, cards, onComplete }: ReaderLayo
 
   return (
     <div ref={scroller} className="h-full overflow-y-auto overscroll-contain" data-testid="feed">
-      <div className="mx-auto w-full max-w-xl pb-24 pt-14">
+      <div className="r-col mx-auto w-full pb-24 pt-14">
         <p className="px-6 pb-2 text-sm text-accent md:px-0">For you · from {moduleById.get(moduleId)?.title} and related modules</p>
         {entries.map((entry) => (
           <section key={entry.lesson.id} data-lesson={entry.lesson.id} aria-label={entry.lesson.title}>

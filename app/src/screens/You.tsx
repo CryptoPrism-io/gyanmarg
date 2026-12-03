@@ -31,7 +31,7 @@ export function You() {
 
   return (
     <div className="mx-auto w-full max-w-2xl px-5 pb-24 pt-8 md:px-8 md:pt-14">
-      <h1 className="text-[2rem] font-normal leading-[1.08] tracking-[-0.01em] text-ink md:text-[2.75rem]">Your reading</h1>
+      <h1 className="text-[2rem] font-normal leading-[1.08] tracking-[-0.01em] text-head md:text-[2.75rem]">Your reading</h1>
       <div role="tablist" aria-label="Your reading" className="mt-6 flex border-b border-rule" onKeyDown={onKey}>
         {TABS.map((t, i) => (
           <button

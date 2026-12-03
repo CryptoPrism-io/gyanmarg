@@ -1,3 +1,4 @@
+import { motionReduced } from '@/app/theme';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ArrowDown, ArrowUp, ChevronUp } from 'lucide-react';
 import { EndCard } from './EndCard';
@@ -56,7 +57,7 @@ export function ReelStack({ moduleId, lesson, cards, onComplete, next, start }: 
     const el = scroller.current;
     const slide = el?.children[Math.max(0, Math.min(index, endIndex))] as HTMLElement | undefined;
     if (!el || !slide) return;
-    const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const smooth = !motionReduced();
     el.scrollTo({ top: slide.offsetTop, behavior: smooth ? 'smooth' : 'auto' });
   }, [endIndex]);
 
@@ -106,7 +107,7 @@ export function ReelStack({ moduleId, lesson, cards, onComplete, next, start }: 
           className="reel-scroller h-full snap-y snap-mandatory overflow-y-auto overscroll-contain outline-none"
         >
           {cards.map((card, i) => (
-            <section key={card.id} data-index={i} aria-label={`Card ${i + 1} of ${endIndex}`} className="mx-auto flex min-h-full w-full max-w-2xl snap-start flex-col pr-4 pt-3 lg:max-w-none lg:px-14 lg:pr-20">
+            <section key={card.id} data-index={i} aria-label={`Card ${i + 1} of ${endIndex}`} className="r-col mx-auto flex min-h-full w-full snap-start flex-col pr-4 pt-3 lg:max-w-none lg:px-14 lg:pr-20">
               <Slide card={card} meta={meta} look="reel" />
               <p className="flex items-center justify-between gap-4 px-6 pb-4 text-[14px] italic tabular-nums text-ink-2 md:px-0">
                 <span>
@@ -122,7 +123,7 @@ export function ReelStack({ moduleId, lesson, cards, onComplete, next, start }: 
               </p>
             </section>
           ))}
-          <section data-index={endIndex} aria-label="Lesson finished" className="mx-auto flex min-h-full w-full max-w-2xl snap-start flex-col justify-center px-6 py-8 md:px-0 lg:max-w-none lg:px-14">
+          <section data-index={endIndex} aria-label="Lesson finished" className="r-col mx-auto flex min-h-full w-full snap-start flex-col justify-center px-6 py-8 md:px-0 lg:max-w-none lg:px-14">
             <EndCard moduleId={moduleId} lesson={lesson} next={next} active={atEnd} />
           </section>
         </div>

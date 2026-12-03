@@ -1,3 +1,4 @@
+import { motionReduced } from '@/app/theme';
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useVoice } from './voices';
 import { Pause, Play } from 'lucide-react';
@@ -118,7 +119,7 @@ export default function Listen({ moduleId, lesson, cards, onComplete, next, star
 
   useEffect(() => {
     if (!playing) return;
-    const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const smooth = !motionReduced();
     scroller.current?.querySelector(`[data-sentence="${current}"]`)?.scrollIntoView({ block: 'center', behavior: smooth ? 'smooth' : 'auto' });
   }, [current, playing]);
 
@@ -145,8 +146,8 @@ export default function Listen({ moduleId, lesson, cards, onComplete, next, star
   return (
     <div className="relative flex h-full flex-col">
       <div ref={scroller} className="min-h-0 flex-1 overflow-y-auto" data-testid="listen">
-        <div className="mx-auto w-full max-w-2xl px-6 pb-10 pt-16 md:px-0">
-          <h1 className="mb-6 text-[2rem] font-medium leading-[1.12] tracking-tight text-ink md:text-[2.5rem]">{lesson.title}</h1>
+        <div className="r-col mx-auto w-full px-6 pb-10 pt-16 md:px-0">
+          <h1 className="mb-6 text-[2rem] font-medium leading-[1.12] tracking-tight text-head md:text-[2.5rem]">{lesson.title}</h1>
           {sections.map(({ card, title, paragraphs }) =>
             card.type === 'quiz' || card.type === 'visualization' ? (
               <div key={card.id} className="-mx-6 my-6 md:mx-0">
@@ -155,10 +156,10 @@ export default function Listen({ moduleId, lesson, cards, onComplete, next, star
             ) : (
               <section key={card.id} className="mb-6">
                 {title !== undefined && card.type !== 'overview' && (
-                  <h2 className="mb-2 text-[calc(1.25rem*var(--reader-scale))] font-medium text-ink">{sentence(title)}</h2>
+                  <h2 className="mb-2 text-[calc(1.25rem*var(--reader-scale))] font-medium text-head">{sentence(title)}</h2>
                 )}
                 {paragraphs.map((p, i) => (
-                  <p key={i} className="mb-3 text-[calc(1.0625rem*var(--reader-scale))] leading-[1.75] text-ink-2">
+                  <p key={i} className="r-text mb-3 text-ink">
                     {card.type === 'overview' && i === 0 && title !== undefined && <span className="sr-only">{sentence(title)}</span>}
                     {p.map((k) => <Fragment key={k}>{sentence(k)}</Fragment>)}
                   </p>

@@ -34,7 +34,7 @@ export function CollectionHeading({ collection, className = '' }: { collection: 
   const n = collection.books.length;
   return (
     <div className={`mb-3 flex items-baseline justify-between gap-3 ${className}`}>
-      <h2 id={headingId(collection)} className="text-[19px] font-medium text-ink">
+      <h2 id={headingId(collection)} className="text-[19px] font-medium text-head">
         {collection.name}
       </h2>
       <span className="whitespace-nowrap text-[15px] italic text-accent">

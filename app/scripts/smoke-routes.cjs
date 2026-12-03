@@ -1,8 +1,8 @@
 // Walks every screen, every redirect, and a full lesson read into the next one, at desktop and phone width.
 // Then reads a lesson into the next one in every reading mode, with quiz checks off and on, and works the
 // quick settings sheet: mode switch at the same card, text size, holding timed modes, Read twice into the next lesson.
-// First it runs a theme pass: both device schemes on Auto, then a choice from Settings, which must paint before the app script runs.
-// Then the You screen in both themes: a seeded month of reading (opened from the header pill, Review 5, a path pick) and a new reader.
+// First it runs a palette pass: Sepia on both device schemes, older stored themes read as palettes, then a choice from Settings, which must paint before the app script runs.
+// Then the You screen in Night and Sepia: a seeded month of reading (opened from the header pill, Review 5, a path pick) and a new reader.
 // Then every Library view at 390, 440 and 1440: all 72 modules with whole titles, 44px targets, filters, the remembered view, auto.
 // Fails on any page error. Optional third argument: a directory for screenshots. --modes runs only the reading modes, --you only the You screen, --library only the Library.
 //   npm run build && npx vite preview --port 4173
@@ -339,12 +339,12 @@ async function checkModes(page, w, check, tag) {
   }
 }
 
-const THEME_COLOR = { dark: '#17140F', light: '#E8EBF0' };
-const BG = { dark: 'rgb(23, 20, 15)', light: 'rgb(232, 235, 240)' };
+const PALETTE_BG = { sepia: '#F2EADB', cyanotype: '#E8EBF0', night: '#0F0D0B', 'hc-dark': '#0B0A08', 'hc-light': '#FBF8F2' };
+const rgb = (hex) => `rgb(${[1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(', ')})`;
 const painted = (page) =>
-  page.evaluate(() => ({ theme: document.documentElement.dataset.theme, meta: document.querySelector('meta[name="theme-color"]').content, bg: getComputedStyle(document.body).backgroundColor }));
+  page.evaluate(() => ({ palette: document.documentElement.dataset.palette, theme: document.documentElement.dataset.theme, meta: document.querySelector('meta[name="theme-color"]').content, bg: getComputedStyle(document.body).backgroundColor }));
+const isPainted = (p, palette) => p.palette === palette && p.theme === (palette === 'night' || palette === 'hc-dark' ? 'dark' : 'light') && p.meta === PALETTE_BG[palette] && p.bg === rgb(PALETTE_BG[palette]);
 
-/** Both themes: Auto follows the device, the choice in Settings wins and is applied before the app's script runs. */
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 const LIBRARY_VIEWS = ['list', 'grid', 'shelves', 'stack', 'spines'];
 
@@ -431,8 +431,9 @@ async function checkLibrary(browser) {
   }
 }
 
+/** Palettes: Sepia on any device by default, a stored older theme read as its palette, and a choice painted before the app's script runs. */
 async function checkThemes(browser, w) {
-  const tag = (msg) => `[${w.name} themes] ${msg}`;
+  const tag = (msg) => `[${w.name} palettes] ${msg}`;
   for (const scheme of ['dark', 'light']) {
     const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce', colorScheme: scheme });
     const page = await ctx.newPage();
@@ -444,28 +445,39 @@ async function checkThemes(browser, w) {
       await page.goto(BASE + s.path);
       const text = await h1(page);
       const p = await painted(page);
-      check(text.includes(s.heading) && p.theme === scheme && p.meta === THEME_COLOR[scheme] && p.bg === BG[scheme], tag(`${scheme} device, Auto: ${s.path} is ${p.theme} (${p.bg}, theme-color ${p.meta})`));
+      check(text.includes(s.heading) && isPainted(p, 'sepia'), tag(`${scheme} device, new reader: ${s.path} is ${p.palette} (${p.bg}, theme-color ${p.meta})`));
     }
     await setPrefs(page, { mode: 'pages' });
     await page.goto(BASE + '/m/stoicism/stoic-001');
     check(await readInMode(page, 'pages'), tag(`${scheme} device: a lesson in book pages reads to its Next button`));
 
-    const other = scheme === 'dark' ? 'light' : 'dark';
+    for (const [theme, palette] of [['dark', 'night'], ['light', 'cyanotype'], ['auto', 'sepia']]) {
+      await page.evaluate((t) => localStorage.setItem('gyanmarg-user', JSON.stringify({ state: { name: null, favoriteModules: [], reader: { mode: 'reels', theme: t } }, version: 1 })), theme);
+      await page.goto(BASE + '/');
+      const p = await painted(page);
+      check(isPainted(p, palette), tag(`a stored ${theme} theme opens as ${palette} (${p.palette})`));
+    }
+
     await page.goto(BASE + '/settings');
-    await page.getByRole('radiogroup', { name: 'Theme' }).getByRole('radio', { name: other === 'dark' ? 'Dark' : 'Light', exact: true }).click();
-    const switched = await painted(page);
-    check(switched.theme === other && switched.meta === THEME_COLOR[other] && switched.bg === BG[other], tag(`choosing ${other} in Settings repaints at once (${switched.bg})`));
+    await page.getByRole('radiogroup', { name: 'Theme' }).getByRole('radio', { name: 'Dark', exact: true }).click();
+    check(isPainted(await painted(page), 'night'), tag('choosing Dark in Settings repaints as Night at once'));
     await page.route('**/assets/index-*.js', async (route) => { await new Promise((r) => setTimeout(r, 1500)); await route.continue(); });
     const reload = page.reload();
     await page.waitForTimeout(600);
     const early = await painted(page);
-    check(early.theme === other && early.meta === THEME_COLOR[other], tag(`a reload paints ${other} before the app script runs (${early.theme})`));
+    check(isPainted(early, 'night'), tag(`a reload paints Night before the app script runs (${early.palette})`));
     await reload;
     await page.unroute('**/assets/index-*.js');
+    await page.evaluate(() => {
+      const prefs = JSON.parse(localStorage.getItem('gyanmarg-user'));
+      prefs.state.reader.palette = 'hc-light';
+      localStorage.setItem('gyanmarg-user', JSON.stringify(prefs));
+    });
     await page.goto(BASE + '/m/stoicism/stoic-001');
+    check(isPainted(await painted(page), 'hc-light'), tag('a stored high contrast light palette paints'));
     await page.getByTestId('quick-settings').click();
     await page.getByRole('dialog', { name: 'Reading' }).getByText('Auto', { exact: true }).first().click();
-    check((await painted(page)).theme === scheme, tag(`Auto in the reading sheet follows the ${scheme} device again`));
+    check(isPainted(await painted(page), 'sepia'), tag('Auto in the reading sheet returns to Sepia'));
     check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
     await ctx.close();
   }
@@ -580,7 +592,11 @@ async function checkYou(browser, w) {
     const name = (state, tab) => `${w.name}-${scheme}-${state}-${tab}`;
 
     await page.goto(BASE + '/');
-    await page.evaluate((seed) => { localStorage.clear(); localStorage.setItem('gyanmarg-progress', seed); }, seededProgress());
+    await page.evaluate(([seed, palette]) => {
+      localStorage.clear();
+      localStorage.setItem('gyanmarg-progress', seed);
+      localStorage.setItem('gyanmarg-user', JSON.stringify({ state: { name: null, favoriteModules: [], reader: { palette } }, version: 1 }));
+    }, [seededProgress(), scheme === 'dark' ? 'night' : 'sepia']);
     await page.goto(BASE + '/');
     const pill = youLink(page);
     await pill.waitFor();

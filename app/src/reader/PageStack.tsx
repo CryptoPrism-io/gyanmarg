@@ -1,3 +1,4 @@
+import { motionReduced } from '@/app/theme';
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { moduleById } from '@/lib/catalog';
@@ -71,7 +72,7 @@ export default function PageStack({ moduleId, lesson, cards, onComplete, next, s
   const turnTo = useCallback((target: number) => {
     const el = book.current;
     if (!el) return;
-    const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const smooth = !motionReduced();
     el.scrollTo({ left: Math.max(0, Math.min(target, spreads - 1)) * el.clientWidth, behavior: smooth ? 'smooth' : 'auto' });
   }, [spreads]);
 

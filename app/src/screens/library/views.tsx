@@ -80,7 +80,7 @@ function Carousel({ collection }: { collection: Collection }) {
   return (
     <section aria-labelledby={headingId(collection)} className="pt-8">
       <div className="mb-2 flex items-center justify-between gap-3">
-        <h2 id={headingId(collection)} className="text-[19px] font-medium text-ink">
+        <h2 id={headingId(collection)} className="text-[19px] font-medium text-head">
           {collection.name}
         </h2>
         <button

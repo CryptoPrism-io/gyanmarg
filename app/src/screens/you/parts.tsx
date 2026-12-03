@@ -9,7 +9,7 @@ export interface TabProps {
 
 export function Heading({ children, note }: { children: ReactNode; note?: string }) {
   return (
-    <h2 className="mb-3 mt-12 text-[19px] font-medium text-ink first:mt-0">
+    <h2 className="mb-3 mt-12 text-[19px] font-medium text-head first:mt-0">
       {children}
       {note && <span className="ml-2 text-[15px] font-normal italic text-ink-2">{note}</span>}
     </h2>
@@ -24,7 +24,7 @@ export function Ledger({ rows, testId }: { rows: [string, string][]; testId?: st
         <div key={label} className="flex items-baseline gap-2 py-1.5 text-[17px]">
           <dt className="italic text-ink-2">{label}</dt>
           <span aria-hidden className="min-w-4 flex-1 -translate-y-1 border-b border-dotted border-ink-3" />
-          <dd className="m-0 font-medium tabular-nums text-ink">{value}</dd>
+          <dd className="m-0 font-medium tabular-nums text-accent">{value}</dd>
         </div>
       ))}
     </dl>
@@ -41,7 +41,7 @@ export function Bars({ rows, unit }: { rows: { label: string; value: number }[];
           <span aria-hidden className="h-[5px] bg-surface-2">
             <span className="block h-full bg-accent" style={{ width: `${Math.round((r.value / max) * 100)}%` }} />
           </span>
-          <span className="text-right font-medium tabular-nums text-ink">
+          <span className="text-right font-medium tabular-nums text-accent">
             {r.value}
             <span className="sr-only"> {unit}</span>
           </span>

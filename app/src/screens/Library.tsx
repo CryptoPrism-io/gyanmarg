@@ -66,7 +66,7 @@ export function Library() {
   return (
     <div className="mx-auto w-full max-w-6xl px-5 pb-24 pt-7 md:px-8 md:pt-12">
       <header>
-        <h1 className="text-[2rem] font-normal leading-[1.08] tracking-[-0.01em] text-ink md:text-[2.75rem]">The library</h1>
+        <h1 className="text-[2rem] font-normal leading-[1.08] tracking-[-0.01em] text-head md:text-[2.75rem]">The library</h1>
         <p className="mt-2 text-[16px] text-ink-2">
           {libraryCounts.modules} modules on {libraryCounts.collections} shelves. {libraryCounts.lessons.toLocaleString()} lessons, read your way.
         </p>

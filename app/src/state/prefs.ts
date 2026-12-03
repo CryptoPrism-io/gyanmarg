@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { KEYS, PREFS_VERSION } from './keys';
-import { EMPTY_PREFS, mergePrefs, toPrefsData, type LibraryViewChoice, type PrefsData, type ReaderPrefs } from './migrate';
+import { EMPTY_PREFS, PALETTE_OF_THEME, mergePrefs, toPrefsData, type LibraryViewChoice, type PrefsData, type ReaderPrefs } from './migrate';
 
 interface PrefsActions {
   setReader: (patch: Partial<ReaderPrefs>) => void;
@@ -20,7 +20,8 @@ export const usePrefs = create<PrefsState>()(
     (set) => ({
       ...EMPTY_PREFS,
 
-      setReader: (patch) => set((s) => ({ reader: toPrefsData({ reader: { ...s.reader, ...patch } }).reader })),
+      setReader: ({ theme, ...patch }) =>
+        set((s) => ({ reader: toPrefsData({ reader: { ...s.reader, ...patch, ...(theme && { palette: PALETTE_OF_THEME[theme] }) } }).reader })),
 
       setLibraryView: (libraryView) => set({ libraryView }),
 

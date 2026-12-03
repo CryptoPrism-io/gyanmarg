@@ -74,7 +74,7 @@ export default function SpeedRead({ moduleId, lesson, cards, onComplete, next, s
 
   return (
     <div className="relative h-full overflow-y-auto">
-      <div className="mx-auto flex min-h-full w-full max-w-2xl flex-col px-6 pb-8 pt-16 md:px-0">
+      <div className="r-col mx-auto flex min-h-full w-full flex-col px-6 pb-8 pt-16 md:px-0">
         {!finished ? (
           <div className="flex flex-1 flex-col">
             <p className="truncate text-sm text-accent">{started ? heading : `${lesson.title} · ${words.length} words`}</p>

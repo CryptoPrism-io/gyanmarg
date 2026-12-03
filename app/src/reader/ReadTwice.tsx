@@ -148,7 +148,7 @@ export default function ReadTwice({ moduleId, lesson, cards, onComplete, next, s
     : 'Read it again';
 
   return (
-    <div className="relative mx-auto flex h-full w-full max-w-2xl flex-col" data-testid="twice" data-phase={step.phase} data-card={step.card}>
+    <div className="r-col relative mx-auto flex h-full w-full flex-col" data-testid="twice" data-phase={step.phase} data-card={step.card}>
       <p className="flex justify-between gap-3 px-6 pt-16 text-sm text-ink-2 md:px-0" role="status">
         <span className="tabular-nums">{step.phase === 'end' ? lesson.title : `${step.card + 1} of ${cards.length}`}</span>
         <span className={running ? 'text-accent' : ''}>{status}</span>
