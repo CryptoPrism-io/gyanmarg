@@ -67,3 +67,13 @@ Each phase ends green (`tsc -b`, `npm run build`, smoke test) and measured with 
 ## Left to the builder
 
 Visual styling inside the existing dark gold brand (`gyanmarg-brand` skill). Exact skeleton shapes. Exact redirect targets for minor old routes.
+
+## Addendum, 3 Dec: reading modes and reader choices
+
+The owner picked these from ten live mockups (`~/polymind-reader-modes/index.html`). The reader offers each as a choice in Settings.
+
+- **Modes:** Reels (default), Book pages, One long article, Endless feed, Stories, Focus, Listen, Speed read. Not built: Key ideas, Chat tutor.
+- **Defaults:** quiz checks off, XP and streak on, celebrations off, auto-next on, endless on, text size 105%.
+- **Quizzes return as an option.** They are restored from git history (`bea7c8c^`) into a separate per-module quiz file that loads only when the reader turns quiz checks on. Lesson content stays quiz-free.
+- **Endless.** When a module ends, the reader continues into a related module, chosen from the same category first, then from modules the reader has started.
+- **Goal.** Keep people reading: every mode ends by flowing into the next lesson, never at a dead end.
