@@ -1,11 +1,8 @@
-// The core set the loader waits for: the titles index, the screen being opened, the Library's first
-// covers, and the module the reader will most likely open. Everything else is background.ts's job.
+// The core set the loader waits for: the titles index, the screen being opened, and the module the
+// reader will most likely open with its cover plate. The Library's shelves are type, so they need no images. Everything else is background.ts's job.
 // Only dynamic imports here, so the entry chunk stays vendor-only (scripts/check-entry-chunk.mjs).
 import { KEYS } from '@/state/keys';
 import { markCoreReady, setCoreProgress } from './loader';
-
-/** Library tiles visible without scrolling: two rows of four on desktop, four rows of two on a phone. */
-export const FIRST_SCREEN_COVERS = 8;
 
 export interface BootHints {
   /** The module in the URL (/m/:id...), else the last-read module. */
@@ -51,7 +48,7 @@ function routeChunk(pathname: string): Promise<unknown> | null {
 
 /** Loads the core set, reporting each finished piece to the loader. Never rejects; failures count as done. */
 export async function loadCore(hints: BootHints, pathname = location.pathname): Promise<void> {
-  const expected = 2 + FIRST_SCREEN_COVERS + (hints.focusModule ? 2 : 0);
+  const expected = 2 + (hints.focusModule ? 2 : 0);
   let done = 0;
   const pending: Promise<unknown>[] = [];
   const track = (p: Promise<unknown>) => {
@@ -63,18 +60,13 @@ export async function loadCore(hints: BootHints, pathname = location.pathname): 
   track(routeChunk(pathname) ?? Promise.resolve());
 
   // catalog brings the titles index with it.
-  const lookups = Promise.all([import('@/lib/catalog'), import('@/lib/moduleImages')]);
+  const lookups = Promise.all([import('@/lib/catalog'), import('@/lib/plates')]);
   await track(
-    lookups.then(([catalog, images]) => {
-      const covers = catalog.shelves
-        .flatMap((s) => s.modules.map((m) => m.id))
-        .filter(catalog.isReadable)
-        .slice(0, FIRST_SCREEN_COVERS);
-      for (const id of covers) track(preloadImage(images.getModuleImage(id)));
+    lookups.then(([catalog, plates]) => {
       const focus = hints.focusModule;
       if (focus && catalog.isReadable(focus)) {
         track(import('@/data/pathway-loader').then((l) => l.loadPathway(focus)));
-        track(preloadImage(images.getModuleImage(focus)));
+        track(preloadImage(plates.coverPlate(focus, document.documentElement.dataset.theme === 'light' ? 'light' : 'dark')));
       }
     }),
   );

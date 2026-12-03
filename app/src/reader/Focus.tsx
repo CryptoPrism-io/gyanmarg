@@ -26,7 +26,7 @@ function toThoughts(cards: Card[]): Thought[] {
 }
 
 /** Focus: one thought at a time in large type. Tap or press space for the next, tap the left edge to go back. */
-export default function Focus({ lesson, cards, onComplete, next, start }: ReaderLayoutProps) {
+export default function Focus({ moduleId, lesson, cards, onComplete, next, start }: ReaderLayoutProps) {
   const thoughts = useMemo(() => toThoughts(cards), [cards]);
   const [index, setIndex] = useState(() => Math.max(0, thoughts.findIndex((t) => t.card === cards[start])));
   const last = thoughts.length;
@@ -55,12 +55,12 @@ export default function Focus({ lesson, cards, onComplete, next, start }: Reader
       <div className="min-h-0 flex-1 cursor-pointer overflow-y-auto" onClick={onTap} data-testid="focus">
         {!thought ? (
           <div className="flex min-h-full flex-col justify-center px-6 py-10 md:px-0">
-            <EndCard lessonId={lesson.id} xpReward={lesson.xpReward} next={next} active={atEnd} />
+            <EndCard moduleId={moduleId} lesson={lesson} next={next} active={atEnd} />
           </div>
         ) : thought.block ? (
-          <div key={index} className="flex min-h-full flex-col justify-center px-6 py-16 motion-safe:animate-fade-in md:px-4">
-            {heading && <p className="mb-5 text-sm text-[var(--color-accent)]">{parseInline(heading)}</p>}
-            <div className="reader-prose font-serif text-[calc(1.5rem*var(--reader-scale))] leading-[1.45] text-text-primary md:text-[calc(1.875rem*var(--reader-scale))]">
+          <div key={index} className="flex min-h-full flex-col justify-center px-6 py-16 md:px-4">
+            {heading && <p className="mb-5 text-sm text-accent">{parseInline(heading)}</p>}
+            <div className="reader-prose text-[calc(1.5rem*var(--reader-scale))] leading-[1.45] text-ink md:text-[calc(1.875rem*var(--reader-scale))]">
               <Markdown content={thought.block} />
             </div>
           </div>
@@ -70,7 +70,7 @@ export default function Focus({ lesson, cards, onComplete, next, start }: Reader
           </div>
         )}
       </div>
-      <p className="pb-3 pt-1 text-center text-xs tabular-nums text-[var(--color-text-muted)]" aria-live="polite">
+      <p className="pb-3 pt-1 text-center text-xs tabular-nums text-ink-2" aria-live="polite">
         {atEnd ? 'Finished' : `${index + 1} of ${last}`}
         <span className="hidden md:inline"> · space for the next, left arrow to go back</span>
       </p>

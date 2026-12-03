@@ -1,279 +1,110 @@
 import { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+
+type Zone = 'control' | 'no-control';
 
 interface Item {
   text: string;
-  category: 'control' | 'no-control';
-  explanation: string;
+  category: Zone;
 }
 
 const items: Item[] = [
-  { text: 'Your thoughts', category: 'control', explanation: 'You choose what to focus on and how to interpret events' },
-  { text: 'Your reactions', category: 'control', explanation: 'You decide how to respond to any situation' },
-  { text: 'Your effort', category: 'control', explanation: 'You control how hard you work' },
-  { text: 'Your values', category: 'control', explanation: 'You choose what matters to you' },
-  { text: 'Other people\'s opinions', category: 'no-control', explanation: 'You cannot control what others think of you' },
-  { text: 'The weather', category: 'no-control', explanation: 'Nature follows its own course' },
-  { text: 'The past', category: 'no-control', explanation: 'What happened has already happened' },
-  { text: 'The economy', category: 'no-control', explanation: 'Market forces are beyond individual control' },
-  { text: 'Traffic', category: 'no-control', explanation: 'Other drivers make their own choices' },
-  { text: 'Your goals', category: 'control', explanation: 'You set your own objectives' },
+  { text: 'Your thoughts', category: 'control' },
+  { text: 'Your reactions', category: 'control' },
+  { text: 'Your effort', category: 'control' },
+  { text: 'Your values', category: 'control' },
+  { text: "Other people's opinions", category: 'no-control' },
+  { text: 'The weather', category: 'no-control' },
+  { text: 'The past', category: 'no-control' },
+  { text: 'The economy', category: 'no-control' },
+  { text: 'Traffic', category: 'no-control' },
+  { text: 'Your goals', category: 'control' },
 ];
 
+const ZONE_NAME: Record<Zone, string> = { control: 'Up to you', 'no-control': 'Not up to you' };
+
+/** Sort ten things into what is up to you and what is not, then check. */
 export function StoicDichotomy() {
-  const [selectedItem, setSelectedItem] = useState<Item | null>(null);
-  const [controlItems, setControlItems] = useState<string[]>([]);
-  const [noControlItems, setNoControlItems] = useState<string[]>([]);
-  const [unsortedItems, setUnsortedItems] = useState(items.map((i) => i.text));
-  const [showAnswer, setShowAnswer] = useState(false);
+  const [selected, setSelected] = useState<string | null>(null);
+  const [placed, setPlaced] = useState<Record<string, Zone>>({});
+  const [checked, setChecked] = useState(false);
+  const unsorted = items.filter((i) => !placed[i.text]);
+  const score = items.filter((i) => placed[i.text] === i.category).length;
 
-  const handleDrop = (item: string, zone: 'control' | 'no-control') => {
-    const itemData = items.find((i) => i.text === item);
-    if (!itemData) return;
-
-    setUnsortedItems((prev) => prev.filter((i) => i !== item));
-
-    if (zone === 'control') {
-      setControlItems((prev) => [...prev, item]);
-    } else {
-      setNoControlItems((prev) => [...prev, item]);
-    }
+  const place = (zone: Zone) => {
+    if (!selected) return;
+    setPlaced((p) => ({ ...p, [selected]: zone }));
+    setSelected(null);
   };
-
-  const checkScore = () => {
-    const correctControl = controlItems.filter(
-      (item) => items.find((i) => i.text === item)?.category === 'control'
-    ).length;
-    const correctNoControl = noControlItems.filter(
-      (item) => items.find((i) => i.text === item)?.category === 'no-control'
-    ).length;
-    return correctControl + correctNoControl;
-  };
-
   const reset = () => {
-    setControlItems([]);
-    setNoControlItems([]);
-    setUnsortedItems(items.map((i) => i.text));
-    setShowAnswer(false);
-    setSelectedItem(null);
+    setPlaced({});
+    setChecked(false);
+    setSelected(null);
   };
 
-  const isCorrect = (item: string, zone: 'control' | 'no-control') => {
-    const itemData = items.find((i) => i.text === item);
-    return itemData?.category === zone;
-  };
+  const chip = 'min-h-11 rounded-full border px-3 font-sans text-[14px] transition-colors';
 
   return (
-    <div className="relative overflow-hidden rounded-2xl bg-[var(--viz-bg)]">
-      {/* Dark Glassmorphism background - 88% transparent */}
-      <div className="absolute inset-0 bg-gradient-to-br from-black/[0.12] via-black/[0.08] to-black/[0.05] backdrop-blur-md" />
-      <div className="absolute inset-0 bg-gradient-to-br from-blue-500/[0.03] via-transparent to-cyan-500/[0.02]" />
-      <div className="absolute inset-0 border border-[var(--viz-border-light)] rounded-2xl" />
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[var(--viz-line)] to-transparent" />
+    <div className="w-full max-w-lg border-t border-rule pt-5">
+      <h3 className="text-[22px] font-medium text-ink">The dichotomy of control</h3>
+      <blockquote className="mt-2 italic text-ink-2">
+        &ldquo;Make the best use of what is in your power, and take the rest as it happens.&rdquo;
+        <cite className="mt-1 block not-italic">Epictetus</cite>
+      </blockquote>
 
-      <div className="relative z-10 p-5">
-        <div className="flex flex-col items-center gap-5">
-          {/* Title */}
-          <div className="text-center">
-            <h3 className="text-sm font-bold text-blue-400">The Dichotomy of Control</h3>
-            <p className="text-[10px] text-[var(--viz-muted)]">The foundation of Stoic wisdom</p>
-          </div>
-
-          {/* Quote */}
-          <div className="relative overflow-hidden w-full max-w-xs p-3 rounded-xl">
-            <div className="absolute inset-0 bg-gradient-to-br from-blue-500/[0.08] via-blue-500/[0.04] to-transparent" />
-            <div className="absolute inset-0 border border-blue-500/20 rounded-xl" />
-            <div className="relative z-10">
-              <p className="text-xs text-blue-400 italic text-center">
-                "Make the best use of what is in your power, and take the rest as it happens."
-              </p>
-              <p className="text-[10px] text-[var(--viz-muted)] text-center mt-1">— Epictetus</p>
-            </div>
-          </div>
-
-          {/* Two zones */}
-          <div className="w-full max-w-xs grid grid-cols-2 gap-3">
-            {/* In Your Control */}
-            <div className="relative overflow-hidden p-3 rounded-xl min-h-[140px]">
-              <div className="absolute inset-0 bg-gradient-to-br from-green-500/[0.08] via-green-500/[0.04] to-transparent" />
-              <div className="absolute inset-0 border border-green-500/20 rounded-xl" />
-              <div className="relative z-10">
-                <p className="text-[10px] text-green-400 font-bold text-center mb-2">✅ IN YOUR CONTROL</p>
-                <div className="space-y-1">
-                  {controlItems.map((item) => (
-                    <motion.div
-                      key={item}
-                      initial={{ scale: 0.8, opacity: 0 }}
-                      animate={{ scale: 1, opacity: 1 }}
-                      className={`p-1.5 rounded text-[9px] text-center ${
-                        showAnswer
-                          ? isCorrect(item, 'control')
-                            ? 'bg-green-500/30 text-green-300'
-                            : 'bg-red-500/30 text-red-300'
-                          : 'bg-green-500/20 text-green-300'
-                      }`}
-                    >
-                      {item}
-                    </motion.div>
-                  ))}
-                </div>
-              </div>
-            </div>
-
-            {/* Not in Your Control */}
-            <div className="relative overflow-hidden p-3 rounded-xl min-h-[140px]">
-              <div className="absolute inset-0 bg-[var(--viz-tile)] backdrop-blur-sm" />
-              <div className="absolute inset-0 border border-[var(--viz-border)] rounded-xl" />
-              <div className="relative z-10">
-                <p className="text-[10px] text-[var(--viz-muted)] font-bold text-center mb-2">❌ NOT IN YOUR CONTROL</p>
-                <div className="space-y-1">
-                  {noControlItems.map((item) => (
-                    <motion.div
-                      key={item}
-                      initial={{ scale: 0.8, opacity: 0 }}
-                      animate={{ scale: 1, opacity: 1 }}
-                      className={`p-1.5 rounded text-[9px] text-center ${
-                        showAnswer
-                          ? isCorrect(item, 'no-control')
-                            ? 'bg-green-500/30 text-green-300'
-                            : 'bg-red-500/30 text-red-300'
-                          : 'bg-gray-500/20 text-[var(--viz-secondary)]'
-                      }`}
-                    >
-                      {item}
-                    </motion.div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Unsorted items */}
-          {unsortedItems.length > 0 && (
-            <div className="w-full max-w-xs">
-              <p className="text-[10px] text-[var(--viz-muted)] mb-2 text-center">Click an item, then choose a category:</p>
-              <div className="flex flex-wrap gap-1.5 justify-center">
-                {unsortedItems.map((item) => (
-                  <motion.button
-                    key={item}
-                    onClick={() => setSelectedItem(items.find((i) => i.text === item) || null)}
-                    className={`px-2 py-1 rounded text-[10px] border transition-all ${
-                      selectedItem?.text === item
-                        ? 'bg-amber-500/20 border-amber-500 text-amber-400'
-                        : 'bg-[var(--viz-tile)] border-[var(--viz-border)] text-[var(--viz-muted)] hover:border-[var(--viz-border-light)] hover:bg-[var(--viz-tile)]'
-                    }`}
-                    whileHover={{ scale: 1.02 }}
-                    whileTap={{ scale: 0.98 }}
-                  >
-                    {item}
-                  </motion.button>
+      <div className="mt-5 grid grid-cols-2 gap-6">
+        {(['control', 'no-control'] as const).map((zone) => (
+          <section key={zone} aria-label={ZONE_NAME[zone]} className="min-h-[9rem] border-t border-accent pt-2">
+            <h4 className="italic text-accent">{ZONE_NAME[zone]}</h4>
+            <ul className="mt-1">
+              {items
+                .filter((i) => placed[i.text] === zone)
+                .map((i) => (
+                  <li key={i.text} className="border-b border-rule py-1.5 text-[15px] text-ink">
+                    {i.text}
+                    {checked && <span className="ml-2 font-sans text-[13px] text-ink-2">{i.category === zone ? 'right' : 'not quite'}</span>}
+                  </li>
                 ))}
-              </div>
-            </div>
-          )}
-
-          {/* Sorting buttons */}
-          {selectedItem && (
-            <div className="flex gap-2">
-              <button
-                onClick={() => {
-                  handleDrop(selectedItem.text, 'control');
-                  setSelectedItem(null);
-                }}
-                className="relative overflow-hidden px-4 py-2 rounded-lg text-xs text-green-400">
-                <div className="absolute inset-0 bg-gradient-to-br from-green-500/[0.15] via-green-500/[0.08] to-transparent" />
-                <div className="absolute inset-0 border border-green-500/30 rounded-lg" />
-                <span className="relative z-10">✅ In Control</span>
-              </button>
-              <button
-                onClick={() => {
-                  handleDrop(selectedItem.text, 'no-control');
-                  setSelectedItem(null);
-                }}
-                className="relative overflow-hidden px-4 py-2 rounded-lg text-xs text-[var(--viz-muted)]">
-                <div className="absolute inset-0 bg-[var(--viz-tile)]" />
-                <div className="absolute inset-0 border border-[var(--viz-border-light)] rounded-lg" />
-                <span className="relative z-10">❌ Not in Control</span>
-              </button>
-            </div>
-          )}
-
-          {/* Check/Reset buttons */}
-          {unsortedItems.length === 0 && (
-            <div className="flex gap-2">
-              {!showAnswer ? (
-                <button
-                  onClick={() => setShowAnswer(true)}
-                  className="relative overflow-hidden px-4 py-2 rounded-lg text-xs text-blue-400">
-                  <div className="absolute inset-0 bg-gradient-to-br from-blue-500/[0.15] via-blue-500/[0.08] to-transparent" />
-                  <div className="absolute inset-0 border border-blue-500/30 rounded-lg" />
-                  <span className="relative z-10">Check Answers</span>
-                </button>
-              ) : (
-                <div className="text-center">
-                  <p className="text-lg font-bold text-blue-400 mb-2">
-                    Score: {checkScore()}/{items.length}
-                  </p>
-                  <button
-                    onClick={reset}
-                    className="relative overflow-hidden px-4 py-2 rounded-lg text-xs text-[var(--viz-secondary)]">
-                    <div className="absolute inset-0 bg-[var(--viz-tile)]" />
-                    <div className="absolute inset-0 border border-[var(--viz-border)] rounded-lg" />
-                    <span className="relative z-10">Try Again</span>
-                  </button>
-                </div>
-              )}
-            </div>
-          )}
-
-          {/* The lesson */}
-          <AnimatePresence>
-            {showAnswer && (
-              <motion.div
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                className="w-full max-w-xs space-y-2"
-              >
-                <div className="relative overflow-hidden p-3 rounded-xl">
-                  <div className="absolute inset-0 bg-gradient-to-br from-green-500/[0.08] via-green-500/[0.04] to-transparent" />
-                  <div className="absolute inset-0 border border-green-500/20 rounded-xl" />
-                  <div className="relative z-10">
-                    <p className="text-[10px] text-green-400 font-medium">Focus on what you control:</p>
-                    <p className="text-[10px] text-[var(--viz-muted)]">
-                      Your thoughts, values, goals, reactions, and effort
-                    </p>
-                  </div>
-                </div>
-                <div className="relative overflow-hidden p-3 rounded-xl">
-                  <div className="absolute inset-0 bg-[var(--viz-tile)]" />
-                  <div className="absolute inset-0 border border-[var(--viz-border)] rounded-xl" />
-                  <div className="relative z-10">
-                    <p className="text-[10px] text-[var(--viz-muted)] font-medium">Accept what you cannot:</p>
-                    <p className="text-[10px] text-[var(--viz-muted)]">
-                      Others' opinions, external events, the past, circumstances
-                    </p>
-                  </div>
-                </div>
-              </motion.div>
-            )}
-          </AnimatePresence>
-
-          {/* Key insight */}
-          <div className="relative overflow-hidden rounded-xl p-4 max-w-xs">
-            <div className="absolute inset-0 bg-[var(--viz-tile)] backdrop-blur-sm" />
-            <div className="absolute inset-0 border border-[var(--viz-border)] rounded-xl" />
-            <div className="relative z-10">
-              <p className="text-xs text-[var(--viz-muted)] leading-relaxed">
-                <span className="text-blue-400 font-medium">Marcus Aurelius:</span> "You have power over
-                your mind—not outside events. Realize this, and you will find strength. Waste no more
-                time arguing about what a good man should be. Be one."
-              </p>
-            </div>
-          </div>
-
-          <p className="text-[10px] text-gray-600">From Meditations & The Daily Stoic</p>
-        </div>
+            </ul>
+          </section>
+        ))}
       </div>
+
+      {unsorted.length > 0 ? (
+        <div className="mt-5">
+          <p className="mb-2 italic text-ink-2">Pick one, then say whose it is.</p>
+          <div className="flex flex-wrap gap-1.5">
+            {unsorted.map((i) => (
+              <button
+                key={i.text}
+                type="button"
+                aria-pressed={selected === i.text}
+                onClick={() => setSelected(i.text)}
+                className={`${chip} ${selected === i.text ? 'border-accent bg-surface-2 text-ink' : 'border-rule text-ink-2 hover:border-accent hover:text-ink'}`}
+              >
+                {i.text}
+              </button>
+            ))}
+          </div>
+          <div className="mt-4 flex gap-2">
+            <button type="button" className="btn" disabled={!selected} onClick={() => place('control')}>Up to me</button>
+            <button type="button" className="btn btn-ghost" disabled={!selected} onClick={() => place('no-control')}>Not up to me</button>
+          </div>
+        </div>
+      ) : checked ? (
+        <div className="mt-5">
+          <p className="text-[18px] text-ink">
+            {score} of {items.length} in the right place.
+          </p>
+          <p className="mt-2 text-ink-2">Up to you: your thoughts, values, goals, reactions and effort. The rest you meet as it comes.</p>
+          <button type="button" className="btn btn-ghost mt-4" onClick={reset}>Try again</button>
+        </div>
+      ) : (
+        <button type="button" className="btn mt-5" onClick={() => setChecked(true)}>Check my answers</button>
+      )}
+
+      <p className="mt-6 border-t border-rule pt-3 italic text-ink-2">
+        &ldquo;You have power over your mind, not outside events. Realize this, and you will find strength.&rdquo; Marcus Aurelius
+      </p>
     </div>
   );
 }

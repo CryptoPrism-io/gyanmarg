@@ -1,6 +1,7 @@
 import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useState } from 'react';
 import { Link, Outlet, useLocation, useMatch, useOutletContext } from 'react-router-dom';
 import { Flame, Search, Settings as SettingsIcon } from 'lucide-react';
+import { useThemeChoice } from './theme';
 import { ErrorBoundary } from '@/components/atoms/ErrorBoundary';
 import { liveStreak } from '@/state/migrate';
 import { usePrefs } from '@/state/prefs';
@@ -17,10 +18,10 @@ export const useShell = (): ShellContext => useOutletContext<ShellContext>();
 
 function ScreenFallback() {
   return (
-    <div className="mx-auto w-full max-w-6xl animate-pulse px-5 pt-8 md:px-8" aria-busy="true" aria-label="Loading">
-      <div className="mb-6 h-8 w-40 rounded bg-white/[0.06]" />
-      <div className="mb-3 h-4 w-3/4 rounded bg-white/[0.06]" />
-      <div className="h-4 w-1/2 rounded bg-white/[0.06]" />
+    <div className="mx-auto w-full max-w-6xl animate-pulse px-5 pt-8 motion-reduce:animate-none md:px-8" aria-busy="true" aria-label="Loading">
+      <div className="mb-6 h-8 w-40 bg-surface-2" />
+      <div className="mb-3 h-4 w-3/4 bg-surface-2" />
+      <div className="h-4 w-1/2 bg-surface-2" />
     </div>
   );
 }
@@ -35,10 +36,12 @@ export function Shell() {
   const openSearch = useCallback(() => setSearchingOn(window.location.pathname), []);
   const closeSearch = useCallback(() => setSearchingOn(null), []);
 
+  useThemeChoice();
   const xp = useProgress((s) => s.xp);
   const streak = useProgress((s) => liveStreak(s.streak, new Date()));
   const showXp = usePrefs((s) => s.reader.showXp);
   const showStreak = usePrefs((s) => s.reader.showStreak);
+  const stats = [showStreak && streak > 0 && `${streak} ${streak === 1 ? 'day' : 'days'}`, showXp && `${xp.toLocaleString()} XP`].filter(Boolean).join(', ');
 
   // Every screen opens at its top. Without this a module opened from far down the Library starts mid-page.
   useLayoutEffect(() => {
@@ -58,36 +61,32 @@ export function Shell() {
 
 
   const context: ShellContext = { openSearch };
-  const iconButton = 'grid h-11 w-11 place-items-center rounded-full text-[var(--color-text-muted)] transition-colors hover:bg-white/[0.06] hover:text-text-primary';
 
   return (
-    <div className={reading ? 'h-dvh overflow-hidden bg-base' : 'min-h-dvh bg-base'}>
-      <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded focus:bg-elevated focus:px-3 focus:py-2 focus:text-sm">
+    <div className={reading ? 'h-dvh overflow-hidden bg-bg' : 'min-h-dvh bg-bg'}>
+      <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:bg-surface focus:px-3 focus:py-2 focus:text-sm">
         Skip to content
       </a>
       {!reading && (
-        <header className="sticky top-0 z-30 border-b border-white/[0.07] bg-base/95 backdrop-blur-sm">
+        <header className="sticky top-0 z-30 border-b border-rule bg-bg">
           <div className="mx-auto flex h-14 w-full max-w-6xl items-center gap-1 pl-5 pr-2 md:px-8">
-            <Link to="/" className="mr-auto flex min-h-11 items-center font-display text-[17px] font-semibold tracking-[0.14em] text-[var(--color-accent)]">
-              POLYMIND
+            <Link to="/" className="wordmark mr-auto inline-flex min-h-11 items-center text-[21px] font-medium text-ink">
+              Polymind
             </Link>
-            {(showXp || (showStreak && streak > 0)) && (
-              <p className="mr-1 flex items-center gap-3 text-[13px] tabular-nums text-[var(--color-text-muted)]" data-testid="header-stats">
-                {showStreak && streak > 0 && (
-                  <span className="inline-flex items-center gap-1" title={`${streak} day streak`}>
-                    <Flame size={14} aria-hidden />
-                    <span>{streak}</span>
-                    <span className="sr-only">day streak</span>
-                  </span>
-                )}
-                {showXp && <span>{xp.toLocaleString()} XP</span>}
-              </p>
-            )}
-            <button type="button" onClick={openSearch} aria-label="Search" aria-keyshortcuts="Control+K Meta+K" className={iconButton}>
-              <Search size={19} aria-hidden />
+            <Link
+              to="/you"
+              data-testid="header-stats"
+              aria-label={stats ? `You: ${stats}` : 'You'}
+              className="pill mr-1 inline-flex min-h-11 items-center gap-1.5 rounded-full border border-rule px-3 font-sans text-[13px] tabular-nums text-ink-2"
+            >
+              {showStreak && streak > 0 && <Flame size={15} className="text-accent" aria-hidden />}
+              <span>{stats || 'You'}</span>
+            </Link>
+            <button type="button" onClick={openSearch} aria-label="Search" aria-keyshortcuts="Control+K Meta+K" className="icon-btn">
+              <Search size={19} strokeWidth={1.6} aria-hidden />
             </button>
-            <Link to="/settings" aria-label="Settings" className={iconButton}>
-              <SettingsIcon size={19} aria-hidden />
+            <Link to="/settings" aria-label="Settings" className="icon-btn">
+              <SettingsIcon size={19} strokeWidth={1.6} aria-hidden />
             </Link>
           </div>
         </header>

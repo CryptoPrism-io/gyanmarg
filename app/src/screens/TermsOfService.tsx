@@ -3,22 +3,22 @@ import { Link } from 'react-router-dom';
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="mb-10">
-      <h2 className="text-lg font-semibold text-amber-400 mb-3 pb-2 border-b border-white/10">
+      <h2 className="text-lg font-semibold text-accent mb-3 pb-2 border-b border-rule">
         {title}
       </h2>
-      <div className="space-y-3 text-gray-300 leading-relaxed text-sm">{children}</div>
+      <div className="space-y-3 text-ink-2 leading-relaxed text-sm">{children}</div>
     </section>
   );
 }
 
 export function TermsOfService() {
   return (
-    <div className="text-white">
+    <div className="text-ink">
       <article className="max-w-3xl mx-auto px-6 py-12">
         <div className="mb-10">
-          <h1 className="text-3xl font-display font-bold text-white mb-2">Terms of Service</h1>
-          <p className="text-gray-400 text-sm">Last updated: April 2026</p>
-          <p className="text-gray-400 text-sm mt-1">
+          <h1 className="text-3xl font-normal text-ink mb-2">Terms of Service</h1>
+          <p className="text-ink-2 text-sm">Last updated: April 2026</p>
+          <p className="text-ink-2 text-sm mt-1">
             Trinetry Infotech Pvt Ltd &mdash; 206 Gulmohar Center Point, Viman Nagar, Pune 411014, Maharashtra, India
           </p>
         </div>
@@ -33,7 +33,7 @@ export function TermsOfService() {
           <p>
             By creating an account, accessing, or using Polymind, you confirm that you have read,
             understood, and agree to be bound by these Terms and our{' '}
-            <Link to="/privacy" className="text-amber-400 hover:text-amber-300 transition">Privacy Policy</Link>.
+            <Link to="/privacy" className="text-accent hover:underline transition">Privacy Policy</Link>.
             If you do not agree to these Terms, please do not use the Platform.
           </p>
           <p>
@@ -81,24 +81,24 @@ export function TermsOfService() {
           <p>Polymind offers the following access tiers:</p>
 
           <div className="space-y-4 mt-3">
-            <div className="bg-white/5 border border-white/10 rounded-xl p-4">
-              <p className="text-white font-medium">Free Tier</p>
-              <p className="text-gray-400 mt-1">
+            <div className="bg-ink/5 border border-rule p-4">
+              <p className="text-ink font-medium">Free Tier</p>
+              <p className="text-ink-2 mt-1">
                 Access to introductory lessons and limited content across all modules. No payment required.
               </p>
             </div>
 
-            <div className="bg-amber-500/5 border border-amber-500/20 rounded-xl p-4">
-              <p className="text-white font-medium">Per-Module Access &mdash; &#8377;99 (one-time)</p>
-              <p className="text-gray-400 mt-1">
+            <div className="bg-accent/5 border border-rule p-4">
+              <p className="text-ink font-medium">Per-Module Access &mdash; &#8377;99 (one-time)</p>
+              <p className="text-ink-2 mt-1">
                 A single one-time payment of &#8377;99 unlocks permanent, lifetime access to all content
                 within a specific module. The purchase is non-subscription and does not auto-renew.
               </p>
             </div>
 
-            <div className="bg-amber-500/5 border border-amber-500/20 rounded-xl p-4">
-              <p className="text-white font-medium">Lifetime Access &mdash; &#8377;999 (one-time)</p>
-              <p className="text-gray-400 mt-1">
+            <div className="bg-accent/5 border border-rule p-4">
+              <p className="text-ink font-medium">Lifetime Access &mdash; &#8377;999 (one-time)</p>
+              <p className="text-ink-2 mt-1">
                 A single one-time payment of &#8377;999 unlocks permanent, lifetime access to all current
                 and future modules on the Platform. The purchase is non-subscription and does not auto-renew.
               </p>
@@ -129,20 +129,20 @@ export function TermsOfService() {
         </Section>
 
         <Section title="6. Refund Policy">
-          <div className="bg-white/5 border border-amber-500/30 rounded-xl p-4">
-            <p className="text-white font-semibold text-base mb-2">21-Day Money-Back Guarantee</p>
+          <div className="bg-ink/5 border border-accent p-4">
+            <p className="text-ink font-semibold text-base mb-2">21-Day Money-Back Guarantee</p>
             <p>
               We stand behind the quality of our content. If you are not satisfied with your purchase
-              for any reason, you may request a full refund within <strong className="text-white">21 days</strong> of
+              for any reason, you may request a full refund within <strong className="text-ink">21 days</strong> of
               the original purchase date. No questions asked.
             </p>
           </div>
 
-          <p className="mt-4"><strong className="text-white">How to Request a Refund:</strong></p>
+          <p className="mt-4"><strong className="text-ink">How to Request a Refund:</strong></p>
           <ul className="list-disc list-inside space-y-1 pl-2">
             <li>
               Email{' '}
-              <a href="mailto:yogesh.sahu@trinetryinfotech.com" className="text-amber-400 hover:text-amber-300 transition">
+              <a href="mailto:yogesh.sahu@trinetryinfotech.com" className="text-accent hover:underline transition">
                 yogesh.sahu@trinetryinfotech.com
               </a>{' '}
               with the subject line &ldquo;Refund Request&rdquo;
@@ -151,7 +151,7 @@ export function TermsOfService() {
             <li>Refunds will be credited to the original payment method within 5&ndash;10 business days, subject to Razorpay&rsquo;s processing timelines</li>
           </ul>
 
-          <p className="mt-3"><strong className="text-white">Conditions:</strong></p>
+          <p className="mt-3"><strong className="text-ink">Conditions:</strong></p>
           <ul className="list-disc list-inside space-y-1 pl-2">
             <li>Refund requests must be submitted within 21 days of purchase</li>
             <li>Requests submitted after 21 days will not be eligible for a refund</li>
@@ -299,12 +299,12 @@ export function TermsOfService() {
             For questions, concerns, or disputes relating to these Terms, or to request a refund,
             please contact:
           </p>
-          <div className="bg-white/5 border border-white/10 rounded-xl p-4 mt-3">
-            <p className="text-white font-medium">Trinetry Infotech Pvt Ltd</p>
-            <p className="text-gray-300 mt-1">206 Gulmohar Center Point, Viman Nagar, Pune 411014, Maharashtra, India</p>
+          <div className="bg-ink/5 border border-rule p-4 mt-3">
+            <p className="text-ink font-medium">Trinetry Infotech Pvt Ltd</p>
+            <p className="text-ink-2 mt-1">206 Gulmohar Center Point, Viman Nagar, Pune 411014, Maharashtra, India</p>
             <p className="mt-2">
-              <strong className="text-white">Email:</strong>{' '}
-              <a href="mailto:yogesh.sahu@trinetryinfotech.com" className="text-amber-400 hover:text-amber-300 transition">
+              <strong className="text-ink">Email:</strong>{' '}
+              <a href="mailto:yogesh.sahu@trinetryinfotech.com" className="text-accent hover:underline transition">
                 yogesh.sahu@trinetryinfotech.com
               </a>
             </p>
@@ -312,9 +312,9 @@ export function TermsOfService() {
         </Section>
 
         {/* Footer links */}
-        <div className="mt-12 pt-8 border-t border-white/10 flex flex-wrap gap-4 text-sm text-gray-500">
-          <Link to="/" className="hover:text-gray-300 transition">Home</Link>
-          <Link to="/privacy" className="hover:text-gray-300 transition">Privacy Policy</Link>
+        <div className="mt-12 pt-8 border-t border-rule flex flex-wrap gap-4 text-sm text-ink-2">
+          <Link to="/" className="hover:text-ink-2 transition">Home</Link>
+          <Link to="/privacy" className="hover:text-ink-2 transition">Privacy Policy</Link>
           <span>Trinetry Infotech Pvt Ltd &copy; {new Date().getFullYear()}</span>
         </div>
       </article>

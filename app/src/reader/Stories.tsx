@@ -1,5 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { useTheme } from '@/app/theme';
+import { lessonIdsOf, moduleById } from '@/lib/catalog';
+import { coverPlate } from '@/lib/plates';
 import { EndCard } from './EndCard';
 import { useHeld, useReportCard } from './session';
 import { Slide } from './slides';
@@ -34,7 +37,7 @@ function usePageHidden(): boolean {
 }
 
 /** Stories: tap right to go on, left to go back. Each slide plays for six seconds; holding pauses it. */
-export default function Stories({ lesson, cards, onComplete, next, start }: ReaderLayoutProps) {
+export default function Stories({ moduleId, lesson, cards, onComplete, next, start }: ReaderLayoutProps) {
   const [index, setIndex] = useState(start);
   const [held, setHeld] = useState(false);
   const press = useRef<{ x: number; y: number; at: number } | null>(null);
@@ -75,10 +78,19 @@ export default function Stories({ lesson, cards, onComplete, next, start }: Read
   };
 
   const card = cards[index];
+  const theme = useTheme();
 
   return (
     <div className="relative mx-auto flex h-full w-full max-w-2xl flex-col">
       <StoryBars count={last + 1} index={index} playing={playing} reduced={reduced} onDone={() => go(1)} />
+      <p className="flex items-center gap-2.5 px-4 pb-2 font-sans text-[13.5px] text-ink-2 md:px-0">
+        <span className="plate w-7 shrink-0" style={{ outlineOffset: 1 }}>
+          <img src={coverPlate(moduleId, theme)} alt="" width={28} height={35} decoding="async" />
+        </span>
+        <span>
+          <b className="font-semibold text-ink">{moduleById.get(moduleId)?.title}</b> lesson {lessonIdsOf(moduleId).indexOf(lesson.id) + 1}
+        </span>
+      </p>
       <p className="sr-only" aria-live="polite">{atEnd ? 'Lesson finished' : `Slide ${index + 1} of ${last + 1}`}</p>
 
       <div
@@ -91,20 +103,20 @@ export default function Stories({ lesson, cards, onComplete, next, start }: Read
         data-testid="stories"
       >
         {card ? (
-          <Slide key={card.id} card={card} meta={`${lesson.duration} min read`} />
+          <Slide key={card.id} card={card} meta={`${lesson.duration} min read`} look="story" />
         ) : (
           <div className="flex flex-1 flex-col justify-center px-6 py-10 md:px-0">
-            <EndCard lessonId={lesson.id} xpReward={lesson.xpReward} next={next} active={atEnd} />
+            <EndCard moduleId={moduleId} lesson={lesson} next={next} active={atEnd} />
           </div>
         )}
       </div>
 
       <div className="flex items-center justify-between px-2 pb-2">
-        <button type="button" aria-label="Previous card" disabled={index === 0} onClick={() => go(-1)} className="grid h-11 w-11 place-items-center rounded-full text-[var(--color-text-muted)] hover:text-text-primary disabled:opacity-30">
+        <button type="button" aria-label="Previous card" disabled={index === 0} onClick={() => go(-1)} className="icon-btn">
           <ChevronLeft size={20} aria-hidden />
         </button>
-        <span className="text-xs text-[var(--color-text-muted)]">{held && !reduced ? 'Paused' : reduced ? 'Tap to go on' : ''}</span>
-        <button type="button" aria-label="Next card" disabled={atEnd} onClick={() => go(1)} className="grid h-11 w-11 place-items-center rounded-full text-[var(--color-text-muted)] hover:text-text-primary disabled:opacity-30">
+        <span className="font-sans text-[12.5px] text-ink-2">{held && !reduced ? 'Paused' : 'Tap left to go back, right for more'}</span>
+        <button type="button" aria-label="Next card" disabled={atEnd} onClick={() => go(1)} className="icon-btn">
           <ChevronRight size={20} aria-hidden />
         </button>
       </div>
@@ -114,7 +126,7 @@ export default function Stories({ lesson, cards, onComplete, next, start }: Read
 
 /** The playing bar is a CSS animation, so a slide plays without re-rendering the card sixty times a second. */
 function StoryBars({ count, index, playing, reduced, onDone }: { count: number; index: number; playing: boolean; reduced: boolean; onDone: () => void }) {
-  const fill = 'block h-full origin-left bg-[var(--color-accent)]';
+  const fill = 'block h-full origin-left bg-accent';
   const current = reduced ? (
     <span className={fill} />
   ) : (
@@ -123,18 +135,18 @@ function StoryBars({ count, index, playing, reduced, onDone }: { count: number; 
   // Long lessons get one bar: a hundred segments would each be a pixel wide on a phone.
   if (count > 24) {
     return (
-      <div className="flex px-14 pb-2 pt-5 md:px-16" aria-hidden>
+      <div className="flex px-4 pb-3 pt-3 md:px-0" aria-hidden>
         <span className="absolute h-0 w-0 overflow-hidden">{current}</span>
-        <span className="h-[3px] w-full overflow-hidden rounded-full bg-white/[0.12]">
-          <span className="block h-full origin-left bg-[var(--color-accent)] transition-transform motion-reduce:transition-none" style={{ transform: `scaleX(${(index + 1) / count})` }} />
+        <span className="h-[2px] w-full overflow-hidden bg-rule">
+          <span className="block h-full origin-left bg-accent transition-transform motion-reduce:transition-none" style={{ transform: `scaleX(${(index + 1) / count})` }} />
         </span>
       </div>
     );
   }
   return (
-    <div className="flex gap-1 px-14 pb-2 pt-5 md:px-16" aria-hidden>
+    <div className="flex gap-1 px-4 pb-3 pt-3 md:px-0" aria-hidden>
       {Array.from({ length: count }, (_, i) => (
-        <span key={i} className="h-[3px] flex-1 overflow-hidden rounded-full bg-white/[0.12]">
+        <span key={i} className="h-[2px] flex-1 overflow-hidden bg-rule">
           {i < index ? <span className={fill} /> : i === index ? current : null}
         </span>
       ))}

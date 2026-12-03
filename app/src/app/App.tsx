@@ -7,6 +7,7 @@ import { Shell } from './Shell';
 const Library = lazy(() => import('@/screens/Library').then((m) => ({ default: m.Library })));
 const Module = lazy(() => import('@/screens/Module').then((m) => ({ default: m.Module })));
 const Reader = lazy(() => import('@/screens/Reader').then((m) => ({ default: m.Reader })));
+const You = lazy(() => import('@/screens/You').then((m) => ({ default: m.You })));
 const Settings = lazy(() => import('@/screens/Settings').then((m) => ({ default: m.Settings })));
 const PrivacyPolicy = lazy(() => import('@/screens/PrivacyPolicy').then((m) => ({ default: m.PrivacyPolicy })));
 const TermsOfService = lazy(() => import('@/screens/TermsOfService').then((m) => ({ default: m.TermsOfService })));
@@ -47,6 +48,7 @@ export function App() {
             <Route path="/" element={<Library />} />
             <Route path="/m/:moduleId" element={<Module />} />
             <Route path="/m/:moduleId/:lessonId" element={<Reader />} />
+            <Route path="/you" element={<You />} />
             <Route path="/settings" element={<Settings />} />
             <Route path="/privacy" element={<PrivacyPolicy />} />
             <Route path="/terms" element={<TermsOfService />} />

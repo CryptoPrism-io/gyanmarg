@@ -30,7 +30,7 @@ type Step = { card: number; visit: number } & ({ phase: 'flash'; word: number } 
 
 /** Cards to look at rather than read in a line skip the fast pass. */
 const looksAt = (card: Card) =>
-  card.type === 'table' || card.type === 'quote' || card.type === 'quiz' || card.type === 'visualization' || Boolean(card.image) || /!\[/.test(card.content);
+  card.type === 'table' || card.type === 'quote' || card.type === 'quiz' || card.type === 'visualization' || Boolean(card.levelId) || /!\[/.test(card.content);
 
 const holdSeconds = (words: number, review: ReviewSeconds) =>
   review === 'auto' ? clamp(2.5 + (0.25 * words) / 10, { min: 3, max: 10 }) : clamp(review, READER_LIMITS.reviewSeconds);
@@ -81,14 +81,14 @@ function HoldBar({ ms, running, onDone }: { ms: number; running: boolean; onDone
   }, [ms, running]);
 
   return (
-    <div className="h-[3px] overflow-hidden rounded-full bg-white/[0.08]" aria-hidden data-testid="twice-countdown">
-      <div ref={bar} className="h-full origin-left bg-[var(--color-accent)]" style={{ transform: 'scaleX(0)' }} />
+    <div className="h-[3px] overflow-hidden rounded-full bg-ink/[0.08]" aria-hidden data-testid="twice-countdown">
+      <div ref={bar} className="h-full origin-left bg-accent" style={{ transform: 'scaleX(0)' }} />
     </div>
   );
 }
 
 /** Read twice: each card flashes by word by word, then stays up whole for a short review, then the next card comes. */
-export default function ReadTwice({ lesson, cards, onComplete, next, start }: ReaderLayoutProps) {
+export default function ReadTwice({ moduleId, lesson, cards, onComplete, next, start }: ReaderLayoutProps) {
   const { wpm, reviewSeconds } = usePrefs((s) => s.reader);
   const plans = useMemo(() => cards.map((card) => planOf(card, reviewSeconds)), [cards, reviewSeconds]);
   const [step, setStep] = useState<Step>(() => enter(plans, start, 0));
@@ -146,22 +146,22 @@ export default function ReadTwice({ lesson, cards, onComplete, next, start }: Re
 
   return (
     <div className="relative mx-auto flex h-full w-full max-w-2xl flex-col" data-testid="twice" data-phase={step.phase} data-card={step.card}>
-      <p className="flex justify-between gap-3 px-6 pt-16 text-sm text-[var(--color-text-muted)] md:px-0" role="status">
+      <p className="flex justify-between gap-3 px-6 pt-16 text-sm text-ink-2 md:px-0" role="status">
         <span className="tabular-nums">{step.phase === 'end' ? lesson.title : `${step.card + 1} of ${cards.length}`}</span>
-        <span className={running ? 'text-[var(--color-accent)]' : ''}>{status}</span>
+        <span className={running ? 'text-accent' : ''}>{status}</span>
       </p>
 
       <div className="relative flex min-h-0 flex-1 select-none flex-col overflow-y-auto" onPointerDown={onPointerDown} onPointerUp={onPointerUp} onPointerCancel={() => (press.current = null)}>
         {step.phase === 'end' ? (
           <div className="flex flex-1 flex-col justify-center gap-6 px-6 py-10 md:px-0">
-            <EndCard lessonId={lesson.id} xpReward={lesson.xpReward} next={next} active />
+            <EndCard moduleId={moduleId} lesson={lesson} next={next} active />
           </div>
         ) : step.phase === 'flash' ? (
           <div className="flex flex-1 flex-col justify-center px-6 md:px-0">
-            <p className="mb-8 truncate text-center text-sm text-[var(--color-accent)]">{card.title || card.kicker || lesson.title}</p>
+            <p className="mb-8 truncate text-center text-sm text-accent">{card.title || card.kicker || lesson.title}</p>
             <RsvpWord word={plan.words[step.word]} />
-            <div className="mx-auto mt-8 h-[2px] w-24 bg-white/[0.06]" aria-hidden>
-              <div className="h-full origin-left bg-[var(--color-accent-dim)]" style={{ transform: `scaleX(${(step.word + 1) / plan.words.length})` }} />
+            <div className="mx-auto mt-8 h-[2px] w-24 bg-ink/[0.06]" aria-hidden>
+              <div className="h-full origin-left bg-accent/50" style={{ transform: `scaleX(${(step.word + 1) / plan.words.length})` }} />
             </div>
           </div>
         ) : (
@@ -174,14 +174,14 @@ export default function ReadTwice({ lesson, cards, onComplete, next, start }: Re
       <div className="px-4 pb-3 pt-2 md:px-0">
         <div className="mb-2 h-[3px]">{step.phase === 'hold' && <HoldBar key={`${step.visit}`} ms={plan.holdMs} running={running} onDone={forward} />}</div>
         <div className="flex items-center justify-between">
-          <button type="button" onClick={repeat} aria-label={step.phase === 'end' ? 'Read the lesson again' : 'Repeat this card'} className="grid h-11 w-11 place-items-center rounded-full text-[var(--color-text-muted)] hover:text-text-primary">
+          <button type="button" onClick={repeat} aria-label={step.phase === 'end' ? 'Read the lesson again' : 'Repeat this card'} className="grid h-11 w-11 place-items-center rounded-full text-ink-2 hover:text-ink">
             <RotateCcw size={19} aria-hidden />
           </button>
-          <button type="button" onClick={toggle} disabled={step.phase === 'end'} className="inline-flex min-h-11 items-center gap-2 rounded-lg px-5 text-sm font-medium text-text-primary hover:bg-white/[0.05] disabled:opacity-0">
+          <button type="button" onClick={toggle} disabled={step.phase === 'end'} className="btn btn-ghost disabled:opacity-0">
             {playing ? <Pause size={16} aria-hidden /> : <Play size={16} aria-hidden />}
             {playing ? 'Pause' : 'Play'}
           </button>
-          <button type="button" onClick={forward} disabled={step.phase === 'end'} aria-label="Next card" className="grid h-11 w-11 place-items-center rounded-full text-[var(--color-text-muted)] hover:text-text-primary disabled:opacity-30">
+          <button type="button" onClick={forward} disabled={step.phase === 'end'} aria-label="Next card" className="grid h-11 w-11 place-items-center rounded-full text-ink-2 hover:text-ink disabled:opacity-30">
             <SkipForward size={19} aria-hidden />
           </button>
         </div>

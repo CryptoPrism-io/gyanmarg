@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Minus, Plus, X } from 'lucide-react';
 import { Toggle } from '@/components/atoms/Toggle';
-import { READER_LIMITS, READER_MODES, clamp, type ReaderPrefs } from '@/state/migrate';
+import { THEME_LABEL } from '@/app/theme';
+import { READER_LIMITS, READER_MODES, THEME_CHOICES, clamp, type ReaderPrefs } from '@/state/migrate';
 import { usePrefs } from '@/state/prefs';
 import { READER_MODE_INFO } from './layouts';
 
@@ -22,13 +23,13 @@ function nudges(reader: ReaderPrefs) {
 const percent = (scale: number) => `${Math.round(scale * 100)}%`;
 
 function Stepper({ label, value, onStep, atMin, atMax }: { label: string; value: string; onStep: (dir: 1 | -1) => void; atMin: boolean; atMax: boolean }) {
-  const button = 'grid h-11 w-11 place-items-center rounded-full border border-white/12 text-text-primary transition-colors hover:border-[var(--color-border-accent)] disabled:opacity-30';
+  const button = 'grid h-11 w-11 place-items-center rounded-full border border-rule text-ink transition-[border-color,transform] duration-150 hover:-translate-y-px hover:border-accent disabled:opacity-30 disabled:hover:translate-y-0';
   return (
     <div className="flex items-center gap-1" role="group" aria-label={label}>
       <button type="button" aria-label={`Less ${label.toLowerCase()}`} disabled={atMin} onClick={() => onStep(-1)} className={button}>
         <Minus size={16} aria-hidden />
       </button>
-      <span className="min-w-[4.5rem] text-center text-sm tabular-nums text-text-primary" aria-live="polite">{value}</span>
+      <span className="min-w-[4.5rem] text-center font-sans text-sm tabular-nums text-ink" aria-live="polite">{value}</span>
       <button type="button" aria-label={`More ${label.toLowerCase()}`} disabled={atMax} onClick={() => onStep(1)} className={button}>
         <Plus size={16} aria-hidden />
       </button>
@@ -40,8 +41,8 @@ function Row({ label, hint, children }: { label: string; hint?: string; children
   return (
     <div className="flex min-h-[56px] items-center justify-between gap-4 py-1.5">
       <span>
-        <span className="block text-[15px] text-text-primary">{label}</span>
-        {hint && <span className="block text-xs text-[var(--color-text-muted)]">{hint}</span>}
+        <span className="block text-[15px] text-ink">{label}</span>
+        {hint && <span className="block text-sm italic text-ink-2">{hint}</span>}
       </span>
       {children}
     </div>
@@ -131,7 +132,7 @@ export function QuickSettings({ open, onOpenChange }: { open: boolean; onOpenCha
   }, [open]);
 
   const set = (patch: Partial<ReaderPrefs>) => setReader(patch);
-  const chip = 'flex min-h-11 items-center justify-center rounded-lg border px-2 py-1.5 text-center text-[13px] leading-tight transition-colors';
+  const chip = 'flex min-h-11 items-center justify-center rounded-md border px-2 py-1.5 text-center font-sans text-[13px] leading-tight transition-colors';
 
   return (
     <>
@@ -143,13 +144,13 @@ export function QuickSettings({ open, onOpenChange }: { open: boolean; onOpenCha
         aria-expanded={open}
         title="Reading settings (s)"
         onClick={() => onOpenChange(!open)}
-        className="absolute left-14 top-2 z-30 grid h-11 w-11 place-items-center rounded-full bg-base/70 font-serif text-[17px] text-[var(--color-text-secondary)] backdrop-blur-sm transition-colors hover:text-text-primary md:left-[4.25rem] md:top-5"
+        className="icon-btn text-[18px] text-ink"
         data-testid="quick-settings"
       >
         Aa
       </button>
-      <p aria-live="polite" className="pointer-events-none absolute left-[6.75rem] top-2 z-30 md:left-[7.5rem] md:top-5">
-        {notice && !open && <span className="inline-flex h-11 items-center rounded-full bg-elevated/90 px-4 text-sm text-text-primary backdrop-blur-sm">{notice}</span>}
+      <p aria-live="polite" className="pointer-events-none absolute left-[6.5rem] top-1.5 z-30 md:left-[7.5rem]">
+        {notice && !open && <span className="inline-flex h-11 items-center rounded-full border border-rule bg-surface px-4 font-sans text-sm text-ink">{notice}</span>}
       </p>
 
       {open && (
@@ -160,26 +161,26 @@ export function QuickSettings({ open, onOpenChange }: { open: boolean; onOpenCha
             role="dialog"
             aria-modal="true"
             aria-labelledby="quick-settings-title"
-            className="absolute inset-x-0 bottom-0 mx-auto max-h-[85dvh] w-full max-w-xl overflow-y-auto rounded-t-2xl border border-b-0 border-white/10 bg-elevated px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-2 shadow-2xl"
+            className="absolute inset-x-0 bottom-0 mx-auto max-h-[85dvh] w-full max-w-xl overflow-y-auto rounded-t-md border border-b-0 border-rule bg-surface px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-2"
             data-testid="quick-sheet"
           >
             <div className="flex items-center justify-between">
-              <h2 id="quick-settings-title" className="font-serif text-xl text-text-primary">Reading</h2>
-              <span className="ml-auto mr-2 hidden text-xs text-[var(--color-text-muted)] md:inline">s to close · [ ] text size{uses.includes('wpm') ? ' · - = speed' : ''}</span>
-              <button type="button" aria-label="Close" onClick={() => onOpenChange(false)} className="-mr-2 grid h-11 w-11 place-items-center rounded-full text-[var(--color-text-muted)] hover:bg-white/[0.06] hover:text-text-primary">
+              <h2 id="quick-settings-title" className="text-[22px] font-medium text-ink">Reading</h2>
+              <span className="ml-auto mr-2 hidden font-sans text-xs text-ink-2 md:inline">s to close · [ ] text size{uses.includes('wpm') ? ' · - = speed' : ''}</span>
+              <button type="button" aria-label="Close" onClick={() => onOpenChange(false)} className="icon-btn -mr-2">
                 <X size={18} aria-hidden />
               </button>
             </div>
 
             <fieldset className="mt-1">
-              <legend className="mb-2 text-sm text-[var(--color-text-muted)]">Mode</legend>
+              <legend className="mb-2 italic text-ink-2">Mode</legend>
               <div className="grid grid-cols-3 gap-1.5">
                 {READER_MODES.map((mode) => (
                   <label key={mode} className="cursor-pointer">
                     <input type="radio" name="quick-mode" value={mode} checked={reader.mode === mode} onChange={() => set({ mode })} className="peer sr-only" />
                     <span
-                      className={`${chip} peer-focus-visible:ring-2 peer-focus-visible:ring-[var(--color-accent)] ${
-                        reader.mode === mode ? 'border-[var(--color-accent)] bg-[color-mix(in_srgb,var(--color-accent)_12%,transparent)] text-[var(--color-accent-bright)]' : 'border-white/[0.1] text-[var(--color-text-secondary)] hover:border-white/25'
+                      className={`${chip} peer-focus-visible:ring-2 peer-focus-visible:ring-accent ${
+                        reader.mode === mode ? 'border-accent bg-surface-2 font-semibold text-ink' : 'border-rule text-ink-2 hover:border-accent hover:text-ink'
                       }`}
                     >
                       {READER_MODE_INFO[mode].name}
@@ -189,7 +190,21 @@ export function QuickSettings({ open, onOpenChange }: { open: boolean; onOpenCha
               </div>
             </fieldset>
 
-            <div className="mt-3 divide-y divide-white/[0.06]">
+            <fieldset className="mt-4">
+              <legend className="mb-2 italic text-ink-2">Theme</legend>
+              <div className="grid grid-cols-3 gap-1.5">
+                {THEME_CHOICES.map((theme) => (
+                  <label key={theme} className="cursor-pointer">
+                    <input type="radio" name="quick-theme" value={theme} checked={reader.theme === theme} onChange={() => set({ theme })} className="peer sr-only" />
+                    <span className={`${chip} peer-focus-visible:ring-2 peer-focus-visible:ring-accent ${reader.theme === theme ? 'border-accent bg-surface-2 font-semibold text-ink' : 'border-rule text-ink-2 hover:border-accent hover:text-ink'}`}>
+                      {THEME_LABEL[theme]}
+                    </span>
+                  </label>
+                ))}
+              </div>
+            </fieldset>
+
+            <div className="mt-3 divide-y divide-rule">
               <Row label="Text size">
                 <Stepper label="Text size" value={percent(reader.fontScale)} onStep={(d) => set(nudge.text(d))} atMin={reader.fontScale <= READER_LIMITS.fontScale.min} atMax={reader.fontScale >= READER_LIMITS.fontScale.max} />
               </Row>
@@ -201,7 +216,7 @@ export function QuickSettings({ open, onOpenChange }: { open: boolean; onOpenCha
               {uses.includes('reviewSeconds') && (
                 <Row label="Review time" hint="How long each card stays up">
                   <div className="flex items-center gap-1">
-                    <button type="button" aria-pressed={reader.reviewSeconds === 'auto'} onClick={() => set({ reviewSeconds: 'auto' })} className={`min-h-11 rounded-full px-3 text-sm ${reader.reviewSeconds === 'auto' ? 'text-[var(--color-accent-bright)]' : 'text-[var(--color-text-muted)] hover:text-text-primary'}`}>
+                    <button type="button" aria-pressed={reader.reviewSeconds === 'auto'} onClick={() => set({ reviewSeconds: 'auto' })} className={`min-h-11 rounded-full px-3 font-sans text-sm ${reader.reviewSeconds === 'auto' ? 'text-ink underline decoration-accent underline-offset-4' : 'text-ink-2 hover:text-ink'}`}>
                       Auto
                     </button>
                     <Stepper

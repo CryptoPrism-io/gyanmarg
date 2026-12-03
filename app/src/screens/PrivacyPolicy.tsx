@@ -3,22 +3,22 @@ import { Link } from 'react-router-dom';
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="mb-10">
-      <h2 className="text-lg font-semibold text-amber-400 mb-3 pb-2 border-b border-white/10">
+      <h2 className="text-lg font-semibold text-accent mb-3 pb-2 border-b border-rule">
         {title}
       </h2>
-      <div className="space-y-3 text-gray-300 leading-relaxed text-sm">{children}</div>
+      <div className="space-y-3 text-ink-2 leading-relaxed text-sm">{children}</div>
     </section>
   );
 }
 
 export function PrivacyPolicy() {
   return (
-    <div className="text-white">
+    <div className="text-ink">
       <article className="max-w-3xl mx-auto px-6 py-12">
         <div className="mb-10">
-          <h1 className="text-3xl font-display font-bold text-white mb-2">Privacy Policy</h1>
-          <p className="text-gray-400 text-sm">Last updated: April 2026</p>
-          <p className="text-gray-400 text-sm mt-1">
+          <h1 className="text-3xl font-normal text-ink mb-2">Privacy Policy</h1>
+          <p className="text-ink-2 text-sm">Last updated: April 2026</p>
+          <p className="text-ink-2 text-sm mt-1">
             Trinetry Infotech Pvt Ltd &mdash; 206 Gulmohar Center Point, Viman Nagar, Pune 411014, Maharashtra, India
           </p>
         </div>
@@ -39,14 +39,14 @@ export function PrivacyPolicy() {
         </Section>
 
         <Section title="2. Information We Collect">
-          <p><strong className="text-white">2.1 Account &amp; Profile Information</strong></p>
+          <p><strong className="text-ink">2.1 Account &amp; Profile Information</strong></p>
           <ul className="list-disc list-inside space-y-1 pl-2">
             <li>Full name and display name</li>
             <li>Email address</li>
             <li>Profile preferences and onboarding responses</li>
           </ul>
 
-          <p className="mt-3"><strong className="text-white">2.2 Payment Information</strong></p>
+          <p className="mt-3"><strong className="text-ink">2.2 Payment Information</strong></p>
           <p>
             When you make a purchase (per-module or lifetime access), payment is processed by Razorpay.
             We do not store your credit/debit card numbers, CVV, or bank account details on our servers.
@@ -54,7 +54,7 @@ export function PrivacyPolicy() {
             purchased, amount, date) from Razorpay.
           </p>
 
-          <p className="mt-3"><strong className="text-white">2.3 Usage &amp; Learning Data</strong></p>
+          <p className="mt-3"><strong className="text-ink">2.3 Usage &amp; Learning Data</strong></p>
           <ul className="list-disc list-inside space-y-1 pl-2">
             <li>Lessons completed, XP earned, streaks, and level progress</li>
             <li>Flashcard review history and spaced-repetition intervals</li>
@@ -62,17 +62,17 @@ export function PrivacyPolicy() {
             <li>Bookmarks and starred cards</li>
           </ul>
 
-          <p className="mt-3"><strong className="text-white">2.4 Technical &amp; Device Information</strong></p>
+          <p className="mt-3"><strong className="text-ink">2.4 Technical &amp; Device Information</strong></p>
           <ul className="list-disc list-inside space-y-1 pl-2">
             <li>IP address, browser type, and operating system</li>
             <li>Device identifiers and time zone</li>
             <li>Pages visited, navigation paths, and session duration</li>
           </ul>
 
-          <p className="mt-3"><strong className="text-white">2.5 Cookies &amp; Local Storage</strong></p>
+          <p className="mt-3"><strong className="text-ink">2.5 Cookies &amp; Local Storage</strong></p>
           <p>
             We use browser localStorage to persist your learning progress, settings, and preferences
-            locally on your device (prefixed <code className="text-amber-400 bg-white/5 px-1 rounded">gyanmarg-*</code>).
+            locally on your device (prefixed <code className="text-accent bg-ink/5 px-1 rounded">gyanmarg-*</code>).
             We may also use cookies for session management and analytics. You may disable cookies via
             your browser settings, though some Platform features may be affected.
           </p>
@@ -101,7 +101,7 @@ export function PrivacyPolicy() {
             following categories of third parties:
           </p>
 
-          <p className="mt-3"><strong className="text-white">4.1 Razorpay (Payment Processor)</strong></p>
+          <p className="mt-3"><strong className="text-ink">4.1 Razorpay (Payment Processor)</strong></p>
           <p>
             Payment transactions are processed by Razorpay Software Pvt Ltd. Razorpay may collect
             and process your payment details, billing address, and transaction information in
@@ -109,7 +109,7 @@ export function PrivacyPolicy() {
             compliant payment gateway.
           </p>
 
-          <p className="mt-3"><strong className="text-white">4.2 Firebase / Google (Cloud Infrastructure)</strong></p>
+          <p className="mt-3"><strong className="text-ink">4.2 Firebase / Google (Cloud Infrastructure)</strong></p>
           <p>
             We use Google Firebase for authentication and backend services. Your account data may be
             processed on Google&rsquo;s infrastructure in accordance with Google&rsquo;s Privacy Policy and
@@ -117,14 +117,14 @@ export function PrivacyPolicy() {
             including in India.
           </p>
 
-          <p className="mt-3"><strong className="text-white">4.3 Analytics Providers</strong></p>
+          <p className="mt-3"><strong className="text-ink">4.3 Analytics Providers</strong></p>
           <p>
             We may use analytics tools to understand aggregate usage patterns. These tools collect
             anonymised or pseudonymised data and are prohibited from using it for their own advertising
             purposes.
           </p>
 
-          <p className="mt-3"><strong className="text-white">4.4 Legal Requirements</strong></p>
+          <p className="mt-3"><strong className="text-ink">4.4 Legal Requirements</strong></p>
           <p>
             We may disclose your information if required to do so by law, court order, or government
             authority, or to protect the rights, property, or safety of the Company, our users, or
@@ -170,11 +170,11 @@ export function PrivacyPolicy() {
         <Section title="7. Your Rights">
           <p>You have the following rights regarding your personal data:</p>
           <ul className="list-disc list-inside space-y-1 pl-2">
-            <li><strong className="text-white">Access:</strong> Request a copy of the personal data we hold about you</li>
-            <li><strong className="text-white">Correction:</strong> Request correction of inaccurate or incomplete data</li>
-            <li><strong className="text-white">Deletion:</strong> Request deletion of your account and associated personal data</li>
-            <li><strong className="text-white">Withdrawal of Consent:</strong> Withdraw consent for processing where consent is the legal basis</li>
-            <li><strong className="text-white">Opt-Out of Communications:</strong> Unsubscribe from marketing communications at any time</li>
+            <li><strong className="text-ink">Access:</strong> Request a copy of the personal data we hold about you</li>
+            <li><strong className="text-ink">Correction:</strong> Request correction of inaccurate or incomplete data</li>
+            <li><strong className="text-ink">Deletion:</strong> Request deletion of your account and associated personal data</li>
+            <li><strong className="text-ink">Withdrawal of Consent:</strong> Withdraw consent for processing where consent is the legal basis</li>
+            <li><strong className="text-ink">Opt-Out of Communications:</strong> Unsubscribe from marketing communications at any time</li>
           </ul>
           <p className="mt-3">
             To exercise any of these rights, please contact our Grievance Officer (see Section 9).
@@ -196,19 +196,19 @@ export function PrivacyPolicy() {
             designated as our Grievance Officer to address complaints and concerns regarding the
             processing of personal data:
           </p>
-          <div className="bg-white/5 border border-white/10 rounded-xl p-4 mt-3">
-            <p className="text-white font-medium">Yogesh Sahu</p>
-            <p className="text-gray-300 mt-1">Grievance Officer &mdash; Trinetry Infotech Pvt Ltd</p>
+          <div className="bg-ink/5 border border-rule p-4 mt-3">
+            <p className="text-ink font-medium">Yogesh Sahu</p>
+            <p className="text-ink-2 mt-1">Grievance Officer &mdash; Trinetry Infotech Pvt Ltd</p>
             <p className="mt-2">
-              <strong className="text-white">Email:</strong>{' '}
-              <a href="mailto:yogesh.sahu@trinetryinfotech.com" className="text-amber-400 hover:text-amber-300 transition">
+              <strong className="text-ink">Email:</strong>{' '}
+              <a href="mailto:yogesh.sahu@trinetryinfotech.com" className="text-accent hover:underline transition">
                 yogesh.sahu@trinetryinfotech.com
               </a>
             </p>
             <p className="mt-1">
-              <strong className="text-white">Address:</strong> 206 Gulmohar Center Point, Viman Nagar, Pune 411014, Maharashtra, India
+              <strong className="text-ink">Address:</strong> 206 Gulmohar Center Point, Viman Nagar, Pune 411014, Maharashtra, India
             </p>
-            <p className="mt-2 text-gray-400 text-xs">
+            <p className="mt-2 text-ink-2 text-xs">
               We will acknowledge your complaint within 48 hours and endeavour to resolve it within 30 days.
             </p>
           </div>
@@ -219,9 +219,9 @@ export function PrivacyPolicy() {
             We use the following types of cookies and browser storage:
           </p>
           <ul className="list-disc list-inside space-y-1 pl-2">
-            <li><strong className="text-white">Essential cookies:</strong> Required for the Platform to function (authentication sessions)</li>
-            <li><strong className="text-white">Analytics cookies:</strong> Help us understand how users interact with the Platform (anonymised)</li>
-            <li><strong className="text-white">localStorage:</strong> Stores your learning progress, settings, and preferences locally on your device</li>
+            <li><strong className="text-ink">Essential cookies:</strong> Required for the Platform to function (authentication sessions)</li>
+            <li><strong className="text-ink">Analytics cookies:</strong> Help us understand how users interact with the Platform (anonymised)</li>
+            <li><strong className="text-ink">localStorage:</strong> Stores your learning progress, settings, and preferences locally on your device</li>
           </ul>
           <p className="mt-3">
             You can control cookie settings through your browser. Clearing localStorage will reset your
@@ -249,9 +249,9 @@ export function PrivacyPolicy() {
         </Section>
 
         {/* Footer links */}
-        <div className="mt-12 pt-8 border-t border-white/10 flex flex-wrap gap-4 text-sm text-gray-500">
-          <Link to="/" className="hover:text-gray-300 transition">Home</Link>
-          <Link to="/terms" className="hover:text-gray-300 transition">Terms of Service</Link>
+        <div className="mt-12 pt-8 border-t border-rule flex flex-wrap gap-4 text-sm text-ink-2">
+          <Link to="/" className="hover:text-ink-2 transition">Home</Link>
+          <Link to="/terms" className="hover:text-ink-2 transition">Terms of Service</Link>
           <span>Trinetry Infotech Pvt Ltd &copy; {new Date().getFullYear()}</span>
         </div>
       </article>

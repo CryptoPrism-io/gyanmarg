@@ -19,7 +19,7 @@ const base = rawBase ? (rawBase.endsWith('/') ? rawBase : `${rawBase}/`) : '/';
 
 const CORE_SOURCES = ['index.html', 'src/screens/Library.tsx', 'src/screens/Module.tsx', 'src/screens/Reader.tsx', 'src/data/loader-facts.generated.json'];
 const QUIZ = /^src\/data\/quizzes\/[^/]+\.json$/;
-const COVER = /^src\/assets\/ai-images\/modules\/[^/]+\.webp$/;
+const COVER = /^src\/assets\/plates\/[^/]+\.webp$/;
 
 const manifest = JSON.parse(readFileSync(path.join(dist, '.vite/manifest.json'), 'utf8'));
 const files = new Set(readdirSync(path.join(dist, 'assets')).map((f) => `assets/${f}`));

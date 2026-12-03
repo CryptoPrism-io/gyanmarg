@@ -3,8 +3,8 @@ export function Toggle({ label, hint, checked, onChange, disabled }: { label: st
   return (
     <label className={`flex min-h-[56px] items-center justify-between gap-4 py-2 ${disabled ? 'opacity-50' : 'cursor-pointer'}`}>
       <span>
-        <span className="block text-[15px] text-text-primary">{label}</span>
-        {hint && <span className="block text-sm text-[var(--color-text-muted)]">{hint}</span>}
+        <span className="block text-[16px] text-ink">{label}</span>
+        {hint && <span className="block text-[14px] italic leading-snug text-ink-2">{hint}</span>}
       </span>
       <button
         type="button"
@@ -13,10 +13,12 @@ export function Toggle({ label, hint, checked, onChange, disabled }: { label: st
         aria-label={label}
         disabled={disabled}
         onClick={() => onChange(!checked)}
-        className="grid h-11 w-14 shrink-0 place-items-center"
+        className="group grid h-11 w-14 shrink-0 place-items-center"
       >
-        <span className={`relative h-6 w-11 rounded-full transition-colors motion-reduce:transition-none ${checked ? 'bg-[var(--color-accent)]' : 'bg-white/[0.15]'}`}>
-          <span className={`absolute top-0.5 h-5 w-5 rounded-full bg-[#1a1612] transition-[left] motion-reduce:transition-none ${checked ? 'left-[22px]' : 'left-0.5'}`} />
+        <span className={`relative h-6 w-11 rounded-full border transition-colors duration-150 motion-reduce:transition-none ${checked ? 'border-accent bg-accent' : 'border-ink-3 bg-surface-2 group-hover:border-accent'}`}>
+          <span
+            className={`absolute left-0.5 top-[1px] h-5 w-5 rounded-full transition-transform duration-200 ease-folio motion-reduce:transition-none ${checked ? 'translate-x-5 bg-accent-ink' : 'translate-x-0 bg-ink-2'}`}
+          />
         </span>
       </button>
     </label>
