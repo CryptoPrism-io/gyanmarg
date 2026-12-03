@@ -81,7 +81,6 @@
   --color-bg-primary: var(--color-bg-base);
   --color-bg-secondary: var(--color-bg-elevated);
   --color-bg-card: var(--color-bg-elevated);
-  --color-accent: var(--color-sunrise);
   --color-accent-hover: var(--color-sunrise-light);
   --color-accent-subtle: var(--color-sunrise-muted);
   --color-border: var(--color-border-default);
@@ -1137,36 +1136,6 @@ select:-webkit-autofill {
 }
 
 /* ============================================
-   RESPONSIVE
-   ============================================ */
-
-@media (max-width: 640px) {
-  html {
-    font-size: 13px;
-  }
-
-  body {
-    font-size: 13px;
-  }
-
-  h1 {
-    font-size: clamp(1.25rem, 4vw, 1.75rem);
-  }
-
-  h2 {
-    font-size: clamp(1rem, 3vw, 1.25rem);
-  }
-
-  h3 {
-    font-size: clamp(0.875rem, 2.5vw, 1rem);
-  }
-
-  h4 {
-    font-size: 0.875rem;
-  }
-}
-
-/* ============================================
    REDUCED MOTION
    ============================================ */
 
@@ -1199,3 +1168,30 @@ select:-webkit-autofill {
   filter: invert(0.72) hue-rotate(180deg) saturate(0.8) brightness(1.05);
   transition: filter 0.3s ease;
 }
+
+/* ============================================
+   READER
+   ============================================ */
+.reel-scroller {
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.reel-scroller::-webkit-scrollbar { display: none; }
+
+.reel-nav {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  border: 1px solid rgb(255 255 255 / 0.1);
+  background: rgb(var(--bg-elevated-rgb) / 0.85);
+  color: var(--color-text-secondary);
+  transition: color 0.15s, border-color 0.15s;
+}
+.reel-nav:hover:not(:disabled) { color: var(--color-text-primary); border-color: var(--color-border-accent); }
+.reel-nav:disabled { opacity: 0.35; }
+
+.reader-prose > * + * { margin-top: 1em; }
+.reader-prose strong { color: var(--color-text-primary); font-weight: 600; }
+.reader-prose a { color: var(--color-accent-bright); text-decoration: underline; text-underline-offset: 3px; }
