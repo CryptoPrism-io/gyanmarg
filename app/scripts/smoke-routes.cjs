@@ -1,6 +1,7 @@
 // Walks every screen, every redirect, and a full lesson read into the next one, at desktop and phone width.
 // Then reads a lesson into the next one in every reading mode, with quiz checks off and on, and works the
 // quick settings sheet: mode switch at the same card, text size, holding timed modes, Read twice into the next lesson.
+// First it runs a theme pass: both device schemes on Auto, then a choice from Settings, which must paint before the app script runs.
 // Fails on any page error. Optional third argument: a directory for screenshots. --modes runs only the reading modes.
 //   npm run build && npx vite preview --port 4173
 //   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes]
@@ -18,7 +19,7 @@ const WIDTHS = [
 ];
 
 const SCREENS = [
-  { path: '/', heading: 'Library' },
+  { path: '/', heading: 'The library' },
   { path: '/m/stoicism', heading: 'Stoicism' },
   { path: '/m/stoicism/stoic-001', heading: 'What is Stoicism' },
   { path: '/settings', heading: 'Settings' },
@@ -271,7 +272,8 @@ async function checkModes(page, w, check, tag) {
     await page.waitForURL('**/m/stoicism/stoic-002', { timeout: 10000 }).catch(() => {});
     check(new URL(page.url()).pathname === '/m/stoicism/stoic-002', tag(`${mode}: Next opens stoic-002 (at ${new URL(page.url()).pathname})`));
     await page.waitForTimeout(400);
-    const text = await page.locator('main, #root').first().innerText();
+    // The heading, not the page: the desktop spread lists the level's lessons, stoic-001 among them.
+    const text = await page.locator('h1').first().textContent().catch(() => '');
     check(!text.includes(lessonTitle['stoic-001']) || mode === 'article', tag(`${mode}: the next lesson replaces the last one`));
   }
 
@@ -332,8 +334,55 @@ async function checkModes(page, w, check, tag) {
   }
 }
 
+const THEME_COLOR = { dark: '#17140F', light: '#E8EBF0' };
+const BG = { dark: 'rgb(23, 20, 15)', light: 'rgb(232, 235, 240)' };
+const painted = (page) =>
+  page.evaluate(() => ({ theme: document.documentElement.dataset.theme, meta: document.querySelector('meta[name="theme-color"]').content, bg: getComputedStyle(document.body).backgroundColor }));
+
+/** Both themes: Auto follows the device, the choice in Settings wins and is applied before the app's script runs. */
+async function checkThemes(browser, w) {
+  const tag = (msg) => `[${w.name} themes] ${msg}`;
+  for (const scheme of ['dark', 'light']) {
+    const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce', colorScheme: scheme });
+    const page = await ctx.newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+    await page.goto(BASE + '/');
+    await page.evaluate(() => localStorage.clear());
+    for (const s of SCREENS) {
+      await page.goto(BASE + s.path);
+      const text = await h1(page);
+      const p = await painted(page);
+      check(text.includes(s.heading) && p.theme === scheme && p.meta === THEME_COLOR[scheme] && p.bg === BG[scheme], tag(`${scheme} device, Auto: ${s.path} is ${p.theme} (${p.bg}, theme-color ${p.meta})`));
+    }
+    await setPrefs(page, { mode: 'pages' });
+    await page.goto(BASE + '/m/stoicism/stoic-001');
+    check(await readInMode(page, 'pages'), tag(`${scheme} device: a lesson in book pages reads to its Next button`));
+
+    const other = scheme === 'dark' ? 'light' : 'dark';
+    await page.goto(BASE + '/settings');
+    await page.getByRole('radiogroup', { name: 'Theme' }).getByRole('radio', { name: other === 'dark' ? 'Dark' : 'Light', exact: true }).click();
+    const switched = await painted(page);
+    check(switched.theme === other && switched.meta === THEME_COLOR[other] && switched.bg === BG[other], tag(`choosing ${other} in Settings repaints at once (${switched.bg})`));
+    await page.route('**/assets/index-*.js', async (route) => { await new Promise((r) => setTimeout(r, 1500)); await route.continue(); });
+    const reload = page.reload();
+    await page.waitForTimeout(600);
+    const early = await painted(page);
+    check(early.theme === other && early.meta === THEME_COLOR[other], tag(`a reload paints ${other} before the app script runs (${early.theme})`));
+    await reload;
+    await page.unroute('**/assets/index-*.js');
+    await page.goto(BASE + '/m/stoicism/stoic-001');
+    await page.getByTestId('quick-settings').click();
+    await page.getByRole('dialog', { name: 'Reading' }).getByText('Auto', { exact: true }).first().click();
+    check((await painted(page)).theme === scheme, tag(`Auto in the reading sheet follows the ${scheme} device again`));
+    check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+    await ctx.close();
+  }
+}
+
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome' });
+  for (const w of WIDTHS) await checkThemes(browser, w);
   for (const w of WIDTHS) {
     const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce' });
     const page = await ctx.newPage();
