@@ -128,7 +128,7 @@ export function sendNotification(userStreak: number): void {
       },
     ],
     data: {
-      url: '/dashboard',
+      url: '/',
       action: 'continue_learning',
     },
   };

@@ -1,10 +1,7 @@
-import { useState, useMemo, useRef, useCallback, Suspense, lazy } from 'react';
+import { useState, useMemo, useRef, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { springLoose, springWobble, springSlow } from '@/lib/animations';
 
-const SpacedRepetitionInline = lazy(() =>
-  import('@/features/spaced-repetition/SpacedRepetition').then((m) => ({ default: m.SpacedRepetition }))
-);
 import {
   User,
   Star,
@@ -19,22 +16,19 @@ import {
   RefreshCw,
   LogOut,
   RotateCw,
-  ExternalLink,
   ChevronRight,
   Share2,
   Award,
   Settings,
   Bookmark,
 } from 'lucide-react';
-import { Link, useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import { useUserStore } from '@/store/userStore';
 import { useProgressStore } from '@/store/progressStore';
-import { useSpacedRepetitionStore } from '@/store/spacedRepetitionStore';
 import type { StarredCard } from '@/store/progressStore';
 import { useAuth } from '@/hooks';
 import { GoogleSignInButton, BadgeCard, RichMarkdown } from '@/components/molecules';
 import { Button } from '@/components/atoms';
-import { ShareableAchievementCard } from '@/components/organisms';
 import { BADGES } from '@/data/badges';
 import { modulesMeta, type ModuleMeta } from '@/data/modules-meta';
 import { moduleCategories, getCategoryForModule } from '@/data/categories';
@@ -214,7 +208,7 @@ function SavedCardItem({ card, onUnstar }: { card: StarredCard; onUnstar: () => 
 }
 
 // --- Sub-page views ---
-type ProfileView = 'main' | 'badges' | 'saved' | 'review' | 'settings';
+type ProfileView = 'main' | 'badges' | 'saved' | 'settings';
 
 // Roman numeral converter for section numbers
 function toRoman(num: number): string {
@@ -236,7 +230,6 @@ function toRoman(num: number): string {
 
 export function Profile() {
   const [activeView, setActiveView] = useState<ProfileView>('main');
-  const [showReviewSession, setShowReviewSession] = useState(false);
   const navigate = useNavigate();
 
   // Stores
@@ -257,10 +250,6 @@ export function Profile() {
   const settings = useUserStore((s) => s.settings);
   const updateSettings = useUserStore((s) => s.updateSettings);
 
-  // Spaced Repetition
-  const getDueCards = useSpacedRepetitionStore((s) => s.getDueCards);
-  const dueCardCount = getDueCards().length;
-
   // Auth
   const { user, signOut, isSyncing, syncNow, lastSyncAt, syncError, isConfigured } = useAuth();
 
@@ -280,8 +269,6 @@ export function Profile() {
   // Saved cards filtering
   const [filterModule, setFilterModule] = useState<string | null>(null);
 
-  // Shareable achievement modal
-  const [shareableBadge, setShareableBadge] = useState<(typeof BADGES)[number] | null>(null);
   const modulesWithCards = useMemo(() => {
     const ids = [...new Set(starredCards.map((c) => c.moduleId))];
     return ids.map((id) => modulesMeta.find((m) => m.id === id)).filter((m): m is ModuleMeta => !!m);
@@ -583,7 +570,6 @@ export function Profile() {
     { id: 'main' as const, label: 'Overview', icon: User },
     { id: 'badges' as const, label: 'Badges', icon: Award },
     { id: 'saved' as const, label: 'Saved', icon: Bookmark },
-    { id: 'review' as const, label: 'Review', icon: BookOpen },
     { id: 'settings' as const, label: 'Settings', icon: Settings },
   ];
 
@@ -591,7 +577,6 @@ export function Profile() {
     main: learnerTitle.title,
     badges: `${unlockedBadges.length} of ${BADGES.length} earned`,
     saved: `${starredCards.length} cards`,
-    review: dueCardCount > 0 ? `${dueCardCount} cards due` : 'All caught up',
     settings: 'Data & Account',
   };
 
@@ -840,12 +825,6 @@ export function Profile() {
                   )}
 
                   <div className="grid grid-cols-2 gap-3">
-                    <Link to="/challenges" className="group">
-                      <div className="rounded-xl bg-[var(--color-bg-elevated)] border border-[var(--color-border)] hover:border-[var(--color-sage)]/30 transition-all p-4">
-                        <p className="text-[10px] text-sage font-semibold uppercase tracking-[0.15em] mb-1">Weekly Trials</p>
-                        <p className="text-sm font-semibold text-text-primary">Earn XP</p>
-                      </div>
-                    </Link>
                     <button onClick={() => setActiveView('badges')} className="text-left group">
                       <div className="rounded-xl bg-[var(--color-bg-elevated)] border border-[var(--color-border)] hover:border-[var(--color-golden)]/30 transition-all p-4">
                         <p className="text-[10px] text-golden font-semibold uppercase tracking-[0.15em] mb-1">Laurels</p>
@@ -891,9 +870,9 @@ export function Profile() {
 
                 {/* ── COLOPHON ── */}
                 <motion.div variants={itemVariants} className="flex justify-center pt-4">
-                  <Link to="/changelog" className="text-[10px] text-text-muted hover:text-[var(--color-accent)] transition-colors font-mono tracking-wider">
+                  <span className="text-[10px] text-text-muted font-mono tracking-wider">
                     v{APP_VERSION} · The Codex Continues
-                  </Link>
+                  </span>
                 </motion.div>
 
                 <div className="h-4" />
@@ -947,13 +926,6 @@ export function Profile() {
                       {hallOfFame.map((badge) => (
                         <div key={badge.id} className="relative group">
                           <BadgeCard badge={badge} unlocked={true} size="hero" />
-                          <button 
-                            onClick={() => setShareableBadge(badge)} 
-                            className="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity z-10 w-8 h-8 rounded-lg bg-golden/20 border border-golden/30 flex items-center justify-center hover:bg-golden/30"
-                            title="Share"
-                          >
-                            <Share2 className="w-3.5 h-3.5 text-golden" />
-                          </button>
                         </div>
                       ))}
                     </div>
@@ -1036,47 +1008,6 @@ export function Profile() {
                     </AnimatePresence>
                   </motion.div>
                 )}
-              </motion.div>
-            )}
-
-            {/* ════════════════════════════════════════ */}
-            {/* TAB: REVIEW — The Memory Palace          */}
-            {/* ════════════════════════════════════════ */}
-            {activeView === 'review' && (
-              <motion.div variants={containerVariants} initial="hidden" animate="visible" className="space-y-4">
-                <motion.section variants={itemVariants}>
-                  <div className="rounded-xl bg-[var(--color-bg-elevated)] border border-[var(--color-border)] overflow-hidden">
-                    <div className="flex items-center gap-3 px-5 py-4 border-b border-[var(--color-border)]">
-                      <div className="w-[2px] h-4 rounded-full bg-lavender" />
-                      <span className="text-[10px] font-bold text-text-primary uppercase tracking-[0.25em]">The Memory Palace</span>
-                    </div>
-                    <div className="p-5">
-                      {dueCardCount > 0 ? (
-                        <div className="space-y-4">
-                          <div className="flex items-center gap-4 p-4 rounded-xl bg-lavender/[0.07] border border-lavender/15">
-                            <div className="w-16 h-16 rounded-xl bg-lavender/15 flex items-center justify-center shrink-0">
-                              <span className="text-2xl font-bold text-lavender">{dueCardCount}</span>
-                            </div>
-                            <div>
-                              <p className="text-base font-bold text-text-primary">{dueCardCount} memory{dueCardCount !== 1 ? 'ies' : ''} awaiting review</p>
-                              <p className="text-xs text-text-muted mt-1">Earn <span className="text-[var(--color-accent)] font-semibold">+75 XP</span> for completing all</p>
-                            </div>
-                          </div>
-                          <Button variant="primary" size="lg" onClick={() => setShowReviewSession(true)} className="w-full gap-2 justify-center text-sm font-bold">
-                            Enter the Palace
-                          </Button>
-                        </div>
-                      ) : (
-                        <div className="flex flex-col items-center py-10 text-center">
-                          <p className="text-4xl mb-3">✅</p>
-                          <p className="text-base font-bold text-text-primary">All memories consolidated</p>
-                          <p className="text-xs text-text-muted mt-2">No cards due for review.</p>
-                        </div>
-                      )}
-                    </div>
-                  </div>
-                </motion.section>
-                <div className="h-4" />
               </motion.div>
             )}
 
@@ -1296,9 +1227,6 @@ export function Profile() {
                     <button onClick={handleHardRefresh} disabled={isRefreshing} className="text-[10px] text-text-muted hover:text-[var(--color-accent)] transition-colors flex items-center gap-1">
                       <RotateCw className={`w-3 h-3 ${isRefreshing ? 'animate-spin' : ''}`} />{isRefreshing ? 'Updating...' : 'Update'}
                     </button>
-                    <Link to="/changelog" className="text-[10px] text-text-muted hover:text-[var(--color-accent)] transition-colors flex items-center gap-1">
-                      <ExternalLink className="w-3 h-3" />Changelog
-                    </Link>
                   </div>
                 </motion.section>
 
@@ -1347,79 +1275,6 @@ export function Profile() {
           </div>
         </div>
 
-        {/* Inline Review Session Overlay */}
-        {showReviewSession && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 z-40 bg-[var(--color-bg-base)] overflow-y-auto"
-          >
-            <div className="sticky top-0 z-10 flex items-center gap-3 px-4 py-3 bg-[var(--color-bg-base)]/90 backdrop-blur-sm border-b border-[var(--color-border)]">
-              <button
-                onClick={() => setShowReviewSession(false)}
-                className="flex items-center gap-2 text-xs text-text-muted hover:text-text-primary transition-colors"
-              >
-                <ChevronRight className="w-4 h-4 rotate-180" />
-                Back to Codex
-              </button>
-            </div>
-            <Suspense fallback={
-              <div className="flex items-center justify-center min-h-[60vh]">
-                <div className="w-8 h-8 rounded-full border-2 border-lavender/30 border-t-lavender animate-spin" />
-              </div>
-            }>
-              <SpacedRepetitionInline />
-            </Suspense>
-          </motion.div>
-        )}
-
-        {/* Shareable Achievement Modal */}
-        {shareableBadge && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            onClick={() => setShareableBadge(null)}
-            className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm"
-          >
-            <motion.div
-              initial={{ scale: 0.95, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              exit={{ scale: 0.95, opacity: 0 }}
-              onClick={(e) => e.stopPropagation()}
-              className="w-full max-w-md rounded-2xl bg-[var(--color-bg-elevated)] border border-[var(--color-border)] p-5 max-h-[90vh] overflow-y-auto"
-            >
-              <div className="flex items-center justify-between mb-4">
-                <h2 className="text-lg font-bold text-text-primary">Share Achievement</h2>
-                <button onClick={() => setShareableBadge(null)} className="w-8 h-8 rounded-lg bg-[var(--color-bg-surface)] hover:bg-[var(--color-bg-overlay)] flex items-center justify-center transition-colors">
-                  <span className="text-text-muted">×</span>
-                </button>
-              </div>
-              {(() => {
-                const tierConfig: Record<string, { badge: string; text: string; xp: number }> = {
-                  bronze: { badge: 'from-amber-700 to-amber-600', text: 'text-amber-500', xp: 50 },
-                  silver: { badge: 'from-slate-500 to-slate-400', text: 'text-slate-300', xp: 100 },
-                  gold: { badge: 'from-yellow-600 to-yellow-500', text: 'text-yellow-400', xp: 200 },
-                  platinum: { badge: 'from-cyan-500 to-blue-400', text: 'text-cyan-300', xp: 500 },
-                  diamond: { badge: 'from-purple-600 to-pink-500', text: 'text-purple-300', xp: 1000 },
-                };
-                const config = tierConfig[shareableBadge.tier] || tierConfig.bronze;
-                return (
-                  <ShareableAchievementCard
-                    achievementName={shareableBadge.name}
-                    achievementDescription={shareableBadge.description}
-                    userName={user?.displayName || 'Learner'}
-                    unlockedDate={shareableBadge.unlockedAt || new Date().toISOString()}
-                    xpReward={config.xp}
-                    badgeColor={config.badge}
-                    textColor={config.text}
-                  />
-                );
-              })()}
-            </motion.div>
-          </motion.div>
-        )}
       </div>
     </div>
   );

@@ -75,8 +75,7 @@ export function GoogleSignInButton({
         if (onSignIn) {
           onSignIn();
         } else {
-          // Default navigation: go to dashboard
-          navigate('/dashboard');
+          navigate('/');
         }
       }
     } catch (error) {

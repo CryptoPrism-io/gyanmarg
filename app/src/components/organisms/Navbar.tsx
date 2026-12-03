@@ -9,11 +9,14 @@ import { SearchModal } from '@/components/organisms/SearchModal';
 import { PolymindLogo } from '@/components/brand/PolymindLogo';
 
 const navItems: { id: string; path: string; label: string; icon: IconName }[] = [
-  { id: 'dashboard', path: '/dashboard', label: 'Index', icon: 'grid_view' },
-  { id: 'pathway', path: '/pathway', label: 'Archive', icon: 'auto_stories' },
-  { id: 'explore', path: '/explore', label: 'Explore', icon: 'explore' },
+  { id: 'library', path: '/', label: 'Library', icon: 'auto_stories' },
   { id: 'profile', path: '/profile', label: 'Profile', icon: 'person' },
 ];
+
+function isActivePath(itemPath: string, pathname: string): boolean {
+  if (itemPath === '/') return pathname === '/' || pathname.startsWith('/pathway');
+  return pathname === itemPath || pathname.startsWith(`${itemPath}/`);
+}
 
 export function Navbar() {
   const location = useLocation();
@@ -25,7 +28,7 @@ export function Navbar() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
         <div className="flex items-center justify-between h-14">
           {/* Logo */}
-          <Link to="/dashboard" className="flex items-center gap-2 group">
+          <Link to="/" className="flex items-center gap-2 group">
             <PolymindLogo size="xs" variant="simple" animated />
             <span className="font-serif italic text-lg tracking-tight">Polymind</span>
           </Link>
@@ -33,9 +36,7 @@ export function Navbar() {
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-1">
             {navItems.map((item) => {
-              const isActive =
-                location.pathname === item.path ||
-                location.pathname.startsWith(`${item.path}/`);
+              const isActive = isActivePath(item.path, location.pathname);
               return (
                 <Link
                   key={item.id}
@@ -109,9 +110,7 @@ export function MobileNav() {
     <nav className="md:hidden fixed bottom-0 left-0 right-0 z-50 safe-area-bottom">
       <div className="glass-nav px-6 pb-8 pt-3 flex justify-between items-center">
         {navItems.map((item) => {
-          const isActive =
-            location.pathname === item.path ||
-            location.pathname.startsWith(`${item.path}/`);
+          const isActive = isActivePath(item.path, location.pathname);
 
           return (
             <Link

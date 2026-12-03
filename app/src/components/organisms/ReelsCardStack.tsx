@@ -1,6 +1,6 @@
 import { useState, useCallback, useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
-import { CheckCircle2, Sparkles, Brain } from 'lucide-react';
+import { CheckCircle2, Sparkles } from 'lucide-react';
 import { springSoft } from '@/lib/animations';
 import { Icon } from '@/components/atoms/Icon';
 import { useProgressStore } from '@/store/progressStore';
@@ -26,7 +26,6 @@ interface ReelsCardStackProps {
   moduleId?: string;
   nextLesson?: NextLessonInfo | null;
   onNextLesson?: (lesson: PathwayLesson) => void;
-  flashcardCount?: number;
   heroImage?: string;
   isLastLessonInLevel?: boolean;
 }
@@ -261,7 +260,6 @@ export function ReelsCardStack({
   moduleId,
   nextLesson,
   onNextLesson,
-  flashcardCount = 0,
   isLastLessonInLevel = false,
 }: ReelsCardStackProps) {
   const { playXpGain, playSuccess } = useSoundEffects();
@@ -474,19 +472,6 @@ export function ReelsCardStack({
                   <span>+{totalXP} XP this session</span>
                 </div>
 
-                {flashcardCount > 0 && (
-                  <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3 }}
-                    className="mt-3 py-2.5 px-4 rounded-xl border border-lavender/30 bg-lavender/10 flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-lg bg-lavender/20 flex items-center justify-center shrink-0">
-                      <Brain className="w-4 h-4 text-lavender" />
-                    </div>
-                    <div>
-                      <p className="text-sm font-semibold text-lavender">Revision Available</p>
-                      <p className="text-xs text-text-muted">{flashcardCount} flashcards to revise</p>
-                    </div>
-                  </motion.div>
-                )}
-
                 {nextLesson && onNextLesson && (
                   <NextLessonCountdown
                     nextLesson={nextLesson}
@@ -510,19 +495,6 @@ export function ReelsCardStack({
                   className="relative flex items-center justify-center gap-2 text-golden font-semibold mb-1">
                   <span>+{completionXP} XP earned</span>
                 </motion.div>
-
-                {flashcardCount > 0 && (
-                  <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.45 }}
-                    className="relative mt-3 py-2.5 px-4 rounded-xl border border-lavender/30 bg-lavender/10 flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-lg bg-lavender/20 flex items-center justify-center shrink-0">
-                      <Brain className="w-4 h-4 text-lavender" />
-                    </div>
-                    <div>
-                      <p className="text-sm font-semibold text-lavender">Revision Unlocked!</p>
-                      <p className="text-xs text-text-muted">{flashcardCount} flashcards</p>
-                    </div>
-                  </motion.div>
-                )}
 
                 {nextLesson && onNextLesson && (
                   <NextLessonCountdown

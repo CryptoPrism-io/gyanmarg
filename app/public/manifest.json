@@ -78,17 +78,10 @@
   ],
   "shortcuts": [
     {
-      "name": "Dashboard",
-      "short_name": "Dashboard",
-      "description": "Go to your learning dashboard",
-      "url": "/dashboard",
-      "icons": [{ "src": "/icons/icon-96x96.png", "sizes": "96x96" }]
-    },
-    {
-      "name": "Modules",
-      "short_name": "Modules",
+      "name": "Library",
+      "short_name": "Library",
       "description": "Browse learning modules",
-      "url": "/modules",
+      "url": "/",
       "icons": [{ "src": "/icons/icon-96x96.png", "sizes": "96x96" }]
     }
   ]

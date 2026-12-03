@@ -26,7 +26,6 @@ interface LessonViewerProps {
   nextLesson?: NextLessonInfo | null;
   onNextLesson?: (lesson: PathwayLesson) => void;
   backgroundImage?: string;
-  flashcardCount?: number;
   isLastLessonInLevel?: boolean;
 }
 
@@ -41,7 +40,6 @@ export function LessonViewer({
   levelName,
   nextLesson,
   onNextLesson,
-  flashcardCount,
   isLastLessonInLevel,
 }: LessonViewerProps) {
 
@@ -87,7 +85,6 @@ export function LessonViewer({
             moduleId={moduleId}
             nextLesson={nextLesson}
             onNextLesson={onNextLesson}
-            flashcardCount={flashcardCount}
             isLastLessonInLevel={isLastLessonInLevel}
           />
         </div>

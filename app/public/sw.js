@@ -144,17 +144,17 @@ self.addEventListener('notificationclick', (event) => {
 
   // Handle old-style push notifications (from push service)
   if (event.action === 'explore') {
-    event.waitUntil(clients.openWindow('/dashboard'));
+    event.waitUntil(clients.openWindow('/'));
   }
   // Handle streak reminder notifications
   else if (event.action === 'continue') {
-    event.waitUntil(clients.openWindow('/dashboard'));
+    event.waitUntil(clients.openWindow('/'));
   }
   // Handle dismiss action (just close, don't navigate)
   else if (event.action === 'dismiss') {
     // Already closed above
   }
-  // Default: open dashboard
+  // Default: open the Library
   else {
     event.waitUntil(
       clients.openWindow(event.notification.data?.url || '/')

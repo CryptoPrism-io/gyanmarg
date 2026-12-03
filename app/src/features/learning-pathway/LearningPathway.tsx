@@ -5,49 +5,24 @@ import { motion, AnimatePresence } from 'framer-motion';
 import {
   BookOpen,
   ChevronLeft,
-  ChevronRight,
   ArrowRight,
   Zap,
   Heart,
   Play,
-  Brain,
   CheckCircle2,
-  RotateCcw,
-  Lock,
 } from 'lucide-react';
 import { useProgressStore } from '@/store/progressStore';
 import { useUserStore } from '@/store/userStore';
-import { useAuthGate } from '@/hooks/useAuthGate';
-import { usePaywall } from '@/hooks/usePaywall';
-import { BetaAccessGate } from '@/components/organisms/BetaAccessGate';
 // ModuleLayout removed — using editorial layout directly
 import { getVizForLevel } from '@/data/vizLevelMap';
 import { NetflixLevelCard, GlassLessonRow, NetflixModuleCard, CategoryTabBar, CategorySection, ComingSoonModuleDetails, PathwayLoadError } from '@/components/molecules';
 import { LessonViewer } from '@/components/organisms/LessonViewer';
-import { QuickReviseOverlay } from '@/components/organisms/QuickReviseOverlay';
 import type { PathwayLesson, PathwayLevelSummary, PathwayLessonSummary } from '@/types';
 import { modules } from '@/data/modules';
 import { pathwayIndex } from '@/data/pathway-index.generated';
 import { usePathway } from '@/hooks/usePathway';
 import { moduleCategories, getCategoriesWithModules, getCategoryForModule } from '@/data/categories';
 import { getModuleImage, getLevelImage, getModuleImageByTheme } from '@/lib/moduleImages';
-import { getFlashcardCountForLesson, hasFlashcardsForLessons } from '@/data/lesson-flashcard-map';
-import type { SpacedRepetitionCard } from '@/types';
-
-// Flashcards are a 3.4 MB chunk. They load only once `needed`: a screen is about to show a card count.
-let _flashcardsCache: SpacedRepetitionCard[] | null = null;
-function useFlashcards(needed: boolean): SpacedRepetitionCard[] {
-  const [cards, setCards] = useState<SpacedRepetitionCard[]>(_flashcardsCache || []);
-  useEffect(() => {
-    if (!needed || _flashcardsCache) return;
-    import('@/data/flashcards-index').then(m => {
-      _flashcardsCache = m.allFlashcards;
-      setCards(m.allFlashcards);
-    });
-  }, [needed]);
-  return cards;
-}
-
 const NO_LEVELS: PathwayLevelSummary[] = [];
 
 interface LessonPosition {
@@ -94,13 +69,11 @@ function LessonLoadState({ onRetry, onBack }: { onRetry?: () => void; onBack: ()
 
 export function LearningPathway() {
   const { completeLesson, isLessonCompleted, pathwayProgress } = useProgressStore();
-  const { requireAuth, AuthGateModal } = useAuthGate();
   const favoriteModules = useUserStore((s) => s.favoriteModules);
   const toggleFavoriteModule = useUserStore((s) => s.toggleFavoriteModule);
   const isFavoriteModule = useUserStore((s) => s.isFavoriteModule);
   const storedTheme = useUserStore((s) => s.settings.theme);
   const theme = storedTheme === 'light' ? 'light' : storedTheme === 'dark' ? 'dark' : (document.documentElement.getAttribute('data-theme') ?? 'dark');
-  const { canAccessLesson, showPaywall, closePaywall, paywallModuleId } = usePaywall();
 
   // URL params for deep linking: /pathway/:moduleId/:levelId/:lessonId
   const { moduleId: urlModuleId, levelId: urlLevelId, lessonId: urlLessonId } = useParams();
@@ -119,11 +92,6 @@ export function LearningPathway() {
     return deepLinkedLevel?.id ?? urlLevelId ?? null;
   });
   const [activeCategory, setActiveCategory] = useState<string | null>(null);
-  const [reviseOverlay, setReviseOverlay] = useState<{
-    lessonIds: string[];
-    label: string;
-    color?: string;
-  } | null>(null);
 
   // URL-synced setters — update state AND push URL
   const setSelectedModuleId = useCallback((id: string | null) => {
@@ -133,7 +101,7 @@ export function LearningPathway() {
     if (id) {
       navigate(`/pathway/${id}`, { replace: true });
     } else {
-      navigate('/pathway', { replace: true });
+      navigate('/', { replace: true });
     }
   }, [navigate]);
 
@@ -313,12 +281,6 @@ export function LearningPathway() {
     [selectedLevelId, pathwayLevels]
   );
 
-  // Card counts show on completed lesson rows and on a lesson's last card. An open lesson is
-  // non-null only after its text has loaded, so the flashcards download behind it, not beside it.
-  const allFlashcards = useFlashcards(
-    activeLesson !== null || !!selectedLevel?.lessons.some((l) => isLessonCompleted(l.id))
-  );
-
   // Scroll to level detail when returning from lesson viewer
   useEffect(() => {
     if (pendingScrollToLevel.current && !activeLessonPosition && selectedLevel) {
@@ -328,43 +290,6 @@ export function LearningPathway() {
       }, 150);
     }
   }, [activeLessonPosition, selectedLevel]);
-
-  // Precompute flashcard counts for the selected level's completed lessons
-  const lessonFlashcardCounts = useMemo(() => {
-    if (!selectedLevel) return new Map<string, number>();
-    const counts = new Map<string, number>();
-    for (const lesson of selectedLevel.lessons) {
-      if (isLessonCompleted(lesson.id)) {
-        const count = getFlashcardCountForLesson(allFlashcards, lesson.id);
-        if (count > 0) counts.set(lesson.id, count);
-      }
-    }
-    return counts;
-  }, [selectedLevel, isLessonCompleted, allFlashcards]);
-
-  // Total flashcard count for the selected level
-  const levelFlashcardCount = useMemo(() => {
-    let total = 0;
-    for (const count of lessonFlashcardCounts.values()) {
-      total += count;
-    }
-    return total;
-  }, [lessonFlashcardCounts]);
-
-  // Flashcard count for the active lesson (for "Revision Unlocked!" banner)
-  const activeLessonFlashcardCount = useMemo(() => {
-    if (!activeLesson) return 0;
-    return getFlashcardCountForLesson(allFlashcards, activeLesson.id);
-  }, [activeLesson, allFlashcards]);
-
-  // Check if module has any completed lessons with flashcards (for module-level revise)
-  const moduleHasFlashcards = useMemo(() => {
-    const completedLessonIds = pathwayLevels
-      .flatMap((l) => l.lessons)
-      .filter((l) => isLessonCompleted(l.id))
-      .map((l) => l.id);
-    return hasFlashcardsForLessons(allFlashcards, completedLessonIds);
-  }, [pathwayLevels, isLessonCompleted, allFlashcards]);
 
   // All levels are visible so users can browse before committing
   const isLevelUnlocked = (_level: PathwayLevelSummary, _levelIndex: number): boolean => {
@@ -434,20 +359,13 @@ export function LearningPathway() {
 
   // Handle opening a lesson
   const handleOpenLesson = (moduleId: string, levelIdx: number, lessonIdx: number) => {
-    requireAuth(() => {
-      const level = pathwayIndex[moduleId]?.[levelIdx];
-      const lesson = level?.lessons[lessonIdx];
-      if (!level || !lesson) return;
-      // The paywall counts from the first lesson with this id, as it did when lessons were looked up by id.
-      if (!canAccessLesson(moduleId, level.lessons.findIndex(l => l.id === lesson.id))) {
-        showPaywall(moduleId);
-        return;
-      }
-      _setSelectedModuleId(moduleId);
-      _setSelectedLevelId(level.id);
-      setActiveLessonPosition({ levelIndex: levelIdx, lessonIndex: lessonIdx });
-      navigate(`/pathway/${moduleId}/${level.id}/${lesson.id}`, { replace: true });
-    });
+    const level = pathwayIndex[moduleId]?.[levelIdx];
+    const lesson = level?.lessons[lessonIdx];
+    if (!level || !lesson) return;
+    _setSelectedModuleId(moduleId);
+    _setSelectedLevelId(level.id);
+    setActiveLessonPosition({ levelIndex: levelIdx, lessonIndex: lessonIdx });
+    navigate(`/pathway/${moduleId}/${level.id}/${lesson.id}`, { replace: true });
   };
 
   // Find the next lesson in the pathway
@@ -539,7 +457,6 @@ export function LearningPathway() {
           nextLesson={getNextLesson ? { lesson: getNextLesson.lesson, levelTitle: getNextLesson.levelTitle } : null}
           onNextLesson={handleNextLesson}
           backgroundImage={lessonBackgroundImage}
-          flashcardCount={activeLessonFlashcardCount}
           isLastLessonInLevel={isLastLessonInLevel}
         />
       </>
@@ -857,33 +774,6 @@ export function LearningPathway() {
                           </div>
                         </div>
 
-                        {/* Revise this Module */}
-                        {moduleHasFlashcards && (
-                          <motion.button
-                            initial={{ opacity: 0 }}
-                            animate={{ opacity: 1 }}
-                            transition={{ delay: 0.2 }}
-                            onClick={() => {
-                              const completedIds = pathwayLevels
-                                .flatMap((l) => l.lessons)
-                                .filter((l) => isLessonCompleted(l.id))
-                                .map((l) => l.id);
-                              setReviseOverlay({
-                                lessonIds: completedIds,
-                                label: selectedModule.title,
-                                color: selectedModule.color,
-                              });
-                            }}
-                            className="w-full flex items-center gap-3 p-4 rounded-xl border border-lavender/30 bg-lavender/10 hover:bg-lavender/20 transition-all group mt-4"
-                          >
-                            <Brain className="w-5 h-5 text-lavender" />
-                            <div className="text-left flex-1">
-                              <p className="text-sm font-semibold text-lavender">Revise this Module</p>
-                              <p className="text-xs text-text-muted">Review flashcards & earn bonus XP</p>
-                            </div>
-                            <ChevronRight className="w-4 h-4 text-lavender/60 group-hover:text-lavender" />
-                          </motion.button>
-                        )}
                       </div>
                     </motion.div>
                   )}
@@ -961,13 +851,6 @@ export function LearningPathway() {
                               const levelIndex = pathwayLevels.findIndex(l => l.id === selectedLevel.id);
                               const unlocked = isLessonUnlocked(lesson, lessonIndex, selectedLevel, levelIndex);
                               const completed = isLessonCompleted(lesson.id);
-                              // Paywall: lesson is sequentially unlocked but behind a paywall
-                              const paywallLocked = selectedModuleId
-                                ? !canAccessLesson(selectedModuleId, lessonIndex)
-                                : false;
-
-                              const flashcardCount = lessonFlashcardCounts.get(lesson.id) || 0;
-
                               return (
                                 <div key={lesson.id} className="relative">
                                   <GlassLessonRow
@@ -979,54 +862,12 @@ export function LearningPathway() {
                                     isLocked={!unlocked}
                                     isCompleted={completed}
                                     onClick={() => unlocked && handleOpenLesson(selectedModule.id, levelIndex, lessonIndex)}
-                                    hasFlashcards={completed && flashcardCount > 0}
-                                    onRevise={completed && flashcardCount > 0 ? () => {
-                                      setReviseOverlay({
-                                        lessonIds: [lesson.id],
-                                        label: lesson.title,
-                                        color: selectedModule?.color,
-                                      });
-                                    } : undefined}
                                   />
-                                  {/* Paywall lock badge for lessons requiring purchase */}
-                                  {paywallLocked && (
-                                    <div className="absolute top-1/2 right-3 -translate-y-1/2 flex items-center justify-center w-6 h-6 rounded-full bg-golden/15 border border-golden/25 pointer-events-none">
-                                      <Lock className="w-3 h-3 text-golden/70" />
-                                    </div>
-                                  )}
                                 </div>
                               );
                             })}
                           </div>
                         </div>
-
-                        {/* Revise this Level */}
-                        {levelFlashcardCount > 0 && (
-                          <motion.button
-                            initial={{ opacity: 0 }}
-                            animate={{ opacity: 1 }}
-                            transition={{ delay: 0.2 }}
-                            onClick={() => {
-                              const completedLessonIds = selectedLevel.lessons
-                                .filter((l) => isLessonCompleted(l.id))
-                                .map((l) => l.id);
-                              const levelIndex = pathwayLevels.findIndex((l) => l.id === selectedLevel.id);
-                              setReviseOverlay({
-                                lessonIds: completedLessonIds,
-                                label: `Level ${levelIndex + 1}: ${selectedLevel.title}`,
-                                color: selectedModule?.color,
-                              });
-                            }}
-                            className="w-full flex items-center gap-3 p-4 rounded-xl border border-lavender/30 bg-lavender/10 hover:bg-lavender/20 transition-all group mt-4"
-                          >
-                            <Brain className="w-5 h-5 text-lavender" />
-                            <div className="text-left flex-1">
-                              <p className="text-sm font-semibold text-lavender">Revise this Level</p>
-                              <p className="text-xs text-text-muted">{levelFlashcardCount} flashcards — earn bonus XP</p>
-                            </div>
-                            <ChevronRight className="w-4 h-4 text-lavender/60 group-hover:text-lavender" />
-                          </motion.button>
-                        )}
 
                         {/* Continue Learning CTA */}
                         {!isLevelCompleted(selectedLevel) && (
@@ -1118,16 +959,6 @@ export function LearningPathway() {
                       </div>
                     </div>
                   </button>
-                  <button
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      navigate('/review');
-                    }}
-                    className="w-full flex items-center justify-center gap-1.5 px-3 py-1.5 text-[10px] font-medium text-amber bg-amber/10 hover:bg-amber/20 transition-colors border-t border-sage/10"
-                  >
-                    <RotateCcw className="w-3 h-3" />
-                    Review Flashcards
-                  </button>
                 </div>
               ))}
             </div>
@@ -1159,23 +990,6 @@ export function LearningPathway() {
         </div>
       </div>
 
-      {/* Auth gate modal — shown when unauthenticated user clicks a lesson */}
-      {AuthGateModal}
-
-      {/* Quick Revise Overlay */}
-      {reviseOverlay && (
-        <QuickReviseOverlay
-          lessonIds={reviseOverlay.lessonIds}
-          reviseLabel={reviseOverlay.label}
-          moduleColor={reviseOverlay.color}
-          onClose={() => setReviseOverlay(null)}
-        />
-      )}
-
-      {/* Beta Access Gate */}
-      {paywallModuleId !== null && (
-        <BetaAccessGate onClose={closePaywall} />
-      )}
     </>
   );
 }
