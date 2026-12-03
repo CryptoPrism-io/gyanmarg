@@ -62,14 +62,16 @@ One `Shell` layout route wraps every screen. No route is gated, and no route tra
 
 ### State Management
 
-Two Zustand stores in `src/state/`, each `version: 1` with a `migrate` that reads every older shape (`state/migrate.ts`). Key names live in `state/keys.ts`.
+Two Zustand stores in `src/state/`, progress at `version: 2` and prefs at `version: 1`, each with a `migrate` that reads every older shape (`state/migrate.ts`). Key names and versions live in `state/keys.ts`.
 
 | Store | Key | Purpose |
 |-------|-----|---------|
-| `useProgress` | `gyanmarg-progress` | completed lessons (one list), XP, level, streak, last read, starred cards, bookmarks |
+| `useProgress` | `gyanmarg-progress` | completed lessons (one list), XP, level, streak, last read, starred cards, bookmarks, reading log, review dates |
 | `usePrefs` | `gyanmarg-user` | name, favourite modules, `reader` (mode, quizzes, showXp, showStreak, celebrations, autoNext, endless, fontScale, wpm, reviewSeconds) |
 
 `gyanmarg-spaced-repetition-v3` has no store any more (flashcards were removed), but existing users still have it. Never clear or rename it; sync and export still carry it. `node scripts/check-migration.mts` proves the old shapes migrate. The prefs store runs every load through `toPrefsData`, because a version 1 key saved before a field existed skips `migrate`.
+
+The reading log (`state/readingLog.ts`) holds one entry per lesson visit: start and end, visible seconds, cards seen, mode, words, finished or not. It keeps the newest 2,000 and sums older visits into tallies by day, module, mode and time of day, so totals stay exact. Export, import and sync union it by visit (`lessonId@startedAt`).
 
 Sync (`src/sync/`) is opt-in from Settings, merges by union, updates the stores in place and never reloads the page.
 

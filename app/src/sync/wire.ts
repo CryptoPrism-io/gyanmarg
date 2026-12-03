@@ -68,6 +68,8 @@ export function toCloudProgress(p: ProgressData, base: unknown): Bag {
     longestStreak: p.streak.longest,
     starredCards: p.starredCards,
     bookmarks: p.bookmarks,
+    readingLog: p.readingLog,
+    reviewedAt: p.reviewedAt,
     lastViewedLesson: p.lastRead
       ? {
           lessonId: p.lastRead.lessonId,

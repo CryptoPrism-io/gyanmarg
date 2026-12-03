@@ -3,6 +3,9 @@
  * Pure on purpose: the stores, import, sync and scripts/check-migration.mts all go through these two parsers.
  */
 
+import { READER_MODES, type ReaderMode } from './modes';
+import { EMPTY_LOG, mergeLogs, mergeReviewed, parseLog, parseReviewed, type ReadingLog, type ReviewedAt } from './readingLog';
+
 export const XP_PER_LEVEL = 500;
 
 export interface StarredCard {
@@ -45,10 +48,11 @@ export interface ProgressData {
   lastRead: LastRead | null;
   starredCards: StarredCard[];
   bookmarks: LessonBookmark[];
+  readingLog: ReadingLog;
+  reviewedAt: ReviewedAt;
 }
 
-export const READER_MODES = ['reels', 'pages', 'article', 'feed', 'stories', 'focus', 'listen', 'speed', 'twice'] as const;
-export type ReaderMode = (typeof READER_MODES)[number];
+export { READER_MODES, type ReaderMode } from './modes';
 
 /** Seconds a card stays up after its fast pass, or 'auto' to scale with its length. */
 export type ReviewSeconds = 'auto' | number;
@@ -103,6 +107,8 @@ export const EMPTY_PROGRESS: ProgressData = {
   lastRead: null,
   starredCards: [],
   bookmarks: [],
+  readingLog: EMPTY_LOG,
+  reviewedAt: {},
 };
 
 export const EMPTY_PREFS: PrefsData = { name: null, favoriteModules: [], reader: DEFAULT_READER };
@@ -195,6 +201,8 @@ export function toProgressData(raw: unknown): ProgressData {
       : null,
     starredCards: starred(s.starredCards),
     bookmarks: bookmarks(s.bookmarks),
+    readingLog: parseLog(s.readingLog),
+    reviewedAt: parseReviewed(s.reviewedAt),
   };
 }
 
@@ -241,6 +249,8 @@ export function mergeProgress(a: ProgressData, b: ProgressData): ProgressData {
     lastRead: !b.lastRead ? a.lastRead : !a.lastRead ? b.lastRead : a.lastRead.at >= b.lastRead.at ? a.lastRead : b.lastRead,
     starredCards: uniqueBy([...a.starredCards, ...b.starredCards], (c) => c.cardId),
     bookmarks: uniqueBy([...a.bookmarks, ...b.bookmarks], (m) => m.lessonId),
+    readingLog: mergeLogs(a.readingLog, b.readingLog),
+    reviewedAt: mergeReviewed(a.reviewedAt, b.reviewedAt),
   };
 }
 

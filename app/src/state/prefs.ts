@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import { KEYS, STORE_VERSION } from './keys';
+import { KEYS, PREFS_VERSION } from './keys';
 import { EMPTY_PREFS, mergePrefs, toPrefsData, type PrefsData, type ReaderPrefs } from './migrate';
 
 interface PrefsActions {
@@ -34,7 +34,7 @@ export const usePrefs = create<PrefsState>()(
     }),
     {
       name: KEYS.prefs,
-      version: STORE_VERSION,
+      version: PREFS_VERSION,
       migrate: (persisted) => toPrefsData(persisted),
       // A version 1 key from before a field existed skips `migrate`, so every load goes through the parser.
       merge: (persisted, current) => ({ ...current, ...toPrefsData(persisted) }),
