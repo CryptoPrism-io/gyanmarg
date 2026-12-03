@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Play, Lock, Check, BookOpen, Dumbbell, HelpCircle, Sparkles, Target, Brain } from 'lucide-react';
+import { Play, Lock, Check, BookOpen, Dumbbell, Sparkles, Target, Brain } from 'lucide-react';
 import type { LessonType } from '@/types';
 
 interface GlassLessonRowProps {
@@ -24,7 +24,6 @@ const typeConfig: Record<LessonType, {
   intro:      { icon: Sparkles,   bgClass: 'bg-sky/15',     textClass: 'text-sky',     label: 'Intro' },
   concept:    { icon: BookOpen,   bgClass: 'bg-lavender/15', textClass: 'text-lavender', label: 'Concept' },
   exercise:   { icon: Dumbbell,   bgClass: 'bg-sage/15',    textClass: 'text-sage',    label: 'Exercise' },
-  quiz:       { icon: HelpCircle, bgClass: 'bg-golden/15',  textClass: 'text-golden',  label: 'Quiz' },
   reflection: { icon: Brain,      bgClass: 'bg-blush/15',   textClass: 'text-blush',   label: 'Reflect' },
   challenge:  { icon: Target,     bgClass: 'bg-coral/15',   textClass: 'text-coral',   label: 'Challenge' },
 };

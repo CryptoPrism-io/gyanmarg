@@ -42,7 +42,6 @@ export function SearchModal() {
     intro: 'text-sunrise bg-sunrise/10',
     concept: 'text-lavender bg-lavender/10',
     exercise: 'text-sage bg-sage/10',
-    quiz: 'text-golden bg-golden/10',
     reflection: 'text-coral bg-coral/10',
     challenge: 'text-sky bg-sky/10',
   };

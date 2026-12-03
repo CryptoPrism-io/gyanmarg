@@ -20,7 +20,6 @@ interface LessonViewerProps {
   totalLessons?: number;
   currentStreak?: number;
   showSectionTabs?: boolean;
-  initialSection?: 'overview' | 'content' | 'quiz' | 'takeaways';
   moduleName?: string;
   levelName?: string;
   nextLesson?: NextLessonInfo | null;

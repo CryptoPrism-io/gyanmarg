@@ -1,8 +1,8 @@
 import { useState, useCallback, useMemo } from 'react';
-import type { PathwayLesson, QuizQuestion } from '@/types';
+import type { PathwayLesson } from '@/types';
 import { getVizForLevel } from '@/data/vizLevelMap';
 
-export type CardType = 'overview' | 'content' | 'quiz' | 'takeaway' | 'action' | 'visualization';
+export type CardType = 'overview' | 'content' | 'takeaway' | 'action' | 'visualization';
 
 export interface CardContent {
   id: string;
@@ -11,7 +11,6 @@ export interface CardContent {
   content: string;
   xpReward: number;
   icon?: string;
-  quiz?: QuizQuestion;
   vizId?: string;
 }
 
@@ -25,7 +24,7 @@ interface UseCardStackReturn {
   cards: CardContent[];
   currentIndex: number;
   totalXP: number;
-  swipeCard: (direction: 'left' | 'right', quizCorrect?: boolean) => number;
+  swipeCard: (direction: 'left' | 'right') => number;
   undoSwipe: () => void;
   isComplete: boolean;
   progress: number;
@@ -167,20 +166,7 @@ function parseContentToCards(lesson: PathwayLesson, isLastLessonInLevel = false)
     });
   });
 
-  // 3. Quiz card (if present)
-  if (lesson.content.quiz) {
-    cards.push({
-      id: `${lesson.id}-quiz-${cardIndex++}`,
-      type: 'quiz',
-      title: 'Quick Check',
-      content: lesson.content.quiz.question,
-      quiz: lesson.content.quiz,
-      xpReward: 5, // Correct answer
-      icon: 'Brain',
-    });
-  }
-
-  // 4. Key takeaway
+  // 3. Key takeaway
   cards.push({
     id: `${lesson.id}-takeaway-${cardIndex++}`,
     type: 'takeaway',
@@ -190,7 +176,7 @@ function parseContentToCards(lesson: PathwayLesson, isLastLessonInLevel = false)
     icon: 'Target',
   });
 
-  // 5. Action item (only on last lesson of a level)
+  // 4. Action item (only on last lesson of a level)
   if (lesson.content.actionItem && isLastLessonInLevel) {
     cards.push({
       id: `${lesson.id}-action-${cardIndex++}`,
@@ -202,7 +188,7 @@ function parseContentToCards(lesson: PathwayLesson, isLastLessonInLevel = false)
     });
   }
 
-  // 6. Visualization card — if this is a viz-reward lesson (ID contains '-viz-')
+  // 5. Visualization card — if this is a viz-reward lesson (ID contains '-viz-')
   if (lesson.id.includes('-viz-')) {
     // Extract level ID: e.g. 'stoic-viz-level2' → 'stoic-level2'
     const levelId = lesson.id.replace('-viz-', '-');
@@ -229,19 +215,14 @@ export function useCardStack({ lesson, onXPEarned, isLastLessonInLevel = false }
   const [history, setHistory] = useState<number[]>([]);
 
   const swipeCard = useCallback(
-    (direction: 'left' | 'right', quizCorrect?: boolean): number => {
+    (direction: 'left' | 'right'): number => {
       if (currentIndex >= cards.length) return 0;
 
       let xpEarned = 0;
       const card = cards[currentIndex];
 
       if (direction === 'right') {
-        // Award XP based on card type
-        if (card.type === 'quiz') {
-          xpEarned = quizCorrect ? 5 : 1;
-        } else {
-          xpEarned = card.xpReward;
-        }
+        xpEarned = card.xpReward;
 
         setTotalXP(prev => prev + xpEarned);
         onXPEarned?.(xpEarned);

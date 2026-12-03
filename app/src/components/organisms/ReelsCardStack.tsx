@@ -10,7 +10,7 @@ import { FloatingXP } from '@/components/atoms/FloatingXP';
 import { RichMarkdown } from '@/components/molecules/RichMarkdown';
 import { VizCardRenderer } from '@/components/molecules/VizCardRenderer';
 import { GenerativeArt } from '@/components/atoms/GenerativeArt';
-import type { PathwayLesson, QuizQuestion } from '@/types';
+import type { PathwayLesson } from '@/types';
 import type { CardContent } from '@/hooks/useCardStack';
 
 interface NextLessonInfo {
@@ -41,108 +41,17 @@ const contentThemes = [
   { label: 'Focus' },
 ];
 
-// === QUIZ CARD ===
-function QuizCardContent({ quiz, onAnswer }: { quiz: QuizQuestion; onAnswer: (correct: boolean) => void }) {
-  const [selectedAnswer, setSelectedAnswer] = useState<number | null>(null);
-  const [showResult, setShowResult] = useState(false);
-
-  const handleSelect = (index: number) => {
-    if (showResult) return;
-    setSelectedAnswer(index);
-  };
-
-  const handleSubmit = () => {
-    if (selectedAnswer === null) return;
-    setShowResult(true);
-    onAnswer(selectedAnswer === quiz.correct);
-  };
-
-  const isCorrect = selectedAnswer === quiz.correct;
-
-  return (
-    <div className="flex flex-col gap-4">
-      <p className="text-text-primary font-display font-semibold text-lg leading-relaxed">
-        {quiz.question}
-      </p>
-
-      <div className="space-y-2.5">
-        {quiz.options.map((option, idx) => (
-          <button
-            key={idx}
-            onClick={() => handleSelect(idx)}
-            disabled={showResult}
-            className={`w-full py-3.5 px-4 rounded-xl text-left transition-all border flex items-center gap-3 ${
-              showResult
-                ? idx === quiz.correct
-                  ? 'bg-sage/12 border-sage/30'
-                  : idx === selectedAnswer
-                    ? 'bg-coral/12 border-coral/30'
-                    : 'bg-white/[0.02] border-white/[0.06]'
-                : selectedAnswer === idx
-                  ? 'bg-lavender/12 border-lavender/30'
-                  : 'bg-white/[0.02] border-white/[0.06] hover:border-white/15'
-            }`}
-          >
-            <div className={`w-7 h-7 rounded-full flex items-center justify-center font-bold text-xs shrink-0 ${
-              showResult
-                ? idx === quiz.correct
-                  ? 'bg-sage text-base'
-                  : idx === selectedAnswer ? 'bg-coral text-base' : 'bg-surface text-text-muted'
-                : selectedAnswer === idx ? 'bg-lavender text-base' : 'bg-surface text-text-muted'
-            }`}>
-              {showResult && idx === quiz.correct ? (
-                <CheckCircle2 className="w-4 h-4" />
-              ) : showResult && idx === selectedAnswer && idx !== quiz.correct ? (
-                <Icon name="close" size={16} weight={300} />
-              ) : (
-                String.fromCharCode(65 + idx)
-              )}
-            </div>
-            <span className="text-sm text-text-primary leading-relaxed flex-1">{option}</span>
-          </button>
-        ))}
-      </div>
-
-      {selectedAnswer !== null && !showResult && (
-        <motion.button
-          initial={{ opacity: 0, y: 6 }}
-          animate={{ opacity: 1, y: 0 }}
-          onClick={handleSubmit}
-          className="mx-auto px-10 py-2.5 rounded-full bg-lavender/90 text-sm font-semibold text-white shadow-lg shadow-lavender/20"
-        >
-          Check Answer
-        </motion.button>
-      )}
-
-      {showResult && (
-        <motion.div
-          initial={{ opacity: 0, y: 6 }}
-          animate={{ opacity: 1, y: 0 }}
-          className={`p-4 rounded-xl ${isCorrect ? 'bg-sage/8 border border-sage/20' : 'bg-coral/8 border border-coral/20'}`}
-        >
-          <p className={`font-semibold text-sm mb-1 ${isCorrect ? 'text-sage' : 'text-coral'}`}>
-            {isCorrect ? 'Correct!' : 'Not quite!'}
-          </p>
-          <p className="text-text-secondary text-sm leading-relaxed">{quiz.explanation}</p>
-        </motion.div>
-      )}
-    </div>
-  );
-}
-
 // === SINGLE REEL CARD ===
 function ReelCard({
   card,
   index,
   totalCards,
-  onQuizAnswer,
   lessonId,
   moduleId,
 }: {
   card: CardContent;
   index: number;
   totalCards: number;
-  onQuizAnswer: (correct: boolean) => void;
   lessonId?: string;
   moduleId?: string;
 }) {
@@ -165,7 +74,6 @@ function ReelCard({
     ?? (card.type === 'overview' ? 'Overview'
       : card.type === 'takeaway' ? 'Remember This'
       : card.type === 'action' ? 'Level Action'
-      : card.type === 'quiz' ? 'Quick Check'
       : card.type === 'visualization' ? 'Reward'
       : card.type);
 
@@ -177,16 +85,14 @@ function ReelCard({
           <span className={`text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--color-accent)]`}>{typeLabel}</span>
           <div className="w-8 h-[1px] bg-[var(--color-accent)]" />
         </div>
-        {card.type !== 'quiz' && (
-          <Icon
-            name="bookmark"
-            size={18}
-            filled={isStarred}
-            weight={isStarred ? 400 : 200}
-            className={isStarred ? 'text-[var(--color-accent)]' : 'text-[var(--color-text-muted)] opacity-40'}
-            onClick={handleToggleStar}
-          />
-        )}
+        <Icon
+          name="bookmark"
+          size={18}
+          filled={isStarred}
+          weight={isStarred ? 400 : 200}
+          className={isStarred ? 'text-[var(--color-accent)]' : 'text-[var(--color-text-muted)] opacity-40'}
+          onClick={handleToggleStar}
+        />
       </div>
 
       {/* Content — editorial typography */}
@@ -207,10 +113,6 @@ function ReelCard({
               <RichMarkdown content={card.content} />
             </div>
           </div>
-        )}
-
-        {card.type === 'quiz' && card.quiz && (
-          <QuizCardContent quiz={card.quiz} onAnswer={onQuizAnswer} />
         )}
 
         {card.type === 'takeaway' && (
@@ -237,7 +139,7 @@ function ReelCard({
         )}
 
         {/* Generative particle art — fills blank space, forms constellation on completion */}
-        {card.type !== 'quiz' && card.type !== 'visualization' && (
+        {card.type !== 'visualization' && (
           <div className="mt-auto flex-1 min-h-[120px] max-h-[280px]">
             <GenerativeArt
               cardIndex={index}
@@ -268,7 +170,6 @@ export function ReelsCardStack({
   const autoCompletedRef = useRef(false);
   const scrollContainerRef = useRef<HTMLDivElement>(null);
   const [activeCardIndex, setActiveCardIndex] = useState(0);
-  const quizAnsweredRef = useRef<Set<string>>(new Set());
   const xpAwardedRef = useRef<Set<number>>(new Set());
 
   const addMicroXP = useProgressStore((s) => s.addMicroXP);
@@ -290,7 +191,7 @@ export function ReelsCardStack({
     if (activeCardIndex > 0 && !xpAwardedRef.current.has(activeCardIndex)) {
       xpAwardedRef.current.add(activeCardIndex);
       const card = cards[activeCardIndex - 1]; // Award for the card they just passed
-      if (card && card.type !== 'quiz') {
+      if (card) {
         const xp = card.xpReward;
         swipeCard('right');
         setFloatingXP({ amount: xp, show: true });
@@ -298,15 +199,6 @@ export function ReelsCardStack({
       }
     }
   }, [activeCardIndex, cards, swipeCard, playXpGain]);
-
-  const handleQuizAnswer = useCallback((cardId: string, correct: boolean) => {
-    if (quizAnsweredRef.current.has(cardId)) return;
-    quizAnsweredRef.current.add(cardId);
-    swipeCard('right', correct);
-    const xp = correct ? 5 : 1;
-    setFloatingXP({ amount: xp, show: true });
-    playXpGain();
-  }, [swipeCard, playXpGain]);
 
   const handleFloatingXPComplete = useCallback(() => {
     setFloatingXP({ amount: 0, show: false });
@@ -325,7 +217,7 @@ export function ReelsCardStack({
       if (!xpAwardedRef.current.has(cards.length)) {
         xpAwardedRef.current.add(cards.length);
         const lastCard = cards[cards.length - 1];
-        if (lastCard && lastCard.type !== 'quiz' && !quizAnsweredRef.current.has(lastCard.id)) {
+        if (lastCard) {
           swipeCard('right');
         }
       }
@@ -432,7 +324,6 @@ export function ReelsCardStack({
               card={card}
               index={i}
               totalCards={cards.length}
-              onQuizAnswer={(correct) => handleQuizAnswer(card.id, correct)}
               lessonId={lesson.id}
               moduleId={moduleId}
             />

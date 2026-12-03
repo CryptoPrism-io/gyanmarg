@@ -8,6 +8,7 @@ import { analytics } from '@/lib/analytics';
 import type { Badge } from '@/data/badges';
 import { BADGES, checkBadgeUnlock } from '@/data/badges';
 import { getVizForLevel } from '@/data/vizLevelMap';
+import type { CardType } from '@/hooks/useCardStack';
 import type { NotificationSchedule } from '@/lib/notifications';
 import { getDefaultSchedule } from '@/lib/notifications';
 
@@ -19,7 +20,7 @@ export interface StarredCard {
   cardId: string;        // unique card ID from useCardStack
   lessonId: string;      // parent lesson
   moduleId: string;      // parent module
-  cardType: 'overview' | 'content' | 'quiz' | 'takeaway' | 'action' | 'visualization';
+  cardType: CardType;
   title: string;
   content: string;       // card text/markdown content
   starredAt: string;     // ISO timestamp
