@@ -209,7 +209,7 @@ export const useProgressStore = create<ProgressState>()(
 
           // Track analytics
           if (leveledUp) {
-            analytics.events.levelUp(newLevel);
+            analytics.track('level_up', { new_level: newLevel });
           }
 
           // Update weekly challenge if tracking XP
@@ -400,7 +400,7 @@ export const useProgressStore = create<ProgressState>()(
         }
 
         // Track achievement unlock
-        analytics.events.achievementUnlocked(achievementId);
+        analytics.track('achievement_unlocked', { achievement_id: achievementId });
 
         // Get achievement details for notification
         const achievement = getAchievementById(achievementId);
