@@ -54,7 +54,7 @@ function LevelPlate({ card, className }: { card: Card; className: string }) {
   const theme = useTheme();
   if (!card.levelId) return null;
   return (
-    <span className={`plate ${className}`} style={{ aspectRatio: '3 / 2' }}>
+    <span className={`plate plate-hero ${className}`} style={{ aspectRatio: '3 / 2' }}>
       <img src={levelPlate(card.levelId, card.moduleId, theme)} alt="" width={480} height={320} decoding="async" />
     </span>
   );
