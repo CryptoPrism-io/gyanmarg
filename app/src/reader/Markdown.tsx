@@ -38,7 +38,7 @@ export function parseInline(text: string): React.ReactNode[] {
     const boldMatch = remaining.match(/^\*\*(.+?)\*\*/);
     if (boldMatch) {
       nodes.push(
-        <strong key={keyIndex++} className="font-medium text-ink">
+        <strong key={keyIndex++}>
           {boldMatch[1]}
         </strong>
       );
@@ -70,7 +70,7 @@ export function parseInline(text: string): React.ReactNode[] {
     const highlightMatch = remaining.match(/^==(.+?)==/);
     if (highlightMatch) {
       nodes.push(
-        <mark key={keyIndex++} className="bg-accent/20 px-0.5 text-ink">
+        <mark key={keyIndex++} className="key-term">
           {highlightMatch[1]}
         </mark>
       );
@@ -324,10 +324,10 @@ export function Markdown({ content, className = '' }: RichMarkdownProps) {
     switch (block.type) {
       case 'header':
         const headerClasses = {
-          1: 'text-[1.5em] font-medium leading-tight text-ink mt-8 mb-3',
-          2: 'text-[1.3em] font-medium leading-tight text-ink mt-7 mb-2',
-          3: 'text-[1.12em] font-medium leading-snug text-ink mt-6 mb-2',
-          4: 'text-[1em] font-medium italic text-ink mt-5 mb-1',
+          1: 'text-[1.5em] font-medium leading-tight text-head mt-8 mb-3',
+          2: 'text-[1.3em] font-medium leading-tight text-head mt-7 mb-2',
+          3: 'text-[1.12em] font-medium leading-snug text-head mt-6 mb-2',
+          4: 'text-[1em] font-medium italic text-head mt-5 mb-1',
         };
         const level = Math.min(block.level || 3, 6);
         const headerClass = headerClasses[level as keyof typeof headerClasses] || headerClasses[3];
@@ -375,11 +375,11 @@ export function Markdown({ content, className = '' }: RichMarkdownProps) {
             {block.listItems?.map((item, idx) => (
               <li key={idx} className="flex items-start gap-3">
                 {isOrdered ? (
-                  <span className="min-w-[1.5rem] shrink-0 text-right italic tabular-nums text-accent">{first + idx}.</span>
+                  <span className="min-w-[1.5rem] shrink-0 text-right font-semibold tabular-nums text-accent">{first + idx}.</span>
                 ) : (
                   <span aria-hidden className="mt-[0.7em] h-px w-3 shrink-0 bg-accent" />
                 )}
-                <span className="leading-relaxed">{parseInline(item)}</span>
+                <span>{parseInline(item)}</span>
               </li>
             ))}
           </ListTag>
@@ -425,7 +425,7 @@ export function Markdown({ content, className = '' }: RichMarkdownProps) {
                   {block.tableHeaders?.map((header, idx) => (
                     <th
                       key={idx}
-                      className="py-2 pr-4 text-left font-medium text-ink"
+                      className="py-2 pr-4 text-left font-medium text-head"
                     >
                       {parseInline(header)}
                     </th>

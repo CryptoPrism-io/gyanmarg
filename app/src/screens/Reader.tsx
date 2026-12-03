@@ -9,6 +9,7 @@ import { loadQuizzes, quizIfLoaded, withQuiz, type Quiz } from '@/lib/quizzes';
 import { READER_LAYOUTS } from '@/reader/layouts';
 import { cardContext } from '@/reader/lessonSource';
 import { QuickSettings } from '@/reader/QuickSettings';
+import { ReadingRuler } from '@/reader/ReadingRuler';
 import { ReelStack } from '@/reader/ReelStack';
 import { ReaderSessionContext } from '@/reader/session';
 import { useCardStack } from '@/reader/useCardStack';
@@ -142,12 +143,13 @@ function Lesson({ moduleId, level, lesson, index, held }: { moduleId: string; le
   const at = position.current.lessonId === lesson.id ? position.current.card : start;
 
   return (
-    <div className="h-full" style={{ '--reader-scale': reader.fontScale } as React.CSSProperties}>
+    <div className="h-full">
       <ReaderSessionContext.Provider value={session}>
         <Suspense fallback={null}>
           <Layout key={lesson.id} moduleId={moduleId} lesson={lesson} cards={cards} onComplete={onComplete} next={next} start={Math.min(at, cards.length)} />
         </Suspense>
       </ReaderSessionContext.Provider>
+      {reader.mode !== 'speed' && <ReadingRuler />}
     </div>
   );
 }

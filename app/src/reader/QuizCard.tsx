@@ -43,7 +43,7 @@ export function QuizCard({ quiz, onAnswer }: { quiz: Quiz; onAnswer?: () => void
       <div aria-live="polite" className="mt-4 min-h-6 text-[calc(0.9375rem*var(--reader-scale))] leading-relaxed text-ink-2" data-testid="quiz-feedback">
         {answered && (
           <p>
-            <span className="font-medium text-ink">{picked === quiz.correct ? 'Right.' : 'Not quite.'}</span> {quiz.explanation}
+            <span className="font-medium text-head">{picked === quiz.correct ? 'Right.' : 'Not quite.'}</span> {quiz.explanation}
           </p>
         )}
       </div>
