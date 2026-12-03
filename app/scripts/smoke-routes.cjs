@@ -1,5 +1,6 @@
 // Walks every screen, every redirect, and a full lesson read into the next one, at desktop and phone width.
-// Then reads a lesson into the next one in every reading mode, with quiz checks off and on.
+// Then reads a lesson into the next one in every reading mode, with quiz checks off and on, and works the
+// quick settings sheet: mode switch at the same card, text size, holding timed modes, Read twice into the next lesson.
 // Fails on any page error. Optional third argument: a directory for screenshots. --modes runs only the reading modes.
 //   npm run build && npx vite preview --port 4173
 //   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes]
@@ -117,6 +118,7 @@ const STEP = {
   focus: (page) => page.keyboard.press('Enter'),
   listen: (page) => wheel(page, 700),
   speed: (page) => page.getByRole('button', { name: 'Skip to the end' }).click(),
+  twice: (page) => page.keyboard.press('ArrowRight'),
 };
 
 async function readInMode(page, mode, onMiddle) {
@@ -126,6 +128,114 @@ async function readInMode(page, mode, onMiddle) {
     await page.waitForTimeout(mode === 'article' || mode === 'listen' ? 120 : 60);
   }
   return visible(page, 'next-stop');
+}
+
+const stored = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-user')).state.reader);
+const twiceAt = (page) => page.evaluate(() => { const t = document.querySelector('[data-testid="twice"]'); return t ? { phase: t.dataset.phase, card: Number(t.dataset.card) } : null; });
+const waitForPhase = (page, phase, minCard = 0, timeout = 20000) =>
+  page.waitForFunction(([p, c]) => { const t = document.querySelector('[data-testid="twice"]'); return t && t.dataset.phase === p && Number(t.dataset.card) >= c; }, [phase, minCard], { timeout }).then(() => true, () => false);
+/** Read twice's timers run at this share of real time; set on the page, read as each timer starts. */
+const speedUp = (page, scale) => page.evaluate((s) => { window.__readerTimeScale = s; }, scale);
+
+async function checkQuickSheet(page, w, check, tag) {
+  await page.goto(BASE + '/');
+  await setPrefs(page, { mode: 'reels' });
+  await page.goto(BASE + '/m/stoicism/stoic-001');
+  await page.locator('.reel-scroller').waitFor();
+  for (let i = 0; i < 3; i++) {
+    await page.keyboard.press('ArrowDown');
+    await page.waitForTimeout(450);
+  }
+  const trigger = page.getByTestId('quick-settings');
+  const box = await trigger.boundingBox();
+  check(box.width >= 44 && box.height >= 44 && (await trigger.getAttribute('aria-label')) === 'Reading settings', tag(`the Aa button is a labelled 44px control (${box.width}x${box.height})`));
+  await page.keyboard.press('s');
+  const sheet = page.getByRole('dialog', { name: 'Reading' });
+  check(await sheet.isVisible(), tag('s opens the reading sheet'));
+  await shot(page, w.name, 'sheet-open');
+  let inside = true;
+  for (let i = 0; i < 16; i++) {
+    await page.keyboard.press(i % 5 === 4 ? 'Shift+Tab' : 'Tab');
+    inside &&= await page.evaluate(() => Boolean(document.activeElement?.closest('[role="dialog"]')));
+  }
+  check(inside, tag('Tab and Shift+Tab keep focus inside the sheet'));
+  const small = await sheet.evaluate((el) => [...el.querySelectorAll('button, label')].filter((e) => { const r = e.getBoundingClientRect(); return r.width > 1 && (r.width < 44 || r.height < 44); }).map((e) => e.getAttribute('aria-label') || e.textContent.trim().slice(0, 20)));
+  check(small.length === 0, tag(`every sheet control is at least 44px (${small.join(', ') || 'none smaller'})`));
+
+  await sheet.getByText('Stories', { exact: true }).click();
+  await page.getByTestId('stories').waitFor();
+  const slide = await page.locator('[data-testid="stories"]').locator('xpath=..').locator('p.sr-only').textContent();
+  check(/^Slide 4 of/.test(slide) && (await sheet.isVisible()), tag(`switching reels to stories mid-lesson keeps card 4 and the sheet (${slide})`));
+  await sheet.getByText('Read twice', { exact: true }).click();
+  await page.getByTestId('twice').waitFor();
+  check((await twiceAt(page)).card === 3, tag(`switching on to Read twice keeps card 4 (card ${(await twiceAt(page)).card + 1})`));
+  check((await sheet.getByRole('group', { name: 'Speed' }).count()) === 1 && (await sheet.getByRole('group', { name: 'Review time' }).count()) === 1, tag('Read twice shows its speed and review time in the sheet'));
+
+  const before = (await stored(page)).fontScale;
+  await sheet.getByRole('button', { name: 'More text size' }).click();
+  await page.keyboard.press(']');
+  const scale = await page.evaluate(() => getComputedStyle(document.querySelector('[style*="--reader-scale"]')).getPropertyValue('--reader-scale').trim());
+  check((await stored(page)).fontScale === Math.round((before + 0.1) * 100) / 100 && Number(scale) === (await stored(page)).fontScale, tag(`the + button and ] each raise the text size, stored and applied (${before} to ${scale})`));
+  await page.keyboard.press('Escape');
+  check(!(await sheet.isVisible()) && (await page.evaluate(() => document.activeElement?.dataset.testid)) === 'quick-settings', tag('Esc closes the sheet and focus returns to the Aa button'));
+  await page.keyboard.press('[');
+  check((await stored(page)).fontScale === Math.round((before + 0.05) * 100) / 100 && /Text \d+%/.test(await page.locator('[aria-live="polite"]').filter({ hasText: 'Text' }).first().textContent()), tag('[ lowers the text size with the sheet closed and says so'));
+  await page.keyboard.press('=');
+  check((await stored(page)).wpm === 375, tag(`= raises the speed (${(await stored(page)).wpm})`));
+  await page.keyboard.press('s');
+  await page.keyboard.press('s');
+  check(!(await sheet.isVisible()), tag('s closes the sheet again'));
+
+  await page.goto(BASE + '/');
+  await setPrefs(page, { mode: 'speed' });
+  await page.goto(BASE + '/m/stoicism/stoic-001');
+  await page.getByRole('button', { name: 'Start' }).click();
+  await page.waitForTimeout(500);
+  await page.keyboard.press('s');
+  const held = await page.getByTestId('rsvp-word').textContent();
+  await page.waitForTimeout(900);
+  const stillHeld = await page.getByTestId('rsvp-word').textContent();
+  await page.keyboard.press('Escape');
+  await page.waitForTimeout(900);
+  const resumed = await page.getByTestId('rsvp-word').textContent();
+  check(held === stillHeld && resumed !== held, tag(`speed read holds while the sheet is open and resumes on close ("${held}", "${stillHeld}", "${resumed}")`));
+
+  await page.goto(BASE + '/');
+  await setPrefs(page, { mode: 'twice' });
+  await page.goto(BASE + '/m/stoicism/stoic-001');
+  await page.getByTestId('twice').waitFor();
+  await speedUp(page, 0.25);
+  check(await waitForPhase(page, 'flash', 1), tag('Read twice moves from the cover to the first fast pass by itself'));
+  await page.keyboard.press(' ');
+  await shot(page, w.name, 'twice-flash');
+  const paused = await twiceAt(page);
+  await page.waitForTimeout(400);
+  check(JSON.stringify(paused) === JSON.stringify(await twiceAt(page)), tag('space pauses Read twice'));
+  await page.keyboard.press(' ');
+  check(await waitForPhase(page, 'hold', 1), tag('after the fast pass the whole card stays up to read again'));
+  await page.keyboard.press(' ');
+  await shot(page, w.name, 'twice-hold');
+  await page.keyboard.press('ArrowLeft');
+  check((await twiceAt(page)).phase === 'flash' && (await twiceAt(page)).card === paused.card, tag('left repeats the card from its fast pass'));
+  await page.keyboard.press('ArrowRight');
+  check((await twiceAt(page)).card === paused.card + 1, tag('right skips to the next card'));
+
+  await page.goto(BASE + '/');
+  await setPrefs(page, { mode: 'twice', autoNext: true, quizzes: true });
+  await page.goto(BASE + '/m/stoicism/stoic-001');
+  await page.getByTestId('twice').waitFor();
+  await speedUp(page, 0.02);
+  await page.waitForURL('**/m/stoicism/stoic-002', { timeout: 30000 }).catch(() => {});
+  const done = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress') || '{"state":{"completed":[]}}').state.completed);
+  check(new URL(page.url()).pathname === '/m/stoicism/stoic-002' && done.includes('stoic-001'), tag('Read twice plays through stoic-001, records it and opens stoic-002 by itself'));
+  check(await waitForPhase(page, 'flash', 1), tag('Read twice keeps playing in the next lesson'));
+  const waiting = await waitForPhase(page, 'wait', 1);
+  const quizCard = await twiceAt(page);
+  await page.waitForTimeout(300);
+  check(waiting && JSON.stringify(quizCard) === JSON.stringify(await twiceAt(page)), tag(`a quiz card waits for an answer (card ${quizCard.card + 1})`));
+  await page.getByTestId('quiz').getByRole('button').first().click();
+  await page.getByTestId('next-stop').waitFor({ timeout: 15000 }).catch(() => {});
+  check(await visible(page, 'next-stop'), tag('after the answer Read twice runs on to the end card'));
 }
 
 async function checkModes(page, w, check, tag) {
@@ -200,6 +310,8 @@ async function checkModes(page, w, check, tag) {
   await page.locator('.reel-scroller').waitFor({ timeout: 10000 }).catch(() => {});
   const opened = await page.evaluate(() => document.querySelector('.reel-scroller')?.scrollTop ?? -1);
   check(opened > 0, tag(`feed: a post opens its lesson at that card (${postHref}, scrollTop ${opened})`));
+
+  await checkQuickSheet(page, w, check, tag);
 
   for (const quizzes of [false, true]) {
     await page.goto(BASE + '/');

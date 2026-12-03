@@ -48,7 +48,7 @@ React 19, TypeScript (strict), Vite 7.2, TailwindCSS 3.4, Zustand 4.5, Framer Mo
 
 - `src/app/` — `App.tsx` (routes and redirects), `Shell.tsx` (the one layout: header with quiet XP and streak, search, settings; the reader gets the full viewport), `SearchDialog.tsx`
 - `src/screens/` — `Library`, `Module`, `Reader`, `Settings`, `PrivacyPolicy`, `TermsOfService`, `NotFound`
-- `src/reader/` — `useCardStack.ts` (lesson to `Card[]`, only through `splitIntoCards` in `lib/lessonCards.ts`), `layouts.ts` (one layout per `ReaderMode`; every mode but reels is a lazy chunk), the eight layouts (`ReelStack`, `PageStack`, `Article`, `Feed`, `Stories`, `Focus`, `Listen`, `SpeedRead`), `EndCard.tsx` (shared end card and auto-next countdown), `slides.tsx`, `QuizCard.tsx`, `lessonSource.ts` (cards for a lesson other than the open one), `plainText.ts` (cards as sentences for Listen and Speed read), `Markdown.tsx`, `Viz.tsx`. Every layout takes the same props (`ReaderLayoutProps`) and ends in the end card's next stop
+- `src/reader/` — `useCardStack.ts` (lesson to `Card[]`, only through `splitIntoCards` in `lib/lessonCards.ts`), `layouts.ts` (one layout per `ReaderMode`; every mode but reels is a lazy chunk), the nine layouts (`ReelStack`, `PageStack`, `Article`, `Feed`, `Stories`, `Focus`, `Listen`, `SpeedRead`, `ReadTwice`), `QuickSettings.tsx` (the "Aa" sheet over the reader: mode, text size, speed, review time, auto-next, quiz checks; keys s, Esc, [ ], - =), `session.ts` (layouts report their card, so a mode switch keeps the place, and read `held`, so timed modes stand still while the sheet is open), `rsvp.ts` and `RsvpWord.tsx` (the word-at-a-time display Speed read and Read twice share), `EndCard.tsx` (shared end card and auto-next countdown), `slides.tsx`, `QuizCard.tsx`, `lessonSource.ts` (cards for a lesson other than the open one), `plainText.ts` (cards as sentences for Listen and Speed read), `Markdown.tsx`, `Viz.tsx`. Every layout takes the same props (`ReaderLayoutProps`) and ends in the end card's next stop
 - `src/lib/catalog.ts` — lookups over the titles index (`data/pathway-titles.generated.ts`): shelves, lesson places, next stop, resume point
 - `src/boot/` — `loader.ts`, `core.ts`, `background.ts` (see Loading and offline)
 
@@ -67,9 +67,9 @@ Two Zustand stores in `src/state/`, each `version: 1` with a `migrate` that read
 | Store | Key | Purpose |
 |-------|-----|---------|
 | `useProgress` | `gyanmarg-progress` | completed lessons (one list), XP, level, streak, last read, starred cards, bookmarks |
-| `usePrefs` | `gyanmarg-user` | name, favourite modules, `reader` (mode, quizzes, showXp, showStreak, celebrations, autoNext, endless, fontScale) |
+| `usePrefs` | `gyanmarg-user` | name, favourite modules, `reader` (mode, quizzes, showXp, showStreak, celebrations, autoNext, endless, fontScale, wpm, reviewSeconds) |
 
-`gyanmarg-spaced-repetition-v3` has no store any more (flashcards were removed), but existing users still have it. Never clear or rename it; sync and export still carry it. `node scripts/check-migration.mts` proves the old shapes migrate.
+`gyanmarg-spaced-repetition-v3` has no store any more (flashcards were removed), but existing users still have it. Never clear or rename it; sync and export still carry it. `node scripts/check-migration.mts` proves the old shapes migrate. The prefs store runs every load through `toPrefsData`, because a version 1 key saved before a field existed skips `migrate`.
 
 Sync (`src/sync/`) is opt-in from Settings, merges by union, updates the stores in place and never reloads the page.
 
@@ -153,7 +153,7 @@ Quiz checks are optional (Settings, off by default). They live apart from lesson
 | `check-entry-chunk.mjs` | Fails if the entry chunk imports anything but vendor chunks |
 | `check-cards.mts` | Proves splitting lessons into cards loses no text |
 | `check-migration.mts` | Proves stored progress from older versions survives |
-| `smoke-routes.cjs` | Every screen, redirect, a full lesson read in each of the 8 reading modes and quiz checks on and off, at desktop and phone width, against `vite preview` (`--modes` runs only the modes) |
+| `smoke-routes.cjs` | Every screen, redirect, a full lesson read in each of the 9 reading modes, quiz checks on and off, and the quick settings sheet (mode switch at the same card, text size, holding timed modes, Read twice into the next lesson with `window.__readerTimeScale` shortening its timers), at desktop and phone width, against `vite preview` (`--modes` runs only the modes) |
 | `bench-routes.cjs` | Cold-load timing per route on a throttled phone |
 | `generate-ai-images.py` | Generate module/level images via Gemini API |
 | `compress-images.py` | Batch compress images |
