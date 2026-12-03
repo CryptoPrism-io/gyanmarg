@@ -383,6 +383,64 @@ async function checkThemes(browser, w) {
   }
 }
 
+/** The You link: in the desktop top bar, or the phone's tab. Its label carries the streak and XP. */
+const youLink = (page) => page.locator('[data-testid="header-stats"]:visible, [data-testid="tab-you"]:visible');
+/** The You link's accessible name: its text without the parts hidden from assistive tech. */
+const youName = (page) =>
+  youLink(page).evaluate((el) => {
+    const copy = el.cloneNode(true);
+    copy.querySelectorAll('[aria-hidden]').forEach((n) => n.remove());
+    return copy.textContent.replace(/\s+/g, ' ').replace(' :', ':').trim();
+  });
+
+/** The top links on desktop and the bottom tabs on phone: each goes where it says and marks itself current. */
+async function checkNav(page, w, check, tag, lastLesson) {
+  const phone = w.isMobile;
+  // The router renders the new screen in a transition, so the URL changes before the links re-render.
+  const marked = (loc) => loc.and(page.locator('[aria-current="page"]')).waitFor({ timeout: 10000 }).then(() => true, () => false);
+  const current = (loc) => loc.getAttribute('aria-current');
+  await page.goto(BASE + '/settings');
+  await page.locator('h1').waitFor();
+  const tabs = page.getByTestId('tab-bar');
+  check((await tabs.isVisible()) === phone, tag(`the bottom tab bar shows only on phone (${await tabs.isVisible()})`));
+  const bar = phone ? tabs : page.getByRole('navigation', { name: 'Main' });
+  const library = bar.getByRole('link', { name: 'Library' });
+  const you = phone ? page.getByTestId('tab-you') : page.getByTestId('header-stats');
+
+  await library.click();
+  await page.waitForURL((u) => u.pathname === '/');
+  check((await marked(library)) && (await current(you)) === null, tag('Library goes to the Library and marks itself current'));
+  await page.goto(BASE + '/m/stoicism');
+  await page.locator('h1').waitFor();
+  check(await marked(library), tag('a module page keeps Library current'));
+  await you.click();
+  await page.waitForURL((u) => u.pathname === '/you');
+  check((await marked(you)) && (await current(library)) === null, tag('You goes to You and marks itself current'));
+
+  const search = phone ? tabs.getByRole('button', { name: 'Search' }) : page.getByRole('button', { name: 'Search lessons' });
+  await search.click();
+  const dialog = page.getByRole('dialog', { name: 'Search' });
+  check(await dialog.waitFor().then(() => true, () => false), tag('Search opens the search dialog'));
+  await page.keyboard.press('Escape');
+  await dialog.waitFor({ state: 'detached' });
+
+  const cont = page.getByTestId(phone ? 'tab-continue' : 'nav-continue');
+  check((await cont.getAttribute('href')) === lastLesson, tag(`Continue points at the last lesson read (${await cont.getAttribute('href')})`));
+  await cont.click();
+  await page.waitForURL((u) => u.pathname === lastLesson);
+  await page.getByTestId('reader-back').waitFor();
+  check(!(await tabs.isVisible()) && (await page.locator('a.wordmark').count()) === 0, tag('Continue opens the last lesson, with no tabs or top bar in the reader'));
+  const place = await page.getByTestId('reader-place').textContent();
+  check(/^Lesson \d+ of \d+/.test(place.trim()), tag(`the reader bar says where the lesson sits (${place.trim()})`));
+  await page.getByTestId('reader-back').click();
+  await page.waitForURL((u) => u.pathname === '/m/' + lastLesson.split('/')[2]);
+  check((await h1(page)).length > 0, tag(`the back link returns to the module (${new URL(page.url()).pathname})`));
+
+  const small = await page.$$eval('header a:visible, header button:visible, [data-testid="tab-bar"] a:visible, [data-testid="tab-bar"] button:visible', (els) =>
+    els.filter((e) => { const r = e.getBoundingClientRect(); return r.width < 44 || r.height < 44; }).map((e) => e.getAttribute('aria-label') || e.textContent.trim().slice(0, 30)));
+  check(small.length === 0, tag(`every nav control is at least 44px (${small.join(', ') || 'none smaller'})`));
+}
+
 const DAY_MS = 86_400_000;
 
 /** A month of reading: stoicism most days, a few habit lessons, two left early, a saved quote. Synthetic, for the smoke only. */
@@ -436,14 +494,14 @@ async function checkYou(browser, w) {
     await page.goto(BASE + '/');
     await page.evaluate((seed) => { localStorage.clear(); localStorage.setItem('gyanmarg-progress', seed); }, seededProgress());
     await page.goto(BASE + '/');
-    const pill = page.getByTestId('header-stats');
+    const pill = youLink(page);
     await pill.waitFor();
     const box = await pill.boundingBox();
-    const label = await pill.getAttribute('aria-label');
-    check(box.height >= 44 && box.width >= 44 && /^You: 2 days, 600 XP$/.test(label), tag(`the header pill is a labelled 44px link (${Math.round(box.width)}x${Math.round(box.height)}, "${label}")`));
+    const label = await youName(page);
+    check(box.height >= 44 && box.width >= 44 && /^You: 2 days, 600 XP$/.test(label), tag(`the You link is a labelled 44px link (${Math.round(box.width)}x${Math.round(box.height)}, "${label}")`));
     await pill.click();
     await page.waitForURL((u) => u.pathname === '/you');
-    check(await page.locator('h1', { hasText: 'Your reading' }).waitFor().then(() => true, () => false), tag('the pill opens You'));
+    check(await page.locator('h1', { hasText: 'Your reading' }).waitFor().then(() => true, () => false), tag('the You link opens You'));
 
     const totals = (await page.getByTestId('you-totals').textContent()).replace(/\s+/g, ' ');
     check(/Lessons read\s*12/.test(totals) && /Minutes read\s*[1-9]/.test(totals) && /Days active\s*14/.test(totals) && /Longest streak\s*5 days/.test(totals), tag(`Reading shows the seeded totals (${totals})`));
@@ -540,6 +598,14 @@ async function checkYou(browser, w) {
     await page.goto(BASE + '/');
     await page.locator('h1').waitFor();
     check((await page.getByTestId('continue').count()) === 0, tag('a new reader sees no Continue row'));
+    if (w.isMobile) {
+      const none = page.getByTestId('tab-continue');
+      await page.locator('#app-loader').waitFor({ state: 'detached', timeout: 10000 }).catch(() => {});
+      await none.click({ force: true });
+      check((await none.getAttribute('aria-disabled')) === 'true' && (await page.getByTestId('continue-hint').textContent()).includes('Open any lesson') && new URL(page.url()).pathname === '/', tag('with nothing read, the Continue tab stays put and says why'));
+    } else {
+      check((await page.getByTestId('nav-continue').count()) === 0, tag('a new reader sees no Continue reading button'));
+    }
     await shot(page, w.name, 'library-new');
 
     await page.goto(BASE + '/m/stoicism/stoic-001');
@@ -548,7 +614,14 @@ async function checkYou(browser, w) {
     const small = await page.$$eval('button:visible, a:visible', (els) =>
       els.filter((e) => { const r = e.getBoundingClientRect(); return r.width > 1 && (r.width < 44 || r.height < 44); }).map((e) => e.getAttribute('aria-label') || e.textContent.trim().slice(0, 30)));
     check(small.length === 0, tag(`every reader control is at least 44px (${small.join(', ') || 'none smaller'})`));
-    const fitted = await readToEnd(page, () => shot(page, w.name, 'reader-mid'));
+    const progressOf = () => page.getByTestId('reader-progress').evaluate((e) => new DOMMatrix(getComputedStyle(e).transform).a);
+    await page.waitForTimeout(400);
+    const before = await progressOf();
+    let middle = 0;
+    const fitted = await readToEnd(page, async () => { await page.waitForTimeout(400); middle = await progressOf(); await shot(page, w.name, 'reader-mid'); });
+    await page.waitForTimeout(400);
+    const after = await progressOf();
+    check(before > 0 && before < middle && middle < after && after === 1, tag(`the progress line advances with the cards (${before.toFixed(2)} → ${middle.toFixed(2)} → ${after.toFixed(2)})`));
     check(fitted, tag('the end card shows "Next lesson" on screen'));
     await shot(page, w.name, 'reader-end');
     const stats = await page.getByTestId('end-stats').textContent();
@@ -585,7 +658,8 @@ async function checkYou(browser, w) {
     await page.goto(BASE + '/');
     await page.getByTestId('continue').waitFor();
     check((await page.getByTestId('continue').getAttribute('href')) === '/m/stoicism/stoic-080', tag('the Continue row resumes the last lesson read'));
-    check(/XP/.test(await page.getByTestId('header-stats').textContent()), tag('the header shows XP'));
+    check(/XP/.test(await youName(page)), tag('the You link shows XP'));
+    await checkNav(page, w, check, tag, '/m/stoicism/stoic-080');
 
     await page.goto(BASE + '/you?tab=remember');
     const notes = page.getByTestId('you-notes').first();
@@ -619,7 +693,7 @@ async function checkYou(browser, w) {
     await page.getByRole('switch', { name: 'Show XP' }).click();
     await page.goto(BASE + '/');
     await page.locator('h1').waitFor();
-    check(!/XP/.test((await page.getByTestId('header-stats').textContent().catch(() => '')) || ''), tag('turning XP off in Settings hides it in the header'));
+    check(!/XP/.test((await youName(page)) || ''), tag('turning XP off in Settings hides it from the You link'));
     await page.goto(BASE + '/settings');
     await page.getByRole('switch', { name: 'Show XP' }).click();
     await page.locator('h1').waitFor();
@@ -630,7 +704,7 @@ async function checkYou(browser, w) {
     await page.getByTestId('continue').waitFor();
     const legacy = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')));
     check(legacy.version === 2 && legacy.state.readingLog.sessions.length === 0 && legacy.state.xp === 1730 && legacy.state.completed.length === 3 && legacy.state.streak.current === 6, tag('a reader from before the store versions keeps XP, lessons and streak'));
-    check((await page.getByTestId('header-stats').textContent()).includes('1,730'), tag('their XP shows in the header'));
+    check((await youName(page)).includes('1,730'), tag('their XP shows on the You link'));
 
     check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
     await ctx.close();
