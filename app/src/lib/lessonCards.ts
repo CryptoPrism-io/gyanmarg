@@ -131,6 +131,9 @@ export function renderBlock(b: Block): string {
 // A lone list number like "5." never qualifies because it has no sentence before it on the line.
 const SENTENCE_END = /(?<=[a-zÀ-ɏ)\]"'”’%][.!?])\s+(?=["“‘(\[]?[A-Z0-9])/g;
 
+/** Sentences of plain text, cut where `splitParagraph` cuts: for reading aloud and speed reading. */
+export const sentencesOf = (text: string): string[] => text.split(SENTENCE_END).map((s) => s.trim()).filter(Boolean);
+
 function splitParagraph(text: string, budget: number): string[] {
   if (text.length <= budget) return [text];
   const sentences = text.split(SENTENCE_END);
