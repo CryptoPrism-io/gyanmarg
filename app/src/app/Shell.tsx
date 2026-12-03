@@ -1,7 +1,7 @@
 import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useState } from 'react';
 import { Link, Outlet, useLocation, useMatch, useOutletContext } from 'react-router-dom';
-import { Flame, Search, Settings as SettingsIcon } from 'lucide-react';
-import { useThemeChoice } from './theme';
+import { Flame, Moon, Search, Settings as SettingsIcon, Sun } from 'lucide-react';
+import { useThemeToggle, useThemeChoice } from './theme';
 import { ErrorBoundary } from '@/components/atoms/ErrorBoundary';
 import { liveStreak } from '@/state/migrate';
 import { usePrefs } from '@/state/prefs';
@@ -82,6 +82,7 @@ export function Shell() {
               {showStreak && streak > 0 && <Flame size={15} className="text-accent" aria-hidden />}
               <span>{stats || 'You'}</span>
             </Link>
+            <ThemeButton />
             <button type="button" onClick={openSearch} aria-label="Search" aria-keyshortcuts="Control+K Meta+K" className="icon-btn">
               <Search size={19} strokeWidth={1.6} aria-hidden />
             </button>
@@ -104,5 +105,16 @@ export function Shell() {
         </Suspense>
       )}
     </div>
+  );
+}
+
+/** Light / dark switch in the header; Settings keeps the full Light / Auto / Dark choice. */
+function ThemeButton() {
+  const { theme, toggle } = useThemeToggle();
+  const next = theme === 'dark' ? 'light' : 'dark';
+  return (
+    <button type="button" onClick={toggle} aria-label={`Switch to ${next} theme`} title={`Switch to ${next} theme`} className="icon-btn" data-testid="theme-toggle">
+      {theme === 'dark' ? <Sun size={19} strokeWidth={1.6} aria-hidden /> : <Moon size={19} strokeWidth={1.6} aria-hidden />}
+    </button>
   );
 }

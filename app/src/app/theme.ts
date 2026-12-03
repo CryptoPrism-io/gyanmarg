@@ -39,3 +39,10 @@ const subscribe = (onChange: () => void) => {
 export const useTheme = (): Theme => useSyncExternalStore(subscribe, read, () => 'dark');
 
 export const THEME_LABEL: Record<ThemeChoice, string> = { light: 'Light', auto: 'Auto', dark: 'Dark' };
+
+/** One-tap switch for the header: flips what is on screen now, so Auto becomes the opposite fixed theme. */
+export function useThemeToggle(): { theme: Theme; toggle: () => void } {
+  const theme = useTheme();
+  const setReader = usePrefs((s) => s.setReader);
+  return { theme, toggle: () => setReader({ theme: theme === 'dark' ? 'light' : 'dark' }) };
+}
