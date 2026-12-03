@@ -1,3 +1,4 @@
+import { lazy } from 'react';
 import type { ReaderMode } from '@/state/migrate';
 import { ReelStack } from './ReelStack';
 import type { ReaderLayout } from './types';
@@ -5,7 +6,7 @@ import type { ReaderLayout } from './types';
 /** Reels is the default and ships with the reader; every other mode is its own chunk, fetched when chosen. */
 export const READER_LAYOUTS: Record<ReaderMode, ReaderLayout> = {
   reels: ReelStack,
-  pages: ReelStack,
+  pages: lazy(() => import('./PageStack')),
   article: ReelStack,
   feed: ReelStack,
   stories: ReelStack,
