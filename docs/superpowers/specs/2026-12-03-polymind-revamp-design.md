@@ -77,3 +77,25 @@ The owner picked these from ten live mockups (`~/polymind-reader-modes/index.htm
 - **Quizzes return as an option.** They are restored from git history (`bea7c8c^`) into a separate per-module quiz file that loads only when the reader turns quiz checks on. Lesson content stays quiz-free.
 - **Endless.** When a module ends, the reader continues into a related module, chosen from the same category first, then from modules the reader has started.
 - **Goal.** Keep people reading: every mode ends by flowing into the next lesson, never at a dead end.
+
+## Addendum, 3 Dec: visual direction is Folio, with an inverse light mode
+
+The owner picked direction A, Folio (`~/polymind-design-directions/a-folio.html`): modules as cloth-bound spines sized by lesson count, every cover a brass-on-ink plate, a desktop reader laid out as a book spread, Newsreader plus the system font, gold becomes brass. The "You" dashboard (reading, things to remember, your path) is part of the build.
+
+Light mode is the literal inverse of dark, by the owner's direction. Covers are inverted, so brass-on-ink plates become blue-on-paper cyanotype prints, and the palette is the RGB inverse of the dark tokens:
+
+| Token | Dark | Light (inverse) |
+|---|---|---|
+| bg | #17140F | #E8EBF0 |
+| surface | #1F1B15 | #E0E4EA |
+| text | #EAE2D2 | #151D2D |
+| text-2 | #A79C88 | #586377 |
+| rule | #3A3328 | #C5CCD7 |
+| accent | #C9A15E | #365EA1 |
+| cloth-1 | #5A2622 | #A5D9DD |
+| cloth-2 | #223D30 | #DDC2CF |
+| cloth-3 | #222C43 | #DDD3BC |
+| cloth-4 | #6E5121 | #91AEDE |
+| cloth-5 | #2E2C29 | #D1D3D6 |
+
+Contrast on bg, light mode: text 14.1:1, text-2 5.1:1, accent 5.4:1 (all pass AA). Theme follows the OS by default with a Light / Auto / Dark choice in Settings and the quick sheet.
