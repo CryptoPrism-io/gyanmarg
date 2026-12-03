@@ -1,14 +1,14 @@
 import { Link, useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { springNav } from '@/lib/animations';
-import { Icon } from '@/components/atoms/Icon';
+import { Icon, type IconName } from '@/components/atoms/Icon';
 import { useProgressStore } from '@/store/progressStore';
 import { useAuth } from '@/hooks';
 import { UserAvatar, GoogleSignInButton } from '@/components/molecules';
 import { SearchModal } from '@/components/organisms/SearchModal';
 import { PolymindLogo } from '@/components/brand/PolymindLogo';
 
-const navItems = [
+const navItems: { id: string; path: string; label: string; icon: IconName }[] = [
   { id: 'dashboard', path: '/dashboard', label: 'Index', icon: 'grid_view' },
   { id: 'pathway', path: '/pathway', label: 'Archive', icon: 'auto_stories' },
   { id: 'explore', path: '/explore', label: 'Explore', icon: 'explore' },

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { springGentle } from '@/lib/animations';
-import { Icon } from '@/components/atoms/Icon';
+import { Icon, type IconName } from '@/components/atoms/Icon';
 import { useAuthContext } from '@/contexts/AuthContext';
 import { useProgressStore } from '@/store/progressStore';
 import { useSpacedRepetitionStore } from '@/store/spacedRepetitionStore';
@@ -55,7 +55,7 @@ export function Dashboard() {
   const totalReviews = useSpacedRepetitionStore((s) => s.totalReviews);
   const hasReview = totalReviews > 0;
   const hasStreak = (userProgress?.currentStreak ?? 0) > 0;
-  const powerActivities = [
+  const powerActivities: { id: string; icon: IconName; label: string; done: boolean }[] = [
     { id: 'lesson', icon: 'menu_book', label: 'Lesson', done: hasLesson },
     { id: 'review', icon: 'psychology', label: 'Review', done: hasReview },
     { id: 'challenge', icon: 'emoji_events', label: 'Challenge', done: false },
