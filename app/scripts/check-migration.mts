@@ -138,6 +138,10 @@ try {
     if (!same(out, m.EMPTY_PROGRESS)) assert(false, `junk input ${JSON.stringify(junk)} yields empty progress`);
   }
   assert(same(m.toPrefsData(undefined), m.EMPTY_PREFS), 'missing or junk storage yields empty state, not a crash');
+  assert(m.DEFAULT_READER.fontScale === 1.05 && m.DEFAULT_READER.endless === true && m.DEFAULT_READER.showXp && m.DEFAULT_READER.showStreak && !m.DEFAULT_READER.celebrations, 'reader defaults are the owner\'s picks');
+  const chosen = m.toPrefsData({ reader: { mode: 'pages', endless: false, fontScale: 1.2 } }).reader;
+  assert(chosen.mode === 'pages' && chosen.endless === false && chosen.fontScale === 1.2 && chosen.autoNext === true, 'a stored reading mode not built yet is kept, and missing fields take defaults');
+  assert(m.toPrefsData({ reader: { mode: 'chat', fontScale: 9 } }).reader.mode === 'reels' && m.toPrefsData({ reader: { fontScale: 9 } }).reader.fontScale === 1.4, 'an unknown mode reads as reels and text size is clamped');
 
   const migrated = m.toProgressData(legacyProgress);
   const cloudDoc = { uid: 'u1', user: legacyUser, progress: legacyProgress, habits: { habits: [], completions: [] }, spacedRepetition: JSON.parse(spacedBlob).state };

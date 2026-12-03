@@ -47,8 +47,8 @@ export interface ProgressData {
   bookmarks: LessonBookmark[];
 }
 
-export type ReaderMode = 'reels';
-export const READER_MODES: readonly ReaderMode[] = ['reels'];
+export const READER_MODES = ['reels', 'pages', 'article', 'feed', 'stories', 'focus', 'listen', 'speed'] as const;
+export type ReaderMode = (typeof READER_MODES)[number];
 
 export interface ReaderPrefs {
   mode: ReaderMode;
@@ -57,6 +57,8 @@ export interface ReaderPrefs {
   showStreak: boolean;
   celebrations: boolean;
   autoNext: boolean;
+  /** At the end of a module, continue into a related one instead of stopping. */
+  endless: boolean;
   fontScale: number;
 }
 
@@ -73,7 +75,8 @@ export const DEFAULT_READER: ReaderPrefs = {
   showStreak: true,
   celebrations: false,
   autoNext: true,
-  fontScale: 1,
+  endless: true,
+  fontScale: 1.05,
 };
 
 export const EMPTY_PROGRESS: ProgressData = {
@@ -194,6 +197,7 @@ export function toPrefsData(raw: unknown): PrefsData {
       showStreak: bool(reader.showStreak, DEFAULT_READER.showStreak),
       celebrations: bool(reader.celebrations, DEFAULT_READER.celebrations),
       autoNext: bool(reader.autoNext, DEFAULT_READER.autoNext),
+      endless: bool(reader.endless, DEFAULT_READER.endless),
       fontScale,
     },
   };
