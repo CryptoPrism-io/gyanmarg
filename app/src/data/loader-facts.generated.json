@@ -1,0 +1,1592 @@
+[
+ {
+  "kind": "fact",
+  "text": "Success requires combining AI literacy with domain expertise and continuous learning.",
+  "moduleId": "ai-ml"
+ },
+ {
+  "kind": "quote",
+  "text": "If you're not failing, you're not pushing your limits.",
+  "by": "Ray Dalio",
+  "moduleId": "macro-economics"
+ },
+ {
+  "kind": "fact",
+  "text": "What you build matters less than whether it endures, and endurance comes from systems, not spectacle.",
+  "moduleId": "ancient-empires"
+ },
+ {
+  "kind": "number",
+  "text": "72 modules, every one open to read.",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "Most of the universe is composed of invisible dark matter and dark energy, which govern its structure and expansion.",
+  "moduleId": "astronomy"
+ },
+ {
+  "kind": "quote",
+  "text": "Everything can be taken from a man but one thing: the last of human freedoms.",
+  "by": "Viktor Frankl",
+  "moduleId": "stoicism"
+ },
+ {
+  "kind": "fact",
+  "text": "Kitchen herbs (turmeric, ginger, cumin, coriander, fennel) should be used daily in cooking as foundational medicine.",
+  "moduleId": "ayurveda"
+ },
+ {
+  "kind": "number",
+  "text": "5,173 lessons in the library.",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "Karma Yoga is not a philosophy to admire but a practice to embody.",
+  "moduleId": "bhagavad-gita"
+ },
+ {
+  "kind": "quote",
+  "text": "Spend each day trying to be a little wiser than you were when you woke up.",
+  "by": "Charlie Munger",
+  "moduleId": "mental-models"
+ },
+ {
+  "kind": "fact",
+  "text": "Cells are the fundamental units of life, and genetics explains the inheritance and variation of traits through the blueprint of DNA.",
+  "moduleId": "biology-evolution"
+ },
+ {
+  "kind": "number",
+  "text": "About 1,096 hours of reading, in lessons of a few minutes each.",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "DeFi, NFTs, and DAOs are building blocks for new forms of finance, ownership, and organization.",
+  "moduleId": "blockchain"
+ },
+ {
+  "kind": "quote",
+  "text": "No deal is better than a bad deal.",
+  "by": "Chris Voss",
+  "moduleId": "negotiation"
+ },
+ {
+  "kind": "fact",
+  "text": "A few basics (D, omega-3, magnesium, creatine) have strong support.",
+  "moduleId": "body-longevity"
+ },
+ {
+  "kind": "number",
+  "text": "14 categories, from ancient wisdom to code.",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "Mental models are thinking tools that help you recognize patterns, make better decisions, and transfer insights across domains.",
+  "moduleId": "brain-neuroscience"
+ },
+ {
+  "kind": "quote",
+  "text": "In the short run, the market is a voting machine. In the long run, it is a weighing machine.",
+  "by": "Benjamin Graham",
+  "moduleId": "wealth-building"
+ },
+ {
+  "kind": "fact",
+  "text": "Courage is not the absence of fear but action despite fear—fear becomes a teacher pointing toward growth opportunities when faced directly.",
+  "moduleId": "bruce-lee"
+ },
+ {
+  "kind": "number",
+  "text": "636 levels across all modules.",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "CI/CD automates testing and deployment, enabling teams to ship code changes safely and frequently throughout the day.",
+  "moduleId": "cloud-devops"
+ },
+ {
+  "kind": "quote",
+  "text": "Seek wealth, not money or status. Wealth is having assets that earn while you sleep.",
+  "by": "Naval Ravikant",
+  "moduleId": "personal-branding"
+ },
+ {
+  "kind": "fact",
+  "text": "The TED talk structure -- hook, context, core idea (throughline), turn, and landing -- is a proven architecture for 18-minute presentations.",
+  "moduleId": "communication-rhetoric"
+ },
+ {
+  "kind": "number",
+  "text": "An average lesson takes 13 minutes to read.",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "Effective scenes have clear goals, conflict, and change, entering late and leaving early while balancing action, dialogue, and interiority.",
+  "moduleId": "creative-writing"
+ },
+ {
+  "kind": "quote",
+  "text": "Tactical empathy is understanding the feelings and mindset of another in the moment.",
+  "by": "Chris Voss",
+  "moduleId": "negotiation"
+ },
+ {
+  "kind": "fact",
+  "text": "Globalization doesn't simply homogenize cultures—it creates complex hybridities, resistance movements, and new forms of identity.",
+  "moduleId": "cultural-anthropology"
+ },
+ {
+  "kind": "number",
+  "text": "Biggest module: Psychology & Decisions, with 146 lessons.",
+  "moduleId": "psychology"
+ },
+ {
+  "kind": "fact",
+  "text": "Cybersecurity protects confidentiality, integrity, and availability of systems -- and humans are often the weakest link.",
+  "moduleId": "cybersecurity"
+ },
+ {
+  "kind": "quote",
+  "text": "The happiness of your life depends upon the quality of your thoughts.",
+  "by": "Marcus Aurelius",
+  "moduleId": "stoicism"
+ },
+ {
+  "kind": "fact",
+  "text": "Systematically identifying and challenging these beliefs through evidence and cognitive reframing is essential for growth.",
+  "moduleId": "dating-attraction"
+ },
+ {
+  "kind": "number",
+  "text": "Longest read: Psychology & Decisions, about 32 hours.",
+  "moduleId": "psychology"
+ },
+ {
+  "kind": "fact",
+  "text": "Auditing decisions with frameworks, probability, and bias checks improves decision quality and creates learning feedback loops.",
+  "moduleId": "decision-making"
+ },
+ {
+  "kind": "quote",
+  "text": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+  "by": "Aristotle",
+  "moduleId": "western-philosophy"
+ },
+ {
+  "kind": "fact",
+  "text": "Empathy in design means deeply understanding users' needs, emotions, and context through immersion, observation, and connection.",
+  "moduleId": "design-thinking"
+ },
+ {
+  "kind": "number",
+  "text": "Technical Analysis: 78 lessons, about 15 hours of reading.",
+  "moduleId": "technical-analysis"
+ },
+ {
+  "kind": "fact",
+  "text": "Earth is a dynamic, integrated system where rocks, water, air, and life interact continuously, shaping the planet over billions of years.",
+  "moduleId": "earth-sciences"
+ },
+ {
+  "kind": "quote",
+  "text": "The best thing a human being can do is to help another human being know more.",
+  "by": "Charlie Munger",
+  "moduleId": "mental-models"
+ },
+ {
+  "kind": "fact",
+  "text": "The ultimate test of wisdom is lived transformation, not logical consistency.",
+  "moduleId": "eastern-philosophy"
+ },
+ {
+  "kind": "number",
+  "text": "Dating & Attraction: 80 lessons, about 16 hours of reading.",
+  "moduleId": "dating-attraction"
+ },
+ {
+  "kind": "fact",
+  "text": "The more precisely you can name a feeling, the more power you have to regulate it.",
+  "moduleId": "emotional-intelligence"
+ },
+ {
+  "kind": "quote",
+  "text": "He who has a why to live for can bear almost any how.",
+  "by": "Friedrich Nietzsche",
+  "moduleId": "western-philosophy"
+ },
+ {
+  "kind": "fact",
+  "text": "The entrepreneurial mindset is a systematic framework for opportunity evaluation, not a personality trait.",
+  "moduleId": "entrepreneurship-101"
+ },
+ {
+  "kind": "number",
+  "text": "Earth Sciences: 77 lessons, about 16 hours of reading.",
+  "moduleId": "earth-sciences"
+ },
+ {
+  "kind": "fact",
+  "text": "Emotional biases cause investors to underperform the market by 2%+ annually -- systematic, unemotional approaches are the antidote.",
+  "moduleId": "finance-investing"
+ },
+ {
+  "kind": "quote",
+  "text": "Luck is what happens when preparation meets opportunity.",
+  "by": "Seneca",
+  "moduleId": "stoicism"
+ },
+ {
+  "kind": "fact",
+  "text": "Breaking down to fundamentals means stripping away conventions, assumptions, and current implementations to find immutable truths.",
+  "moduleId": "first-principles"
+ },
+ {
+  "kind": "number",
+  "text": "Writing & Storytelling: 80 lessons, about 16 hours of reading.",
+  "moduleId": "writing-storytelling"
+ },
+ {
+  "kind": "fact",
+  "text": "Adverse selection is the silent killer of markets.",
+  "moduleId": "game-theory"
+ },
+ {
+  "kind": "quote",
+  "text": "Absorb what is useful, discard what is useless, add what is uniquely your own.",
+  "by": "Bruce Lee",
+  "moduleId": "bruce-lee"
+ },
+ {
+  "kind": "fact",
+  "text": "Narrow passages where global trade must flow become flashpoints of conflict—controlling chokes means controlling power.",
+  "moduleId": "geopolitics"
+ },
+ {
+  "kind": "number",
+  "text": "Content Creation: 80 lessons, about 17 hours of reading.",
+  "moduleId": "content-creation"
+ },
+ {
+  "kind": "fact",
+  "text": "Two fundamentally different models of political organization have competed throughout history—each with distinct advantages and fatal flaws.",
+  "moduleId": "history-civilizations"
+ },
+ {
+  "kind": "quote",
+  "text": "Absorb what is useful, discard what is useless, add what is uniquely your own.",
+  "by": "Bruce Lee",
+  "moduleId": "bruce-lee"
+ },
+ {
+  "kind": "fact",
+  "text": "Strategic timing means launching during growth phases, resting during decline phases, and pivoting at transitions with clear evidence.",
+  "moduleId": "jyotish-vastu"
+ },
+ {
+  "kind": "number",
+  "text": "Polymath Mastery: 20 lessons, about 5 hours of reading.",
+  "moduleId": "polymath-mastery"
+ },
+ {
+  "kind": "fact",
+  "text": "Influence comes from combining generous value creation with strategic application of psychological principles, not from formal authority.",
+  "moduleId": "leadership"
+ },
+ {
+  "kind": "quote",
+  "text": "We are prone to overestimate how much we understand about the world.",
+  "by": "Daniel Kahneman",
+  "moduleId": "decision-making"
+ },
+ {
+  "kind": "fact",
+  "text": "The odyssey plan helps you see options you're ignoring.",
+  "moduleId": "life-design"
+ },
+ {
+  "kind": "number",
+  "text": "Sanskrit & Mantras: 80 lessons, about 16 hours of reading.",
+  "moduleId": "sanskrit-mantras"
+ },
+ {
+  "kind": "fact",
+  "text": "You don't understand something until you can explain it simply.",
+  "moduleId": "master-synthesis"
+ },
+ {
+  "kind": "quote",
+  "text": "You have power over your mind—not outside events. Realize this, and you will find strength.",
+  "by": "Marcus Aurelius",
+  "moduleId": "stoicism"
+ },
+ {
+  "kind": "fact",
+  "text": "Success comes not from knowing everything, but from knowing the boundaries of your knowledge.",
+  "moduleId": "mental-models"
+ },
+ {
+  "kind": "number",
+  "text": "Bruce Lee Philosophy: 28 lessons, about 2 hours of reading.",
+  "moduleId": "bruce-lee"
+ },
+ {
+  "kind": "fact",
+  "text": "Effective feedback must be immediate, informative, actionable, and objective to guide deliberate practice and accelerate skill development.",
+  "moduleId": "meta-learning"
+ },
+ {
+  "kind": "quote",
+  "text": "It's not what happens to you, but how you react to it that matters.",
+  "by": "Epictetus",
+  "moduleId": "stoicism"
+ },
+ {
+  "kind": "fact",
+  "text": "Arrangement is the art of choosing and combining instruments across frequency space to create clarity, power, and emotional impact.",
+  "moduleId": "music-sound"
+ },
+ {
+  "kind": "number",
+  "text": "Mind & Performance: 5 modules, 413 lessons.",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "Each serves different functions and requires different interpretive approaches.",
+  "moduleId": "mythology"
+ },
+ {
+  "kind": "quote",
+  "text": "He who has learned to disagree without being disagreeable has discovered the most valuable secret of negotiation.",
+  "by": "Chris Voss",
+  "moduleId": "negotiation"
+ },
+ {
+  "kind": "fact",
+  "text": "Prioritize what matters most to you and negotiate these alongside salary.",
+  "moduleId": "negotiation"
+ },
+ {
+  "kind": "number",
+  "text": "Meta-Learning: 80 lessons, about 16 hours of reading.",
+  "moduleId": "meta-learning"
+ },
+ {
+  "kind": "fact",
+  "text": "Deep networks are built on trust, and trust requires the courage to be vulnerable first.",
+  "moduleId": "networking"
+ },
+ {
+  "kind": "quote",
+  "text": "The view you adopt for yourself profoundly affects the way you lead your life.",
+  "by": "Carol Dweck",
+  "moduleId": "parenting"
+ },
+ {
+  "kind": "fact",
+  "text": "Distinguish between historical and implied volatility, understanding how each is calculated and their significance in options trading.",
+  "moduleId": "options-trading"
+ },
+ {
+  "kind": "number",
+  "text": "Vedic Wisdom: 80 lessons, about 24 hours of reading.",
+  "moduleId": "vedic-wisdom"
+ },
+ {
+  "kind": "fact",
+  "text": "The transition is hard, but the long-term benefits are real.",
+  "moduleId": "parenting"
+ },
+ {
+  "kind": "quote",
+  "text": "If you can't fly then run, if you can't run then walk, if you can't walk then crawl, but whatever you do, keep moving forward.",
+  "by": "Martin Luther King Jr.",
+  "moduleId": "modern-history"
+ },
+ {
+  "kind": "fact",
+  "text": "Your tagline and bios are the most-viewed copy in your brand.",
+  "moduleId": "personal-branding"
+ },
+ {
+  "kind": "number",
+  "text": "Cultural Anthropology: 78 lessons, about 16 hours of reading.",
+  "moduleId": "cultural-anthropology"
+ },
+ {
+  "kind": "fact",
+  "text": "Embracing boredom builds the mental muscles required for deep work.",
+  "moduleId": "personal-development"
+ },
+ {
+  "kind": "quote",
+  "text": "Live as if you were to die tomorrow. Learn as if you were to live forever.",
+  "by": "Mahatma Gandhi",
+  "moduleId": "modern-history"
+ },
+ {
+  "kind": "fact",
+  "text": "The weekly review is the keystone habit that maintains system integrity, prevents overwhelm, and enables trusted, stress-free productivity.",
+  "moduleId": "productivity-systems"
+ },
+ {
+  "kind": "number",
+  "text": "Web Development: 78 lessons, about 17 hours of reading.",
+  "moduleId": "web-development"
+ },
+ {
+  "kind": "fact",
+  "text": "Deference to authority is usually adaptive but can be exploited through symbols and false credentials.",
+  "moduleId": "psychology"
+ },
+ {
+  "kind": "quote",
+  "text": "Know yourself and you will win all battles.",
+  "by": "Sun Tzu",
+  "moduleId": "strategic-thinking"
+ },
+ {
+  "kind": "fact",
+  "text": "Pandas is the essential library for data manipulation in Python.",
+  "moduleId": "python-data"
+ },
+ {
+  "kind": "number",
+  "text": "Science & Universe: 4 modules, 311 lessons.",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "Ambiguity is not a deficiency to be overcome but a fundamental feature of reality to be embraced.",
+  "moduleId": "quantum-mechanics"
+ },
+ {
+  "kind": "quote",
+  "text": "You are in danger of living a life so comfortable and soft that you will die without ever realizing your potential.",
+  "by": "David Goggins",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "Rama rescued Sita and won the war, but the costs were immense.",
+  "moduleId": "ramayana-mahabharata"
+ },
+ {
+  "kind": "number",
+  "text": "Options Trading: 78 lessons, about 16 hours of reading.",
+  "moduleId": "options-trading"
+ },
+ {
+  "kind": "fact",
+  "text": "Risk management means distinguishing risks of ruin (avoid absolutely) from acceptable risks (embrace strategically for potential reward).",
+  "moduleId": "risk-management"
+ },
+ {
+  "kind": "quote",
+  "text": "I knew that if I failed I wouldn't regret that, but I knew the one thing I might regret is not trying.",
+  "by": "Jeff Bezos",
+  "moduleId": "decision-making"
+ },
+ {
+  "kind": "fact",
+  "text": "Discovery isn't about qualifying out bad fits—it's about earning the depth of understanding that makes your pitch inevitable.",
+  "moduleId": "sales-mastery"
+ },
+ {
+  "kind": "number",
+  "text": "Negotiation & Influence: 56 lessons, about 12 hours of reading.",
+  "moduleId": "negotiation"
+ },
+ {
+  "kind": "fact",
+  "text": "With consistent practice, you may develop extraordinary clarity, perception, and self-mastery.",
+  "moduleId": "sanskrit-mantras"
+ },
+ {
+  "kind": "quote",
+  "text": "If you're going through hell, keep going.",
+  "by": "Winston Churchill",
+  "moduleId": "modern-history"
+ },
+ {
+  "kind": "fact",
+  "text": "A structured 48-hour recognition practice turns ordinary life into an awareness laboratory.",
+  "moduleId": "shiv-sutras"
+ },
+ {
+  "kind": "number",
+  "text": "History & Culture: 5 modules, 389 lessons.",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "Non-dual perception sees the unity of consciousness in all diversity—the seer and seen are one substance appearing as two.",
+  "moduleId": "shiva-shakti"
+ },
+ {
+  "kind": "quote",
+  "text": "The measure of intelligence is the ability to change.",
+  "by": "Albert Einstein",
+  "moduleId": "astronomy"
+ },
+ {
+  "kind": "fact",
+  "text": "Social proof is amplified by uncertainty, similarity, numbers, and expertise.",
+  "moduleId": "social-intelligence"
+ },
+ {
+  "kind": "number",
+  "text": "Shiva-Shakti Philosophy: 20 lessons, about 5 hours of reading.",
+  "moduleId": "shiva-shakti"
+ },
+ {
+  "kind": "fact",
+  "text": "Contemplating death is a powerful spiritual practice that creates urgency, perspective, and freedom.",
+  "moduleId": "spirituality-sadhana"
+ },
+ {
+  "kind": "quote",
+  "text": "Exercise is by far the most potent longevity drug.",
+  "by": "Peter Attia",
+  "moduleId": "body-longevity"
+ },
+ {
+  "kind": "fact",
+  "text": "What you control is assent — what you do with them.",
+  "moduleId": "stoicism"
+ },
+ {
+  "kind": "number",
+  "text": "Ancient Wisdom: 3 modules, 241 lessons.",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "Coherent actions are coordinated moves that reinforce each other, creating momentum and competitive advantage.",
+  "moduleId": "strategic-thinking"
+ },
+ {
+  "kind": "quote",
+  "text": "The best revenge is to be unlike him who performed the injury.",
+  "by": "Marcus Aurelius",
+  "moduleId": "stoicism"
+ },
+ {
+  "kind": "fact",
+  "text": "Complex systems exhibit behaviors that can't be predicted from studying components in isolation.",
+  "moduleId": "systems-complexity"
+ },
+ {
+  "kind": "number",
+  "text": "Ramayana & Mahabharata: 76 lessons, about 15 hours of reading.",
+  "moduleId": "ramayana-mahabharata"
+ },
+ {
+  "kind": "fact",
+  "text": "On-Balance Volume (OBV) is a cumulative volume indicator that reveals accumulation and distribution before price reacts.",
+  "moduleId": "technical-analysis"
+ },
+ {
+  "kind": "quote",
+  "text": "Education is the most powerful weapon which you can use to change the world.",
+  "by": "Nelson Mandela",
+  "moduleId": "modern-history"
+ },
+ {
+  "kind": "fact",
+  "text": "Ultimate reality is both formless (Brahman) and personal (Ishvara).",
+  "moduleId": "upanishads"
+ },
+ {
+  "kind": "number",
+  "text": "Spirituality & Sadhana: 25 lessons, about 6 hours of reading.",
+  "moduleId": "spirituality-sadhana"
+ },
+ {
+  "kind": "fact",
+  "text": "The eternal Self (Atman) cannot be killed or harmed.",
+  "moduleId": "vedic-wisdom"
+ },
+ {
+  "kind": "quote",
+  "text": "Nothing in life is as important as you think it is while you are thinking about it.",
+  "by": "Daniel Kahneman",
+  "moduleId": "decision-making"
+ },
+ {
+  "kind": "fact",
+  "text": "Compounding is powerful but fragile - easily interrupted by taxes, costs, and behavioral mistakes.",
+  "moduleId": "wealth-building"
+ },
+ {
+  "kind": "number",
+  "text": "Astronomy & Cosmos: 77 lessons, about 16 hours of reading.",
+  "moduleId": "astronomy"
+ },
+ {
+  "kind": "fact",
+  "text": "Responsive design uses fluid layouts and media queries to create one website that works beautifully on every device.",
+  "moduleId": "web-development"
+ },
+ {
+  "kind": "quote",
+  "text": "When something is important enough, you do it even if the odds are not in your favor.",
+  "by": "Elon Musk",
+  "moduleId": "first-principles"
+ },
+ {
+  "kind": "fact",
+  "text": "Plato's allegory of the cave reveals why most humans mistake shadows for reality—and why escaping illusion is both possible and necessary.",
+  "moduleId": "western-philosophy"
+ },
+ {
+  "kind": "number",
+  "text": "Design Thinking: 56 lessons, about 12 hours of reading.",
+  "moduleId": "design-thinking"
+ },
+ {
+  "kind": "fact",
+  "text": "You will practice organizing historical information and ensuring chronological consistency.",
+  "moduleId": "world-building"
+ },
+ {
+  "kind": "quote",
+  "text": "The inability to predict outliers implies the inability to predict the course of history.",
+  "by": "Nassim Nicholas Taleb",
+  "moduleId": "risk-management"
+ },
+ {
+  "kind": "fact",
+  "text": "The Hero's Journey is a universal story structure that resonates because it mirrors the psychological pattern of growth and transformation.",
+  "moduleId": "writing-storytelling"
+ },
+ {
+  "kind": "number",
+  "text": "Networking: 58 lessons, about 12 hours of reading.",
+  "moduleId": "networking"
+ },
+ {
+  "kind": "fact",
+  "text": "The chakra system is a psychological development map, not literal energy wheels.",
+  "moduleId": "yoga-philosophy"
+ },
+ {
+  "kind": "quote",
+  "text": "The only thing worse than starting something and failing is not starting something.",
+  "by": "Seth Godin",
+  "moduleId": "personal-branding"
+ },
+ {
+  "kind": "fact",
+  "text": "Shaping beneficial outcomes requires action at all levels.",
+  "moduleId": "ai-ml"
+ },
+ {
+  "kind": "number",
+  "text": "Leadership: 80 lessons, about 17 hours of reading.",
+  "moduleId": "leadership"
+ },
+ {
+  "kind": "fact",
+  "text": "Recognizing the pattern is the first step toward resisting it.",
+  "moduleId": "ancient-empires"
+ },
+ {
+  "kind": "quote",
+  "text": "Be the change that you wish to see in the world.",
+  "by": "Mahatma Gandhi",
+  "moduleId": "modern-history"
+ },
+ {
+  "kind": "fact",
+  "text": "Dark matter's existence is inferred from its strong gravitational effects on visible matter and light across various cosmic scales.",
+  "moduleId": "astronomy"
+ },
+ {
+  "kind": "number",
+  "text": "Geopolitics: 78 lessons, about 17 hours of reading.",
+  "moduleId": "geopolitics"
+ },
+ {
+  "kind": "fact",
+  "text": "A comprehensive Prakriti questionnaire covering body, digestion, and mind gives you a reliable dual-dosha profile.",
+  "moduleId": "ayurveda"
+ },
+ {
+  "kind": "quote",
+  "text": "Knowing yourself is the beginning of all wisdom.",
+  "by": "Aristotle",
+  "moduleId": "western-philosophy"
+ },
+ {
+  "kind": "fact",
+  "text": "Mastery is learning when to emphasize which, and eventually, operating from all three simultaneously.",
+  "moduleId": "bhagavad-gita"
+ },
+ {
+  "kind": "number",
+  "text": "Blockchain & Web3: 45 lessons, about 10 hours of reading.",
+  "moduleId": "blockchain"
+ },
+ {
+  "kind": "fact",
+  "text": "Mitosis creates identical somatic cells for growth, while meiosis creates genetically diverse haploid gametes for sexual reproduction.",
+  "moduleId": "biology-evolution"
+ },
+ {
+  "kind": "quote",
+  "text": "Simplicity is the ultimate sophistication.",
+  "by": "Leonardo da Vinci",
+  "moduleId": "history-civilizations"
+ },
+ {
+  "kind": "fact",
+  "text": "Blockchain is a shared database that creates trust without needing a central authority.",
+  "moduleId": "blockchain"
+ },
+ {
+  "kind": "number",
+  "text": "Modern History: 78 lessons, about 17 hours of reading.",
+  "moduleId": "modern-history"
+ },
+ {
+  "kind": "fact",
+  "text": "Muscle mass is a longevity organ that protects against metabolic disease, falls, and frailty.",
+  "moduleId": "body-longevity"
+ },
+ {
+  "kind": "quote",
+  "text": "Instead of wondering when your next vacation is, set up a life you don't need to escape from.",
+  "by": "Seth Godin",
+  "moduleId": "personal-branding"
+ },
+ {
+  "kind": "fact",
+  "text": "Your brain physically rewires based on what you repeatedly do, think, and feel.",
+  "moduleId": "brain-neuroscience"
+ },
+ {
+  "kind": "number",
+  "text": "Biology & Evolution: 77 lessons, about 17 hours of reading.",
+  "moduleId": "biology-evolution"
+ },
+ {
+  "kind": "fact",
+  "text": "Our true opponents are internal—ego, fear, self-deception, attachment, and complacency.",
+  "moduleId": "bruce-lee"
+ },
+ {
+  "kind": "quote",
+  "text": "Clarity about what matters provides clarity about what does not.",
+  "by": "Cal Newport",
+  "moduleId": "productivity-systems"
+ },
+ {
+  "kind": "fact",
+  "text": "The cloud is rented computing infrastructure that scales instantly, costs only what you use, and eliminates hardware management.",
+  "moduleId": "cloud-devops"
+ },
+ {
+  "kind": "number",
+  "text": "Macro Economics: 78 lessons, about 17 hours of reading.",
+  "moduleId": "macro-economics"
+ },
+ {
+  "kind": "fact",
+  "text": "The three triggers that block feedback are truth (\"it's wrong\"), relationship (\"not from you\"), and identity (\"this threatens who I am\").",
+  "moduleId": "communication-rhetoric"
+ },
+ {
+  "kind": "quote",
+  "text": "Wind extinguishes a candle and energizes fire. You want to be the fire.",
+  "by": "Nassim Nicholas Taleb",
+  "moduleId": "risk-management"
+ },
+ {
+  "kind": "fact",
+  "text": "Point of view in short fiction is decisive -- it determines not just who tells the story but what the story is.",
+  "moduleId": "creative-writing"
+ },
+ {
+  "kind": "number",
+  "text": "Strategic Thinking: 78 lessons, about 17 hours of reading.",
+  "moduleId": "strategic-thinking"
+ },
+ {
+  "kind": "fact",
+  "text": "Market capitalism is just one of many ways humans organize production and exchange—anthropology reveals radically different economic logics.",
+  "moduleId": "cultural-anthropology"
+ },
+ {
+  "kind": "quote",
+  "text": "Working hard for something we don't care about is called stress. Working hard for something we love is called passion.",
+  "by": "Simon Sinek",
+  "moduleId": "personal-branding"
+ },
+ {
+  "kind": "fact",
+  "text": "Strong passwords are long, random, and unique -- use a password manager and enable 2FA everywhere possible.",
+  "moduleId": "cybersecurity"
+ },
+ {
+  "kind": "number",
+  "text": "Music & Sound: 80 lessons, about 17 hours of reading.",
+  "moduleId": "music-sound"
+ },
+ {
+  "kind": "fact",
+  "text": "Partner selection is heavily influenced by unconscious biases -- familiarity patterns, media exposure, choice overload, and projection.",
+  "moduleId": "dating-attraction"
+ },
+ {
+  "kind": "quote",
+  "text": "What you think, you become. What you feel, you attract. What you imagine, you create.",
+  "by": "Buddha",
+  "moduleId": "eastern-philosophy"
+ },
+ {
+  "kind": "fact",
+  "text": "Our brains have predictable bugs—knowing them helps you make better decisions.",
+  "moduleId": "decision-making"
+ },
+ {
+  "kind": "number",
+  "text": "Sales Mastery: 79 lessons, about 18 hours of reading.",
+  "moduleId": "sales-mastery"
+ },
+ {
+  "kind": "fact",
+  "text": "Ideation is a systematic practice combining structured techniques, deferred judgment, and volume to unlock creative solutions.",
+  "moduleId": "design-thinking"
+ },
+ {
+  "kind": "quote",
+  "text": "It always seems impossible until it's done.",
+  "by": "Nelson Mandela",
+  "moduleId": "modern-history"
+ },
+ {
+  "kind": "fact",
+  "text": "Climate is the long-term average of weather, while weather is the short-term atmospheric conditions at a specific time and place.",
+  "moduleId": "earth-sciences"
+ },
+ {
+  "kind": "number",
+  "text": "Game Theory: 80 lessons, about 16 hours of reading.",
+  "moduleId": "game-theory"
+ },
+ {
+  "kind": "fact",
+  "text": "Living in alignment with dharma means fulfilling your authentic role in the universal pattern.",
+  "moduleId": "eastern-philosophy"
+ },
+ {
+  "kind": "quote",
+  "text": "Believe you can and you're halfway there.",
+  "by": "Theodore Roosevelt",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "Gottman's research shows that responding to emotional bids -- turning toward rather than away -- is the foundation of lasting connection.",
+  "moduleId": "emotional-intelligence"
+ },
+ {
+  "kind": "number",
+  "text": "Shiv Sutras & Tantra: 70 lessons, about 14 hours of reading.",
+  "moduleId": "shiv-sutras"
+ },
+ {
+  "kind": "fact",
+  "text": "Entrepreneurial ability is not fixed—it grows through deliberate practice, feedback, and persistence.",
+  "moduleId": "entrepreneurship-101"
+ },
+ {
+  "kind": "quote",
+  "text": "Every action you take is a vote for the type of person you wish to become.",
+  "by": "James Clear",
+  "moduleId": "personal-branding"
+ },
+ {
+  "kind": "fact",
+  "text": "Asset allocation across stocks, bonds, real estate, commodities, and cash is the single most important investment decision you'll make.",
+  "moduleId": "finance-investing"
+ },
+ {
+  "kind": "number",
+  "text": "Wealth Building: 116 lessons, about 21 hours of reading.",
+  "moduleId": "wealth-building"
+ },
+ {
+  "kind": "fact",
+  "text": "Strip away everything non-essential to reach the core truths you can build from.",
+  "moduleId": "first-principles"
+ },
+ {
+  "kind": "quote",
+  "text": "Compound interest is the eighth wonder of the world.",
+  "by": "Albert Einstein",
+  "moduleId": "astronomy"
+ },
+ {
+  "kind": "fact",
+  "text": "The key is randomizing against opponents while remaining predictable with partners.",
+  "moduleId": "game-theory"
+ },
+ {
+  "kind": "number",
+  "text": "Python & Data Science: 44 lessons, about 10 hours of reading.",
+  "moduleId": "python-data"
+ },
+ {
+  "kind": "fact",
+  "text": "The four-element diagnostic provides a rapid assessment tool for identifying what is missing or excessive in any area of your life.",
+  "moduleId": "jyotish-vastu"
+ },
+ {
+  "kind": "quote",
+  "text": "Don't expect to be motivated every day. You have to be driven.",
+  "by": "Jocko Willink",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "Leadership is the learnable skill of helping others achieve more together than they could alone.",
+  "moduleId": "leadership"
+ },
+ {
+  "kind": "number",
+  "text": "Bharat: 11 modules, 729 lessons.",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "You can't think your way to a new life - you must prototype your way there.",
+  "moduleId": "life-design"
+ },
+ {
+  "kind": "quote",
+  "text": "Somewhere, something incredible is waiting to be known.",
+  "by": "Carl Sagan",
+  "moduleId": "astronomy"
+ },
+ {
+  "kind": "fact",
+  "text": "The more you have, the better you can understand reality.",
+  "moduleId": "master-synthesis"
+ },
+ {
+  "kind": "number",
+  "text": "Yoga Philosophy: 76 lessons, about 15 hours of reading.",
+  "moduleId": "yoga-philosophy"
+ },
+ {
+  "kind": "fact",
+  "text": "Often the best way to solve a problem is to think about how to create or avoid the opposite outcome.",
+  "moduleId": "mental-models"
+ },
+ {
+  "kind": "quote",
+  "text": "The man who moves a mountain begins by carrying away small stones.",
+  "by": "Confucius",
+  "moduleId": "eastern-philosophy"
+ },
+ {
+  "kind": "fact",
+  "text": "Minimizing extraneous cognitive load through better attention management is key to unlocking deeper learning and more effective work.",
+  "moduleId": "meta-learning"
+ },
+ {
+  "kind": "number",
+  "text": "Communication & Rhetoric: 80 lessons, about 17 hours of reading.",
+  "moduleId": "communication-rhetoric"
+ },
+ {
+  "kind": "fact",
+  "text": "Timbre (sound color) is shaped by harmonic content, ADSR envelope, synthesis methods, and effects—defining the sonic identity of music.",
+  "moduleId": "music-sound"
+ },
+ {
+  "kind": "quote",
+  "text": "Your time is limited, so don't waste it living someone else's life.",
+  "by": "Steve Jobs",
+  "moduleId": "ramayana-mahabharata"
+ },
+ {
+  "kind": "fact",
+  "text": "The persona is the social mask we present while the shadow contains denied aspects of self.",
+  "moduleId": "mythology"
+ },
+ {
+  "kind": "number",
+  "text": "Technology & Code: 5 modules, 302 lessons.",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "Ethical negotiation creates long-term success through preserved reputation and relationships.",
+  "moduleId": "negotiation"
+ },
+ {
+  "kind": "quote",
+  "text": "I would rather have questions that can't be answered than answers that can't be questioned.",
+  "by": "Richard Feynman",
+  "moduleId": "quantum-mechanics"
+ },
+ {
+  "kind": "fact",
+  "text": "A structured giving practice builds social capital that compounds over time.",
+  "moduleId": "networking"
+ },
+ {
+  "kind": "number",
+  "text": "Temple Science: 15 lessons, about 4 hours of reading.",
+  "moduleId": "temple-science"
+ },
+ {
+  "kind": "fact",
+  "text": "Volatility is a measure of price fluctuation that significantly impacts options premiums and can be traded as a distinct market factor.",
+  "moduleId": "options-trading"
+ },
+ {
+  "kind": "quote",
+  "text": "First say to yourself what you would be; and then do what you have to do.",
+  "by": "Epictetus",
+  "moduleId": "stoicism"
+ },
+ {
+  "kind": "fact",
+  "text": "Most adults struggle with money because no one taught them how it works.",
+  "moduleId": "parenting"
+ },
+ {
+  "kind": "fact",
+  "text": "Repurposing content across platforms creates a self-reinforcing growth engine where each piece of content does 10x the work.",
+  "moduleId": "personal-branding"
+ },
+ {
+  "kind": "fact",
+  "text": "True empathy requires active listening and validation without judgment.",
+  "moduleId": "personal-development"
+ },
+ {
+  "kind": "quote",
+  "text": "You can choose courage or you can choose comfort. You cannot have both.",
+  "by": "Brené Brown",
+  "moduleId": "personal-branding"
+ },
+ {
+  "kind": "fact",
+  "text": "True productivity comes from ruthlessly focusing on high-leverage work while building systems that handle everything else efficiently.",
+  "moduleId": "productivity-systems"
+ },
+ {
+  "kind": "fact",
+  "text": "The seven universal micro-expressions are biological truth signals that leak through even when someone tries to hide their real feelings.",
+  "moduleId": "psychology"
+ },
+ {
+  "kind": "fact",
+  "text": "Plotly creates interactive, web-ready charts.",
+  "moduleId": "python-data"
+ },
+ {
+  "kind": "quote",
+  "text": "Knowing is not enough, we must apply. Willing is not enough, we must do.",
+  "by": "Bruce Lee",
+  "moduleId": "bruce-lee"
+ },
+ {
+  "kind": "fact",
+  "text": "The debate illuminates what quantum computers can and cannot do.",
+  "moduleId": "quantum-mechanics"
+ },
+ {
+  "kind": "fact",
+  "text": "The Mahabharata teaches you how to lead when no path is clearly right.",
+  "moduleId": "ramayana-mahabharata"
+ },
+ {
+  "kind": "fact",
+  "text": "The best risks have limited downside and unlimited (or disproportionate) upside—seek asymmetry.",
+  "moduleId": "risk-management"
+ },
+ {
+  "kind": "quote",
+  "text": "Your nervous system doesn't care about your goals. It responds to what you do, not what you want.",
+  "by": "Dr. Andrew Huberman",
+  "moduleId": "personal-branding"
+ },
+ {
+  "kind": "fact",
+  "text": "Discovery mastery means earning such deep understanding that presenting your solution becomes inevitable, not pushy.",
+  "moduleId": "sales-mastery"
+ },
+ {
+  "kind": "fact",
+  "text": "You're not just saying words -- you're conducting a symphony of neurochemical and electromagnetic changes.",
+  "moduleId": "sanskrit-mantras"
+ },
+ {
+  "kind": "fact",
+  "text": "Complete a structured 7-day intensive to embody empowered means in your daily life.",
+  "moduleId": "shiv-sutras"
+ },
+ {
+  "kind": "quote",
+  "text": "Sleep is the single most effective thing we can do to reset our brain and body health.",
+  "by": "Matthew Walker",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "Preparation and integration are as important as the transmission itself.",
+  "moduleId": "shiva-shakti"
+ },
+ {
+  "kind": "fact",
+  "text": "The goal is to make every group you participate in function better because you are in it.",
+  "moduleId": "social-intelligence"
+ },
+ {
+  "kind": "fact",
+  "text": "Breath is a direct lever to your nervous system.",
+  "moduleId": "spirituality-sadhana"
+ },
+ {
+  "kind": "quote",
+  "text": "It does not matter how slowly you go as long as you do not stop.",
+  "by": "Confucius",
+  "moduleId": "eastern-philosophy"
+ },
+ {
+  "kind": "fact",
+  "text": "Stoics teach that humans are naturally social with duties to contribute to community wellbeing.",
+  "moduleId": "stoicism"
+ },
+ {
+  "kind": "fact",
+  "text": "Strategy is choosing what not to do, then building capabilities competitors can't easily copy.",
+  "moduleId": "strategic-thinking"
+ },
+ {
+  "kind": "fact",
+  "text": "The world is not a collection of isolated parts—it's an interconnected web of relationships.",
+  "moduleId": "systems-complexity"
+ },
+ {
+  "kind": "quote",
+  "text": "People don't buy what you do; they buy why you do it.",
+  "by": "Simon Sinek",
+  "moduleId": "personal-branding"
+ },
+ {
+  "kind": "fact",
+  "text": "Fibonacci retracement levels (38.2%, 50%, 61.8%) predict where pullbacks within a trend are likely to end.",
+  "moduleId": "technical-analysis"
+ },
+ {
+  "kind": "fact",
+  "text": "The four Mahavakyas are not beliefs to adopt but lenses to try on.",
+  "moduleId": "upanishads"
+ },
+ {
+  "kind": "fact",
+  "text": "Hanuman shows that devotion is not weakness but the activation of latent power through dedication to something greater than oneself.",
+  "moduleId": "vedic-wisdom"
+ },
+ {
+  "kind": "quote",
+  "text": "You do not rise to the level of your goals. You fall to the level of your systems.",
+  "by": "James Clear",
+  "moduleId": "personal-branding"
+ },
+ {
+  "kind": "fact",
+  "text": "Time is your greatest asset - every year you wait costs you exponentially.",
+  "moduleId": "wealth-building"
+ },
+ {
+  "kind": "fact",
+  "text": "Every website is just HTML (structure), CSS (style), and JavaScript (behavior) working together.",
+  "moduleId": "web-development"
+ },
+ {
+  "kind": "fact",
+  "text": "Ancient philosophy was practical training for living well—a discipline to practice daily, not just theories to study academically.",
+  "moduleId": "western-philosophy"
+ },
+ {
+  "kind": "quote",
+  "text": "Knowing others is intelligence; knowing yourself is true wisdom.",
+  "by": "Lao Tzu",
+  "moduleId": "eastern-philosophy"
+ },
+ {
+  "kind": "fact",
+  "text": "Natural resources are the bedrock of any civilization.",
+  "moduleId": "world-building"
+ },
+ {
+  "kind": "fact",
+  "text": "Show, don't tell means revealing emotion through sensory details, body language, and action rather than stating feelings directly.",
+  "moduleId": "writing-storytelling"
+ },
+ {
+  "kind": "fact",
+  "text": "Real transformation requires integrating insights into daily behavior through sustained practice and patience with plateaus.",
+  "moduleId": "yoga-philosophy"
+ },
+ {
+  "kind": "quote",
+  "text": "The best bridge between despair and hope is a good night's sleep.",
+  "by": "Matthew Walker",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "Success requires developing complementary skills and embracing human-AI collaboration.",
+  "moduleId": "ai-ml"
+ },
+ {
+  "kind": "fact",
+  "text": "The patterns of imperial decline are not relics of the ancient past—they are active forces shaping the 21st century.",
+  "moduleId": "ancient-empires"
+ },
+ {
+  "kind": "fact",
+  "text": "The solar system is a diverse collection of worlds, each with unique characteristics shaped by billions of years of cosmic evolution.",
+  "moduleId": "astronomy"
+ },
+ {
+  "kind": "quote",
+  "text": "There is nothing outside of yourself that can ever enable you to get better, stronger, richer, quicker, or smarter. Everything is within.",
+  "by": "Miyamoto Musashi",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "Ojas (immunity), Tejas (metabolic intelligence), and Prana (life force) are the three refined products of healthy living.",
+  "moduleId": "ayurveda"
+ },
+ {
+  "kind": "fact",
+  "text": "Your mental state isn't random -- it follows three predictable energy patterns you can learn to recognize and shift.",
+  "moduleId": "bhagavad-gita"
+ },
+ {
+  "kind": "fact",
+  "text": "You are the current link in an unbroken chain of life 3.8 billion years long, connected to all living things through common ancestry.",
+  "moduleId": "biology-evolution"
+ },
+ {
+  "kind": "quote",
+  "text": "Someone is sitting in the shade today because someone planted a tree a long time ago.",
+  "by": "Warren Buffett",
+  "moduleId": "finance-investing"
+ },
+ {
+  "kind": "fact",
+  "text": "Businesses must navigate jurisdiction-specific requirements and evolving DeFi regulations.",
+  "moduleId": "blockchain"
+ },
+ {
+  "kind": "fact",
+  "text": "Zone 2 training builds your aerobic foundation, creates new mitochondria, and improves metabolic health.",
+  "moduleId": "body-longevity"
+ },
+ {
+  "kind": "fact",
+  "text": "The Pomodoro Technique works because it aligns with the brain's natural attention limitations and need for consolidation breaks.",
+  "moduleId": "brain-neuroscience"
+ },
+ {
+  "kind": "quote",
+  "text": "The intelligent investor is a realist who sells to optimists and buys from pessimists.",
+  "by": "Benjamin Graham",
+  "moduleId": "wealth-building"
+ },
+ {
+  "kind": "fact",
+  "text": "True mastery comes from creating your own path by absorbing, discarding, and adding.",
+  "moduleId": "bruce-lee"
+ },
+ {
+  "kind": "fact",
+  "text": "The earlier you intervene on the emotional escalation ladder, the easier it is to stay in productive dialogue.",
+  "moduleId": "communication-rhetoric"
+ },
+ {
+  "kind": "fact",
+  "text": "Conscious selection requires knowing your patterns and distinguishing short-term attraction from long-term compatibility.",
+  "moduleId": "dating-attraction"
+ },
+ {
+  "kind": "quote",
+  "text": "If you don't produce, you won't thrive—no matter how skilled or talented you are.",
+  "by": "Cal Newport",
+  "moduleId": "productivity-systems"
+ },
+ {
+  "kind": "fact",
+  "text": "Great decision-making means thinking probabilistically, accounting for biases, and judging decisions by process, not just outcomes.",
+  "moduleId": "decision-making"
+ },
+ {
+  "kind": "fact",
+  "text": "HMW questions reframe problems as opportunities, opening solution space while maintaining focus on user needs.",
+  "moduleId": "design-thinking"
+ },
+ {
+  "kind": "fact",
+  "text": "The Tao is the natural way of existence, the pattern of flow when nothing interferes.",
+  "moduleId": "eastern-philosophy"
+ },
+ {
+  "kind": "quote",
+  "text": "By failing to prepare, you are preparing to fail.",
+  "by": "Benjamin Franklin",
+  "moduleId": "decision-making"
+ },
+ {
+  "kind": "fact",
+  "text": "The ultimate expression of EQ mastery is using it to elevate others.",
+  "moduleId": "emotional-intelligence"
+ },
+ {
+  "kind": "fact",
+  "text": "Business models—how you create, deliver, and capture value—matter more than product features and are harder to copy.",
+  "moduleId": "entrepreneurship-101"
+ },
+ {
+  "kind": "fact",
+  "text": "Combining assets with low correlation reduces portfolio risk without sacrificing returns -- this is the only free lunch in investing.",
+  "moduleId": "finance-investing"
+ },
+ {
+  "kind": "quote",
+  "text": "The objective is to live longer and live better—to extend lifespan while also extending healthspan.",
+  "by": "Peter Attia",
+  "moduleId": "body-longevity"
+ },
+ {
+  "kind": "fact",
+  "text": "Hidden assumptions constrain solutions invisibly—surfacing and questioning them is the first step to breakthrough thinking.",
+  "moduleId": "first-principles"
+ },
+ {
+  "kind": "fact",
+  "text": "When your opponent has one, use that certainty to plan your own response.",
+  "moduleId": "game-theory"
+ },
+ {
+  "kind": "fact",
+  "text": "Ketu represents your comfort zone -- the skills and patterns you have already mastered.",
+  "moduleId": "jyotish-vastu"
+ },
+ {
+  "kind": "quote",
+  "text": "The most important skill for getting rich is becoming a perpetual learner.",
+  "by": "Naval Ravikant",
+  "moduleId": "personal-branding"
+ },
+ {
+  "kind": "fact",
+  "text": "Executive presence isn't about charisma—it's about the earned confidence that comes from competence, composure, and genuine care for others.",
+  "moduleId": "leadership"
+ },
+ {
+  "kind": "fact",
+  "text": "Your energy patterns reveal what work you should pursue - follow the energy.",
+  "moduleId": "life-design"
+ },
+ {
+  "kind": "fact",
+  "text": "True wisdom comes from connecting knowledge across domains.",
+  "moduleId": "master-synthesis"
+ },
+ {
+  "kind": "quote",
+  "text": "No matter what your ability is, effort is what ignites that ability and turns it into accomplishment.",
+  "by": "Carol Dweck",
+  "moduleId": "parenting"
+ },
+ {
+  "kind": "fact",
+  "text": "Inversion means solving problems by thinking backwards—identify what would create failure, then avoid it relentlessly.",
+  "moduleId": "mental-models"
+ },
+ {
+  "kind": "fact",
+  "text": "Why 10,000 hours is a myth—and what actually creates world-class performance.",
+  "moduleId": "meta-learning"
+ },
+ {
+  "kind": "fact",
+  "text": "Musical legacy is measured not in metrics but in human impact -- the lives touched, the community built, the inspiration passed forward.",
+  "moduleId": "music-sound"
+ },
+ {
+  "kind": "quote",
+  "text": "The task of breaking a bad habit is like uprooting a powerful oak within us.",
+  "by": "James Clear",
+  "moduleId": "personal-branding"
+ },
+ {
+  "kind": "fact",
+  "text": "Mythology teaches that psychological health requires integrating rather than eliminating these split-off parts.",
+  "moduleId": "mythology"
+ },
+ {
+  "kind": "fact",
+  "text": "Frank Luntz discovered that small word changes create massive perception shifts.",
+  "moduleId": "negotiation"
+ },
+ {
+  "kind": "fact",
+  "text": "Shift from doing everything to enabling others to do it.",
+  "moduleId": "networking"
+ },
+ {
+  "kind": "quote",
+  "text": "Think lightly of yourself and deeply of the world.",
+  "by": "Miyamoto Musashi",
+  "moduleId": null
+ },
+ {
+  "kind": "fact",
+  "text": "Repair after parenting mistakes is not just damage control -- it is one of the most powerful relationship-building tools available.",
+  "moduleId": "parenting"
+ },
+ {
+  "kind": "fact",
+  "text": "Transitioning from broadcasting to community-building creates defensible moats and recurring revenue streams.",
+  "moduleId": "personal-branding"
+ },
+ {
+  "kind": "quote",
+  "text": "We suffer more often in imagination than in reality.",
+  "by": "Seneca",
+  "moduleId": "stoicism"
+ },
+ {
+  "kind": "quote",
+  "text": "The journey of a thousand miles begins with a single step.",
+  "by": "Lao Tzu",
+  "moduleId": "eastern-philosophy"
+ },
+ {
+  "kind": "quote",
+  "text": "Learning never exhausts the mind.",
+  "by": "Leonardo da Vinci",
+  "moduleId": "history-civilizations"
+ },
+ {
+  "kind": "quote",
+  "text": "Vulnerability is not weakness. It's our greatest measure of courage.",
+  "by": "Brené Brown",
+  "moduleId": "personal-branding"
+ },
+ {
+  "kind": "quote",
+  "text": "Be water, my friend. Empty your mind, be formless, shapeless—like water.",
+  "by": "Bruce Lee",
+  "moduleId": "bruce-lee"
+ },
+ {
+  "kind": "quote",
+  "text": "It is not that we have a short time to live, but that we waste a lot of it.",
+  "by": "Seneca",
+  "moduleId": "stoicism"
+ },
+ {
+  "kind": "quote",
+  "text": "Discipline equals freedom.",
+  "by": "Jocko Willink",
+  "moduleId": null
+ },
+ {
+  "kind": "quote",
+  "text": "Risk comes from not knowing what you're doing.",
+  "by": "Warren Buffett",
+  "moduleId": "finance-investing"
+ },
+ {
+  "kind": "quote",
+  "text": "A deep life is a good life, any way you look at it.",
+  "by": "Cal Newport",
+  "moduleId": "productivity-systems"
+ },
+ {
+  "kind": "quote",
+  "text": "The unexamined life is not worth living.",
+  "by": "Socrates",
+  "moduleId": "western-philosophy"
+ },
+ {
+  "kind": "quote",
+  "text": "The confidence we have in our beliefs is not a measure of the quality of evidence.",
+  "by": "Daniel Kahneman",
+  "moduleId": "decision-making"
+ },
+ {
+  "kind": "quote",
+  "text": "Waste no more time arguing about what a good man should be. Be one.",
+  "by": "Marcus Aurelius",
+  "moduleId": "stoicism"
+ },
+ {
+  "kind": "quote",
+  "text": "Yesterday I was clever, so I wanted to change the world. Today I am wise, so I am changing myself.",
+  "by": "Rumi",
+  "moduleId": "emotional-intelligence"
+ },
+ {
+  "kind": "quote",
+  "text": "When we are no longer able to change a situation, we are challenged to change ourselves.",
+  "by": "Viktor Frankl",
+  "moduleId": "stoicism"
+ },
+ {
+  "kind": "quote",
+  "text": "That which does not kill us makes us stronger.",
+  "by": "Friedrich Nietzsche",
+  "moduleId": "western-philosophy"
+ },
+ {
+  "kind": "quote",
+  "text": "The first principle is that you must not fool yourself—and you are the easiest person to fool.",
+  "by": "Richard Feynman",
+  "moduleId": "quantum-mechanics"
+ },
+ {
+  "kind": "quote",
+  "text": "An investment in knowledge pays the best interest.",
+  "by": "Benjamin Franklin",
+  "moduleId": "decision-making"
+ },
+ {
+  "kind": "quote",
+  "text": "It is possible for ordinary people to choose to be extraordinary.",
+  "by": "Elon Musk",
+  "moduleId": "first-principles"
+ },
+ {
+  "kind": "quote",
+  "text": "Ego is the enemy of what you want and of what you have.",
+  "by": "Ryan Holiday",
+  "moduleId": "personal-branding"
+ },
+ {
+  "kind": "quote",
+  "text": "Focus on being productive instead of busy.",
+  "by": "Tim Ferriss",
+  "moduleId": "personal-branding"
+ }
+]

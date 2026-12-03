@@ -31,16 +31,6 @@
           return { success: false, reason: 'error' };
         }
       };
-      // Remove the loader once React mounts
-      window.addEventListener('load', function() {
-        requestAnimationFrame(function() {
-          var loader = document.getElementById('app-loader');
-          if (loader) {
-            loader.classList.add('loader-fade');
-            setTimeout(function() { if (loader.parentNode) loader.parentNode.removeChild(loader); }, 500);
-          }
-        });
-      });
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
@@ -147,8 +137,8 @@
       }
       #app-loader.loader-fade { opacity: 0; pointer-events: none; }
       .loader-inner {
-        text-align: center;
-        display: flex; flex-direction: column; align-items: center; gap: 32px;
+        text-align: center; width: 100%; max-width: 560px; padding: 0 24px;
+        display: flex; flex-direction: column; align-items: center; gap: 28px;
       }
       /* Orbital logo */
       .loader-logo { width: 96px; height: 96px; position: relative; }
@@ -165,38 +155,45 @@
         font-weight: 700; letter-spacing: 0.2em; font-size: 18px;
         color: #E6E1DF; opacity: 0.9;
       }
-      .tagline {
-        font-family: 'Inter', -apple-system, system-ui, sans-serif;
-        font-size: 12px; color: #9A8F81; letter-spacing: 0.08em;
-      }
-      /* Progress bar */
+      /* Progress bar: --p is set by src/boot/loader.ts from real core-asset progress */
       .loader-bar-track {
+        --p: 0.08;
         width: 200px; height: 2px; border-radius: 1px;
         background: rgba(230,225,223,0.08); overflow: hidden;
       }
       .loader-bar-fill {
         height: 100%; border-radius: 1px;
-        background: linear-gradient(90deg, #C5A368, #FDE68A);
-        animation: loaderProgress 2.5s ease-in-out forwards;
-        transform-origin: left;
+        background: linear-gradient(90deg, #C5A368, #E6C183);
+        transform: scaleX(var(--p)); transform-origin: left;
+        transition: transform 0.35s ease;
       }
-      @keyframes loaderProgress {
-        0% { transform: scaleX(0); }
-        40% { transform: scaleX(0.6); }
-        70% { transform: scaleX(0.85); }
-        100% { transform: scaleX(0.92); }
+      /* Rotating fact, number or quote */
+      .loader-fact {
+        min-height: 9.5em; display: flex; flex-direction: column; align-items: center; gap: 12px;
+        transition: opacity 0.4s ease, transform 0.4s ease;
       }
-      /* Loading dots */
-      .loader-dots { display: flex; gap: 6px; align-items: center; }
-      .loader-dot { width: 4px; height: 4px; border-radius: 50%; background: #C5A368; }
-      .loader-dot:nth-child(1) { animation: dotBounce 1.2s ease-in-out infinite; }
-      .loader-dot:nth-child(2) { animation: dotBounce 1.2s ease-in-out 0.2s infinite; }
-      .loader-dot:nth-child(3) { animation: dotBounce 1.2s ease-in-out 0.4s infinite; }
-      @keyframes dotBounce { 0%, 80%, 100% { opacity: 0.3; transform: translateY(0); } 40% { opacity: 1; transform: translateY(-4px); } }
+      .loader-fact.is-out { opacity: 0; transform: translateY(4px); }
+      .loader-fact-kind {
+        font: 600 11px/1 'Outfit', -apple-system, system-ui, sans-serif;
+        letter-spacing: 0.16em; text-transform: uppercase; color: #C5A368;
+      }
+      .loader-fact-text {
+        font-family: 'Playfair Display', Georgia, serif; font-size: clamp(17px, 4.6vw, 20px); line-height: 1.45;
+        color: #E6E1DF; max-width: 34ch; text-wrap: balance;
+      }
+      .loader-fact[data-kind="number"] .loader-fact-text {
+        font-family: 'Outfit', -apple-system, system-ui, sans-serif; font-variant-numeric: tabular-nums;
+      }
+      .loader-fact-by { font: 13px/1.3 'Inter', -apple-system, system-ui, sans-serif; color: #9A8F81; }
+      .loader-fact-by:empty { display: none; }
+      @media (prefers-reduced-motion: reduce) {
+        #app-loader, .loader-fact, .loader-bar-fill { transition: none; }
+        .orbital-core-inner.pulse { animation: none; }
+      }
     </style>
   </head>
   <body>
-    <div id="app-loader">
+    <div id="app-loader" role="status" aria-label="Loading Polymind">
       <div class="loader-inner">
         <div class="loader-logo">
           <svg viewBox="0 0 128 128">
@@ -234,15 +231,14 @@
           </svg>
         </div>
         <div class="brand-text">POLYMIND</div>
-        <div class="loader-bar-track">
+        <div class="loader-bar-track" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="8">
           <div class="loader-bar-fill"></div>
         </div>
-        <div class="loader-dots">
-          <div class="loader-dot"></div>
-          <div class="loader-dot"></div>
-          <div class="loader-dot"></div>
-        </div>
-        <div class="tagline">Loading your mind...</div>
+        <figure class="loader-fact" data-kind="quote" aria-live="off">
+          <figcaption class="loader-fact-kind">Worth keeping</figcaption>
+          <blockquote class="loader-fact-text">Absorb what is useful, discard what is useless, add what is uniquely your own.</blockquote>
+          <div class="loader-fact-by">Bruce Lee</div>
+        </figure>
       </div>
     </div>
     <div id="root"></div>
