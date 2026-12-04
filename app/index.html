@@ -100,7 +100,7 @@
     <!-- iOS PWA Meta Tags -->
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="Polymind" />
 
     <!-- Microsoft Tile -->
@@ -133,7 +133,7 @@
       #app-loader {
         --l-bg: #F2EADB; --l-text: #33281D; --l-text-2: #5F5040; --l-rule: #D9CDB8; --l-accent: #25594F;
         position: fixed; inset: 0; z-index: 99999; margin: 0;
-        display: flex; flex-direction: column; padding: 28px 30px 40px;
+        display: flex; flex-direction: column; padding: calc(28px + env(safe-area-inset-top)) 30px calc(40px + env(safe-area-inset-bottom));
         background: var(--l-bg); color: var(--l-text);
         font-family: 'Newsreader', Charter, 'Iowan Old Style', Georgia, serif;
         transition: opacity 0.5s ease;

@@ -196,7 +196,7 @@ export function Reader() {
 
   return (
     <div className="flex h-full flex-col">
-      <div className="relative z-30 flex h-14 shrink-0 items-center gap-1 border-b border-rule bg-bg px-1 md:px-3">
+      <div className="relative z-30 box-content flex h-14 shrink-0 items-center gap-1 border-b border-rule bg-bg px-1 pt-[env(safe-area-inset-top)] md:px-3">
         <Link to={modulePath(moduleId)} aria-label={`Back to ${module.title}`} data-testid="reader-back" className="nav-link max-w-[30%] shrink-0 gap-0.5 pl-1 pr-2 text-[14px] md:max-w-[240px]">
           <ChevronLeft size={20} strokeWidth={1.8} aria-hidden className="shrink-0" />
           <span className="truncate">{module.title}</span>

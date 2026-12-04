@@ -42,7 +42,7 @@ export function TopBar({ onSearch }: { onSearch: () => void }) {
   const stats = useStats();
   const next = useContinue();
   return (
-    <header className="sticky top-0 z-30 border-b border-rule bg-bg">
+    <header className="sticky top-0 z-30 border-b border-rule bg-bg pt-[env(safe-area-inset-top)]">
       <div className="mx-auto flex h-14 w-full max-w-6xl items-center gap-1 pl-5 pr-2 md:px-8">
         <Link to="/" className="wordmark mr-auto inline-flex min-h-11 items-center text-[21px] font-medium text-ink md:mr-5">
           Polymind

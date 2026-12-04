@@ -29,7 +29,7 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
   const row = 'row-link flex min-h-[52px] flex-col justify-center px-4 py-2 focus-visible:bg-surface-2';
 
   return (
-    <div role="dialog" aria-modal="true" aria-label="Search" className="fixed inset-0 z-50 flex items-start justify-center px-3 pt-3 md:pt-[12vh]">
+    <div role="dialog" aria-modal="true" aria-label="Search" className="fixed inset-0 z-50 flex items-start justify-center px-3 pt-[calc(0.75rem+env(safe-area-inset-top))] md:pt-[12vh]">
       <button type="button" aria-label="Close search" tabIndex={-1} onClick={close} className="absolute inset-0 cursor-default bg-black/70" />
       <div className="relative flex max-h-[80dvh] w-full max-w-xl flex-col overflow-hidden border border-rule bg-surface">
         <div className="flex items-center gap-2 border-b border-rule pl-4 pr-1.5">
