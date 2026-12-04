@@ -191,7 +191,7 @@
         var b = document.createElement('button');
         b.type = 'button';
         b.textContent = 'Reload';
-        b.style.cssText = 'min-height:44px;padding:0 16px;border:1px solid var(--l-rule);border-radius:999px;background:none;color:var(--l-accent);font:inherit;cursor:pointer;pointer-events:auto';
+        b.style.cssText = 'min-height:44px;padding:0 16px;border:1px solid var(--l-rule);border-radius:0;background:none;color:var(--l-accent);font:inherit;cursor:pointer;pointer-events:auto';
         b.onclick = function () { location.reload(); };
         p.appendChild(b);
         var foot = l.querySelector('.loader-foot') || l;

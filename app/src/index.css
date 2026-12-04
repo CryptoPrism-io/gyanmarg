@@ -314,7 +314,7 @@ button, input, select, textarea {
     overflow: hidden;
     background: var(--cloth, var(--pm-cloth-5));
     color: var(--pm-cloth-text);
-    border-radius: 2px 2px 0 0;
+    border-radius: 0;
     transition: transform var(--pm-dur-1) var(--pm-ease);
   }
   .spine::before,
@@ -385,7 +385,7 @@ button, input, select, textarea {
   place-items: center;
   width: 44px;
   height: 44px;
-  border-radius: 9999px;
+  border-radius: 0;
   border: 1px solid var(--pm-rule);
   background: var(--pm-surface);
   color: var(--pm-text-2);
@@ -410,7 +410,7 @@ button, input, select, textarea {
   gap: 8px;
   min-height: 44px;
   padding: 0 12px;
-  border-radius: 8px;
+  border-radius: 0;
   font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   font-size: 15px;
   color: var(--pm-text-2);
@@ -426,7 +426,7 @@ button, input, select, textarea {
   right: 12px;
   bottom: -6px;
   height: 2px;
-  border-radius: 2px;
+  border-radius: 0;
   background: var(--pm-accent);
 }
 
@@ -454,7 +454,7 @@ button, input, select, textarea {
   left: 30%;
   right: 30%;
   height: 2px;
-  border-radius: 2px;
+  border-radius: 0;
   background: var(--pm-accent);
 }
 .tab-continue svg { color: var(--pm-accent); }
@@ -467,7 +467,7 @@ button, input, select, textarea {
   white-space: nowrap;
   padding: 8px 12px;
   border: 1px solid var(--pm-rule);
-  border-radius: 6px;
+  border-radius: 0;
   background: var(--pm-surface);
   color: var(--pm-text);
   font-size: 13px;
