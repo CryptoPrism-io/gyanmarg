@@ -5,6 +5,8 @@ const token = (name) => `color-mix(in srgb, var(--pm-${name}) calc(<alpha-value>
 export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
+    // Square corners everywhere: every rounded-* utility, pills and circles included, resolves to 0.
+    borderRadius: { none: '0', sm: '0', DEFAULT: '0', md: '0', lg: '0', xl: '0', '2xl': '0', '3xl': '0', full: '0' },
     extend: {
       fontFamily: {
         serif: ['var(--pm-serif)'],

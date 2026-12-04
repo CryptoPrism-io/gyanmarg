@@ -135,7 +135,7 @@ export function StackView({ collections }: ViewProps) {
                 <Link
                   to={modulePath(b.module.id)}
                   data-book
-                  className="relative flex min-h-11 items-center gap-3 rounded-[2px] bg-[var(--cloth)] px-4 py-2 text-cloth-text shadow-[inset_0_-2px_0_rgba(0,0,0,0.18)] transition-transform duration-150 ease-folio motion-safe:hover:translate-x-1"
+                  className="relative flex min-h-11 items-center gap-3 rounded-none bg-[var(--cloth)] px-4 py-2 text-cloth-text shadow-[inset_0_-2px_0_rgba(0,0,0,0.18)] transition-transform duration-150 ease-folio motion-safe:hover:translate-x-1"
                   style={{ width: `${Math.min(100, Math.round(72 + (28 * b.total) / 146))}%` }}
                 >
                   <span aria-hidden className="absolute inset-y-[7px] left-1.5 w-px bg-cloth-text/50" />
