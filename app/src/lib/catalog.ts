@@ -162,3 +162,53 @@ export function* feedQueue(moduleId: string, lessonId: string, completed: Readon
     }
   }
 }
+
+/** The lesson a first visit opens: The Rule of 72. Its title and minutes are read from the index, never written here. */
+export const STARTER: FeedStop = { moduleId: 'wealth-building', lessonId: 'wb-5' };
+
+/** The module and lesson a lesson path such as `/m/stoicism/stoic-002` points at. */
+export function parseLessonPath(to: string): FeedStop | null {
+  const [, m, moduleId, lessonId] = to.split('/');
+  return m === 'm' && moduleId && lessonId ? { moduleId, lessonId } : null;
+}
+
+export interface ShortLesson extends FeedStop {
+  title: string;
+  minutes: number;
+}
+
+/** A lesson's title and minutes from the index, or null when the index does not have it. */
+export function lessonSummary(moduleId: string, lessonId: string): ShortLesson | null {
+  const lesson = isReadable(moduleId) ? locate(moduleId, lessonId)?.lesson : undefined;
+  return lesson ? { moduleId, lessonId, title: lesson.title, minutes: lesson.duration } : null;
+}
+
+/**
+ * One short lesson (at most `maxMinutes`) the reader has not finished, other than the open one and those in `skip`:
+ * from this module first (after the open lesson, then before it), then from modules the reader has started, then the starter.
+ */
+export function shortLesson(moduleId: string, lessonId: string, completed: ReadonlySet<string>, skip: readonly string[] = [], maxMinutes = 5): ShortLesson | null {
+  const fits = (m: string, id: string): ShortLesson | null => {
+    if (id === lessonId || skip.includes(id) || completed.has(id)) return null;
+    const hit = lessonSummary(m, id);
+    // "Reward:" entries are visualization extras, not lessons to suggest.
+    return hit && hit.minutes <= maxMinutes && !/^Reward:/.test(hit.title) ? hit : null;
+  };
+  const firstIn = (m: string, ids: string[]): ShortLesson | null => {
+    for (const id of ids) {
+      const hit = fits(m, id);
+      if (hit) return hit;
+    }
+    return null;
+  };
+  const own = lessonIdsOf(moduleId);
+  const at = Math.max(0, own.indexOf(lessonId));
+  const sameModule = firstIn(moduleId, [...own.slice(at + 1), ...own.slice(0, at)]);
+  if (sameModule) return sameModule;
+  for (const m of readableInOrder) {
+    if (m === moduleId || completedIn(m, completed) === 0) continue;
+    const hit = firstIn(m, lessonIdsOf(m));
+    if (hit) return hit;
+  }
+  return fits(STARTER.moduleId, STARTER.lessonId);
+}
