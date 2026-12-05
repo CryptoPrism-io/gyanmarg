@@ -13,10 +13,12 @@
 //   POST  /users/me        -> create (409 if it already exists)
 //   PATCH /users/me        -> replace the given top-level fields (404 if missing)
 //   PUT   /beta-users/me   -> record a beta signup
+//   GET|PUT|DELETE /leagues/me -> weekly leagues (league.mjs)
 
 import crypto from 'node:crypto';
 import { gzipSync, gunzipSync } from 'node:zlib';
 import { DynamoDBClient, GetItemCommand, PutItemCommand } from '@aws-sdk/client-dynamodb';
+import { getLeague, joinLeague, leaveLeague, refreshLeagueXp } from './league.mjs';
 
 const PROJECT_ID = process.env.FIREBASE_PROJECT_ID;
 const USERS_TABLE = process.env.USERS_TABLE;
@@ -104,6 +106,15 @@ async function saveUser(uid, doc, expectedVersion) {
   await ddb.send(new PutItemCommand({ TableName: USERS_TABLE, Item: item, ...cond }));
 }
 
+// A league refresh must never fail the doc write it follows.
+async function refreshLeague(uid, doc) {
+  try {
+    await refreshLeagueXp(uid, doc);
+  } catch (e) {
+    console.error(JSON.stringify({ msg: 'league refresh failed', err: e.name, detail: e.message }));
+  }
+}
+
 function capReviewHistory(sr) {
   if (!sr || !Array.isArray(sr.reviewHistory)) return sr;
   return { ...sr, reviewHistory: sr.reviewHistory.slice(-MAX_REVIEW_HISTORY) };
@@ -171,6 +182,7 @@ export async function handler(event) {
         lastSyncAt: now,
       };
       await saveUser(uid, doc, null);
+      await refreshLeague(uid, doc);
       return json(201, doc);
     }
 
@@ -182,6 +194,7 @@ export async function handler(event) {
         const doc = { ...found.doc, ...pickFields(body, DATA_FIELDS), lastSyncAt: now };
         try {
           await saveUser(uid, doc, found.version);
+          await refreshLeague(uid, doc);
           return json(200, { lastSyncAt: now });
         } catch (e) {
           if (e.name !== 'ConditionalCheckFailedException' || attempt >= 1) throw e;
@@ -197,8 +210,23 @@ export async function handler(event) {
       return json(200, { ok: true });
     }
 
+    if (path === '/leagues/me' && method === 'GET') {
+      const view = await getLeague(uid, (await loadUser(uid))?.doc ?? null);
+      return view ? json(200, view) : json(404, { error: 'not joined' });
+    }
+
+    if (path === '/leagues/me' && method === 'PUT') {
+      return json(200, await joinLeague(uid, body, (await loadUser(uid))?.doc ?? null));
+    }
+
+    if (path === '/leagues/me' && method === 'DELETE') {
+      await leaveLeague(uid);
+      return json(204);
+    }
+
     return json(404, { error: 'no such route' });
   } catch (e) {
+    if (e.status === 400) return json(400, { error: e.message });
     if (e.name === 'ConditionalCheckFailedException') return json(409, { error: 'conflict' });
     console.error(JSON.stringify({ msg: 'request failed', method, path, err: e.name, detail: e.message }));
     return json(500, { error: 'internal error' });
