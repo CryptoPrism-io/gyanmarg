@@ -88,7 +88,7 @@ Knowledge without action is just entertainment. This pathway ensures you transfo
   },
   {
     id: 'pd-level5',
-    title: 'Level 5: Values & The Subtle Art',
+    title: 'Level 5: Values & What to Care About',
     description: 'Learn to prioritize what truly matters and let go of what doesn\'t',
     icon: '⚖️',
     color: 'rose',

@@ -754,7 +754,7 @@ Businesses built to be sellable often don't need to be sold - they generate exce
   },
   {
     id: 'wb-biz-011',
-    title: 'The 4-Hour Workweek Principles',
+    title: 'Lifestyle Design: Time, Automation and Freedom',
     type: 'concept',
     duration: 13,
     xpReward: 115,

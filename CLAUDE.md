@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**Polymind** (Gyanmarg) — Learning app that turns 45+ ebooks into short lessons read as swipeable cards. Flow: Library, module, lesson, next lesson.
+**Polymind** (Gyanmarg) — Free reading app of short lessons (72 readable modules, 5,173 lessons) read as cards in 9 reading modes. Flow: Library, module, lesson, next lesson.
 
 **Live**: https://d38xyhaonwcjz3.cloudfront.net
 

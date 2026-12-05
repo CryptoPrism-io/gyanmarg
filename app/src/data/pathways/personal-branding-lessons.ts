@@ -593,7 +593,7 @@ These numbers are not arbitrary. **Kevin Kelly's** famous "1,000 True Fans" essa
   },
   {
     id: 'pb-007',
-    title: 'Show Your Work: Building in Public',
+    title: 'Building in Public: Sharing Your Process',
     type: 'concept',
     duration: 12,
     xpReward: 100,

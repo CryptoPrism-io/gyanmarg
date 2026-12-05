@@ -1553,7 +1553,7 @@ Marcus—I'll let you take it from here.
   },
   {
     id: 'sm-022',
-    title: 'Alex Hormozi\'s $100M Leads Framework',
+    title: 'Lead Generation: Warm, Cold and Paid Channels',
     type: 'concept',
     duration: 16,
     xpReward: 130,
@@ -2929,7 +2929,7 @@ Four validation questions:
   },
   {
     id: 'sm-037',
-    title: 'The Challenger Sale: Teaching for Differentiation',
+    title: 'Challenger Selling: Teaching for Differentiation',
     type: 'concept',
     duration: 14,
     xpReward: 120,

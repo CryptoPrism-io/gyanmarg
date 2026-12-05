@@ -3,7 +3,7 @@ import type { PathwayLesson } from '@/types';
 export const emotionalIntelligenceLessons: PathwayLesson[] = [
   {
     id: 'mm-eq-001',
-    title: 'The Five Components of EQ (Goleman)',
+    title: 'The Five Components of EQ',
     type: 'concept',
     duration: 12,
     xpReward: 100,
