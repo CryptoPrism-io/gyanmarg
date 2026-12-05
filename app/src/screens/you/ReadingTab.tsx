@@ -1,4 +1,8 @@
+import { useState } from 'react';
+import { Share2 } from 'lucide-react';
 import { useTheme } from '@/app/theme';
+import { openShare } from '@/share/open';
+import { useProgress } from '@/state/progress';
 import { moduleTitle } from '@/lib/insights/lessons';
 import { TYPICAL_WPM } from '@/lib/insights/reading';
 import { coverPlate } from '@/lib/plates';
@@ -63,6 +67,32 @@ function PaceLine({ x }: TabProps) {
   );
 }
 
+/** "Share your week": shown once this week has a visit; the card is drawn from the log when tapped. */
+function ShareWeek({ x }: TabProps) {
+  const log = useProgress((s) => s.readingLog);
+  // Not `disabled` while the week is worked out: a disabled button drops focus, and the sheet returns focus here.
+  const [busy, setBusy] = useState(false);
+  const [now] = useState(() => new Date());
+  const monday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - ((now.getDay() + 6) % 7));
+  const thisWeek = log.sessions.some((s) => new Date(s.startedAt) >= monday);
+  if (!thisWeek) return null;
+  const share = async () => {
+    setBusy(true);
+    try {
+      const { buildWeekShare } = await import('@/share/week');
+      const q = x.saved.quotes[0];
+      openShare(await buildWeekShare({ log, streak: x.streak.current, quote: q ? { text: q.content, author: q.title || moduleTitle(q.moduleId) } : undefined }));
+    } finally {
+      setBusy(false);
+    }
+  };
+  return (
+    <button type="button" data-testid="you-share-week" onClick={busy ? undefined : share} aria-busy={busy} className="btn btn-ghost mt-5 gap-2">
+      <Share2 size={16} aria-hidden /> Share your week
+    </button>
+  );
+}
+
 export function ReadingTab({ x }: TabProps) {
   const theme = useTheme();
   const { totals, streak } = x;
@@ -91,6 +121,7 @@ export function ReadingTab({ x }: TabProps) {
       {totals.sessions === 0 && (
         <p className="mt-4 text-[15px] italic text-ink-2">Minutes, words and days count from the next lesson you open.</p>
       )}
+      <ShareWeek x={x} />
 
       <Heading note="darker is longer">Twelve weeks</Heading>
       <Calendar x={x} />

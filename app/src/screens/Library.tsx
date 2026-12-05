@@ -1,5 +1,7 @@
 import { useMemo, useState, useSyncExternalStore, type ComponentType } from 'react';
 import { Link } from 'react-router-dom';
+import { Share2 } from 'lucide-react';
+import { openShare } from '@/share/open';
 import { isReadable, modulePath, moduleById } from '@/lib/catalog';
 import { usePrefs } from '@/state/prefs';
 import { useProgress } from '@/state/progress';
@@ -27,17 +29,29 @@ function QuoteOfTheDay() {
     <figure data-testid="quote-of-the-day" className="border-y border-rule py-4 md:border-y-0 md:border-l md:py-1 md:pl-8">
       <figcaption className="font-sans text-[12.5px] text-ink-2">Quote of the day</figcaption>
       <blockquote className="mt-1.5 text-[19px] italic leading-snug text-ink md:text-[21px]">“{quote.text}”</blockquote>
-      <p className="mt-2 text-[15px] text-ink-2">
-        {quote.by}
-        {from && isReadable(from.id) && (
-          <>
-            {', from '}
-            <Link to={modulePath(from.id)} className="text-accent underline-offset-4 hover:underline">
-              {from.title}
-            </Link>
-          </>
-        )}
-      </p>
+      <div className="mt-1 flex items-center justify-between gap-2">
+        <p className="m-0 text-[15px] text-ink-2">
+          {quote.by}
+          {from && isReadable(from.id) && (
+            <>
+              {', from '}
+              <Link to={modulePath(from.id)} className="text-accent underline-offset-4 hover:underline">
+                {from.title}
+              </Link>
+            </>
+          )}
+        </p>
+        <button
+          type="button"
+          data-testid="quote-share"
+          aria-label="Share the quote of the day"
+          title="Share"
+          onClick={() => openShare({ kind: 'quote', text: quote.text, author: quote.by, source: from?.title, moduleId: from?.id })}
+          className="icon-btn -mr-2 shrink-0"
+        >
+          <Share2 size={17} aria-hidden />
+        </button>
+      </div>
     </figure>
   );
 }
