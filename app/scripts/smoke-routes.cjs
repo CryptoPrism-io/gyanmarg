@@ -935,7 +935,9 @@ async function checkLeague(browser, w) {
   check(await fits(), tag('the board fits the width'));
   await shotL('board');
   await page.getByTestId('league-share').click();
-  await page.waitForTimeout(200);
+  check(await seen('share-sheet'), tag('Share opens the share sheet with the league card'));
+  await page.keyboard.press('Escape');
+  await page.getByTestId('share-sheet').waitFor({ state: 'detached', timeout: 5000 }).catch(() => {});
 
   // Change the name.
   await page.getByTestId('league-change-name').click();
