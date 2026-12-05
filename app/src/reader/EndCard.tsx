@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Titles } from '@/components/BookTitles';
 import { lessonIdsOf, modulePath, moduleById } from '@/lib/catalog';
@@ -11,6 +11,9 @@ import { useHeld } from './session';
 import type { NextStop } from './types';
 
 const AUTO_NEXT_SECONDS = 6;
+
+// Badges load only once a first reading of a lesson reaches its end card.
+const EndBadge = lazy(() => import('@/gamify/EndBadge'));
 
 /** Mounted only while counting, so every visit to the end card starts from the full count. */
 function Countdown({ to, onStay }: { to: string; onStay: () => void }) {
@@ -58,6 +61,9 @@ export function EndCard({ moduleId, lesson, next, active }: { moduleId: string; 
   // Whether this visit is the one that earned the XP: true only if the lesson was not complete when it opened.
   const [alreadyDone] = useState(() => useProgress.getState().completed.includes(lesson.id));
   const [stay, setStay] = useState(false);
+  // Kept once reached, so scrolling back up from the end card does not drop a badge line already shown.
+  const [reached, setReached] = useState(false);
+  if (active && !reached) setReached(true);
   const counting = active && autoNext && !stay && next.kind !== 'library';
   const ids = lessonIdsOf(moduleId);
   const module = moduleById.get(moduleId);
@@ -91,6 +97,12 @@ export function EndCard({ moduleId, lesson, next, active }: { moduleId: string; 
           )}
           {showStreak && streak > 0 && <span>{streak} day streak</span>}
         </p>
+      )}
+
+      {reached && !alreadyDone && (
+        <Suspense fallback={null}>
+          <EndBadge lessonId={lesson.id} celebrations={celebrations} />
+        </Suspense>
       )}
 
       <div className="mt-5 grid gap-2.5">

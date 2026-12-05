@@ -1,5 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { Share2 } from 'lucide-react';
+import { openShare } from '@/share/open';
 import { useTheme } from '@/app/theme';
 import { lessonPath } from '@/lib/catalog';
 import { moduleTitle } from '@/lib/insights/lessons';
@@ -62,6 +64,14 @@ function ReviewFive({ x }: TabProps) {
   );
 }
 
+function ShareButton({ label, onClick }: { label: string; onClick: () => void }) {
+  return (
+    <button type="button" data-testid="you-saved-share" aria-label={label} title="Share" onClick={onClick} className="icon-btn -mr-2 shrink-0">
+      <Share2 size={17} aria-hidden />
+    </button>
+  );
+}
+
 function Saved({ x }: TabProps) {
   const { quotes, cards } = x.saved;
   const others = cards.map((g) => ({ ...g, items: g.items.filter((c) => c.cardType !== 'quote') })).filter((g) => g.items.length);
@@ -71,21 +81,25 @@ function Saved({ x }: TabProps) {
   return (
     <div data-testid="you-saved">
       {quotes.map((q) => (
-        <blockquote key={q.cardId} className="m-0 border-b border-rule py-3 text-[17px] italic leading-relaxed text-ink">
-          {q.content}
-          <cite className="mt-1 block text-[15px] not-italic text-ink-2">{q.title || moduleTitle(q.moduleId)}</cite>
-        </blockquote>
+        <div key={q.cardId} className="flex items-start gap-2 border-b border-rule py-3">
+          <blockquote className="m-0 min-w-0 flex-1 text-[17px] italic leading-relaxed text-ink">
+            {q.content}
+            <cite className="mt-1 block text-[15px] not-italic text-ink-2">{q.title || moduleTitle(q.moduleId)}</cite>
+          </blockquote>
+          <ShareButton label="Share this quote" onClick={() => openShare({ kind: 'quote', text: q.content, author: q.title || undefined, source: moduleTitle(q.moduleId), moduleId: q.moduleId })} />
+        </div>
       ))}
       {others.map((g) => (
         <div key={g.moduleId} className="mt-5">
           <h3 className="text-[16px] font-medium text-head">{g.title}</h3>
           <ul className="m-0 list-none p-0">
             {g.items.map((c) => (
-              <li key={c.cardId} className="border-b border-rule py-3">
-                <Link to={lessonPath(c.moduleId, c.lessonId)} className="row-link block">
+              <li key={c.cardId} className="flex items-start gap-2 border-b border-rule py-3">
+                <Link to={lessonPath(c.moduleId, c.lessonId)} className="row-link block min-w-0 flex-1">
                   <span className="row-title block text-[16px] text-ink">{c.title}</span>
                   <span className="mt-0.5 line-clamp-2 block text-[15px] text-ink-2">{c.content}</span>
                 </Link>
+                <ShareButton label={`Share “${c.title}”`} onClick={() => openShare({ kind: 'quote', text: c.content, author: c.title || undefined, source: g.title, moduleId: c.moduleId })} />
               </li>
             ))}
           </ul>

@@ -5,9 +5,12 @@
 // Settings: each preset applied reads back as itself, search filters the index, and the danger-zone reset asks before erasing.
 // Then the You screen in Night and Sepia: a seeded month of reading (opened from the header pill, Review 5, a path pick) and a new reader.
 // Then every Library view at 390, 440 and 1440: all 72 modules with whole titles, 44px targets, filters, the remembered view, auto.
-// Fails on any page error. Optional third argument: a directory for screenshots. --modes runs only the reading modes, --you only the You screen, --library only the Library.
+// Badges: a seeded finished module and streak on the Badges tab (earned and locked counts, Share, phone width), and a first lesson's end card line.
+// League: the League tab against a mocked /leagues/me (signed out, join, a full board, rename, leave, a 500 and offline, at 1440 and 375).
+// Sharing: the sheet from a saved card, the week and the quote of the day at 1440 and 375, PNG sizes, focus and Esc.
+// Fails on any page error. Optional third argument: a directory for screenshots (and, with --share, the saved PNGs). --modes runs only the reading modes, --you only the You screen, --library only the Library, --gamify only badges, --league only the League tab, --share only sharing.
 //   npm run build && npx vite preview --port 4173
-//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library]
+//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library | --gamify | --league | --share]
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -18,6 +21,9 @@ const SHOTS = args[1];
 const ONLY_MODES = process.argv.includes('--modes');
 const ONLY_YOU = process.argv.includes('--you');
 const ONLY_LIBRARY = process.argv.includes('--library');
+const ONLY_GAMIFY = process.argv.includes('--gamify');
+const ONLY_LEAGUE = process.argv.includes('--league');
+const ONLY_SHARE = process.argv.includes('--share');
 const WIDTHS = [
   { name: 'desktop', viewport: { width: 1440, height: 900 }, isMobile: false },
   { name: 'phone', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
@@ -734,8 +740,368 @@ async function checkYou(browser, w) {
   }
 }
 
+/** Every lesson of temple-science (the smallest module) read at 13:00 on the last few days, and a three-day streak. Synthetic, for the smoke only. */
+function finishedModuleProgress() {
+  const now = Date.now();
+  const ids = lessonIdsOf('temple-science');
+  const sessions = ids.map((lessonId, i) => {
+    const start = new Date(now - (3 - Math.floor(i / 5)) * DAY_MS);
+    start.setHours(13, i, 0, 0);
+    return {
+      lessonId, moduleId: 'temple-science', startedAt: start.toISOString(), endedAt: new Date(start.getTime() + 300_000).toISOString(),
+      activeSeconds: 300, cardsSeen: 10, totalCards: 10, mode: 'reels', completed: true, wordsRead: 1000,
+    };
+  });
+  const today = new Date(now).toISOString().slice(0, 10);
+  return {
+    lessons: ids.length,
+    seed: JSON.stringify({
+      state: {
+        completed: ids, xp: ids.length * 50, level: 2, streak: { current: 3, longest: 3, lastActiveDate: today }, lastRead: null,
+        starredCards: [], bookmarks: [], readingLog: { sessions, rollups: [], rolledBefore: null }, reviewedAt: {},
+      },
+      version: 2,
+    }),
+  };
+}
+
+const GAMIFY_WIDTHS = [WIDTHS[0], { name: 'phone-375', viewport: { width: 375, height: 740 }, isMobile: true, hasTouch: true }];
+const EXPECT_EARNED = ['first-page', 'streak-3', 'lessons-10', 'module-temple-science'];
+
+/** Badges: the shelf on You from a seeded finished module, then the end card line a first lesson earns. */
+async function checkGamify(browser, w) {
+  const tag = (msg) => `[${w.name} badges] ${msg}`;
+  const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce' });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+
+  const { seed, lessons } = finishedModuleProgress();
+  await page.goto(BASE + '/');
+  await page.evaluate((s) => {
+    localStorage.clear();
+    localStorage.setItem('gyanmarg-progress', s);
+  }, seed);
+  await page.goto(BASE + '/you?tab=badges');
+  const shelf = page.getByTestId('badges');
+  await shelf.waitFor({ timeout: 10000 });
+  check((await page.getByTestId('you-tab-badges').getAttribute('aria-selected')) === 'true', tag('?tab=badges opens the Badges tab'));
+  const earned = await page.getByTestId('badge-earned').evaluateAll((els) => els.map((e) => e.dataset.badge));
+  const locked = await page.getByTestId('badge-locked').count();
+  check(EXPECT_EARNED.every((id) => earned.includes(id)) && earned.length === EXPECT_EARNED.length, tag(`earned: ${earned.join(', ')}`));
+  check(locked > 30 && Number(await shelf.getAttribute('data-locked')) === locked, tag(`the rest are locked (${locked})`));
+  const hundred = (await page.locator('[data-testid="badge-locked"][data-badge="lessons-100"]').textContent()).replace(/\s+/g, ' ');
+  check(hundred.includes(`${lessons} of 100 lessons`), tag(`a locked badge shows its progress (${hundred.trim()})`));
+  check((await page.getByTestId('badge-share').count()) === earned.length, tag('every earned badge has a Share button'));
+  const plate = await page.locator('[data-testid="badge-earned"][data-badge="module-temple-science"] img').getAttribute('src');
+  check(/temple-science-(dark|light)/.test(plate || ''), tag(`the module badge uses its cover plate (${plate})`));
+  await page.waitForFunction((n) => Object.keys(JSON.parse(localStorage.getItem('gyanmarg-badges') || '{"state":{"earnedAt":{}}}').state.earnedAt).length === n, EXPECT_EARNED.length, { timeout: 5000 }).catch(() => {});
+  const stamped = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-badges') || 'null'));
+  check(stamped && Object.keys(stamped.state.earnedAt).sort().join() === [...EXPECT_EARNED].sort().join(), tag(`earned dates are stored under gyanmarg-badges (${stamped ? Object.keys(stamped.state.earnedAt).join(', ') : 'none'})`));
+  await page.locator('[data-testid="badge-earned"][data-badge="module-temple-science"] [data-testid="badge-share"]').click();
+  const fit = await page.evaluate(() => ({ page: document.scrollingElement.scrollWidth, view: innerWidth }));
+  check(fit.page <= fit.view, tag(`no sideways scroll (${fit.page} in ${fit.view})`));
+  const small = await page.$$eval('[role="tabpanel"] button, [role="tablist"] button', (els) =>
+    els.filter((e) => { const r = e.getBoundingClientRect(); return r.width > 1 && (r.width < 44 || r.height < 44); }).map((e) => e.textContent.trim()));
+  check(small.length === 0, tag(`tabs and Share buttons are at least 44px (${small.join(', ') || 'none smaller'})`));
+  await shot(page, w.name, 'badges');
+
+  for (const celebrations of [false, true]) {
+    await page.goto(BASE + '/');
+    await setPrefs(page, { celebrations });
+    await page.goto(BASE + '/m/stoicism/stoic-001');
+    await readToEnd(page);
+    const line = page.getByTestId('end-badge');
+    const shown = await line.waitFor({ timeout: 5000 }).then(() => true, () => false);
+    const text = shown ? (await line.textContent()).replace(/\s+/g, ' ') : '';
+    check(shown && text.includes('Badge earned: First page'), tag(`a first lesson's end card says "Badge earned: First page" (celebrations ${celebrations ? 'on' : 'off'}; ${text.trim()})`));
+    check((await page.getByTestId('end-badge-share').count()) === 1, tag('the badge line has a Share button'));
+    check(await visible(page, 'next-stop'), tag('the next stop stays on screen with the badge line'));
+    await shot(page, w.name, `end-badge-${celebrations ? 'celebrate' : 'quiet'}`);
+  }
+  await page.goto(BASE + '/m/stoicism/stoic-002');
+  await readToEnd(page);
+  await page.waitForTimeout(800);
+  check((await page.getByTestId('end-badge').count()) === 0, tag('a second lesson that earns nothing shows no badge line'));
+
+  check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+  await ctx.close();
+}
+
+// The League tab against a mocked /leagues/me. A local build has no Firebase config, so the League tab reads the test
+// seam window.__polymindLeagueTest for who is signed in (src/league/session.ts); a configured build never reads it.
+// The members are test fixtures served by the mock; the app itself never invents any.
+const LEAGUE_NAMES = ['Mira K.', 'Tomás R.', 'Ines V.', 'Dev P.', 'Sana Q.', 'Liu W.', 'Ola B.', 'Ravi N.', 'Kemi A.', 'Noor H.', 'Pia L.',
+  'Jon E.', 'Uma S.', 'Ali F.', 'Zoe T.', 'Ken O.', 'Amy D.', 'Raj G.', 'Eva M.', 'Ben C.', 'Ida J.', 'Max Y.', 'Lea U.', 'Sam I.', 'Kai Z.',
+  'Ana X.', 'Leo Q.', 'Mei R.', 'Tom V.'];
+function leagueView({ name, size, rank, lastWeek }) {
+  const now = new Date();
+  const monday = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + ((8 - now.getUTCDay()) % 7 || 7)));
+  const others = LEAGUE_NAMES.slice(0, size - 1);
+  const names = [...others.slice(0, rank - 1), name, ...others.slice(rank - 1)];
+  const members = names.map((displayName, i) => ({ rank: i + 1, displayName, xp: (size - i) * 40, you: i === rank - 1 }));
+  return { week: '2026-W49', endsAt: monday.toISOString(), tier: 'brass', displayName: name, rank, members, promote: 5, demote: 5, lastWeek };
+}
+
+async function checkLeague(browser, w) {
+  const tag = (msg) => `[${w.name} league] ${msg}`;
+  const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce' });
+  await ctx.addInitScript(() => {
+    const asha = { uid: 'u1', email: 'asha@example.com', displayName: 'Asha Rao', photoURL: null };
+    window.__polymindLeagueTest = sessionStorage.getItem('league-signed-in') ? { user: asha } : { user: null, signInAs: asha };
+  });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+  const server = { joined: false, name: '', size: 1, rank: 1, lastWeek: null, fail: 0, calls: [] };
+  await page.route('**/leagues/me', async (route) => {
+    const req = route.request();
+    server.calls.push({ method: req.method(), body: req.postData(), auth: req.headers().authorization });
+    if (server.fail > 0) {
+      server.fail--;
+      return route.fulfill({ status: 500, body: '{"error":"boom"}', contentType: 'application/json' });
+    }
+    if (req.method() === 'DELETE') {
+      server.joined = false;
+      return route.fulfill({ status: 204 });
+    }
+    if (req.method() === 'PUT') {
+      server.joined = true;
+      server.name = JSON.parse(req.postData()).displayName;
+    }
+    if (!server.joined) return route.fulfill({ status: 404, body: '{"error":"not joined"}', contentType: 'application/json' });
+    return route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(leagueView(server)) });
+  });
+  const shotL = async (name) => {
+    if (!SHOTS) return;
+    fs.mkdirSync(path.join(SHOTS, 'league'), { recursive: true });
+    await page.locator('#app-loader').waitFor({ state: 'detached', timeout: 10000 }).catch(() => {});
+    await page.screenshot({ path: path.join(SHOTS, 'league', `${w.name}-${name}.png`), fullPage: true });
+  };
+  const fits = () => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
+  const seen = (id) => page.getByTestId(id).waitFor({ timeout: 10000 }).then(() => true, () => false);
+
+  // Reached from the tab bar with the keyboard.
+  await page.goto(BASE + '/you?tab=badges');
+  await page.getByTestId('you-tab-badges').focus();
+  await page.keyboard.press('ArrowRight');
+  check(new URL(page.url()).searchParams.get('tab') === 'league' && (await page.evaluate(() => document.activeElement?.dataset.testid)) === 'you-tab-league', tag('ArrowRight from Badges selects and focuses League'));
+
+  // Signed out.
+  check(await seen('league-signed-out'), tag('signed out shows what leagues are'));
+  const pitch = await page.getByTestId('league-signed-out').textContent();
+  check(/30 readers/.test(pitch) && /top 5 move up/.test(pitch) && /bottom 5 move down/.test(pitch) && /only the name you pick/.test(pitch), tag(`the pitch says weekly, 30 readers, up 5, down 5, only your name (${pitch.trim().slice(0, 60)}…)`));
+  check(server.calls.length === 0, tag('signed out sends no league request'));
+  check(await fits(), tag('signed out fits the width'));
+  await shotL('signed-out');
+
+  // Sign in, then join with a padded name.
+  await page.getByTestId('league-sign-in').click();
+  check(await seen('league-join'), tag('signing in with no league shows the join form (GET 404)'));
+  const prefill = await page.getByTestId('league-name').inputValue();
+  check(prefill === 'Asha R.', tag(`the name is prefilled as first name and surname initial (${prefill})`));
+  check((await page.getByTestId('league-join').textContent()).includes('syncs from this device'), tag('the join note says XP counts this week and syncs from this device'));
+  await shotL('join');
+  await page.getByTestId('league-name').fill('x');
+  await page.getByTestId('league-name-submit').click();
+  check((await page.getByTestId('league-name-form').textContent()).includes('at least 2') && !server.calls.some((c) => c.method === 'PUT'), tag('a one-letter name is refused before any request'));
+  await page.getByTestId('league-name').fill('   Asha the reader  ');
+  await page.getByTestId('league-name-submit').click();
+  check(await seen('league-joined'), tag('joining shows the league'));
+  const put = server.calls.find((c) => c.method === 'PUT');
+  check(put && JSON.parse(put.body).displayName === 'Asha the reader' && /^Bearer /.test(put.auth), tag(`PUT carries the trimmed name and a bearer token (${put && put.body})`));
+  check((await seen('league-empty')) && (await page.getByTestId('league-empty').textContent()) === 'You are the first here this week.', tag('a league of one says you are the first here'));
+  await page.waitForFunction(() => window.__polymindLeagueTest.syncs === 1, null, { timeout: 5000 }).catch(() => {});
+  check((await page.evaluate(() => window.__polymindLeagueTest.syncs)) === 1, tag('joining asks for a sync'));
+  await shotL('joined-alone');
+
+  // A full board with last week's result.
+  Object.assign(server, { size: 30, rank: 12, name: 'Asha the reader', lastWeek: { week: '2026-W48', tier: 'leather', rank: 3, outcome: 'up' } });
+  await page.evaluate(() => sessionStorage.setItem('league-signed-in', '1'));
+  await page.reload();
+  check(await seen('league-board'), tag('a joined reader sees the board on load'));
+  const rows = page.getByTestId('league-member');
+  check((await rows.count()) === 30, tag(`the board lists 30 members (${await rows.count()})`));
+  const you = page.locator('[data-testid="league-member"][data-you]');
+  const youBg = await you.evaluate((e) => getComputedStyle(e).backgroundColor);
+  check((await you.count()) === 1 && (await you.textContent()).startsWith('12Asha the reader') && youBg !== 'rgba(0, 0, 0, 0)', tag(`your row is rank 12 and highlighted (${youBg})`));
+  check((await page.locator('[data-zone="up"]').count()) === 5 && (await page.locator('[data-zone="down"]').count()) === 5, tag('the top 5 and bottom 5 are marked'));
+  check((await page.getByTestId('league-podium').locator('li').count()) === 3, tag('the podium shows three'));
+  check((await page.getByTestId('league-tier').textContent()) === 'Brass league', tag('the tier is named'));
+  const weekLine = await page.getByTestId('league-week').textContent();
+  check(/12th of 30\. Ends .+, \d+ (day|hour|minute)s? .*left\.$/.test(weekLine), tag(`rank and time left show (${weekLine})`));
+  const last = await page.getByTestId('league-last-week').textContent();
+  check(last.startsWith('You moved up to Brass.') && last.includes('3rd in Leather'), tag(`last week shows as one line (${last})`));
+  check(await fits(), tag('the board fits the width'));
+  await shotL('board');
+  await page.getByTestId('league-share').click();
+  check(await seen('share-sheet'), tag('Share opens the share sheet with the league card'));
+  await page.keyboard.press('Escape');
+  await page.getByTestId('share-sheet').waitFor({ state: 'detached', timeout: 5000 }).catch(() => {});
+
+  // Change the name.
+  await page.getByTestId('league-change-name').click();
+  check((await page.getByTestId('league-name').inputValue()) === 'Asha the reader', tag('Change name starts from the current name'));
+  await page.getByTestId('league-name').fill('Asha');
+  await page.getByTestId('league-name-submit').click();
+  await page.getByTestId('league-change-name').waitFor({ timeout: 5000 }).catch(() => {});
+  const puts = server.calls.filter((c) => c.method === 'PUT');
+  check(JSON.parse(puts[puts.length - 1].body).displayName === 'Asha' && (await you.textContent()).startsWith('12Asha'), tag('Change name sends a PUT and the board shows the new name'));
+
+  // Leave.
+  await page.getByTestId('league-leave').click();
+  check(await seen('league-leave-confirm'), tag('Leave asks first'));
+  await shotL('leave-confirm');
+  await page.getByTestId('league-leave-confirm').click();
+  check(await seen('league-join'), tag('after leaving the join form is back'));
+  check(server.calls.some((c) => c.method === 'DELETE'), tag('leaving sends DELETE'));
+
+  // Server error, then Retry.
+  server.joined = true;
+  server.fail = 1;
+  await page.reload();
+  check(await seen('league-error-server'), tag('a 500 shows one line with Retry'));
+  check((await page.getByTestId('league-error-server').textContent()).includes('500'), tag('the error line names the status'));
+  await shotL('error');
+  await page.getByTestId('league-retry').click();
+  check(await seen('league-board'), tag('Retry loads the board'));
+
+  // Offline.
+  await ctx.setOffline(true);
+  await page.getByTestId('you-tab-path').click();
+  await page.getByTestId('you-tab-league').click();
+  check(await seen('league-error-offline'), tag('offline shows one line with Retry'));
+  await ctx.setOffline(false);
+  await page.getByTestId('league-retry').click();
+  check(await seen('league-board'), tag('Retry after reconnecting loads the board'));
+
+  check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+  await ctx.close();
+}
+
+/** Width and height from a PNG's IHDR chunk. */
+const pngSize = (file) => {
+  const b = fs.readFileSync(file);
+  return b.slice(1, 4).toString() === 'PNG' ? { width: b.readUInt32BE(16), height: b.readUInt32BE(20) } : null;
+};
+
+/** The seeded month plus a lesson finished an hour ago, so this week always has something to share. Synthetic, for the smoke only. */
+function shareSeed() {
+  const seed = JSON.parse(seededProgress());
+  const end = new Date(Date.now() - 3600_000);
+  const start = new Date(end.getTime() - 420_000);
+  seed.state.readingLog.sessions.push({
+    lessonId: 'stoic-011', moduleId: 'stoicism', startedAt: start.toISOString(), endedAt: end.toISOString(),
+    activeSeconds: 420, cardsSeen: 10, totalCards: 10, mode: 'reels', completed: true, wordsRead: 1500,
+  });
+  seed.state.completed.push('stoic-011');
+  return JSON.stringify(seed);
+}
+
+/**
+ * Sharing: the sheet from a saved card, from "Share your week" and from the quote of the day. The preview draws,
+ * Save image downloads a PNG of the format's real size, focus stays in the sheet, Esc closes it and focus goes back.
+ */
+async function checkShare(browser, w) {
+  const tag = (msg) => `[${w.name} share] ${msg}`;
+  const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce', acceptDownloads: true });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+  await page.goto(BASE + '/');
+  await page.evaluate((seed) => { localStorage.clear(); localStorage.setItem('gyanmarg-progress', seed); }, shareSeed());
+
+  const sheet = page.getByTestId('share-sheet');
+  const drawn = async () => {
+    await page.getByTestId('share-preview').and(page.locator('[data-ready="true"]')).waitFor({ timeout: 15000 });
+    await page.waitForFunction(() => !/Drawing/.test(document.querySelector('[data-testid="share-status"]')?.textContent ?? ''), null, { timeout: 20000 });
+  };
+  const save = async (format, expect, name) => {
+    await page.getByTestId(`share-format-${format}`).click();
+    await drawn();
+    const [download] = await Promise.all([page.waitForEvent('download', { timeout: 20000 }), page.getByTestId('share-save').click()]);
+    const file = await download.path();
+    const size = pngSize(file);
+    check(size && size.width === expect[0] && size.height === expect[1], tag(`${name}: Save image gives a ${expect.join('x')} PNG for ${format} (${size ? `${size.width}x${size.height}` : 'not a PNG'}, ${download.suggestedFilename()})`));
+    if (SHOTS) {
+      fs.mkdirSync(path.join(SHOTS, 'share'), { recursive: true });
+      fs.copyFileSync(file, path.join(SHOTS, 'share', `${w.name}-${download.suggestedFilename()}`));
+    }
+  };
+  const closes = async (opener, name) => {
+    for (let i = 0; i < 14; i++) await page.keyboard.press('Tab');
+    check(await sheet.evaluate((el) => el.contains(document.activeElement)), tag(`${name}: Tab keeps focus inside the sheet`));
+    await page.keyboard.press('Escape');
+    await sheet.waitFor({ state: 'detached', timeout: 5000 }).catch(() => {});
+    check((await sheet.count()) === 0, tag(`${name}: Esc closes the sheet`));
+    check(await opener.evaluate((el) => el === document.activeElement), tag(`${name}: focus returns to the button that opened it`));
+  };
+  const fits = async (name) => {
+    const box = await sheet.boundingBox();
+    const width = w.viewport.width;
+    check(box && box.x >= 0 && box.x + box.width <= width + 1 && (await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)), tag(`${name}: the sheet fits the ${width}px screen`));
+  };
+
+  // A saved quote, from Things to remember.
+  await page.goto(BASE + '/you?tab=remember');
+  const savedShare = page.getByTestId('you-saved-share').first();
+  await savedShare.waitFor();
+  await savedShare.click();
+  await sheet.waitFor();
+  check((await sheet.locator('h2').textContent()).includes('Share this quote'), tag('a saved card opens the share sheet'));
+  await drawn();
+  await fits('saved card');
+  await save('story', [1080, 1920], 'saved card');
+  await save('post', [1080, 1080], 'saved card');
+  await closes(savedShare, 'saved card');
+
+  // The week, from Reading.
+  await page.getByTestId('you-tab-reading').click();
+  const weekShare = page.getByTestId('you-share-week');
+  await weekShare.waitFor();
+  await weekShare.click();
+  await sheet.waitFor();
+  check((await sheet.locator('h2').textContent()).includes('Share your week'), tag('Share your week opens the sheet'));
+  check((await page.getByTestId('share-format-story').getAttribute('aria-checked')) === 'true', tag('the week opens as a story'));
+  await save('story', [1080, 1920], 'week');
+  await save('link', [1200, 630], 'week');
+  await fits('week');
+  await closes(weekShare, 'week');
+
+  // The quote of the day, from the Library.
+  await page.goto(BASE + '/');
+  const quoteShare = page.getByTestId('quote-share');
+  await quoteShare.waitFor();
+  await quoteShare.click();
+  await sheet.waitFor();
+  await drawn();
+  check((await page.getByTestId('share-copy').count()) === 1 && (await page.getByTestId('share-facebook').count()) === 1, tag('the quote of the day opens the sheet with Copy link and Facebook'));
+  await closes(quoteShare, 'quote of the day');
+
+  check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+  await ctx.close();
+}
+
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome' });
+  if (ONLY_GAMIFY) {
+    for (const w of GAMIFY_WIDTHS) await checkGamify(browser, w);
+    await browser.close();
+    console.log(failures ? `${failures} FAILED` : 'smoke passed');
+    process.exit(failures ? 1 : 0);
+  }
+  if (ONLY_LEAGUE) {
+    for (const w of [WIDTHS[0], { name: 'phone-375', viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true }]) await checkLeague(browser, w);
+    await browser.close();
+    console.log(failures ? `${failures} FAILED` : 'smoke passed');
+    process.exit(failures ? 1 : 0);
+  }
+  if (ONLY_SHARE) {
+    for (const w of [WIDTHS[0], { ...WIDTHS[1], name: 'phone375', viewport: { width: 375, height: 812 } }]) await checkShare(browser, w);
+    await browser.close();
+    console.log(failures ? `${failures} FAILED` : 'smoke passed');
+    process.exit(failures ? 1 : 0);
+  }
   if (!ONLY_MODES && !ONLY_YOU) await checkLibrary(browser);
   if (ONLY_LIBRARY) {
     await browser.close();
