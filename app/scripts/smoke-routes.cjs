@@ -5,9 +5,10 @@
 // Settings: each preset applied reads back as itself, search filters the index, and the danger-zone reset asks before erasing.
 // Then the You screen in Night and Sepia: a seeded month of reading (opened from the header pill, Review 5, a path pick) and a new reader.
 // Then every Library view at 390, 440 and 1440: all 72 modules with whole titles, 44px targets, filters, the remembered view, auto.
-// Fails on any page error. Optional third argument: a directory for screenshots. --modes runs only the reading modes, --you only the You screen, --library only the Library.
+// Fails on any page error. Optional third argument: a directory for screenshots. --modes runs only the reading modes, --you only the You screen, --library only the Library,
+// --league only the League tab against a mocked /leagues/me (signed out, join, a full board, rename, leave, a 500 and offline, at 1440 and 375).
 //   npm run build && npx vite preview --port 4173
-//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library]
+//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library | --league]
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -18,6 +19,7 @@ const SHOTS = args[1];
 const ONLY_MODES = process.argv.includes('--modes');
 const ONLY_YOU = process.argv.includes('--you');
 const ONLY_LIBRARY = process.argv.includes('--library');
+const ONLY_LEAGUE = process.argv.includes('--league');
 const WIDTHS = [
   { name: 'desktop', viewport: { width: 1440, height: 900 }, isMobile: false },
   { name: 'phone', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
@@ -734,8 +736,163 @@ async function checkYou(browser, w) {
   }
 }
 
+// The League tab against a mocked /leagues/me. A local build has no Firebase config, so the League tab reads the test
+// seam window.__polymindLeagueTest for who is signed in (src/league/session.ts); a configured build never reads it.
+// The members are test fixtures served by the mock; the app itself never invents any.
+const LEAGUE_NAMES = ['Mira K.', 'Tomás R.', 'Ines V.', 'Dev P.', 'Sana Q.', 'Liu W.', 'Ola B.', 'Ravi N.', 'Kemi A.', 'Noor H.', 'Pia L.',
+  'Jon E.', 'Uma S.', 'Ali F.', 'Zoe T.', 'Ken O.', 'Amy D.', 'Raj G.', 'Eva M.', 'Ben C.', 'Ida J.', 'Max Y.', 'Lea U.', 'Sam I.', 'Kai Z.',
+  'Ana X.', 'Leo Q.', 'Mei R.', 'Tom V.'];
+function leagueView({ name, size, rank, lastWeek }) {
+  const now = new Date();
+  const monday = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + ((8 - now.getUTCDay()) % 7 || 7)));
+  const others = LEAGUE_NAMES.slice(0, size - 1);
+  const names = [...others.slice(0, rank - 1), name, ...others.slice(rank - 1)];
+  const members = names.map((displayName, i) => ({ rank: i + 1, displayName, xp: (size - i) * 40, you: i === rank - 1 }));
+  return { week: '2026-W49', endsAt: monday.toISOString(), tier: 'brass', displayName: name, rank, members, promote: 5, demote: 5, lastWeek };
+}
+
+async function checkLeague(browser, w) {
+  const tag = (msg) => `[${w.name} league] ${msg}`;
+  const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce' });
+  await ctx.addInitScript(() => {
+    const asha = { uid: 'u1', email: 'asha@example.com', displayName: 'Asha Rao', photoURL: null };
+    window.__polymindLeagueTest = sessionStorage.getItem('league-signed-in') ? { user: asha } : { user: null, signInAs: asha };
+  });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+  const server = { joined: false, name: '', size: 1, rank: 1, lastWeek: null, fail: 0, calls: [] };
+  await page.route('**/leagues/me', async (route) => {
+    const req = route.request();
+    server.calls.push({ method: req.method(), body: req.postData(), auth: req.headers().authorization });
+    if (server.fail > 0) {
+      server.fail--;
+      return route.fulfill({ status: 500, body: '{"error":"boom"}', contentType: 'application/json' });
+    }
+    if (req.method() === 'DELETE') {
+      server.joined = false;
+      return route.fulfill({ status: 204 });
+    }
+    if (req.method() === 'PUT') {
+      server.joined = true;
+      server.name = JSON.parse(req.postData()).displayName;
+    }
+    if (!server.joined) return route.fulfill({ status: 404, body: '{"error":"not joined"}', contentType: 'application/json' });
+    return route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(leagueView(server)) });
+  });
+  const shotL = async (name) => {
+    if (!SHOTS) return;
+    fs.mkdirSync(path.join(SHOTS, 'league'), { recursive: true });
+    await page.locator('#app-loader').waitFor({ state: 'detached', timeout: 10000 }).catch(() => {});
+    await page.screenshot({ path: path.join(SHOTS, 'league', `${w.name}-${name}.png`), fullPage: true });
+  };
+  const fits = () => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
+  const seen = (id) => page.getByTestId(id).waitFor({ timeout: 10000 }).then(() => true, () => false);
+
+  // Reached from the tab bar with the keyboard.
+  await page.goto(BASE + '/you?tab=path');
+  await page.getByTestId('you-tab-path').focus();
+  await page.keyboard.press('ArrowRight');
+  check(new URL(page.url()).searchParams.get('tab') === 'league' && (await page.evaluate(() => document.activeElement?.dataset.testid)) === 'you-tab-league', tag('ArrowRight from Your path selects and focuses League'));
+
+  // Signed out.
+  check(await seen('league-signed-out'), tag('signed out shows what leagues are'));
+  const pitch = await page.getByTestId('league-signed-out').textContent();
+  check(/30 readers/.test(pitch) && /top 5 move up/.test(pitch) && /bottom 5 move down/.test(pitch) && /only the name you pick/.test(pitch), tag(`the pitch says weekly, 30 readers, up 5, down 5, only your name (${pitch.trim().slice(0, 60)}…)`));
+  check(server.calls.length === 0, tag('signed out sends no league request'));
+  check(await fits(), tag('signed out fits the width'));
+  await shotL('signed-out');
+
+  // Sign in, then join with a padded name.
+  await page.getByTestId('league-sign-in').click();
+  check(await seen('league-join'), tag('signing in with no league shows the join form (GET 404)'));
+  const prefill = await page.getByTestId('league-name').inputValue();
+  check(prefill === 'Asha R.', tag(`the name is prefilled as first name and surname initial (${prefill})`));
+  check((await page.getByTestId('league-join').textContent()).includes('syncs from this device'), tag('the join note says XP counts this week and syncs from this device'));
+  await shotL('join');
+  await page.getByTestId('league-name').fill('x');
+  await page.getByTestId('league-name-submit').click();
+  check((await page.getByTestId('league-name-form').textContent()).includes('at least 2') && !server.calls.some((c) => c.method === 'PUT'), tag('a one-letter name is refused before any request'));
+  await page.getByTestId('league-name').fill('   Asha the reader  ');
+  await page.getByTestId('league-name-submit').click();
+  check(await seen('league-joined'), tag('joining shows the league'));
+  const put = server.calls.find((c) => c.method === 'PUT');
+  check(put && JSON.parse(put.body).displayName === 'Asha the reader' && /^Bearer /.test(put.auth), tag(`PUT carries the trimmed name and a bearer token (${put && put.body})`));
+  check((await seen('league-empty')) && (await page.getByTestId('league-empty').textContent()) === 'You are the first here this week.', tag('a league of one says you are the first here'));
+  await page.waitForFunction(() => window.__polymindLeagueTest.syncs === 1, null, { timeout: 5000 }).catch(() => {});
+  check((await page.evaluate(() => window.__polymindLeagueTest.syncs)) === 1, tag('joining asks for a sync'));
+  await shotL('joined-alone');
+
+  // A full board with last week's result.
+  Object.assign(server, { size: 30, rank: 12, name: 'Asha the reader', lastWeek: { week: '2026-W48', tier: 'leather', rank: 3, outcome: 'up' } });
+  await page.evaluate(() => sessionStorage.setItem('league-signed-in', '1'));
+  await page.reload();
+  check(await seen('league-board'), tag('a joined reader sees the board on load'));
+  const rows = page.getByTestId('league-member');
+  check((await rows.count()) === 30, tag(`the board lists 30 members (${await rows.count()})`));
+  const you = page.locator('[data-testid="league-member"][data-you]');
+  const youBg = await you.evaluate((e) => getComputedStyle(e).backgroundColor);
+  check((await you.count()) === 1 && (await you.textContent()).startsWith('12Asha the reader') && youBg !== 'rgba(0, 0, 0, 0)', tag(`your row is rank 12 and highlighted (${youBg})`));
+  check((await page.locator('[data-zone="up"]').count()) === 5 && (await page.locator('[data-zone="down"]').count()) === 5, tag('the top 5 and bottom 5 are marked'));
+  check((await page.getByTestId('league-podium').locator('li').count()) === 3, tag('the podium shows three'));
+  check((await page.getByTestId('league-tier').textContent()) === 'Brass league', tag('the tier is named'));
+  const weekLine = await page.getByTestId('league-week').textContent();
+  check(/12th of 30\. Ends .+, \d+ (day|hour|minute)s? .*left\.$/.test(weekLine), tag(`rank and time left show (${weekLine})`));
+  const last = await page.getByTestId('league-last-week').textContent();
+  check(last.startsWith('You moved up to Brass.') && last.includes('3rd in Leather'), tag(`last week shows as one line (${last})`));
+  check(await fits(), tag('the board fits the width'));
+  await shotL('board');
+  await page.getByTestId('league-share').click();
+  await page.waitForTimeout(200);
+
+  // Change the name.
+  await page.getByTestId('league-change-name').click();
+  check((await page.getByTestId('league-name').inputValue()) === 'Asha the reader', tag('Change name starts from the current name'));
+  await page.getByTestId('league-name').fill('Asha');
+  await page.getByTestId('league-name-submit').click();
+  await page.getByTestId('league-change-name').waitFor({ timeout: 5000 }).catch(() => {});
+  const puts = server.calls.filter((c) => c.method === 'PUT');
+  check(JSON.parse(puts[puts.length - 1].body).displayName === 'Asha' && (await you.textContent()).startsWith('12Asha'), tag('Change name sends a PUT and the board shows the new name'));
+
+  // Leave.
+  await page.getByTestId('league-leave').click();
+  check(await seen('league-leave-confirm'), tag('Leave asks first'));
+  await shotL('leave-confirm');
+  await page.getByTestId('league-leave-confirm').click();
+  check(await seen('league-join'), tag('after leaving the join form is back'));
+  check(server.calls.some((c) => c.method === 'DELETE'), tag('leaving sends DELETE'));
+
+  // Server error, then Retry.
+  server.joined = true;
+  server.fail = 1;
+  await page.reload();
+  check(await seen('league-error-server'), tag('a 500 shows one line with Retry'));
+  check((await page.getByTestId('league-error-server').textContent()).includes('500'), tag('the error line names the status'));
+  await shotL('error');
+  await page.getByTestId('league-retry').click();
+  check(await seen('league-board'), tag('Retry loads the board'));
+
+  // Offline.
+  await ctx.setOffline(true);
+  await page.getByTestId('you-tab-path').click();
+  await page.getByTestId('you-tab-league').click();
+  check(await seen('league-error-offline'), tag('offline shows one line with Retry'));
+  await ctx.setOffline(false);
+  await page.getByTestId('league-retry').click();
+  check(await seen('league-board'), tag('Retry after reconnecting loads the board'));
+
+  check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+  await ctx.close();
+}
+
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome' });
+  if (ONLY_LEAGUE) {
+    for (const w of [WIDTHS[0], { name: 'phone-375', viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true }]) await checkLeague(browser, w);
+    await browser.close();
+    console.log(failures ? `${failures} FAILED` : 'smoke passed');
+    process.exit(failures ? 1 : 0);
+  }
   if (!ONLY_MODES && !ONLY_YOU) await checkLibrary(browser);
   if (ONLY_LIBRARY) {
     await browser.close();
