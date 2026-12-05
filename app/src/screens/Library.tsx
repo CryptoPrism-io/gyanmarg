@@ -2,11 +2,12 @@ import { useMemo, useState, useSyncExternalStore, type ComponentType } from 'rea
 import { Link } from 'react-router-dom';
 import { Share2 } from 'lucide-react';
 import { openShare } from '@/share/open';
-import { isReadable, modulePath, moduleById } from '@/lib/catalog';
+import { isReadable, locate, modulePath, moduleById } from '@/lib/catalog';
 import { usePrefs } from '@/state/prefs';
 import { useProgress } from '@/state/progress';
 import loaderFacts from '@/data/loader-facts.generated.json';
 import { FilterChips, ViewTabs } from './library/Controls';
+import { FirstVisit } from './library/FirstVisit';
 import { FILTERS, collectionsFor, libraryCounts, tabId, type Filter, type LibraryView } from './library/model';
 import { ReadingNow } from './library/ReadingNow';
 import { GridView, ListView, ShelvesView, SpinesView, StackView, type ViewProps } from './library/views';
@@ -76,17 +77,25 @@ export function Library() {
   const [filter, setFilter] = useState<Filter>('all');
   const collections = useMemo(() => collectionsFor(completed, filter), [completed, filter]);
   const View = VIEWS[view];
+  // A new visitor: nothing finished and no lesson to go back to. Once either exists, Reading now takes over.
+  const hasPlace = useProgress((s) => !!s.lastRead && isReadable(s.lastRead.moduleId) && !!locate(s.lastRead.moduleId, s.lastRead.lessonId));
+  const firstVisit = completedList.length === 0 && !hasPlace;
 
   return (
     <div className="mx-auto w-full max-w-6xl px-5 pb-24 pt-7 md:px-8 md:pt-12">
+      {firstVisit && <FirstVisit />}
       <header>
         <h1 className="text-[2rem] font-normal leading-[1.08] tracking-[-0.01em] text-head md:text-[2.75rem]">The library</h1>
-        <p className="mt-2 text-[16px] text-ink-2">
-          {libraryCounts.modules} modules on {libraryCounts.collections} shelves. {libraryCounts.lessons.toLocaleString()} lessons, read your way.
-        </p>
+        {/* The opening already gives the counts; on a first visit the shelves move up instead. */}
+        {!firstVisit && (
+          <p className="mt-2 text-[16px] text-ink-2">
+            {libraryCounts.modules} modules on {libraryCounts.collections} shelves. {libraryCounts.lessons.toLocaleString()} lessons, read your way.
+          </p>
+        )}
       </header>
 
-      <div className="mt-7 grid gap-7 md:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] md:items-start md:gap-12">
+      {/* On a phone's first visit the quote waits, so the first shelf shows above the fold under the opening. */}
+      <div className={`mt-7 gap-7 md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] md:items-start md:gap-12 ${firstVisit ? 'hidden' : 'grid'}`}>
         <ReadingNow completed={completed} />
         <QuoteOfTheDay />
       </div>
