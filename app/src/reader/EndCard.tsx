@@ -1,16 +1,19 @@
-import { lazy, Suspense, useEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Titles } from '@/components/BookTitles';
-import { lessonIdsOf, modulePath, moduleById } from '@/lib/catalog';
-import { booksOfLesson } from '@/lib/lessonBooks';
+import { lessonIdsOf, lessonPath, lessonSummary, modulePath, moduleById, parseLessonPath, shortLesson } from '@/lib/catalog';
+import { openShare } from '@/share/open';
 import { usePrefs } from '@/state/prefs';
 import { useProgress } from '@/state/progress';
 import { liveStreak } from '@/state/migrate';
 import type { PathwayLesson } from '@/types';
 import { useHeld } from './session';
 import type { NextStop } from './types';
+import { InstallLine } from './InstallLine';
 
 const AUTO_NEXT_SECONDS = 6;
+/** A next stop longer than this also offers one short lesson of at most SHORT_MINUTES. */
+const LONG_MINUTES = 8;
+const SHORT_MINUTES = 5;
 
 // Badges load only once a first reading of a lesson reaches its end card.
 const EndBadge = lazy(() => import('@/gamify/EndBadge'));
@@ -41,17 +44,6 @@ function Countdown({ to, onStay }: { to: string; onStay: () => void }) {
   );
 }
 
-/** The books this lesson's text names; nothing when it names none. */
-function ReadFrom({ books }: { books: string[] }) {
-  if (books.length === 0) return null;
-  return (
-    <p data-testid="end-books" className="mt-4 text-pretty text-center text-[15px] text-ink-2">
-      You just read ideas from {books.length === 1 ? '' : `${books.length} books: `}
-      <Titles books={books} />.
-    </p>
-  );
-}
-
 /** The colophon: the lesson's takeaway as a pull quote, the next stop, then the exercise if it has one. The next
  * stop comes before the exercise so it fits on a phone screen without scrolling. */
 export function EndCard({ moduleId, lesson, next, active }: { moduleId: string; lesson: PathwayLesson; next: NextStop; active: boolean }) {
@@ -67,6 +59,16 @@ export function EndCard({ moduleId, lesson, next, active }: { moduleId: string; 
   const counting = active && autoNext && !stay && next.kind !== 'library';
   const ids = lessonIdsOf(moduleId);
   const module = moduleById.get(moduleId);
+  const completed = useProgress((s) => s.completed);
+  // When the next stop is long, one short lesson the reader has not finished, as a lighter option beside it.
+  const nextPlace = parseLessonPath(next.to);
+  const nextLessonId = nextPlace?.lessonId ?? null;
+  const nextIsLong = nextPlace ? (lessonSummary(nextPlace.moduleId, nextPlace.lessonId)?.minutes ?? 0) > LONG_MINUTES : false;
+  const short = useMemo(
+    () => (nextLessonId && nextIsLong ? shortLesson(moduleId, lesson.id, new Set(completed), [nextLessonId], SHORT_MINUTES) : null),
+    [moduleId, lesson.id, completed, nextLessonId, nextIsLong],
+  );
+  const takeaway = lesson.content?.keyTakeaway;
 
   return (
     <div className="mx-auto w-full max-w-xl">
@@ -78,10 +80,21 @@ export function EndCard({ moduleId, lesson, next, active }: { moduleId: string; 
         Lesson {ids.indexOf(lesson.id) + 1} of {ids.length}, finished
       </p>
       <h2 className="mb-5 mt-1 text-center text-[24px] font-medium leading-tight text-head">{lesson.title}</h2>
-      {lesson.content?.keyTakeaway && (
-        <blockquote className="text-pretty text-center text-[calc(1.2rem*var(--reader-scale,1))] italic leading-[1.42] text-ink">{lesson.content.keyTakeaway}</blockquote>
+      {takeaway && (
+        <>
+          <blockquote className="text-pretty text-center text-[calc(1.2rem*var(--reader-scale,1))] italic leading-[1.42] text-ink">{takeaway}</blockquote>
+          <p className="mt-1 text-center">
+            <button
+              type="button"
+              data-testid="end-share"
+              onClick={() => openShare({ kind: 'quote', text: takeaway, source: lesson.title, moduleId })}
+              className="min-h-11 px-2 font-sans text-[14px] text-ink-2 underline decoration-rule underline-offset-4 hover:text-ink hover:decoration-accent"
+            >
+              Share this idea
+            </button>
+          </p>
+        </>
       )}
-      <ReadFrom books={booksOfLesson(moduleId, lesson.id)} />
       <div className="mt-5 grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-x-3 border-y border-rule py-3">
         <p className="col-span-2 text-[14px] italic text-accent">{next.label}</p>
         <p className="text-[17.5px] font-medium leading-snug text-head">{next.title}</p>
@@ -119,6 +132,16 @@ export function EndCard({ moduleId, lesson, next, active }: { moduleId: string; 
       <p className="mt-3 min-h-11 text-center font-sans text-sm text-ink-2" aria-live="polite">
         {counting && <Countdown to={next.to} onStay={() => setStay(true)} />}
       </p>
+      {short && (
+        <p data-testid="end-short" className="mt-1 text-center text-[15.5px] text-ink-2">
+          Or a short one:{' '}
+          <Link to={lessonPath(short.moduleId, short.lessonId)} className="inline-flex min-h-11 items-center text-ink underline decoration-accent underline-offset-4">
+            {short.title}
+          </Link>{' '}
+          · {short.minutes} min
+        </p>
+      )}
+      {reached && completed.length > 0 && <InstallLine />}
       {lesson.content?.actionItem && (
         <div className="mt-4 border-t border-rule pt-4">
           <h3 className="text-[16px] font-medium text-head">Tonight&rsquo;s exercise</h3>
