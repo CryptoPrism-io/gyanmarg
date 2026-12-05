@@ -6,6 +6,7 @@ import { liveStreak } from '@/state/migrate';
 import { usePrefs } from '@/state/prefs';
 import { useProgress } from '@/state/progress';
 import { useContinue, type ContinueTarget } from './useContinue';
+import { AccountButton } from './Account';
 
 /** The screens the top links and the phone tabs mark as current. Module pages belong to the Library. */
 type Section = 'library' | 'you' | null;
@@ -89,6 +90,7 @@ export function TopBar({ onSearch }: { onSearch: () => void }) {
             </span>
           </Link>
         )}
+        <AccountButton />
         <ThemeButton />
         <Link to="/settings" aria-label="Settings" className="icon-btn shrink-0">
           <SettingsIcon size={19} strokeWidth={1.6} aria-hidden />
