@@ -163,7 +163,7 @@ function wordmark(p: Palette, size: number, align: 'center' | 'left', tagline = 
       rule(size * 1.9),
   );
   const tag = tagline
-    ? el('div', { 'font-family': SANS, 'font-size': Math.round(size * 0.5), color: p.text2, 'margin-top': Math.round(size * 0.42), 'text-align': align, 'letter-spacing': 0 }, 'Short lessons from great books')
+    ? el('div', { 'font-family': SANS, 'font-size': Math.round(size * 0.5), color: p.text2, 'margin-top': Math.round(size * 0.42), 'text-align': align, 'letter-spacing': 0 }, 'Big ideas, one short lesson at a time')
     : '';
   return el('div', {}, row + tag);
 }
@@ -511,7 +511,7 @@ function linkText(s: CardSubject): LinkText {
     case 'league':
       return { kick: `${s.tierName} league · this week`, title: `I placed ${ordinal(s.rank)}`, line: 'A weekly reading league on Polymind.' };
     case 'read':
-      return { kick: 'Short lessons from great books', title: 'Read with me on Polymind', line: `${s.modules} modules, ${s.lessons.toLocaleString('en-US')} short lessons. Free to read.` };
+      return { kick: 'Big ideas, one short lesson at a time', title: 'Read with me on Polymind', line: `${s.modules} modules, ${s.lessons.toLocaleString('en-US')} short lessons. Free to read.` };
   }
 }
 

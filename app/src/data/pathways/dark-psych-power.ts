@@ -49,7 +49,7 @@ Power itself is neutral—a tool that can build or destroy. The study of power d
   },
   {
     id: 'dp-power-002',
-    title: 'The 48 Laws Overview - Key Principles',
+    title: 'Key Principles of Power - An Overview',
     type: 'concept',
     duration: 15,
     xpReward: 120,
@@ -107,7 +107,7 @@ Above all 48 laws sits an unwritten meta-law: *Think for yourself*. Blind applic
   },
   {
     id: 'dp-power-003',
-    title: 'Conceal Your Intentions',
+    title: 'Strategic Discretion About Your Goals',
     type: 'concept',
     duration: 12,
     xpReward: 110,
@@ -166,7 +166,7 @@ The defensive application may be most valuable: expect that others are concealin
   },
   {
     id: 'dp-power-004',
-    title: 'Always Say Less Than Necessary',
+    title: 'Verbal Economy - The Power of Saying Less',
     type: 'concept',
     duration: 10,
     xpReward: 100,
@@ -227,7 +227,7 @@ The real challenge is internal. We speak excessively from anxiety, ego, or the n
   },
   {
     id: 'dp-power-005',
-    title: 'Guard Your Reputation',
+    title: 'Reputation as the Cornerstone of Power',
     type: 'concept',
     duration: 12,
     xpReward: 110,
@@ -292,7 +292,7 @@ Reputation is built slowly but can collapse quickly. Years of careful cultivatio
   },
   {
     id: 'dp-power-006',
-    title: 'Make Others Come to You',
+    title: 'Becoming the Sought-After Party',
     type: 'concept',
     duration: 11,
     xpReward: 105,
@@ -363,7 +363,7 @@ Even when pursuing, pursue with dignity. Show desire without desperation. Make c
   },
   {
     id: 'dp-power-007',
-    title: 'Win Through Actions, Not Argument',
+    title: 'Demonstration Over Debate',
     type: 'concept',
     duration: 10,
     xpReward: 100,
@@ -433,7 +433,7 @@ Even here, the best words are backed by demonstrated credibility. Speak to direc
   },
   {
     id: 'dp-power-008',
-    title: 'Learn to Keep People Dependent',
+    title: 'Becoming Indispensable',
     type: 'concept',
     duration: 13,
     xpReward: 115,
@@ -504,7 +504,7 @@ This isn't about paranoia—it's about realistic career management in a world wh
   },
   {
     id: 'dp-power-009',
-    title: 'Use Selective Honesty',
+    title: 'Well-Timed Candor',
     type: 'concept',
     duration: 11,
     xpReward: 105,
@@ -574,7 +574,7 @@ Selective honesty doesn't mean brutal honesty at all times. Discretion has value
   },
   {
     id: 'dp-power-010',
-    title: 'Know Who You\'re Dealing With',
+    title: 'Reading People Before You Act',
     type: 'concept',
     duration: 12,
     xpReward: 110,

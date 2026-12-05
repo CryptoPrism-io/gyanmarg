@@ -569,7 +569,7 @@ You play strategic games constantly:
   },
   {
     id: 'gt-008',
-    title: 'Thinking Strategically: Your Game Theory Toolkit',
+    title: 'Your Game Theory Toolkit',
     type: 'reflection',
     duration: 10,
     xpReward: 100,

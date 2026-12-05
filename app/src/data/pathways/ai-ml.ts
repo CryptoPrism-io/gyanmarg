@@ -250,7 +250,7 @@ This doesn't make AI less impressive - it makes it MORE impressive that such sim
   },
   {
     id: 'ai-level2',
-    title: 'Level 2: AI 2041 - Future Scenarios',
+    title: 'Level 2: Future Scenarios for AI',
     description: 'Explore how AI will transform society by 2041',
     icon: '🚀',
     color: 'cyan',
@@ -258,7 +258,7 @@ This doesn't make AI less impressive - it makes it MORE impressive that such sim
     lessons: [
       {
         id: 'ai-2041-intro',
-        title: 'Ten Visions for Our Future',
+        title: 'AI\'s Impact Across Ten Domains',
         type: 'intro',
         duration: 10,
         xpReward: 75,

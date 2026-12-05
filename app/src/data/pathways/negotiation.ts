@@ -17,7 +17,7 @@ export const negotiationPathway: PathwayLevel[] = [
     lessons: [
       {
         id: 'neg-intro',
-        title: 'Never Split the Difference',
+        title: 'What an FBI Hostage Negotiator Learned',
         type: 'intro',
         duration: 10,
         xpReward: 50,
@@ -165,7 +165,7 @@ Notice: No direct demands. Just curious questions that lead them to your desired
   },
   {
     id: 'neg-level2',
-    title: 'Level 2: Words That Work',
+    title: 'Level 2: The Language of Persuasion',
     description: 'Master the language of persuasion',
     icon: '💬',
     color: 'pink',

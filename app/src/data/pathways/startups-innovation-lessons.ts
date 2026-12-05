@@ -363,7 +363,7 @@ Validating Your Idea provides essential insights for mastering startups & innova
   },
   {
     id: 'startup-013',
-    title: 'The Mom Test',
+    title: 'Honest Customer Conversations',
     type: 'concept',
     duration: 15,
     xpReward: 100,
@@ -462,7 +462,7 @@ Customer Interview Exercise provides essential insights for mastering startups &
 export const startupLessonsLevel3: PathwayLesson[] = [
   {
     id: 'startup-017',
-    title: 'The Lean Startup Principles',
+    title: 'Lean Startup Principles',
     type: 'concept',
     duration: 15,
     xpReward: 100,

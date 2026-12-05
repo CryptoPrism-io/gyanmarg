@@ -357,7 +357,7 @@ At the end, add something of low cost to you:
   },
   {
     id: 'neg-fbi-005',
-    title: 'Finding Black Swans',
+    title: 'Uncovering the Unknown Unknowns',
     type: 'concept',
     duration: 14,
     xpReward: 140,
@@ -452,7 +452,7 @@ Black Swan: They lost a major client last month and desperately need revenue. Th
   // SECTION 2: Psychological Tactics (Lessons 6-8)
   {
     id: 'neg-fbi-006',
-    title: 'Bending Reality with Loss Aversion',
+    title: 'Loss Aversion at the Table',
     type: 'concept',
     duration: 12,
     xpReward: 120,
@@ -629,7 +629,7 @@ Sometimes the best negotiation tactic is leaving:
   },
   {
     id: 'neg-fbi-008',
-    title: 'Guaranteeing Execution',
+    title: 'Making Sure the Deal Gets Done',
     type: 'concept',
     duration: 12,
     xpReward: 120,

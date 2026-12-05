@@ -1093,7 +1093,7 @@ Calculate your freedom:
   },
   {
     id: 'life-exp-014',
-    title: 'The Four-Hour Workweek Principles',
+    title: 'Lifestyle Design: Ideas Worth Adapting',
     type: 'concept',
     duration: 13,
     xpReward: 130,

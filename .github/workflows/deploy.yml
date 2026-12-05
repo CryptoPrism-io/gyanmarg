@@ -56,6 +56,7 @@ jobs:
           NODE_OPTIONS: --max-old-space-size=4096
           VITE_ASSET_BASE: ${{ env.ASSET_BASE }}
           VITE_POLYMIND_API_URL: ${{ env.POLYMIND_API_URL }}
+          VITE_ANALYTICS: ${{ vars.VITE_ANALYTICS }}
           VITE_FIREBASE_API_KEY: ${{ secrets.VITE_FIREBASE_API_KEY }}
           VITE_FIREBASE_AUTH_DOMAIN: ${{ secrets.VITE_FIREBASE_AUTH_DOMAIN }}
           VITE_FIREBASE_PROJECT_ID: ${{ secrets.VITE_FIREBASE_PROJECT_ID }}

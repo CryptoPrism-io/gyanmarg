@@ -2,6 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, typ
 import { Download, Facebook, Instagram, Link2, MessageCircle, Share2, X } from 'lucide-react';
 import { cardHtml, SIZES, type PlateMap } from './cards';
 import { drawPng, loadPlates } from './draw';
+import { analytics } from '@/lib/analytics';
 import { defaultFormat, fileName, sharePage, shareText, sheetTitle } from './meta';
 import type { ShareFormat, SharePayload } from './types';
 
@@ -193,28 +194,35 @@ export default function ShareSheet({ payload, onClose }: { payload: SharePayload
     setNote(hint ?? `Saved ${f.name}.`);
   };
 
+  const sent = (target: string) => analytics.track('share_sent', { kind: payload.kind, format, target });
+
   const instagram = async () => {
+    sent('instagram');
     const f = await file();
     if (f && canShareFiles(f)) return shareFile(f);
     return save('Saved. Instagram only takes pictures from its phone app: open Instagram on your phone and post this image from there.');
   };
 
   const whatsapp = async () => {
+    sent('whatsapp');
     const f = await file();
     if (f && canShareFiles(f)) return shareFile(f);
     window.open(`https://wa.me/?text=${encodeURIComponent(`${text} ${link}`)}`, '_blank', 'noopener');
   };
 
   const facebook = () => {
+    sent('facebook');
     window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(link)}`, '_blank', 'noopener,width=640,height=560');
   };
 
   const more = async () => {
+    sent('more');
     const f = await file();
     if (f) await shareFile(f);
   };
 
   const copy = async () => {
+    sent('copy');
     try {
       await navigator.clipboard.writeText(link);
       setNote('Link copied.');
@@ -281,7 +289,7 @@ export default function ShareSheet({ payload, onClose }: { payload: SharePayload
             <Action testId="share-instagram" icon={<Instagram size={22} strokeWidth={1.6} />} label="Instagram" onClick={instagram} />
             <Action testId="share-whatsapp" icon={<MessageCircle size={22} strokeWidth={1.6} />} label="WhatsApp" onClick={whatsapp} />
             <Action testId="share-facebook" icon={<Facebook size={22} strokeWidth={1.6} />} label="Facebook" onClick={facebook} />
-            <Action testId="share-save" icon={<Download size={22} strokeWidth={1.6} />} label="Save image" onClick={() => save()} disabled={current?.status === 'error'} />
+            <Action testId="share-save" icon={<Download size={22} strokeWidth={1.6} />} label="Save image" onClick={() => { sent('save'); void save(); }} disabled={current?.status === 'error'} />
           </div>
 
           <div className="mt-3 flex items-center justify-between gap-2 border-t border-rule pt-2">

@@ -8,9 +8,10 @@
 // Badges: a seeded finished module and streak on the Badges tab (earned and locked counts, Share, phone width), and a first lesson's end card line.
 // League: the League tab against a mocked /leagues/me (signed out, join, a full board, rename, leave, a 500 and offline, at 1440 and 375).
 // Sharing: the sheet from a saved card, the week and the quote of the day at 1440 and 375, PNG sizes, focus and Esc.
-// Fails on any page error. Optional third argument: a directory for screenshots (and, with --share, the saved PNGs). --modes runs only the reading modes, --you only the You screen, --library only the Library, --gamify only badges, --league only the League tab, --share only sharing.
+// First run: the Library's opening for a new visitor, then the end card's Share this idea, home-screen line and short lesson.
+// Fails on any page error. Optional third argument: a directory for screenshots (and, with --share, the saved PNGs). --modes runs only the reading modes, --you only the You screen, --library only the Library, --gamify only badges, --league only the League tab, --share only sharing, --firstrun only the first visit.
 //   npm run build && npx vite preview --port 4173
-//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library | --gamify | --league | --share]
+//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library | --gamify | --league | --share | --firstrun]
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -24,6 +25,7 @@ const ONLY_LIBRARY = process.argv.includes('--library');
 const ONLY_GAMIFY = process.argv.includes('--gamify');
 const ONLY_LEAGUE = process.argv.includes('--league');
 const ONLY_SHARE = process.argv.includes('--share');
+const ONLY_FIRSTRUN = process.argv.includes('--firstrun');
 const WIDTHS = [
   { name: 'desktop', viewport: { width: 1440, height: 900 }, isMobile: false },
   { name: 'phone', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
@@ -1082,8 +1084,109 @@ async function checkShare(browser, w) {
   await ctx.close();
 }
 
+/**
+ * A first visit: the opening above the shelves starts The Rule of 72, finishing it retires the opening, and the
+ * end card offers Share this idea, the home-screen line (prompt, Not now for 14 days, never when installed) and,
+ * before a long next stop, one short lesson. The old "ideas from N books" line is gone.
+ */
+async function checkFirstRun(browser, w) {
+  const tag = (msg) => `[${w.name} firstrun] ${msg}`;
+  const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce' });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+  await page.goto(BASE + '/');
+  await setPrefs(page, { autoNext: false });
+  await page.goto(BASE + '/');
+
+  const opening = page.getByTestId('first-visit');
+  await opening.waitFor();
+  await page.locator('#app-loader').waitFor({ state: 'detached', timeout: 10000 }).catch(() => {});
+  const openingText = (await opening.textContent()).replace(/\s+/g, ' ');
+  check(openingText.includes('Big ideas, one short lesson at a time.') && /72 modules and 5,173 short lessons\. Free to read, no sign-up\./.test(openingText), tag(`a fresh profile sees the opening (${openingText.slice(0, 110)})`));
+  const start = page.getByTestId('first-visit-start');
+  check((await start.textContent()).trim() === 'Start a 3-minute lesson' && (await start.getAttribute('href')) === '/m/wealth-building/wb-5', tag(`the button starts The Rule of 72 (${await start.getAttribute('href')})`));
+  const fold = await page.evaluate(() => {
+    const book = document.querySelector('[data-book]').getBoundingClientRect();
+    const bar = document.querySelector('[data-testid="tab-library"]');
+    const bottom = bar && bar.getBoundingClientRect().height > 0 ? bar.getBoundingClientRect().top : innerHeight;
+    return { top: Math.round(book.top), bottom: Math.round(book.bottom), fold: Math.round(bottom) };
+  });
+  // A phone shows the whole first row; desktop spines are tall, so their top must show.
+  check(w.isMobile ? fold.bottom <= fold.fold : fold.top + 80 <= fold.fold, tag(`the first shelf row shows above the fold under the opening (book ${fold.top}-${fold.bottom}, fold ${fold.fold})`));
+  await shot(page, w.name, 'firstrun-library');
+
+  await start.click();
+  await page.waitForURL('**/m/wealth-building/wb-5');
+  const fitted = await readToEnd(page);
+  check(fitted, tag('the next stop is on screen at the end of the lesson'));
+  check((await page.getByTestId('end-books').count()) === 0, tag('the end card no longer says "ideas from N books"'));
+  const install = page.getByTestId('install-line');
+  await install.waitFor({ timeout: 5000 }).catch(() => {});
+  check(await install.isVisible(), tag(`after the first finished lesson the end card offers the home screen (${((await install.textContent().catch(() => '')) || '').trim()})`));
+  check((await page.getByTestId('end-short').count()) === 0, tag('a short next stop (wb-6) offers no extra short lesson'));
+  await shot(page, w.name, 'firstrun-endcard');
+
+  const share = page.getByTestId('end-share');
+  await share.click();
+  const sheet = page.getByTestId('share-sheet');
+  await sheet.waitFor();
+  check((await sheet.locator('h2').textContent()).includes('Share this quote'), tag('Share this idea opens the share sheet'));
+  await page.keyboard.press('Escape');
+  await sheet.waitFor({ state: 'detached', timeout: 5000 }).catch(() => {});
+  check((await sheet.count()) === 0, tag('Esc closes the sheet'));
+
+  // A browser that fired beforeinstallprompt: index.html keeps the event; the line turns into a button that prompts.
+  await page.evaluate(() => {
+    window.__prompted = 0;
+    window.deferredInstallPrompt = { prompt() { window.__prompted++; }, userChoice: Promise.resolve({ outcome: 'dismissed' }) };
+    window.dispatchEvent(new CustomEvent('pwainstallready'));
+  });
+  const add = page.getByTestId('install-add');
+  await add.waitFor({ timeout: 3000 }).catch(() => {});
+  if (await add.count()) await add.click();
+  await page.waitForTimeout(200);
+  check((await page.evaluate(() => window.__prompted)) === 1, tag('with a kept install prompt, the button calls prompt()'));
+
+  await page.getByTestId('install-not-now').click();
+  check((await install.count()) === 0, tag('Not now hides the line'));
+  const dismissed = await page.evaluate(() => localStorage.getItem('gyanmarg-install-dismissed'));
+  check(Number(dismissed) > Date.now() - 60_000, tag(`Not now is remembered (${dismissed})`));
+
+  await page.goto(BASE + '/');
+  await page.locator('[role="tabpanel"]').waitFor();
+  check((await page.getByTestId('first-visit').count()) === 0 && (await page.getByTestId('reading-now').count()) === 1, tag('after finishing wb-5 the Library shows Reading now, not the opening'));
+
+  // A long next stop (stoic-002 is over 8 minutes) also offers one short lesson; Not now still holds.
+  await page.goto(BASE + '/m/stoicism/stoic-001');
+  check(await readToEnd(page), tag('with the short line, the next stop is still on screen'));
+  const short = page.getByTestId('end-short');
+  const shortText = ((await short.textContent().catch(() => '')) || '').replace(/\s+/g, ' ').trim();
+  const shortHref = await short.locator('a').getAttribute('href').catch(() => null);
+  check(/^Or a short one: .+ · [1-5] min$/.test(shortText) && /^\/m\/wealth-building\/wb-/.test(shortHref || ''), tag(`a long next stop shows a short one, from a started module when this one has none (${shortText}, ${shortHref})`));
+  check((await page.getByTestId('install-line').count()) === 0, tag('the home-screen line stays hidden after Not now'));
+  await shot(page, w.name, 'firstrun-endcard-short');
+
+  // Installed: never shown, even with no dismissal on record.
+  await page.addInitScript(() => Object.defineProperty(navigator, 'standalone', { get: () => true }));
+  await page.evaluate(() => localStorage.removeItem('gyanmarg-install-dismissed'));
+  await page.goto(BASE + '/m/stoicism/stoic-002');
+  await readToEnd(page);
+  await page.waitForTimeout(300);
+  check((await page.getByTestId('install-line').count()) === 0, tag('running installed, the end card never offers the home screen'));
+
+  check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+  await ctx.close();
+}
+
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome' });
+  if (ONLY_FIRSTRUN) {
+    for (const w of [WIDTHS[0], { ...WIDTHS[1], name: 'phone375', viewport: { width: 375, height: 812 } }]) await checkFirstRun(browser, w);
+    await browser.close();
+    console.log(failures ? `${failures} FAILED` : 'smoke passed');
+    process.exit(failures ? 1 : 0);
+  }
   if (ONLY_GAMIFY) {
     for (const w of GAMIFY_WIDTHS) await checkGamify(browser, w);
     await browser.close();
@@ -1139,7 +1242,7 @@ async function checkShare(browser, w) {
 
     await page.goto(BASE + '/m/stoicism');
     const drawn = (await page.getByTestId('drawn-from').textContent()).replace(/\s+/g, ' ');
-    check((await page.getByTestId('drawn-from').locator('li').count()) === 4 && /Drawn from 4 books/.test(drawn) && /Meditations\d+ lessons/.test(drawn), tag(`the module page lists its books with lesson counts (${drawn.slice(0, 80)})`));
+    check((await page.getByTestId('drawn-from').locator('li').count()) === 4 && /Inspired by 4 books/.test(drawn) && /Meditations\d+ lessons/.test(drawn), tag(`the module page lists its books with lesson counts (${drawn.slice(0, 80)})`));
     await page.goto(BASE + '/m/stoicism/stoic-010');
     const fallback = await page.getByTestId('draws-on').first().textContent();
     check(fallback === 'This module draws on 4 books', tag(`a lesson that names no book shows the module's count (${fallback})`));
@@ -1176,8 +1279,7 @@ async function checkShare(browser, w) {
     check(before > 0 && before < middle && middle < after && after === 1, tag(`the progress line advances with the cards (${before.toFixed(2)} → ${middle.toFixed(2)} → ${after.toFixed(2)})`));
     check(fitted, tag('the end card shows "Next lesson" on screen'));
     await shot(page, w.name, 'reader-end');
-    const endBooks = (await page.getByTestId('end-books').textContent()).replace(/\s+/g, ' ');
-    check(endBooks.startsWith('You just read ideas from 3 books: Meditations'), tag(`the end card counts the books (${endBooks})`));
+    check((await page.getByTestId('end-books').count()) === 0, tag('the end card no longer says "ideas from N books" (the opening card still names them)'));
     const stats = await page.getByTestId('end-stats').textContent();
     check(/\+\d+ XP/.test(stats), tag(`the end card shows the XP earned (${stats.trim()})`));
     const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state);
