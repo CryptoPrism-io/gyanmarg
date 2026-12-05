@@ -17,7 +17,7 @@ export function PrivacyPolicy() {
       <article className="max-w-3xl mx-auto px-6 py-12">
         <div className="mb-10">
           <h1 className="text-3xl font-normal text-ink mb-2">Privacy Policy</h1>
-          <p className="text-ink-2 text-sm">Last updated: April 2026</p>
+          <p className="text-ink-2 text-sm">Last updated: 5 December 2026</p>
           <p className="text-ink-2 text-sm mt-1">
             Trinetry Infotech Pvt Ltd &mdash; 206 Gulmohar Center Point, Viman Nagar, Pune 411014, Maharashtra, India
           </p>
@@ -25,172 +25,144 @@ export function PrivacyPolicy() {
 
         <Section title="1. Introduction">
           <p>
-            Trinetry Infotech Pvt Ltd (&ldquo;Company,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) operates Polymind
-            (&ldquo;Platform&rdquo;), available at polymind.app. We are committed to protecting your personal
-            information in accordance with the Information Technology Act, 2000 (&ldquo;IT Act&rdquo;) and the
-            Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data
-            or Information) Rules, 2011 (&ldquo;SPDI Rules&rdquo;).
+            Trinetry Infotech Pvt Ltd (&ldquo;Company,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) runs Polymind, available
+            at d38xyhaonwcjz3.cloudfront.net. We handle personal information in line with the Information
+            Technology Act, 2000 (&ldquo;IT Act&rdquo;) and the Information Technology (Reasonable Security Practices
+            and Procedures and Sensitive Personal Data or Information) Rules, 2011 (&ldquo;SPDI Rules&rdquo;).
           </p>
           <p>
-            This Privacy Policy explains what information we collect, how we use it, and your rights
-            regarding your personal data. By using Polymind, you consent to the practices described in
-            this Policy.
+            In short: you can read Polymind without an account, your reading data stays in your browser
+            unless you choose to sign in, and Polymind is free, so we never handle payment details.
           </p>
         </Section>
 
-        <Section title="2. Information We Collect">
-          <p><strong className="text-ink">2.1 Account &amp; Profile Information</strong></p>
-          <ul className="list-disc list-inside space-y-1 pl-2">
-            <li>Full name and display name</li>
-            <li>Email address</li>
-            <li>Profile preferences and onboarding responses</li>
-          </ul>
-
-          <p className="mt-3"><strong className="text-ink">2.2 Payment Information</strong></p>
+        <Section title="2. What Stays on Your Device">
           <p>
-            When you make a purchase (per-module or lifetime access), payment is processed by Razorpay.
-            We do not store your credit/debit card numbers, CVV, or bank account details on our servers.
-            We receive and store order identifiers, transaction status, and purchase metadata (module
-            purchased, amount, date) from Razorpay.
+            Polymind keeps the following in your browser&rsquo;s local storage (keys that start with{' '}
+            <code className="text-accent bg-ink/5 px-1 rounded">gyanmarg-</code>):
           </p>
-
-          <p className="mt-3"><strong className="text-ink">2.3 Usage &amp; Learning Data</strong></p>
           <ul className="list-disc list-inside space-y-1 pl-2">
-            <li>Lessons completed, XP earned, streaks, and level progress</li>
-            <li>A reading log of each lesson visit: when you started and stopped, time the page was visible, cards and words read, and the reading mode, used only to show your own stats and suggest what to read next</li>
-            <li>Dates you reviewed your lesson notes</li>
-            <li>Bookmarks and starred cards</li>
-          </ul>
-
-          <p className="mt-3"><strong className="text-ink">2.4 Technical &amp; Device Information</strong></p>
-          <ul className="list-disc list-inside space-y-1 pl-2">
-            <li>IP address, browser type, and operating system</li>
-            <li>Device identifiers and time zone</li>
-            <li>Pages visited, navigation paths, and session duration</li>
-          </ul>
-
-          <p className="mt-3"><strong className="text-ink">2.5 Cookies &amp; Local Storage</strong></p>
-          <p>
-            We use browser localStorage to persist your learning progress, settings, and preferences
-            locally on your device (prefixed <code className="text-accent bg-ink/5 px-1 rounded">gyanmarg-*</code>).
-            We may also use cookies for session management and analytics. You may disable cookies via
-            your browser settings, though some Platform features may be affected.
-          </p>
-        </Section>
-
-        <Section title="3. How We Use Your Information">
-          <p>We use the information we collect for the following purposes:</p>
-          <ul className="list-disc list-inside space-y-1 pl-2">
-            <li>Creating and managing your Polymind account</li>
-            <li>Delivering the learning Platform and personalising your experience</li>
-            <li>Processing payments and managing access to purchased content</li>
-            <li>Sending transactional communications (purchase receipts, refund confirmations)</li>
-            <li>Sending push notifications and reminders, subject to your consent</li>
-            <li>Improving the Platform through analytics and usage patterns</li>
-            <li>Complying with applicable laws and resolving disputes</li>
+            <li>Progress: lessons completed, XP, level, streak, bookmarks and starred cards</li>
+            <li>A reading log of each lesson visit: when you started and stopped, how long the page was visible, cards and words read, and the reading mode. It is used only to show your own stats on the You page and suggest what to read next</li>
+            <li>Badges you have earned and the dates you reviewed your notes</li>
+            <li>Your settings: reading mode, text size, typeface, palette and the like</li>
           </ul>
           <p className="mt-3">
-            We will not use your personal data for automated decision-making that produces legal or
-            similarly significant effects without your explicit consent.
+            Without sign-in, none of this leaves your device. Lessons and app files are also stored on your
+            device so Polymind works offline. You can export a backup or erase it all from Settings, or by
+            clearing your browser&rsquo;s site data.
           </p>
         </Section>
 
-        <Section title="4. Sharing of Information with Third Parties">
+        <Section title="3. Optional Sign-in and Sync">
           <p>
-            We do not sell, rent, or trade your personal information. We share data only with the
-            following categories of third parties:
-          </p>
-
-          <p className="mt-3"><strong className="text-ink">4.1 Razorpay (Payment Processor)</strong></p>
-          <p>
-            Payment transactions are processed by Razorpay Software Pvt Ltd. Razorpay may collect
-            and process your payment details, billing address, and transaction information in
-            accordance with their own Privacy Policy (razorpay.com/privacy). Razorpay is a PCI-DSS
-            compliant payment gateway.
-          </p>
-
-          <p className="mt-3"><strong className="text-ink">4.2 Firebase / Google (Cloud Infrastructure)</strong></p>
-          <p>
-            We use Google Firebase for authentication and backend services. Your account data may be
-            processed on Google&rsquo;s infrastructure in accordance with Google&rsquo;s Privacy Policy and
-            applicable data processing agreements. Google Firebase operates data centres globally,
-            including in India.
-          </p>
-
-          <p className="mt-3"><strong className="text-ink">4.3 Analytics Providers</strong></p>
-          <p>
-            We may use analytics tools to understand aggregate usage patterns. These tools collect
-            anonymised or pseudonymised data and are prohibited from using it for their own advertising
-            purposes.
-          </p>
-
-          <p className="mt-3"><strong className="text-ink">4.4 Legal Requirements</strong></p>
-          <p>
-            We may disclose your information if required to do so by law, court order, or government
-            authority, or to protect the rights, property, or safety of the Company, our users, or
-            the public.
-          </p>
-        </Section>
-
-        <Section title="5. Data Retention">
-          <p>
-            We retain your personal data for as long as your account is active and for a reasonable
-            period thereafter to comply with legal obligations, resolve disputes, and enforce our
-            agreements. Specifically:
+            Signing in is optional. It uses Google sign-in, provided through Google Firebase
+            Authentication. If you sign in:
           </p>
           <ul className="list-disc list-inside space-y-1 pl-2">
-            <li>Account data: retained while your account is active, plus 2 years after deletion</li>
-            <li>Payment records: retained for 7 years as required under Indian accounting and tax laws</li>
-            <li>Usage and learning data: retained for the duration of your account</li>
-            <li>Technical logs: retained for up to 90 days</li>
+            <li>We receive your Google account&rsquo;s name, email address and profile picture link</li>
+            <li>Your progress, reading log and settings are copied to our server so they can sync between your devices; badges are worked out again from your progress</li>
+            <li>Our server runs on Amazon Web Services (AWS) in the us-east-1 region (United States)</li>
           </ul>
           <p className="mt-3">
-            You may request deletion of your account and personal data by contacting us at
-            yogesh.sahu@trinetryinfotech.com. Note that we may retain records required by law.
+            Sign-in is used only for sync and the weekly League. We do not use it to send you email.
           </p>
         </Section>
 
-        <Section title="6. Data Security">
+        <Section title="4. The Weekly League">
           <p>
-            We implement reasonable security practices and procedures as required under the SPDI Rules
-            2011, including:
+            The League is optional and open only to signed-in readers. If you join, the display name you
+            choose and your XP for the week are visible to the other readers in your league (up to about 30
+            people). Your weekly XP is worked out on our server from your synced reading log. Your email is
+            never shown. The name field starts as your first name and surname initial from Google, and you
+            can change it before you join.
           </p>
-          <ul className="list-disc list-inside space-y-1 pl-2">
-            <li>HTTPS/TLS encryption for all data in transit</li>
-            <li>Access controls limiting personnel access to personal data on a need-to-know basis</li>
-            <li>Use of reputable cloud infrastructure (Google Cloud) with industry-standard security</li>
-            <li>Payment data handled exclusively by PCI-DSS compliant Razorpay; not stored on our servers</li>
-          </ul>
-          <p className="mt-3">
-            Despite these measures, no system is entirely secure. In the event of a data breach that
-            affects your rights, we will notify you and relevant authorities as required by applicable law.
+          <p>
+            You can leave the League at any time. Leaving deletes your League entries, including your
+            display name and weekly XP.
           </p>
         </Section>
 
-        <Section title="7. Your Rights">
-          <p>You have the following rights regarding your personal data:</p>
-          <ul className="list-disc list-inside space-y-1 pl-2">
-            <li><strong className="text-ink">Access:</strong> Request a copy of the personal data we hold about you</li>
-            <li><strong className="text-ink">Correction:</strong> Request correction of inaccurate or incomplete data</li>
-            <li><strong className="text-ink">Deletion:</strong> Request deletion of your account and associated personal data</li>
-            <li><strong className="text-ink">Withdrawal of Consent:</strong> Withdraw consent for processing where consent is the legal basis</li>
-            <li><strong className="text-ink">Opt-Out of Communications:</strong> Unsubscribe from marketing communications at any time</li>
-          </ul>
-          <p className="mt-3">
-            To exercise any of these rights, please contact our Grievance Officer (see Section 9).
-            We will respond within 30 days of receiving your request.
+        <Section title="5. Share Images">
+          <p>
+            When you share a lesson, quote or badge, the image is drawn on your device. It is not uploaded
+            to us. Where it goes next depends on the app or person you choose to share it with.
           </p>
         </Section>
 
-        <Section title="8. Children's Privacy">
+        <Section title="6. Counting Visits">
+          <p>
+            We may count visits to Polymind with a privacy-friendly, cookieless analytics service, to learn
+            which pages and lessons are read and which links bring readers in. It does not use cookies,
+            does not collect personal data and does not follow you across other websites.
+          </p>
+          <p>
+            Links we post may carry a campaign tag such as <code className="text-accent bg-ink/5 px-1 rounded">?ref=</code>{' '}
+            so we can tell which post a visit came from. The tag names the post, not you.
+          </p>
+        </Section>
+
+        <Section title="7. What We Do Not Do">
+          <ul className="list-disc list-inside space-y-1 pl-2">
+            <li>We do not take payments or store any card or bank details</li>
+            <li>We do not use advertising or advertising cookies</li>
+            <li>We do not sell, rent or trade your personal information</li>
+            <li>We do not send push notifications or marketing email</li>
+          </ul>
+        </Section>
+
+        <Section title="8. Sharing with Others">
+          <p>We share data only in these cases:</p>
+          <ul className="list-disc list-inside space-y-1 pl-2">
+            <li><strong className="text-ink">Google Firebase:</strong> handles Google sign-in, under Google&rsquo;s Privacy Policy</li>
+            <li><strong className="text-ink">Amazon Web Services:</strong> hosts the app and, if you sign in, stores your synced data</li>
+            <li><strong className="text-ink">Other league members:</strong> see your League display name and weekly XP, as described above</li>
+            <li><strong className="text-ink">Legal requirements:</strong> if required by law, court order or a government authority</li>
+          </ul>
+        </Section>
+
+        <Section title="9. Keeping and Deleting Data">
+          <p>
+            Data on your device stays until you erase it. Synced data stays while you use sync. To have
+            your synced data deleted, email{' '}
+            <a href="mailto:yogesh.sahu@trinetryinfotech.com" className="text-accent hover:underline transition">
+              yogesh.sahu@trinetryinfotech.com
+            </a>{' '}
+            from the address you signed in with, and we will delete it. Leaving the League deletes your
+            League entries straight away.
+          </p>
+        </Section>
+
+        <Section title="10. Data Security">
+          <p>
+            All traffic to Polymind uses HTTPS. Our server accepts a request only with a valid sign-in token,
+            and each reader can read and change only their own data. No system is entirely secure; if a
+            breach affects you, we will tell you and the relevant authorities as the law requires.
+          </p>
+        </Section>
+
+        <Section title="11. Your Rights">
+          <p>You can ask us to:</p>
+          <ul className="list-disc list-inside space-y-1 pl-2">
+            <li><strong className="text-ink">Access:</strong> send you a copy of the data we hold about you</li>
+            <li><strong className="text-ink">Correct:</strong> fix data that is wrong</li>
+            <li><strong className="text-ink">Delete:</strong> delete your synced data</li>
+            <li><strong className="text-ink">Withdraw consent:</strong> stop syncing; sign out in Settings and ask us to delete what is stored</li>
+          </ul>
+          <p className="mt-3">
+            Contact our Grievance Officer (Section 13). We will respond within 30 days.
+          </p>
+        </Section>
+
+        <Section title="12. Children's Privacy">
           <p>
             Polymind is not directed at children under 13 years of age. We do not knowingly collect
-            personal information from children under 13. If you believe we have inadvertently collected
-            such information, please contact us immediately and we will delete it promptly.
+            personal information from children under 13. If you believe we have, please contact us and we
+            will delete it promptly.
           </p>
         </Section>
 
-        <Section title="9. Grievance Officer">
+        <Section title="13. Grievance Officer">
           <p>
             In accordance with the IT Act 2000 and SPDI Rules 2011, the following person has been
             designated as our Grievance Officer to address complaints and concerns regarding the
@@ -214,33 +186,14 @@ export function PrivacyPolicy() {
           </div>
         </Section>
 
-        <Section title="10. Cookies Policy">
+        <Section title="14. Changes to This Policy">
           <p>
-            We use the following types of cookies and browser storage:
-          </p>
-          <ul className="list-disc list-inside space-y-1 pl-2">
-            <li><strong className="text-ink">Essential cookies:</strong> Required for the Platform to function (authentication sessions)</li>
-            <li><strong className="text-ink">Analytics cookies:</strong> Help us understand how users interact with the Platform (anonymised)</li>
-            <li><strong className="text-ink">localStorage:</strong> Stores your learning progress, settings, and preferences locally on your device</li>
-          </ul>
-          <p className="mt-3">
-            You can control cookie settings through your browser. Clearing localStorage will reset your
-            locally stored progress. Please note that progress synced to your account (via Firebase) will
-            not be affected.
+            We may update this Privacy Policy. The &ldquo;Last updated&rdquo; date at the top of this page shows
+            the latest version. If we ever add paid options, we will update this policy before they start.
           </p>
         </Section>
 
-        <Section title="11. Changes to This Policy">
-          <p>
-            We may update this Privacy Policy from time to time. We will notify you of material changes
-            by posting the updated policy on this page and, where appropriate, sending an email notification.
-            The &ldquo;Last updated&rdquo; date at the top of this page reflects the most recent revision.
-            Continued use of Polymind after changes are posted constitutes your acceptance of the revised
-            policy.
-          </p>
-        </Section>
-
-        <Section title="12. Governing Law">
+        <Section title="15. Governing Law">
           <p>
             This Privacy Policy is governed by the laws of the Republic of India. Any disputes arising
             under this Policy shall be subject to the exclusive jurisdiction of the courts in Pune,
