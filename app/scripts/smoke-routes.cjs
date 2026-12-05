@@ -880,10 +880,10 @@ async function checkLeague(browser, w) {
   const seen = (id) => page.getByTestId(id).waitFor({ timeout: 10000 }).then(() => true, () => false);
 
   // Reached from the tab bar with the keyboard.
-  await page.goto(BASE + '/you?tab=path');
-  await page.getByTestId('you-tab-path').focus();
+  await page.goto(BASE + '/you?tab=badges');
+  await page.getByTestId('you-tab-badges').focus();
   await page.keyboard.press('ArrowRight');
-  check(new URL(page.url()).searchParams.get('tab') === 'league' && (await page.evaluate(() => document.activeElement?.dataset.testid)) === 'you-tab-league', tag('ArrowRight from Your path selects and focuses League'));
+  check(new URL(page.url()).searchParams.get('tab') === 'league' && (await page.evaluate(() => document.activeElement?.dataset.testid)) === 'you-tab-league', tag('ArrowRight from Badges selects and focuses League'));
 
   // Signed out.
   check(await seen('league-signed-out'), tag('signed out shows what leagues are'));
