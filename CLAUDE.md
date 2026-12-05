@@ -77,6 +77,10 @@ The reading log (`state/readingLog.ts`) holds one entry per lesson visit: start 
 
 Sync (`src/sync/`) is opt-in from Settings, merges by union, updates the stores in place and never reloads the page.
 
+### Analytics
+
+`src/lib/analytics.ts` is off unless the build sets `VITE_ANALYTICS` (`plausible:<script url>|<domain>` or `goatcounter:<count url>`; CI reads the repo variable `VITE_ANALYTICS`). Cookieless. Page views on route change (`Shell.tsx`), `lesson_started`, `lesson_completed`, `share_sent {kind, format, target}`, and `return_day {days_since_first}`. Every event carries `ref`, the first `?ref=` or `utm_source` the browser arrived with (`gyanmarg-ref`).
+
 ### Gamification
 
 - 500 XP per level and a daily streak, shown as quiet numbers the reader can hide in Settings
@@ -165,6 +169,7 @@ Quiz checks are optional (Settings, off by default). They live apart from lesson
 | `check-plates.mjs` | Measures every dark plate: share of the frame the artwork fills (6% to 60%) and how far its centre of mass sits from the middle. `gen-plates.mjs` uses the same rule to retry a plate with the crop moved to the artwork, mid-tones lifted, dark-on-dark art read as distance from its background, or a tighter zoom, and keeps the best attempt |
 | `check-viz-reach.mts` | Fails if a registered visualization is unreachable or a reachable one is missing |
 | `smoke-routes.cjs` | Palettes (Sepia on a dark and a light device, older stored themes read as palettes, a choice from Settings painted before the app script), every screen, redirect, a full lesson read in each of the 9 reading modes, quiz checks on and off, and the quick settings sheet (mode switch at the same card, text size, holding timed modes, Read twice into the next lesson with `window.__readerTimeScale` shortening its timers), the You screen in both themes (a seeded month of reading opened from the You link, each tab, Review 5 marking a note reviewed, a path pick opening its lesson, then a fresh profile's empty states), at desktop and phone width, against `vite preview` (`--modes` runs only the modes, `--you` only the You screen, `--gamify` badges, `--league` the League tab against a mocked API, `--share` the share sheet and PNG sizes) |
+| `gen-seo.mjs` | Writes the `<!-- seo -->` block in `index.html` (description, canonical, og and twitter tags, JSON-LD), `public/robots.txt` and `public/sitemap.xml` from `scripts/site.json` and the titles index; `--check` for staleness. A new domain is one edit to `site.json`, then this script and `gen-share-pages.mjs` |
 | `gen-share-pages.mjs` | Writes the static share pages and 1200x630 preview images in `public/s/`; `--check` fails if one is missing |
 | `bench-routes.cjs` | Cold-load timing per route on a throttled phone |
 | `generate-ai-images.py` | Generate module/level images via Gemini API |

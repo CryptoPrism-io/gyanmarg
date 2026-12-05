@@ -11,13 +11,14 @@ import { fileURLToPath } from 'node:url';
 
 const appRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const outRoot = path.join(appRoot, 'public/s');
-const SITE = 'https://d38xyhaonwcjz3.cloudfront.net';
+const SITE = JSON.parse(readFileSync(path.join(appRoot, 'scripts/site.json'), 'utf8')).url;
 const MAX_BYTES = 120 * 1024;
 
 const { modules } = await import(path.join(appRoot, 'src/data/modules.ts'));
 const { pathwayTitles } = await import(path.join(appRoot, 'src/data/pathway-titles.generated.ts'));
 const { cardHtml, platesFor } = await import(path.join(appRoot, 'src/share/cards.ts'));
 
+const minutesOf = (id) => (pathwayTitles[id] ?? []).reduce((n, level) => n + level[3].reduce((m, lesson) => m + (Number(lesson[2]) || 0), 0), 0);
 const lessonsOf = (id) => (pathwayTitles[id] ?? []).reduce((n, level) => n + level[3].length, 0);
 const readable = modules.filter((m) => m.isAvailable && lessonsOf(m.id) > 0);
 const totalLessons = readable.reduce((n, m) => n + lessonsOf(m.id), 0);
@@ -28,24 +29,24 @@ const pages = [
     slug: 'read',
     to: '/',
     title: 'Read with me on Polymind',
-    description: `${readable.length} modules, ${totalLessons.toLocaleString('en-US')} short lessons from great books. Free to read.`,
+    description: `${readable.length} modules, ${totalLessons.toLocaleString('en-US')} short lessons on philosophy, psychology, science, money and history. Free to read, no sign-up.`,
     card: { kind: 'read', modules: readable.length, lessons: totalLessons },
   },
   ...readable.map((m) => {
     const n = lessonsOf(m.id);
-    const books = m.books.length;
+    const hours = Math.max(1, Math.round(minutesOf(m.id) / 60));
     return {
       slug: `finished-${m.id}`,
       to: `/m/${m.id}`,
       title: `I finished ${m.title} on Polymind`,
-      description: `${n} short lessons${books ? ` from ${books === 1 ? m.books[0] : `${books} books, ${m.books.slice(0, 2).join(' and ')} among them`}` : ''}. Read ${m.title} on Polymind.`,
+      description: `${n} short lessons on ${m.title}, about ${hours} hours of reading. Free to read on Polymind, no sign-up.`,
       card: {
         kind: 'badge',
         badgeId: `finished-${m.id}`,
         name: `Finished ${m.title}`,
         description: `Every lesson in ${m.title}, read to the last card.`,
         moduleId: m.id,
-        facts: [{ value: String(n), label: 'lessons' }, ...(books ? [{ value: String(books), label: books === 1 ? 'book' : 'books' }] : [])],
+        facts: [{ value: String(n), label: 'lessons' }, { value: String(hours), label: 'hours' }],
       },
     };
   }),
@@ -78,11 +79,11 @@ function pageHtml(p) {
 <meta name="twitter:description" content="${esc(p.description)}">
 <meta name="twitter:image" content="${image}">
 <meta name="theme-color" content="#F2EADB">
-<script>location.replace(${JSON.stringify(p.to)});</script>
+<script>location.replace(${JSON.stringify(`${p.to}?ref=share`)});</script>
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F2EADB;color:#33281D;font:18px/1.5 Georgia,serif}a{color:#25594F}</style>
 </head>
 <body>
-<p><a href="${p.to}">${esc(p.title.replace(/^I finished /, 'Open ').replace(/ on Polymind$/, ' on Polymind'))}</a></p>
+<p><a href="${p.to}?ref=share">${esc(p.title.replace(/^I finished /, 'Open ').replace(/ on Polymind$/, ' on Polymind'))}</a></p>
 </body>
 </html>
 `;

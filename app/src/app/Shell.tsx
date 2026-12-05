@@ -4,6 +4,7 @@ import { useThemeChoice } from './theme';
 import { TabBar, TopBar } from './nav/Nav';
 import { ErrorBoundary } from '@/components/atoms/ErrorBoundary';
 import { ShareHost } from '@/share/ShareHost';
+import { analytics } from '@/lib/analytics';
 
 // Search needs the lesson index, so it downloads the first time it opens rather than with every screen.
 const SearchDialog = lazy(() => import('./SearchDialog').then((m) => ({ default: m.SearchDialog })));
@@ -39,6 +40,14 @@ export function Shell() {
   // Every screen opens at its top. Without this a module opened from far down the Library starts mid-page.
   useLayoutEffect(() => {
     window.scrollTo(0, 0);
+  }, [pathname]);
+
+  // index.html carries the home page's canonical link; every screen is served from it, so each route points the
+  // link at itself, or search engines would read every module page as a copy of the home page.
+  useEffect(() => {
+    const link = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (link) link.href = new URL(pathname, link.href).href;
+    analytics.page(pathname);
   }, [pathname]);
 
   useEffect(() => {

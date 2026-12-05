@@ -17,6 +17,7 @@ import { useReadingLog } from '@/reader/useReadingLog';
 import type { NextStop } from '@/reader/types';
 import { usePrefs } from '@/state/prefs';
 import { useProgress } from '@/state/progress';
+import { analytics } from '@/lib/analytics';
 import type { PathwayLesson, PathwayLevel } from '@/types';
 import { NotFound } from './NotFound';
 
@@ -118,6 +119,7 @@ const Lesson = memo(function Lesson({ moduleId, level, lesson, index, held, onPr
   const plain = useCardStack(lesson, cardContext(moduleId, level, index));
   const cards = useMemo(() => withQuiz(plain, quiz), [plain, quiz]);
   const log = useReadingLog(moduleId, lesson.id, cards, feedPost ? 'reels' : reader.mode, start);
+  useEffect(() => analytics.track('lesson_started', { lesson_id: lesson.id, module_id: moduleId, mode: usePrefs.getState().reader.mode }), [lesson.id, moduleId]);
 
   // Read once per lesson: finishing this lesson must not move the target the end card already shows.
   const next = useMemo(() => {
