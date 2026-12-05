@@ -7,9 +7,10 @@
 // Then every Library view at 390, 440 and 1440: all 72 modules with whole titles, 44px targets, filters, the remembered view, auto.
 // Badges: a seeded finished module and streak on the Badges tab (earned and locked counts, Share, phone width), and a first lesson's end card line.
 // League: the League tab against a mocked /leagues/me (signed out, join, a full board, rename, leave, a 500 and offline, at 1440 and 375).
-// Fails on any page error. Optional third argument: a directory for screenshots. --modes runs only the reading modes, --you only the You screen, --library only the Library, --gamify only badges, --league only the League tab.
+// Sharing: the sheet from a saved card, the week and the quote of the day at 1440 and 375, PNG sizes, focus and Esc.
+// Fails on any page error. Optional third argument: a directory for screenshots (and, with --share, the saved PNGs). --modes runs only the reading modes, --you only the You screen, --library only the Library, --gamify only badges, --league only the League tab, --share only sharing.
 //   npm run build && npx vite preview --port 4173
-//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library | --gamify | --league]
+//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library | --gamify | --league | --share]
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -22,6 +23,7 @@ const ONLY_YOU = process.argv.includes('--you');
 const ONLY_LIBRARY = process.argv.includes('--library');
 const ONLY_GAMIFY = process.argv.includes('--gamify');
 const ONLY_LEAGUE = process.argv.includes('--league');
+const ONLY_SHARE = process.argv.includes('--share');
 const WIDTHS = [
   { name: 'desktop', viewport: { width: 1440, height: 900 }, isMobile: false },
   { name: 'phone', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
@@ -975,6 +977,109 @@ async function checkLeague(browser, w) {
   await ctx.close();
 }
 
+/** Width and height from a PNG's IHDR chunk. */
+const pngSize = (file) => {
+  const b = fs.readFileSync(file);
+  return b.slice(1, 4).toString() === 'PNG' ? { width: b.readUInt32BE(16), height: b.readUInt32BE(20) } : null;
+};
+
+/** The seeded month plus a lesson finished an hour ago, so this week always has something to share. Synthetic, for the smoke only. */
+function shareSeed() {
+  const seed = JSON.parse(seededProgress());
+  const end = new Date(Date.now() - 3600_000);
+  const start = new Date(end.getTime() - 420_000);
+  seed.state.readingLog.sessions.push({
+    lessonId: 'stoic-011', moduleId: 'stoicism', startedAt: start.toISOString(), endedAt: end.toISOString(),
+    activeSeconds: 420, cardsSeen: 10, totalCards: 10, mode: 'reels', completed: true, wordsRead: 1500,
+  });
+  seed.state.completed.push('stoic-011');
+  return JSON.stringify(seed);
+}
+
+/**
+ * Sharing: the sheet from a saved card, from "Share your week" and from the quote of the day. The preview draws,
+ * Save image downloads a PNG of the format's real size, focus stays in the sheet, Esc closes it and focus goes back.
+ */
+async function checkShare(browser, w) {
+  const tag = (msg) => `[${w.name} share] ${msg}`;
+  const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce', acceptDownloads: true });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+  await page.goto(BASE + '/');
+  await page.evaluate((seed) => { localStorage.clear(); localStorage.setItem('gyanmarg-progress', seed); }, shareSeed());
+
+  const sheet = page.getByTestId('share-sheet');
+  const drawn = async () => {
+    await page.getByTestId('share-preview').and(page.locator('[data-ready="true"]')).waitFor({ timeout: 15000 });
+    await page.waitForFunction(() => !/Drawing/.test(document.querySelector('[data-testid="share-status"]')?.textContent ?? ''), null, { timeout: 20000 });
+  };
+  const save = async (format, expect, name) => {
+    await page.getByTestId(`share-format-${format}`).click();
+    await drawn();
+    const [download] = await Promise.all([page.waitForEvent('download', { timeout: 20000 }), page.getByTestId('share-save').click()]);
+    const file = await download.path();
+    const size = pngSize(file);
+    check(size && size.width === expect[0] && size.height === expect[1], tag(`${name}: Save image gives a ${expect.join('x')} PNG for ${format} (${size ? `${size.width}x${size.height}` : 'not a PNG'}, ${download.suggestedFilename()})`));
+    if (SHOTS) {
+      fs.mkdirSync(path.join(SHOTS, 'share'), { recursive: true });
+      fs.copyFileSync(file, path.join(SHOTS, 'share', `${w.name}-${download.suggestedFilename()}`));
+    }
+  };
+  const closes = async (opener, name) => {
+    for (let i = 0; i < 14; i++) await page.keyboard.press('Tab');
+    check(await sheet.evaluate((el) => el.contains(document.activeElement)), tag(`${name}: Tab keeps focus inside the sheet`));
+    await page.keyboard.press('Escape');
+    await sheet.waitFor({ state: 'detached', timeout: 5000 }).catch(() => {});
+    check((await sheet.count()) === 0, tag(`${name}: Esc closes the sheet`));
+    check(await opener.evaluate((el) => el === document.activeElement), tag(`${name}: focus returns to the button that opened it`));
+  };
+  const fits = async (name) => {
+    const box = await sheet.boundingBox();
+    const width = w.viewport.width;
+    check(box && box.x >= 0 && box.x + box.width <= width + 1 && (await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)), tag(`${name}: the sheet fits the ${width}px screen`));
+  };
+
+  // A saved quote, from Things to remember.
+  await page.goto(BASE + '/you?tab=remember');
+  const savedShare = page.getByTestId('you-saved-share').first();
+  await savedShare.waitFor();
+  await savedShare.click();
+  await sheet.waitFor();
+  check((await sheet.locator('h2').textContent()).includes('Share this quote'), tag('a saved card opens the share sheet'));
+  await drawn();
+  await fits('saved card');
+  await save('story', [1080, 1920], 'saved card');
+  await save('post', [1080, 1080], 'saved card');
+  await closes(savedShare, 'saved card');
+
+  // The week, from Reading.
+  await page.getByTestId('you-tab-reading').click();
+  const weekShare = page.getByTestId('you-share-week');
+  await weekShare.waitFor();
+  await weekShare.click();
+  await sheet.waitFor();
+  check((await sheet.locator('h2').textContent()).includes('Share your week'), tag('Share your week opens the sheet'));
+  check((await page.getByTestId('share-format-story').getAttribute('aria-checked')) === 'true', tag('the week opens as a story'));
+  await save('story', [1080, 1920], 'week');
+  await save('link', [1200, 630], 'week');
+  await fits('week');
+  await closes(weekShare, 'week');
+
+  // The quote of the day, from the Library.
+  await page.goto(BASE + '/');
+  const quoteShare = page.getByTestId('quote-share');
+  await quoteShare.waitFor();
+  await quoteShare.click();
+  await sheet.waitFor();
+  await drawn();
+  check((await page.getByTestId('share-copy').count()) === 1 && (await page.getByTestId('share-facebook').count()) === 1, tag('the quote of the day opens the sheet with Copy link and Facebook'));
+  await closes(quoteShare, 'quote of the day');
+
+  check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+  await ctx.close();
+}
+
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome' });
   if (ONLY_GAMIFY) {
@@ -985,6 +1090,12 @@ async function checkLeague(browser, w) {
   }
   if (ONLY_LEAGUE) {
     for (const w of [WIDTHS[0], { name: 'phone-375', viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true }]) await checkLeague(browser, w);
+    await browser.close();
+    console.log(failures ? `${failures} FAILED` : 'smoke passed');
+    process.exit(failures ? 1 : 0);
+  }
+  if (ONLY_SHARE) {
+    for (const w of [WIDTHS[0], { ...WIDTHS[1], name: 'phone375', viewport: { width: 375, height: 812 } }]) await checkShare(browser, w);
     await browser.close();
     console.log(failures ? `${failures} FAILED` : 'smoke passed');
     process.exit(failures ? 1 : 0);

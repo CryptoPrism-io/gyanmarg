@@ -3,6 +3,7 @@ import { Outlet, useLocation, useMatch, useOutletContext } from 'react-router-do
 import { useThemeChoice } from './theme';
 import { TabBar, TopBar } from './nav/Nav';
 import { ErrorBoundary } from '@/components/atoms/ErrorBoundary';
+import { ShareHost } from '@/share/ShareHost';
 
 // Search needs the lesson index, so it downloads the first time it opens rather than with every screen.
 const SearchDialog = lazy(() => import('./SearchDialog').then((m) => ({ default: m.SearchDialog })));
@@ -72,6 +73,7 @@ export function Shell() {
           <SearchDialog open onClose={closeSearch} />
         </Suspense>
       )}
+      <ShareHost />
     </div>
   );
 }

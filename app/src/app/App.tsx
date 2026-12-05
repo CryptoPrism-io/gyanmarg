@@ -32,6 +32,12 @@ function LegacyLink() {
   return <Navigate to={lessonId ? `/m/${moduleId}/${lessonId}` : `/m/${moduleId}`} replace />;
 }
 
+/** A share page (`/s/finished-<module>/`, `/s/read/`) answered by an older service worker with the app shell instead of the static page. */
+function ShareLink() {
+  const { slug = '' } = useParams();
+  return <Navigate to={slug.startsWith('finished-') ? `/m/${slug.slice('finished-'.length)}` : '/'} replace />;
+}
+
 export function App() {
   return (
     <BrowserRouter>
@@ -43,6 +49,7 @@ export function App() {
           <Route path="/pathway/:moduleId/:levelId?/:lessonId?" element={<LegacyLink />} />
           <Route path="/lab/:mode/:moduleId/:lessonId" element={<LegacyLink />} />
           <Route path="/preview/:moduleId/:lessonId" element={<LegacyLink />} />
+          <Route path="/s/:slug/*" element={<ShareLink />} />
 
           <Route element={<Shell />}>
             <Route path="/" element={<Library />} />
