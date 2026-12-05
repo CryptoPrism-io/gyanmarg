@@ -14,11 +14,23 @@ function BadgesTab() {
   );
 }
 
+const LeagueTab = lazy(() => import('@/league/LeagueTab'));
+
+/** The league code (and Firebase, when signed in) loads only when this tab opens. */
+function LeaguePanel() {
+  return (
+    <Suspense fallback={<p className="text-[17px] text-ink-2" role="status">Loading your league…</p>}>
+      <LeagueTab />
+    </Suspense>
+  );
+}
+
 const TABS = [
   { id: 'reading', name: 'Reading', Panel: ReadingTab },
   { id: 'remember', name: 'Things to remember', Panel: RememberTab },
   { id: 'path', name: 'Your path', Panel: PathTab },
   { id: 'badges', name: 'Badges', Panel: BadgesTab },
+  { id: 'league', name: 'League', Panel: LeaguePanel },
 ] as const;
 
 /** The reader's ledger: what they read, what to remember, and where to go next. The tab lives in the URL, so Back returns to it. */
@@ -33,6 +45,17 @@ export function You() {
     import('@/gamify/store').then((m) => m.checkBadges(), () => {});
   }, []);
 
+  // On a narrow phone the tab row scrolls sideways; keep the open tab in view without moving the page.
+  useEffect(() => {
+    const b = buttons.current[at];
+    const list = b?.parentElement;
+    if (!b || !list || list.scrollWidth <= list.clientWidth) return;
+    const box = b.getBoundingClientRect();
+    const frame = list.getBoundingClientRect();
+    if (box.right > frame.right) list.scrollLeft += box.right - frame.right;
+    else if (box.left < frame.left) list.scrollLeft -= frame.left - box.left;
+  }, [at]);
+
   const select = (i: number) => setParams(i === 0 ? {} : { tab: TABS[i].id }, { replace: true });
   const onKey = (e: KeyboardEvent) => {
     const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
@@ -46,7 +69,7 @@ export function You() {
   return (
     <div className="mx-auto w-full max-w-2xl px-5 pb-24 pt-8 md:px-8 md:pt-14">
       <h1 className="text-[2rem] font-normal leading-[1.08] tracking-[-0.01em] text-head md:text-[2.75rem]">Your reading</h1>
-      <div role="tablist" aria-label="Your reading" className="mt-6 flex border-b border-rule" onKeyDown={onKey}>
+      <div role="tablist" aria-label="Your reading" className="mt-6 flex overflow-x-auto border-b border-rule [scrollbar-width:none]" onKeyDown={onKey}>
         {TABS.map((t, i) => (
           <button
             key={t.id}
