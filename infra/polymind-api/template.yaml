@@ -1,5 +1,5 @@
 AWSTemplateFormatVersion: "2010-09-09"
-Description: Polymind user-data API - DynamoDB tables plus a Lambda Function URL that verifies Firebase ID tokens
+Description: Polymind user-data and league API - DynamoDB tables plus a Lambda Function URL that verifies Firebase ID tokens
 
 # Deploy (from infra/polymind-api):
 #   aws cloudformation package --template-file template.yaml --s3-bucket <artifact-bucket> \
@@ -56,6 +56,41 @@ Resources:
         - Key: product
           Value: polymind
 
+  # Weekly leagues. Keys and items are described at the top of src/league.mjs.
+  LeaguesTable:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      TableName: polymind-leagues
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: pk
+          AttributeType: S
+        - AttributeName: sk
+          AttributeType: S
+        - AttributeName: lg
+          AttributeType: S
+      KeySchema:
+        - AttributeName: pk
+          KeyType: HASH
+        - AttributeName: sk
+          KeyType: RANGE
+      GlobalSecondaryIndexes:
+        - IndexName: league
+          KeySchema:
+            - AttributeName: lg
+              KeyType: HASH
+          Projection:
+            ProjectionType: INCLUDE
+            NonKeyAttributes: [uid, displayName, xp, joinedAt]
+      PointInTimeRecoverySpecification:
+        PointInTimeRecoveryEnabled: true
+      DeletionProtectionEnabled: true
+      Tags:
+        - Key: product
+          Value: polymind
+
   ApiLogGroup:
     Type: AWS::Logs::LogGroup
     Properties:
@@ -85,6 +120,12 @@ Resources:
                 Effect: Allow
                 Action: [dynamodb:GetItem, dynamodb:PutItem]
                 Resource: !GetAtt UsersTable.Arn
+              - Sid: LeaguesReadWrite
+                Effect: Allow
+                Action: [dynamodb:GetItem, dynamodb:PutItem, dynamodb:UpdateItem, dynamodb:DeleteItem, dynamodb:Query]
+                Resource:
+                  - !GetAtt LeaguesTable.Arn
+                  - !Sub ${LeaguesTable.Arn}/index/league
               - Sid: BetaWrite
                 Effect: Allow
                 Action: dynamodb:PutItem
@@ -110,6 +151,7 @@ Resources:
           FIREBASE_PROJECT_ID: !Ref FirebaseProjectId
           USERS_TABLE: !Ref UsersTable
           BETA_USERS_TABLE: !Ref BetaUsersTable
+          LEAGUES_TABLE: !Ref LeaguesTable
       Tags:
         - Key: product
           Value: polymind
@@ -121,7 +163,7 @@ Resources:
       AuthType: NONE   # auth is the Firebase ID token, verified in the function
       Cors:
         AllowOrigins: !Ref AllowedOrigins
-        AllowMethods: [GET, POST, PATCH, PUT]
+        AllowMethods: [GET, POST, PATCH, PUT, DELETE]
         AllowHeaders: [authorization, content-type]
         MaxAge: 600
 
@@ -166,3 +208,5 @@ Outputs:
     Value: !Ref UsersTable
   BetaUsersTableName:
     Value: !Ref BetaUsersTable
+  LeaguesTableName:
+    Value: !Ref LeaguesTable
