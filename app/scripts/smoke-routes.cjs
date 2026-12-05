@@ -1242,7 +1242,7 @@ async function checkFirstRun(browser, w) {
 
     await page.goto(BASE + '/m/stoicism');
     const drawn = (await page.getByTestId('drawn-from').textContent()).replace(/\s+/g, ' ');
-    check((await page.getByTestId('drawn-from').locator('li').count()) === 4 && /Drawn from 4 books/.test(drawn) && /Meditations\d+ lessons/.test(drawn), tag(`the module page lists its books with lesson counts (${drawn.slice(0, 80)})`));
+    check((await page.getByTestId('drawn-from').locator('li').count()) === 4 && /Inspired by 4 books/.test(drawn) && /Meditations\d+ lessons/.test(drawn), tag(`the module page lists its books with lesson counts (${drawn.slice(0, 80)})`));
     await page.goto(BASE + '/m/stoicism/stoic-010');
     const fallback = await page.getByTestId('draws-on').first().textContent();
     check(fallback === 'This module draws on 4 books', tag(`a lesson that names no book shows the module's count (${fallback})`));

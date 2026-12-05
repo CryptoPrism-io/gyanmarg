@@ -41,7 +41,7 @@ export function DrawnFrom({ moduleId }: { moduleId: string }) {
   return (
     <section aria-labelledby="drawn-from" data-testid="drawn-from" className="border-b border-rule py-7">
       <h2 id="drawn-from" className="text-[15px] font-medium italic text-ink-2">
-        Drawn from {bookCount(books.length)}
+        Inspired by {bookCount(books.length)}
       </h2>
       <ul className="mt-3 flex flex-wrap gap-2">
         {books.map((book, i) => (
