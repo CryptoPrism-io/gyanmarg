@@ -2226,7 +2226,7 @@ This question is powerful because:
   },
   {
     id: 'si-035',
-    title: 'Building Rapport: The Like Switch',
+    title: 'Building Rapport: The Science of Being Liked',
     type: 'concept',
     duration: 12,
     xpReward: 100,

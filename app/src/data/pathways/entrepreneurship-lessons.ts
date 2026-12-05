@@ -1135,7 +1135,7 @@ The goal isn't to hear "yes"—it's to discover whether you're solving a real, p
   },
   {
     id: 'ent-018',
-    title: 'The Mom Test: How to Talk to Customers',
+    title: 'Honest Customer Conversations: Three Rules',
     type: 'concept',
     duration: 14,
     xpReward: 120,
@@ -1739,7 +1739,7 @@ Most startups START with counter-positioning (do what incumbents can't), then bu
   },
   {
     id: 'ent-029',
-    title: 'Zero to One Thinking',
+    title: 'Creating New Markets Instead of Competing',
     type: 'concept',
     duration: 14,
     xpReward: 130,

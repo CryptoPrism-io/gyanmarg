@@ -7,7 +7,7 @@ import type { PathwayLesson } from '@/types';
 export const billionaireStrategyLessons: PathwayLesson[] = [
   {
     id: 'bill-001',
-    title: 'Ray Dalio\'s Principles',
+    title: 'Ray Dalio\'s Decision-Making System',
     type: 'concept',
     duration: 16,
     xpReward: 160,

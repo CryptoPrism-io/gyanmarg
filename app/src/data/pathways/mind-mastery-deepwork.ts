@@ -346,7 +346,7 @@ This approach often leads to eliminating tools that provide SOME benefit. That's
   },
   {
     id: 'mm-dw-006',
-    title: 'Embracing Boredom - Training Your Focus Muscle',
+    title: 'Boredom Tolerance - Training Your Focus Muscle',
     type: 'concept',
     duration: 12,
     xpReward: 100,
@@ -657,7 +657,7 @@ With this structure:
   },
   {
     id: 'mm-dw-010',
-    title: 'Quitting Social Media - The Network Effect Trap',
+    title: 'The Cost of Social Media - The Network Effect Trap',
     type: 'concept',
     duration: 12,
     xpReward: 100,
@@ -736,7 +736,7 @@ Social media provides the illusion of connection and productivity while deliveri
   },
   {
     id: 'mm-dw-011',
-    title: 'Drain the Shallows - Scheduling Every Minute',
+    title: 'Minimizing Shallow Work - Scheduling Every Minute',
     type: 'concept',
     duration: 10,
     xpReward: 100,

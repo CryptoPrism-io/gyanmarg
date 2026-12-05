@@ -49,7 +49,7 @@ You'll move from abstract theory to concrete practice, building real solutions t
   },
   {
     id: 'dt-002',
-    title: 'The Design of Everyday Things',
+    title: 'Good Design in Everyday Objects',
     type: 'concept',
     duration: 12,
     xpReward: 75,

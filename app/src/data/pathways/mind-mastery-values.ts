@@ -91,7 +91,7 @@ If it won't matter, isn't controllable, doesn't align with your values, or is ab
   },
   {
     id: 'mm-values-003',
-    title: 'The Subtle Art of Not Trying',
+    title: 'The Backwards Law - Why Chasing Happiness Backfires',
     type: 'concept',
     duration: 10,
     xpReward: 100,

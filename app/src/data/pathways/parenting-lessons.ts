@@ -1071,7 +1071,7 @@ Once the child feels heard: "What do you think you could do?" or "What would hel
   },
   {
     id: 'par-018',
-    title: 'How to Talk So Kids Will Listen',
+    title: 'Communication That Turns Battles into Cooperation',
     type: 'concept',
     duration: 12,
     xpReward: 100,

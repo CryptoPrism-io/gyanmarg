@@ -200,7 +200,7 @@ Understanding this loop allows you to diagnose any habit and intervene at any st
   },
   {
     id: 'mm-habits-004',
-    title: 'Make It Obvious - The Power of Environment Design',
+    title: 'Environment Design - Putting Good Habits in Plain Sight',
     type: 'concept',
     duration: 13,
     xpReward: 120,
@@ -278,7 +278,7 @@ People with "good self-control" are often just better at structuring their lives
   },
   {
     id: 'mm-habits-005',
-    title: 'Make It Attractive - Temptation Bundling',
+    title: 'Temptation Bundling - Pairing Needs with Wants',
     type: 'concept',
     duration: 12,
     xpReward: 110,
@@ -354,7 +354,7 @@ Modern society is filled with exaggerated versions of natural rewards (junk food
   },
   {
     id: 'mm-habits-006',
-    title: 'Make It Easy - The Two-Minute Rule',
+    title: 'The Two-Minute Rule - Lowering the Friction to Start',
     type: 'concept',
     duration: 11,
     xpReward: 110,
@@ -435,7 +435,7 @@ Get your reps in. Standardize before you optimize.`,
   },
   {
     id: 'mm-habits-007',
-    title: 'Make It Satisfying - The Power of Immediate Rewards',
+    title: 'Immediate Rewards - Why Habits Need Instant Satisfaction',
     type: 'concept',
     duration: 12,
     xpReward: 115,
