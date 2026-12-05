@@ -126,7 +126,8 @@ export default function Feed({ moduleId, lesson, cards, onComplete }: ReaderLayo
           }
         }
       },
-      { root: scroller.current },
+      // A fast fling can carry the 1px end marker past the screen between two frames, so everything above the screen counts as read.
+      { root: scroller.current, rootMargin: '1000000px 0px 0px 0px' },
     );
     scroller.current.querySelectorAll('[data-lesson-end]').forEach((el) => observer.observe(el));
     return () => observer.disconnect();
