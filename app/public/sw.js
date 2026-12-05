@@ -144,7 +144,8 @@ self.addEventListener('fetch', (event) => {
   if (url.protocol !== 'https:' && url.protocol !== 'http:') return;
   const sameOrigin = url.origin === self.location.origin;
 
-  if (request.mode === 'navigate' && sameOrigin) {
+  // Share pages (/s/...) are static files with their own link-preview tags, never the app shell.
+  if (request.mode === 'navigate' && sameOrigin && !url.pathname.startsWith('/s/')) {
     event.respondWith(navigation(request));
     return;
   }

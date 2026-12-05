@@ -47,6 +47,9 @@ const filesOf = (test) => Object.entries(manifest).filter(([key]) => test.test(k
 const quiz = filesOf(QUIZ).sort();
 const covers = filesOf(COVER).sort();
 
+// Share pages (public/s/, about 8 MB of link-preview images) are for crawlers and are never precached.
+if ([...files].some((f) => f.startsWith('s/') || f.includes('/s/'))) throw new Error('gen-precache: share pages under /s/ must not be precached');
+
 const rank = (f) => (core.has(f) ? 0 : /\.(js|css)$/.test(f) ? 1 : covers.includes(f) ? 2 : 3);
 const assets = [...files].sort((a, b) => rank(a) - rank(b) || a.localeCompare(b));
 const coreList = [...core].filter((f) => files.has(f)).sort();
