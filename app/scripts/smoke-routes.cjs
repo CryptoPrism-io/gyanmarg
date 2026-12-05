@@ -5,9 +5,10 @@
 // Settings: each preset applied reads back as itself, search filters the index, and the danger-zone reset asks before erasing.
 // Then the You screen in Night and Sepia: a seeded month of reading (opened from the header pill, Review 5, a path pick) and a new reader.
 // Then every Library view at 390, 440 and 1440: all 72 modules with whole titles, 44px targets, filters, the remembered view, auto.
-// Fails on any page error. Optional third argument: a directory for screenshots. --modes runs only the reading modes, --you only the You screen, --library only the Library.
+// Badges: a seeded finished module and streak on the Badges tab (earned and locked counts, Share, phone width), and a first lesson's end card line.
+// Fails on any page error. Optional third argument: a directory for screenshots. --modes runs only the reading modes, --you only the You screen, --library only the Library, --gamify only badges.
 //   npm run build && npx vite preview --port 4173
-//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library]
+//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library | --gamify]
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -18,6 +19,7 @@ const SHOTS = args[1];
 const ONLY_MODES = process.argv.includes('--modes');
 const ONLY_YOU = process.argv.includes('--you');
 const ONLY_LIBRARY = process.argv.includes('--library');
+const ONLY_GAMIFY = process.argv.includes('--gamify');
 const WIDTHS = [
   { name: 'desktop', viewport: { width: 1440, height: 900 }, isMobile: false },
   { name: 'phone', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
@@ -734,8 +736,102 @@ async function checkYou(browser, w) {
   }
 }
 
+/** Every lesson of temple-science (the smallest module) read at 13:00 on the last few days, and a three-day streak. Synthetic, for the smoke only. */
+function finishedModuleProgress() {
+  const now = Date.now();
+  const ids = lessonIdsOf('temple-science');
+  const sessions = ids.map((lessonId, i) => {
+    const start = new Date(now - (3 - Math.floor(i / 5)) * DAY_MS);
+    start.setHours(13, i, 0, 0);
+    return {
+      lessonId, moduleId: 'temple-science', startedAt: start.toISOString(), endedAt: new Date(start.getTime() + 300_000).toISOString(),
+      activeSeconds: 300, cardsSeen: 10, totalCards: 10, mode: 'reels', completed: true, wordsRead: 1000,
+    };
+  });
+  const today = new Date(now).toISOString().slice(0, 10);
+  return {
+    lessons: ids.length,
+    seed: JSON.stringify({
+      state: {
+        completed: ids, xp: ids.length * 50, level: 2, streak: { current: 3, longest: 3, lastActiveDate: today }, lastRead: null,
+        starredCards: [], bookmarks: [], readingLog: { sessions, rollups: [], rolledBefore: null }, reviewedAt: {},
+      },
+      version: 2,
+    }),
+  };
+}
+
+const GAMIFY_WIDTHS = [WIDTHS[0], { name: 'phone-375', viewport: { width: 375, height: 740 }, isMobile: true, hasTouch: true }];
+const EXPECT_EARNED = ['first-page', 'streak-3', 'lessons-10', 'module-temple-science'];
+
+/** Badges: the shelf on You from a seeded finished module, then the end card line a first lesson earns. */
+async function checkGamify(browser, w) {
+  const tag = (msg) => `[${w.name} badges] ${msg}`;
+  const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce' });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+
+  const { seed, lessons } = finishedModuleProgress();
+  await page.goto(BASE + '/');
+  await page.evaluate((s) => {
+    localStorage.clear();
+    localStorage.setItem('gyanmarg-progress', s);
+  }, seed);
+  await page.goto(BASE + '/you?tab=badges');
+  const shelf = page.getByTestId('badges');
+  await shelf.waitFor({ timeout: 10000 });
+  check((await page.getByTestId('you-tab-badges').getAttribute('aria-selected')) === 'true', tag('?tab=badges opens the Badges tab'));
+  const earned = await page.getByTestId('badge-earned').evaluateAll((els) => els.map((e) => e.dataset.badge));
+  const locked = await page.getByTestId('badge-locked').count();
+  check(EXPECT_EARNED.every((id) => earned.includes(id)) && earned.length === EXPECT_EARNED.length, tag(`earned: ${earned.join(', ')}`));
+  check(locked > 30 && Number(await shelf.getAttribute('data-locked')) === locked, tag(`the rest are locked (${locked})`));
+  const hundred = (await page.locator('[data-testid="badge-locked"][data-badge="lessons-100"]').textContent()).replace(/\s+/g, ' ');
+  check(hundred.includes(`${lessons} of 100 lessons`), tag(`a locked badge shows its progress (${hundred.trim()})`));
+  check((await page.getByTestId('badge-share').count()) === earned.length, tag('every earned badge has a Share button'));
+  const plate = await page.locator('[data-testid="badge-earned"][data-badge="module-temple-science"] img').getAttribute('src');
+  check(/temple-science-(dark|light)/.test(plate || ''), tag(`the module badge uses its cover plate (${plate})`));
+  await page.waitForFunction((n) => Object.keys(JSON.parse(localStorage.getItem('gyanmarg-badges') || '{"state":{"earnedAt":{}}}').state.earnedAt).length === n, EXPECT_EARNED.length, { timeout: 5000 }).catch(() => {});
+  const stamped = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-badges') || 'null'));
+  check(stamped && Object.keys(stamped.state.earnedAt).sort().join() === [...EXPECT_EARNED].sort().join(), tag(`earned dates are stored under gyanmarg-badges (${stamped ? Object.keys(stamped.state.earnedAt).join(', ') : 'none'})`));
+  await page.locator('[data-testid="badge-earned"][data-badge="module-temple-science"] [data-testid="badge-share"]').click();
+  const fit = await page.evaluate(() => ({ page: document.scrollingElement.scrollWidth, view: innerWidth }));
+  check(fit.page <= fit.view, tag(`no sideways scroll (${fit.page} in ${fit.view})`));
+  const small = await page.$$eval('[role="tabpanel"] button, [role="tablist"] button', (els) =>
+    els.filter((e) => { const r = e.getBoundingClientRect(); return r.width > 1 && (r.width < 44 || r.height < 44); }).map((e) => e.textContent.trim()));
+  check(small.length === 0, tag(`tabs and Share buttons are at least 44px (${small.join(', ') || 'none smaller'})`));
+  await shot(page, w.name, 'badges');
+
+  for (const celebrations of [false, true]) {
+    await page.goto(BASE + '/');
+    await setPrefs(page, { celebrations });
+    await page.goto(BASE + '/m/stoicism/stoic-001');
+    await readToEnd(page);
+    const line = page.getByTestId('end-badge');
+    const shown = await line.waitFor({ timeout: 5000 }).then(() => true, () => false);
+    const text = shown ? (await line.textContent()).replace(/\s+/g, ' ') : '';
+    check(shown && text.includes('Badge earned: First page'), tag(`a first lesson's end card says "Badge earned: First page" (celebrations ${celebrations ? 'on' : 'off'}; ${text.trim()})`));
+    check((await page.getByTestId('end-badge-share').count()) === 1, tag('the badge line has a Share button'));
+    check(await visible(page, 'next-stop'), tag('the next stop stays on screen with the badge line'));
+    await shot(page, w.name, `end-badge-${celebrations ? 'celebrate' : 'quiet'}`);
+  }
+  await page.goto(BASE + '/m/stoicism/stoic-002');
+  await readToEnd(page);
+  await page.waitForTimeout(800);
+  check((await page.getByTestId('end-badge').count()) === 0, tag('a second lesson that earns nothing shows no badge line'));
+
+  check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+  await ctx.close();
+}
+
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome' });
+  if (ONLY_GAMIFY) {
+    for (const w of GAMIFY_WIDTHS) await checkGamify(browser, w);
+    await browser.close();
+    console.log(failures ? `${failures} FAILED` : 'smoke passed');
+    process.exit(failures ? 1 : 0);
+  }
   if (!ONLY_MODES && !ONLY_YOU) await checkLibrary(browser);
   if (ONLY_LIBRARY) {
     await browser.close();

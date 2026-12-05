@@ -8,6 +8,8 @@ export const KEYS = {
   habits: 'gyanmarg-habits',
   /** 'on' while this device is signed in, 'off' after sign-out. Decides whether the sync code loads at boot. */
   sync: 'gyanmarg-sync',
+  /** When each badge was first earned. Badges are derived from progress, so this key only remembers dates. */
+  badges: 'gyanmarg-badges',
 } as const;
 
 /** Version 2 added the reading log and review dates. */

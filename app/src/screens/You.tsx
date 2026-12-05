@@ -1,14 +1,24 @@
-import { useRef, type KeyboardEvent } from 'react';
+import { lazy, Suspense, useEffect, useRef, type KeyboardEvent } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useInsights } from '@/lib/insights/useInsights';
 import { PathTab } from './you/PathTab';
 import { ReadingTab } from './you/ReadingTab';
 import { RememberTab } from './you/RememberTab';
 
+const LazyBadges = lazy(() => import('@/gamify/BadgesTab'));
+function BadgesTab() {
+  return (
+    <Suspense fallback={null}>
+      <LazyBadges />
+    </Suspense>
+  );
+}
+
 const TABS = [
   { id: 'reading', name: 'Reading', Panel: ReadingTab },
   { id: 'remember', name: 'Things to remember', Panel: RememberTab },
   { id: 'path', name: 'Your path', Panel: PathTab },
+  { id: 'badges', name: 'Badges', Panel: BadgesTab },
 ] as const;
 
 /** The reader's ledger: what they read, what to remember, and where to go next. The tab lives in the URL, so Back returns to it. */
@@ -18,6 +28,10 @@ export function You() {
   const tab = TABS[at];
   const insights = useInsights(tab.id === 'remember');
   const buttons = useRef<(HTMLButtonElement | null)[]>([]);
+  // Badges earned since the last check (a feed read, a review round, a sync) are stamped when You opens.
+  useEffect(() => {
+    import('@/gamify/store').then((m) => m.checkBadges(), () => {});
+  }, []);
 
   const select = (i: number) => setParams(i === 0 ? {} : { tab: TABS[i].id }, { replace: true });
   const onKey = (e: KeyboardEvent) => {
