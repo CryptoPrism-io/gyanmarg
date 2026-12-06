@@ -86,7 +86,7 @@ function Saved({ x }: TabProps) {
             {q.content}
             <cite className="mt-1 block text-[15px] not-italic text-ink-2">{q.title || moduleTitle(q.moduleId)}</cite>
           </blockquote>
-          <ShareButton label="Share this quote" onClick={() => openShare({ kind: 'quote', text: q.content, author: q.title || undefined, source: moduleTitle(q.moduleId), moduleId: q.moduleId })} />
+          <ShareButton label="Share this quote" onClick={() => openShare({ kind: 'quote', text: q.content, author: q.title || undefined, source: moduleTitle(q.moduleId), moduleId: q.moduleId, lessonId: q.lessonId })} />
         </div>
       ))}
       {others.map((g) => (
@@ -99,7 +99,7 @@ function Saved({ x }: TabProps) {
                   <span className="row-title block text-[16px] text-ink">{c.title}</span>
                   <span className="mt-0.5 line-clamp-2 block text-[15px] text-ink-2">{c.content}</span>
                 </Link>
-                <ShareButton label={`Share “${c.title}”`} onClick={() => openShare({ kind: 'quote', text: c.content, author: c.title || undefined, source: g.title, moduleId: c.moduleId })} />
+                <ShareButton label={`Share “${c.title}”`} onClick={() => openShare({ kind: 'quote', text: c.content, author: c.title || undefined, source: g.title, moduleId: c.moduleId, lessonId: c.lessonId })} />
               </li>
             ))}
           </ul>

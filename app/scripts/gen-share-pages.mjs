@@ -1,7 +1,10 @@
 // Writes the static share pages Facebook and WhatsApp read for link previews: public/s/<slug>/index.html with
 // og: and twitter: tags, and a 1200x630 og.jpg beside it, drawn by Playwright from the app's own link card
 // (src/share/cards.ts). One page per readable module's "finished" badge, plus a generic "read". A person who
-// opens the page is sent on into the app with a script; crawlers stay on it and read the tags.
+// opens the page is sent on into the app with a script; crawlers stay on it and read the tags. An invite link
+// (src/share/invite.ts) carries a query: the page forwards it to the app's /invite route, adding the page's module
+// as m when the query has none, so the lesson opens with the sharer's banner. Without a query it opens the module.
+// No og:url: Facebook would treat it as the canonical link and drop the invite's query from the post.
 // The pages are committed; re-run after adding a module. Imports .ts files, so it needs Node 22.18+.
 //   node scripts/gen-share-pages.mjs           write every page and image
 //   node scripts/gen-share-pages.mjs --check   fail if a page or image is missing
@@ -38,6 +41,7 @@ const pages = [
     return {
       slug: `finished-${m.id}`,
       to: `/m/${m.id}`,
+      moduleId: m.id,
       title: `I finished ${m.title} on Polymind`,
       description: `${n} short lessons on ${m.title}, about ${hours} hours of reading. Free to read on Polymind, no sign-up.`,
       card: {
@@ -55,7 +59,6 @@ const pages = [
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
 function pageHtml(p) {
-  const url = `${SITE}/s/${p.slug}/index.html`;
   const image = `${SITE}/s/${p.slug}/og.jpg`;
   return `<!doctype html>
 <html lang="en">
@@ -68,7 +71,6 @@ function pageHtml(p) {
 <meta property="og:site_name" content="Polymind">
 <meta property="og:title" content="${esc(p.title)}">
 <meta property="og:description" content="${esc(p.description)}">
-<meta property="og:url" content="${url}">
 <meta property="og:image" content="${image}">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -79,7 +81,7 @@ function pageHtml(p) {
 <meta name="twitter:description" content="${esc(p.description)}">
 <meta name="twitter:image" content="${image}">
 <meta name="theme-color" content="#F2EADB">
-<script>location.replace(${JSON.stringify(`${p.to}?ref=share`)});</script>
+<script>(function(){var q=location.search;if(q.length>1){var p=new URLSearchParams(q);${p.moduleId ? `if(!p.has('m'))p.set('m',${JSON.stringify(p.moduleId)});` : ''}location.replace('/invite?'+p.toString()+location.hash)}else location.replace(${JSON.stringify(`${p.to}?ref=share`)})})();</script>
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F2EADB;color:#33281D;font:18px/1.5 Georgia,serif}a{color:#25594F}</style>
 </head>
 <body>
