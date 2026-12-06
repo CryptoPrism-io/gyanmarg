@@ -23,9 +23,6 @@ export const PALETTE_LABEL: Record<Palette, string> = {
   'hc-light': 'High contrast light',
 };
 
-/** @deprecated Compat for Settings and the Aa sheet until feat/settings-v2 lands. Delete with that merge. */
-export const THEME_LABEL = { light: 'Light', auto: 'Auto', dark: 'Dark' } as const;
-
 export const themeOf = (p: Palette): Theme => (isLightPalette(p) ? 'light' : 'dark');
 
 const FONT_STACK: Record<ReadingFont, string> = {

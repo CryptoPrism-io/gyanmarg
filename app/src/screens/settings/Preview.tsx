@@ -1,5 +1,4 @@
-import { useState, type CSSProperties, type ReactNode } from 'react';
-import { ChevronDown } from 'lucide-react';
+import type { CSSProperties, ReactNode } from 'react';
 import { usePathway } from '@/hooks/usePathway';
 import { usePrefs } from '@/state/prefs';
 import { useProgress } from '@/state/progress';
@@ -21,7 +20,6 @@ export function Preview() {
   const r = usePrefs((s) => s.reader);
   const streak = useProgress((s) => liveStreak(s.streak, new Date()));
   const pathway = usePathway(MODULE);
-  const [open, setOpen] = useState(false);
   const lesson = pathway.levels?.flatMap((l) => l.lessons).find((l) => l.id === LESSON);
   const paragraphs = lesson ? lesson.content.mainContent.split(/\n{2,}/).filter((p) => !p.startsWith('#')).slice(0, 3) : [];
   const sw = PALETTE_INFO[r.palette].swatch;
@@ -30,18 +28,14 @@ export function Preview() {
   const stats = [r.showXp && lesson ? `+${lesson.xpReward} XP` : null, r.showStreak ? `${streak}-day streak` : null].filter(Boolean).join(' · ');
 
   return (
-    <aside aria-label="Preview" className="lg:sticky lg:top-6">
-      <button type="button" aria-expanded={open} aria-controls="settings-preview" onClick={() => setOpen(!open)}
-        className="flex min-h-11 w-full items-center justify-between font-sans text-sm text-ink-2 lg:hidden">
-        {open ? 'Hide preview' : 'Show preview'} <ChevronDown size={16} aria-hidden className={open ? 'rotate-180' : ''} />
-      </button>
+    <aside aria-label="Preview" className="mb-7">
       <div id="settings-preview" data-testid="settings-preview" data-palette={r.palette}
-        className={`${open ? 'block' : 'hidden'} overflow-hidden rounded-md border lg:block`} style={{ background: sw.bg, color: sw.body, borderColor: sw.rule }}>
+        className="overflow-hidden border" style={{ background: sw.bg, color: sw.body, borderColor: sw.rule }}>
         <div className="flex items-center justify-between gap-2 border-b px-4 py-2 font-sans text-[12px]" style={{ borderColor: sw.rule, color: sw.soft }}>
           <span>Preview · {READER_MODE_INFO[r.mode].name}</span>
           <span>{PALETTE_INFO[r.palette].name} · {FONT_INFO[r.font].name}</span>
         </div>
-        <div tabIndex={0} role="region" aria-label="Lesson preview" className="relative max-h-[38vh] overflow-y-auto focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--pm-accent)] px-5 py-6 lg:max-h-[calc(100dvh-10rem)]">
+        <div tabIndex={0} role="region" aria-label="Lesson preview" className="relative max-h-[230px] overflow-y-auto px-5 py-5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--pm-accent)] md:max-h-[300px]">
           <div style={{ fontFamily: FONT_INFO[r.font].stack, fontSize: scaled(BODY_PX), lineHeight: r.lineHeight, letterSpacing: `${r.letterSpacing}em`, maxWidth: `${MEASURE_INFO[r.measure].ch}ch` }} className="mx-auto">
             <p className="mb-2 font-sans text-[12px]" style={{ color: sw.accent }}>Stoicism · Lesson 1</p>
             <h2 className="mb-3 font-medium" style={{ color: sw.head, fontSize: scaled(24), lineHeight: 1.25 }}>{lesson?.title ?? 'Loading the lesson…'}</h2>
