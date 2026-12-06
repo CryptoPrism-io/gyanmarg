@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { LogIn, LogOut, RefreshCw, Trophy, UserRound } from 'lucide-react';
+import { appleSignIn } from '@/native/platform';
 import { isSyncConfigured } from '@/sync/session';
 import { initialOf, nameOf, useAccount } from '@/sync/useAccount';
 
@@ -38,6 +39,14 @@ export function AccountButton() {
   if (!isSyncConfigured) return null;
 
   const { user, busy, warm } = account;
+  if (!user && account.signedOut && appleSignIn) {
+    // Apple asks that its sign-in is offered beside Google's, so the top bar opens the card that has both.
+    return (
+      <Link to="/settings" data-testid="nav-sign-in" aria-label="Sign in to sync your progress and join a league" className="icon-btn shrink-0">
+        <LogIn size={19} strokeWidth={1.6} aria-hidden />
+      </Link>
+    );
+  }
   if (!user && account.signedOut) {
     return (
       <button

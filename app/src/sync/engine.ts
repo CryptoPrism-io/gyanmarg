@@ -2,7 +2,8 @@ import { KEYS } from '@/state/keys';
 import { useProgress, progressData } from '@/state/progress';
 import { usePrefs, prefsData } from '@/state/prefs';
 import { fetchCloudDoc, writeCloudDoc } from './api';
-import { onUserChange, signInWithGoogle, signOut as firebaseSignOut } from './firebase';
+import { onUserChange, signInWith, signOut as firebaseSignOut } from './firebase';
+import type { SignInProvider } from './nativeSignIn';
 import { getSession, setSession } from './session';
 import { planSync } from './wire';
 
@@ -112,10 +113,10 @@ export function start(): void {
   });
 }
 
-export async function signIn(): Promise<void> {
+export async function signIn(provider: SignInProvider = 'google'): Promise<void> {
   setSession({ error: null });
   try {
-    await signInWithGoogle();
+    await signInWith(provider);
   } catch (error) {
     setSession({ status: 'error', error: error instanceof Error ? error.message : 'Sign-in failed' });
   }
