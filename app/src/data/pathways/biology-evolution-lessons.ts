@@ -1169,7 +1169,7 @@ A critical concept in ecology is the efficiency of energy transfer between troph
 This significant energy loss explains why there are fewer organisms at higher trophic levels and why food chains rarely extend beyond four or five levels. An **energy pyramid** visually represents this, showing a broad base of producers supporting progressively smaller populations of consumers. Understanding energy flow is vital for comprehending ecosystem structure and function, and the impacts of human activities on these delicate balances.
 
 **Key Takeaway**: Energy flows through ecosystems from producers to various levels of consumers, with approximately 90% of energy lost at each trophic transfer, limiting the length of food chains and the biomass at higher trophic levels.`,
-      keyTakeaway: 'Explore the fundamental concepts of ecosystems, their components, and the science of ecology, understanding how life interacts with its environment.',
+      keyTakeaway: 'Energy enters an ecosystem through producers and moves up through consumers along food chains and food webs. Only about 10% of the energy at one trophic level passes to the next, which limits how long food chains can be.',
       actionItem: 'Draw a food web for a local ecosystem you are familiar with (e.g., a garden, a pond, or a forest). Identify at least three trophic levels and show how different organisms are interconnected.',
     },
   },
@@ -1216,7 +1216,7 @@ Water is essential for all known life forms and continuously moves through the E
 Human activities, such as deforestation, burning fossil fuels, and excessive use of nitrogen-based fertilizers, have profoundly altered these cycles, leading to issues like climate change and eutrophication. Understanding these cycles is crucial for managing our planet's resources sustainably.
 
 **Key Takeaway**: Biogeochemical cycles, including the carbon, nitrogen, and water cycles, continuously move essential elements through Earth's living and non-living components, making them available for life and susceptible to human impact.`,
-      keyTakeaway: 'Understand how energy moves through ecosystems via food chains and complex food webs, and the implications of energy transfer efficiency.',
+      keyTakeaway: 'Unlike energy, which flows through an ecosystem and is lost as heat, nutrients are recycled. Carbon, nitrogen and water move again and again between living things and the air, water, soil and rock.',
       actionItem: 'Research how a specific human activity (e.g., agriculture, industrial pollution, deforestation) impacts either the carbon or nitrogen cycle in your local region or globally. Jot down 2-3 key findings.',
     },
   },
@@ -1257,7 +1257,7 @@ Aquatic biomes are classified by factors like salinity, water depth, and flow.
 Understanding biomes helps us appreciate the vast diversity of life on Earth and how different environmental conditions lead to unique adaptations and communities. The distribution of biomes is heavily influenced by global climate patterns, which are themselves subject to change due to human activities.
 
 **Key Takeaway**: Biomes are large-scale ecological regions defined by characteristic climate (temperature and precipitation) and dominant vegetation, shaping the unique communities of life found across terrestrial and aquatic environments.`,
-      keyTakeaway: 'Explore the vital biogeochemical cycles of carbon, nitrogen, and water, understanding how these essential nutrients move through living and non-living components of Earth.',
+      keyTakeaway: 'A biome is a large region with a similar climate, plants and animals. Temperature and rainfall decide what can live in a biome, which is why the world divides into rainforests, deserts, grasslands, forests and distinct aquatic zones.',
       actionItem: 'Choose two distinct biomes (e.g., tropical rainforest and desert, or tundra and temperate forest). Research and list three key adaptations that plants or animals have developed to survive the specific conditions of each biome.',
     },
   },
@@ -1296,7 +1296,7 @@ Ecosystems are not static; they are constantly changing in response to disturban
 Understanding both keystone species and ecological succession is crucial for conservation efforts and for predicting how ecosystems will respond to natural and human-induced changes.
 
 **Key Takeaway**: Keystone species have a disproportionately large impact on their ecosystems, while ecological succession describes the dynamic process of community change and development following disturbances, either on new land (primary) or disturbed land with existing soil (secondary).`,
-      keyTakeaway: 'Discover the major terrestrial and aquatic biomes, understanding how climate and geography shape distinct ecological communities across the globe.',
+      keyTakeaway: 'A keystone species has an effect on its ecosystem far larger than its numbers, and losing one can set off a trophic cascade. After a disturbance, communities rebuild over time through ecological succession.',
       actionItem: 'Imagine a forest fire has cleared a large area of a temperate forest. Describe the likely stages of secondary succession that would occur over the next 100 years, including the types of organisms you would expect to see at each stage.',
     },
   },
@@ -1334,7 +1334,7 @@ Beyond their intrinsic value, healthy ecosystems provide countless benefits to h
 The degradation of biodiversity through habitat loss, pollution, climate change, and overexploitation directly threatens the provision of these essential services. Valuing and protecting biodiversity is therefore not just an environmental concern, but a matter of human survival and prosperity.
 
 **Key Takeaway**: Biodiversity, encompassing genetic, species, and ecosystem diversity, is fundamental to ecosystem health and provides essential ecosystem services—provisioning, regulating, cultural, and supporting—that are critical for human well-being.`,
-      keyTakeaway: 'Investigate the critical roles of keystone species in maintaining ecosystem stability and the dynamic process of ecological succession after disturbances.',
+      keyTakeaway: 'Biodiversity exists at three levels: genes, species and ecosystems. Higher biodiversity generally makes ecosystems more stable and resilient, and healthy ecosystems provide services that human well-being depends on.',
       actionItem: 'Identify a natural area near you (a park, forest, river, or even a large garden). List at least one example of each of the four types of ecosystem services (provisioning, regulating, cultural, supporting) that this area provides to its surroundings or to people.',
     },
   },
@@ -1371,7 +1371,7 @@ Understanding these impacts highlights the critical need for **conservation biol
 The future of Earth's ecosystems, and indeed our own species, depends on our collective ability to recognize our impact and commit to sustainable practices. Each of us has a role to play in fostering a respectful and harmonious relationship with the natural world.
 
 **Key Takeaway**: Human activities profoundly impact ecosystems through habitat destruction, pollution, climate change, overexploitation, and invasive species, necessitating urgent global conservation efforts and a shift towards sustainable practices to protect biodiversity and ecosystem services.`,
-      keyTakeaway: 'Explore the concept of biodiversity, its various levels, and the invaluable services that healthy ecosystems provide to human well-being.',
+      keyTakeaway: 'Habitat loss, pollution, climate change, overexploitation and invasive species are reshaping the planet\'s ecosystems, with habitat loss the leading cause of biodiversity loss. Protecting biodiversity calls for conservation and more sustainable ways of living.',
       actionItem: 'Research a current environmental issue or conservation project in your country or region. How does it relate to the concepts of human impact and biodiversity discussed in this lesson? Consider writing a short paragraph about what you learned.',
     },
   },
@@ -1415,7 +1415,7 @@ Based on your analysis, consider what actions could be taken to restore and prot
 This exercise demonstrates that real-world ecological challenges are multifaceted, requiring a holistic understanding of ecosystems and the application of diverse ecological principles.
 
 **Key Takeaway**: Complex ecological challenges like wetland degradation require a holistic analysis of interconnected factors—including nutrient cycles, food webs, ecosystem services, and human impacts—to develop effective and sustainable conservation and restoration solutions.`,
-      keyTakeaway: 'Reflect on the profound impacts human activities have on global ecosystems and consider the importance of conservation strategies for a sustainable future.',
+      keyTakeaway: 'Real ecological problems, like a wetland under threat, have causes that feed each other. Solving such problems means looking at nutrient cycles, food webs, ecosystem services and human impact together, and fixing root causes rather than symptoms.',
       actionItem: 'Based on the challenge scenario, draft a short proposal (3-5 sentences) outlining three specific actions that could be taken to address the issues in the coastal wetland, justifying each action with an ecological principle learned in this level.',
     },
   },
@@ -2707,7 +2707,7 @@ As we've explored the incredible possibilities of de-extinction, designer organi
 Ultimately, the future of life is not solely a scientific or technological challenge; it is a profoundly moral one. Our ability to shape life carries an unprecedented responsibility to consider the long-term consequences, engage in open ethical debate, and ensure that our innovations serve the well-being of all life, both current and future.
 
 **Key Takeaway**: Humanity's increasing power to shape life through de-extinction, genetic engineering, and the creation of artificial life demands rigorous ethical reflection on ecological impacts, societal equity, potential harms, and our fundamental responsibilities to all forms of life.`,
-      keyTakeaway: 'Explore the concepts of artificial life (alife), synthetic biology, and post-biological evolution, examining how technology could redefine and extend the boundaries of life.',
+      keyTakeaway: 'Our growing power to reshape life, through de-extinction, gene editing and designer organisms, comes with real ethical responsibilities. Reshaping life responsibly means weighing the benefits against possible harms to ecosystems and people, and against what else the effort could have protected.',
       actionItem: 'Consider the ethical implications of "designer babies" created using CRISPR technology. Write down two arguments in favor of allowing it for disease prevention and two arguments against it for trait enhancement, explaining your reasoning for each.',
     },
   },

@@ -768,7 +768,7 @@ The key is that these inboxes must be **trusted** and **regularly emptied**. If 
 By mastering the art of capture, you create a psychological "parking lot" for all your commitments, freeing your mind to concentrate fully on the task at hand, knowing that nothing important will be forgotten.
 
 **Key Takeaway**: The Capture phase of GTD involves rigorously collecting every thought, task, and commitment into a trusted, external inbox to clear your mind and prevent cognitive overload.`,
-      keyTakeaway: 'Discover the foundational principles of Getting Things Done (GTD), a renowned productivity methodology by David Allen, designed to bring clarity and control to your work and life.',
+      keyTakeaway: 'If it has your attention, get it out of your head and into a trusted inbox. Your working memory can hold only a few things, and an inbox works only if you trust it and empty it regularly.',
       actionItem: 'Identify at least two different "inboxes" you can use for capturing (e.g., email, a physical notebook, a digital note app). Then, spend 10 minutes doing a brain dump, capturing everything that has your attention into one of these inboxes.',
     },
   },
@@ -801,7 +801,7 @@ David Allen emphasizes that you must process your inboxes regularly and complete
 By consistently applying this clarification process, you transform a chaotic collection of "stuff" into clearly defined, actionable steps or organized information. This systematic approach reduces mental burden because your brain no longer has to constantly re-evaluate what each item means; the decision has already been made and recorded. This clarity is what allows you to move confidently into the next phases of organizing and engaging.
 
 **Key Concept**: The Clarify phase involves processing each captured item through a decision tree: determine if it's actionable, define the desired outcome, and identify the very next physical action, utilizing the "Two-Minute Rule" for quick tasks.`,
-      keyTakeaway: 'Learn the crucial first step of GTD: capturing everything that has your attention into a trusted ',
+      keyTakeaway: 'Process your inbox one item at a time and ask whether each one is actionable. If not, trash it, file it as reference or put it on a Someday/Maybe list; if so, decide what done looks like and the very next physical action.',
       actionItem: 'Take 5 items from your captured list (from the previous lesson\'s action item). For each item, ask yourself: "What is it?" and "Is it actionable?" If actionable, determine the "desired outcome" and the "very next physical action." If not actionable, decide if it\'s trash, reference, or someday/maybe.',
     },
   },
@@ -836,7 +836,7 @@ The primary categories for organized items are:
 The beauty of context-based lists, as highlighted by cognitive psychology, is that they reduce decision fatigue. When you're ready to work, you don't have to decide *what* to do; you simply look at the list relevant to your current context and choose from pre-clarified options. This minimizes friction and helps you get into action quicker and more efficiently.
 
 **Key Concept**: The Organize phase of GTD involves categorizing clarified items into specific lists (Projects, Next Actions by Context, Calendar, Waiting For, Someday/Maybe, Reference) to ensure they are easily accessible and actionable based on your current environment and resources.`,
-      keyTakeaway: 'Dive into the GTD Clarify phase, where you process captured items to determine their meaning, actionability, and the very next physical action required.',
+      keyTakeaway: 'Organize what you have clarified into a projects list and next-action lists sorted by context, the tools, places or people a task needs, so wherever you are you see only what you can do there.',
       actionItem: 'Create at least three context-based next action lists (e.g., @Computer, @Calls, @Home). Then, take 5-10 next actions you\'ve clarified and assign them to the appropriate context lists. Try to think of actions you can genuinely do in those contexts.',
     },
   },
@@ -872,7 +872,7 @@ The concept of Inbox Zero, popularized by Merlin Mann, aligns perfectly with GTD
 **Why this works**: By systematically processing each email, you ensure that every message is either dealt with, filed for reference, or converted into a concrete, organized next action in your trusted system. This eliminates the mental overhead of constantly re-reading or remembering emails, allowing you to focus on your actual work. Regular processing (daily, or even multiple times a day) prevents the inbox from becoming overwhelming again.
 
 **Key Takeaway**: Achieving Inbox Zero with GTD involves systematically processing each email by asking "Is it actionable?", applying the Two-Minute Rule, and then deleting, archiving, deferring to a next action list (with context), delegating, or calendaring the item.`,
-      keyTakeaway: 'Effectively organizing clarified actions and projects using GTD\'s reference, project, and context lists ensures nothing falls through the cracks.',
+      keyTakeaway: 'Inbox Zero means a clear mind, not just an empty inbox. Process email one message at a time: if it isn\'t actionable, delete or file it; if it is, do it now when it takes under two minutes, or delegate it, schedule it or put it on a next-action list.',
       actionItem: 'Choose one email inbox (personal or work) and commit 15-20 minutes to applying the GTD Inbox Zero workflow. Process as many emails as you can, one by one, deciding if each is trash, reference, someday/maybe, or an actionable next step (and then adding it to your task manager or calendar).',
     },
   },
@@ -948,7 +948,7 @@ While GTD offers immense benefits, it's not without its challenges. The initial 
 Reflecting on these principles helps reinforce the profound shift GTD offers: from merely *doing* tasks to consciously *managing your commitments* and thereby managing your life with greater ease and effectiveness.
 
 **Key Takeaway**: GTD offers a path to "mind like water" by reducing stress, improving focus, and increasing confidence through a trusted system that externalizes commitments, though it requires consistent effort and overcoming common challenges like initial overwhelm and maintaining consistency.`,
-      keyTakeaway: 'Uncover the immense power of the GTD Weekly Review, the essential practice for maintaining system integrity, gaining perspective, and ensuring your actions align with your goals.',
+      keyTakeaway: 'Practised consistently, GTD leads to a mind like water: calm when nothing is happening, ready when something does. Keeping your commitments in a trusted system instead of your head lowers stress and frees attention for focus and new ideas.',
       actionItem: 'Identify one specific area of your life (e.g., email, personal projects, household chores) where you currently feel overwhelmed. Briefly describe how applying one or more GTD principles (Capture, Clarify, Organize) could help you gain clarity and reduce stress in that area.',
     },
   },
@@ -985,7 +985,7 @@ Allen also describes work as falling into three categories, which helps contextu
 A healthy balance of these three ensures your system remains dynamic and responsive. The "Engage" phase is where the rubber meets the road. It's the practical application of all the clarity and organization you've built. Without consistent engagement, even the most perfect GTD system is just a beautifully organized archive. This challenge encourages you to leverage your newly organized system to take decisive, effective action in your daily life.
 
 **Key Takeaway**: The Engage phase of GTD is about confidently choosing and executing actions from your organized lists using the Four Criteria Model (Context, Time, Energy, Priority) to ensure you're always working on the most appropriate task for any given moment.`,
-      keyTakeaway: 'Reflect on the transformative impact of the GTD methodology on mental clarity, stress reduction, and effective action, and consider common challenges and strategies for long-term success.',
+      keyTakeaway: 'Engage is where you do the work. Choose what to do in the moment by four criteria in order: context, time available, energy available, then priority.',
       actionItem: 'Look at your next action lists. Identify your current context (e.g., @Computer). Then, consider your available time and energy. From the tasks that fit, choose 3-5 next actions and commit to completing them within a set timeframe (e.g., the next hour or two).',
     },
   },

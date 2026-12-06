@@ -844,7 +844,7 @@ The concept of intrinsic value is central to **value investing**, where investor
 Estimating intrinsic value is more of an art than a precise science. It requires a deep understanding of the business, its industry, macroeconomic factors, and a healthy dose of critical thinking. No single method is perfect, and often analysts use a combination of approaches to triangulate a reasonable range of intrinsic value. The goal isn't to hit an exact number, but to determine whether the current market price offers a sufficient margin of safety relative to a conservative estimate of its true worth.
 
 **Key Takeaway**: Estimating intrinsic value is the core objective of fundamental analysis, involving methods like DCF, DDM, and multiples to determine a company's true worth and identify opportunities where the market price offers a "margin of safety."`,
-      keyTakeaway: 'Assessing earnings quality and identifying competitive moats are essential qualitative aspects of fundamental analysis that protect a company\'s long-term profitability.',
+      keyTakeaway: 'Intrinsic value is what a company is truly worth, independent of its market price. You estimate intrinsic value with methods like discounted cash flow, dividend discount and multiples, and buying below it gives you a margin of safety.',
       actionItem: 'Reflect on the challenges of intrinsic value estimation. Why do you think it\'s so difficult to arrive at a single, definitive intrinsic value for a company, and why is a "margin of safety" so important?',
     },
   },
