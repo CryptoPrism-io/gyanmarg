@@ -8,6 +8,7 @@ import { levelPlate } from '@/lib/levelPlates';
 import { loadQuizzes, quizIfLoaded, withQuiz, type Quiz } from '@/lib/quizzes';
 import { READER_LAYOUTS } from '@/reader/layouts';
 import { cardContext } from '@/reader/lessonSource';
+import { InviteBanner } from '@/reader/InviteBanner';
 import { QuickSettings } from '@/reader/QuickSettings';
 import { ReadingRuler } from '@/reader/ReadingRuler';
 import { ReelStack } from '@/reader/ReelStack';
@@ -18,6 +19,7 @@ import type { NextStop } from '@/reader/types';
 import { usePrefs } from '@/state/prefs';
 import { useProgress } from '@/state/progress';
 import { analytics } from '@/lib/analytics';
+import { clearLanding, landingFor } from '@/share/invite';
 import type { PathwayLesson, PathwayLevel } from '@/types';
 import { NotFound } from './NotFound';
 
@@ -144,6 +146,11 @@ const Lesson = memo(function Lesson({ moduleId, level, lesson, index, held, onPr
   const onComplete = useCallback(() => {
     completeLesson(lesson.id, lesson.xpReward);
     log.finished();
+    const landing = landingFor(lesson.id);
+    if (landing) {
+      analytics.track('invite_lesson_finished', { kind: landing.invite.kind });
+      clearLanding();
+    }
   }, [completeLesson, lesson.id, lesson.xpReward, log]);
 
   // The card the open layout is on, so switching modes mid-lesson opens the new one at the same card.
@@ -218,6 +225,7 @@ export function Reader() {
         </Link>
         <span aria-hidden data-testid="reader-progress" className="reader-progress" style={{ transform: `scaleX(${read})` }} />
       </div>
+      <InviteBanner key={lessonId} lessonId={lessonId} />
       <div className="relative min-h-0 flex-1">{body}</div>
     </div>
   );

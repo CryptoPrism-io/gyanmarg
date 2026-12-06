@@ -11,9 +11,10 @@
 // League: the League tab against a mocked /leagues/me (signed out, join, a full board, rename, leave, a 500 and offline, at 1440 and 375).
 // Sharing: the sheet from a saved card, the week and the quote of the day at 1440 and 375, PNG sizes, focus and Esc.
 // First run: the Library's opening for a new visitor, then the end card's Share this idea, home-screen line and short lesson.
-// Fails on any page error. Optional third argument: a directory for screenshots (and, with --share, the saved PNGs). --modes runs only the reading modes, --you only the You screen, --library only the Library, --gamify only badges, --league only the League tab, --share only sharing, --firstrun only the first visit, --settings only the settings tree.
+// Invite links: share pages with a query land on a lesson with the sharer's banner (names, bad numbers, missing lessons, returning readers, old links).
+// Fails on any page error. Optional third argument: a directory for screenshots (and, with --share, the saved PNGs). --modes runs only the reading modes, --you only the You screen, --library only the Library, --gamify only badges, --league only the League tab, --share only sharing, --firstrun only the first visit, --settings only the settings tree, --invite only invite links.
 //   npm run build && npx vite preview --port 4173
-//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library | --gamify | --league | --share | --firstrun | --settings]
+//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library | --gamify | --league | --share | --firstrun | --settings | --invite]
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -29,6 +30,7 @@ const ONLY_LEAGUE = process.argv.includes('--league');
 const ONLY_SHARE = process.argv.includes('--share');
 const ONLY_FIRSTRUN = process.argv.includes('--firstrun');
 const ONLY_SETTINGS = process.argv.includes('--settings');
+const ONLY_INVITE = process.argv.includes('--invite');
 const WIDTHS = [
   { name: 'desktop', viewport: { width: 1440, height: 900 }, isMobile: false },
   { name: 'phone', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
@@ -1271,6 +1273,127 @@ async function checkShare(browser, w) {
 }
 
 /**
+ * Invite links: a share page with a query lands on a lesson with a one-line banner that names the sharer's lead.
+ * The starter lesson for brag-and-gap invites, the exact lesson at its first card for a cliffhanger. Names are one
+ * word of at most 20 characters and render as text; bad numbers fall back to "sent you this lesson"; a missing
+ * lesson or module opens the starter; a returning reader sees no "Day 1"; old share pages still open the module.
+ */
+async function checkInvite(browser, w) {
+  const tag = (msg) => `[${w.name} invite] ${msg}`;
+  const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce' });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+  page.on('dialog', (d) => { errors.push(`dialog: ${d.message()}`); d.dismiss().catch(() => {}); });
+  await page.goto(BASE + '/');
+  await setPrefs(page, { autoNext: false });
+
+  const banner = page.getByTestId('invite-banner');
+  const fresh = async (seed) => {
+    await page.goto(BASE + '/privacy');
+    await page.evaluate((s) => {
+      const prefs = localStorage.getItem('gyanmarg-user');
+      localStorage.clear();
+      sessionStorage.clear();
+      if (prefs) localStorage.setItem('gyanmarg-user', prefs);
+      if (s) localStorage.setItem('gyanmarg-progress', s);
+    }, seed || null);
+  };
+  /** Opens an invite and returns where it landed and the banner's text. */
+  const land = async (url, expectPath, seed) => {
+    await fresh(seed);
+    await page.goto(BASE + url);
+    await page.waitForURL((u) => u.pathname === expectPath, { timeout: 10000 }).catch(() => {});
+    await page.locator('h1').first().waitFor({ timeout: 10000 }).catch(() => {});
+    await banner.waitFor({ timeout: 5000 }).catch(() => {});
+    const at = new URL(page.url()).pathname;
+    const text = (await banner.count()) ? (await page.getByTestId('invite-banner-text').textContent()).trim() : null;
+    return { at, text };
+  };
+  const expectLanding = async (url, expectPath, expectText, name, seed) => {
+    const { at, text } = await land(url, expectPath, seed);
+    check(at === expectPath && text === expectText, tag(`${name}: ${url} lands on ${expectPath} with "${expectText}" (at ${at}, "${text}")`));
+    return text;
+  };
+
+  // Brag-and-gap: the starter lesson, with the gap.
+  await expectLanding('/s/read/?k=streak&n=Asha&d=30&ref=share-streak-whatsapp', '/m/wealth-building/wb-5', 'Asha is 30 days ahead. Day 1 starts now.', 'streak invite');
+  const overlap = await page.evaluate(() => {
+    const el = document.querySelector('[data-testid="invite-banner"]');
+    if (!el) return { bannerBottom: null, textTop: null, position: 'missing' };
+    const b = el.getBoundingClientRect();
+    const texts = [...document.querySelectorAll('h1, h2, p')].filter((e) => !el.contains(e) && e.getBoundingClientRect().height > 0 && e.getBoundingClientRect().top >= b.top);
+    const first = texts[0]?.getBoundingClientRect();
+    return { bannerBottom: Math.round(b.bottom), textTop: first ? Math.round(first.top) : null, position: getComputedStyle(el).position };
+  });
+  check(overlap.textTop !== null && overlap.textTop >= overlap.bannerBottom && overlap.position !== 'fixed' && overlap.position !== 'absolute', tag(`the banner sits above the lesson text, never over it (banner ends ${overlap.bannerBottom}, text starts ${overlap.textTop}, ${overlap.position})`));
+  const height = await banner.evaluate((el) => Math.round(el.getBoundingClientRect().height)).catch(() => null);
+  check(height !== null && height <= 72, tag(`the banner is one short band (${height}px)`));
+  await shot(page, w.name, 'invite-banner');
+  const dismiss = page.getByTestId('invite-dismiss');
+  const dbox = await dismiss.boundingBox({ timeout: 2000 }).catch(() => null);
+  check(dbox && dbox.width >= 44 && dbox.height >= 44, tag(`the dismiss button is at least 44px (${dbox ? `${Math.round(dbox.width)}x${Math.round(dbox.height)}` : 'none'})`));
+  if (dbox) await dismiss.click();
+  check(Boolean(dbox) && (await banner.count()) === 0, tag('the banner dismisses'));
+  await page.reload();
+  await page.locator('h1').first().waitFor();
+  await page.waitForTimeout(300);
+  check((await banner.count()) === 0, tag('a dismissed banner stays gone on reload'));
+
+  // Cliffhanger: the exact lesson, at its first card.
+  await expectLanding('/s/finished-stoicism/?k=quote&l=stoic-003&n=Asha', '/m/stoicism/stoic-003', 'Asha sent you this idea. The answer is a few cards in.', 'cliffhanger');
+  const top = await page.evaluate(() => ({ scroll: document.querySelector('.reel-scroller')?.scrollTop ?? 0, card: new URL(location.href).searchParams.get('card') }));
+  check(top.scroll === 0 && !top.card, tag(`the cliffhanger opens at the first card (scrollTop ${top.scroll}, card ${top.card})`));
+  await shot(page, w.name, 'invite-cliffhanger');
+  // The same through the file name S3 serves, as inviteUrl writes it.
+  await expectLanding('/s/finished-stoicism/index.html?k=quote&l=stoic-003&n=Asha', '/m/stoicism/stoic-003', 'Asha sent you this idea. The answer is a few cards in.', 'cliffhanger via index.html');
+
+  // Review focus 1: names.
+  await expectLanding(`/s/read/index.html?k=streak&n=${encodeURIComponent('  José María 🌟 the third')}&d=30`, '/m/wealth-building/wb-5', 'José is 30 days ahead. Day 1 starts now.', 'a name with spaces and accents shows its first word');
+  await expectLanding(`/s/read/index.html?k=streak&n=${encodeURIComponent('🌟🌟 star')}&d=30`, '/m/wealth-building/wb-5', '🌟🌟 is 30 days ahead. Day 1 starts now.', 'an emoji name');
+  await expectLanding('/s/read/index.html?k=streak&n=Bartholomewabcdefghijklmnopqrstuvwxyz1234&d=30', '/m/wealth-building/wb-5', 'Bartholomewabcdefghi is 30 days ahead. Day 1 starts now.', 'a 40-character name is cut to 20');
+  const xss = await land(`/s/read/index.html?k=streak&n=${encodeURIComponent('<img src=x onerror=alert(1)>')}&d=30`, '/m/wealth-building/wb-5');
+  const injected = await banner.locator('img, script').count().catch(() => 0);
+  check(Boolean(xss.text) && !/[<>]/.test(xss.text) && injected === 0, tag(`a name with markup renders as plain text (${xss.text})`));
+
+  // Review focus 2: numbers.
+  for (const [q, expect] of [
+    ['k=streak&n=Asha', 'Asha sent you this lesson.'],
+    ['k=streak&n=Asha&d=0', 'Asha sent you this lesson.'],
+    ['k=streak&n=Asha&d=-5', 'Asha sent you this lesson.'],
+    ['k=streak&n=Asha&d=abc', 'Asha sent you this lesson.'],
+    ['k=week&n=Asha&d=NaN&ls=Infinity', 'Asha sent you this lesson.'],
+    ['k=streak&d=abc', 'Someone sent you this lesson.'],
+    ['k=streak&d=30', 'A Polymind reader is 30 days ahead. Day 1 starts now.'],
+    ['k=week&n=Asha&ls=14', 'Asha is 14 lessons ahead. Lesson 1 starts now.'],
+    ['k=streak&n=Asha&d=1', 'Asha is 1 day ahead. Day 1 starts now.'],
+  ]) {
+    const text = await expectLanding(`/s/read/index.html?${q}`, '/m/wealth-building/wb-5', expect, 'numbers');
+    check(!/NaN|\b0 days|-\d/.test(text || ''), tag(`no NaN, 0 or negative in the banner (${q})`));
+  }
+
+  // Review focus 3: a lesson or module that is gone opens the starter, with the banner.
+  await expectLanding('/s/finished-stoicism/?k=quote&l=stoic-999&n=Asha', '/m/wealth-building/wb-5', 'Asha sent you this lesson.', 'a missing lesson');
+  await expectLanding('/s/read/?k=badge&m=no-such-module&ls=12&n=Asha', '/m/wealth-building/wb-5', 'Asha is 12 lessons ahead. Lesson 1 starts now.', 'a missing module');
+
+  // Review focus 4: a returning reader sees the same lesson without "Day 1".
+  await expectLanding('/s/read/?k=streak&n=Asha&d=30', '/m/wealth-building/wb-5', 'Asha is 30 days ahead.', 'a returning reader', seededProgress());
+  await expectLanding('/s/finished-stoicism/?k=quote&l=stoic-003&n=Asha', '/m/stoicism/stoic-003', 'Asha sent you this idea. The answer is a few cards in.', 'a returning reader, cliffhanger', seededProgress());
+
+  // Old share pages, with no query, still open the module or the Library.
+  for (const [from, to] of [['/s/finished-stoicism/index.html', '/m/stoicism'], ['/s/finished-stoicism/', '/m/stoicism'], ['/s/read/index.html', '/']]) {
+    await fresh();
+    await page.goto(BASE + from);
+    await page.waitForURL((u) => u.pathname === to, { timeout: 10000 }).catch(() => {});
+    await page.waitForTimeout(300);
+    check(new URL(page.url()).pathname === to && (await banner.count()) === 0, tag(`an old share link ${from} still lands on ${to} with no banner (at ${new URL(page.url()).pathname})`));
+  }
+
+  check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+  await ctx.close();
+}
+
+/**
  * A first visit: the opening above the shelves starts The Rule of 72, finishing it retires the opening, and the
  * end card offers Share this idea, the home-screen line (prompt, Not now for 14 days, never when installed) and,
  * before a long next stop, one short lesson. The old "ideas from N books" line is gone.
@@ -1367,6 +1490,12 @@ async function checkFirstRun(browser, w) {
 
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome' });
+  if (ONLY_INVITE) {
+    for (const w of [WIDTHS[0], { ...WIDTHS[1], name: 'phone375', viewport: { width: 375, height: 812 } }]) await checkInvite(browser, w);
+    await browser.close();
+    console.log(failures ? `${failures} FAILED` : 'smoke passed');
+    process.exit(failures ? 1 : 0);
+  }
   if (ONLY_FIRSTRUN) {
     for (const w of [WIDTHS[0], { ...WIDTHS[1], name: 'phone375', viewport: { width: 375, height: 812 } }]) await checkFirstRun(browser, w);
     await browser.close();
