@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Polymind on Android</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+/* professional-design tokens. Beige light / charcoal dark. Never pure white or pure black.
+   One typeface (Instrument Sans); weight and size carry hierarchy. One accent (blue). Status hues only as 8px dots.
+   Load the font with:
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap"> */
+:root{
+  --bg:#efe9df; --surface:#f5f0e7; --ink:#2a2823; --ink-2:#6b655b; --ink-3:#948d82; --line:#dcd4c6; --line-2:#e5ded2;
+  --accent:#3457c2; --accent-soft:#e2e3dc;
+  --drop:#c4504a; --fix:#b8831f; --change:#7f5bc4; --keep:#3d9361; --review:#948d82;
+  /* charts: one hue, three tints (b1 lightest) ; neg/pos for diverging bars */
+  --b1:#d9d9e8; --b2:#98a6d8; --b3:#3457c2; --neg:#3457c2; --pos:#c4504a; --c1:#c9c0b2;
+  --font:"Instrument Sans",ui-sans-serif,system-ui,-apple-system,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1c1b19; --surface:#242321; --ink:#e9e4db; --ink-2:#a39c90; --ink-3:#776f63; --line:#36342f; --line-2:#2c2a26;
+  --accent:#9db1ff; --accent-soft:#2b2d33;
+  --drop:#ee7a72; --fix:#dfa844; --change:#b394ea; --keep:#5dbd83; --review:#857d71;
+  --b1:#2a2d3b; --b2:#5868a8; --b3:#9db1ff; --neg:#9db1ff; --pos:#ee7a72; --c1:#56514a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1c1b19; --surface:#242321; --ink:#e9e4db; --ink-2:#a39c90; --ink-3:#776f63; --line:#36342f; --line-2:#2c2a26;
+  --accent:#9db1ff; --accent-soft:#2b2d33;
+  --drop:#ee7a72; --fix:#dfa844; --change:#b394ea; --keep:#5dbd83; --review:#857d71;
+  --b1:#2a2d3b; --b2:#5868a8; --b3:#9db1ff; --neg:#9db1ff; --pos:#ee7a72; --c1:#56514a; color-scheme:dark}
+
+/* base */
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15.5px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:15px}                                        /* the page name in the top bar, not a hero */
+h2{font-size:13px;color:var(--ink-3);font-weight:500;margin-bottom:14px}   /* quiet section label */
+h3{font-size:16px}
+p{margin:0}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:var(--ink)}
+.note{color:var(--ink-2);font-size:14px}
+
+/* top bar: sticky, translucent, 52px, tabs left, theme switch right */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line-2)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:11}
+.bar .in{max-width:980px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));height:52px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+nav[role=tablist]{display:flex;gap:4px}
+nav button{font:500 14px var(--font);color:var(--ink-2);background:none;border:0;padding:8px 10px;border-radius:6px;cursor:pointer}
+nav button:hover{color:var(--ink)}
+nav button[aria-selected=true]{color:var(--ink);background:var(--accent-soft)}
+nav button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.right{display:flex;align-items:center;gap:14px}
+.theme{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.theme button{font:500 12.5px var(--font);color:var(--ink-2);background:none;border:0;padding:5px 9px;cursor:pointer}
+.theme button+button{border-left:1px solid var(--line)}
+.theme button[aria-pressed=true]{background:var(--surface);color:var(--ink)}
+.theme button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+@media (max-width:560px){.theme{display:none}}
+
+/* reading column: 980px frame, 68ch prose, sections 56px apart */
+main{max-width:980px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:48px 96px}
+main.wide{max-width:1280px}
+.panel{display:flex;flex-direction:column;gap:56px}
+.prose{max-width:68ch}
+.lead{font-size:clamp(24px,3.4vw,32px);font-weight:600;line-height:1.2;letter-spacing:-.015em;max-width:26ch}
+.lead em{font-style:normal;color:var(--ink-2)}                   /* the quieter half of the opening sentence */
+.deck{color:var(--ink-2);margin-top:14px;font-size:16px}
+.when{display:flex;gap:24px;margin-top:24px;color:var(--ink-2);font-size:14px}
+.when b{color:var(--ink);font-weight:500}
+ul.tight{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px}
+ul.tight ul{margin-top:6px;gap:4px;color:var(--ink-2)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.cols h3{margin-bottom:6px}.cols p{color:var(--ink-2);font-size:14.5px}
+@media (max-width:680px){.cols{grid-template-columns:1fr}}
+
+/* numbers: big tabular figures, small grey label, no boxes */
+.stat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-bottom:28px}
+.stat b{display:block;font-size:30px;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1}
+.stat span{display:block;color:var(--ink-2);font-size:13.5px;margin-top:4px}
+@media (max-width:680px){.stat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* tables: hairline rows, no zebra, no vertical rules, numbers right-aligned */
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th{text-align:left;font-weight:500;color:var(--ink-3);font-size:13px;padding:0 12px 10px 0;border-bottom:1px solid var(--line)}
+td{padding:11px 12px 11px 0;border-bottom:1px solid var(--line-2);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.n,th.n{text-align:right;padding-right:0;font-variant-numeric:tabular-nums}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:9px;vertical-align:1px}
+.d-drop{background:var(--drop)}.d-fix{background:var(--fix)}.d-change{background:var(--change)}.d-keep{background:var(--keep)}.d-review{background:var(--review)}
+
+/* ordered steps: counter in grey, title, grey detail, status on the right */
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.steps li{display:grid;grid-template-columns:28px minmax(0,1fr) 92px;gap:16px;padding:16px 0;border-bottom:1px solid var(--line-2)}
+ol.steps li:first-child{padding-top:0}ol.steps li:last-child{border-bottom:0}
+ol.steps li::before{counter-increment:s;content:counter(s);color:var(--ink-3);font-variant-numeric:tabular-nums;font-size:14px;padding-top:2px}
+ol.steps b{display:block;font-weight:600}
+ol.steps span{display:block;color:var(--ink-2);font-size:14.5px;margin-top:2px}
+ol.steps .st{text-align:right;font-size:13px;color:var(--ink-3);padding-top:2px}
+ol.steps .st.now{color:var(--accent);font-weight:500}
+@media (max-width:560px){ol.steps li{grid-template-columns:28px minmax(0,1fr)}ol.steps .st{grid-column:2;text-align:left}}
+
+/* checklist that remembers itself (localStorage, wrapped in try/catch in the script) */
+.agree{display:flex;flex-direction:column}
+.agree label{display:grid;grid-template-columns:18px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line-2);cursor:pointer}
+.agree label:last-child{border-bottom:0}
+.agree input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--accent)}
+.agree input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.agree b{font-weight:600}.agree small{display:block;color:var(--ink-2);font-size:14px;margin-top:2px}
+.agree label:has(input:checked) b{color:var(--ink-3);text-decoration:line-through;text-decoration-color:var(--line)}
+
+/* decision chain: numbered question, rule, outcome on the right */
+.chain{display:flex;flex-direction:column}
+.chain .q{display:grid;grid-template-columns:28px minmax(0,1fr) 180px;gap:16px;padding:18px 0;border-bottom:1px solid var(--line-2)}
+.chain .q:first-child{padding-top:0}
+.chain .q::before{content:attr(data-n);color:var(--ink-3);font-variant-numeric:tabular-nums;font-size:14px;padding-top:2px}
+.chain b{display:block;font-weight:600}.chain span.rule{display:block;color:var(--ink-2);font-size:14.5px;margin-top:2px}
+.chain .then{text-align:right;font-size:14px;padding-top:2px}
+.chain .then small{display:block;color:var(--ink-3);font-size:12.5px}
+@media (max-width:620px){.chain .q{grid-template-columns:28px minmax(0,1fr)}.chain .then{grid-column:2;text-align:left}}
+
+.links{display:flex;flex-direction:column;gap:10px;font-size:14.5px}
+.links span{color:var(--ink-2)}
+/* the only bordered surface: an embedded frame or chart area */
+.dash{width:100%;border:1px solid var(--line);border-radius:8px;background:var(--surface);display:block}
+@media (prefers-reduced-motion:no-preference){nav button{transition:background .15s,color .15s}}
+
+
+.story{display:grid;grid-template-columns:240px minmax(0,1fr);gap:36px;padding:28px 0;border-bottom:1px solid var(--line-2);align-items:start}
+.story:first-of-type{padding-top:0}.story:last-of-type{border-bottom:0}
+.shot{position:relative;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface);line-height:0}
+.shot img,.strip img{width:100%;height:auto;display:block}
+.pin{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--bg);font-size:12.5px;font-weight:600;line-height:22px;text-align:center;font-variant-numeric:tabular-nums}
+.story h3{font-size:17px;font-weight:600;margin:0 0 4px}
+.sd{color:var(--ink-2);font-size:14.5px;margin:0 0 14px;max-width:52ch}
+ol.pins{margin:0 0 14px;padding:0;list-style:none;counter-reset:p}
+ol.pins li{counter-increment:p;display:grid;grid-template-columns:28px minmax(0,1fr);font-size:14.5px;padding:7px 0;border-top:1px solid var(--line-2);max-width:56ch}
+ol.pins li::before{content:counter(p);color:var(--accent);font-weight:600;font-variant-numeric:tabular-nums}
+.ok{font-size:13px;color:var(--ink-2);margin:0}
+.strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.strip figure{margin:0}.strip img{border:1px solid var(--line);border-radius:6px}
+.strip figcaption{font-size:12.5px;color:var(--ink-2);margin-top:6px;line-height:1.35}
+td.det{color:var(--ink-3);font-size:13px}
+ul.open{list-style:none;margin:0;padding:0}
+ul.open li{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px;padding:14px 0;border-bottom:1px solid var(--line-2);font-size:14.5px}
+ul.open li:last-child{border-bottom:0}ul.open b{font-weight:600}ul.open span:last-child{color:var(--ink-2)}
+.legend{font-size:13px;color:var(--ink-3);margin:0 0 14px}.legend span{margin-right:16px;white-space:nowrap}
+@media (max-width:720px){.story{grid-template-columns:1fr;gap:18px}.shot{max-width:240px}.strip{grid-template-columns:repeat(2,minmax(0,1fr))}ul.open li{grid-template-columns:1fr;gap:4px}}
+
+</style>
+</head>
+<body>
+<header class="bar"><div class="in">
+  <h1>Polymind on Android</h1>
+  <div class="right">
+    <div class="theme" role="group" aria-label="Theme">
+      <button id="th-light" aria-pressed="false">Light</button>
+      <button id="th-system" aria-pressed="true">Auto</button>
+      <button id="th-dark" aria-pressed="false">Dark</button>
+    </div>
+  </div>
+</div></header>
+<main>
+<section class="panel">
+  <div class="prose">
+    <p class="lead">The Android app works and a signed file is ready for Play. <em>The iPhone half has not started, and it waits on one click in Xcode.</em></p>
+    <p class="deck">Every picture below is a live screenshot from the app running on an Android emulator, taken by the check script. The app is the same web code as the website, packed with Capacitor. Version 1 has no sign-in.</p>
+    <div class="when"><span><b>Checked</b> 6 Dec 2026</span><span><b>Device</b> Pixel 8 emulator, Android 17</span><span><b>Branch</b> feat/capacitor-mobile</span></div>
+  </div>
+  <div>
+    <h2>The numbers</h2>
+    <div class="stat">
+      <div><b>33 of 33</b><span>checks pass in the real app</span></div>
+      <div><b>1.1 s</b><span>cold start of the release build, one run</span></div>
+      <div><b>32.9 MB</b><span>signed bundle for Play</span></div>
+      <div><b>1</b><span>permission asked: internet</span></div>
+    </div>
+  </div>
+  <div>
+    <h2>What a reader does, on the phone</h2>
+    <div class="story"><div class="shot"><img src="evidence/android/01-library.png" alt="Opens like an app" loading="lazy"><span class="pin" style="left:50%;top:1.6%">1</span><span class="pin" style="left:16%;top:8.4%">2</span><span class="pin" style="left:50%;top:94%">3</span></div><div><h3>Opens like an app</h3><p class="sd">Cold start into the Library, with nothing drawn under the phone&#x27;s own bars.</p><ol class="pins"><li>The clock and battery stay readable. Their colour follows the app&#x27;s palette.</li><li>The top bar starts below the camera cut-out.</li><li>The tab bar sits above the gesture bar.</li></ol><p class="ok"><span class="dot d-keep"></span>Works on the emulator</p></div></div><div class="story"><div class="shot"><img src="evidence/android/07-dark-lesson.png" alt="Reads at night" loading="lazy"><span class="pin" style="left:50%;top:1.6%">1</span><span class="pin" style="left:82%;top:8.4%">2</span><span class="pin" style="left:30%;top:76%">3</span></div><div><h3>Reads at night</h3><p class="sd">The Night palette, kept after a full restart of the app.</p><ol class="pins"><li>Status icons switch to light on the dark page.</li><li>Aa opens the same quick settings as on the website.</li><li>The lesson is the same card the website shows. One codebase.</li></ol><p class="ok"><span class="dot d-keep"></span>Works on the emulator</p></div></div><div class="story"><div class="shot"><img src="evidence/android/03-listen-playing.png" alt="Listens to a lesson" loading="lazy"><span class="pin" style="left:40%;top:28%">1</span><span class="pin" style="left:17%;top:88.6%">2</span><span class="pin" style="left:35%;top:94%">3</span><span class="pin" style="left:64%;top:94%">4</span></div><div><h3>Listens to a lesson</h3><p class="sd">Android&#x27;s web view cannot speak on its own. The app now uses the phone&#x27;s speech engine.</p><ol class="pins"><li>The sentence being read is highlighted, and it moved on by itself.</li><li>Play and Pause work from a cold start.</li><li>The voice list comes from the phone: 473 voices on this emulator.</li><li>Sentence 3 of 36, reached without a tap.</li></ol><p class="ok"><span class="dot d-keep"></span>Works on the emulator</p></div></div><div class="story"><div class="shot"><img src="evidence/android/10-share-sheet.png" alt="Shares a line" loading="lazy"><span class="pin" style="left:16%;top:61.5%">1</span><span class="pin" style="left:40%;top:68%">2</span></div><div><h3>Shares a line</h3><p class="sd">Android&#x27;s web view has no share button of its own either. The app opens the phone&#x27;s share sheet.</p><ol class="pins"><li>This is Android&#x27;s own sheet, not one drawn by the app.</li><li>The text and link the app passed in.</li></ol><p class="ok"><span class="dot d-keep"></span>Works on the emulator</p></div></div>
+  </div>
+  <div>
+    <h2>More screens from the same run</h2>
+    <div class="strip"><figure><img src="evidence/android/02-module.png" alt="A module" loading="lazy"><figcaption>A module</figcaption></figure><figure><img src="evidence/android/03-mode-3-article.png" alt="Article mode" loading="lazy"><figcaption>Article mode</figcaption></figure><figure><img src="evidence/android/04-search.png" alt="Search" loading="lazy"><figcaption>Search</figcaption></figure><figure><img src="evidence/android/08-offline-lesson.png" alt="A new lesson with the network cut" loading="lazy"><figcaption>A new lesson with the network cut</figcaption></figure><figure><img src="evidence/android/11-outside-link.png" alt="An outside link opens in the browser" loading="lazy"><figcaption>An outside link opens in the browser</figcaption></figure><figure><img src="evidence/android/12-release-build-cold-start.png" alt="The release build, first launch" loading="lazy"><figcaption>The release build, first launch</figcaption></figure></div>
+  </div>
+  <div>
+    <h2>Still open</h2>
+    <p class="legend"><span><span class="dot d-review"></span>Waits on you</span><span><span class="dot d-fix"></span>Not proven yet</span><span><span class="dot d-change"></span>Changed, worth knowing</span></p>
+    <ul class="open"><li><b><span class="dot d-review"></span>iPhone build and simulator run</b><span>Xcode is installed, but its licence is not accepted yet. Open Xcode once and agree, then the same checks run on iPhone. Nothing on iPhone has been built or tested.</span></li><li><b><span class="dot d-review"></span>Back up the Android upload key</b><span>~/.config/polymind-keys/ holds the key that signs every Play update. Copy that folder somewhere safe. Losing it blocks updates.</span></li><li><b><span class="dot d-review"></span>Store accounts</b><span>Google Play ($25, and 12 testers for 14 days on a personal account) and Apple Developer ($99). Steps are in the two checklists.</span></li><li><b><span class="dot d-review"></span>A public privacy policy page</b><span>Both stores need a web address. The in-app Privacy and Terms pages still describe sign-in and the league, which version 1 does not have.</span></li><li><b><span class="dot d-fix"></span>Checked on one emulator only</b><span>Pixel 8 image, Android 17. No real phone, no small or old phone, no tablet. Try the debug file on a real Android phone before uploading.</span></li><li><b><span class="dot d-fix"></span>Not covered by the automated checks</b><span>Importing a backup, saving a share picture through the sheet, and typing with the keyboard over a field were not tested in the app.</span></li><li><b><span class="dot d-fix"></span>App icon</b><span>The icon is the existing atom mark on black. It comes from the older look, not the current beige one.</span></li><li><b><span class="dot d-change"></span>Ruler default</b><span>New readers start with no ruler. Readers who already used the website keep theirs, and their Setups row now reads Custom.</span></li><li><b><span class="dot d-change"></span>Website download grew by about 90 KB</b><span>The website&#x27;s offline cache now also stores the app-only code files. Harmless, but it could be filtered out.</span></li></ul>
+  </div>
+  <div>
+    <h2>All 33 checks</h2>
+    <div class="tw"><table>
+      <thead><tr><th>Check</th><th>What was measured</th></tr></thead>
+      <tbody><tr><td><span class="dot d-keep"></span>cold start renders inside the native app</td><td class="det">android https://localhost</td></tr><tr><td><span class="dot d-keep"></span>no service worker controls the app (files are bundled)</td><td class="det"></td></tr><tr><td><span class="dot d-keep"></span>sign-in is hidden in the v1 build</td><td class="det"></td></tr><tr><td><span class="dot d-keep"></span>top bar clears the status bar and camera cut-out</td><td class="det">{&quot;top&quot;:51,&quot;bottom&quot;:24,&quot;vh&quot;:914,&quot;screen&quot;:915,&quot;headerPad&quot;:51,&quot;tabsPad&quot;:24}</td></tr><tr><td><span class="dot d-keep"></span>tab bar clears the gesture bar</td><td class="det"></td></tr><tr><td><span class="dot d-keep"></span>a module opens</td><td class="det"></td></tr><tr><td><span class="dot d-keep"></span>reading mode &quot;reels&quot; shows the lesson</td><td class="det">1960 chars</td></tr><tr><td><span class="dot d-keep"></span>reading mode &quot;pages&quot; shows the lesson</td><td class="det">2208 chars</td></tr><tr><td><span class="dot d-keep"></span>reading mode &quot;article&quot; shows the lesson</td><td class="det">2031 chars</td></tr><tr><td><span class="dot d-keep"></span>reading mode &quot;feed&quot; shows the lesson</td><td class="det">1797 chars</td></tr><tr><td><span class="dot d-keep"></span>reading mode &quot;stories&quot; shows the lesson</td><td class="det">250 chars</td></tr><tr><td><span class="dot d-keep"></span>reading mode &quot;focus&quot; shows the lesson</td><td class="det">192 chars</td></tr><tr><td><span class="dot d-keep"></span>reading mode &quot;listen&quot; shows the lesson</td><td class="det">3036 chars; says: 1 of 36</td></tr><tr><td><span class="dot d-keep"></span>reading mode &quot;speed&quot; shows the lesson</td><td class="det">164 chars</td></tr><tr><td><span class="dot d-keep"></span>reading mode &quot;twice&quot; shows the lesson</td><td class="det">212 chars; says: 1 of 9Read it again</td></tr><tr><td><span class="dot d-keep"></span>Listen: the phone has voices</td><td class="det">473 voices, 51 English</td></tr><tr><td><span class="dot d-keep"></span>Listen: a sentence is spoken to the end</td><td class="det">ended</td></tr><tr><td><span class="dot d-keep"></span>Listen: no &quot;cannot read aloud&quot; or &quot;no voice&quot; message after a cold start</td><td class="det"></td></tr><tr><td><span class="dot d-keep"></span>Listen: the lesson opened in Listen after the cold start</td><td class="det"></td></tr><tr><td><span class="dot d-keep"></span>Listen: Play reads on from sentence to sentence</td><td class="det">3 of 36</td></tr><tr><td><span class="dot d-keep"></span>search finds lessons</td><td class="det">21 results for &quot;stoic&quot;</td></tr><tr><td><span class="dot d-keep"></span>back closes the search sheet and stays on the page</td><td class="det"></td></tr><tr><td><span class="dot d-keep"></span>back from a lesson returns to its module</td><td class="det"></td></tr><tr><td><span class="dot d-keep"></span>back from the module returns to the Library</td><td class="det"></td></tr><tr><td><span class="dot d-keep"></span>back from the Library leaves the app</td><td class="det">foreground: com.google.android.apps.nexuslauncher</td></tr><tr><td><span class="dot d-keep"></span>a changed setting survives a restart</td><td class="det"></td></tr><tr><td><span class="dot d-keep"></span>the Night palette paints dark</td><td class="det">rgb(15, 13, 11)</td></tr><tr><td><span class="dot d-keep"></span>offline: a lesson never opened before reads in airplane mode</td><td class="det">network cut: true; {&quot;text&quot;:4660,&quot;path&quot;:&quot;/m/stoicism/stoic-003&quot;,&quot;images&quot;:0}</td></tr><tr><td><span class="dot d-keep"></span>offline: Library covers load from the app</td><td class="det">{&quot;total&quot;:74,&quot;broken&quot;:0}</td></tr><tr><td><span class="dot d-keep"></span>progress comes back after the web storage is emptied</td><td class="det">{&quot;xp&quot;:777,&quot;palette&quot;:&quot;night&quot;}</td></tr><tr><td><span class="dot d-keep"></span>share opens the phone share sheet</td><td class="det">topResumedActivity=ActivityRecord{153499534 u0 com.android.intentresolver/.ChooserActivityLauncher t71}</td></tr><tr><td><span class="dot d-keep"></span>an outside link opens in the browser, not in the app</td><td class="det">topResumedActivity=ActivityRecord{54891692 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRun</td></tr><tr><td><span class="dot d-keep"></span>no page errors</td><td class="det"></td></tr></tbody>
+    </table></div>
+  </div>
+  <div>
+    <h2>Where things are</h2>
+    <div class="tw"><table>
+      <tbody>
+        <tr><td>Signed bundle to upload to Play</td><td class="det">~/polymind-release/polymind-1.0.0-release.aab</td></tr>
+        <tr><td>File to try on a real Android phone</td><td class="det">~/polymind-release/polymind-1.0.0-debug.apk</td></tr>
+        <tr><td>Play screenshots, 1080 by 1920</td><td class="det">docs/store/screenshots/google-play-phone/</td></tr>
+        <tr><td>Listing text, privacy draft, data answers, checklists</td><td class="det">docs/store/README.md</td></tr>
+        <tr><td>Rerun every check</td><td class="det">cd app &amp;&amp; node scripts/native-check.mjs</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+</main>
+<script>
+(function(){
+  var root=document.documentElement,tk="polymind-report-theme";
+  function setTheme(mode){
+    if(mode==="system")root.removeAttribute("data-theme");else root.setAttribute("data-theme",mode);
+    ["light","system","dark"].forEach(function(m){document.getElementById("th-"+m).setAttribute("aria-pressed",m===mode?"true":"false")});
+    try{localStorage.setItem(tk,mode)}catch(e){}
+  }
+  ["light","system","dark"].forEach(function(m){document.getElementById("th-"+m).addEventListener("click",function(){setTheme(m)})});
+  var saved="system";try{saved=localStorage.getItem(tk)||"system"}catch(e){}
+  setTheme(saved);
+})();
+</script>
+</body>
+</html>
