@@ -29,6 +29,13 @@
         </provider>
     </application>
 
+    <!-- Listen mode asks the phone's speech engine; Android hides other apps' services unless they are named here. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
     <!-- Permissions -->
 
     <uses-permission android:name="android.permission.INTERNET" />

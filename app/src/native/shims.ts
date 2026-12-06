@@ -37,7 +37,8 @@ type Voice = { name: string; lang: string; default: boolean; localService: boole
 
 function shimSpeech() {
   if ('speechSynthesis' in window) return;
-  const plugin = () => import('@capacitor-community/text-to-speech').then((m) => m.TextToSpeech);
+  // A plugin object answers any property, `then` included, so a promise must never resolve to one directly.
+  const plugin = () => import('@capacitor-community/text-to-speech').then((m) => ({ tts: m.TextToSpeech }));
   let voices: Voice[] = [];
   let turn = 0;
 
@@ -59,7 +60,7 @@ function shimSpeech() {
       const mine = ++turn;
       const index = u.voice ? voices.indexOf(u.voice) : -1;
       void plugin()
-        .then((tts) => tts.speak({ text: u.text, lang: u.lang, rate: u.rate, ...(index >= 0 ? { voice: index } : {}) }))
+        .then(({ tts }) => tts.speak({ text: u.text, lang: u.lang, rate: u.rate, ...(index >= 0 ? { voice: index } : {}) }))
         .then(
           () => mine === turn && u.onend?.(),
           () => u.onerror?.({ error: mine === turn ? 'synthesis-failed' : 'interrupted' }),
@@ -67,13 +68,13 @@ function shimSpeech() {
     },
     cancel() {
       turn++;
-      void plugin().then((tts) => tts.stop()).catch(() => {});
+      void plugin().then(({ tts }) => tts.stop()).catch(() => {});
     },
   });
 
   Object.assign(window, { speechSynthesis: synth, SpeechSynthesisUtterance: Utterance });
   void plugin()
-    .then((tts) => tts.getSupportedVoices())
+    .then(({ tts }) => tts.getSupportedVoices())
     .then((result) => {
       voices = result.voices.map((v) => ({ name: v.name, lang: v.lang, default: v.default, localService: v.localService, voiceURI: v.voiceURI }));
       synth.dispatchEvent(new Event('voiceschanged'));
