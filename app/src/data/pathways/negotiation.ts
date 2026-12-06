@@ -17,41 +17,39 @@ export const negotiationPathway: PathwayLevel[] = [
     lessons: [
       {
         id: 'neg-intro',
-        title: 'What an FBI Hostage Negotiator Learned',
+        title: 'What Hostage Negotiators Learned',
         type: 'intro',
         duration: 10,
         xpReward: 50,
         content: {
-          overview: 'Chris Voss spent 24 years as an FBI hostage negotiator. Here\'s what he learned.',
-          mainContent: `**Never Split the Difference: FBI Negotiation Secrets**
+          overview: 'People who talk others out of hostage situations learned that feelings drive deals. This module starts there.',
+          mainContent: `**Feelings First, Numbers Second**
 
-Chris Voss negotiated with terrorists, kidnappers, and criminals. His techniques work in business and daily life.
+Hostage negotiators work where a bad deal can cost a life. They found that the side who listens best usually beats the side with the cleverest argument. That holds when selling a bike too.
 
 **The Core Insight:**
-Negotiation is not about logic - it's about emotions. The person who controls the emotional frame wins.
+People decide with their feelings and explain with logic afterwards. If the other person feels unheard, no argument will reach them.
 
-**Why "Splitting the Difference" Fails:**
-- You want $100, they offer $50
-- "Let's split it at $75"
-- Sounds fair, but:
-  - You anchored at $100 for a reason
-  - They started at $50 knowing you'd negotiate up
-  - $75 was their target all along!
+**Why Meeting in the Middle Can Fail:**
+- You ask ₹50,000 for your old bike; the buyer offers ₹30,000
+- "Let's meet at ₹40,000"
+- It sounds fair, but:
+  - Their ₹30,000 may have been set low on purpose
+  - ₹40,000 may have been their target all along
+  - Neither of you learned what the other actually needed
 
-**The Alternative: Never Split**
-- Understand their real needs
-- Find creative solutions
-- Expand the pie before dividing it
+**A Better Way:**
+- Find out what they really need (maybe the bike this week)
+- Look for things that cost you little and matter to them
+- Grow what is on the table before you split it
 - Make them feel heard
 
-**The Two Words That Change Everything:**
-"That's right."
-
-When they say "that's right," you've broken through. Not "you're right" (dismissive) - "THAT'S right" means they feel understood.
+**The Sign You Got Through:**
+When you sum up their view and they say "Yes, exactly" or "That's right", they feel understood. "You're right" is different: it often means "please stop talking".
 
 **The Goal:**
-Every negotiation is an opportunity to discover what the other side really wants. Often it's not what they first asked for.`,
-          keyTakeaway: 'Negotiation is about understanding emotions and making people feel heard, not logical arguments.',
+Each negotiation is a chance to find out what the other side really wants. It is often not what they asked for first.`,
+          keyTakeaway: 'Deals turn on feelings: make the other side feel understood before you argue for your number.',
           actionItem: 'In your next conversation, try to get someone to say "that\'s right" by summarizing their position.',
         },
       },

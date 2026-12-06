@@ -8,36 +8,43 @@ export const emotionalIntelligenceLessons: PathwayLesson[] = [
     duration: 12,
     xpReward: 100,
     content: {
-      overview: 'Discover Daniel Goleman\'s groundbreaking framework that defines emotional intelligence through five essential components.',
-      mainContent: `**The Architecture of Emotional Intelligence**
+      overview: 'A widely used way to break emotional intelligence into five skills you can notice and improve.',
+      mainContent: `**What Emotional Intelligence Means**
 
-In 1995, psychologist Daniel Goleman revolutionized our understanding of human potential with his book "Emotional Intelligence." His research revealed a startling truth: IQ accounts for only about 20% of life success. The remaining 80% is largely determined by emotional intelligence (EQ).
+Emotional intelligence (EQ) is the ability to notice, understand and handle emotions, your own and other people's. The psychologists Peter Salovey and John Mayer described the idea in 1990. The psychologist and writer Daniel Goleman made it widely known later that decade, and his way of grouping it into five parts is still used in many workplaces and training courses.
 
-**The Five Pillars of EQ**
-
-Goleman identified five interconnected components that form the foundation of emotional intelligence:
+You do not need to treat the five parts as a fixed law. They are a useful map of skills you can watch in yourself.
 
 **1. Self-Awareness**
-This is the cornerstone of all emotional intelligence. Self-awareness means recognizing your emotions as they occur, understanding your strengths and weaknesses, and having a realistic assessment of your capabilities. People high in self-awareness can observe themselves without judgment and understand how their feelings affect their thoughts and behavior.
+
+Knowing what you feel while you feel it, and how it shapes what you think and do. A self-aware person can say, "I am snapping at my team because I slept badly and the client call went wrong", not just, "Everyone is annoying today". It also means a fair view of your own strengths and weak spots.
 
 **2. Self-Regulation**
-Once you're aware of your emotions, the next step is managing them effectively. Self-regulation involves controlling impulsive feelings, managing your emotions in healthy ways, taking initiative, following through on commitments, and adapting to changing circumstances. It's not about suppressing emotions but channeling them productively.
+
+Handling a feeling once you have noticed it. It is not hiding emotions. It is choosing what to do with them. You feel angry at a rude message from a relative in the family WhatsApp group, and you wait an hour before replying instead of firing back.
 
 **3. Motivation**
-Emotionally intelligent people are driven by internal rewards rather than external ones. They have a passion for work that goes beyond money and status. They possess optimism even in the face of failure, organizational commitment, and a drive to improve and achieve.
+
+Being driven by things that matter to you, not only by money or praise. It shows as staying with a hard task after a setback, or keeping hope when a plan fails. A teacher who keeps improving her lessons long after anyone checks is showing this.
 
 **4. Empathy**
-Empathy is the ability to understand the emotional makeup of other people. It involves treating people according to their emotional reactions, sensing what others feel without them saying it, and understanding the dynamics of relationships and group interactions.
+
+Sensing what others feel, often before they say it, and taking it into account. A shopkeeper who notices an elderly customer is confused by the payment app, and slows down to help without making a fuss, is using empathy.
 
 **5. Social Skills**
-The culmination of the other four components, social skills involve managing relationships, building networks, finding common ground, and building rapport. Those with strong social skills excel at team leadership, persuasion, and collaboration.
 
-**Why EQ Matters More Than You Think**
+Using the other four in relationships: building trust, handling disagreement, working in a team, persuading without pushing. Someone who can calm a heated meeting so both sides feel heard is drawing on all five.
 
-Research consistently shows that emotional intelligence predicts success in leadership, relationships, and overall life satisfaction more accurately than traditional intelligence. In the workplace, 90% of top performers have high EQ. In relationships, partners with higher emotional intelligence report greater satisfaction and fewer conflicts.
+**How the Parts Fit Together**
 
-The most encouraging aspect of Goleman's work is that unlike IQ, which remains relatively fixed throughout life, emotional intelligence can be developed and strengthened at any age. This module will guide you through developing each of these five components.`,
-      keyTakeaway: 'Emotional intelligence comprises five learnable skills: self-awareness, self-regulation, motivation, empathy, and social skills. Unlike IQ, EQ can be developed throughout your lifetime.',
+The skills build on each other. It is hard to manage a feeling you have not noticed. It is hard to read others while you are swamped by your own reactions. That is why many people start with self-awareness.
+
+**What the Evidence Says, and Does Not**
+
+You will see bold claims online, such as EQ mattering far more than IQ. Be careful with them. Researchers measure EQ in different ways, and the results vary. A fair summary is that these skills help in work and relationships, and that unlike many fixed traits they can be practised and improved at any age.
+
+This module goes through each of the five skills in turn.`,
+      keyTakeaway: 'Emotional intelligence can be seen as five linked skills: self-awareness, self-regulation, motivation, empathy and social skills. All of them can be practised and improved.',
       actionItem: 'Rate yourself from 1-10 on each of the five EQ components. Identify your weakest area and commit to focusing on it as you progress through this module.',
     }
   },

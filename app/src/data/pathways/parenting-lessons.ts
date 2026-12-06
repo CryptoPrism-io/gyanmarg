@@ -1076,47 +1076,53 @@ Once the child feels heard: "What do you think you could do?" or "What would hel
     duration: 12,
     xpReward: 100,
     content: {
-      overview: 'Master the Faber and Mazlish communication framework that has helped millions of parents transform daily battles into cooperative conversations.',
-      mainContent: `## The Faber-Mazlish Revolution
+      overview: 'A few small changes in how you speak to a child can turn daily fights into cooperation.',
+      mainContent: `## Words That Invite Cooperation
 
-**Adele Faber and Elaine Mazlish** studied under legendary child psychologist **Haim Ginott** and distilled his wisdom into the most practical parenting communication book ever written. Their core principle: **the language you use with your child literally shapes who they become**.
+Most fights with children are not really about the shoes or the homework. They are about a child who feels unheard and a parent who feels ignored. Child psychologists such as Haim Ginott, and many parenting educators since, point to the same fix: change how you speak, and the child often changes how they respond.
 
-### Five Core Communication Skills
+### Start With the Feeling
 
-**Skill 1: Acknowledge Feelings with Words**
+An upset child cannot listen to reasons yet. Name the feeling first.
 
-| Situation | Typical Response | Faber-Mazlish Response |
+| Child Says | Common Reply | Reply That Names the Feeling |
 |-----------|-----------------|----------------------|
-| "I hate the baby!" | "No you do not. You love your sister." | "You are really angry at the baby right now." |
-| "This homework is stupid!" | "Do not talk that way. Just do it." | "It sounds like this assignment is really frustrating." |
-| "I do not want to go to school!" | "Too bad, you have to." | "Something about school is bothering you. Tell me about it." |
+| "I hate my baby brother!" | "Don't say that. You love him." | "You are really angry with him right now." |
+| "This homework is stupid!" | "Stop complaining and finish it." | "This one is really frustrating you." |
+| "I don't want to go to school!" | "Too bad, you have to." | "Something about school is bothering you. Tell me." |
 
-**Skill 2: Give in Fantasy What You Cannot Give in Reality**
-- "I wish I could make it summer right now so you could swim all day."
+Naming a feeling is not agreeing with it. You still go to school. But a child who feels understood calms down faster.
 
-**Skill 3: Describe What You See (Instead of Criticizing)**
-- Instead of: "How many times do I have to tell you to pick up your stuff?"
-- Try: "I see a wet towel on the bed and a backpack on the floor."
+### Grant the Wish in Words
 
-**Skill 4: Give Information (Instead of Orders)**
-- Instead of: "Put your coat on!"
-- Try: "It is 35 degrees outside today."
+When you cannot give what they want, say you wish you could.
+- "I wish we could stay at Nani's house all summer. You love it there."
 
-**Skill 5: Say It with a Word or Note**
-- Instead of a long lecture about leaving lights on: "Lights."
+### Describe, Don't Accuse
 
-### The Research
+- Instead of: "How many times must I tell you? Your room is a mess!"
+- Try: "I see a wet towel on the bed and your school bag on the floor."
 
-A 2013 study in the *Journal of Applied Developmental Psychology* tested these techniques with 120 families:
+A plain description leaves the child room to fix it without defending themselves.
 
-- 42% reduction in parent-child conflict
-- 35% increase in child cooperative behavior
-- 28% improvement in parental confidence
-- Effects maintained at 6-month follow-up
+### Give Information, Not Orders
 
-> "The way we talk to our children becomes their inner voice." -- Peggy O\'Mara`,
-      keyTakeaway: 'The five Faber-Mazlish communication skills -- acknowledge feelings, give in fantasy, describe without criticizing, give information, and use brevity -- transform adversarial dynamics into cooperative partnerships.',
-      actionItem: 'Choose one of the five skills and practice it exclusively for 3 days. The easiest to start with is "Describe What You See" -- replace one criticism per day with a neutral description.'
+- Instead of: "Take your umbrella!"
+- Try: "It is raining hard outside."
+
+Information treats the child as someone who can work things out.
+
+### Say It in One Word
+
+- Instead of a long lecture about the fan left running: "Fan."
+
+Short reminders are hard to argue with and don't sound like nagging.
+
+### Why It Works
+
+Children, like adults, push back against control and cooperate with respect. These habits keep the limit firm and the tone respectful. They take practice, and you will slip back into old phrases. That is normal.`,
+      keyTakeaway: 'Name the feeling, describe what you see, give information instead of orders and keep reminders short: firm limits said with respect get cooperation.',
+      actionItem: 'Choose one habit and use it for 3 days. The easiest to start with is "Describe, don\'t accuse": replace one criticism a day with a plain description.'
     }
   },
   {

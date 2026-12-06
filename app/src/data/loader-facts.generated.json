@@ -71,7 +71,7 @@
   "kind": "quote",
   "text": "No deal is better than a bad deal.",
   "by": "Chris Voss",
-  "moduleId": "negotiation"
+  "moduleId": "communication-rhetoric"
  },
  {
   "kind": "fact",
@@ -134,7 +134,7 @@
   "kind": "quote",
   "text": "Tactical empathy is understanding the feelings and mindset of another in the moment.",
   "by": "Chris Voss",
-  "moduleId": "negotiation"
+  "moduleId": "communication-rhetoric"
  },
  {
   "kind": "fact",
@@ -365,7 +365,7 @@
   "kind": "quote",
   "text": "He who has learned to disagree without being disagreeable has discovered the most valuable secret of negotiation.",
   "by": "Chris Voss",
-  "moduleId": "negotiation"
+  "moduleId": "communication-rhetoric"
  },
  {
   "kind": "fact",
@@ -421,7 +421,7 @@
  },
  {
   "kind": "fact",
-  "text": "Embracing boredom builds the mental muscles required for deep work.",
+  "text": "True empathy requires active listening and validation without judgment.",
   "moduleId": "personal-development"
  },
  {
@@ -1072,7 +1072,7 @@
  },
  {
   "kind": "fact",
-  "text": "True empathy requires active listening and validation without judgment.",
+  "text": "You may not be at fault for your problems, but you're always responsible for how you respond to them.",
   "moduleId": "personal-development"
  },
  {

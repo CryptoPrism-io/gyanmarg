@@ -598,97 +598,93 @@ These numbers are not arbitrary. **Kevin Kelly's** famous "1,000 True Fans" essa
     duration: 12,
     xpReward: 100,
     content: {
-      overview: 'Learn Austin Kleon\'s "Show Your Work" philosophy and discover how building in public has become the fastest path to audience trust.',
-      mainContent: `## The Power of Process Over Product
+      overview: 'You don\'t have to be an expert to be worth following. Sharing your work as you make it builds trust faster than waiting until it is polished.',
+      mainContent: `## Process Over Product
 
-In 2014, **Austin Kleon** published *Show Your Work!*, a short, punchy book that became the manifesto for a generation of creators. The core idea was deceptively simple: **you do not need to be a genius to share your work. You just need to be willing to share your process.**
+There is an old way to build a reputation: work quietly for years, then reveal a finished body of work and hope someone notices. There is a newer way, now often called **building in public**: share what you are learning and making as you go, mistakes included.
 
-### The Old Way vs. The New Way
+Many writers, artists and founders have argued for the second way. The core idea is simple: **you do not need to be a genius to be worth following. You need to be a few steps ahead and willing to show what you see.**
 
-**The old way of building a personal brand:**
-1. Spend years mastering your craft in private
-2. Emerge with a polished body of work
-3. Hope someone notices
+### Two Paths Compared
 
-**The new way (Show Your Work):**
-1. Share what you are learning as you learn it
-2. Document your process, mistakes, and discoveries
-3. Build an audience alongside your expertise
+**Working in private:**
+1. Spend years improving in silence
+2. Release a polished result
+3. Start from zero audience on launch day
 
-Kleon's insight was that in the internet age, **you do not need to be the expert -- you need to be one step ahead of your audience and willing to share what you see from that vantage point**.
+**Building in public:**
+1. Share what you learn while you learn it
+2. Show drafts, choices and mistakes
+3. Grow an audience at the same pace as your skill
 
-### Kleon's 10 Principles
+### Why Sharing the Process Works
 
-*Show Your Work!* contains ten actionable principles:
+**People like watching things get made.** Cooking videos, pottery reels and coding streams are popular because process is interesting. A finished app is one post. The forty decisions behind it are forty posts.
 
-1. **You don't have to be a genius** -- Contribute to a "scenius" (creative community)
-2. **Think process, not product** -- People love watching things being made
-3. **Share something small every day** -- A daily dispatch builds audience habit
-4. **Open up your cabinet of curiosities** -- Share what inspires you, not just what you create
-5. **Tell good stories** -- Frame your work in narrative, not bullet points
-6. **Teach what you know** -- Teaching is the most powerful form of content
-7. **Don't turn into human spam** -- Add value, do not just self-promote
-8. **Learn to take a punch** -- Not everyone will appreciate your work
-9. **Sell out** -- There is nothing wrong with charging for your work
-10. **Stick around** -- Persistence beats talent
+**It removes the expert barrier.** A beginner explaining week six of learning Python is often more useful to someone in week two than an expert is. You still remember what was confusing.
 
-### Building in Public: The Modern Application
+**Trust grows with visibility.** When people have watched you work for months, they know your standards before they ever hire you or buy from you.
 
-Kleon's ideas have evolved into a full-fledged movement called **"building in public"** (BIP). Founders, creators, and professionals share their journey -- including the messy parts -- and the transparency builds audience trust at an extraordinary rate.
+**Mistakes connect.** A post about what went wrong often gets warmer replies than a post about what went right. Readers recognise themselves in it.
 
-**Case Study -- Pieter Levels (@levelsio):**
-Pieter Levels is an independent developer who builds internet businesses while traveling the world. He tweets about his revenue, his failures, his code, and his decision-making process in real-time. When he launched Nomad List and Remote OK, he already had a massive audience watching and rooting for him. His projects have generated over **$2.7 million per year** in revenue, and his following exceeds 400,000 on Twitter/X.
+### Three Ways It Can Look
 
-**Case Study -- Sahil Bloom:**
-Sahil Bloom was a private equity investor who started writing Twitter threads breaking down complex topics like compounding, decision-making, and career advice. He shared his learning process openly, often saying "I researched this so you don't have to." By building in public, he grew to over **1.7 million Twitter followers** and launched The Curiosity Chronicle newsletter with 500,000+ subscribers.
+Picture three people:
 
-**Case Study -- Ali Abdaal:**
-Ali Abdaal has been radically transparent about his YouTube journey. He publishes annual income reports, shares his filming setup, discusses his content strategy openly, and even reveals how much he pays his team. This transparency has made him one of the most trusted voices in the creator economy.
+**The solo maker:** Ananya is building a small budgeting app for college students in Bengaluru. Every Friday she posts a screenshot, one number (sign-ups this week) and one thing she got wrong. By launch day, a few hundred people already know the app, and some of them have shaped its features.
 
-### The Daily Dispatch
+**The learner:** Rohit is moving from accounting into data analysis. Each week he writes one short post about a concept he has just understood, in plain words. Six months later, recruiters see a clear record of his learning, not just a certificate.
 
-Kleon's most actionable advice is the **daily dispatch**: sharing one small thing about your work every day. This could be:
+**The craftsperson:** A potter in Jaipur films the messy middle of each piece: the cracks and the failed glazes. Buyers who watched a bowl go from a lump of clay to a finished glaze value it more.
+
+### The Small, Steady Share
+
+The most practical habit is to share **one small thing about your work** often, even daily. It could be:
 
 - A lesson you learned
-- A quote that inspired you
 - A screenshot of work in progress
-- A mistake you made and what it taught you
-- A question you are wrestling with
-- A tool or resource you discovered
+- A mistake and what it taught you
+- A question you are stuck on
+- A tool or resource you found useful
+- Something that inspired you, with credit
 
-The key is **small and consistent**. You are not writing a masterpiece every day. You are leaving a trail of breadcrumbs that, over time, creates a vivid picture of who you are and what you care about.
+The key is **small and steady**. You are not writing a masterpiece each time. You are leaving a trail that, over months, shows clearly who you are and what you care about.
 
-> "Become a documentarian of what you do. Start a work journal. Keep a scrapbook. Take photos of your work at different stages. Shoot video of your process. This isn't about making art; it's about keeping track." -- Austin Kleon, *Show Your Work!*
+Keep a simple work log for yourself as well: notes, photos of each stage, rough screen recordings. Most of your public posts will come out of it.
 
-### The Vulnerability Accelerator
+### Teach What You Know
 
-What makes building in public so powerful is that it leverages vulnerability to accelerate trust. When you share a failure, the audience response is almost always supportive. When you share a struggle, people feel connected to you. When you share a behind-the-scenes look, people feel like insiders.
+Teaching is the strongest kind of sharing. Explaining something forces you to understand it, and it gives the reader something they can use. "Here is how I set up my invoice template" is worth more to a reader than "I finished a client project today."
 
-**Research from Harvard Business School** (Norton, Mochon, and Ariely, 2012) demonstrates the "IKEA Effect" -- people value things more when they can see the effort that went into making them. By showing your work, you are giving your audience the chance to see and appreciate the effort behind your expertise.
+### Handling the Hard Parts
+
+- **Not everyone will like it.** Some replies will be rude. Answer fair criticism and ignore the rest.
+- **Don't become an advert.** If most of your posts ask for something, people stop reading. Give far more than you ask.
+- **Charging is fine.** Sharing freely does not mean everything must be free. Your audience often wants a way to pay you.
+- **Stay with it.** Most people who quit do so before anyone has had a chance to notice them.
 
 ### What NOT to Share
 
-Building in public has boundaries:
+Building in public has limits:
 
-- **Do not share client confidential information**
-- **Do not share unfinished work that could harm your reputation** (there is a difference between "work in progress" and "sloppy")
-- **Do not share for validation** -- share to create value for others
-- **Do not share if it involves other people** who have not consented
+- **Client confidential information**, ever
+- **Careless work** (work in progress is fine; sloppy is not)
+- **Posts made only to fish for praise**: share to be useful
+- **Other people's stories** without their consent
+- **Money or location details** that could put you or your family at risk
 
-### Your Show Your Work Plan
-
-Start with this weekly framework:
+### Your Weekly Plan
 
 | Day | What to Share | Platform |
 |-----|--------------|----------|
-| Monday | Lesson learned last week | Twitter/X or LinkedIn |
-| Tuesday | Tool, resource, or book recommendation | Any platform |
-| Wednesday | Work in progress or behind-the-scenes | Instagram or YouTube |
-| Thursday | Question you are wrestling with | Twitter/X |
-| Friday | Summary of what you shipped this week | LinkedIn or newsletter |
+| Monday | One lesson from last week | LinkedIn or X |
+| Tuesday | A tool, resource or book you found useful | Any platform |
+| Wednesday | Work in progress or behind the scenes | Instagram or YouTube |
+| Thursday | A question you are stuck on | X or a community forum |
+| Friday | What you finished this week | LinkedIn or newsletter |
 
-After one month of this cadence, you will have 20+ pieces of content, a growing audience, and a clear picture of what resonates with your community.`,
-      keyTakeaway: 'You do not need to be an expert to start building your brand. Show your process, document your learning, and share something small every day. Transparency builds trust faster than polished perfection ever could.',
+After a month of this you will have about 20 posts, a few people following along, and a clear sense of what your audience responds to.`,
+      keyTakeaway: 'You do not need to be an expert to start. Share your process, teach what you just learned and post something small often: being visible while you work builds trust faster than waiting for polish.',
       actionItem: 'Post one "building in public" update today on any platform. Share something you are learning, working on, or struggling with. Include the hashtag #BuildInPublic if you are on Twitter/X. Notice the response -- it will likely be more positive than you expect.',
     },
   },

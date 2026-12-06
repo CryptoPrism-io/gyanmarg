@@ -13,7 +13,7 @@ export const billionaireStrategyLessons: PathwayLesson[] = [
     xpReward: 160,
     content: {
       overview: 'Learn the systematic decision-making framework that built Bridgewater, the world\'s largest hedge fund.',
-      mainContent: `# Ray Dalio's Principles: Systematic Success
+      mainContent: `# Ray Dalio: A System for Decisions
 
 Ray Dalio built Bridgewater Associates into a $150 billion hedge fund using a radically transparent, principle-based approach.
 
