@@ -19,7 +19,7 @@ export const personalDevelopmentPathway: PathwayLevel[] = [
   {
     id: 'pd-level1',
     title: 'Level 1: The Foundation',
-    description: 'Master the science of atomic habits and compound growth',
+    description: 'Master the science of small habits and compound growth',
     icon: '🌱',
     color: 'emerald',
     unlockRequirement: 0,
@@ -37,7 +37,7 @@ export const personalDevelopmentPathway: PathwayLevel[] = [
 You're about to embark on a comprehensive journey through the most powerful concepts in personal development:
 
 **What You'll Master:**
-- **Atomic Habits** - Tiny changes that compound into remarkable results
+- **Habits** - Tiny changes that compound into remarkable results
 - **Deep Work** - Focus without distraction on what matters most
 - **Future Self** - Bridge the gap between who you are and who you want to become
 - **Purpose & Meaning** - Discover why you do what you do
@@ -196,10 +196,10 @@ You've completed the curriculum. Now prove you've internalized it.
 **Week 1: Habits**
 - Implement one keystone habit
 - Track it daily without fail
-- Use the habit stacking technique
+- Anchor it to a routine you already do
 
 **Week 2: Focus**
-- Complete 4+ hours of deep work daily
+- Protect a deep work block every workday
 - Use time blocking for your calendar
 - Implement a shutdown ritual
 

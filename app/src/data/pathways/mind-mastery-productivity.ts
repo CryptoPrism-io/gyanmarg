@@ -1170,7 +1170,7 @@ This means single-tasking requires:
 
 In a world of fragmented attention, the ability to single-task deeply is rare and valuable. While others scatter their attention, you focus completely. The quality gap compounds over time.
 
-As Cal Newport writes: "The ability to perform deep work is becoming increasingly rare at exactly the same time it is becoming increasingly valuable."`,
+The deep work level of this course looks at this idea, and how to build the habit, in more detail.`,
       keyTakeaway: 'Multitasking is a myth - your brain is rapidly switching between tasks and paying a heavy cost each time. Deliberate single-tasking produces higher quality work faster and is a competitive advantage in a distracted world.',
       actionItem: 'Choose your next work session to be a single-tasking experiment. Close all tabs except what you need. Silence all notifications. Work on one task only for 45 minutes. Notice the difference in both quality and experience.',
     },
