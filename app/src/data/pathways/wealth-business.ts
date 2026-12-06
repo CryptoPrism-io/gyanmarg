@@ -759,73 +759,47 @@ Businesses built to be sellable often don't need to be sold - they generate exce
     duration: 13,
     xpReward: 115,
     content: {
-      overview: 'Tim Ferriss\'s 4-Hour Workweek introduced concepts that revolutionized how entrepreneurs think about time, automation, and lifestyle design.',
-      mainContent: `**The DEAL Framework**
+      overview: 'Lifestyle design asks a different question about work: not how to earn more, but how to buy back time. Here are its main tools and their limits.',
+      mainContent: `**Start With the Life, Then Build the Work**
 
-Tim Ferriss's book centers on four principles:
+Most career advice starts with the job and fits life around it. Lifestyle design turns that round: decide how you want to spend your days, then build work that pays for it. Many people have argued for it, from early-retirement writers to remote-first founders, and four moves come up again and again.
 
-**D - Definition**
-Redefine what success means to you. The goal isn't maximum money - it's maximum freedom. What would you do with more time and mobility?
+**1. Define what "enough" means**
+Write down what your ideal ordinary week would cost. A designer in Pune may find that ₹80,000 a month plus three free afternoons beats ₹2 lakh with no time at all. Once the number is clear, chasing more past it is a choice, not a duty.
 
-**E - Elimination**
-Remove the unimportant. 80% of results come from 20% of activities (Pareto Principle). Identify and eliminate time-wasters.
+**2. Cut before you speed up**
+- A small share of clients often brings most of the income (the Pareto pattern)
+- A few tasks drive most of the results
+- Drop or hand off the rest before you try to work faster
 
-**A - Automation**
-Build systems that work without you. Use technology and people to handle routine tasks automatically.
+**3. Set work up to run without you**
+- Write a checklist for any task you do more than twice
+- Use software for invoices, reminders and bookings
+- Hand routine work to a freelancer or assistant, and keep the work only you can do
 
-**L - Liberation**
-Create location independence. Work from anywhere by designing a business that doesn't require your physical presence.
+**4. Loosen the tie to one place and one schedule**
+- Agree on results, not hours at a desk
+- Swap meetings for written updates where you can
+- Build income that does not need you in the room
 
-**The New Rich Philosophy:**
+**Useful Rules Along the Way**
 
-"The New Rich" prioritize:
-- Time over money
-- Mobility over stability
-- Experiences over possessions
-- Freedom over promotion
+*Parkinson's law:* work expands to fill the time you give it. Shorter deadlines and batching similar tasks help.
 
-**Key Concepts:**
+*A low-information diet:* before opening the news or a group chat, ask: "Will this change what I do today?"
 
-**1. The 80/20 Principle (Pareto)**
-- 20% of customers create 80% of revenue
-- 20% of tasks create 80% of results
-- Focus ruthlessly on the vital few
+**Small Businesses Built for Time**
+Some people start a side business chosen for low upkeep:
+- A digital product (a course, templates, a guide)
+- A physical product shipped by a partner
+- A small software tool
+- A paid newsletter in a narrow niche
 
-**2. Parkinson's Law**
-"Work expands to fill the time available."
-- Set shorter deadlines
-- Batch similar tasks
-- Use time constraints productively
+The test is simple: does it keep earning in a week when you do not touch it?
 
-**3. The Low-Information Diet**
-- Most "news" is noise
-- Selective ignorance is powerful
-- Ask: "Will this information change my actions?"
-
-**4. Outsourcing Your Life**
-- Virtual assistants for routine tasks
-- Specialists for expert work
-- Your time for high-value activities only
-
-**The Muse Concept:**
-
-A "muse" is a business designed for cash flow with minimal time investment:
-- Automated as much as possible
-- Products over services
-- Recurring revenue preferred
-- Minimal customer service needs
-- Can run from anywhere
-
-**Common Muse Examples:**
-- Information products (courses, ebooks)
-- Physical products (drop-shipped, licensed)
-- Software/apps (once built, scales)
-- Affiliate/advertising sites
-
-**The Reality Check:**
-
-Building a 4-hour business takes significant upfront work. The "4 hours" comes AFTER systems are built. It's a destination, not a starting point.`,
-      keyTakeaway: 'The 4-Hour Workweek teaches DEAL: Definition (redefine success), Elimination (remove unimportant), Automation (build systems), Liberation (achieve location freedom). Build a muse that generates income without your constant attention.',
+**The Reality Check**
+The free time comes after the systems are built. The first year usually takes more hours, not fewer. Treat it as a destination, not a starting point.`,
+      keyTakeaway: 'Decide what enough looks like, cut low-value work, set the rest up to run without you and loosen your tie to one desk. Free time comes after the systems are built, not before.',
       actionItem: 'Apply 80/20 analysis to your work. What 20% of activities generate 80% of your results? What should you eliminate, automate, or delegate?',
     },
   },
