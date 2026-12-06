@@ -4,8 +4,11 @@ import { App } from './app/App';
 import { loadCore, readBootHints } from './boot/core';
 import { startLoader, whenLoaderClosed } from './boot/loader';
 import { isNative } from './native/platform';
+import { installNativeShims } from './native/shims';
 import { resumeSync } from './sync/session';
 import './index.css';
+
+installNativeShims();
 
 // The loader leaves once the core set is in and React has mounted. Nothing else downloads before that.
 const hints = readBootHints();

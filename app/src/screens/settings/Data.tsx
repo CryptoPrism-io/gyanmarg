@@ -1,3 +1,4 @@
+import { saveFile } from '@/lib/saveFile';
 import { appleSignIn } from '@/native/platform';
 import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
@@ -126,12 +127,7 @@ export function BackupRows() {
       exportDate: new Date().toISOString(),
       stores: { user: readKey(KEYS.prefs), progress: readKey(KEYS.progress), habits: readKey(KEYS.habits), spacedRepetition: readKey(KEYS.spacedRepetition) },
     };
-    const url = URL.createObjectURL(new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' }));
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = `polymind-backup-${backup.exportDate.slice(0, 10)}.json`;
-    link.click();
-    URL.revokeObjectURL(url);
+    void saveFile(new File([JSON.stringify(backup, null, 2)], `polymind-backup-${backup.exportDate.slice(0, 10)}.json`, { type: 'application/json' }));
     setMessage(`Saved a backup of ${completed} read lessons.`);
   };
 

@@ -38,10 +38,12 @@ export function startNative(): void {
   new MutationObserver(paintStatusBar).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
   openOutside();
   if (nativePlatform === 'android') {
-    // Back closes the open sheet or goes back a screen (both are history entries or handle Escape); it leaves the
-    // app only from the Library.
+    // Back closes an open sheet first (search, share, Aa and the account menu all close on Escape), then goes back
+    // a screen, and leaves the app only from the Library.
     void App.addListener('backButton', ({ canGoBack }) => {
-      if (location.pathname === '/' || !canGoBack) void App.exitApp();
+      if (document.querySelector('[role="dialog"], [data-testid="account-menu"]')) {
+        (document.activeElement ?? document.body).dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+      } else if (location.pathname === '/' || !canGoBack) void App.exitApp();
       else history.back();
     });
   }
