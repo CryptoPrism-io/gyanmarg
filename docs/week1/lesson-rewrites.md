@@ -69,13 +69,39 @@ Renamed levels (`pd-level5`, `ai-level2`, `neg-level2`) have no lesson body.
 
 `pathway-index.generated.ts`, `pathway-titles.generated.ts`, `lesson-books.generated.ts` and `loader-facts.generated.json` were regenerated. Lessons that no longer name a book drop their "Draws on" line, as intended.
 
+## Second pass: habit and deep work neighbours (4 lessons, 7 lines)
+
+Same rules as above. These lessons still used one book's framework while their neighbours (`mm-habits-004` to `-007`, `mm-dw-006/010/011`) had been rewritten, so they read out of step. They now use the neighbours' words: cues, anticipation, friction, rewards.
+
+The earlier list was slightly off. "The Four Laws of Behavior Change" was a section heading inside `mm-habits-003`, not its title. The "invert the four laws" lesson is `mm-habits-009`, not `-008`. The "fourth law" line was in `mm-habits-012`.
+
+Title changes: `mm-habits-009` from "Breaking Bad Habits - The Inversion Strategy" to "Breaking Bad Habits - Working the Loop in Reverse", and `mm-dw-005` from "The Craftsman Approach to Tool Selection" to "Choosing Your Tools on Purpose". Both old titles named the book's own device. `mm-habits-003` keeps "The Habit Loop Deep Dive", since the habit loop is a general term.
+
+| id | Title | What made it read as a summary | What the new lesson does |
+|----|-------|--------------------------------|--------------------------|
+| mm-habits-003 | The Habit Loop Deep Dive | The book's four stages (cue, craving, response, reward), its "four laws" table credited to Clear, and a quote from the book | The loop as a map, with Duhigg and Wendy Wood as two voices among others. Cue, anticipation, the action and its friction, the reward, each pointing to the lesson that follows. A reels-after-dinner example read part by part, and a note that the loop is a simplification |
+| mm-habits-009 | Breaking Bad Habits - Working the Loop in Reverse | "The Inversion of the Four Laws", the book's quote on carved grooves, an unsourced "20-second rule" figure, $50 contract | The four neighbour moves turned around: hide the cue, take the shine off the pull (meet the want another way, "can't" versus "don't"), raise friction, make it cost now (₹200 jar). Expect slips, and when to get help |
+| mm-habits-012 | Habit Tracking Systems | Opened with a book quote, "satisfying the fourth law", the book's paper-clip story with an unsourced "$5 million", Seinfeld's chain, "Clear recommends". Two sections were also duplicated | What a tracker does (proof, visible progress, a quick reward, honesty), four simple methods, track the action not the result, keep it light, Goodhart's law and other ways tracking backfires, a weekly look-back |
+| mm-dw-005 | Choosing Your Tools on Purpose | Built on the book's "craftsman approach" and its quoted rule, plus "any-benefit" framing | How tools pile up, what each one costs, a three-step test from goals to activities to tools, the 80/20 idea as a rough rule, a CA student in Indore sorting her apps, and tools you cannot drop |
+
+Lines fixed in place:
+
+| id | Before | After |
+|----|--------|-------|
+| mm-habits-001 | "James Clear opens Atomic Habits with a powerful insight…" | Compound interest as a comparison many make, Clear named as one of them |
+| mm-habits-001 | "Clear calls this the 'Valley of Disappointment'" | "That gap between what you expect and what you see is where most people give up" |
+| mm-habits-010 | "what Clear calls the 'Plateau of Latent Potential'" | "a plateau of hidden progress" |
+| mm-dw-003 | "Newport's Recommendation" | "Where to Start", for most people with a regular job |
+| mm-dw-004 | "Newport's Formula" | "Hours Are Only Half of It", marked as a rough way of thinking |
+| mm-dw-007 | "Newport advocates…", "Newport's Personal Ritual" | The ritual taught directly, as a sample routine in the second person |
+| mm-dw-012 | "Newport's Personal Practice" (his own schedule) | A clearly imagined Ahmedabad accountant with a 5:30 PM stop |
+
+No mind-mastery lesson now contains "four laws", "Law 1" to "Law 4", "First Law", "Make It Obvious/Attractive/Easy/Satisfying", "Newport's" or "Clear's" (or "Clear calls"). No mind-mastery quiz file exists, so no quiz needed changing.
+
 ## Worth a later look
 
-These lessons were not renamed by the audit, so they were not in scope. They still use one book's framework:
+The same audit method run over lesson bodies, not only titles, would find more. Seen during the second pass:
 
-- `mm-habits-003` ("The Four Laws of Behavior Change")
-- `mm-habits-008` ("invert the four laws")
-- a line in a later mm-habits lesson that mentions "the fourth law"
-- the mm-dw lesson "The Craftsman Approach to Tool Selection"
-
-The same audit method run over lesson bodies, not only titles, would find more.
+- The mm-dw module still frames several lessons on Newport: `mm-dw-001` ("Cal Newport defines…", a quote, "Newport suggests…4 hours"), `mm-dw-002` (long book quote, "Newport identifies two abilities"), `mm-dw-003` ("Newport identifies four distinct philosophies"), `mm-dw-008`, `mm-dw-009` ("Newport adapts the 4DX framework…", his tally card), `mm-dw-012` ("Newport proposes…"), `mm-dw-015` ("Newport argues…")
+- `mm-habits-010` keeps the title "The Plateau of Latent Potential" (the book's coinage) and a book quote; `mm-habits-008` "Habit Stacking Mastery" uses the book's term and an unsourced claim about voting and flu shots
+- `mm-habits-002` and `-015` name Clear as their main voice ("James Clear identifies three layers", "James Clear argues")

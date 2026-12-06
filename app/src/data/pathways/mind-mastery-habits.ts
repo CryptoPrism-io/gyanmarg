@@ -11,7 +11,7 @@ export const atomicHabitsLessons: PathwayLesson[] = [
       overview: 'Discover how tiny 1% improvements compound into remarkable results over time, fundamentally changing how you approach personal growth.',
       mainContent: `**The Mathematics of Marginal Gains**
 
-James Clear opens Atomic Habits with a powerful insight: "Habits are the compound interest of self-improvement." This isn't just a metaphor—it's mathematical reality.
+Small habits behave a lot like compound interest. The writer James Clear is one of many who have made this comparison, and it is more than a metaphor. The arithmetic works the same way.
 
 **The 1% Better Formula**
 
@@ -30,7 +30,7 @@ Our brains are wired to value immediate rewards over delayed gratification. When
 
 **The Valley of Disappointment**
 
-Most people quit habits because they expect linear progress but experience something different. In the early stages, your efforts seem to produce no results. Clear calls this the "Valley of Disappointment"—the gap between what you expect and what you experience.
+Most people quit habits because they expect linear progress but experience something different. In the early stages, your efforts seem to produce no results. That gap between what you expect and what you see is where most people give up.
 
 **Real-World Example: British Cycling**
 
@@ -119,83 +119,57 @@ Ask yourself: "What would a [healthy/successful/creative] person do in this situ
     duration: 15,
     xpReward: 130,
     content: {
-      overview: 'Master the four-stage habit loop—Cue, Craving, Response, and Reward—to understand how every habit forms and how to redesign your behaviors.',
-      mainContent: `**The Anatomy of a Habit**
+      overview: 'Every habit runs on the same small loop: a cue, a pull of anticipation, an action, and a reward. Learn to see the four parts, so you know where to step in.',
+      mainContent: `**A Habit Is a Loop**
 
-Every habit follows a four-stage loop that your brain runs through automatically:
+Think of the last time you reached for your phone without deciding to. Something set it off, you wanted something, you acted, and you got a small pay-off. Run that sequence enough times in the same setting and it stops needing a decision. That is a habit.
 
-1. **Cue**: A trigger that initiates the behavior
-2. **Craving**: The motivational force—the desire for change
-3. **Response**: The actual habit you perform
-4. **Reward**: The end goal that satisfies and teaches
+People who study habits describe this loop in slightly different ways. The journalist Charles Duhigg made a three-part version popular: cue, routine, reward. The psychologist Wendy Wood stresses how much of it is set off by the setting we are in. Others split out the wanting in the middle. This course uses four parts, because each one gives you a different place to act.
 
-This loop is constantly running, with your brain scanning for cues, predicting rewards, and automating responses. Understanding it gives you the power to hack your own behavior.
+**1. The Cue**
 
-**Stage 1: The Cue**
+A cue is whatever starts the habit. It is often so ordinary you never notice it:
 
-Cues trigger your brain to initiate a behavior. They are bits of information that predict a reward. Your ancestors paid attention to cues that signaled food, water, and safety. Today, we spend most of our time learning cues that predict secondary rewards: money, fame, status, approval, love, and personal satisfaction.
+- **A time**: 4 pm, when the office chai arrives
+- **A place**: the sofa, where the TV remote lives
+- **A feeling**: boredom in a queue, worry before a meeting
+- **A person**: the friend you always order food with
+- **Something you just did**: you finish dinner, so you light up or pick up the phone
 
-Common cue categories:
-- **Time**: Morning, lunch, evening
-- **Location**: Kitchen, office, car
-- **Emotional state**: Stressed, bored, happy
-- **Other people**: Friends, family, colleagues
-- **Preceding action**: After brushing teeth, after sitting down
+The next lesson is about changing cues by changing what is around you.
 
-**Stage 2: The Craving**
+**2. Anticipation**
 
-Cravings are the motivational force behind every habit. Without craving, there's no reason to act. You don't crave the habit itself—you crave the change in state it delivers.
+A cue matters only because it promises something. When you hear the notification tone, you are not drawn to the phone. You are drawn to the small hope of news, a reply or a laugh. What we want is usually a change in how we feel: less bored, less tired, less alone.
 
-> "What you really want is not the cigarette, the ice cream, or the checking of Instagram. What you want is to feel different."
+That is why the pull is strongest before the reward, not during it. A later lesson shows how to give a dull habit something to look forward to.
 
-- A smoker craves relief from nicotine withdrawal, not the cigarette
-- A phone-checker craves stimulation, not the device
-- An over-eater craves comfort, not the food
+**3. The Action and Its Friction**
 
-**Stage 3: The Response**
+The action is the habit itself: picking up the phone, lacing your shoes, opening the namkeen. Whether it happens depends on two things, how strong the pull is and how much effort stands in the way. A habit with a small pull can still happen often if it takes no effort at all. A habit you want badly can still fail if it needs ten steps to begin.
 
-The response is the actual habit you perform. Whether it occurs depends on two factors:
-1. How motivated you are (size of craving)
-2. How much friction is involved (difficulty of action)
+Friction is often the easiest part to change, and a later lesson is about lowering it for the habits you want.
 
-If an action requires more effort than you're willing to give, you won't do it. This is why reducing friction is so powerful for building good habits.
+**4. The Reward**
 
-**Stage 4: The Reward**
+The reward is what you get at the end: the taste of the chai, the laugh from the video, the relief of a cleared inbox. It does two jobs. It meets the want for now, and it teaches your brain that this sequence is worth repeating next time the cue appears. Rewards that come quickly teach fastest, which is why good habits with slow pay-offs need help.
 
-Rewards serve two purposes:
-1. **Satisfy** the craving (immediate)
-2. **Teach** your brain which actions are worth remembering (long-term)
+**Reading a Habit**
 
-Your brain is a reward detector. When you experience pleasure, your brain tags the preceding actions as worth repeating. Rewards close the feedback loop and complete the habit cycle.
+Take an evening habit many of us know:
 
-**The Four Laws of Behavior Change**
+- **Cue**: you sit on the bed after dinner
+- **Anticipation**: you want to switch off after a long day
+- **Action**: open the reels app, with no effort, since it is on the home screen
+- **Reward**: a few laughs, and the day feels further away
 
-James Clear maps each stage to a "law" for building good habits:
+Written out, the habit stops being "no willpower". It becomes four parts you can work on. Move the phone (cue). Find another way to switch off, such as a short walk or a novel (anticipation). Log out of the app (friction). Notice how you actually feel after forty minutes of reels (reward).
 
-| Stage | Law for Good Habits |
-|-------|---------------------|
-| Cue | Make it obvious |
-| Craving | Make it attractive |
-| Response | Make it easy |
-| Reward | Make it satisfying |
+**A Useful Map, Not a Law**
 
-**Example: Scrolling Social Media**
-
-- **Cue**: Phone buzzes with notification
-- **Craving**: Desire to know who contacted you
-- **Response**: Pick up phone and check
-- **Reward**: Dopamine hit from social validation
-
-**Example: Morning Coffee**
-
-- **Cue**: Wake up groggy
-- **Craving**: Desire to feel alert
-- **Response**: Make and drink coffee
-- **Reward**: Energy boost, ritual satisfaction
-
-Understanding this loop allows you to diagnose any habit and intervene at any stage.`,
-      keyTakeaway: 'Every habit follows the same four-stage loop: Cue triggers Craving, which motivates Response, which delivers Reward—master this loop to master your habits.',
-      actionItem: 'Analyze one of your current habits (good or bad) by identifying its cue, craving, response, and reward. Write each stage down to make the invisible visible.',
+Real habits are messier than four boxes. Parts overlap, and one cue can set off several habits. Treat the loop as a way to look at a habit, not as a rule your brain must follow.`,
+      keyTakeaway: 'A habit is a loop: a cue sets it off, anticipation pulls you in, the action happens if the effort is low enough, and the reward teaches you to repeat it. Each part is a place to step in.',
+      actionItem: 'Pick one habit, good or bad, and write down its cue, what you are hoping for, how much effort it takes, and what you get at the end. Circle the part that would be easiest to change.',
     }
   },
   {
@@ -539,84 +513,68 @@ Begin with one simple stack. Master it for two weeks before adding another. Habi
   },
   {
     id: 'mm-habits-009',
-    title: 'Breaking Bad Habits - The Inversion Strategy',
+    title: 'Breaking Bad Habits - Working the Loop in Reverse',
     type: 'concept',
     duration: 14,
     xpReward: 125,
     content: {
-      overview: 'Learn how to break unwanted habits by inverting the four laws of behavior change—making bad habits invisible, unattractive, difficult, and unsatisfying.',
-      mainContent: `**The Inversion of the Four Laws**
+      overview: 'The loop that builds a habit can be worked backwards to weaken one. Learn to hide the cue, take the shine off the pull, add friction and make the habit cost you something today.',
+      mainContent: `**The Same Loop, Worked Backwards**
 
-Every law that helps build good habits can be inverted to break bad ones:
+Earlier lessons used the habit loop to build good habits: put the cue in sight, give the habit something to look forward to, lower the friction, and add a quick reward. A bad habit runs on the same loop. So you can weaken it at the same four points, by turning each move around.
 
-| Building Good Habits | Breaking Bad Habits |
-|---------------------|---------------------|
-| Make it obvious | Make it invisible |
-| Make it attractive | Make it unattractive |
-| Make it easy | Make it difficult |
-| Make it satisfying | Make it unsatisfying |
+| To build a habit | To weaken one |
+|------------------|---------------|
+| Put the cue in sight | Hide the cue |
+| Give it something to look forward to | Take the shine off the pull |
+| Lower the friction | Raise the friction |
+| Reward it right away | Make it cost you right away |
 
-**Inversion #1: Make It Invisible**
+You do not need all four for every habit. One or two well-chosen changes often do most of the work.
 
-Bad habits are often triggered by cues in your environment. The first step is to reduce exposure to those cues.
+**1. Hide the Cue**
 
-Strategies:
-- **Remove the cue entirely**: If you watch too much TV, put the TV in a closet, or remove it from the bedroom
-- **Unsubscribe/unfollow**: Remove digital triggers that lead to bad behaviors
-- **Rearrange your environment**: If you snack mindlessly, don't keep snacks visible
-- **Leave tempting situations**: If you overspend at malls, don't go to malls
+Most bad habits start with something you see or a situation you walk into. Cut down how often you meet it:
 
-> "You can break a habit, but you're unlikely to forget it. Once the mental grooves of habit have been carved into your brain, they are nearly impossible to remove entirely—even if they go unused for quite a while."
+- Turn off notifications for the apps that pull you in, or move them into a folder off the home screen
+- Stop buying the biscuits instead of trying to leave them in the tin
+- Take a different route home if it passes the shop where you always buy cigarettes
+- Unfollow the sale pages and leave the shopping groups that end in an order
 
-This is why simply relying on willpower is a losing strategy. It's easier to avoid temptation than to resist it.
+This beats willpower because a cue you never meet asks nothing of you.
 
-**Inversion #2: Make It Unattractive**
+**2. Take the Shine Off the Pull**
 
-Reframe the way you think about bad habits:
+A bad habit feels attractive because of what you expect from it. Look at it plainly. Write down what the habit actually gives you, and what it costs: the ₹400 late-night food order, the headache after a third coffee, the hour lost to a game you did not enjoy.
 
-- Highlight the benefits of avoiding the bad habit, not just the costs of doing it
-- Associate the habit with negative feelings and consequences
-- Join a culture where the bad behavior is stigmatized
+Then look at the want underneath. If the late-night order is really about winding down, find another way to wind down: a bath, a phone call, a cup of haldi milk. A want that is met another way pulls less.
 
-**The Reframing Technique**:
-Instead of "I can't smoke," think "I don't smoke because I'm someone who values my health and longevity."
+How you talk about the habit matters too. "I can't have sweets" sounds like a rule someone gave you. "I don't eat sweets after dinner" sounds like a choice about who you are, and choices are easier to keep than rules.
 
-Instead of "I can't eat this," think "I don't eat this because I'm someone who fuels their body with real food."
+**3. Raise the Friction**
 
-The difference between "can't" and "don't" is the difference between restriction and identity.
+Make the habit take more steps:
 
-**Inversion #3: Make It Difficult**
+- Log out of social apps after each use, so every visit needs a password
+- Delete saved cards from shopping apps
+- Keep the TV remote in a drawer in another room
+- Leave your wallet at home when you go for a walk past the sweet shop
 
-Increase the friction between you and bad habits:
+You are not making the habit impossible, just slow enough that the pull fades before you finish the steps.
 
-- **Add steps**: If you're trying to spend less time on social media, log out after each session, delete the apps, or use website blockers
-- **Use commitment devices**: Give your credit card to a friend if you overspend
-- **Change the default**: Remove one-click purchasing, unsubscribe from marketing emails
-- **Create physical barriers**: Keep junk food in hard-to-reach places
+**4. Make It Cost You Right Away**
 
-**The 20-Second Rule**: Research shows that habits need to be 20 seconds easier to increase and 20 seconds harder to decrease. Simply making a bad habit slightly more inconvenient can dramatically reduce how often you do it.
+Bad habits feel good now and hurt later. Bring some of the cost forward:
 
-**Inversion #4: Make It Unsatisfying**
+- Tell a friend your plan and agree to message them each evening
+- Promise that every slip means ₹200 into a jar for a cause or a person you would rather not fund
+- Say your commitment out loud to your family, so a slip is seen
 
-Create immediate consequences for bad behaviors:
+**Expect Slips**
 
-- **Accountability partner**: Tell someone your commitment; the social cost of failure motivates compliance
-- **Habit contract**: Write a formal agreement with specific penalties
-- **Financial stakes**: Use apps like Beeminder or StickK that charge you money when you fail
-- **Public commitment**: Announce your goal publicly—the pain of public failure is a powerful deterrent
-
-**The Habit Contract**
-
-Write a formal agreement:
-*"I, [NAME], commit to [SPECIFIC BEHAVIOR]. If I fail, I will [SPECIFIC PENALTY]. Signed by [ACCOUNTABILITY PARTNER]."*
-
-Example: "I commit to no alcohol on weekdays for 3 months. If I fail, I will donate $50 to [cause I dislike]. Signed by [friend's name]."
-
-**The Takeaway**
-
-Breaking bad habits isn't about having stronger willpower—it's about designing an environment and mindset where bad habits lose their power. Attack on all four fronts: make the habit invisible, unattractive, difficult, and unsatisfying.`,
-      keyTakeaway: 'To break a bad habit, invert the four laws: make the cue invisible, the craving unattractive, the response difficult, and the reward unsatisfying.',
-      actionItem: 'Choose one bad habit you want to break. Write down one specific action for each inversion: how will you make it invisible, unattractive, difficult, and unsatisfying?',
+An old habit leaves a trace. Months later, a stressful week can bring it back. That is normal, not failure. Notice the cue that set it off, repair that part of your setup, and carry on. For strong cravings such as smoking, gambling or alcohol, these tools help, but support from a doctor or a group often matters more.`,
+      keyTakeaway: 'A bad habit runs on the same loop as a good one, so weaken it at the same points: hide the cue, look plainly at what it gives you, add steps, and make each slip cost something now.',
+      actionItem: 'Choose one habit you want to weaken. Write one change for each part of the loop: the cue you will hide, the want you will meet another way, the friction you will add, and the cost you will bring forward.',
     }
   },
   {
@@ -633,7 +591,7 @@ When you start a new habit, you expect progress to look linear: consistent effor
 
 > "Habits often appear to make no difference until you cross a critical threshold and unlock a new level of performance."
 
-This creates what Clear calls the "Plateau of Latent Potential"—a period where work is being stored but results aren't visible.
+This creates a plateau of hidden progress: a stretch where the work is being stored up but the results are not yet visible.
 
 **The Ice Cube Analogy Revisited**
 
@@ -806,91 +764,65 @@ By deciding in advance, you're making the choice during a moment of clarity—no
     duration: 12,
     xpReward: 115,
     content: {
-      overview: 'Design a habit tracking system that provides visual proof of progress and harnesses the powerful motivation of not wanting to break the chain.',
-      mainContent: `**The Power of Measurement**
+      overview: 'A simple record of the days you kept a habit turns slow, hidden progress into something you can see. Learn what to track, how to keep it light, and when tracking starts to work against you.',
+      mainContent: `**Why Write It Down**
 
-> "The most basic format of habit tracking is to mark an X on the calendar each day you complete your routine."
+Good habits pay off slowly. A month of evening walks does not show up in the mirror, and a month of ₹100-a-day savings does not feel like much. With nothing to see, it is easy to decide the habit is not working and drop it.
 
-This simple practice is surprisingly powerful because it leverages multiple psychological principles simultaneously.
+A tracker fixes that. It is just a record of the days you did the habit. That small record does several jobs at once:
 
-**Why Tracking Works**
+- **It is proof.** Each mark says you are someone who does this, and that proof builds on itself
+- **It shows progress.** Twenty marks on a page are hard to argue with, even when the results have not arrived yet
+- **It gives a reward right away.** Marking the day feels good, which is the quick pay-off a slow habit lacks
+- **It keeps you honest.** "I have been walking most days" often turns out to be three days out of ten
 
-1. **Creates Visual Proof**: Tracking builds evidence of your new identity. Each X is a vote for being the person you want to become.
+**Ways to Track**
 
-2. **Makes Progress Obvious**: When progress is hidden, motivation drops. Tracking makes the invisible visible.
+Pick the one you will actually keep up:
 
-3. **Provides Immediate Satisfaction**: The act of crossing off a habit delivers an instant reward, satisfying the fourth law.
+1. **A wall calendar.** Tick each day you did the habit. Low effort and always in view
+2. **A notebook.** One line per day, with a word or two about how it went
+3. **An app.** Handy if your phone is always with you, but easy to ignore among other notifications
+4. **Jars and coins.** Move one coin or bead from one jar to another each time you do the habit. Watching one jar fill is surprisingly satisfying
 
-4. **Keeps You Honest**: Numbers don't lie. Tracking prevents the "I'm doing pretty well" illusion.
+Keep the tracker where the habit happens. A calendar beside the yoga mat works better than an app you have to open.
 
-**The Paper Clip Strategy**
+**Track What You Control**
 
-A stockbroker named Trent Dyrsmid kept two jars on his desk. One started with 120 paper clips; the other was empty. Each time he made a sales call, he moved one paper clip. His goal: empty the first jar before the day ended.
+Track the action, not the result:
 
-Within 18 months, he was bringing in $5 million annually.
+- "Minutes walked", not "kilos lost"
+- "Pages written", not "chapter finished"
+- "Calls made to customers", not "orders won"
 
-The visual progress created motivation. The moving of clips provided immediate satisfaction. The empty jar became undeniable proof of effort.
+You decide whether you walk today. You do not fully decide what the scale says. Tracking the action keeps your attention on the part that is yours.
 
-**Don't Break the Chain**
+**Keep It Light**
 
-Jerry Seinfeld's method for writing jokes:
-- Get a big wall calendar
-- Mark an X for each day you write
-- Your only job is not to break the chain
+Tracking takes effort too. If it becomes a chore, it will stop, and the habit may stop with it.
 
-The chain creates its own motivation. After a week of Xs, you don't want to ruin the streak. After a month, the chain becomes almost sacred.
+- Start by tracking one habit, not ten
+- Add another only when the first feels easy to record
+- Stop tracking a habit once it runs on its own. You do not need to tick off brushing your teeth
 
-**What to Track**
+**When Tracking Turns Against You**
 
-Focus on tracking **process**, not outcome:
-- Track "minutes exercised," not "pounds lost"
-- Track "pages written," not "book completed"
-- Track "sales calls made," not "deals closed"
+- **The number becomes the goal.** A warning known as Goodhart's law, after the economist Charles Goodhart, is often put like this: once a measure becomes a target, it stops being a good measure. If you start rushing through ten pages to get the tick, the tick has stopped meaning reading
+- **A broken row feels like failure.** A long row of ticks can make one missed day feel like the end. It is not. Skip, then tick the next day
+- **It gets in the way of enjoyment.** If you already love a hobby, logging it can make it feel like homework. Leave some things untracked
 
-You control your actions; you don't always control results. Track what you can control.
+**Look Back Each Week**
 
-**Tracking Methods**
+Once a week, spend five minutes with your tracker:
 
-1. **Simple Calendar**: X marks on a wall calendar (low tech, highly visible)
-2. **Habit Tracker Apps**: Streaks, Habitica, Loop Habit Tracker
-3. **Bullet Journal**: Manual tracking in a notebook
-4. **Spreadsheet**: Custom tracking with data analysis
-5. **Physical Tokens**: Paper clips, coins, marbles
+- Which days did the habit happen, and which did it not?
+- What was different on the missed days?
+- Is the habit too big, or the cue too easy to miss?
+- What one change will you try next week?
 
-**The Goldilocks of Tracking**
-
-Track only what matters. If you track too many habits, tracking becomes a burden rather than a tool. Clear recommends:
-
-- Start with one habit
-- Add habits only when tracking feels effortless
-- Remove tracking for habits that have become automatic
-
-**Dangers of Tracking**
-
-1. **Goodhart's Law**: "When a measure becomes a target, it ceases to be a good measure." Don't sacrifice quality for the sake of checking a box.
-
-2. **Missing the Point**: The goal isn't to track—it's to become. Tracking is a means, not an end.
-
-3. **Over-Optimization**: Don't spend more time tracking than doing.
-
-**Recovery Protocol**
-
-When you miss a day:
-- Don't feel guilty—just restart immediately
-- Never miss twice (more on this in a future lesson)
-- View one missed day as a minor stumble, not a total failure
-
-**The Weekly Review**
-
-Each week, review your tracking:
-- Which habits am I completing consistently?
-- Where am I struggling?
-- What patterns do I notice?
-- What adjustments should I make?
-
-This reflection prevents mindless tracking and enables continuous improvement.`,
-      keyTakeaway: 'Habit tracking transforms invisible progress into visible proof, provides immediate satisfaction when you mark your habit complete, and creates powerful momentum through "don\'t break the chain" psychology.',
-      actionItem: 'Choose ONE habit to track. Select your method (calendar, app, or journal) and mark today as Day 1. Place your tracker somewhere you\'ll see it every day.',
+The marks are useful only if you learn from them.`,
+      keyTakeaway: 'A tracker turns slow, invisible progress into something you can see and gives a small reward each day. Track the action rather than the result, keep it light, and stop when the number starts to matter more than the habit.',
+      actionItem: 'Choose one habit to track. Pick the simplest method you will keep, put it where the habit happens, and mark today. Set a five-minute weekly look-back for the same day each week.',
     }
   },
   {
