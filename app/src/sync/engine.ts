@@ -2,7 +2,7 @@ import { KEYS } from '@/state/keys';
 import { useProgress, progressData } from '@/state/progress';
 import { usePrefs, prefsData } from '@/state/prefs';
 import { fetchCloudDoc, writeCloudDoc } from './api';
-import { onUserChange, signInWithGoogle, signOut as firebaseSignOut } from './firebase';
+import { onUserChange, signInWithApple, signInWithGoogle, signOut as firebaseSignOut, deleteFirebaseUser } from './firebase';
 import { getSession, setSession } from './session';
 import { planSync } from './wire';
 
@@ -121,6 +121,28 @@ export async function signIn(): Promise<void> {
   }
 }
 
+export async function signInApple(): Promise<void> {
+  setSession({ error: null });
+  try {
+    await signInWithApple();
+  } catch (error) {
+    setSession({ status: 'error', error: error instanceof Error ? error.message : 'Sign-in failed' });
+  }
+}
+
 export async function signOut(): Promise<void> {
   await firebaseSignOut();
+}
+
+export async function deleteAccount(): Promise<void> {
+  await deleteFirebaseUser();
+  useProgress.getState().reset();
+  usePrefs.getState().reset();
+  try {
+    localStorage.removeItem(KEYS.spacedRepetition);
+    localStorage.removeItem(KEYS.habits);
+    localStorage.removeItem(KEYS.sync);
+  } catch {
+    // Ignore storage errors on reset.
+  }
 }

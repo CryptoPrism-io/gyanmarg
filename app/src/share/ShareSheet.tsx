@@ -1,4 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { Capacitor } from '@capacitor/core';
+import { Share } from '@capacitor/share';
 import { Download, Facebook, Instagram, Link2, MessageCircle, Share2, X } from 'lucide-react';
 import { cardHtml, SIZES, type PlateMap } from './cards';
 import { drawPng, loadPlates } from './draw';
@@ -178,7 +180,24 @@ export default function ShareSheet({ payload, onClose }: { payload: SharePayload
     return job.catch(() => null);
   };
 
+  const shareNative = async (): Promise<void> => {
+    try {
+      await Share.share({
+        title: sheetTitle[payload.kind],
+        text,
+        url: link,
+        dialogTitle: sheetTitle[payload.kind],
+      });
+      setNote('');
+    } catch (e) {
+      if ((e as DOMException)?.name !== 'AbortError') setNote('Sharing did not work here. Save the image and post it yourself.');
+    }
+  };
+
   const shareFile = async (f: File): Promise<void> => {
+    if (Capacitor.isNativePlatform() && !canShareFiles(f)) {
+      return shareNative();
+    }
     try {
       await navigator.share({ files: [f], text: `${text} ${link}` });
       setNote('');
@@ -207,6 +226,7 @@ export default function ShareSheet({ payload, onClose }: { payload: SharePayload
     sent('whatsapp');
     const f = await file();
     if (f && canShareFiles(f)) return shareFile(f);
+    if (Capacitor.isNativePlatform()) return shareNative();
     window.open(`https://wa.me/?text=${encodeURIComponent(`${text} ${link}`)}`, '_blank', 'noopener');
   };
 
@@ -217,6 +237,11 @@ export default function ShareSheet({ payload, onClose }: { payload: SharePayload
 
   const more = async () => {
     sent('more');
+    if (Capacitor.isNativePlatform()) {
+      const f = await file();
+      if (f && canShareFiles(f)) return shareFile(f);
+      return shareNative();
+    }
     const f = await file();
     if (f) await shareFile(f);
   };
@@ -232,7 +257,7 @@ export default function ShareSheet({ payload, onClose }: { payload: SharePayload
   };
 
   const ready = current?.status === 'ready' ? current.file : null;
-  const native = ready ? canShareFiles(ready) : false;
+  const native = Capacitor.isNativePlatform() || (ready ? canShareFiles(ready) : false);
   const pick = (f: ShareFormat) => {
     setFormat(f);
     setNote('');

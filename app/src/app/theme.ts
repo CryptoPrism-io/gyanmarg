@@ -2,6 +2,8 @@
 // index.html sets both before first paint from the stored prefs; useThemeChoice keeps them, and the reading
 // typography variables, in step afterwards. useTheme reads data-theme for anything that picks a picture by theme.
 import { useEffect, useState, useSyncExternalStore } from 'react';
+import { Capacitor } from '@capacitor/core';
+import { StatusBar, Style } from '@capacitor/status-bar';
 import { isLightPalette, type MotionChoice, type Palette, type ReaderPrefs, type ReadingFont, type Measure } from '@/state/migrate';
 import { usePrefs } from '@/state/prefs';
 import type { Theme } from '@/lib/plates';
@@ -85,6 +87,12 @@ function apply(reader: ReaderPrefs, palette: Palette) {
   };
   for (const [k, v] of Object.entries(vars)) root.style.setProperty(k, v);
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', PALETTE_BG[palette]);
+  if (Capacitor.isNativePlatform()) {
+    void StatusBar.setStyle({ style: themeOf(palette) === 'dark' ? Style.Dark : Style.Light }).catch(() => {});
+    if (Capacitor.getPlatform() === 'android') {
+      void StatusBar.setBackgroundColor({ color: PALETTE_BG[palette] }).catch(() => {});
+    }
+  }
 }
 
 /** Re-renders every minute and when the tab comes back, so Night after sunset starts and ends on time. */

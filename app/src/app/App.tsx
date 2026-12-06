@@ -1,5 +1,8 @@
-import { lazy } from 'react';
-import { BrowserRouter, Navigate, Route, Routes, useParams } from 'react-router-dom';
+import { lazy, useEffect } from 'react';
+import { BrowserRouter, HashRouter, Navigate, Route, Routes, useParams } from 'react-router-dom';
+import { Capacitor } from '@capacitor/core';
+import { App as CapApp } from '@capacitor/app';
+import { SplashScreen } from '@capacitor/splash-screen';
 import { ErrorBoundary } from '@/components/atoms/ErrorBoundary';
 import { NotFound } from '@/screens/NotFound';
 import { Shell } from './Shell';
@@ -38,9 +41,26 @@ function ShareLink() {
   return <Navigate to={slug.startsWith('finished-') ? `/m/${slug.slice('finished-'.length)}` : '/'} replace />;
 }
 
+const Router = Capacitor.isNativePlatform() ? HashRouter : BrowserRouter;
+
 export function App() {
+  useEffect(() => {
+    if (!Capacitor.isNativePlatform()) return;
+    void SplashScreen.hide();
+    const listener = CapApp.addListener('backButton', ({ canGoBack }) => {
+      if (canGoBack || window.history.length > 1) {
+        window.history.back();
+      } else {
+        void CapApp.exitApp();
+      }
+    });
+    return () => {
+      void listener.then((handle) => handle.remove());
+    };
+  }, []);
+
   return (
-    <BrowserRouter>
+    <Router>
       <ErrorBoundary>
         <Routes>
           {Object.entries(REDIRECTS).map(([from, to]) => (
@@ -63,6 +83,6 @@ export function App() {
           </Route>
         </Routes>
       </ErrorBoundary>
-    </BrowserRouter>
+    </Router>
   );
 }

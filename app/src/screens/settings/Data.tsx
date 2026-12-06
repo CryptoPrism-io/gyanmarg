@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react';
+import { Capacitor } from '@capacitor/core';
 import { Download, LogOut, RefreshCw, Upload } from 'lucide-react';
 import { KEYS } from '@/state/keys';
 import { toPrefsData, toProgressData } from '@/state/migrate';
@@ -62,10 +63,16 @@ export function SyncRow() {
       </Row>
     );
   }
+  const showApple = Capacitor.isNativePlatform() && Capacitor.getPlatform() === 'ios';
   return (
     <Row label="Sync" hint="Optional. Sign in to keep progress the same on every device. Reading never waits for it." stack>
       <div>
-        <button type="button" className="btn" disabled={busy} onClick={run((m) => m.signIn())} data-testid="sign-in">Sign in with Google</button>
+        <div className="flex flex-wrap gap-3">
+          <button type="button" className="btn" disabled={busy} onClick={run((m) => m.signIn())} data-testid="sign-in">Sign in with Google</button>
+          {showApple && (
+            <button type="button" className="btn btn-ghost" disabled={busy} onClick={run((m) => m.signInApple())} data-testid="sign-in-apple">Sign in with Apple</button>
+          )}
+        </div>
         {session.status === 'error' && <p className="mt-2 text-sm text-danger" role="status">{session.error}</p>}
       </div>
     </Row>
@@ -130,7 +137,11 @@ export function BackupRow() {
 }
 
 export function DangerZone() {
+  const session = useSession();
   const [confirming, setConfirming] = useState(false);
+  const [confirmDelete, setConfirmDelete] = useState(false);
+  const [deleting, setDeleting] = useState(false);
+  const [deleteError, setDeleteError] = useState<string | null>(null);
   const [done, setDone] = useState(false);
   const completed = useProgress((s) => s.completed.length);
 
@@ -139,6 +150,20 @@ export function DangerZone() {
     usePrefs.getState().reset();
     setConfirming(false);
     setDone(true);
+  };
+
+  const deleteAccount = async () => {
+    setDeleting(true);
+    setDeleteError(null);
+    try {
+      await (await loadSync()).deleteAccount();
+      setConfirmDelete(false);
+      setDone(true);
+    } catch (error) {
+      setDeleteError(error instanceof Error ? error.message : 'Could not delete account. Sign out and sign in again, then retry.');
+    } finally {
+      setDeleting(false);
+    }
   };
 
   return (
@@ -155,6 +180,25 @@ export function DangerZone() {
         <button type="button" className="btn btn-ghost mt-3 border-danger text-ink" onClick={() => { setDone(false); setConfirming(true); }} data-testid="reset">
           Reset progress…
         </button>
+      )}
+      {session.user && (
+        <div className="mt-4 border-t border-danger/30 pt-4">
+          <p className="text-[14px] italic text-ink-2">Permanently delete your Polymind sign-in account and clear all local data on this device.</p>
+          {confirmDelete ? (
+            <div role="alertdialog" aria-labelledby="delete-account-ask" className="mt-3 flex flex-wrap items-center gap-3">
+              <p id="delete-account-ask" className="w-full text-[15px] text-ink">Delete your account permanently? This cannot be undone.</p>
+              <button type="button" className="btn btn-ghost border-danger text-ink" disabled={deleting} onClick={deleteAccount} data-testid="delete-account-confirm">
+                {deleting ? 'Deleting…' : 'Delete account'}
+              </button>
+              <button type="button" className="btn btn-ghost" disabled={deleting} onClick={() => setConfirmDelete(false)} autoFocus>Cancel</button>
+            </div>
+          ) : (
+            <button type="button" className="btn btn-ghost mt-3 border-danger text-ink" onClick={() => { setDeleteError(null); setConfirmDelete(true); }} data-testid="delete-account">
+              Delete account…
+            </button>
+          )}
+          {deleteError && <p className="mt-2 text-sm text-danger" role="status">{deleteError}</p>}
+        </div>
       )}
       <p className="mt-2 min-h-5 text-sm text-ink-2" role="status">{done ? 'Progress and reading choices are reset on this device.' : ''}</p>
     </section>

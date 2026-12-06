@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Capacitor } from '@capacitor/core';
 
 /**
  * "Add Polymind to your home screen": one quiet line on the end card. The `beforeinstallprompt` event is caught by
@@ -47,7 +48,7 @@ function remember(value: string) {
 
 export function InstallLine() {
   const w = window as Window & InstallWindow;
-  const [hidden, setHidden] = useState(() => standalone() || snoozed());
+  const [hidden, setHidden] = useState(() => Capacitor.isNativePlatform() || standalone() || snoozed());
   const [canPrompt, setCanPrompt] = useState(() => !!w.deferredInstallPrompt);
 
   useEffect(() => {

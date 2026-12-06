@@ -1,6 +1,7 @@
 // Runs once the loader has closed. Registers the service worker, warms every Library cover in this
 // page, then asks the worker to download and cache the rest of the build for offline reading.
 // Lesson chunks are never executed here: the worker only stores them (public/sw.js, 'download').
+import { Capacitor } from '@capacitor/core';
 import { isReadable, shelves } from '@/lib/catalog';
 import { coverPlate } from '@/lib/plates';
 
@@ -23,6 +24,7 @@ function warmCovers() {
 }
 
 export async function startBackground({ quizzes }: { quizzes: boolean }): Promise<void> {
+  if (Capacitor.isNativePlatform()) return;
   if (!('serviceWorker' in navigator)) return;
   const registration = await navigator.serviceWorker.register('/sw.js').catch(() => null);
   if (!registration) return;
