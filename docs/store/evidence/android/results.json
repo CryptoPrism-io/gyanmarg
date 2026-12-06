@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-06T11:58:49.946Z",
+  "ranAt": "2026-12-06T13:26:10.361Z",
   "device": "sdk_gphone64_arm64",
   "android": "17",
   "results": [
@@ -66,12 +66,12 @@
     {
       "name": "reading mode \"listen\" shows the lesson",
       "ok": true,
-      "detail": "3104 chars; says: 1 of 36"
+      "detail": "3036 chars; says: 1 of 36"
     },
     {
       "name": "reading mode \"speed\" shows the lesson",
       "ok": true,
-      "detail": "150 chars"
+      "detail": "164 chars"
     },
     {
       "name": "reading mode \"twice\" shows the lesson",
@@ -85,13 +85,18 @@
     },
     {
       "name": "Listen: a sentence is spoken to the end",
-      "ok": false,
-      "detail": "no end event in 12 s"
+      "ok": true,
+      "detail": "ended"
     },
     {
       "name": "Listen: no \"cannot read aloud\" message",
       "ok": true,
       "detail": ""
+    },
+    {
+      "name": "Listen: Play reads on from sentence to sentence",
+      "ok": true,
+      "detail": "3 of 36"
     },
     {
       "name": "search finds lessons",
@@ -131,7 +136,7 @@
     {
       "name": "offline: a lesson never opened before reads in airplane mode",
       "ok": true,
-      "detail": "network cut: true; {\"text\":4677,\"path\":\"/m/stoicism/stoic-003\",\"images\":0}"
+      "detail": "network cut: true; {\"text\":4660,\"path\":\"/m/stoicism/stoic-003\",\"images\":0}"
     },
     {
       "name": "offline: Library covers load from the app",
@@ -146,12 +151,12 @@
     {
       "name": "share opens the phone share sheet",
       "ok": true,
-      "detail": "topResumedActivity=ActivityRecord{45006097 u0 com.android.intentresolver/.ChooserActivityLauncher t27}"
+      "detail": "topResumedActivity=ActivityRecord{231396699 u0 com.android.intentresolver/.ChooserActivityLauncher t40}"
     },
     {
       "name": "an outside link opens in the browser, not in the app",
       "ok": true,
-      "detail": "topResumedActivity=ActivityRecord{256574659 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity "
+      "detail": "topResumedActivity=ActivityRecord{183761574 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity "
     },
     {
       "name": "no page errors",

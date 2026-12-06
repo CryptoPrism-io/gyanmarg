@@ -40,7 +40,13 @@ function shimSpeech() {
   // A plugin object answers any property, `then` included, so a promise must never resolve to one directly.
   const plugin = () => import('@capacitor-community/text-to-speech').then((m) => ({ tts: m.TextToSpeech }));
   let voices: Voice[] = [];
+  // The web API lets a caller cancel and speak in one breath. The native engine drops the new sentence if its
+  // stop arrives late, and a stopped sentence may never report back, so calls go out one at a time: each speak
+  // waits for the stop before it, and a cancel releases the sentence it interrupts.
   let turn = 0;
+  let queue: Promise<void> = Promise.resolve();
+  let stopping: Promise<void> = Promise.resolve();
+  let release: (() => void) | null = null;
 
   class Utterance {
     rate = 1;
@@ -58,17 +64,29 @@ function shimSpeech() {
     getVoices: () => voices,
     speak(u: Utterance) {
       const mine = ++turn;
-      const index = u.voice ? voices.indexOf(u.voice) : -1;
-      void plugin()
-        .then(({ tts }) => tts.speak({ text: u.text, lang: u.lang, rate: u.rate, ...(index >= 0 ? { voice: index } : {}) }))
-        .then(
-          () => mine === turn && u.onend?.(),
-          () => u.onerror?.({ error: mine === turn ? 'synthesis-failed' : 'interrupted' }),
-        );
+      queue = queue.then(async () => {
+        await stopping;
+        if (mine !== turn) return u.onerror?.({ error: 'interrupted' });
+        const index = u.voice ? voices.indexOf(u.voice) : -1;
+        try {
+          const { tts } = await plugin();
+          const spoken = tts.speak({ text: u.text, lang: u.lang, rate: u.rate, ...(index >= 0 ? { voice: index } : {}) });
+          await Promise.race([spoken, new Promise<void>((resolve) => (release = resolve))]);
+          spoken.catch(() => {});
+          if (mine === turn) u.onend?.();
+          else u.onerror?.({ error: 'interrupted' });
+        } catch {
+          u.onerror?.({ error: mine === turn ? 'synthesis-failed' : 'interrupted' });
+        } finally {
+          release = null;
+        }
+      });
     },
     cancel() {
       turn++;
-      void plugin().then(({ tts }) => tts.stop()).catch(() => {});
+      if (!release) return;
+      release();
+      stopping = plugin().then(({ tts }) => tts.stop()).catch(() => {});
     },
   });
 
