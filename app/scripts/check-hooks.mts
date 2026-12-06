@@ -45,7 +45,7 @@ function problems(hook: string, lesson: Lesson): string[] {
   words.forEach((w, i) => {
     const bare = w.replace(/^[^\p{L}]+|[^\p{L}']+$/gu, '').replace(/['’]s$/u, '');
     if (!/^\p{Lu}/u.test(bare)) return;
-    const startsSentence = i === 0 || /[.?!:…]$/.test(words[i - 1]);
+    const startsSentence = i === 0 || /[.?!:…]["”’']?$/.test(words[i - 1]);
     if (startsSentence && SENTENCE_START.has(bare.toLowerCase())) return;
     if (!text.includes(norm(bare))) out.push(`name "${bare}" not in lesson`);
   });
