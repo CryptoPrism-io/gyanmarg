@@ -1558,92 +1558,61 @@ Marcus—I'll let you take it from here.
     duration: 16,
     xpReward: 130,
     content: {
-      overview: 'Apply Alex Hormozi\'s systems for generating unlimited leads across warm, cold, and paid channels.',
-      mainContent: `## The Lead Generation Hierarchy
+      overview: 'Learn the four main ways to find leads, warm, content, cold and paid, and how to choose and run each one.',
+      mainContent: `## Four Ways to Find Leads
 
-In *$100M Leads*, Alex Hormozi breaks prospecting into four core methods, ranked by effort-to-result ratio:
+Almost every lead comes from one of four channels. They differ in effort, cost and the quality of leads they bring:
 
-| Method | Effort | Volume | Quality |
-|--------|--------|--------|---------|
-| Warm Outreach | Low | Low | Highest |
-| Posting Content | Low | High | Medium |
-| Cold Outreach | High | High | Medium |
-| Paid Ads | Medium | Highest | Low-Medium |
+| Channel | Effort | Reach | Lead quality |
+|---------|--------|-------|--------------|
+| Warm outreach | Low | Small | Highest |
+| Posting content | Medium | Grows over time | Medium |
+| Cold outreach | High | Large | Medium |
+| Paid ads | Low effort, costs money | Largest | Mixed |
 
-**The Counter-Intuitive Insight**: Most reps over-index on cold because it feels like "work." But Hormozi's data from 200+ companies shows **warm outreach has 50x ROI**.
+Many sellers jump straight to cold calls or ads because they feel like real work. Yet the people who already know you are usually the easiest place to start.
 
-### The Warm Outreach Playbook
+### Warm Outreach
 
-**Step 1: Build the List**
-Go through your phone contacts, email, LinkedIn, and ask: "Who do I already know that either:
-A) Fits my ICP
-B) Knows people who fit my ICP"
+**Make the list.** Go through your phone contacts, email and LinkedIn. Note anyone who could buy, or who knows people who could.
 
-**Hormozi's rule**: If you have <100 warm contacts, you haven't lived enough years or been social enough. Go to conferences.
+**Ask for help, not a sale.** A short, honest message works better than a pitch:
 
-**Step 2: The DM Campaign**
-Send this verbatim (Hormozi tested 47 variations):
+"Hi Ravi, it has been a while. I now help small clinics cut their billing errors. Do you know any clinic owner who struggles with this? I would be glad to talk to them."
 
-"Hey [Name], been a while! I'm helping [your ICP] with [their problem]. Do you know anyone who might benefit? Would love to help them the same way I helped [case study]."
+People like helping when it is easy and the request is clear. Follow up once, then let it go.
 
-**Conversion rate**: 15-30% will respond. Of those, 50% will refer someone.
+### Posting Content
 
-**Math**: 100 contacts × 20% response × 50% referral = 10 warm intros
+Content works slowly, then all at once. Pick one or two platforms where your buyers spend time and post on a steady schedule. Give it months, not weeks, before you judge it.
 
-### The Content Posting Machine
+Useful kinds of post:
+1. **Lessons learned** from real work
+2. **Observations** about your industry
+3. **Short case stories** of a problem you solved, with the client's permission
+4. **Simple frameworks** readers can use without you
 
-Hormozi's framework: **100 posts before you judge**
+Be specific and honest. Never invent numbers to sound expert. Readers and buyers check.
 
-**The Daily Posting Cadence**:
-- **LinkedIn**: 1 post/day (Monday-Friday)
-- **Twitter/X**: 3-5 posts/day
-- **Email newsletter**: 1/week
+### Cold Outreach
 
-**Content Pillars** (rotate):
-1. **Lessons learned** (storytelling)
-2. **Industry observations** (thought leadership)
-3. **Case studies** (social proof)
-4. **Frameworks** (educational value)
+Cold outreach means contacting people who do not know you. It works when it is personal and steady:
 
-**Example LinkedIn post** (Hormozi format):
+1. **Show you looked:** mention something real about their business
+2. **Say why you are writing:** one line on the problem you solve
+3. **Make a small ask:** a short call, not a purchase
 
-"Most sales reps blame their leads.
+Send a manageable number each day, track every message and reply in a sheet, and change your message based on what gets answers. Respect people's time: no fake familiarity, an easy way to opt out, and no calls to numbers on the Do Not Disturb list.
 
-But here's what I've noticed after analyzing $240M in B2B revenue:
+### Paid Ads
 
-The problem isn't lead quality.
-It's lead response time.
+Ads buy reach quickly but cost money from day one. Start with a small budget, test one offer to one audience, and measure what a real customer costs you before spending more.
 
-Companies that respond in <5 minutes close 21% of leads.
-Companies that respond in >24 hours close 3%.
+### Doing the Maths
 
-Your move."
-
-**Why it works**:
-- Hook (contrarian take)
-- Authority (specific data)
-- Insight (actionable)
-- CTA (implicit: "hire me")
-
-### The Cold Outreach Engine
-
-Hormozi's rule: **100 personalized outreaches per day** for 30 days before evaluating.
-
-**The 3-Step Script**:
-1. **Compliment**: "Saw your LinkedIn post about scaling customer success—smart take on proactive outreach."
-2. **Credibility**: "We helped Basecamp reduce churn 40% using similar thinking."
-3. **Ask**: "Worth a 15-min conversation Thursday?"
-
-**The Daily Workflow**:
-- 8-10am: 50 LinkedIn DMs
-- 10-12pm: 50 emails
-- Track everything in a spreadsheet
-
-**Expected conversion**: 5-10% reply rate, 20-30% of replies book a call.
-
-**Math**: 100 outreaches × 7% reply × 25% book = 1.75 calls/day × 20 work days = 35 calls/month`,
-      keyTakeaway: 'Hormozi\'s framework prioritizes warm outreach first, then scales with content and volume-based cold outreach—all tracked religiously.',
-      actionItem: 'Choose one method (warm, content, or cold) and commit to Hormozi\'s minimum—100 warm contacts, 100 posts, or 100 daily outreaches for 30 days.',
+Whatever the channel, track your own numbers. For example, if 1 in 10 people you contact replies and 1 in 4 of those books a call, 40 messages bring about one call. Your rates will differ. Measure them.`,
+      keyTakeaway: 'Start with the people who already know you, then add content, cold outreach or ads one at a time, and track your own numbers for each.',
+      actionItem: 'Pick one channel and commit to it for a month. Write down how many people you will contact or posts you will publish each week, and track the replies.',
     },
   },
   {
@@ -2934,83 +2903,65 @@ Four validation questions:
     duration: 14,
     xpReward: 120,
     content: {
-      overview: 'Learn the Challenger methodology that outperforms relationship selling by 40%.',
-      mainContent: `## The Death of Relationship Selling
+      overview: 'Learn insight-led selling: winning complex sales by teaching buyers something useful about their own business, and where this style goes wrong.',
+      mainContent: `## Selling by Teaching
 
-Matthew Dixon and Brent Adamson's study of 6,000+ sales reps across multiple industries (*The Challenger Sale*) revealed a shocking truth: relationship builders are the worst-performing sales profile.
+In complex business sales, being liked is rarely enough. Buyers can find product details online. What they cannot easily find is a fresh view of their own problem. Sellers who bring that view stand out.
 
-### The Five Sales Profiles
+Research by the advisory firm CEB, now part of Gartner, sorted sales reps into a few styles and argued that the style it called the "challenger" did best in complex sales. The name stuck. The core idea is simple: teach, fit the lesson to the buyer, and steer the sale.
 
-The CEB (now Gartner) research identified five distinct seller types:
+### 1. Bring an Insight
 
-1. **Hard Worker** (21% of reps, 17% of high performers)
-2. **Relationship Builder** (27% of reps, only 7% of high performers)
-3. **Lone Wolf** (18% of reps, 17% of high performers)
-4. **Reactive Problem Solver** (14% of reps, 12% of high performers)
-5. **Challenger** (20% of reps, 40% of high performers)
+Offer something the buyer does not already know about their own business:
+- A cost they have not noticed
+- A risk they are underrating
+- A better way to think about the problem
 
-The Challenger profile is nearly 2x as effective as any other approach.
+Example: you sell payroll software to a textile mill in Coimbatore. Instead of listing features, you show the owner how manual attendance entries create overtime errors every month, and roughly what that costs a mill his size. Now the conversation is about his money, not your product.
 
-### The Challenger Methodology: Teach-Tailor-Take Control
+### 2. Fit It to the Person
 
-**1. Teach for Differentiation**
+The same insight lands differently with each person:
+- The owner cares about cost and growth
+- The HR manager cares about fewer disputes at month end
+- The accountant cares about clean records for audits
 
-Challengers bring insights the customer doesn't have:
-- Challenge assumptions about their business
-- Teach them something new about their industry/market
-- Reframe their thinking about problems
+Change the example, the numbers and the language for each.
 
-Example: "Most CMOs think the problem is lead volume, but our data across 500 companies shows the real bottleneck is speed-to-contact. Companies that respond within 5 minutes are 100x more likely to convert."
+### 3. Steer the Sale
 
-**2. Tailor for Resonance**
+Insight-led sellers are polite but firm:
+- They talk about price early and openly
+- They push back when a request would hurt the buyer's own result
+- They help map who must agree and how the decision will be made
+- They walk away from deals that do not fit
 
-Generic insights fail. Challengers customize the teaching to:
-- The specific industry/company
-- The individual stakeholder's priorities
-- Economic drivers (not just operational pain)
+### A Simple Shape for the Conversation
 
-**3. Take Control of the Sale**
+1. Show you understand their world
+2. Offer a new way to look at the problem
+3. Show what the problem is costing them, with honest figures
+4. Then explain how your solution fits
 
-Challengers are assertive about:
-- Pushing back on customer demands ("That customization would actually reduce your ROI")
-- Discussing money early and often
-- Defining the decision process
-- Walking away from bad-fit opportunities
+Your product comes last, not first.
 
-### The Commercial Teaching Framework
+### Where It Goes Wrong
 
-Effective teaching follows a five-part structure:
+- **Arrogance.** Teaching can slide into lecturing. If the buyer feels talked down to, you lose
+- **Teaching someone who knows more.** An expert buyer will spot a shallow insight quickly. Do your homework
+- **Fake insight.** A "surprising fact" that is really a feature pitch, or a number you cannot back up, destroys trust
+- **Pushing too hard.** Taking control means guiding the process, not pressuring people
 
-**Warmer**: Establish credibility with industry-specific insight
-**Reframe**: Challenge how they currently think about the problem
-**Rational Drowning**: Introduce complexity they're unaware of
-**Emotional Impact**: Connect to personal/business consequences
-**A New Way**: Position your unique solution as the path forward
+### When It Is Used on You
 
-### Research-Backed Results
+If a seller opens with a startling claim about your business, ask where the number comes from and whether it applies to you. A good insight survives questions. A sales trick does not.
 
-Dixon and Adamson's longitudinal study found:
-- Challenger methodology increases win rates by 40% in complex sales
-- In "consensus purchases" (6+ decision-makers), Challengers outperform by 68%
-- Challenger-trained reps achieve quota attainment 12 percentage points higher
+### Insights, Not Features
 
-### Case Study: LinkedIn's Challenger Transformation
-
-When LinkedIn Sales Solutions adopted Challenger (2013-2015):
-- Average deal size increased 27%
-- Sales cycle shortened by 18%
-- Customer LTV improved 34%
-
-Key insight: They taught CMOs about "The Dark Funnel"—the 67% of the buyer journey that happens in private before they contact sales.
-
-### The Teaching Pitfall to Avoid
-
-Challengers teach *insights*, not *features*:
-
-**Wrong**: "Let me teach you about our AI-powered analytics dashboard"
-**Right**: "Let me show you why 73% of companies are measuring the wrong metrics—and how the top performers think about analytics differently"`,
-      keyTakeaway: 'Challenger sellers win by teaching customers something new about their business, tailoring insights to specific stakeholders, and taking control of the sale.',
-      actionItem: 'Identify one widely-held belief in your industry that your data/experience contradicts, and build a "teaching pitch" around it.',
+**Weak:** "Let me show you our new analytics dashboard."
+**Strong:** "Most shops your size track sales but not returns by product. Here is why that hides your biggest loss."`,
+      keyTakeaway: 'In complex sales, win by teaching buyers something true and useful about their own business, fitting it to each person, and guiding the decision firmly but honestly.',
+      actionItem: 'Write down one belief common among your customers that your experience says is wrong. Build a short, honest explanation of why, with evidence you can back up.',
     },
   },
   {
