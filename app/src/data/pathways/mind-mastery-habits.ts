@@ -205,75 +205,62 @@ Understanding this loop allows you to diagnose any habit and intervene at any st
     duration: 13,
     xpReward: 120,
     content: {
-      overview: 'Learn how to redesign your environment so good habits become the path of least resistance and bad habits become invisible.',
-      mainContent: `**The First Law: Make It Obvious**
+      overview: 'Most habits are set off by what you see around you. Learn to arrange your rooms, desk and phone so the good choice is in front of you and the bad one is out of reach.',
+      mainContent: `**Habits Start With What You See**
 
-You don't need to be aware of the cue for a habit to begin. This is both the power and danger of habits—they operate below the level of conscious awareness. The first step to changing a habit is making yourself aware of it.
+Most of what you do in a day is not decided. It is triggered. You see the phone on the bed and pick it up. You see the biscuit tin on the counter and open it. The thing in front of you starts the habit before you have had a thought about it.
 
-**The Habits Scorecard**
+That is good news. If surroundings start habits, you can change habits by changing your surroundings.
 
-Create awareness by writing down your daily habits:
-- Wake up
-- Turn off alarm
-- Check phone (-)
-- Go to bathroom
-- Weigh myself (+)
-- Shower (+)
-- Brush teeth (+)
-- Get dressed
-- Make coffee (+)
+**Notice Before You Change**
 
-Mark each habit as positive (+), negative (-), or neutral (=) based on whether it helps you become the person you want to be. This simple exercise reveals patterns you've never consciously noticed.
+Take one ordinary weekday and write down everything you do from waking up to leaving home. Next to each item, put a plus if it helps the person you want to be, a minus if it works against that, and nothing if it is neutral.
 
-**Environment Design: The Hidden Hand**
+Most people find a few surprises. "Check phone in bed" often shows up before "brush teeth". You cannot fix what you have never looked at.
 
-> "Environment is the invisible hand that shapes human behavior."
+**Put the Good Cue in Plain Sight**
 
-Consider how Anne Thorndike, a doctor at Massachusetts General Hospital, improved eating habits without asking anyone to change. She simply rearranged the hospital cafeteria—placing water bottles in baskets beside the food stations, replacing soda with water in the checkout coolers. Water sales increased by 25.8%.
+Make the start of a good habit hard to miss:
 
-No motivation required. No willpower needed. Just environmental design.
+- Want to drink more water? Keep a filled steel bottle on your desk, not in the kitchen
+- Want to walk in the evening? Leave your walking shoes by the door, not in the cupboard
+- Want to practise the harmonium? Keep it open on a stool, not packed in its cover
+- Want to take your tablets? Put the pill box next to your toothbrush
 
-**Visual Cues Drive Behavior**
+The more often your eyes land on the cue, the more often the habit gets a chance to start.
 
-Your habits are not controlled by motivation—they're controlled by visibility. The most persistent behaviors usually have multiple cues:
+**Places Carry Habits**
 
-- Want to drink more water? Fill bottles and place them throughout your home and workspace
-- Want to practice guitar? Put it on a stand in the middle of the living room
-- Want to read more? Put a book on your pillow every morning
-- Want to take vitamins? Put them next to the coffeemaker
+Places pick up habits too. If you work, eat, scroll and sleep on the same bed, the bed has no single meaning, and your mind does not know which mode to be in.
 
-**The Context Is the Cue**
+Try giving each spot one main job. The desk is for work. The bed is for sleep. In a small flat, give the job to an object instead: one cushion you only read on, one corner of the balcony for your morning prayer or stretches.
 
-The power of context goes beyond objects—it extends to entire locations. If you study in your bedroom, you create a mental association: bedroom = studying. But if you also sleep, watch Netflix, and scroll social media in your bedroom, your brain has no clear signal.
+**Hide the Bad Cue**
 
-**One Space, One Use**
+Breaking a habit works the other way round. Make its cue hard to see and hard to reach:
 
-The mantra "one space, one use" is powerful:
-- The couch is for relaxation
-- The desk is for work
-- The kitchen table is for eating
-- The bed is for sleeping
+- Move social apps off the home screen, or log out after each use
+- Keep the namkeen packets on the top shelf, or do not buy them
+- Remove your saved card from shopping apps so every order needs a few extra steps
+- Charge your phone in the kitchen, not beside your pillow
 
-When you can't dedicate rooms, dedicate objects: use a specific chair for reading, a particular corner for meditation.
+**Why This Beats Willpower**
 
-**Redesigning for Bad Habits**
+Resisting a temptation that sits in front of you all evening is tiring, and willpower runs out. Not seeing the temptation at all costs nothing. People who seem very disciplined often just live in spaces where the tempting thing is rarely in view.
 
-To break bad habits, invert this law: Make it invisible.
+**Where It Stops Working**
 
-- Want to watch less TV? Remove it from the bedroom, or put it in a cabinet
-- Want to scroll less? Remove social apps from your phone's home screen
-- Want to spend less? Don't store your credit card number in your browser
-- Want to eat less junk food? Don't keep it in the house
+Changing your surroundings is strong, but it has limits:
 
-**The Power of Absence**
+- Cues creep back. The phone drifts back to the bed within a week, so check your setup now and then
+- In a shared home you do not control every shelf. Talk to your family before hiding the sweets they bought
+- A deep craving, such as smoking or gambling, will look for cues on its own. Surroundings help, but you may also need support from a doctor or a group
 
-It's easier to avoid temptation than to resist it. Self-control is a short-term strategy. Environment design is a long-term solution. You're not fighting yourself—you're simply creating a world where the right behavior is the easy behavior.
+**One Small Example**
 
-**The Motivation Myth**
-
-People with "good self-control" are often just better at structuring their lives to avoid tempting situations. They spend less time in environments that trigger bad habits. It's not about willpower—it's about wisdom in design.`,
-      keyTakeaway: 'The most powerful change you can make is to stop relying on willpower and instead redesign your environment so good choices are obvious and bad choices are invisible.',
-      actionItem: 'Choose one good habit you want to build and make its cue visually obvious in your environment. Then choose one bad habit and remove or hide its cues.',
+Meera in Pune kept losing her nights to reels. She moved her charger to the kitchen, bought a cheap alarm clock and put a novel on her pillow each morning. She did not try harder. She just made the reel harder to reach than the book.`,
+      keyTakeaway: 'Your surroundings start most of your habits. Put good cues where you will see them, hide bad ones, and you will rely far less on willpower.',
+      actionItem: 'Pick one good habit and put its cue where you cannot miss it today. Then pick one bad habit and move its cue out of sight or out of reach.',
     }
   },
   {
@@ -283,73 +270,49 @@ People with "good self-control" are often just better at structuring their lives
     duration: 12,
     xpReward: 110,
     content: {
-      overview: 'Harness the power of dopamine and desire by linking habits you need to do with activities you want to do.',
-      mainContent: `**The Second Law: Make It Attractive**
+      overview: 'We act on what we look forward to. Learn to tie a habit you need to do to something you enjoy, so the habit borrows some of that pull.',
+      mainContent: `**Why Looking Forward Matters**
 
-The more attractive an opportunity is, the more likely it is to become habit-forming. This is the second law of behavior change, and it works because habits are dopamine-driven feedback loops.
+We do not only act for rewards. We act because we expect them. Brain researchers have found that the chemical messenger dopamine responds to signals that a reward is coming, not only to the reward itself. The wanting pulls us into action, often more than the having.
 
-**The Dopamine Spike**
+So a habit is easier to keep when there is something in it to look forward to. Many good habits have nothing like that. Filing receipts, folding clothes and the treadmill rarely make anyone excited.
 
-Scientists can track the precise moment a habit becomes a habit by measuring dopamine. In a famous experiment with monkeys, researchers observed that dopamine spiked when the monkey received juice (reward). But as the habit formed, something shifted: dopamine began spiking at the cue (the signal that juice was coming), not the reward itself.
+**Pairing a Need With a Want**
 
-> "It is the anticipation of a reward—not the fulfillment of it—that gets us to take action."
+One fix is to link the two. Allow yourself something you enjoy only while doing something you put off. The behavioural scientist Katy Milkman calls this temptation bundling. In one of her studies, people who could listen to gripping audiobooks only at the gym went to the gym more often, at least for a while.
 
-This explains why the wanting is often better than the having. Your brain has more neural circuitry devoted to wanting than to liking. Desire drives behavior.
+Some pairings to try:
 
-**Temptation Bundling**
+- Watch the cricket highlights only on the exercise cycle
+- Order from your favourite café only on the evening you sit down to do your accounts
+- Listen to your favourite podcast only while ironing
+- Call your old college friend only during your evening walk
 
-The concept comes from behavioral economics researcher Katy Milkman. In her study, participants were given access to audiobooks—but only while exercising. The result? Gym visits increased by 51%.
+The rule only works if the treat stays locked to the task. If you also watch the highlights on the sofa, the pull is gone.
 
-The formula is simple:
-**Link an action you WANT to do with an action you NEED to do.**
+**Use What You Already Do Often**
 
-Examples:
-- Only watch Netflix while on the treadmill
-- Only get a massage after reviewing monthly finances
-- Only listen to favorite podcasts while doing laundry
-- Only enjoy morning coffee while journaling
+The psychologist David Premack noticed long ago that something a person does often and freely can reward something they do rarely. You already check messages ten times an hour. Make it the reward: finish the first page of the report, then check.
 
-**The Premack Principle**
+**People Make Habits Attractive**
 
-Psychologist David Premack discovered that "more probable behaviors will reinforce less probable behaviors." In plain language: use things you love as rewards for things you struggle with.
+We copy the people around us, especially family, friends and anyone we admire. A habit feels natural when it is normal in your group. If you want to run, a Sunday running group in your local park does more than an app. If you want to read, a reading circle makes the next book feel like a plan, not a chore.
 
-**Combining with Habit Stacking**
+**Change the Words You Use**
 
-The power multiplies when you combine temptation bundling with habit stacking:
+How you describe a habit changes how it feels. "I have to cook" sounds like a burden. "I get to eat food I trust" sounds like a choice. This is not magic. It just points your mind at the part of the habit that is worth having.
 
-1. After [CURRENT HABIT], I will [HABIT I NEED]
-2. After [HABIT I NEED], I will [HABIT I WANT]
+**Where Bundling Fails**
 
-Example:
-1. After I pour my morning coffee, I will write for 15 minutes (need)
-2. After I write for 15 minutes, I will check social media (want)
+- The treat can swallow the task. If the show is more absorbing than the treadmill is hard, you slow to a walk
+- Some tasks need full attention. Studying with a song you love may feel nice but teach you less
+- The effect can fade once the novelty wears off, so swap the treat now and then
 
-**The Role of Social Environment**
+**Watch for Bundles Made for You**
 
-We imitate the habits of three groups:
-1. **The close**: Family and friends
-2. **The many**: The tribe
-3. **The powerful**: Those with status
-
-> "We don't choose our earliest habits, we imitate them."
-
-Join a culture where your desired behavior is the normal behavior. If you want to read more, join a book club. If you want to be fit, surround yourself with fit people. You absorb the habits of those around you.
-
-**Reframing: Finding the Attraction**
-
-You can also make habits more attractive by changing how you think about them:
-
-- Instead of "I have to wake up early," try "I get to start fresh"
-- Instead of "I have to exercise," try "I get to build strength"
-- Instead of "I have to save money," try "I get to build freedom"
-
-These aren't just word games—they genuinely change your emotional relationship with the habit.
-
-**Warning: Supernormal Stimuli**
-
-Modern society is filled with exaggerated versions of natural rewards (junk food, social media, porn). These "supernormal stimuli" hijack our dopamine systems. Be aware that you're fighting against products designed by thousands of engineers to be maximally attractive.`,
-      keyTakeaway: 'You can make any habit more attractive by pairing it with something you already love—your brain doesn\'t differentiate between the pleasures, it just becomes more motivated.',
-      actionItem: 'Create one temptation bundle: pair a habit you struggle with (exercise, studying, cleaning) with something you love (favorite show, music, podcast). Write it as: "Only [WANT] while/after [NEED]."',
+Companies use the same idea on you. Reward points, cashback and a little animation after each purchase are all there to make spending feel attractive. Ask whether a bundle is helping your goal or the seller's.`,
+      keyTakeaway: 'A habit sticks more easily when there is something in it to look forward to. Tie a task you put off to a treat you enjoy, and keep the treat for that task only.',
+      actionItem: 'Write one pairing in this form: "I only get [treat] while or after [task]." Keep it for one week and notice whether the task gets easier to start.',
     }
   },
   {
@@ -359,78 +322,66 @@ Modern society is filled with exaggerated versions of natural rewards (junk food
     duration: 11,
     xpReward: 110,
     content: {
-      overview: 'Discover why the secret to building lasting habits isn\'t motivation or willpower—it\'s reducing the friction until starting takes less than two minutes.',
-      mainContent: `**The Third Law: Make It Easy**
+      overview: 'Starting is the hardest part of most habits. Learn to shrink a habit until starting it takes under two minutes, then let it grow from there.',
+      mainContent: `**Starting Is the Hard Part**
 
-The most effective form of learning is practice, not planning. We are so focused on figuring out the best approach that we never get around to taking action.
+Most habits do not fail in the middle. They fail at the start. The run is fine once you are outside. The hard part is getting off the sofa and finding your shoes. So the best place to work on a habit is the first few minutes.
 
-**The Difference Between Motion and Action**
+**Planning Can Feel Like Doing**
 
-- **Motion**: Planning, strategizing, learning—feels productive but produces no results
-- **Action**: The behavior that delivers an outcome
+It is easy to prepare instead of act:
 
-Examples:
-- Outlining 20 articles is motion; writing one is action
-- Searching for a better diet plan is motion; eating a healthy meal is action
-- Talking to a personal trainer is motion; doing the workout is action
+- Comparing running shoes online is not running
+- Reading ten articles about mutual funds is not starting a SIP
+- Writing a perfect study timetable is not studying
 
-Motion is useful, but it will never produce an outcome by itself. You want to be in action.
+Preparing feels useful, and some of it is. But only the doing changes anything. If you notice you have planned the same habit three times, it is time to do a small version of it.
 
-**The Law of Least Effort**
+**Friction Decides More Than We Admit**
 
-> "Human behavior follows the Law of Least Effort. We will naturally gravitate toward the option that requires the least amount of work."
+People tend to take the easiest path open to them. It is not laziness. The brain saves effort wherever it can. So make the good habit the easy path:
 
-This isn't laziness—it's evolutionary efficiency. Energy was scarce for our ancestors, so the brain learned to conserve it. Use this tendency rather than fighting it.
+- Leave the yoga mat rolled out in the corner
+- Keep the guitar on a stand, not zipped in its bag
+- Chop vegetables for the week on Sunday
+- Keep your gym bag packed in the car
 
-**Reduce the Friction**
+Every step you remove between you and the habit makes it more likely to happen.
 
-Every habit has an "entry cost." The lower the cost, the more likely you are to start:
+**Shrink the Habit**
 
-- Want to read more? Keep a book on your nightstand, not on a shelf
-- Want to exercise? Sleep in your workout clothes
-- Want to eat healthy? Prep meals on Sunday
-- Want to practice guitar? Get a guitar stand instead of using a case
+When you start a new habit, make the first version take less than two minutes:
 
-Japanese manufacturing uses a concept called "lean production"—systematically removing points of friction. Apply this to your habits.
+- "Read every night" becomes "read one page"
+- "Do yoga daily" becomes "roll out the mat"
+- "Learn Tamil script" becomes "write one letter"
+- "Go for a run" becomes "put on my running shoes"
 
-**The Two-Minute Rule**
+It sounds too small to matter. That is the point. A tiny step is hard to argue with, even on a bad day.
 
-> "When you start a new habit, it should take less than two minutes to do."
+**The Point Is Showing Up**
 
-This rule recognizes that the hardest part of any habit is starting. Once you've begun, continuing is much easier.
+In the first weeks, you are not training your body or your skill. You are training the act of starting. You are becoming someone who opens the book every night. A habit has to exist before it can be improved.
 
-Downscale any habit:
-- "Read 30 minutes before bed" becomes "Read one page"
-- "Do 30 minutes of yoga" becomes "Take out my yoga mat"
-- "Study for class" becomes "Open my notes"
-- "Run three miles" becomes "Put on my running shoes"
+Once you have started, carrying on is often easy. Shoes on, you might as well step out. Outside, you might as well walk to the corner.
 
-**Mastering the Art of Showing Up**
+**Grow It Slowly**
 
-The point isn't to do the minimum—it's to master the habit of showing up. You're not trying to have a perfect workout; you're trying to become the type of person who doesn't miss workouts.
+After a week or two of the tiny version, add a little. One page becomes five. Five minutes becomes ten. Grow only as fast as you can keep it up. A jump from one page to one hour usually ends the habit.
 
-A habit must be established before it can be improved. You can't optimize what doesn't exist.
+**Give It a Start Signal**
 
-**The Gateway Habit**
+A short, fixed routine just before the habit tells your mind what comes next. Fill your water bottle, sit at the same desk, set a timer. Or light a diya, sit on the mat, close your eyes. Over time the routine starts the habit for you.
 
-Your two-minute habit is a "gateway habit" that leads you down a more productive path. Once you've put on your running shoes, you might as well go outside. Once you're outside, you might as well walk. Once you're walking, you might as well jog.
+**When the Rule Misleads**
 
-**Ritual Before Routine**
+- It can become a hiding place. Putting on shoes for a month and never leaving the house is not a running habit
+- Some goals need volume. A musician has to practise for longer than two minutes sooner or later
+- Tiny steps make starting easy, but they do not make hard work easy. Expect effort once you grow the habit
 
-Create a two-minute ritual that precedes the habit:
-- Before writing: Make coffee and sit at desk
-- Before exercise: Put on workout clothes and fill water bottle
-- Before meditation: Light a candle and set a timer
-
-The ritual becomes the cue that initiates the routine.
-
-**Quantity Over Quality (At First)**
-
-In a study at the University of Florida, photography students were split into two groups: one graded on quantity (100 photos = A), one on quality (one perfect photo = A). The quantity group produced the best photos. Why? They learned through action, not theory.
-
-Get your reps in. Standardize before you optimize.`,
-      keyTakeaway: 'The secret to building a habit is to make it so easy you can\'t say no—a habit must be established before it can be improved.',
-      actionItem: 'Take one habit you\'ve struggled to build and reduce it to a two-minute version. Write it down: "My two-minute habit is ___." Do only this for the next week.',
+Use the two-minute version to begin, then let the habit grow.`,
+      keyTakeaway: 'Make the first version of a habit so small it takes under two minutes, so you can start even on a bad day. Grow it slowly once showing up is automatic.',
+      actionItem: 'Choose one habit you keep putting off and write its two-minute version: "My first step is ___." Do only that every day this week.',
     }
   },
   {
@@ -440,76 +391,58 @@ Get your reps in. Standardize before you optimize.`,
     duration: 12,
     xpReward: 115,
     content: {
-      overview: 'Learn why habits need immediate satisfaction to stick, and how to engineer instant rewards that keep you coming back.',
-      mainContent: `**The Fourth Law: Make It Satisfying**
+      overview: 'Habits stick when they feel good soon after you do them. Learn to add small, fitting rewards so good habits pay off today, not only years from now.',
+      mainContent: `**Now Beats Later**
 
-We are more likely to repeat a behavior when the experience is satisfying. This is the fourth and final law of behavior change, and it's the one that closes the habit loop.
+Our minds weigh what happens now far more heavily than what happens later. That is a problem for good habits, because their costs come first and their rewards come late:
 
-> "The Cardinal Rule of Behavior Change: What is immediately rewarded is repeated. What is immediately punished is avoided."
+- A ₹2,000 SIP feels like money gone today. The benefit shows up years later
+- A morning walk is tiring now. The better health comes over months
+- Studying is dull tonight. The exam result is weeks away
 
-**The Mismatch Problem**
+Bad habits work the other way. The samosa tastes good right now. The cost arrives slowly, out of sight. No wonder the bad habit often wins.
 
-Our brains evolved in an immediate-return environment. For thousands of years, our ancestors lived in a world where actions had instant consequences: find food → eat now, sense danger → run now.
+**What Feels Good Gets Repeated**
 
-Today, we live in a delayed-return environment:
-- Work now → get paid in two weeks
-- Exercise now → lose weight in months
-- Save now → retire in decades
+A simple rule of behaviour: what is rewarded right away tends to be repeated, and what feels bad right away tends to be avoided. So if a good habit gives no reward today, give it one.
 
-This creates a fundamental problem: the costs of good habits are immediate (effort, time, discomfort), while the rewards are delayed. Bad habits are the opposite—immediate pleasure, delayed pain.
+**Add a Small Reward Right Away**
 
-**The Marshmallow Test Revisited**
+Choose a reward you can have just after the habit:
 
-The famous Stanford marshmallow experiment showed that children who could delay gratification had better life outcomes. But here's what's often missed: the successful children didn't just "resist"—they changed the situation. They covered their eyes, turned around, or distracted themselves.
+- After your walk, the good masala chai you save for that moment
+- After logging the day's expenses, ten minutes of your favourite show
+- After an hour of study, a short call with a friend
 
-The lesson: don't try to out-willpower bad habits. Change the game.
+Pick a reward that fits the goal. Rewarding a workout with a plate of jalebis pulls in two directions. A good reward feels like a small celebration of the habit, not a step back from it.
 
-**Engineering Immediate Satisfaction**
+**Seeing Progress Feels Good**
 
-Since good habits often lack immediate rewards, you need to add them:
+Watching progress pile up is a reward in itself. A wall calendar where you tick each day you practised works well. After a few ticks in a row, you start to protect the line of ticks. Many apps use a streak number for the same reason.
 
-**Reinforcement**: Add a small reward immediately after completing the habit
-- After workout → enjoy 15 minutes of guilt-free phone time
-- After saving money → transfer $1 to a "fun purchase" fund
-- After practicing instrument → have a special treat
+**Make the Invisible Win Visible**
 
-**The key**: The reward must be in alignment with your identity. A person trying to lose weight shouldn't reward exercise with cake. The reward should feel like a celebration, not a contradiction.
+Some habits are about not doing something: not ordering in, not smoking, not buying on impulse. Their reward is invisible, because you cannot see money you did not spend.
 
-**Habit Tracking as Reward**
+So make it visible. Each time you skip a ₹300 food order, move ₹300 to a separate savings account on UPI. Write down the number of days since your last cigarette. Watching that number grow gives you something to feel today.
 
-One of the most satisfying feelings is seeing your progress. Habit tracking provides:
+**Plan for the Bad Day**
 
-1. **Visual evidence** of progress
-2. **Built-in satisfaction** (the pleasure of checking a box)
-3. **Motivation** from not wanting to break the chain
+You will miss a day. Decide now what you will do when that happens: the smallest possible version the next day, and no guilt spiral. One missed day does little harm. Letting it turn into a missed month does.
 
-Jerry Seinfeld famously used this method for writing jokes: mark an X on a calendar for each day you write. Soon, your only job is "don't break the chain."
+**When Rewards Backfire**
 
-**The Problem with Delayed Gratification Alone**
+- Rewards can crowd out enjoyment. If you already love painting, paying yourself to paint can make it feel like a job
+- A reward that is too big becomes the goal, and the habit stops when the reward does
+- Streaks can turn into stress. If a broken streak makes you want to quit, stop counting for a while
 
-People often try to stick with habits purely through future benefits:
-- "I'll feel great in 6 months"
-- "This will pay off eventually"
-- "Future me will thank me"
+The aim is to use small rewards to get a habit going, until the habit's own payoff, such as better sleep, a calmer mind or a growing account, is enough.
 
-This works for a while, but it's not sustainable. You need something that feels good now.
+**Who You Become**
 
-**Making Avoidance Visible**
-
-For habits of avoidance (not drinking, not smoking, not overspending), the reward is invisible—you don't see the money you saved or the calories you didn't consume.
-
-Solution: Make it visible.
-- Transfer the cost of each coffee you skip to a savings account
-- Track the cigarettes you didn't smoke
-- Calculate the calories you didn't eat
-
-Watching your savings grow or your "days smoke-free" counter increase provides the immediate reward your brain craves.
-
-**The Satisfying Identity**
-
-Ultimately, the most satisfying reward is becoming the person you want to be. Each completed habit is a vote for your identity. The satisfaction isn't just the immediate reward—it's the growing evidence that you are who you say you are.`,
-      keyTakeaway: 'The human brain prioritizes immediate rewards over delayed ones—to build lasting habits, you must find ways to make the present moment satisfying.',
-      actionItem: 'Add an immediate reward to one good habit you\'re building. The reward should be enjoyable AND aligned with your identity. Write: "After [HABIT], I will reward myself with [IMMEDIATE REWARD]."',
+The deepest reward is quieter. Each time you do the habit, you collect a little more proof that you are the kind of person who does it. That proof is satisfying, and it keeps you going long after the chai and the ticks stop mattering.`,
+      keyTakeaway: 'We favour rewards we can feel now, so a good habit needs a small, fitting pay-off today. Use rewards and visible progress to start a habit, then let its real benefits take over.',
+      actionItem: 'Add one small reward to a habit you are building, and make sure it fits the goal. Write: "Right after [habit], I will [reward]." Try it for a week.',
     }
   },
   {

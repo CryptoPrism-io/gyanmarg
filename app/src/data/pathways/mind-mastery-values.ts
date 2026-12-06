@@ -96,48 +96,49 @@ If it won't matter, isn't controllable, doesn't align with your values, or is ab
     duration: 10,
     xpReward: 100,
     content: {
-      overview: 'Explore the "Backwards Law" - why desperately chasing happiness makes you miserable, and how acceptance creates the space for genuine contentment.',
+      overview: 'Why chasing a feeling often pushes it away, and how accepting where you are leaves room for real contentment.',
       mainContent: `**The Backwards Law**
 
-The philosopher Alan Watts articulated what Manson calls "The Backwards Law": The more you pursue feeling better, the less satisfied you become.
+The writer Alan Watts described a strange pattern he called the backwards law: the harder you chase a good feeling, the further away it seems to get.
 
-This isn't mystical nonsense. It's psychological reality:
+You have probably felt it yourself:
 
-- The more you want to be confident, the more you focus on your insecurity
-- The more you chase wealth, the more you feel poor
-- The more you try to be happy, the more you notice your unhappiness
-- The more you seek approval, the more you feel rejected
+- Lie in bed trying hard to fall asleep, and you stay awake
+- Try hard to look relaxed at an interview, and you look stiff
+- Keep checking whether you are happy yet, and you notice every gap
+- Chase approval from everyone, and every small silence feels like rejection
 
-**Why Trying Backfires:**
+**Why Chasing Backfires**
 
-When you chase something, you implicitly reinforce that you don't have it. The desperate pursuit of happiness is itself an unhappy activity. It reminds your brain, constantly, that you are lacking.
+When you chase something, you remind yourself many times a day that you do not have it. The chase keeps your attention on the lack. Trying to force a feeling is itself an uneasy, anxious activity.
 
-Consider: Have you ever noticed that the best nights out weren't the ones you meticulously planned and desperately wanted to be amazing? They were the random Tuesday nights where you had zero expectations.
+Think of the family wedding that was planned for months to be perfect, and felt tense. Then think of the evening when the car broke down near a dhaba and everyone ended up laughing over chai. Nobody planned that one to be special.
 
-**The Wanting Mind:**
+**An Old Idea**
 
-Buddhist psychology calls this the "wanting mind" - the mental state of constantly reaching for something other than what is. It's exhausting. And ironically, it pushes away the very thing you want.
+Buddhist teaching names this restless reaching tanha, often translated as craving or thirst. It is the mind always leaning towards something other than what is here. It wears you out, and it often pushes away the very thing you want.
 
-**The Alternative: Acceptance**
+**The Alternative: Allow It**
 
-Manson proposes something counterintuitive: Accept the negative. Instead of "I must be happy," try "It's okay to be unhappy sometimes." Instead of "I must succeed," try "It's okay if I fail."
+The way out is to stop demanding a feeling. Instead of "I must be happy", try "It is all right to feel low today". Instead of "I must not fail", try "I might fail, and I will cope".
 
-This acceptance doesn't mean giving up. It means releasing the desperate grip. And paradoxically, this creates space for genuine change.
+This is not giving up. You still act, work and try. You just let go of the tight grip on how you are supposed to feel while you do it. Oddly, that loosening is often what makes change possible.
 
-**The Swimmer's Paradox:**
+**The Swimmer's Lesson**
 
-A drowning person who panics and flails will sink. But if you relax and accept the water, you float. Stop fighting what is. Work with it.
+A person who panics in deep water thrashes and sinks. A person who lies back and lets the water hold them floats. Fighting what is happening uses up your strength. Working with it saves it.
 
-**Practical Application:**
+**Try This**
 
-When you notice yourself chasing an emotional state:
-1. Pause and observe the chasing
-2. Ask: "What am I implicitly telling myself I lack?"
-3. Practice accepting the current state: "Right now, I feel [X]. That is okay."
-4. Let the wanting dissolve
+When you catch yourself chasing a feeling:
 
-The irony: Often, the state you were chasing arrives once you stop chasing it.`,
-      keyTakeaway: 'The desperate pursuit of positivity is itself a negative experience. Acceptance of what is - including the negative - paradoxically creates space for genuine contentment.',
+1. Stop and notice the chase
+2. Ask: "What am I telling myself I lack right now?"
+3. Name the present state plainly: "Right now I feel [X]. That is allowed."
+4. Let the wanting settle, and carry on with what you were doing
+
+Often the feeling you were chasing turns up once you stop running after it.`,
+      keyTakeaway: 'Chasing a good feeling keeps your attention on what you lack. Allowing how you feel right now, while still acting, leaves room for real contentment.',
       actionItem: 'Identify one thing you\'re desperately trying to achieve or feel. Practice accepting: "It\'s okay if I never [achieve this thing]." Notice how this changes your relationship to it.',
     }
   },
