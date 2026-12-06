@@ -1,0 +1,20 @@
+{
+  "name": "gyanmarg-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "mobile"
+  ],
+  "scripts": {
+    "dev:web": "npm --prefix app run dev",
+    "build:web": "npm --prefix app run build",
+    "dev:mobile": "npm --workspace=mobile run start",
+    "android": "npm --workspace=mobile run android",
+    "ios": "npm --workspace=mobile run ios",
+    "typecheck:core": "npm --workspace=@polymind/core run typecheck",
+    "typecheck:mobile": "npm --workspace=mobile run typecheck",
+    "export:mobile-content": "node scripts/export-mobile-content.mjs",
+    "verify:mobile-content": "node scripts/verify-mobile-content.mjs",
+    "upload:mobile-content": "node scripts/upload-mobile-content.mjs"
+  }
+}

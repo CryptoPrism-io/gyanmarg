@@ -45,3 +45,6 @@ app/build-output.txt
 
 # Git worktrees
 .worktrees/
+
+# Generated mobile CDN export (uploaded to S3/CloudFront)
+mobile-content/
