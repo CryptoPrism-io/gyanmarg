@@ -4,7 +4,7 @@ import { toBlob } from 'html-to-image';
 import { coverPlate } from '@/lib/plates';
 import newsreaderRoman from '@/assets/fonts/newsreader-latin-400-500.woff2?url';
 import newsreaderItalic from '@/assets/fonts/newsreader-latin-italic-400.woff2?url';
-import { platesFor, SIZES, type CardSubject, type PlateMap } from './cards';
+import { cardHtml, platesFor, SIZES, type CardSubject, type PlateMap } from './cards';
 import type { ShareFormat } from './types';
 
 const asDataUrl = async (url: string): Promise<string> => {
@@ -83,4 +83,10 @@ export async function drawPng(html: string, f: ShareFormat): Promise<Blob> {
   } finally {
     host.remove();
   }
+}
+
+// Test seam: scripts/smoke-routes.cjs (--cards) sets window.__shareTest = true before the app loads, and then draws
+// any card through this same path. Nothing changes for a reader, who never sets it.
+if (typeof window !== 'undefined' && (window as { __shareTest?: unknown }).__shareTest === true) {
+  (window as { __shareTest?: unknown }).__shareTest = { cardHtml, drawPng, loadPlates };
 }

@@ -10,11 +10,13 @@
 // Badges: a seeded finished module and streak on the Badges tab (earned and locked counts, Share, phone width), and a first lesson's end card line.
 // League: the League tab against a mocked /leagues/me (signed out, join, a full board, rename, leave, a 500 and offline, at 1440 and 375).
 // Sharing: the sheet from a saved card, the week and the quote of the day at 1440 and 375, PNG sizes, focus and Esc.
+// Cards (also alone with --cards, and with --share): every invite card kind at its three sizes through the real draw path:
+// PNG size, the QR code, the printed address only when given, the gap line, the start line and the cliffhanger layout.
 // First run: the Library's opening for a new visitor, then the end card's Share this idea, home-screen line and short lesson.
 // Invite links: share pages with a query land on a lesson with the sharer's banner (names, bad numbers, missing lessons, returning readers, old links).
-// Fails on any page error. Optional third argument: a directory for screenshots (and, with --share, the saved PNGs). --modes runs only the reading modes, --you only the You screen, --library only the Library, --gamify only badges, --league only the League tab, --share only sharing, --firstrun only the first visit, --settings only the settings tree, --invite only invite links.
+// Fails on any page error. Optional third argument: a directory for screenshots (and, with --share, the saved PNGs). --modes runs only the reading modes, --you only the You screen, --library only the Library, --gamify only badges, --league only the League tab, --share only sharing (and the cards), --cards only the invite cards (saved as sample-*.png in the shots directory), --firstrun only the first visit, --settings only the settings tree, --invite only invite links.
 //   npm run build && npx vite preview --port 4173
-//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library | --gamify | --league | --share | --firstrun | --settings | --invite]
+//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library | --gamify | --league | --share | --cards | --firstrun | --settings | --invite]
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -30,6 +32,7 @@ const ONLY_LIBRARY = process.argv.includes('--library');
 const ONLY_GAMIFY = process.argv.includes('--gamify');
 const ONLY_LEAGUE = process.argv.includes('--league');
 const ONLY_SHARE = process.argv.includes('--share');
+const ONLY_CARDS = process.argv.includes('--cards');
 const ONLY_FIRSTRUN = process.argv.includes('--firstrun');
 const ONLY_SETTINGS = process.argv.includes('--settings');
 const ONLY_INVITE = process.argv.includes('--invite');
@@ -1355,6 +1358,135 @@ async function checkShare(browser, w) {
   await ctx.close();
 }
 
+// Invite cards. Sample names and numbers, synthetic, for the smoke only (the PNGs are saved as sample-*).
+const CARD_URL = 'https://d38xyhaonwcjz3.cloudfront.net/s/read/?k=streak&n=Asha&d=30&ref=share-streak-story';
+const CARD_HOOK = 'Why did the Stoics say a ruined dinner party is none of your business?';
+const CARD_SAMPLES = [
+  {
+    name: 'badge-streak', layout: 'brag', gap: 'Asha is 30 days ahead.', win: '30 days in a row.',
+    card: { kind: 'badge', badgeId: 'streak-30', name: '30 day streak', description: 'Read on 30 days in a row.', streakDays: 30, facts: [{ value: '30', label: 'day streak' }, { value: '112', label: 'lessons' }, { value: '9,840', label: 'XP' }] },
+    invite: { url: CARD_URL, name: 'Asha' },
+  },
+  {
+    name: 'badge-module', layout: 'brag', gap: 'Asha is 48 lessons ahead.', win: 'Finished Stoicism.',
+    card: { kind: 'badge', badgeId: 'module-stoicism', name: 'Finished Stoicism', description: 'Read every lesson of Stoicism.', moduleId: 'stoicism', facts: [{ value: '48', label: 'lessons' }, { value: '11', label: 'days' }, { value: '312', label: 'minutes' }] },
+    invite: { url: CARD_URL.replace('/s/read/', '/s/finished-stoicism/'), name: 'Asha Rao', address: 'polymind.app/r/asha' },
+  },
+  {
+    name: 'week', layout: 'brag', gap: 'A Polymind reader is 9 days ahead.', win: '6 days, 14 lessons.',
+    card: { kind: 'week', label: 'Week 49 · 1–7 Dec', lessons: 14, minutes: 96, streak: 9, xpByDay: [120, 80, 0, 200, 150, 90, 60] },
+    invite: { url: CARD_URL, name: null },
+  },
+  {
+    name: 'league', layout: 'brag', gap: 'Asha is 1,640 XP ahead.', win: '2nd in Brass league.',
+    card: { kind: 'league', tierName: 'Brass', rank: 2, podium: [{ name: 'Ravi', xp: 1820, you: false }, { name: 'Asha', xp: 1640, you: true }, { name: 'Mei', xp: 1210, you: false }] },
+    invite: { url: CARD_URL, name: 'Asha', startMinutes: 3 },
+  },
+  {
+    name: 'quote-hook', layout: 'hook',
+    card: { kind: 'quote', text: 'You have power over your mind, not outside events.', source: 'The Dichotomy of Control', moduleId: 'stoicism', lessonId: 'stoic-003', hook: CARD_HOOK },
+    invite: { url: CARD_URL.replace('/s/read/', '/s/finished-stoicism/').replace('k=streak', 'k=quote&l=stoic-003'), name: 'Asha', startMinutes: 4 },
+  },
+  {
+    name: 'quote-full', layout: 'quote',
+    card: { kind: 'quote', text: 'You have power over your mind, not outside events. Realize this, and you will find strength.', author: 'Marcus Aurelius', source: 'Stoicism', moduleId: 'stoicism', lessonId: 'stoic-003' },
+    invite: { url: CARD_URL, name: 'Asha', address: 'polymind.app/r/asha' },
+  },
+];
+
+/**
+ * Every invite card kind at story, post and link size, drawn through the app's own path (cardHtml, loadPlates,
+ * drawPng, reached through the __shareTest seam in share/draw.ts): the PNG's size, the QR code (decoded back to the
+ * link where Chrome can), the printed address only when given, the gap line, the start line and the hook layout.
+ */
+async function checkCards(browser) {
+  const tag = (msg) => `[cards] ${msg}`;
+  const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, serviceWorkers: 'block', reducedMotion: 'reduce' });
+  await ctx.addInitScript(() => { window.__shareTest = true; });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+  await page.goto(BASE + '/');
+  // Opening any share sheet loads the share chunk, which hands the seam its functions.
+  await page.getByTestId('quote-share').click();
+  await page.getByTestId('share-sheet').waitFor();
+  const seam = await page.waitForFunction(() => typeof window.__shareTest === 'object', null, { timeout: 15000 }).then(() => true, () => false);
+  check(seam, tag('the share chunk exposes the draw path to the smoke'));
+  await page.keyboard.press('Escape');
+  if (!seam) { await ctx.close(); return; }
+  const outDir = SHOTS && path.join(SHOTS);
+  if (outDir) fs.mkdirSync(outDir, { recursive: true });
+  const SIZE = { story: [1080, 1920], post: [1080, 1080], link: [1200, 630] };
+  const norm = (t) => (t || '').replace(/\s+/g, ' ').trim();
+
+  for (const s of CARD_SAMPLES) {
+    for (const format of ['story', 'post', 'link']) {
+      const r = await page.evaluate(async ({ card, invite, format }) => {
+        const { cardHtml, drawPng, loadPlates } = window.__shareTest;
+        const html = cardHtml(card, format, await loadPlates(card, format), new Date(), invite);
+        const host = document.createElement('div');
+        host.style.cssText = 'position:fixed;left:-5000px;top:0';
+        host.innerHTML = html;
+        document.body.append(host);
+        const text = (sel) => host.querySelector(sel)?.textContent ?? null;
+        const dom = {
+          qr: host.querySelectorAll('svg[data-qr]').length,
+          address: text('[data-address]'),
+          gap: text('[data-gap]'),
+          win: text('[data-win]'),
+          start: text('[data-start]'),
+          hook: text('[data-hook]'),
+          context: text('[data-context]'),
+          all: host.textContent,
+          bare: (() => { const b = document.createElement('div'); b.innerHTML = cardHtml(card, format, {}, new Date()); return b.querySelectorAll('svg[data-qr]').length; })(),
+        };
+        host.remove();
+        const blob = await drawPng(html, format);
+        let decoded = null;
+        if ('BarcodeDetector' in window) {
+          try {
+            const found = await new window.BarcodeDetector({ formats: ['qr_code'] }).detect(await createImageBitmap(blob));
+            decoded = found.map((b) => b.rawValue);
+          } catch { decoded = null; }
+        }
+        const bytes = new Uint8Array(await blob.arrayBuffer());
+        let bin = '';
+        for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+        return { dom, decoded, png: btoa(bin) };
+      }, { card: s.card, invite: s.invite, format });
+
+      const name = `${s.name} ${format}`;
+      const buf = Buffer.from(r.png, 'base64');
+      const size = buf.slice(1, 4).toString() === 'PNG' ? [buf.readUInt32BE(16), buf.readUInt32BE(20)] : null;
+      check(size && size[0] === SIZE[format][0] && size[1] === SIZE[format][1], tag(`${name}: a ${SIZE[format].join('x')} PNG (${size ? size.join('x') : 'not a PNG'})`));
+      if (outDir) fs.writeFileSync(path.join(outDir, `sample-${s.name}-${format}.png`), buf);
+      const d = r.dom;
+      check(d.qr === 1, tag(`${name}: prints one QR code (${d.qr})`));
+      if (r.decoded) check(r.decoded.includes(s.invite.url), tag(`${name}: the QR code reads back as the invite link (${r.decoded.join(', ') || 'nothing found'})`));
+      check(d.bare === 0, tag(`${name}: without an invite the card prints no QR code`));
+      check(s.invite.address ? norm(d.address) === s.invite.address : d.address === null && !d.all.includes('polymind.app'), tag(`${name}: the printed address ${s.invite.address ? 'is there' : 'is absent'} (${d.address})`));
+      const mins = s.invite.startMinutes || 3;
+      if (s.layout === 'brag') {
+        check(norm(d.gap) === s.gap, tag(`${name}: the gap line reads "${s.gap}" (${norm(d.gap)})`));
+        check(norm(d.win) === s.win, tag(`${name}: the win reads "${s.win}" (${norm(d.win)})`));
+        check(norm(d.start) === `Start yours in ${mins} minutes.`, tag(`${name}: the start line (${norm(d.start)})`));
+        check(!/Asha Rao/.test(d.all), tag(`${name}: only the first name is printed`));
+      } else if (s.layout === 'hook') {
+        check(norm(d.hook) === CARD_HOOK, tag(`${name}: the hook is the headline (${norm(d.hook)})`));
+        check(norm(d.start) === `The answer: ${mins} minutes on Polymind`, tag(`${name}: the answer line (${norm(d.start)})`));
+        check(norm(d.context).includes('The Dichotomy of Control'), tag(`${name}: the lesson is named small (${norm(d.context)})`));
+        check(!d.all.includes(s.card.text), tag(`${name}: the full quote stays off a cliffhanger`));
+        check(d.gap === null, tag(`${name}: a cliffhanger has no gap line`));
+      } else {
+        check(d.hook === null && d.all.includes('You have power over your mind'), tag(`${name}: a quote without a hook keeps the full quote`));
+        check(norm(d.start) === `Read the lesson in ${mins} minutes.`, tag(`${name}: the start line (${norm(d.start)})`));
+      }
+    }
+  }
+  check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+  await ctx.close();
+}
+
 /**
  * Invite links: a share page with a query lands on a lesson with a one-line banner that names the sharer's lead.
  * The starter lesson for brag-and-gap invites, the exact lesson at its first card for a cliffhanger. Names are one
@@ -1607,10 +1739,18 @@ async function checkFirstRun(browser, w) {
   }
   if (ONLY_SHARE) {
     for (const w of [WIDTHS[0], { ...WIDTHS[1], name: 'phone375', viewport: { width: 375, height: 812 } }]) await checkShare(browser, w);
+    await checkCards(browser);
     await browser.close();
     console.log(failures ? `${failures} FAILED` : 'smoke passed');
     process.exit(failures ? 1 : 0);
   }
+  if (ONLY_CARDS) {
+    await checkCards(browser);
+    await browser.close();
+    console.log(failures ? `${failures} FAILED` : 'smoke passed');
+    process.exit(failures ? 1 : 0);
+  }
+  if (!ONLY_MODES && !ONLY_YOU && !ONLY_LIBRARY) await checkCards(browser);
   if (!ONLY_MODES && !ONLY_YOU) await checkLibrary(browser);
   if (ONLY_LIBRARY) {
     await browser.close();

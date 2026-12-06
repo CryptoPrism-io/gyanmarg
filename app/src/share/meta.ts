@@ -1,5 +1,5 @@
 // What goes with a card when it leaves the app: the share page it links to, the message, and the sheet's words.
-import { isReadable, moduleById } from '@/lib/catalog';
+import { STARTER, isReadable, lessonSummary, moduleById } from '@/lib/catalog';
 import { SITE, inviteUrl, printedAddress, type Invite, type InviteFacts } from './invite';
 import type { ShareFormat, SharePayload } from './types';
 
@@ -90,7 +90,10 @@ export function inviteFor(p: SharePayload, name: string | null, target: string):
  * address once the site has its own domain, and the name shown on the card (null when the sharer hid it).
  * Passed to `cardHtml` as its invite argument.
  */
-export function cardInvite(payload: SharePayload, name: string | null): { url: string; address?: string; name: string | null } {
+export function cardInvite(payload: SharePayload, name: string | null): { url: string; address?: string; name: string | null; startMinutes?: number } {
   const address = printedAddress(name);
-  return { url: inviteUrl(inviteFor(payload, name, 'qr')), ...(address && { address }), name };
+  // A cliffhanger opens its own lesson; every other card opens the starter lesson. Minutes come from the titles index.
+  const opens = payload.kind === 'quote' && payload.moduleId && payload.lessonId ? lessonSummary(payload.moduleId, payload.lessonId) : null;
+  const startMinutes = (opens ?? lessonSummary(STARTER.moduleId, STARTER.lessonId))?.minutes;
+  return { url: inviteUrl(inviteFor(payload, name, 'qr')), ...(address && { address }), name, ...(startMinutes && { startMinutes }) };
 }

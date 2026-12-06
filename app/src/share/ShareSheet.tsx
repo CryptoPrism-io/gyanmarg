@@ -78,7 +78,7 @@ function Preview({ payload, format, invite, onCard }: { payload: SharePayload; f
   }, [payload, format, key]);
 
   const ready = plates?.key === key;
-  const html = useMemo(() => (ready ? cardHtml(payload, format, plates.map, date) : ''), [ready, payload, format, plates, date]);
+  const html = useMemo(() => (ready ? cardHtml(payload, format, plates.map, date, invite) : ''), [ready, payload, format, plates, date, invite]);
 
   useLayoutEffect(() => {
     const el = box.current;
