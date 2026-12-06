@@ -13,6 +13,8 @@ export interface BadgeShare {
   moduleId?: string;
   /** Up to three numbers under the title, e.g. { value: '48', label: 'lessons' }. */
   facts: { value: string; label: string }[];
+  /** Set for streak badges: the reader's streak in days, which the card leads with and measures the gap by. */
+  streakDays?: number;
 }
 
 export interface WeekShare {
@@ -33,6 +35,10 @@ export interface QuoteShare {
   author?: string;
   source?: string;
   moduleId?: string;
+  /** The lesson the quote came from, so its invite opens that lesson. */
+  lessonId?: string;
+  /** A question or half idea from the lesson; set, the card is a cliffhanger and the full quote stays off it. */
+  hook?: string;
 }
 
 export interface LeagueShare {
