@@ -264,7 +264,7 @@
  },
  {
   "kind": "fact",
-  "text": "Narrow passages where global trade must flow become flashpoints of conflict—controlling chokes means controlling power.",
+  "text": "Whether economic statecraft works depends on the target's resilience, how many countries join in, and the goals and tools chosen.",
   "moduleId": "geopolitics"
  },
  {
@@ -316,8 +316,8 @@
  },
  {
   "kind": "fact",
-  "text": "You don't understand something until you can explain it simply.",
-  "moduleId": "master-synthesis"
+  "text": "The Consumer Price Index tracks how the price of a weighted basket of goods and services changes over time.",
+  "moduleId": "macro-economics"
  },
  {
   "kind": "quote",
@@ -327,8 +327,8 @@
  },
  {
   "kind": "fact",
-  "text": "Success comes not from knowing everything, but from knowing the boundaries of your knowledge.",
-  "moduleId": "mental-models"
+  "text": "You don't understand something until you can explain it simply.",
+  "moduleId": "master-synthesis"
  },
  {
   "kind": "number",
@@ -337,8 +337,8 @@
  },
  {
   "kind": "fact",
-  "text": "Effective feedback must be immediate, informative, actionable, and objective to guide deliberate practice and accelerate skill development.",
-  "moduleId": "meta-learning"
+  "text": "Success comes not from knowing everything, but from knowing the boundaries of your knowledge.",
+  "moduleId": "mental-models"
  },
  {
   "kind": "quote",
@@ -348,8 +348,8 @@
  },
  {
   "kind": "fact",
-  "text": "Arrangement is the art of choosing and combining instruments across frequency space to create clarity, power, and emotional impact.",
-  "moduleId": "music-sound"
+  "text": "Effective feedback must be immediate, informative, actionable, and objective to guide deliberate practice and accelerate skill development.",
+  "moduleId": "meta-learning"
  },
  {
   "kind": "number",
@@ -358,8 +358,8 @@
  },
  {
   "kind": "fact",
-  "text": "Each serves different functions and requires different interpretive approaches.",
-  "moduleId": "mythology"
+  "text": "Arrangement is the art of choosing and combining instruments across frequency space to create clarity, power, and emotional impact.",
+  "moduleId": "music-sound"
  },
  {
   "kind": "quote",
@@ -369,8 +369,8 @@
  },
  {
   "kind": "fact",
-  "text": "Prioritize what matters most to you and negotiate these alongside salary.",
-  "moduleId": "negotiation"
+  "text": "Each serves different functions and requires different interpretive approaches.",
+  "moduleId": "mythology"
  },
  {
   "kind": "number",
@@ -379,8 +379,8 @@
  },
  {
   "kind": "fact",
-  "text": "Deep networks are built on trust, and trust requires the courage to be vulnerable first.",
-  "moduleId": "networking"
+  "text": "Prioritize what matters most to you and negotiate these alongside salary.",
+  "moduleId": "negotiation"
  },
  {
   "kind": "quote",
@@ -390,8 +390,8 @@
  },
  {
   "kind": "fact",
-  "text": "Distinguish between historical and implied volatility, understanding how each is calculated and their significance in options trading.",
-  "moduleId": "options-trading"
+  "text": "Deep networks are built on trust, and trust requires the courage to be vulnerable first.",
+  "moduleId": "networking"
  },
  {
   "kind": "number",
@@ -400,8 +400,8 @@
  },
  {
   "kind": "fact",
-  "text": "The transition is hard, but the long-term benefits are real.",
-  "moduleId": "parenting"
+  "text": "Distinguish between historical and implied volatility, understanding how each is calculated and their significance in options trading.",
+  "moduleId": "options-trading"
  },
  {
   "kind": "quote",
@@ -411,8 +411,8 @@
  },
  {
   "kind": "fact",
-  "text": "Your tagline and bios are the most-viewed copy in your brand.",
-  "moduleId": "personal-branding"
+  "text": "The transition is hard, but the long-term benefits are real.",
+  "moduleId": "parenting"
  },
  {
   "kind": "number",
@@ -421,8 +421,8 @@
  },
  {
   "kind": "fact",
-  "text": "True empathy requires active listening and validation without judgment.",
-  "moduleId": "personal-development"
+  "text": "Your tagline and bios are the most-viewed copy in your brand.",
+  "moduleId": "personal-branding"
  },
  {
   "kind": "quote",
@@ -432,8 +432,8 @@
  },
  {
   "kind": "fact",
-  "text": "The weekly review is the keystone habit that maintains system integrity, prevents overwhelm, and enables trusted, stress-free productivity.",
-  "moduleId": "productivity-systems"
+  "text": "True empathy requires active listening and validation without judgment.",
+  "moduleId": "personal-development"
  },
  {
   "kind": "number",
@@ -442,8 +442,8 @@
  },
  {
   "kind": "fact",
-  "text": "Deference to authority is usually adaptive but can be exploited through symbols and false credentials.",
-  "moduleId": "psychology"
+  "text": "The weekly review is the keystone habit that maintains system integrity, prevents overwhelm, and enables trusted, stress-free productivity.",
+  "moduleId": "productivity-systems"
  },
  {
   "kind": "quote",
@@ -453,8 +453,8 @@
  },
  {
   "kind": "fact",
-  "text": "Pandas is the essential library for data manipulation in Python.",
-  "moduleId": "python-data"
+  "text": "Deference to authority is usually adaptive but can be exploited through symbols and false credentials.",
+  "moduleId": "psychology"
  },
  {
   "kind": "number",
@@ -463,8 +463,8 @@
  },
  {
   "kind": "fact",
-  "text": "Ambiguity is not a deficiency to be overcome but a fundamental feature of reality to be embraced.",
-  "moduleId": "quantum-mechanics"
+  "text": "Pandas is the essential library for data manipulation in Python.",
+  "moduleId": "python-data"
  },
  {
   "kind": "quote",
@@ -474,8 +474,8 @@
  },
  {
   "kind": "fact",
-  "text": "Rama rescued Sita and won the war, but the costs were immense.",
-  "moduleId": "ramayana-mahabharata"
+  "text": "Ambiguity is not a deficiency to be overcome but a fundamental feature of reality to be embraced.",
+  "moduleId": "quantum-mechanics"
  },
  {
   "kind": "number",
@@ -484,8 +484,8 @@
  },
  {
   "kind": "fact",
-  "text": "Risk management means distinguishing risks of ruin (avoid absolutely) from acceptable risks (embrace strategically for potential reward).",
-  "moduleId": "risk-management"
+  "text": "Rama rescued Sita and won the war, but the costs were immense.",
+  "moduleId": "ramayana-mahabharata"
  },
  {
   "kind": "quote",
@@ -495,8 +495,8 @@
  },
  {
   "kind": "fact",
-  "text": "Discovery isn't about qualifying out bad fits—it's about earning the depth of understanding that makes your pitch inevitable.",
-  "moduleId": "sales-mastery"
+  "text": "Risk management means distinguishing risks of ruin (avoid absolutely) from acceptable risks (embrace strategically for potential reward).",
+  "moduleId": "risk-management"
  },
  {
   "kind": "number",
@@ -505,8 +505,8 @@
  },
  {
   "kind": "fact",
-  "text": "With consistent practice, you may develop extraordinary clarity, perception, and self-mastery.",
-  "moduleId": "sanskrit-mantras"
+  "text": "Discovery isn't about qualifying out bad fits—it's about earning the depth of understanding that makes your pitch inevitable.",
+  "moduleId": "sales-mastery"
  },
  {
   "kind": "quote",
@@ -516,8 +516,8 @@
  },
  {
   "kind": "fact",
-  "text": "A structured 48-hour recognition practice turns ordinary life into an awareness laboratory.",
-  "moduleId": "shiv-sutras"
+  "text": "With consistent practice, you may develop extraordinary clarity, perception, and self-mastery.",
+  "moduleId": "sanskrit-mantras"
  },
  {
   "kind": "number",
@@ -526,8 +526,8 @@
  },
  {
   "kind": "fact",
-  "text": "Non-dual perception sees the unity of consciousness in all diversity—the seer and seen are one substance appearing as two.",
-  "moduleId": "shiva-shakti"
+  "text": "A structured 48-hour recognition practice turns ordinary life into an awareness laboratory.",
+  "moduleId": "shiv-sutras"
  },
  {
   "kind": "quote",
@@ -537,8 +537,8 @@
  },
  {
   "kind": "fact",
-  "text": "Social proof is amplified by uncertainty, similarity, numbers, and expertise.",
-  "moduleId": "social-intelligence"
+  "text": "Non-dual perception sees the unity of consciousness in all diversity—the seer and seen are one substance appearing as two.",
+  "moduleId": "shiva-shakti"
  },
  {
   "kind": "number",
@@ -547,8 +547,8 @@
  },
  {
   "kind": "fact",
-  "text": "Contemplating death is a powerful spiritual practice that creates urgency, perspective, and freedom.",
-  "moduleId": "spirituality-sadhana"
+  "text": "Social proof is amplified by uncertainty, similarity, numbers, and expertise.",
+  "moduleId": "social-intelligence"
  },
  {
   "kind": "quote",
@@ -558,8 +558,8 @@
  },
  {
   "kind": "fact",
-  "text": "What you control is assent — what you do with them.",
-  "moduleId": "stoicism"
+  "text": "Contemplating death is a powerful spiritual practice that creates urgency, perspective, and freedom.",
+  "moduleId": "spirituality-sadhana"
  },
  {
   "kind": "number",
@@ -568,8 +568,8 @@
  },
  {
   "kind": "fact",
-  "text": "Coherent actions are coordinated moves that reinforce each other, creating momentum and competitive advantage.",
-  "moduleId": "strategic-thinking"
+  "text": "What you control is assent — what you do with them.",
+  "moduleId": "stoicism"
  },
  {
   "kind": "quote",
@@ -579,8 +579,8 @@
  },
  {
   "kind": "fact",
-  "text": "Complex systems exhibit behaviors that can't be predicted from studying components in isolation.",
-  "moduleId": "systems-complexity"
+  "text": "Coherent actions are coordinated moves that reinforce each other, creating momentum and competitive advantage.",
+  "moduleId": "strategic-thinking"
  },
  {
   "kind": "number",
@@ -589,8 +589,8 @@
  },
  {
   "kind": "fact",
-  "text": "On-Balance Volume (OBV) is a cumulative volume indicator that reveals accumulation and distribution before price reacts.",
-  "moduleId": "technical-analysis"
+  "text": "Complex systems exhibit behaviors that can't be predicted from studying components in isolation.",
+  "moduleId": "systems-complexity"
  },
  {
   "kind": "quote",
@@ -600,8 +600,8 @@
  },
  {
   "kind": "fact",
-  "text": "Ultimate reality is both formless (Brahman) and personal (Ishvara).",
-  "moduleId": "upanishads"
+  "text": "On-Balance Volume (OBV) is a cumulative volume indicator that reveals accumulation and distribution before price reacts.",
+  "moduleId": "technical-analysis"
  },
  {
   "kind": "number",
@@ -610,8 +610,8 @@
  },
  {
   "kind": "fact",
-  "text": "The eternal Self (Atman) cannot be killed or harmed.",
-  "moduleId": "vedic-wisdom"
+  "text": "Ultimate reality is both formless (Brahman) and personal (Ishvara).",
+  "moduleId": "upanishads"
  },
  {
   "kind": "quote",
@@ -621,8 +621,8 @@
  },
  {
   "kind": "fact",
-  "text": "Compounding is powerful but fragile - easily interrupted by taxes, costs, and behavioral mistakes.",
-  "moduleId": "wealth-building"
+  "text": "The eternal Self (Atman) cannot be killed or harmed.",
+  "moduleId": "vedic-wisdom"
  },
  {
   "kind": "number",
@@ -631,8 +631,8 @@
  },
  {
   "kind": "fact",
-  "text": "Responsive design uses fluid layouts and media queries to create one website that works beautifully on every device.",
-  "moduleId": "web-development"
+  "text": "Compounding is powerful but fragile - easily interrupted by taxes, costs, and behavioral mistakes.",
+  "moduleId": "wealth-building"
  },
  {
   "kind": "quote",
@@ -642,8 +642,8 @@
  },
  {
   "kind": "fact",
-  "text": "Plato's allegory of the cave reveals why most humans mistake shadows for reality—and why escaping illusion is both possible and necessary.",
-  "moduleId": "western-philosophy"
+  "text": "Responsive design uses fluid layouts and media queries to create one website that works beautifully on every device.",
+  "moduleId": "web-development"
  },
  {
   "kind": "number",
@@ -652,8 +652,8 @@
  },
  {
   "kind": "fact",
-  "text": "You will practice organizing historical information and ensuring chronological consistency.",
-  "moduleId": "world-building"
+  "text": "Plato's allegory of the cave reveals why most humans mistake shadows for reality—and why escaping illusion is both possible and necessary.",
+  "moduleId": "western-philosophy"
  },
  {
   "kind": "quote",
@@ -663,8 +663,8 @@
  },
  {
   "kind": "fact",
-  "text": "The Hero's Journey is a universal story structure that resonates because it mirrors the psychological pattern of growth and transformation.",
-  "moduleId": "writing-storytelling"
+  "text": "You will practice organizing historical information and ensuring chronological consistency.",
+  "moduleId": "world-building"
  },
  {
   "kind": "number",
@@ -673,8 +673,8 @@
  },
  {
   "kind": "fact",
-  "text": "The chakra system is a psychological development map, not literal energy wheels.",
-  "moduleId": "yoga-philosophy"
+  "text": "The Hero's Journey is a universal story structure that resonates because it mirrors the psychological pattern of growth and transformation.",
+  "moduleId": "writing-storytelling"
  },
  {
   "kind": "quote",
@@ -684,8 +684,8 @@
  },
  {
   "kind": "fact",
-  "text": "Shaping beneficial outcomes requires action at all levels.",
-  "moduleId": "ai-ml"
+  "text": "The chakra system is a psychological development map, not literal energy wheels.",
+  "moduleId": "yoga-philosophy"
  },
  {
   "kind": "number",
@@ -694,8 +694,8 @@
  },
  {
   "kind": "fact",
-  "text": "Recognizing the pattern is the first step toward resisting it.",
-  "moduleId": "ancient-empires"
+  "text": "Shaping beneficial outcomes requires action at all levels.",
+  "moduleId": "ai-ml"
  },
  {
   "kind": "quote",
@@ -705,8 +705,8 @@
  },
  {
   "kind": "fact",
-  "text": "Dark matter's existence is inferred from its strong gravitational effects on visible matter and light across various cosmic scales.",
-  "moduleId": "astronomy"
+  "text": "Recognizing the pattern is the first step toward resisting it.",
+  "moduleId": "ancient-empires"
  },
  {
   "kind": "number",
@@ -715,8 +715,8 @@
  },
  {
   "kind": "fact",
-  "text": "A comprehensive Prakriti questionnaire covering body, digestion, and mind gives you a reliable dual-dosha profile.",
-  "moduleId": "ayurveda"
+  "text": "Dark matter's existence is inferred from its strong gravitational effects on visible matter and light across various cosmic scales.",
+  "moduleId": "astronomy"
  },
  {
   "kind": "quote",
@@ -726,8 +726,8 @@
  },
  {
   "kind": "fact",
-  "text": "Mastery is learning when to emphasize which, and eventually, operating from all three simultaneously.",
-  "moduleId": "bhagavad-gita"
+  "text": "A comprehensive Prakriti questionnaire covering body, digestion, and mind gives you a reliable dual-dosha profile.",
+  "moduleId": "ayurveda"
  },
  {
   "kind": "number",
@@ -736,8 +736,8 @@
  },
  {
   "kind": "fact",
-  "text": "Mitosis creates identical somatic cells for growth, while meiosis creates genetically diverse haploid gametes for sexual reproduction.",
-  "moduleId": "biology-evolution"
+  "text": "Mastery is learning when to emphasize which, and eventually, operating from all three simultaneously.",
+  "moduleId": "bhagavad-gita"
  },
  {
   "kind": "quote",
@@ -747,8 +747,8 @@
  },
  {
   "kind": "fact",
-  "text": "Blockchain is a shared database that creates trust without needing a central authority.",
-  "moduleId": "blockchain"
+  "text": "Unlike energy, which flows through an ecosystem and is lost as heat, nutrients are recycled.",
+  "moduleId": "biology-evolution"
  },
  {
   "kind": "number",
@@ -757,8 +757,8 @@
  },
  {
   "kind": "fact",
-  "text": "Muscle mass is a longevity organ that protects against metabolic disease, falls, and frailty.",
-  "moduleId": "body-longevity"
+  "text": "Blockchain is a shared database that creates trust without needing a central authority.",
+  "moduleId": "blockchain"
  },
  {
   "kind": "quote",
@@ -768,8 +768,8 @@
  },
  {
   "kind": "fact",
-  "text": "Your brain physically rewires based on what you repeatedly do, think, and feel.",
-  "moduleId": "brain-neuroscience"
+  "text": "Muscle mass is a longevity organ that protects against metabolic disease, falls, and frailty.",
+  "moduleId": "body-longevity"
  },
  {
   "kind": "number",
@@ -778,8 +778,8 @@
  },
  {
   "kind": "fact",
-  "text": "Our true opponents are internal—ego, fear, self-deception, attachment, and complacency.",
-  "moduleId": "bruce-lee"
+  "text": "Your brain physically rewires based on what you repeatedly do, think, and feel.",
+  "moduleId": "brain-neuroscience"
  },
  {
   "kind": "quote",
@@ -789,8 +789,8 @@
  },
  {
   "kind": "fact",
-  "text": "The cloud is rented computing infrastructure that scales instantly, costs only what you use, and eliminates hardware management.",
-  "moduleId": "cloud-devops"
+  "text": "Our true opponents are internal—ego, fear, self-deception, attachment, and complacency.",
+  "moduleId": "bruce-lee"
  },
  {
   "kind": "number",
@@ -799,8 +799,8 @@
  },
  {
   "kind": "fact",
-  "text": "The three triggers that block feedback are truth (\"it's wrong\"), relationship (\"not from you\"), and identity (\"this threatens who I am\").",
-  "moduleId": "communication-rhetoric"
+  "text": "The cloud is rented computing infrastructure that scales instantly, costs only what you use, and eliminates hardware management.",
+  "moduleId": "cloud-devops"
  },
  {
   "kind": "quote",
@@ -810,8 +810,8 @@
  },
  {
   "kind": "fact",
-  "text": "Point of view in short fiction is decisive -- it determines not just who tells the story but what the story is.",
-  "moduleId": "creative-writing"
+  "text": "The three triggers that block feedback are truth (\"it's wrong\"), relationship (\"not from you\"), and identity (\"this threatens who I am\").",
+  "moduleId": "communication-rhetoric"
  },
  {
   "kind": "number",
@@ -820,8 +820,8 @@
  },
  {
   "kind": "fact",
-  "text": "Market capitalism is just one of many ways humans organize production and exchange—anthropology reveals radically different economic logics.",
-  "moduleId": "cultural-anthropology"
+  "text": "Point of view in short fiction is decisive -- it determines not just who tells the story but what the story is.",
+  "moduleId": "creative-writing"
  },
  {
   "kind": "quote",
@@ -831,8 +831,8 @@
  },
  {
   "kind": "fact",
-  "text": "Strong passwords are long, random, and unique -- use a password manager and enable 2FA everywhere possible.",
-  "moduleId": "cybersecurity"
+  "text": "The ontological turn holds that cultures do not just interpret one shared reality differently but make distinct worlds of their own.",
+  "moduleId": "cultural-anthropology"
  },
  {
   "kind": "number",
@@ -841,8 +841,8 @@
  },
  {
   "kind": "fact",
-  "text": "Partner selection is heavily influenced by unconscious biases -- familiarity patterns, media exposure, choice overload, and projection.",
-  "moduleId": "dating-attraction"
+  "text": "Strong passwords are long, random, and unique -- use a password manager and enable 2FA everywhere possible.",
+  "moduleId": "cybersecurity"
  },
  {
   "kind": "quote",
@@ -852,8 +852,8 @@
  },
  {
   "kind": "fact",
-  "text": "Our brains have predictable bugs—knowing them helps you make better decisions.",
-  "moduleId": "decision-making"
+  "text": "Partner selection is heavily influenced by unconscious biases -- familiarity patterns, media exposure, choice overload, and projection.",
+  "moduleId": "dating-attraction"
  },
  {
   "kind": "number",
@@ -862,8 +862,8 @@
  },
  {
   "kind": "fact",
-  "text": "Ideation is a systematic practice combining structured techniques, deferred judgment, and volume to unlock creative solutions.",
-  "moduleId": "design-thinking"
+  "text": "Our brains have predictable bugs—knowing them helps you make better decisions.",
+  "moduleId": "decision-making"
  },
  {
   "kind": "quote",
@@ -873,8 +873,8 @@
  },
  {
   "kind": "fact",
-  "text": "Climate is the long-term average of weather, while weather is the short-term atmospheric conditions at a specific time and place.",
-  "moduleId": "earth-sciences"
+  "text": "Ideation is a systematic practice combining structured techniques, deferred judgment, and volume to unlock creative solutions.",
+  "moduleId": "design-thinking"
  },
  {
   "kind": "number",
@@ -883,8 +883,8 @@
  },
  {
   "kind": "fact",
-  "text": "Living in alignment with dharma means fulfilling your authentic role in the universal pattern.",
-  "moduleId": "eastern-philosophy"
+  "text": "Climate is the long-term average of weather, while weather is the short-term atmospheric conditions at a specific time and place.",
+  "moduleId": "earth-sciences"
  },
  {
   "kind": "quote",
@@ -894,8 +894,8 @@
  },
  {
   "kind": "fact",
-  "text": "Gottman's research shows that responding to emotional bids -- turning toward rather than away -- is the foundation of lasting connection.",
-  "moduleId": "emotional-intelligence"
+  "text": "Living in alignment with dharma means fulfilling your authentic role in the universal pattern.",
+  "moduleId": "eastern-philosophy"
  },
  {
   "kind": "number",
@@ -904,8 +904,8 @@
  },
  {
   "kind": "fact",
-  "text": "Entrepreneurial ability is not fixed—it grows through deliberate practice, feedback, and persistence.",
-  "moduleId": "entrepreneurship-101"
+  "text": "Gottman's research shows that responding to emotional bids -- turning toward rather than away -- is the foundation of lasting connection.",
+  "moduleId": "emotional-intelligence"
  },
  {
   "kind": "quote",
@@ -915,8 +915,8 @@
  },
  {
   "kind": "fact",
-  "text": "Asset allocation across stocks, bonds, real estate, commodities, and cash is the single most important investment decision you'll make.",
-  "moduleId": "finance-investing"
+  "text": "Entrepreneurial ability is not fixed—it grows through deliberate practice, feedback, and persistence.",
+  "moduleId": "entrepreneurship-101"
  },
  {
   "kind": "number",
@@ -925,8 +925,8 @@
  },
  {
   "kind": "fact",
-  "text": "Strip away everything non-essential to reach the core truths you can build from.",
-  "moduleId": "first-principles"
+  "text": "Asset allocation across stocks, bonds, real estate, commodities, and cash is the single most important investment decision you'll make.",
+  "moduleId": "finance-investing"
  },
  {
   "kind": "quote",
@@ -936,8 +936,8 @@
  },
  {
   "kind": "fact",
-  "text": "The key is randomizing against opponents while remaining predictable with partners.",
-  "moduleId": "game-theory"
+  "text": "Strip away everything non-essential to reach the core truths you can build from.",
+  "moduleId": "first-principles"
  },
  {
   "kind": "number",
@@ -946,8 +946,8 @@
  },
  {
   "kind": "fact",
-  "text": "The four-element diagnostic provides a rapid assessment tool for identifying what is missing or excessive in any area of your life.",
-  "moduleId": "jyotish-vastu"
+  "text": "The key is randomizing against opponents while remaining predictable with partners.",
+  "moduleId": "game-theory"
  },
  {
   "kind": "quote",
@@ -957,8 +957,8 @@
  },
  {
   "kind": "fact",
-  "text": "Leadership is the learnable skill of helping others achieve more together than they could alone.",
-  "moduleId": "leadership"
+  "text": "Managing the Arctic race means balancing economic gain, care for the environment and international cooperation.",
+  "moduleId": "geopolitics"
  },
  {
   "kind": "number",
@@ -967,8 +967,8 @@
  },
  {
   "kind": "fact",
-  "text": "You can't think your way to a new life - you must prototype your way there.",
-  "moduleId": "life-design"
+  "text": "The four-element diagnostic provides a rapid assessment tool for identifying what is missing or excessive in any area of your life.",
+  "moduleId": "jyotish-vastu"
  },
  {
   "kind": "quote",
@@ -978,8 +978,8 @@
  },
  {
   "kind": "fact",
-  "text": "The more you have, the better you can understand reality.",
-  "moduleId": "master-synthesis"
+  "text": "Leadership is the learnable skill of helping others achieve more together than they could alone.",
+  "moduleId": "leadership"
  },
  {
   "kind": "number",
@@ -988,8 +988,8 @@
  },
  {
   "kind": "fact",
-  "text": "Often the best way to solve a problem is to think about how to create or avoid the opposite outcome.",
-  "moduleId": "mental-models"
+  "text": "You can't think your way to a new life - you must prototype your way there.",
+  "moduleId": "life-design"
  },
  {
   "kind": "quote",
@@ -999,8 +999,8 @@
  },
  {
   "kind": "fact",
-  "text": "Minimizing extraneous cognitive load through better attention management is key to unlocking deeper learning and more effective work.",
-  "moduleId": "meta-learning"
+  "text": "At the extreme, hyperinflation destroys confidence in a currency and can collapse an economy.",
+  "moduleId": "macro-economics"
  },
  {
   "kind": "number",
@@ -1009,8 +1009,8 @@
  },
  {
   "kind": "fact",
-  "text": "Timbre (sound color) is shaped by harmonic content, ADSR envelope, synthesis methods, and effects—defining the sonic identity of music.",
-  "moduleId": "music-sound"
+  "text": "The more you have, the better you can understand reality.",
+  "moduleId": "master-synthesis"
  },
  {
   "kind": "quote",
@@ -1020,8 +1020,8 @@
  },
  {
   "kind": "fact",
-  "text": "The persona is the social mask we present while the shadow contains denied aspects of self.",
-  "moduleId": "mythology"
+  "text": "Often the best way to solve a problem is to think about how to create or avoid the opposite outcome.",
+  "moduleId": "mental-models"
  },
  {
   "kind": "number",
@@ -1030,8 +1030,8 @@
  },
  {
   "kind": "fact",
-  "text": "Ethical negotiation creates long-term success through preserved reputation and relationships.",
-  "moduleId": "negotiation"
+  "text": "Minimizing extraneous cognitive load through better attention management is key to unlocking deeper learning and more effective work.",
+  "moduleId": "meta-learning"
  },
  {
   "kind": "quote",
@@ -1041,8 +1041,8 @@
  },
  {
   "kind": "fact",
-  "text": "A structured giving practice builds social capital that compounds over time.",
-  "moduleId": "networking"
+  "text": "Timbre (sound color) is shaped by harmonic content, ADSR envelope, synthesis methods, and effects—defining the sonic identity of music.",
+  "moduleId": "music-sound"
  },
  {
   "kind": "number",
@@ -1051,14 +1051,35 @@
  },
  {
   "kind": "fact",
-  "text": "Volatility is a measure of price fluctuation that significantly impacts options premiums and can be traded as a distinct market factor.",
-  "moduleId": "options-trading"
+  "text": "The persona is the social mask we present while the shadow contains denied aspects of self.",
+  "moduleId": "mythology"
  },
  {
   "kind": "quote",
   "text": "First say to yourself what you would be; and then do what you have to do.",
   "by": "Epictetus",
   "moduleId": "stoicism"
+ },
+ {
+  "kind": "fact",
+  "text": "Ethical negotiation creates long-term success through preserved reputation and relationships.",
+  "moduleId": "negotiation"
+ },
+ {
+  "kind": "fact",
+  "text": "A structured giving practice builds social capital that compounds over time.",
+  "moduleId": "networking"
+ },
+ {
+  "kind": "fact",
+  "text": "Volatility is a measure of price fluctuation that significantly impacts options premiums and can be traded as a distinct market factor.",
+  "moduleId": "options-trading"
+ },
+ {
+  "kind": "quote",
+  "text": "You can choose courage or you can choose comfort. You cannot have both.",
+  "by": "Brené Brown",
+  "moduleId": "personal-branding"
  },
  {
   "kind": "fact",
@@ -1077,13 +1098,13 @@
  },
  {
   "kind": "quote",
-  "text": "You can choose courage or you can choose comfort. You cannot have both.",
-  "by": "Brené Brown",
-  "moduleId": "personal-branding"
+  "text": "Knowing is not enough, we must apply. Willing is not enough, we must do.",
+  "by": "Bruce Lee",
+  "moduleId": "bruce-lee"
  },
  {
   "kind": "fact",
-  "text": "True productivity comes from ruthlessly focusing on high-leverage work while building systems that handle everything else efficiently.",
+  "text": "If it has your attention, get it out of your head and into a trusted inbox.",
   "moduleId": "productivity-systems"
  },
  {
@@ -1098,9 +1119,9 @@
  },
  {
   "kind": "quote",
-  "text": "Knowing is not enough, we must apply. Willing is not enough, we must do.",
-  "by": "Bruce Lee",
-  "moduleId": "bruce-lee"
+  "text": "Your nervous system doesn't care about your goals. It responds to what you do, not what you want.",
+  "by": "Dr. Andrew Huberman",
+  "moduleId": "personal-branding"
  },
  {
   "kind": "fact",
@@ -1119,9 +1140,9 @@
  },
  {
   "kind": "quote",
-  "text": "Your nervous system doesn't care about your goals. It responds to what you do, not what you want.",
-  "by": "Dr. Andrew Huberman",
-  "moduleId": "personal-branding"
+  "text": "Sleep is the single most effective thing we can do to reset our brain and body health.",
+  "by": "Matthew Walker",
+  "moduleId": null
  },
  {
   "kind": "fact",
@@ -1140,9 +1161,9 @@
  },
  {
   "kind": "quote",
-  "text": "Sleep is the single most effective thing we can do to reset our brain and body health.",
-  "by": "Matthew Walker",
-  "moduleId": null
+  "text": "It does not matter how slowly you go as long as you do not stop.",
+  "by": "Confucius",
+  "moduleId": "eastern-philosophy"
  },
  {
   "kind": "fact",
@@ -1161,9 +1182,9 @@
  },
  {
   "kind": "quote",
-  "text": "It does not matter how slowly you go as long as you do not stop.",
-  "by": "Confucius",
-  "moduleId": "eastern-philosophy"
+  "text": "People don't buy what you do; they buy why you do it.",
+  "by": "Simon Sinek",
+  "moduleId": "personal-branding"
  },
  {
   "kind": "fact",
@@ -1182,8 +1203,8 @@
  },
  {
   "kind": "quote",
-  "text": "People don't buy what you do; they buy why you do it.",
-  "by": "Simon Sinek",
+  "text": "You do not rise to the level of your goals. You fall to the level of your systems.",
+  "by": "James Clear",
   "moduleId": "personal-branding"
  },
  {
@@ -1203,9 +1224,9 @@
  },
  {
   "kind": "quote",
-  "text": "You do not rise to the level of your goals. You fall to the level of your systems.",
-  "by": "James Clear",
-  "moduleId": "personal-branding"
+  "text": "Knowing others is intelligence; knowing yourself is true wisdom.",
+  "by": "Lao Tzu",
+  "moduleId": "eastern-philosophy"
  },
  {
   "kind": "fact",
@@ -1214,7 +1235,7 @@
  },
  {
   "kind": "fact",
-  "text": "Every website is just HTML (structure), CSS (style), and JavaScript (behavior) working together.",
+  "text": "SQL is the declarative language you use to define tables and to insert, read, update and delete their data.",
   "moduleId": "web-development"
  },
  {
@@ -1224,9 +1245,9 @@
  },
  {
   "kind": "quote",
-  "text": "Knowing others is intelligence; knowing yourself is true wisdom.",
-  "by": "Lao Tzu",
-  "moduleId": "eastern-philosophy"
+  "text": "The best bridge between despair and hope is a good night's sleep.",
+  "by": "Matthew Walker",
+  "moduleId": null
  },
  {
   "kind": "fact",
@@ -1245,8 +1266,8 @@
  },
  {
   "kind": "quote",
-  "text": "The best bridge between despair and hope is a good night's sleep.",
-  "by": "Matthew Walker",
+  "text": "There is nothing outside of yourself that can ever enable you to get better, stronger, richer, quicker, or smarter. Everything is within.",
+  "by": "Miyamoto Musashi",
   "moduleId": null
  },
  {
@@ -1266,9 +1287,9 @@
  },
  {
   "kind": "quote",
-  "text": "There is nothing outside of yourself that can ever enable you to get better, stronger, richer, quicker, or smarter. Everything is within.",
-  "by": "Miyamoto Musashi",
-  "moduleId": null
+  "text": "Someone is sitting in the shade today because someone planted a tree a long time ago.",
+  "by": "Warren Buffett",
+  "moduleId": "finance-investing"
  },
  {
   "kind": "fact",
@@ -1282,14 +1303,14 @@
  },
  {
   "kind": "fact",
-  "text": "You are the current link in an unbroken chain of life 3.8 billion years long, connected to all living things through common ancestry.",
+  "text": "Our growing power to reshape life, through de-extinction, gene editing and designer organisms, comes with real ethical responsibilities.",
   "moduleId": "biology-evolution"
  },
  {
   "kind": "quote",
-  "text": "Someone is sitting in the shade today because someone planted a tree a long time ago.",
-  "by": "Warren Buffett",
-  "moduleId": "finance-investing"
+  "text": "The intelligent investor is a realist who sells to optimists and buys from pessimists.",
+  "by": "Benjamin Graham",
+  "moduleId": "wealth-building"
  },
  {
   "kind": "fact",
@@ -1308,9 +1329,9 @@
  },
  {
   "kind": "quote",
-  "text": "The intelligent investor is a realist who sells to optimists and buys from pessimists.",
-  "by": "Benjamin Graham",
-  "moduleId": "wealth-building"
+  "text": "If you don't produce, you won't thrive—no matter how skilled or talented you are.",
+  "by": "Cal Newport",
+  "moduleId": "productivity-systems"
  },
  {
   "kind": "fact",
@@ -1324,14 +1345,19 @@
  },
  {
   "kind": "fact",
-  "text": "Conscious selection requires knowing your patterns and distinguishing short-term attraction from long-term compatibility.",
-  "moduleId": "dating-attraction"
+  "text": "Good care has to be culturally sensitive and look at the whole person.",
+  "moduleId": "cultural-anthropology"
  },
  {
   "kind": "quote",
-  "text": "If you don't produce, you won't thrive—no matter how skilled or talented you are.",
-  "by": "Cal Newport",
-  "moduleId": "productivity-systems"
+  "text": "By failing to prepare, you are preparing to fail.",
+  "by": "Benjamin Franklin",
+  "moduleId": "decision-making"
+ },
+ {
+  "kind": "fact",
+  "text": "Conscious selection requires knowing your patterns and distinguishing short-term attraction from long-term compatibility.",
+  "moduleId": "dating-attraction"
  },
  {
   "kind": "fact",
@@ -1344,15 +1370,15 @@
   "moduleId": "design-thinking"
  },
  {
+  "kind": "quote",
+  "text": "The objective is to live longer and live better—to extend lifespan while also extending healthspan.",
+  "by": "Peter Attia",
+  "moduleId": "body-longevity"
+ },
+ {
   "kind": "fact",
   "text": "The Tao is the natural way of existence, the pattern of flow when nothing interferes.",
   "moduleId": "eastern-philosophy"
- },
- {
-  "kind": "quote",
-  "text": "By failing to prepare, you are preparing to fail.",
-  "by": "Benjamin Franklin",
-  "moduleId": "decision-making"
  },
  {
   "kind": "fact",
@@ -1365,15 +1391,15 @@
   "moduleId": "entrepreneurship-101"
  },
  {
+  "kind": "quote",
+  "text": "The most important skill for getting rich is becoming a perpetual learner.",
+  "by": "Naval Ravikant",
+  "moduleId": "personal-branding"
+ },
+ {
   "kind": "fact",
   "text": "Combining assets with low correlation reduces portfolio risk without sacrificing returns -- this is the only free lunch in investing.",
   "moduleId": "finance-investing"
- },
- {
-  "kind": "quote",
-  "text": "The objective is to live longer and live better—to extend lifespan while also extending healthspan.",
-  "by": "Peter Attia",
-  "moduleId": "body-longevity"
  },
  {
   "kind": "fact",
@@ -1386,20 +1412,31 @@
   "moduleId": "game-theory"
  },
  {
+  "kind": "quote",
+  "text": "No matter what your ability is, effort is what ignites that ability and turns it into accomplishment.",
+  "by": "Carol Dweck",
+  "moduleId": "parenting"
+ },
+ {
+  "kind": "fact",
+  "text": "Narrow passages where global trade must flow become flashpoints of conflict—controlling chokes means controlling power.",
+  "moduleId": "geopolitics"
+ },
+ {
   "kind": "fact",
   "text": "Ketu represents your comfort zone -- the skills and patterns you have already mastered.",
   "moduleId": "jyotish-vastu"
  },
  {
-  "kind": "quote",
-  "text": "The most important skill for getting rich is becoming a perpetual learner.",
-  "by": "Naval Ravikant",
-  "moduleId": "personal-branding"
- },
- {
   "kind": "fact",
   "text": "Executive presence isn't about charisma—it's about the earned confidence that comes from competence, composure, and genuine care for others.",
   "moduleId": "leadership"
+ },
+ {
+  "kind": "quote",
+  "text": "The task of breaking a bad habit is like uprooting a powerful oak within us.",
+  "by": "James Clear",
+  "moduleId": "personal-branding"
  },
  {
   "kind": "fact",
@@ -1412,15 +1449,15 @@
   "moduleId": "master-synthesis"
  },
  {
-  "kind": "quote",
-  "text": "No matter what your ability is, effort is what ignites that ability and turns it into accomplishment.",
-  "by": "Carol Dweck",
-  "moduleId": "parenting"
- },
- {
   "kind": "fact",
   "text": "Inversion means solving problems by thinking backwards—identify what would create failure, then avoid it relentlessly.",
   "moduleId": "mental-models"
+ },
+ {
+  "kind": "quote",
+  "text": "Think lightly of yourself and deeply of the world.",
+  "by": "Miyamoto Musashi",
+  "moduleId": null
  },
  {
   "kind": "fact",
@@ -1431,43 +1468,6 @@
   "kind": "fact",
   "text": "Musical legacy is measured not in metrics but in human impact -- the lives touched, the community built, the inspiration passed forward.",
   "moduleId": "music-sound"
- },
- {
-  "kind": "quote",
-  "text": "The task of breaking a bad habit is like uprooting a powerful oak within us.",
-  "by": "James Clear",
-  "moduleId": "personal-branding"
- },
- {
-  "kind": "fact",
-  "text": "Mythology teaches that psychological health requires integrating rather than eliminating these split-off parts.",
-  "moduleId": "mythology"
- },
- {
-  "kind": "fact",
-  "text": "Frank Luntz discovered that small word changes create massive perception shifts.",
-  "moduleId": "negotiation"
- },
- {
-  "kind": "fact",
-  "text": "Shift from doing everything to enabling others to do it.",
-  "moduleId": "networking"
- },
- {
-  "kind": "quote",
-  "text": "Think lightly of yourself and deeply of the world.",
-  "by": "Miyamoto Musashi",
-  "moduleId": null
- },
- {
-  "kind": "fact",
-  "text": "Repair after parenting mistakes is not just damage control -- it is one of the most powerful relationship-building tools available.",
-  "moduleId": "parenting"
- },
- {
-  "kind": "fact",
-  "text": "Transitioning from broadcasting to community-building creates defensible moats and recurring revenue streams.",
-  "moduleId": "personal-branding"
  },
  {
   "kind": "quote",

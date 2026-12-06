@@ -1338,7 +1338,7 @@ Despite their profound influence, German Idealism also drew significant criticis
 *   **Schopenhauer's Will**: Arthur Schopenhauer, while deeply influenced by Kant's distinction between phenomena and noumena, diverged sharply from the optimism of German Idealism. For Schopenhauer, the thing-in-itself is not a rational Spirit but a blind, irrational **Will** – a ceaseless striving that underlies all existence and is the source of all suffering. His pessimistic philosophy, which gained traction after the height of Idealism, offered a stark alternative to Hegel's historical optimism.
 
 **Key Takeaway**: German Idealism, initiated by Kant, profoundly reshaped Western philosophy by emphasizing the active role of the mind in constituting reality, influencing diverse fields while also attracting significant criticisms that spurred new philosophical directions, notably Schopenhauer's pessimistic philosophy of the Will.`,
-      keyTakeaway: 'Dive into the complex and influential philosophy of G.W.F. Hegel, exploring his concept of the dialectic and the journey of consciousness in the *Phenomenology of Spirit*.',
+      keyTakeaway: 'Kant put the active, structuring mind at the center of knowledge and morality, and Fichte, Schelling and Hegel built on him. Their ideas still shape ethics, political thought, existentialism and phenomenology, and the criticisms they drew opened new paths of their own.',
       actionItem: 'Consider a contemporary debate (e.g., artificial intelligence, environmental ethics, social justice). How might the concepts of "autonomy" (Kant), "self-positing" (Fichte), or "dialectical development" (Hegel) offer different perspectives or analytical tools for understanding it?',
     },
   },
@@ -1381,7 +1381,7 @@ How would Kant, Fichte, and Hegel each interpret this artist's act of freedom?
 > "Freedom is nothing but the capacity to bind oneself to the law of reason." — Immanuel Kant (paraphrased)
 
 **Key Takeaway**: Kant, Fichte, and Hegel each offer distinct yet interconnected understandings of freedom, ranging from Kant's autonomous adherence to moral law, to Fichte's active, self-positing striving, and Hegel's historical self-realization within an ethical community.`,
-      keyTakeaway: 'Reflect on the profound and multifaceted legacy of Kant and the German Idealists, examining their lasting influence on philosophy, science, and culture, as well as the criticisms they faced.',
+      keyTakeaway: 'The German Idealists saw freedom in different ways: for Kant it is autonomy, acting from the moral law you give yourself through reason; for Fichte it is endless striving against limits; for Hegel it is Spirit realizing itself through mutual recognition in an ethical community.',
       actionItem: 'Write a short essay (200-300 words) discussing how Kant, Fichte, and Hegel would interpret the artist\'s act of freedom in the provided scenario. Highlight the unique aspects of each philosopher\'s perspective.',
     },
   },
@@ -2409,7 +2409,7 @@ Finally, how would the scientific community approach proving or disproving AI co
 This thought experiment illustrates how all the major themes of this level converge in contemporary issues. The future of AI forces us to confront the deepest questions about mind, body, and the nature of scientific knowledge.
 
 **Key Takeaway**: The emergence of advanced AI challenges our understanding of consciousness, functionalism, and free will, demonstrating how philosophical frameworks are essential for interpreting scientific advancements and their profound implications.`,
-      keyTakeaway: 'Reflect on the profound implications of the philosophy of mind and science for our understanding of ourselves and the world.',
+      keyTakeaway: 'Whether a machine could be conscious, or have free will, depends on your view of mind: functionalism says the right functions are enough, while the hard problem asks whether the machine would feel anything at all.',
       actionItem: 'Design a hypothetical "consciousness test" for an advanced AI that goes beyond the Turing Test. What specific criteria would it need to meet to convince you it truly possesses subjective experience, and which philosophical theory (e.g., IIT, GWT, qualia) informs your criteria?',
     },
   },

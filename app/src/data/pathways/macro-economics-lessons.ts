@@ -1391,7 +1391,7 @@ Beyond CPI, other indices provide a broader or more specific view of price chang
 *   **Personal Consumption Expenditures (PCE) Price Index**: Published by the Bureau of Economic Analysis, the PCE index is the Federal Reserve's preferred measure of inflation. It has a broader scope than CPI, includes more services, and allows for substitution effects, making it generally considered a more accurate reflection of consumer spending patterns.
 
 **Key Takeaway**: The Consumer Price Index (CPI) is the primary tool for measuring inflation by tracking the cost of a fixed basket of goods, but it faces challenges like substitution and quality bias, leading economists to also consider measures like the PCE Price Index.`,
-      keyTakeaway: 'Explore the fundamental concepts of inflation and deflation, understanding their impact on purchasing power and economic stability.',
+      keyTakeaway: 'The Consumer Price Index tracks how the price of a weighted basket of goods and services changes over time. It is the main yardstick for inflation, but its fixed basket misses how people switch to cheaper goods and how products improve in quality.',
       actionItem: 'Find the latest CPI report for your country (e.g., from the BLS in the US, Eurostat for Europe). Identify the annual inflation rate and which categories (e.g., food, energy, housing) contributed most to the change.',
     },
   },
@@ -1430,7 +1430,7 @@ Common causes of cost-push inflation include:
 Understanding whether inflation is demand-pull or cost-push is vital for central banks and governments. Policies designed to curb demand-pull inflation (e.g., raising interest rates) might exacerbate the negative effects of cost-push inflation, potentially leading to stagflation (high inflation and high unemployment).
 
 **Key Takeaway**: Demand-pull inflation is caused by excessive aggregate demand, while cost-push inflation results from increased production costs, both leading to higher prices but requiring different policy responses.`,
-      keyTakeaway: 'Learn how inflation is measured using key indicators like the Consumer Price Index (CPI) and understand the nuances and limitations of these metrics.',
+      keyTakeaway: 'Demand-pull inflation comes from too much money chasing too few goods; cost-push inflation comes from rising production costs that businesses pass on to consumers. Both kinds of inflation raise prices, but each calls for a different policy response.',
       actionItem: 'Read a recent economic news article about inflation. Try to identify whether the reported inflationary pressures are primarily demand-pull (e.g., strong consumer spending, government stimulus) or cost-push (e.g., supply chain issues, rising energy costs).',
     },
   },
@@ -1469,7 +1469,7 @@ Historical case studies illustrate the devastating impact of hyperinflation:
 The common thread in nearly all hyperinflationary episodes is a drastic increase in the money supply by governments attempting to finance their expenditures without sufficient tax revenue or access to borrowing. This unsustainable expansion of the money supply fundamentally undermines the currency's value.
 
 **Key Takeaway**: Wage-price spirals create a dangerous feedback loop of rising wages and prices, while hyperinflation, often caused by excessive money printing, leads to a catastrophic loss of currency value and economic collapse, as seen in historical cases like Weimar Germany and Zimbabwe.`,
-      keyTakeaway: 'Differentiate between demand-pull and cost-push inflation, understanding the distinct economic forces that drive each type of price increase.',
+      keyTakeaway: 'In a wage-price spiral, rising prices push workers to demand higher wages, and higher wages push prices up again, a loop that is hard to break once people expect it. At the extreme, hyperinflation destroys confidence in a currency and can collapse an economy.',
       actionItem: 'Research the current economic situation in a country that has experienced or is currently experiencing high inflation (e.g., Turkey, Argentina, Venezuela). Identify specific policies or events that are contributing to the inflationary pressures.',
     },
   },
@@ -1538,7 +1538,7 @@ Beyond current inflation, what people *expect* prices to do in the future signif
 Understanding inflation expectations is paramount for central banks, as managing these beliefs is often as important as managing the money supply itself.
 
 **Key Takeaway**: Deflation is dangerous because it encourages delayed consumption, increases real debt burdens, and can lead to a damaging spiral, while stable and anchored inflation expectations, fostered by central bank credibility, are crucial for economic stability and effective monetary policy.`,
-      keyTakeaway: 'Apply your knowledge of demand-pull and cost-push inflation to analyze various economic scenarios and predict their likely inflationary impact.',
+      keyTakeaway: 'Deflation can do more harm than moderate inflation: people put off spending, firms cut back, and debts grow heavier in real terms, feeding a spiral that rate cuts struggle to stop. Stable inflation expectations, built on a central bank\'s credibility, help keep an economy steady.',
       actionItem: 'Research a country that has recently experienced deflation (e.g., Japan, parts of the Eurozone). What were the main causes, and what actions did its central bank take to combat it?',
     },
   },
@@ -1574,7 +1574,7 @@ Furthermore, central banks must manage **inflation expectations**. Their credibi
 Ultimately, the central bank's role is a continuous tightrope walk, requiring careful observation of economic indicators, judicious use of policy tools, and clear communication to maintain public confidence and steer the economy towards sustainable growth with price stability. The lessons learned from periods of high inflation and deep deflation underscore the importance of this delicate balancing act.
 
 **Key Takeaway**: Central banks aim for price stability, typically a low positive inflation rate, navigating the risks of both destructive high inflation and economically damaging deflation, while balancing policy trade-offs and maintaining credibility to anchor inflation expectations.`,
-      keyTakeaway: 'Understand why deflation can be more economically damaging than inflation and explore the critical role of inflation expectations and central bank credibility in economic stability.',
+      keyTakeaway: 'Central banks aim for low, stable inflation, steering between the damage of high inflation and the trap of deflation. Every move is a trade-off: fighting inflation can cost jobs in the short run, and loose policy to boost growth can stoke inflation.',
       actionItem: 'Imagine you are the head of a central bank. An unexpected global event causes both supply chain disruptions (cost-push) and a surge in consumer savings (potential demand-pull). What would be your immediate policy considerations?',
     },
   },
@@ -2506,7 +2506,7 @@ Furthermore, the nature of trade itself is evolving. The increasing dominance of
 The future of global trade will likely be shaped by how nations navigate these complexities. Will there be a resurgence of multilateral cooperation, or a fragmentation into regional blocs? How will trade agreements adapt to incorporate digital trade, environmental concerns, and labor standards? The ability of the global community to foster fair, open, and sustainable trade will be critical for continued economic growth and geopolitical stability.
 
 **Key Takeaway**: The global trading system, built on principles of free trade and facilitated by institutions like the WTO, faces significant contemporary challenges from protectionism, evolving trade structures (GVCs, digitalization), and new priorities like climate change, demanding adaptive policy responses.`,
-      keyTakeaway: 'Examine the tools of protectionism like tariffs and quotas, their economic consequences, and how global value chains complicate modern trade policy.',
+      keyTakeaway: 'Decades of agreements and institutions like the WTO lowered trade barriers, but protectionism, global value chains, digital trade and climate concerns are now reshaping how the world trades.',
       actionItem: 'Research a specific regional or multilateral trade agreement (e.g., USMCA, EU, CPTPP). Identify its main objectives, key provisions, and any recent controversies or impacts on member countries.',
     },
   },
