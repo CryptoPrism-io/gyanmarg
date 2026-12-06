@@ -18,7 +18,7 @@ function openOutside() {
     'click',
     (event) => {
       const link = (event.target as Element | null)?.closest?.('a[href]') as HTMLAnchorElement | null;
-      if (!link || !external(link.href)) return;
+      if (!link || event.defaultPrevented || !external(link.href)) return;
       event.preventDefault();
       void Browser.open({ url: link.href });
     },
@@ -34,6 +34,7 @@ function openOutside() {
 }
 
 export function startNative(): void {
+  void SplashScreen.hide();
   paintStatusBar();
   new MutationObserver(paintStatusBar).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
   openOutside();
@@ -47,5 +48,4 @@ export function startNative(): void {
       else history.back();
     });
   }
-  void SplashScreen.hide();
 }

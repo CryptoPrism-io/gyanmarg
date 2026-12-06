@@ -4,6 +4,7 @@
  */
 import { SocialLogin } from '@capgo/capacitor-social-login';
 import { GoogleAuthProvider, OAuthProvider, signInWithCredential, type Auth } from 'firebase/auth';
+import { nativePlatform } from '@/native/platform';
 
 export type SignInProvider = 'google' | 'apple';
 
@@ -13,7 +14,8 @@ let ready: Promise<void> | null = null;
 const init = () =>
   (ready ??= SocialLogin.initialize({
     google: { webClientId: env.VITE_GOOGLE_WEB_CLIENT_ID, iOSClientId: env.VITE_GOOGLE_IOS_CLIENT_ID, mode: 'online' },
-    apple: {},
+    // The Android plugin refuses an apple block without a client ID, so only iOS declares it.
+    ...(nativePlatform === 'ios' ? { apple: {} } : {}),
   }));
 
 const hex = (bytes: Uint8Array) => [...bytes].map((b) => b.toString(16).padStart(2, '0')).join('');
@@ -42,7 +44,9 @@ export async function signInNative(auth: Auth, provider: SignInProvider): Promis
   }
 }
 
+/** Never rejects: Firebase sign-out follows whatever happens here. */
 export async function signOutNative(): Promise<void> {
-  await init();
-  await Promise.allSettled([SocialLogin.logout({ provider: 'google' }), SocialLogin.logout({ provider: 'apple' })]);
+  await init()
+    .then(() => Promise.allSettled([SocialLogin.logout({ provider: 'google' }), ...(nativePlatform === 'ios' ? [SocialLogin.logout({ provider: 'apple' })] : [])]))
+    .catch(() => {});
 }

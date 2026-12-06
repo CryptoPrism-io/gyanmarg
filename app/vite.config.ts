@@ -14,8 +14,14 @@ const rawAssetBase = process.env.VITE_ASSET_BASE ?? ''
 const ASSET_BASE = rawAssetBase && !rawAssetBase.endsWith('/') ? `${rawAssetBase}/` : rawAssetBase
 
 // https://vite.dev/config/
-export default defineConfig({
-  plugins: [react()],
+export default defineConfig(({ mode }) => ({
+  plugins: [
+    react(),
+    // The app has no sign-in in version 1, so it must not open connections to Google's sign-in hosts at launch.
+    ...(mode === 'mobile'
+      ? [{ name: 'no-sign-in-hints', transformIndexHtml: (html: string) => html.replace(/^\s*<link rel="(?:preconnect|dns-prefetch)" href="https:\/\/[a-z]+\.googleapis\.com">\n/gm, '') }]
+      : []),
+  ],
   ...(ASSET_BASE
     ? {
         experimental: {
@@ -72,4 +78,4 @@ export default defineConfig({
       },
     },
   },
-})
+}))

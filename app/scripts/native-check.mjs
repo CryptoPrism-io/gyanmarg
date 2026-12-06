@@ -114,11 +114,12 @@ for (const [i, mode] of MODES.entries()) {
   shot(`03-mode-${i + 1}-${mode}`);
 }
 
-// 4. Listen: the speech shim
+// 4. Listen: the speech shim, from a cold start straight into the lesson (the phone's engine is still starting)
 await patchPrefs(page, { mode: 'listen' });
-await page.evaluate(() => location.assign('/m/wealth-building/wb-5'));
-await sleep(4500);
-page = await attach();
+await sleep(2000); // a web view writes localStorage to disk a moment later; a kill before that loses the change
+page = await launch();
+await go(page, '/m/wealth-building/wb-5');
+await sleep(2500);
 const speech = await page.evaluate(async () => {
   const voices = speechSynthesis.getVoices();
   const spoke = await new Promise((resolve) => {
@@ -133,10 +134,11 @@ const speech = await page.evaluate(async () => {
 });
 check('Listen: the phone has voices', speech.voices > 0, `${speech.voices} voices, ${speech.english} English`);
 check('Listen: a sentence is spoken to the end', speech.spoke === 'ended', speech.spoke);
-check('Listen: no "cannot read aloud" message', !speech.text);
+check('Listen: no "cannot read aloud" or "no voice" message after a cold start', !speech.text && !(await page.evaluate(() => /No voice is installed/.test(document.body.innerText))));
 // The real screen: press Play and watch the highlighted sentence move on by itself.
 await page.evaluate(() => [...document.querySelectorAll('button.btn')].find((b) => /^(Play|Resume)$/.test(b.textContent.trim()))?.click());
 const advanced = await page.waitForFunction(() => parseInt(document.querySelector('[data-testid=listen-status]')?.textContent ?? '0', 10) >= 3, null, { timeout: 45_000 }).then(() => true, () => false);
+check('Listen: the lesson opened in Listen after the cold start', await page.evaluate(() => Boolean(document.querySelector('[data-testid=listen]'))));
 check('Listen: Play reads on from sentence to sentence', advanced, await page.evaluate(() => document.querySelector('[data-testid=listen-status]')?.textContent));
 shot('03-listen-playing');
 await page.evaluate(() => [...document.querySelectorAll('button.btn')].find((b) => b.textContent.trim() === 'Pause')?.click());

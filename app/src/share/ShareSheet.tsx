@@ -233,8 +233,9 @@ export default function ShareSheet({ payload, onClose }: { payload: SharePayload
   const save = async (hint?: string) => {
     const f = await file();
     if (!f) return setNote('The image did not draw. Pick the format again to retry.');
-    void saveFile(f);
-    setNote(hint ?? `Saved ${f.name}.`);
+    const saved = await saveFile(f).catch(() => null);
+    if (saved === null) return setNote('Saving did not work here.');
+    setNote(saved ? (hint ?? `Saved ${f.name}.`) : '');
   };
 
   const sent = (target: string) => analytics.track('share_sent', { kind: payload.kind, format, target });

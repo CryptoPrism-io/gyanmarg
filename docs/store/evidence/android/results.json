@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-06T13:26:10.361Z",
+  "ranAt": "2026-12-06T13:46:56.906Z",
   "device": "sdk_gphone64_arm64",
   "android": "17",
   "results": [
@@ -89,7 +89,12 @@
       "detail": "ended"
     },
     {
-      "name": "Listen: no \"cannot read aloud\" message",
+      "name": "Listen: no \"cannot read aloud\" or \"no voice\" message after a cold start",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Listen: the lesson opened in Listen after the cold start",
       "ok": true,
       "detail": ""
     },
@@ -151,12 +156,12 @@
     {
       "name": "share opens the phone share sheet",
       "ok": true,
-      "detail": "topResumedActivity=ActivityRecord{231396699 u0 com.android.intentresolver/.ChooserActivityLauncher t40}"
+      "detail": "topResumedActivity=ActivityRecord{153499534 u0 com.android.intentresolver/.ChooserActivityLauncher t71}"
     },
     {
       "name": "an outside link opens in the browser, not in the app",
       "ok": true,
-      "detail": "topResumedActivity=ActivityRecord{183761574 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity "
+      "detail": "topResumedActivity=ActivityRecord{54891692 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity t"
     },
     {
       "name": "no page errors",

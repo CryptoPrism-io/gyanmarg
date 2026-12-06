@@ -19,3 +19,8 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# The sign-in plugin is built without Google's sign-in libraries while sign-in is off (capacitor.config.ts
+# SocialLogin.providers). Its Google code is never reached, but R8 still sees the references.
+-dontwarn com.google.android.gms.**
+-dontwarn com.google.android.libraries.identity.googleid.**

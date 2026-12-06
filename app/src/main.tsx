@@ -25,7 +25,7 @@ createRoot(document.getElementById('root')!).render(
 // In the app every file is already on the phone: no service worker, no background download.
 void whenLoaderClosed().then(() =>
   isNative
-    ? import('./native/setup').then((m) => m.startNative())
+    ? import('./native/setup').then((m) => m.startNative()).catch(() => {})
     : import('./boot/background').then((m) => m.startBackground({ quizzes: hints.quizzes })),
 );
 

@@ -127,8 +127,11 @@ export function BackupRows() {
       exportDate: new Date().toISOString(),
       stores: { user: readKey(KEYS.prefs), progress: readKey(KEYS.progress), habits: readKey(KEYS.habits), spacedRepetition: readKey(KEYS.spacedRepetition) },
     };
-    void saveFile(new File([JSON.stringify(backup, null, 2)], `polymind-backup-${backup.exportDate.slice(0, 10)}.json`, { type: 'application/json' }));
-    setMessage(`Saved a backup of ${completed} read lessons.`);
+    const file = new File([JSON.stringify(backup, null, 2)], `polymind-backup-${backup.exportDate.slice(0, 10)}.json`, { type: 'application/json' });
+    void saveFile(file).then(
+      (saved) => saved && setMessage(`Saved a backup of ${completed} read lessons.`),
+      () => setMessage('The backup could not be saved.'),
+    );
   };
 
   // Importing merges: a backup adds lessons and keeps the higher XP, and never removes what this device has.

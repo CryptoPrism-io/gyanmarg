@@ -149,7 +149,7 @@ try {
   assert((m.mergePrefs({ ...m.EMPTY_PREFS, shareName: false } as typeof m.EMPTY_PREFS, m.EMPTY_PREFS) as { shareName?: unknown }).shareName === false, "sync keeps this device's share name switch");
   assert(m.DEFAULT_READER.fontScale === 1 && m.DEFAULT_READER.endless === true && m.DEFAULT_READER.showXp && m.DEFAULT_READER.showStreak && !m.DEFAULT_READER.celebrations, 'reader defaults are the owner\'s picks');
   const d = m.DEFAULT_READER;
-  assert(d.palette === 'sepia' && d.lightPalette === 'sepia' && d.nightAfterSunset === false && d.font === 'lexend' && d.lineHeight === 1.75 && d.letterSpacing === 0.01 && d.measure === 'medium' && d.ruler === 'off' && d.underlineKeyTerms === true && d.reduceMotion === 'system', 'reading defaults are the owner\'s picks: Sepia, Lexend 19px, line 1.75, +0.01em, 66ch, ruler line, key terms underlined');
+  assert(d.palette === 'sepia' && d.lightPalette === 'sepia' && d.nightAfterSunset === false && d.font === 'lexend' && d.lineHeight === 1.75 && d.letterSpacing === 0.01 && d.measure === 'medium' && d.ruler === 'off' && d.underlineKeyTerms === true && d.reduceMotion === 'system', 'reading defaults are the owner\'s picks: Sepia, Lexend 19px, line 1.75, +0.01em, 66ch, ruler off, key terms underlined');
   const fromTheme = (theme: string) => m.toPrefsData({ reader: { mode: 'article', theme, fontScale: 1.2 } }).reader;
   assert(fromTheme('dark').palette === 'night' && fromTheme('dark').lightPalette === 'sepia', 'a stored dark theme reads as Night, with Sepia to switch back to');
   assert(fromTheme('light').palette === 'cyanotype' && fromTheme('light').lightPalette === 'cyanotype', 'a stored light theme reads as the cyanotype, for both palette and light palette');

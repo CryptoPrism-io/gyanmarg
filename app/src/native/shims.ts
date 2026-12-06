@@ -39,7 +39,10 @@ function shimSpeech() {
   if ('speechSynthesis' in window) return;
   // A plugin object answers any property, `then` included, so a promise must never resolve to one directly.
   const plugin = () => import('@capacitor-community/text-to-speech').then((m) => ({ tts: m.TextToSpeech }));
-  let voices: Voice[] = [];
+  // The phone's engine is still starting when the app opens and lists no voices for a while. Until it does, one
+  // stand-in voice means "whatever the phone speaks with", so Listen can play at once and never says no voice exists.
+  const DEVICE: Voice = { name: 'Device voice', lang: 'en-US', default: true, localService: true, voiceURI: 'device' };
+  let voices: Voice[] = [DEVICE];
   // The web API lets a caller cancel and speak in one breath. The native engine drops the new sentence if its
   // stop arrives late, and a stopped sentence may never report back, so calls go out one at a time: each speak
   // waits for the stop before it, and a cancel releases the sentence it interrupts.
@@ -67,9 +70,10 @@ function shimSpeech() {
       queue = queue.then(async () => {
         await stopping;
         if (mine !== turn) return u.onerror?.({ error: 'interrupted' });
-        const index = u.voice ? voices.indexOf(u.voice) : -1;
+        const index = u.voice && u.voice !== DEVICE ? voices.indexOf(u.voice) : -1;
         try {
           const { tts } = await plugin();
+          if (mine !== turn) return u.onerror?.({ error: 'interrupted' });
           const spoken = tts.speak({ text: u.text, lang: u.lang, rate: u.rate, ...(index >= 0 ? { voice: index } : {}) });
           await Promise.race([spoken, new Promise<void>((resolve) => (release = resolve))]);
           spoken.catch(() => {});
@@ -91,13 +95,19 @@ function shimSpeech() {
   });
 
   Object.assign(window, { speechSynthesis: synth, SpeechSynthesisUtterance: Utterance });
-  void plugin()
-    .then(({ tts }) => tts.getSupportedVoices())
-    .then((result) => {
-      voices = result.voices.map((v) => ({ name: v.name, lang: v.lang, default: v.default, localService: v.localService, voiceURI: v.voiceURI }));
-      synth.dispatchEvent(new Event('voiceschanged'));
-    })
-    .catch(() => {});
+  const loadVoices = (attempt = 0) =>
+    void plugin()
+      .then(({ tts }) => tts.getSupportedVoices())
+      .then((result) => result.voices, () => [])
+      .then((found) => {
+        if (found.length === 0) {
+          if (attempt < 6) setTimeout(() => loadVoices(attempt + 1), 1000 * 2 ** attempt);
+          return;
+        }
+        voices = found.map((v) => ({ name: v.name, lang: v.lang, default: v.default, localService: v.localService, voiceURI: v.voiceURI }));
+        synth.dispatchEvent(new Event('voiceschanged'));
+      });
+  loadVoices();
 }
 
 export function installNativeShims(): void {
