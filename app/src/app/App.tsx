@@ -56,7 +56,7 @@ export function App() {
             <Route path="/m/:moduleId" element={<Module />} />
             <Route path="/m/:moduleId/:lessonId" element={<Reader />} />
             <Route path="/you" element={<You />} />
-            <Route path="/settings" element={<Settings />} />
+            <Route path="/settings/*" element={<Settings />} />
             <Route path="/privacy" element={<PrivacyPolicy />} />
             <Route path="/terms" element={<TermsOfService />} />
             <Route path="*" element={<NotFound />} />

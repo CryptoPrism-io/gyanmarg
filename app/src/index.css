@@ -515,3 +515,13 @@ button, input, select, textarea {
   display: block;
   box-shadow: 0 0 0 200vmax color-mix(in srgb, var(--pm-bg) 62%, transparent);
 }
+
+/* Settings: below md a page slides in from the right and the list back in from the left, like a pushed screen. */
+@media (max-width: 767px) {
+  .settings-push-fwd { animation: settings-in 240ms var(--pm-ease); }
+  .settings-push-back { animation: settings-back 240ms var(--pm-ease); }
+}
+@keyframes settings-in { from { transform: translateX(24%); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes settings-back { from { transform: translateX(-16%); opacity: 0; } to { transform: none; opacity: 1; } }
+/* The setting a search result opened, marked for a moment. */
+[data-setting][data-flash] { box-shadow: inset 3px 0 0 var(--pm-accent); background: var(--pm-surface-2); }

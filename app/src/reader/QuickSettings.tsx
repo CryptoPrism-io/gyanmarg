@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronRight, Minus, Plus, X } from 'lucide-react';
+import { ChevronRight, X } from 'lucide-react';
 import { Toggle } from '@/components/atoms/Toggle';
 import { READER_LIMITS, READER_MODES, clamp, type ReaderPrefs } from '@/state/migrate';
 import { usePrefs } from '@/state/prefs';
 import { withPalette } from '@/state/presets';
 import { READER_MODE_INFO } from '@/state/modes';
-import { PalettePicker } from '@/screens/settings/controls';
+import { PalettePicker, Stepper } from '@/screens/settings/controls';
 import { MODE_GLYPH, PALETTE_INFO, changeReader } from '@/screens/settings/looks';
 
 const NOTICE_MS = 1400;
@@ -25,21 +25,6 @@ function nudges(reader: ReaderPrefs) {
 
 const percent = (scale: number) => `${Math.round(scale * 100)}%`;
 
-function Stepper({ label, value, onStep, atMin, atMax }: { label: string; value: string; onStep: (dir: 1 | -1) => void; atMin: boolean; atMax: boolean }) {
-  const button = 'grid h-11 w-11 place-items-center rounded-full border border-rule text-ink transition-[border-color,transform] duration-150 hover:-translate-y-px hover:border-accent disabled:opacity-30 disabled:hover:translate-y-0';
-  return (
-    <div className="flex items-center gap-1" role="group" aria-label={label}>
-      <button type="button" aria-label={`Less ${label.toLowerCase()}`} disabled={atMin} onClick={() => onStep(-1)} className={button}>
-        <Minus size={16} aria-hidden />
-      </button>
-      <span className="min-w-[4.5rem] text-center font-sans text-sm tabular-nums text-ink" aria-live="polite">{value}</span>
-      <button type="button" aria-label={`More ${label.toLowerCase()}`} disabled={atMax} onClick={() => onStep(1)} className={button}>
-        <Plus size={16} aria-hidden />
-      </button>
-    </div>
-  );
-}
-
 function Row({ label, hint, children }: { label: string; hint?: string; children: ReactNode }) {
   return (
     <div className="flex min-h-[56px] items-center justify-between gap-4 py-1.5">
@@ -52,12 +37,24 @@ function Row({ label, hint, children }: { label: string; hint?: string; children
   );
 }
 
+/** A section's heading with a link to the Settings page that holds the rest of it. */
+function SectionHead({ title, to, link, testId, onGo }: { title: ReactNode; to: string; link: string; testId: string; onGo: () => void }) {
+  return (
+    <div className="mt-3 flex items-center justify-between gap-3 border-t border-rule pt-1">
+      <span className="italic text-ink-2">{title}</span>
+      <Link to={to} onClick={onGo} className="-mr-2 inline-flex min-h-11 items-center gap-0.5 px-2 font-sans text-[13px] text-accent hover:underline" data-testid={testId}>
+        {link} <ChevronRight size={15} aria-hidden />
+      </Link>
+    </div>
+  );
+}
+
 const typing = (target: EventTarget | null) =>
   target instanceof HTMLElement && Boolean(target.closest('textarea, select, [contenteditable], input:not([type="radio"]):not([type="range"])'));
 
 /**
  * The reader's "Aa" button and the sheet it opens: mode, text size, palette and auto-next (speed and review time in the
- * modes that use them), changed in place, with a link to every setting.
+ * modes that use them), changed in place. Each section links to the Settings page that holds the rest of it.
  * Keys: s opens and closes it, Esc closes, [ and ] change text size, - and = change the speed.
  */
 export function QuickSettings({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
@@ -175,8 +172,9 @@ export function QuickSettings({ open, onOpenChange }: { open: boolean; onOpenCha
               </button>
             </div>
 
-            <fieldset className="mt-1">
-              <legend className="mb-2 italic text-ink-2">Mode</legend>
+            <SectionHead title="Mode" to="/settings/reading" link="Reading settings" testId="more-reading" onGo={() => onOpenChange(false)} />
+            <fieldset>
+              <legend className="sr-only">Mode</legend>
               <div className="grid grid-cols-3 gap-1.5">
                 {READER_MODES.map((mode) => (
                   <label key={mode} className="cursor-pointer">
@@ -193,16 +191,7 @@ export function QuickSettings({ open, onOpenChange }: { open: boolean; onOpenCha
                 ))}
               </div>
             </fieldset>
-
-            <fieldset className="mt-4">
-              <legend className="mb-2 italic text-ink-2">Palette <span className="not-italic text-ink">· {PALETTE_INFO[reader.palette].name}</span></legend>
-              <PalettePicker compact name="quick-palette" value={reader.palette} onChange={(p) => set(withPalette(p))} />
-            </fieldset>
-
-            <div className="mt-3 divide-y divide-rule">
-              <Row label="Text size">
-                <Stepper label="Text size" value={percent(reader.fontScale)} onStep={(d) => set(nudge.text(d))} atMin={reader.fontScale <= READER_LIMITS.fontScale.min} atMax={reader.fontScale >= READER_LIMITS.fontScale.max} />
-              </Row>
+            <div className="mt-2 divide-y divide-rule">
               {uses.includes('wpm') && (
                 <Row label="Speed" hint="Words a minute">
                   <Stepper label="Speed" value={`${reader.wpm} wpm`} onStep={(d) => set(nudge.wpm(d))} atMin={reader.wpm <= READER_LIMITS.wpm.min} atMax={reader.wpm >= READER_LIMITS.wpm.max} />
@@ -226,9 +215,17 @@ export function QuickSettings({ open, onOpenChange }: { open: boolean; onOpenCha
               )}
               <Toggle label="Next lesson by itself" checked={reader.autoNext} onChange={(autoNext) => set({ autoNext })} />
             </div>
-            <Link to="/settings" onClick={() => onOpenChange(false)} className="mt-2 flex min-h-11 items-center justify-between border-t border-rule pt-2 font-sans text-sm text-accent" data-testid="more-settings">
-              More settings <ChevronRight size={16} aria-hidden />
-            </Link>
+
+            <SectionHead title={<>Palette <span className="not-italic text-ink">· {PALETTE_INFO[reader.palette].name}</span></>} to="/settings/appearance" link="Appearance settings" testId="more-appearance" onGo={() => onOpenChange(false)} />
+            <fieldset>
+              <legend className="sr-only">Palette</legend>
+              <PalettePicker compact name="quick-palette" value={reader.palette} onChange={(p) => set(withPalette(p))} />
+            </fieldset>
+            <div className="mt-2">
+              <Row label="Text size">
+                <Stepper label="Text size" value={percent(reader.fontScale)} onStep={(d) => set(nudge.text(d))} atMin={reader.fontScale <= READER_LIMITS.fontScale.min} atMax={reader.fontScale >= READER_LIMITS.fontScale.max} />
+              </Row>
+            </div>
           </div>
         </div>
       )}

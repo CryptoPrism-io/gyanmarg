@@ -2,16 +2,18 @@
 // Then reads a lesson into the next one in every reading mode, with quiz checks off and on, and works the
 // quick settings sheet: mode switch at the same card, text size, holding timed modes, Read twice into the next lesson.
 // First it runs a palette pass: Sepia on both device schemes, older stored themes read as palettes, then a choice from Settings, which must paint before the app script runs.
-// Settings: each preset applied reads back as itself, search filters the index, and the danger-zone reset asks before erasing.
+// Settings: each preset applied reads back as itself, search filters the registry, and Reset asks before erasing. The settings tree
+// (also alone with --settings, at 1440 and 375): every root row to its page and back with browser Back, all 24 settings by label,
+// row values after changes, speed only for the paced modes, Setups checkmark and Custom, old ?g= links, and the Aa sheet's links.
 // Then the You screen in Night and Sepia: a seeded month of reading (opened from the header pill, Review 5, a path pick) and a new reader.
 // Then every Library view at 390, 440 and 1440: all 72 modules with whole titles, 44px targets, filters, the remembered view, auto.
 // Badges: a seeded finished module and streak on the Badges tab (earned and locked counts, Share, phone width), and a first lesson's end card line.
 // League: the League tab against a mocked /leagues/me (signed out, join, a full board, rename, leave, a 500 and offline, at 1440 and 375).
 // Sharing: the sheet from a saved card, the week and the quote of the day at 1440 and 375, PNG sizes, focus and Esc.
 // First run: the Library's opening for a new visitor, then the end card's Share this idea, home-screen line and short lesson.
-// Fails on any page error. Optional third argument: a directory for screenshots (and, with --share, the saved PNGs). --modes runs only the reading modes, --you only the You screen, --library only the Library, --gamify only badges, --league only the League tab, --share only sharing, --firstrun only the first visit.
+// Fails on any page error. Optional third argument: a directory for screenshots (and, with --share, the saved PNGs). --modes runs only the reading modes, --you only the You screen, --library only the Library, --gamify only badges, --league only the League tab, --share only sharing, --firstrun only the first visit, --settings only the settings tree.
 //   npm run build && npx vite preview --port 4173
-//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library | --gamify | --league | --share | --firstrun]
+//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library | --gamify | --league | --share | --firstrun | --settings]
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -26,6 +28,7 @@ const ONLY_GAMIFY = process.argv.includes('--gamify');
 const ONLY_LEAGUE = process.argv.includes('--league');
 const ONLY_SHARE = process.argv.includes('--share');
 const ONLY_FIRSTRUN = process.argv.includes('--firstrun');
+const ONLY_SETTINGS = process.argv.includes('--settings');
 const WIDTHS = [
   { name: 'desktop', viewport: { width: 1440, height: 900 }, isMobile: false },
   { name: 'phone', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
@@ -354,48 +357,54 @@ async function checkModes(page, w, check, tag) {
 const PALETTE_BG = { sepia: '#F2EADB', cyanotype: '#E8EBF0', night: '#0F0D0B', 'hc-dark': '#0B0A08', 'hc-light': '#FBF8F2' };
 const rgb = (hex) => `rgb(${[1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(', ')})`;
 
-/** Presets read back as themselves, search filters the index, the danger zone asks before it erases. */
+/** Presets read back as themselves, the preview follows the text size, search filters the registry, Reset asks before it erases. */
 async function checkSettings(page, w, tag) {
   const current = () => page.getByTestId('preset-current').textContent();
-  const names = await page.locator('[data-preset]').evaluateAll((els) => els.map((e) => [e.dataset.preset, e.querySelector('span').textContent]));
-  check(names.length === 6, tag(`six presets lead the page (${names.map((n) => n[1]).join(', ')})`));
+  const checkedPreset = () => page.locator('[data-preset]:has(input:checked)').evaluateAll((els) => els.map((e) => e.dataset.preset));
+  await page.goto(BASE + '/settings/setups');
+  await page.locator('[data-preset]').first().waitFor();
+  const names = await page.locator('[data-preset]').evaluateAll((els) => els.map((e) => [e.dataset.preset, e.querySelector('input').getAttribute('aria-label')]));
+  check(names.length === 6, tag(`six presets in the Setups list (${names.map((n) => n[1]).join(', ')})`));
   for (const [id, name] of names) {
     await page.locator(`[data-preset="${id}"]`).click();
     const now = await current();
-    const pressed = await page.locator('[data-preset][aria-pressed="true"]').evaluateAll((els) => els.map((e) => e.dataset.preset));
-    check(now.includes(name) && pressed.length === 1 && pressed[0] === id, tag(`${name} applied shows as the current preset (${now.trim()})`));
+    const on = await checkedPreset();
+    check(now.includes(name) && on.length === 1 && on[0] === id, tag(`${name} applied is checked and is the Setups row's value (${now.trim()})`));
   }
   const speed = names.find(([id]) => id === 'speed');
   await page.locator('[data-preset="speed"]').click();
   const r = await stored(page);
   check(r.mode === 'twice' && r.wpm === 400 && r.font === 'lexend' && r.fontScale === 1.15 && r.measure === 'narrow' && r.letterSpacing === 0.04, tag(`${speed[1]} stores its fields (${r.mode}, ${r.wpm} wpm, ${r.fontScale})`));
-  await page.goto(BASE + '/settings?g=look');
-  await page.locator('#s-size').waitFor();
-  await page.locator('#s-size').evaluate((el) => {
-    Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(el, '1.3');
-    el.dispatchEvent(new Event('input', { bubbles: true }));
-  });
-  check((await current()).includes('Custom') && (await page.locator('[data-preset][aria-pressed="true"]').count()) === 0, tag('changing the text size after a preset reads as Custom'));
+  await page.goto(BASE + '/settings/appearance');
+  await page.getByRole('button', { name: 'More text size' }).click();
+  check((await current()).includes('Custom'), tag('changing the text size after a preset reads as Custom'));
   const previewSize = await page.getByTestId('settings-preview').evaluate((el) => getComputedStyle(el.querySelector('h2').parentElement).fontSize);
-  check(previewSize === `${(19 * 1.3).toFixed(1)}px`, tag(`the preview follows the text size (${previewSize})`));
+  check(previewSize === `${(19 * 1.2).toFixed(1)}px`, tag(`the preview at the top of Appearance follows the text size (${previewSize})`));
+  await page.goto(BASE + '/settings/setups');
+  await page.locator('[data-preset]').first().waitFor();
+  check((await checkedPreset()).length === 0, tag('with Custom settings no setup is checked'));
 
-  await page.goto(BASE + '/settings?g=read');
+  await page.goto(BASE + '/settings/reading');
   await page.locator('[data-setting="mode"]').waitFor();
   check((await page.locator('[data-setting="wpm"]').count()) === 1 && (await page.locator('[data-setting="review"]').count()) === 1, tag('Read twice shows speed and review time'));
   await pick(page, 'Reels');
-  check((await page.locator('[data-setting="wpm"]').count()) === 0 && (await page.locator('[data-setting="review"]').count()) === 0, tag('Reels hides speed and review time'));
+  check((await page.locator('[data-setting="wpm"]').count()) === 0 && (await page.locator('[data-setting="review"]').count()) === 0 && (await page.locator('[data-setting="paced-note"]').isVisible()), tag('Reels hides speed and review time and says where they went'));
 
+  await page.goto(BASE + '/settings');
   const search = page.getByTestId('settings-search');
   await search.fill('dyslexia');
-  const hits = await page.locator('[data-setting]').evaluateAll((els) => els.map((e) => e.dataset.setting));
-  check(hits.includes('font') && hits.includes('letters') && hits.includes('ruler') && !hits.includes('palette') && !hits.includes('xp'), tag(`search "dyslexia" finds font, spacing and ruler across groups (${hits.join(', ')})`));
+  const hits = await page.locator('[data-testid="settings-rows"] [data-setting]').evaluateAll((els) => els.map((e) => e.dataset.setting));
+  check(hits.includes('font') && hits.includes('letters') && hits.includes('ruler') && !hits.includes('palette') && !hits.includes('xp'), tag(`search "dyslexia" finds font, spacing and ruler across pages (${hits.join(', ')})`));
   await search.fill('zzzz');
-  check((await page.locator('[data-setting]').count()) === 0 && /No setting matches/.test(await page.getByTestId('settings-rows').textContent()), tag('a search with no match says so'));
+  check((await page.locator('[data-testid="settings-rows"] [data-setting]').count()) === 0 && /No setting matches/.test(await page.getByTestId('settings-rows').textContent()), tag('a search with no match says so'));
   await search.fill('');
-  check((await page.locator('[data-setting]').count()) > 0, tag('clearing the search brings the group back'));
-  await page.goto(BASE + '/settings?g=data');
+  check(await page.getByTestId('settings-list').isVisible(), tag('clearing the search brings the list back'));
+  await page.goto(BASE + '/settings/data');
   await page.getByTestId('reset').waitFor();
-  check((await page.locator('[data-setting="sync"]').count()) === 0, tag('the sync row is hidden when sign-in is not set up'));
+  check((await page.locator('[data-setting="sync"]').count()) === 0 && (await page.getByTestId('account-card').count()) === 0, tag('sync and the account card are hidden when sign-in is not set up'));
+  const resetLast = await page.evaluate(() => { const rows = [...document.querySelectorAll('[data-page] [data-setting]')]; return rows[rows.length - 1]?.dataset.setting; });
+  const red = await page.getByTestId('reset').evaluate((el) => getComputedStyle(el).color === getComputedStyle(document.documentElement).getPropertyValue('--pm-danger').trim() || el.className.includes('text-danger'));
+  check(resetLast === 'reset' && red, tag(`Reset progress is alone at the bottom of Your data, in red (${resetLast})`));
   const before = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state.completed.length);
   await page.getByTestId('reset').click();
   const asked = await page.getByRole('alertdialog').isVisible();
@@ -407,6 +416,183 @@ async function checkSettings(page, w, tag) {
   await page.getByTestId('reset-confirm').click();
   const after = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state.completed.length);
   check(after === 0, tag(`confirming erases progress (${before} to ${after})`));
+}
+
+/** Every setting by its label, as the page that holds it shows it. Speed and review time show only for Read twice, their note only otherwise. */
+const SETTING_LABELS = [
+  'Palette', 'Switch to Night after sunset', 'Font', 'Text size', 'Line height', 'Letter spacing', 'Line width', 'Library view',
+  'Reading mode', 'Speed', 'Review time', 'Speed and review time', 'Open the next lesson by itself', 'Keep going after a module',
+  'Reduce motion', 'Reading ruler', 'Underline key terms', 'Show XP', 'Show streak', 'Celebrations', 'Quiz checks', 'Sync', 'Backup', 'Reset progress',
+];
+const SETTINGS_PAGES = [
+  ['setups', 'Setups', '/settings/setups'], ['appearance', 'Appearance', '/settings/appearance'], ['reading', 'Reading', '/settings/reading'],
+  ['focus', 'Focus and accessibility', '/settings/focus'], ['motivation', 'Motivation', '/settings/motivation'], ['library', 'Library', '/settings/library'], ['data', 'Your data', '/settings/data'],
+];
+const DEEP_PAGES = [['font', 'Font', '/settings/appearance/font'], ['spacing', 'Spacing and width', '/settings/appearance/spacing']];
+
+/** The Settings list and its pages: the walk, every setting by label, row values, the account card, old links and the Aa sheet's links. */
+async function checkSettingsTree(browser, w) {
+  const tag = (msg) => `[${w.name} settings] ${msg}`;
+  const wide = w.viewport.width >= 768;
+  const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce' });
+  // A build without sign-in reads this seam (see sync/useAccount.ts), so the account card can be shown and signed in.
+  await ctx.addInitScript(() => {
+    const asha = { uid: 'u1', email: 'asha@example.com', displayName: 'Asha Rao', photoURL: null };
+    window.__polymindLeagueTest = { user: sessionStorage.getItem('settings-signed-in') ? asha : null, signInAs: asha };
+  });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+  const at = () => new URL(page.url()).pathname;
+  const title = () => page.getByTestId('page-title').textContent();
+  // The router renders the new page in a transition, so the URL changes a moment before the page does.
+  const opened = (id) => page.locator(`[data-page="${id}"]`).waitFor().then(() => true, () => false);
+  const listShown = () => page.getByTestId('settings-list').isVisible();
+  await page.goto(BASE + '/');
+  await setPrefs(page, { mode: 'reels', palette: 'sepia', fontScale: 1 });
+  await page.evaluate(() => localStorage.setItem('gyanmarg-progress', JSON.stringify({ state: { completed: ['stoic-001', 'stoic-002', 'stoic-003'] }, version: 2 })));
+
+  await page.goto(BASE + '/settings');
+  await page.getByTestId('settings-list').waitFor();
+  await page.locator('#app-loader').waitFor({ state: 'detached', timeout: 10000 }).catch(() => {});
+  const card = page.getByTestId('account-card');
+  check(/Sign in/.test(await card.textContent()) && /every device/.test(await card.textContent()), tag('signed out, the account card at the top says what signing in gives'));
+  await page.getByTestId('account-card-sign-in').click();
+  check(/Asha Rao/.test(await card.textContent()) && /Sync, league, backup/.test(await card.textContent()), tag('signing in from the card shows the name and sync line'));
+  await page.evaluate(() => sessionStorage.setItem('settings-signed-in', '1'));
+  const rootRows = await page.locator('[data-testid="settings-list"] a[data-testid^="row-"]').evaluateAll((els) => els.map((e) => e.dataset.testid.slice(4)));
+  check(rootRows.join() === SETTINGS_PAGES.map((p) => p[0]).join(), tag(`the root rows are Setups, the four topics, Library and Your data (${rootRows.join(', ')})`));
+  const empty = await page.locator('[data-testid="settings-list"] a[data-testid^="row-"]').evaluateAll((els) => els.filter((e) => !e.querySelector('[data-testid^="value-"], [data-testid="preset-current"]')?.textContent.trim()).map((e) => e.dataset.testid));
+  check(empty.length === 0, tag(`every root row shows its current value (${empty.join(', ') || 'all do'})`));
+  await shot(page, w.name, 'settings-root');
+
+  for (const [id, name, path] of SETTINGS_PAGES) {
+    await page.getByTestId(`row-${id}`).click();
+    await page.waitForURL((u) => u.pathname === path);
+    await opened(id);
+    const shown = (await title()).trim();
+    const kept = wide ? await listShown() : !(await listShown());
+    check(shown === name && kept, tag(`${name} opens at ${path}${wide ? ' beside the list' : ' in place of the list'}`));
+    await page.goBack();
+    await page.waitForURL((u) => u.pathname === '/settings');
+    check(await listShown(), tag(`browser Back from ${name} returns to the list`));
+  }
+  await page.getByTestId('row-appearance').click();
+  await page.waitForURL((u) => u.pathname === '/settings/appearance');
+  for (const [id, name, path] of DEEP_PAGES) {
+    await page.getByTestId(`row-${id}`).click();
+    await page.waitForURL((u) => u.pathname === path);
+    await opened(id);
+    const back = page.getByTestId('settings-back');
+    check((await title()).trim() === name && (await back.isVisible()) && (await back.textContent()).trim() === 'Appearance', tag(`${name} opens one level down, its Back button named Appearance`));
+    await back.click();
+    await page.waitForURL((u) => u.pathname === '/settings/appearance');
+    await opened('appearance');
+    check((await title()).trim() === 'Appearance', tag(`the Back button returns from ${name} to Appearance`));
+  }
+  await page.goBack();
+  await page.waitForURL((u) => u.pathname === '/settings', { timeout: 5000 }).catch(() => {});
+  check(at() === '/settings', tag(`the Back button popped history, so browser Back reaches the list (${at()})`));
+  if (!wide) {
+    await page.getByTestId('row-reading').click();
+    await page.waitForURL((u) => u.pathname === '/settings/reading');
+    const back = page.getByTestId('settings-back');
+    check((await back.textContent()).trim() === 'Settings', tag('on a phone, a top page\'s Back button is named Settings'));
+    await back.click();
+    await page.waitForURL((u) => u.pathname === '/settings');
+  }
+
+  // Every setting by its label, somewhere in the pages.
+  const found = new Set();
+  const collect = async () => {
+    const text = await page.locator('[data-page]').innerText();
+    for (const label of SETTING_LABELS) if (text.includes(label)) found.add(label);
+  };
+  await page.goto(BASE + '/settings/reading');
+  await pick(page, 'Read twice');
+  for (const [, , path] of [...SETTINGS_PAGES, ...DEEP_PAGES]) {
+    await page.goto(BASE + path);
+    await page.locator('[data-page]').waitFor();
+    await collect();
+    const sideways = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+    const small = await page.locator('[data-page]').evaluate((el) => [...el.querySelectorAll('a, button, label:not([for]), input[type=range]')].filter((e) => { const r = e.getBoundingClientRect(); return r.width > 1 && r.height < 44; }).map((e) => e.textContent.trim().slice(0, 20) || e.getAttribute('aria-label')));
+    check(sideways <= 0 && small.length === 0, tag(`${path}: no sideways scroll (${sideways}) and every control is 44px tall (${small.join(', ') || 'all are'})`));
+  }
+  await page.goto(BASE + '/settings/reading');
+  await pick(page, 'Reels');
+  await collect();
+  check(found.size === 24, tag(`all 24 settings are reachable by label (${found.size}: missing ${SETTING_LABELS.filter((l) => !found.has(l)).join(', ') || 'none'})`));
+
+  // Speed and review time only for the modes that use them.
+  const shownFor = [];
+  for (const mode of ['Reels', 'Book pages', 'One long article', 'Endless feed', 'Stories', 'Focus', 'Listen', 'Speed read', 'Read twice']) {
+    await pick(page, mode);
+    const wpm = await page.locator('[data-setting="wpm"]').count();
+    const review = await page.locator('[data-setting="review"]').count();
+    if (wpm) shownFor.push(mode + (review ? ' (+review)' : ''));
+  }
+  check(shownFor.join() === 'Speed read,Read twice (+review)', tag(`Speed shows only for Speed read and Read twice, review time only for Read twice (${shownFor.join(', ')})`));
+
+  // Row values follow changes.
+  const value = (id) => page.getByTestId(id === 'setups' ? 'preset-current' : `value-${id}`).textContent();
+  await pick(page, 'Book pages');
+  await page.goto(BASE + '/settings/appearance');
+  await pick(page, 'Night');
+  await page.getByRole('button', { name: 'More text size' }).click();
+  await page.goto(BASE + '/settings');
+  await page.getByTestId('settings-list').waitFor();
+  const appearance = await value('appearance');
+  const reading = await value('reading');
+  check(appearance.includes('Night') && appearance.includes('105%') && reading === 'Book pages', tag(`row values follow palette, size and mode (${appearance}; ${reading})`));
+  check((await painted(page)).palette === 'night', tag('the palette swatch at the top of Appearance repaints the app'));
+
+  // Setups: a checkmark on the matching setup, else Custom.
+  await page.getByTestId('row-setups').click();
+  await page.locator('[data-preset="calm"]').click();
+  const calmChecked = await page.locator('[data-preset]:has(input:checked)').evaluateAll((els) => els.map((e) => e.dataset.preset));
+  check(calmChecked.join() === 'calm' && (await value('setups')) === 'Calm reader', tag(`picking Calm reader checks it and the Setups row reads it (${calmChecked.join()})`));
+  await shot(page, w.name, 'settings-setups');
+  await page.goto(BASE + '/settings/appearance/spacing');
+  await page.locator('#s-ls').evaluate((el) => {
+    Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(el, '0.06');
+    el.dispatchEvent(new Event('input', { bubbles: true }));
+  });
+  check((await value('setups')) === 'Custom', tag('changing letter spacing after a setup reads Custom'));
+  await page.goto(BASE + '/settings/setups');
+  check((await page.locator('[data-preset]:has(input:checked)').count()) === 0, tag('and no setup is checked'));
+
+  // Search results open the page that holds the setting.
+  await page.goto(BASE + '/settings');
+  await page.getByTestId('settings-search').fill('letter');
+  await page.locator('[data-setting="letters"] a').click();
+  await page.waitForURL((u) => u.pathname === '/settings/appearance/spacing');
+  await opened('spacing');
+  check(new URL(page.url()).hash === '#set-letters' && (await page.locator('#set-letters').isVisible()), tag('a search result opens the page that holds it'));
+  await shot(page, w.name, 'settings-search-open');
+
+  // Old links.
+  for (const [g, path, name] of [['data', '/settings/data', 'Your data'], ['look', '/settings/appearance', 'Appearance'], ['learn', '/settings/motivation', 'Motivation']]) {
+    await page.goto(BASE + `/settings?g=${g}`);
+    await page.waitForURL((u) => u.pathname === path, { timeout: 5000 }).catch(() => {});
+    await opened(path.split('/').pop());
+    check(at() === path && (await title()).trim() === name, tag(`an old /settings?g=${g} link lands on ${name}`));
+    if (g === 'data') check(/Asha Rao/.test(await page.locator('[data-page]').textContent()) && (await page.locator('[data-setting="sync"]').count()) === 1, tag('Your data shows the signed-in account and its sync rows'));
+  }
+  await page.goto(BASE + '/settings/no-such-page');
+  await page.waitForURL((u) => u.pathname === '/settings', { timeout: 5000 }).catch(() => {});
+  check(at() === '/settings', tag('an unknown settings page goes to the list'));
+
+  // The reader's Aa sheet links to the matching page.
+  for (const [testId, path] of [['more-reading', '/settings/reading'], ['more-appearance', '/settings/appearance']]) {
+    await page.goto(BASE + '/m/stoicism/stoic-001');
+    await page.getByTestId('quick-settings').click();
+    await page.getByTestId(testId).click();
+    await page.waitForURL((u) => u.pathname === path, { timeout: 5000 }).catch(() => {});
+    check(at() === path, tag(`the Aa sheet's ${testId} link opens ${path} (${at()})`));
+  }
+
+  check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+  await ctx.close();
 }
 
 const THEME_COLOR = { dark: '#17140F', light: '#E8EBF0' };
@@ -530,7 +716,7 @@ async function checkThemes(browser, w) {
       check(isPainted(p, palette), tag(`a stored ${theme} theme opens as ${palette} (${p.palette})`));
     }
 
-    await page.goto(BASE + '/settings');
+    await page.goto(BASE + '/settings/appearance');
     await pick(page, 'Night');
     const switched = await painted(page);
     check(isPainted(switched, 'night') && (await stored(page)).palette === 'night', tag(`choosing Night in Settings repaints at once (${switched.bg})`));
@@ -1187,6 +1373,12 @@ async function checkFirstRun(browser, w) {
     console.log(failures ? `${failures} FAILED` : 'smoke passed');
     process.exit(failures ? 1 : 0);
   }
+  if (ONLY_SETTINGS) {
+    for (const w of [WIDTHS[0], { name: 'phone375', viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true }]) await checkSettingsTree(browser, w);
+    await browser.close();
+    console.log(failures ? `${failures} FAILED` : 'smoke passed');
+    process.exit(failures ? 1 : 0);
+  }
   if (ONLY_GAMIFY) {
     for (const w of GAMIFY_WIDTHS) await checkGamify(browser, w);
     await browser.close();
@@ -1213,6 +1405,7 @@ async function checkFirstRun(browser, w) {
   }
   if (!ONLY_YOU) for (const w of WIDTHS) await checkThemes(browser, w);
   if (!ONLY_MODES) for (const w of WIDTHS) await checkYou(browser, w);
+  if (!ONLY_MODES && !ONLY_YOU) for (const w of [WIDTHS[0], { name: 'phone375', viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true }]) await checkSettingsTree(browser, w);
   for (const w of ONLY_YOU ? [] : WIDTHS) {
     const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce' });
     const page = await ctx.newPage();
@@ -1347,14 +1540,14 @@ async function checkFirstRun(browser, w) {
     await page.locator('h1').waitFor();
     await shot(page, w.name, 'module');
 
-    await page.goto(BASE + '/settings?g=focus');
+    await page.goto(BASE + '/settings/motivation');
     await page.getByRole('switch', { name: 'Show XP' }).click();
     await page.goto(BASE + '/');
     await page.locator('h1').waitFor();
     check(!/XP/.test((await youName(page)) || ''), tag('turning XP off in Settings hides it from the You link'));
-    await page.goto(BASE + '/settings?g=focus');
+    await page.goto(BASE + '/settings/motivation');
     await page.getByRole('switch', { name: 'Show XP' }).click();
-    await page.locator('h1').waitFor();
+    await page.getByTestId('page-title').waitFor();
     await shot(page, w.name, 'settings');
     await checkSettings(page, w, tag);
 

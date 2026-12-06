@@ -1,11 +1,13 @@
 import { useRef, useState } from 'react';
-import { Download, LogOut, RefreshCw, Upload } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { ChevronRight, Download, LogIn, LogOut, RefreshCw, Trophy, Upload } from 'lucide-react';
 import { KEYS } from '@/state/keys';
 import { toPrefsData, toProgressData } from '@/state/migrate';
 import { usePrefs } from '@/state/prefs';
 import { useProgress } from '@/state/progress';
-import { loadSync, useSession } from '@/sync/session';
-import { Row } from './controls';
+import type { SessionUser } from '@/sync/session';
+import { initialOf, nameOf, type Account } from '@/sync/useAccount';
+import { ActionRow, LinkRow } from './controls';
 
 /** The backup format the old Profile screen wrote, kept so files from either version import into the other. */
 interface Backup {
@@ -25,54 +27,82 @@ const readKey = (key: string): unknown => {
 /** Persisted values are `{ state, version }`; a bare state object is accepted too. */
 const stateOf = (v: unknown): unknown => (v && typeof v === 'object' && 'state' in v ? (v as { state: unknown }).state : v);
 
-/** Only rendered when sign-in is set up on this build. */
-export function SyncRow() {
-  const session = useSession();
-  const [busy, setBusy] = useState(false);
+function Avatar({ user, size }: { user: SessionUser; size: 'sm' | 'lg' }) {
+  const box = size === 'lg' ? 'h-14 w-14 text-[22px]' : 'h-10 w-10 text-[16px]';
+  return user.photoURL
+    ? <img src={user.photoURL} alt="" referrerPolicy="no-referrer" className={`${box} shrink-0 border border-rule object-cover`} />
+    : <span aria-hidden className={`${box} grid shrink-0 place-items-center border border-rule bg-surface-2 font-sans text-ink`}>{initialOf(user)}</span>;
+}
 
-  const run = (action: (m: Awaited<ReturnType<typeof loadSync>>) => Promise<void>) => async () => {
-    setBusy(true);
-    try {
-      await action(await loadSync());
-    } catch {
-      // The session reports sync errors; a failed engine download leaves the button to try again.
-    } finally {
-      setBusy(false);
-    }
-  };
-
-  const status =
-    session.status === 'syncing' ? 'Syncing…'
-    : session.status === 'error' ? `Not synced: ${session.error ?? 'unknown error'}`
-    : session.lastSyncAt ? `Synced at ${new Date(session.lastSyncAt).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}`
-    : 'Waiting to sync';
-
-  if (session.user) {
+/**
+ * The card at the top of Settings. Signed in: picture, name and sync time, opening Your data. Signed out: what
+ * signing in gives, and the sign-in button itself. The caller leaves it out when sign-in is not set up.
+ */
+export function AccountCard({ account }: { account: Account }) {
+  const { user } = account;
+  if (user) {
     return (
-      <Row label={`Signed in as ${session.user.displayName ?? session.user.email}`} hint={status} stack>
-        <span className="sr-only" role="status" data-testid="sync-status">{status}</span>
-        <div className="flex flex-wrap gap-3">
-          <button type="button" className="btn btn-ghost" disabled={busy || session.status === 'syncing'} onClick={run((m) => m.syncNow())}>
-            <RefreshCw size={16} aria-hidden /> Sync now
-          </button>
-          <button type="button" className="btn btn-ghost" disabled={busy} onClick={run((m) => m.signOut())}>
-            <LogOut size={16} aria-hidden /> Sign out
-          </button>
-        </div>
-      </Row>
+      <Link to="/settings/data" state={{ from: '/settings' }} data-testid="account-card"
+        className="flex min-h-[76px] items-center gap-4 border border-rule bg-surface px-4 py-3 transition-colors hover:bg-surface-2">
+        <Avatar user={user} size="lg" />
+        <span className="min-w-0">
+          <span className="block truncate text-[19px] text-head">{nameOf(user)}</span>
+          <span className="block truncate font-sans text-[13px] text-ink-2">{account.syncedAt ? `Synced ${account.syncedAt}` : account.syncLine} · Sync, league, backup</span>
+        </span>
+        <ChevronRight size={17} strokeWidth={1.6} aria-hidden className="ml-auto shrink-0 text-ink-3" />
+      </Link>
     );
   }
   return (
-    <Row label="Sync" hint="Optional. Sign in to keep progress the same on every device. Reading never waits for it." stack>
-      <div>
-        <button type="button" className="btn" disabled={busy} onClick={run((m) => m.signIn())} data-testid="sign-in">Sign in with Google</button>
-        {session.status === 'error' && <p className="mt-2 text-sm text-danger" role="status">{session.error}</p>}
-      </div>
-    </Row>
+    <div data-testid="account-card" className="border border-rule bg-surface px-4 py-3">
+      {account.signedOut ? (
+        <>
+          <p className="text-[19px] text-head">Sign in to keep your place</p>
+          <p className="mt-0.5 font-sans text-[13px] leading-snug text-ink-2">Your progress stays the same on every device, and you can join a weekly league. Reading never waits for it.</p>
+          <button type="button" className="btn mt-3" disabled={account.busy} onPointerEnter={account.warm} onFocus={account.warm}
+            onClick={() => void account.signIn()} data-testid="account-card-sign-in">
+            <LogIn size={16} aria-hidden /> Sign in with Google
+          </button>
+          {account.error && <p className="mt-2 font-sans text-[13px] text-danger" role="status">{account.error}</p>}
+        </>
+      ) : (
+        <p className="py-3 font-sans text-[14px] text-ink-2">Checking your account…</p>
+      )}
+    </div>
   );
 }
 
-export function BackupRow() {
+/** Your data's account rows. Only rendered when sign-in is set up on this build. */
+export function SyncRows({ account }: { account: Account }) {
+  const { user } = account;
+  if (user) {
+    return (
+      <>
+        <div className="flex min-h-[64px] items-center gap-3 px-4 py-2">
+          <Avatar user={user} size="sm" />
+          <span className="min-w-0">
+            <span className="block truncate text-[17px] text-head">{nameOf(user)}</span>
+            {user.email && user.displayName && <span className="block truncate font-sans text-[13px] text-ink-2">{user.email}</span>}
+          </span>
+        </div>
+        <ActionRow onClick={() => void account.syncNow()} disabled={account.busy || account.syncing} value={<span role="status" data-testid="sync-status">{account.syncLine}</span>}>
+          <RefreshCw size={17} strokeWidth={1.6} aria-hidden /> Sync now
+        </ActionRow>
+        <LinkRow to="/you?tab=league" label="Your league" icon={Trophy} />
+        <ActionRow onClick={() => void account.signOut()} disabled={account.busy} testId="sign-out">
+          <LogOut size={17} strokeWidth={1.6} aria-hidden /> Sign out
+        </ActionRow>
+      </>
+    );
+  }
+  return (
+    <ActionRow onClick={() => void account.signIn()} disabled={account.busy || !account.signedOut} testId="sign-in">
+      <LogIn size={17} strokeWidth={1.6} aria-hidden /> {account.signedOut ? 'Sign in with Google' : 'Checking your account…'}
+    </ActionRow>
+  );
+}
+
+export function BackupRows() {
   const file = useRef<HTMLInputElement>(null);
   const [message, setMessage] = useState<string | null>(null);
   const completed = useProgress((s) => s.completed.length);
@@ -111,25 +141,22 @@ export function BackupRow() {
   };
 
   return (
-    <Row label="Backup" hint={`${completed} lessons read on this device. A backup file moves them to another one.`} stack>
-      <div>
-        <div className="flex flex-wrap gap-3">
-          <button type="button" className="btn btn-ghost" onClick={exportBackup}><Download size={16} aria-hidden /> Export backup</button>
-          <button type="button" className="btn btn-ghost" onClick={() => file.current?.click()}><Upload size={16} aria-hidden /> Import backup</button>
-          <input ref={file} type="file" accept="application/json,.json" className="hidden" aria-label="Backup file to import"
-            onChange={(e) => {
-              const picked = e.target.files?.[0];
-              e.target.value = '';
-              if (picked) void importBackup(picked);
-            }} />
-        </div>
-        <p className="mt-2 min-h-5 text-sm text-ink-2" role="status" data-testid="backup-status">{message}</p>
-      </div>
-    </Row>
+    <>
+      <ActionRow onClick={exportBackup}><Download size={17} strokeWidth={1.6} aria-hidden /> Export backup</ActionRow>
+      <ActionRow onClick={() => file.current?.click()}><Upload size={17} strokeWidth={1.6} aria-hidden /> Import backup</ActionRow>
+      <input ref={file} type="file" accept="application/json,.json" className="hidden" aria-label="Backup file to import"
+        onChange={(e) => {
+          const picked = e.target.files?.[0];
+          e.target.value = '';
+          if (picked) void importBackup(picked);
+        }} />
+      <p role="status" data-testid="backup-status" className={message ? 'px-4 py-2.5 font-sans text-[14px] text-ink' : 'sr-only'}>{message}</p>
+    </>
   );
 }
 
-export function DangerZone() {
+/** Reset sits alone at the bottom of Your data, in red, and asks before it erases. */
+export function ResetRows() {
   const [confirming, setConfirming] = useState(false);
   const [done, setDone] = useState(false);
   const completed = useProgress((s) => s.completed.length);
@@ -142,21 +169,19 @@ export function DangerZone() {
   };
 
   return (
-    <section aria-labelledby="danger-title" className="mt-2 rounded-md border border-danger/50 p-4" data-testid="danger-zone">
-      <h3 id="danger-title" className="text-[17px] font-medium text-ink">Danger zone</h3>
-      <p className="mt-1 text-[14px] italic text-ink-2">Reset erases every lesson read, your XP, streak and reading choices on this device. Export a backup first if you may want them back.</p>
+    <div data-testid="danger-zone">
       {confirming ? (
-        <div role="alertdialog" aria-labelledby="reset-ask" className="mt-3 flex flex-wrap items-center gap-3">
-          <p id="reset-ask" className="w-full text-[15px] text-ink">Erase {completed} read lessons and your settings?</p>
-          <button type="button" className="btn btn-ghost border-danger text-ink" onClick={erase} data-testid="reset-confirm">Erase everything</button>
-          <button type="button" className="btn btn-ghost" onClick={() => setConfirming(false)} autoFocus>Cancel</button>
+        <div role="alertdialog" aria-labelledby="reset-ask" className="px-4 py-3">
+          <p id="reset-ask" className="text-[17px] text-ink">Erase {completed} read lessons and your settings?</p>
+          <div className="mt-3 flex flex-wrap gap-3">
+            <button type="button" className="btn btn-ghost border-danger text-danger" onClick={erase} data-testid="reset-confirm">Erase everything</button>
+            <button type="button" className="btn btn-ghost" onClick={() => setConfirming(false)} autoFocus>Cancel</button>
+          </div>
         </div>
       ) : (
-        <button type="button" className="btn btn-ghost mt-3 border-danger text-ink" onClick={() => { setDone(false); setConfirming(true); }} data-testid="reset">
-          Reset progress…
-        </button>
+        <ActionRow danger onClick={() => { setDone(false); setConfirming(true); }} testId="reset">Reset progress</ActionRow>
       )}
-      <p className="mt-2 min-h-5 text-sm text-ink-2" role="status">{done ? 'Progress and reading choices are reset on this device.' : ''}</p>
-    </section>
+      <p role="status" className={done ? 'border-t border-rule px-4 py-2.5 font-sans text-[14px] text-ink' : 'sr-only'}>{done ? 'Progress and reading choices are reset on this device.' : ''}</p>
+    </div>
   );
 }
