@@ -1140,39 +1140,41 @@ The goal isn't to hear "yes"—it's to discover whether you're solving a real, p
     duration: 14,
     xpReward: 120,
     content: {
-      overview: 'Master the three rules of customer conversations that prevent biased, misleading feedback.',
-      mainContent: `## The Book That Changed Startup Interviewing
+      overview: 'People are kind about your idea, and that kindness misleads you. Three habits get you the truth.',
+      mainContent: `## Why Friendly Feedback Misleads
 
-Rob Fitzpatrick's *The Mom Test* (2013) is required reading at Y Combinator. The title comes from a simple premise: if you ask your mom whether your business idea is good, she'll lie to you because she loves you. The solution? Ask questions that even your mom can't lie to.
+Tell a friend about your startup idea and they will almost always say it sounds great. They like you and don't want to hurt you. Founders hear this praise, build for a year, and then find that nobody pays. The fix is not to find harsher people. It is to ask questions that kindness cannot bend.
 
-### The Three Rules
+### Habit 1: Ask about their life, not your idea
 
-**Rule 1: Talk about their life, not your idea**
+Bad: "Would you use an app that books a tiffin service for you?"
+Good: "How did you sort out lunch last week?"
 
-Bad: "Would you use an app that reminds you to drink water?"
-Good: "How do you currently remember to stay hydrated during work?"
+Once you describe your idea, people switch to being polite. When you ask about their day, they just describe it, and the description is far more useful.
 
-When you pitch your idea, people switch into "polite mode" and give encouraging feedback to avoid hurting your feelings. When you ask about their life, they tell the truth.
+### Habit 2: Ask what already happened, not what might happen
 
-**Rule 2: Ask about specifics in the past, not generics or opinions about the future**
+Bad: "Would you pay ₹200 a month for this?"
+Good: "When did you last pay to fix this? What did it cost?"
 
-Bad: "Do you think you would pay for this?"
-Good: "What's the last solution you paid for to solve this? How much?"
+Answers about the future are guesses, and people overestimate how much they will do and spend. What someone did last month is evidence. If they have never spent money or time on the problem, it may not hurt enough.
 
-Past behavior predicts future behavior. Opinions and hypotheticals are worthless. People dramatically overestimate what they'll do in the future.
+### Habit 3: Talk less, dig more
 
-**Rule 3: Talk less, listen more**
+Bad: "So our app does this, this and this... what do you think?"
+Good: Ask one question, then stay quiet and let them fill the silence.
 
-Bad: "So our app solves this by... [5 minute pitch]... what do you think?"
-Good: [Ask question, then shut up for 30 seconds]
+Aim for them doing most of the talking. Your job is follow-ups: "Tell me more about that." "What have you tried?" "Why didn't that work?"
 
-Fitzpatrick recommends the 80/20 rule: the customer should talk 80% of the time. Your job is to dig deeper with follow-ups: "Tell me more about that" and "What else have you tried?"
+### Signs You Are Getting Real Data
 
-### The Mom Test in Action
+- They describe a specific recent event, with details
+- They mention money or hours already spent
+- They ask when they can try it, or offer to introduce you to someone
 
-Y Combinator founder Paul Graham tells founders to do at least 50 customer interviews. Stripe's Patrick Collison did over 200 before launching. They weren't pitching—they were learning.`,
-      keyTakeaway: 'The Mom Test: talk about their life, ask about the past, and listen 80% of the time.',
-      actionItem: 'Rewrite your top 3 customer interview questions using Mom Test principles.',
+Compliments and "I would definitely use that" are not data. Treat them as noise.`,
+      keyTakeaway: 'Ask about their life, ask what already happened, and let them do most of the talking: past behaviour tells the truth that politeness hides.',
+      actionItem: 'Rewrite your top 3 customer interview questions so each asks about a real past event, not your idea.',
     },
   },
   {
@@ -1744,62 +1746,49 @@ Most startups START with counter-positioning (do what incumbents can't), then bu
     duration: 14,
     xpReward: 130,
     content: {
-      overview: 'Master Peter Thiel\'s framework for creating new markets instead of competing in existing ones.',
-      mainContent: `## The Contrarian Truth
+      overview: 'Why building something new for a small, ignored group of customers can beat fighting for a share of a crowded market, and where that idea has limits.',
+      mainContent: `## Two Kinds of Progress
 
-Peter Thiel, co-founder of PayPal and Palantir, opens *Zero to One* with the most important question for entrepreneurs: "What important truth do very few people agree with you on?"
+Most new businesses copy something that already works. Another mobile repair shop on a street with five of them. Another food delivery app. Another accounting tool for small shops. Copying spreads good ideas, and many solid businesses are built this way.
 
-Most bad answers: "Our educational system is broken" (everyone agrees). Good answers reveal genuine insights that create billion-dollar companies.
+A smaller number make something people did not have before: a new kind of product, or a service for customers nobody was serving well. That second path is harder, but it can lead somewhere much better.
 
-### Zero to One vs One to N
+### Why Crowded Markets Squeeze Profits
 
-**One to N (Horizontal Progress)**: Copying things that work (globalization)
-- Opening the 10,000th Italian restaurant
-- Building another CRM for small businesses
-- Creating "Uber for X"
+When many sellers offer nearly the same thing, customers choose on price. Each shop cuts a little to win the next order, and margins shrink until nobody earns much. The five repair shops on that street spend their energy undercutting each other.
 
-**Zero to One (Vertical Progress)**: Creating something entirely new (technology)
-- Tesla (first mass-market EV)
-- Airbnb (first platform to make everyone a hotelier)
-- Stripe (first developer-first payments API)
+A business that offers something customers cannot easily get elsewhere can charge a fair price, keep some profit, and put it back into getting better. Economists and investors from many schools agree on this basic point, even when they disagree on much else.
 
-Thiel's thesis: **competition is for losers**. If you're in a competitive market, you'll compete profits away. Better to create a monopoly in a new market.
+### Start With a Small Market You Can Own
 
-### The Monopoly Secret
+"All small businesses in India" is not a market you can win. "Billing software for dental clinics in Tier-2 towns" might be. A small, clearly defined group lets you:
 
-Google has a 90%+ search monopoly. They don't admit it—they say "we compete in advertising." Why lie? Monopolies attract regulatory scrutiny.
+- Understand their problem better than anyone
+- Reach them cheaply, often by word of mouth
+- Become the obvious choice before bigger players notice
 
-But Thiel argues: monopolies are good for innovation. Google's monopoly profits fund self-driving cars, AI research, and moonshots. Perfect competition drives margins to zero—leaving nothing for R&D.
+Then grow outwards to nearby groups. Amazon began by selling books online before it sold almost everything. Facebook began at one university before opening to others.
 
-### How to Think Zero to One
+### Hold a View Others Doubt, Then Test It
 
-**1. Question conventional wisdom**
-- Everyone says: "focus on your competitors"
-- Thiel says: "avoid competition—create a new category"
+New markets often start from a belief most people do not share yet. The investor Peter Thiel likes to ask founders which important truth few people agree with them on. Other investors ask a version of the same thing.
 
-**2. Start small, then monopolize**
-Bad: Target "all small businesses" (competitive)
-Good: Target "dev-focused payment processing" (Stripe), then expand
+The useful part is the test. An unpopular belief is worth something only if it turns out to be true. Talk to customers, run a small trial, and let evidence decide, not how bold the idea sounds.
 
-Amazon started with books (dominated), then everything. Facebook started with Harvard (dominated), then other colleges.
+### Being First Is Overrated
 
-**3. Last Mover Advantage**
-Don't be first—be last. Better to be the last great innovation in a category than the first mediocre attempt.
+You do not need to be first. Google was not the first search engine; it was the one that worked far better than the rest. Often the winner is the one who solves the problem well, not the one who arrived early.
 
-Google wasn't the first search engine (AltaVista was). Facebook wasn't first social network (Friendster was). They were LAST—they solved it completely.
+### The Other Side
 
-### The Contrarian Framework
+- **New markets are risky.** Sometimes nobody is serving a group because the group does not want to pay
+- **Some niches stay small.** That can still be a good business, but plan for it
+- **Dominance has costs for society.** A business with no competitors can overcharge, and regulators watch for that
+- **Competing well is fine too.** Many lasting firms win in crowded markets through better service, location or cost
 
-Thiel's decision matrix:
-
-| | Everyone Agrees | Few Agree |
-|---|---|---|
-| **True** | Consensus truth (boring) | **Contrarian truth (gold)** |
-| **False** | Popular delusion | Conspiracy theory |
-
-Find contrarian truths: "Remote work is more productive" (Gitlab, pre-2020), "People will pay for ad-free content" (Spotify, Netflix), "Developers will pay for API simplicity" (Stripe, Twilio).`,
-      keyTakeaway: 'Create monopolies in new markets (Zero to One) rather than competing in existing ones (One to N)—start small, dominate, then expand.',
-      actionItem: 'Answer Thiel\'s question: What important truth about your market do very few people agree with you on?',
+The aim is not to avoid every competitor. It is to find a place where you can be clearly the best choice for someone.`,
+      keyTakeaway: 'Crowded markets push prices and profits down. Look for a small group you can serve better than anyone, test your unpopular beliefs with real customers, then grow outwards.',
+      actionItem: 'Write down one belief about your market that most people around you doubt. Then list one cheap way to test whether it is true this month.',
     },
   },
   {
