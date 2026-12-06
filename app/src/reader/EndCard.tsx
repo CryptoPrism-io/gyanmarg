@@ -87,7 +87,7 @@ export function EndCard({ moduleId, lesson, next, active }: { moduleId: string; 
             <button
               type="button"
               data-testid="end-share"
-              onClick={() => openShare({ kind: 'quote', text: takeaway, source: lesson.title, moduleId })}
+              onClick={() => openShare({ kind: 'quote', text: takeaway, source: lesson.title, moduleId, lessonId: lesson.id })}
               className="min-h-11 px-2 font-sans text-[14px] text-ink-2 underline decoration-rule underline-offset-4 hover:text-ink hover:decoration-accent"
             >
               Share this idea

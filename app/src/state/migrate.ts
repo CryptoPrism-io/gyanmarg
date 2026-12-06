@@ -134,6 +134,8 @@ export interface PrefsData {
   favoriteModules: string[];
   reader: ReaderPrefs;
   libraryView: LibraryViewChoice;
+  /** Put the first word of `name` in share links and cards. On unless the reader turned it off in the share sheet. */
+  shareName: boolean;
 }
 
 export const DEFAULT_READER: ReaderPrefs = {
@@ -171,7 +173,7 @@ export const EMPTY_PROGRESS: ProgressData = {
   reviewedAt: {},
 };
 
-export const EMPTY_PREFS: PrefsData = { name: null, favoriteModules: [], reader: DEFAULT_READER, libraryView: 'auto' };
+export const EMPTY_PREFS: PrefsData = { name: null, favoriteModules: [], reader: DEFAULT_READER, libraryView: 'auto', shareName: true };
 
 type Bag = Record<string, unknown>;
 
@@ -310,6 +312,7 @@ export function toPrefsData(raw: unknown): PrefsData {
       reviewSeconds,
     },
     libraryView: LIBRARY_VIEWS.find((v) => v === s.libraryView) ?? EMPTY_PREFS.libraryView,
+    shareName: bool(s.shareName, EMPTY_PREFS.shareName),
   };
 }
 
@@ -343,6 +346,7 @@ export function mergePrefs(local: PrefsData, remote: PrefsData): PrefsData {
     favoriteModules: [...new Set([...local.favoriteModules, ...remote.favoriteModules])],
     reader: local.reader,
     libraryView: local.libraryView,
+    shareName: local.shareName,
   };
 }
 

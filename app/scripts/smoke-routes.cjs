@@ -21,6 +21,8 @@ const path = require('path');
 
 const args = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 const BASE = args[0] || 'http://localhost:4173';
+/** The live site invite links point at (scripts/site.json). */
+const SITE = JSON.parse(fs.readFileSync(path.join(__dirname, 'site.json'), 'utf8')).url.replace(/\/+$/, '');
 const SHOTS = args[1];
 const ONLY_MODES = process.argv.includes('--modes');
 const ONLY_YOU = process.argv.includes('--you');
@@ -1198,10 +1200,24 @@ async function checkShare(browser, w) {
   const page = await ctx.newPage();
   const errors = [];
   page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+  await ctx.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: BASE });
   await page.goto(BASE + '/');
-  await page.evaluate((seed) => { localStorage.clear(); localStorage.setItem('gyanmarg-progress', seed); }, shareSeed());
+  await page.evaluate((seed) => {
+    localStorage.clear();
+    localStorage.setItem('gyanmarg-progress', seed);
+    localStorage.setItem('gyanmarg-user', JSON.stringify({ state: { name: 'Asha Rao' }, version: 1 }));
+  }, shareSeed());
 
   const sheet = page.getByTestId('share-sheet');
+  const preview = page.getByTestId('share-preview');
+  const copied = async () => {
+    await page.evaluate(() => navigator.clipboard.writeText(''));
+    await page.getByTestId('share-copy').click();
+    await page.waitForTimeout(150);
+    return page.evaluate(() => navigator.clipboard.readText());
+  };
+  const nameSwitch = page.getByTestId('share-name-switch');
+  const storedPrefs = () => page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-user')).state);
   const drawn = async () => {
     await page.getByTestId('share-preview').and(page.locator('[data-ready="true"]')).waitFor({ timeout: 15000 });
     await page.waitForFunction(() => !/Drawing/.test(document.querySelector('[data-testid="share-status"]')?.textContent ?? ''), null, { timeout: 20000 });
@@ -1241,16 +1257,70 @@ async function checkShare(browser, w) {
   check((await sheet.locator('h2').textContent()).includes('Share this quote'), tag('a saved card opens the share sheet'));
   await drawn();
   await fits('saved card');
+
+  // The name in the link: on by default, first word only; off drops it from the link and the card, and is remembered.
+  const nameLine = ((await page.getByTestId('share-name-line').textContent().catch(() => '')) || '').trim();
+  check(nameLine === 'Your first name is in this link.' && (await nameSwitch.getAttribute('aria-checked').catch(() => null)) === 'true', tag(`the sheet says the first name is in the link, switch on by default ("${nameLine}")`));
+  await shot(page, w.name, 'share-sheet-name-on');
+  const savedLink = `${SITE}/s/finished-stoicism/index.html?k=quote&n=Asha&m=stoicism&l=stoic-001`;
+  const copyOn = await copied();
+  check(copyOn === `${savedLink}&ref=share-quote-copy`, tag(`Copy link is the invite link with ref=share-quote-copy (${copyOn})`));
+  const qrOn = await preview.getAttribute('data-invite-url');
+  check(qrOn === `${savedLink}&ref=share-quote-qr` && (await preview.getAttribute('data-invite-name')) === 'Asha', tag(`the card's QR carries the same invite with ref=share-quote-qr and the name Asha (${qrOn})`));
+  check((await page.getByTestId('share-tease').count()) === 0, tag('a quote whose lesson has no hook offers only the full quote'));
+  if (await nameSwitch.count()) await nameSwitch.click();
+  const copyOff = await copied();
+  check(copyOff === `${SITE}/s/finished-stoicism/index.html?k=quote&m=stoicism&l=stoic-001&ref=share-quote-copy`, tag(`with the name off, Copy link has no n= (${copyOff})`));
+  check(!/[?&]n=/.test((await preview.getAttribute('data-invite-url')) || 'n=') && (await preview.getAttribute('data-invite-name')) === '', tag('with the name off, the card has no name'));
+  await shot(page, w.name, 'share-sheet-name-off');
   await save('story', [1080, 1920], 'saved card');
   await save('post', [1080, 1080], 'saved card');
   await closes(savedShare, 'saved card');
 
+  // Reopened: the switch remembers off. Then a lesson with a hook offers Tease it (default) and Full quote.
+  await page.evaluate(() => { window.__shareHooks = { 'stoic-001': 'What is the one thing that is always in your power?' }; });
+  await savedShare.click();
+  await sheet.waitFor();
+  check((await nameSwitch.getAttribute('aria-checked').catch(() => null)) === 'false' && (await storedPrefs()).shareName === false, tag('name off is remembered on the next open and in prefs'));
+  if (await nameSwitch.count()) await nameSwitch.click();
+  check((await storedPrefs()).shareName === true, tag('turning the name back on is stored'));
+  const tease = page.getByTestId('share-tease-tease');
+  const full = page.getByTestId('share-tease-full');
+  await tease.waitFor({ timeout: 5000 }).catch(() => {});
+  check((await tease.getAttribute('aria-checked').catch(() => null)) === 'true' && (await full.count()) === 1 && (await preview.getAttribute('data-tease')) === 'true', tag('a quote with a hook offers Tease it (chosen) and Full quote'));
+  await drawn().catch(() => {});
+  await shot(page, w.name, 'share-sheet-tease');
+  if (await full.count()) await full.click();
+  check((await full.getAttribute('aria-checked').catch(() => null)) === 'true' && (await preview.getAttribute('data-tease')) === 'false', tag('Full quote can be chosen instead'));
+  await drawn().catch(() => {});
+  await shot(page, w.name, 'share-sheet-full');
+  await page.keyboard.press('Escape');
+  await sheet.waitFor({ state: 'detached', timeout: 5000 }).catch(() => {});
+
+  // No name stored: the sheet asks once, keeps the first word, and puts it in the link.
+  await page.evaluate(() => {
+    const v = JSON.parse(localStorage.getItem('gyanmarg-user'));
+    v.state.name = null;
+    localStorage.setItem('gyanmarg-user', JSON.stringify(v));
+  });
+  await page.goto(BASE + '/you?tab=reading');
+
   // The week, from Reading.
-  await page.getByTestId('you-tab-reading').click();
   const weekShare = page.getByTestId('you-share-week');
   await weekShare.waitFor();
   await weekShare.click();
   await sheet.waitFor();
+  const ask = page.getByTestId('share-name-ask');
+  await ask.waitFor({ timeout: 5000 }).catch(() => {});
+  check(await ask.isVisible().catch(() => false), tag('with no name stored, the sheet asks for a first name'));
+  await shot(page, w.name, 'share-sheet-ask');
+  if (await ask.count()) {
+    await page.getByTestId('share-name-input').fill('Ravi Kumar');
+    await page.getByTestId('share-name-save').click();
+  }
+  check((await storedPrefs()).name === 'Ravi' && (await ask.count()) === 0, tag(`the first name is stored in prefs (${(await storedPrefs()).name})`));
+  const weekLink = await copied();
+  check(weekLink.startsWith(`${SITE}/s/read/index.html?k=week&n=Ravi&`) && weekLink.endsWith('&ref=share-week-copy'), tag(`the week's Copy link names Ravi and goes through /s/read/ (${weekLink})`));
   check((await sheet.locator('h2').textContent()).includes('Share your week'), tag('Share your week opens the sheet'));
   check((await page.getByTestId('share-format-story').getAttribute('aria-checked')) === 'true', tag('the week opens as a story'));
   await save('story', [1080, 1920], 'week');
@@ -1258,13 +1328,26 @@ async function checkShare(browser, w) {
   await fits('week');
   await closes(weekShare, 'week');
 
-  // The quote of the day, from the Library.
+  // The quote of the day, from the Library, offline: the card still draws and Copy link still works.
   await page.goto(BASE + '/');
   const quoteShare = page.getByTestId('quote-share');
   await quoteShare.waitFor();
+  // Opened once online first: this smoke blocks the service worker, which is what keeps the sheet's code offline for readers.
   await quoteShare.click();
   await sheet.waitFor();
   await drawn();
+  await page.keyboard.press('Escape');
+  await sheet.waitFor({ state: 'detached', timeout: 5000 }).catch(() => {});
+  await ctx.setOffline(true);
+  await quoteShare.click();
+  await sheet.waitFor();
+  await drawn();
+  check((await page.getByTestId('share-name-ask').count()) === 0, tag('the name is asked only once'));
+  const statusOffline = ((await page.getByTestId('share-status').textContent()) || '').trim();
+  check(!/did not draw/.test(statusOffline), tag(`offline, the card still draws (${statusOffline || 'ready'})`));
+  const dayLink = await copied();
+  check(dayLink === `${SITE}/s/read/index.html?k=quote&n=Ravi&ref=share-quote-copy`, tag(`offline, Copy link works; a quote with no lesson links to the starter through /s/read/ (${dayLink})`));
+  await ctx.setOffline(false);
   check((await page.getByTestId('share-copy').count()) === 1 && (await page.getByTestId('share-facebook').count()) === 1, tag('the quote of the day opens the sheet with Copy link and Facebook'));
   await closes(quoteShare, 'quote of the day');
 
@@ -1329,6 +1412,7 @@ async function checkInvite(browser, w) {
   check(overlap.textTop !== null && overlap.textTop >= overlap.bannerBottom && overlap.position !== 'fixed' && overlap.position !== 'absolute', tag(`the banner sits above the lesson text, never over it (banner ends ${overlap.bannerBottom}, text starts ${overlap.textTop}, ${overlap.position})`));
   const height = await banner.evaluate((el) => Math.round(el.getBoundingClientRect().height)).catch(() => null);
   check(height !== null && height <= 72, tag(`the banner is one short band (${height}px)`));
+  await page.locator('#app-loader').waitFor({ state: 'detached', timeout: 10000 }).catch(() => {});
   await shot(page, w.name, 'invite-banner');
   const dismiss = page.getByTestId('invite-dismiss');
   const dbox = await dismiss.boundingBox({ timeout: 2000 }).catch(() => null);
@@ -1344,6 +1428,7 @@ async function checkInvite(browser, w) {
   await expectLanding('/s/finished-stoicism/?k=quote&l=stoic-003&n=Asha', '/m/stoicism/stoic-003', 'Asha sent you this idea. The answer is a few cards in.', 'cliffhanger');
   const top = await page.evaluate(() => ({ scroll: document.querySelector('.reel-scroller')?.scrollTop ?? 0, card: new URL(location.href).searchParams.get('card') }));
   check(top.scroll === 0 && !top.card, tag(`the cliffhanger opens at the first card (scrollTop ${top.scroll}, card ${top.card})`));
+  await page.locator('#app-loader').waitFor({ state: 'detached', timeout: 10000 }).catch(() => {});
   await shot(page, w.name, 'invite-cliffhanger');
   // The same through the file name S3 serves, as inviteUrl writes it.
   await expectLanding('/s/finished-stoicism/index.html?k=quote&l=stoic-003&n=Asha', '/m/stoicism/stoic-003', 'Asha sent you this idea. The answer is a few cards in.', 'cliffhanger via index.html');

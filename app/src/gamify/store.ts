@@ -65,12 +65,16 @@ export function checkBadges(justFinished?: string): Badge[] {
 
 /** Opens the share sheet for an earned badge, with numbers from the reader's own progress. */
 export function shareBadge(badge: Badge): void {
+  const progress = progressData(useProgress.getState());
+  // Streak badges share as the brag-and-gap streak card: the reader's longest run, the number their badge rule counts.
+  const streakDays = badge.id.startsWith('streak-') ? Math.max(progress.streak.longest, progress.streak.current) : 0;
   openShare({
     kind: 'badge',
     badgeId: badge.id,
     name: badge.name,
     description: badge.description,
     moduleId: badge.moduleId,
-    facts: badge.facts(badgeContext(progressData(useProgress.getState()))).slice(0, 3),
+    facts: badge.facts(badgeContext(progress)).slice(0, 3),
+    ...(streakDays > 0 && { streakDays }),
   });
 }
