@@ -792,7 +792,7 @@ The **Arctic Council**, comprising the eight Arctic states (Canada, Denmark/Gree
 Beyond the Arctic Council members, non-Arctic states like China, India, and South Korea are increasingly interested, seeking observer status, investing in Arctic research, and even declaring themselves "near-Arctic states" (China). China's "Polar Silk Road" initiative reflects its ambition to integrate Arctic shipping routes into its broader Belt and Road Initiative, further complicating the geopolitical landscape. The delicate balance between resource exploitation, environmental protection, Indigenous rights, and military competition makes the Arctic a critical arena for future international relations.
 
 **Key Takeaway**: The melting Arctic is transforming into a pivotal geopolitical region, sparking intense competition among nations for its vast natural resources, strategic new shipping routes, and sovereign control, demanding a delicate balance between economic exploitation, environmental stewardship, and international cooperation.`,
-      keyTakeaway: 'Rare earth element supply chains are geopolitically critical, with China\'s dominance creating strategic vulnerabilities for nations dependent on these essential materials.',
+      keyTakeaway: 'Melting ice is opening the Arctic\'s resources and new shipping routes, and nations are racing for access and sovereign control. Managing the Arctic race means balancing economic gain, care for the environment and international cooperation.',
       actionItem: 'Consider the strategic implications for a non-Arctic state (e.g., China, Germany, Singapore) if the Northern Sea Route becomes a consistently viable shipping lane for much of the year. How might this impact their trade, energy security, or naval strategy?',
     },
   },
@@ -1127,7 +1127,7 @@ However, sanctions often face challenges such as:
 For instance, the extensive sanctions regime against Iran over its nuclear program, while imposing significant economic costs, has had mixed success in completely halting its enrichment efforts. Similarly, sanctions against Russia following its full-scale invasion of Ukraine in 2022 have severely impacted Russia's economy but have not yet achieved their stated goal of ending the conflict.
 
 **Key Takeaway**: Sanctions are a powerful, yet complex and often controversial, foreign policy tool with varied effectiveness, significant humanitarian risks, and the potential for unintended geopolitical consequences.`,
-      keyTakeaway: 'Explore how economic tools have become primary instruments of state power in modern geopolitics, shaping global alliances and conflicts without military engagement.',
+      keyTakeaway: 'Sanctions are a powerful foreign policy tool, but their results vary widely, they carry serious humanitarian risks, and they can set off unintended geopolitical consequences.',
       actionItem: 'Choose a current sanctions regime (e.g., against Iran, North Korea, or Russia) and research its stated goals, the specific measures imposed, and any reported economic or humanitarian impacts.',
     },
   },
@@ -1169,7 +1169,7 @@ This sentiment, however, is widely debated by economists. Most economists genera
 From a geopolitical perspective, trade wars can strain diplomatic relations, undermine international cooperation, and contribute to a more fragmented global economic order. While they may achieve some short-term domestic political gains or specific policy concessions, their long-term costs often outweigh the benefits, creating lasting distrust and instability.
 
 **Key Takeaway**: Trade wars, driven by tariffs and other protectionist measures, aim to achieve economic or political objectives but typically result in higher costs for consumers, disrupted supply chains, reduced global trade, and strained international relations.`,
-      keyTakeaway: 'Examine economic sanctions as a foreign policy instrument, exploring their types, objectives, effectiveness, and significant humanitarian and geopolitical consequences.',
+      keyTakeaway: 'Trade wars use tariffs and other protectionist measures to reach economic or political goals, but they usually bring higher prices for consumers, disrupted supply chains, less global trade and strained relations.',
       actionItem: 'Research a specific tariff imposed during the U.S.-China trade war (e.g., on steel, aluminum, or specific technology products) and analyze its intended effects, actual economic impact on businesses and consumers, and any retaliatory measures.',
     },
   },
@@ -1208,7 +1208,7 @@ A notable example occurred in 2012 when Iranian banks were largely disconnected 
 The weaponization of SWIFT and other financial mechanisms underscores the vulnerability of nations deeply integrated into the global financial system. It encourages targeted countries to seek alternatives, potentially leading to the fragmentation of the global financial architecture and the rise of parallel systems, particularly in non-Western blocs.
 
 **Key Takeaway**: Currency manipulation provides a powerful, often contentious, way to gain trade advantages, while the weaponization of global financial networks like SWIFT offers a potent tool for isolating and coercing adversaries by restricting their access to international commerce.`,
-      keyTakeaway: 'Explore the dynamics of trade wars, tariffs, and other protectionist measures, analyzing their causes, economic impacts, and geopolitical ramifications on global trade and relations.',
+      keyTakeaway: 'Countries can manipulate their currency\'s value to gain a trade advantage, and they can turn global financial networks like SWIFT into weapons, cutting adversaries off from international commerce.',
       actionItem: 'Research the impact of the 2022 SWIFT exclusion on Russia. Investigate how Russia has attempted to mitigate these effects, such as by developing its own financial messaging system (SPFS) or increasing trade with non-Western partners.',
     },
   },
@@ -1263,7 +1263,7 @@ Assessing the effectiveness of economic coercion is notoriously difficult. Often
 For example, China has been accused of using economic coercion against several countries. In 2020, following Australia's call for an independent inquiry into the origins of COVID-19, China imposed tariffs and restrictions on various Australian exports, including wine, barley, and coal. Analyzing this case would involve looking at China's motivations (punishment, deterrence), Australia's economic vulnerabilities (reliance on Chinese markets), the specific tools used (tariffs, unofficial import bans), and the outcomes (Australian efforts to diversify trade, domestic economic impact).
 
 **Key Takeaway**: Analyzing economic coercion requires a systematic approach to identify the coercer's and target's strengths and vulnerabilities, the specific tools employed, the objectives, and the often complex and multi-faceted outcomes and unintended consequences.`,
-      keyTakeaway: 'Delve into the mechanisms of currency manipulation and the weaponization of global financial systems, particularly SWIFT, as tools of economic coercion and geopolitical influence.',
+      keyTakeaway: 'To analyze economic coercion, work through it step by step: each side\'s strengths and weak points, the tools used, the goals, and the outcomes, including the unintended ones.',
       actionItem: 'Choose one of the following real-world scenarios and apply the analytical framework: \n1. China\'s economic pressure on Australia (2020-2023) \n2. Russia\'s use of energy supply as leverage against Europe (pre-2022 and during the Ukraine war) \n3. U.S. sanctions against North Korea. \nIdentify the coercer, target, tools, objectives, and assess the observed outcomes and effectiveness, including any unintended consequences.',
     },
   },
@@ -1304,7 +1304,7 @@ Examples of supply chain weaponization include:
 The COVID-19 pandemic starkly highlighted the fragility of global supply chains and the risks of over-reliance on single sources for critical goods like medical supplies and personal protective equipment. This experience has spurred many nations to pursue "reshoring" or "friendshoring" strategies to build more resilient and secure supply chains, particularly for strategically important goods. This trend is further fueled by geopolitical tensions, as countries seek to reduce their vulnerabilities to potential adversaries.
 
 **Key Takeaway**: Technology export controls and supply chain weaponization are increasingly vital tools in economic warfare, enabling nations to control access to critical innovations and exploit strategic dependencies to gain geopolitical advantage and protect national security.`,
-      keyTakeaway: 'Apply a structured framework to analyze real-world instances of economic coercion, identifying key actors, tools, objectives, and assessing their effectiveness and consequences.',
+      keyTakeaway: 'Export controls on critical technology and the weaponization of supply chains let nations decide who gets key innovations and exploit others\' dependence on them, for strategic advantage and national security.',
       actionItem: 'Choose one critical technology or raw material (e.g., semiconductors, rare earth elements, lithium, advanced AI chips) and research its global supply chain. Identify key producers, major consumers, and potential chokepoints or vulnerabilities that could be weaponized by a state actor.',
     },
   },
@@ -1345,7 +1345,7 @@ Factors influencing effectiveness include:
 For instance, while the U.S. and EU sanctions on Russia have significantly impacted its economy, Russia has demonstrated resilience by reorienting trade towards Asia, bolstering domestic production, and seeking to de-dollarize. The long-term geopolitical implications of such measures include a potential fracturing of the global financial system and the emergence of competing economic blocs.
 
 **Key Takeaway**: Economic statecraft presents profound ethical dilemmas regarding humanitarian impact and national sovereignty, while its practical effectiveness is highly variable, depending on the target's resilience, the breadth of international cooperation, and the specific objectives and tools employed.`,
-      keyTakeaway: 'Explore how critical technologies and global supply chains are weaponized in geopolitical competition, focusing on export controls and strategic dependencies.',
+      keyTakeaway: 'Economic statecraft raises hard ethical questions about humanitarian harm and sovereignty. Whether economic statecraft works depends on the target\'s resilience, how many countries join in, and the goals and tools chosen.',
       actionItem: 'Consider a hypothetical scenario where a major power imposes comprehensive economic sanctions on a smaller nation due to alleged human rights abuses. Formulate an argument for or against the ethics and likely effectiveness of these sanctions, citing specific concepts from this lesson.',
     },
   },
@@ -1386,7 +1386,7 @@ As an advisor to Nation A's National Security Council, you must formulate a comp
 This scenario requires you to synthesize your understanding of sanctions, trade wars, currency manipulation, economic coercion, and supply chain weaponization. There's no single "right" answer, but a well-reasoned, multi-faceted strategy is key.
 
 **Key Takeaway**: Navigating complex geopolitical economic crises requires a holistic understanding of various economic tools, their interconnected impacts, and the ability to formulate multi-faceted strategies that consider both immediate mitigation and long-term resilience.`,
-      keyTakeaway: 'Reflect on the complex ethical dilemmas and practical effectiveness of using economic tools as weapons, considering humanitarian impacts, international law, and long-term geopolitical consequences.',
+      keyTakeaway: 'Handling a geopolitical economic crisis means understanding how economic tools affect each other, then building a strategy that limits the immediate damage and strengthens long-term resilience.',
       actionItem: 'Based on the "Rare Earth Chokepoint" scenario, outline a strategic response for Nation A. Detail at least three specific actions covering immediate mitigation, long-term resilience, and diplomatic engagement, justifying each action by referencing concepts from this level (e.g., supply chain diversification, currency stabilization, targeted counter-sanctions, alliance building).',
     },
   },

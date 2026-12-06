@@ -2180,7 +2180,7 @@ Ultimately, advanced multi-leg strategies are not inherently 'better' than simpl
 The most successful traders are those who understand the nuances of their tools, can accurately assess market conditions, and rigorously manage their risk. The journey through advanced multi-leg strategies is about expanding your toolkit, not about always choosing the most complex option.
 
 **Key Takeaway**: Advanced multi-leg options strategies offer enhanced opportunities for precise market expression and risk management but demand a deeper understanding of options mechanics, careful analysis of combined Greeks, and diligent trade management due to their increased complexity.`,
-      keyTakeaway: 'Delve into Broken Wing Butterflies and the principles of constructing custom options spreads to match precise market views and risk tolerances.',
+      keyTakeaway: 'Advanced multi-leg strategies let you express precise market views and shape your risk and reward, but they bring combined Greeks to track, more active management, liquidity costs and more room for miscalculation.',
       actionItem: 'Reflect on a past options trade you executed. Considering the advanced strategies learned in this level, identify how you might have structured that trade differently to achieve a more precise risk/reward profile or better align with your market outlook.',
     },
   },

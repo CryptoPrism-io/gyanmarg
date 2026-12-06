@@ -1718,7 +1718,7 @@ Finally, decide how your map will look. This should reflect the tone and history
 - **"Wonderbook: The Illustrated Guide to Creating Imaginative Fiction" by Jeff VanderMeer** -- Section on world-building through visual means, including map-making as a creative tool.
 - **"Guns, Germs, and Steel" by Jared Diamond** -- Chapters discussing the profound impact of geography (mountains, rivers, continental axes) on the development of civilizations, offering inspiration for realistic world-building.
 - **Research**: Morford, M. (2012). *The Cultural Life of Maps: An Introduction*. Discusses how maps are not neutral representations but cultural artifacts that reflect and shape perceptions of the world.`,
-    keyTakeaway: 'Maps are more than just geographical diagrams; they are powerful storytelling tools that can ground your world in reality and immerse your readers.',
+    keyTakeaway: 'A map keeps your world consistent, with travel times that add up and rivers that run downhill, and it draws readers in. Build it in stages: a rough sketch, then geology, then settlements, then names and notes, then style.',
   }
   },
   {
