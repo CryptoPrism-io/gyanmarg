@@ -459,9 +459,9 @@ Black Swan: They lost a major client last month and desperately need revenue. Th
     content: {
       overview: 'Leverage the most powerful force in decision-making: people fear loss twice as much as they value gain.',
       mainContent: `
-## Bending Reality: Loss Aversion in Negotiation
+## Loss Aversion in Negotiation
 
-Nobel Prize winner Daniel Kahneman discovered that **losses are felt 2-2.5x more intensely than equivalent gains.** Chris Voss calls this "bending reality."
+Psychologists Daniel Kahneman and Amos Tversky found that **losses are felt roughly twice as strongly as equal gains.** Skilled negotiators use this when they frame an offer.
 
 ### Understanding Loss Aversion
 
@@ -636,9 +636,9 @@ Sometimes the best negotiation tactic is leaving:
     content: {
       overview: 'A "yes" is nothing without "how." Learn to ensure deals actually get implemented.',
       mainContent: `
-## Guaranteeing Execution: "Yes" is Nothing Without "How"
+## "Yes" is Nothing Without "How"
 
-Chris Voss emphasizes: **Getting to "yes" is only half the battle.** Without implementation, your agreement is worthless.
+**Getting to "yes" is only half the battle.** Without implementation, your agreement is worthless.
 
 ### The Problem with "Yes"
 
@@ -713,13 +713,11 @@ For important agreements:
 [List specifics]
 Please let me know if I've captured this correctly."
 
-### The 7-38-55 Rule Follow-up
+### Follow Up Where You Can Hear Them
 
-- 7% of message is words
-- 38% is tone of voice
-- 55% is body language
+Email carries no tone of voice and no face. Hesitation that would be obvious in a call can hide behind a short "Sounds good."
 
-**For important deals:** Follow up in person or video call. Emails miss 93% of the message.
+**For important deals:** Follow up the email with a call or video call, and listen for doubt in how they confirm.
       `,
       keyTakeaway: '"Yes" is meaningless without implementation. Use calibrated questions to surface obstacles, identify stakeholders, and create accountability for execution.',
       actionItem: 'After your next agreement, ask the five implementation questions. Notice how it changes the quality of commitment you receive.',
