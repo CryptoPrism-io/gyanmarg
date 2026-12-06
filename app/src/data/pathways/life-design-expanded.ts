@@ -1098,107 +1098,99 @@ Calculate your freedom:
     duration: 13,
     xpReward: 130,
     content: {
-      overview: 'Examine the core concepts from Tim Ferriss lifestyle design philosophy and learn to apply them judiciously to your own life.',
-      mainContent: `# Four-Hour Workweek Principles: A Critical Examination
+      overview: 'Lifestyle design promises some freedom now instead of all of it at 60. Look at its core ideas and where they fit a real life.',
+      mainContent: `# Lifestyle Design: A Critical Look
 
-Tim Ferriss's "The 4-Hour Workweek" introduced lifestyle design to mainstream audiences. While the title is provocative, the underlying **principles are worth examining** and adapting.
+"Work hard for forty years, then rest" is one script for a life. Lifestyle design is the name for questioning it: deciding how you want to live now and shaping work around that. Bloggers, early-retirement writers and remote workers have all pushed the idea. Its ideas are worth adapting, with care.
 
-## Core Principles
+## Four Core Ideas
 
-### 1. D - Definition (Question Assumptions)
+### 1. Question the Default Script
 
-The "New Rich" redefine wealth:
+| Default Script | Designed Alternative |
+|----------------|----------------------|
+| Earn as much as possible | Earn enough, then buy time |
+| Retire at 60 | Take long breaks along the way |
+| Freedom later | Some freedom now |
+| Someday | A dated plan |
 
-| Old Definition | New Definition |
-|----------------|----------------|
-| Accumulate money | Create freedom |
-| Retire at 65 | Take mini-retirements throughout |
-| Work for eventual freedom | Design freedom now |
-| Wait for someday | Live fully today |
+**Key Question**: If money were not an issue for a year, how would you fill a normal Tuesday?
 
-**Key Question**: What would you do if you couldn't fail? If you had $100 million?
+### 2. Do Less, Better
 
-### 2. E - Elimination (Do Less)
+Not all work creates equal value.
 
-Not all work creates equal value:
+**The Pareto pattern**
+- A small share of effort often brings most of the results
+- A few sources cause most of the problems
+- Protect the vital few; trim the rest
 
-**The 80/20 Principle (Pareto)**
-- 80% of results come from 20% of efforts
-- 80% of problems come from 20% of sources
-- Focus on the vital few, eliminate the trivial many
+**Try it on your own week**:
+- Which clients or tasks bring most of your income?
+- Which activities bring most of your satisfaction?
+- Which few problems eat most of your time?
 
-**Practical Applications**:
-- Which 20% of clients create 80% of revenue?
-- Which 20% of activities create 80% of satisfaction?
-- Which 20% of problems consume 80% of time?
+### 3. Build Systems
 
-### 3. A - Automation (Systematize)
+**Handing work off**
+- A part-time assistant for scheduling and email
+- A chartered accountant for taxes instead of three lost weekends
+- Ask: "What would it cost to delegate this, and what is my hour worth?"
 
-Create systems that work without you:
+**Automating**
+- Auto-pay for bills and SIPs
+- Templates for messages you send often
+- Reminders instead of memory
 
-**Outsourcing**
-- Virtual assistants for routine tasks
-- Services for specialized needs
-- "What would this cost to delegate?"
+### 4. Untie Work From Place and Hours
 
-**Automation**
-- Software for repetitive tasks
-- Templates for common communications
-- Systems that run on autopilot
-
-### 4. L - Liberation (Untether)
-
-Create geographic and temporal freedom:
-
-- Remote work arrangements
-- Asynchronous communication
-- Results-based evaluation
-- Location-independent income
+- Remote or hybrid arrangements
+- Written updates instead of meetings
+- Being judged on results, not hours seen
+- Income that does not depend on one city
 
 ## Critical Evaluation
 
 ### What Works
-- Questioning default life scripts
-- Ruthless prioritization
-- Designing intentionally
-- Prototyping lifestyles
+- Asking why you follow a script at all
+- Ruthless priorities
+- Trying a lifestyle in small, cheap tests before committing
 
 ### What to Question
 
 **The Privilege Problem**
 Not everyone can easily:
-- Negotiate remote work
-- Take mini-retirements
-- Outsource to cheaper labor markets
-- Take entrepreneurial risks
+- Ask for remote work
+- Take a three-month break when family depends on their income
+- Hire cheaper help
+- Risk a stable salary
 
 **The Meaning Problem**
-A life of pure leisure often lacks:
+Endless free time often lacks:
 - Purpose and contribution
-- Growth and challenge
+- Challenge and growth
 - Deep relationships
-- Lasting satisfaction
 
 **The Sustainability Problem**
-Some tactics work short-term but not long-term:
-- Extreme delegation
-- Lifestyle arbitrage
-- Constant optimization
+Some tactics fade over time:
+- Handing off so much that you lose touch with your own work
+- Living cheaply abroad on income from home, which a currency swing can end
+- Optimising every hour until rest itself feels like a task
 
-## Applying the Principles Wisely
+## Applying the Ideas Wisely
 
 ### Adapt, Don't Adopt
-Take what serves you; leave what doesn't. Your context matters.
+Take what fits your situation and leave the rest.
 
 ### Balance Freedom and Meaning
-Freedom from is incomplete without freedom for—purpose, contribution, connection.
+Freedom from a job is half the picture. Ask what the freedom is for: family, craft, service.
 
-### Consider All Stakeholders
-Your optimization shouldn't exploit others or damage relationships.
+### Count Everyone Affected
+Your free time should not be built on someone else's underpaid work.
 
 ### Play the Long Game
-Some investments of time don't show immediate ROI but create lasting value.`,
-      keyTakeaway: 'The DEAL framework (Definition, Elimination, Automation, Liberation) offers valuable tools for lifestyle design, but must be adapted thoughtfully to your context and values.',
+Some uses of time, like learning a skill or caring for parents, pay back slowly and are still worth it.`,
+      keyTakeaway: 'Question the default life script, do less of what matters little, build systems and loosen your tie to one place, but adapt these ideas to your own situation and values.',
       actionItem: 'Apply the 80/20 analysis to your work: identify which 20% of activities create 80% of your meaningful results. Consider how to do more of that and less of the rest.'
     }
   },
