@@ -2231,70 +2231,70 @@ This question is powerful because:
     duration: 12,
     xpReward: 100,
     content: {
-      overview: 'Learn the rapport-building techniques developed by FBI behavioral analyst Jack Schafer -- the science of making people like and trust you.',
-      mainContent: `## The Friendship Formula
+      overview: 'Being liked is not luck. Familiarity, warm signals and real attention build rapport, and you can practise each one.',
+      mainContent: `## How Rapport Actually Forms
 
-**Jack Schafer**, a former FBI Special Agent and behavioral analyst, developed what he calls the **Friendship Formula** in *The Like Switch* (2015). Based on decades of field experience and behavioral science, it provides a systematic framework for building rapport:
+We like to think friendship just happens. In practice it grows from a few ordinary ingredients. Psychologists, sales trainers and former intelligence officers describe them in different words, but they agree on the basics.
 
-### The Friendship Formula
+### Four Ingredients
 
-> **Friendship = Proximity + Frequency + Duration + Intensity**
+**Being around.** You cannot get close to someone you never see. Psychologist **Robert Zajonc** described the **mere exposure effect**: people tend to warm to faces and things they meet repeatedly. The neighbour you nod to every morning on the stairs goes from stranger to familiar without a real conversation.
 
-**Proximity:** Physical closeness. You cannot build rapport with someone you never encounter. Schafer notes that repeated exposure in the same space (the **mere exposure effect**, studied by **Robert Zajonc**) creates a baseline of comfort and familiarity.
+**Often beats long.** Many short, pleasant contacts build closeness faster than rare long ones. The colleague you chat with daily at the chai stall often becomes a closer friend than the one you meet once a quarter for a formal lunch.
 
-**Frequency:** How often you interact. Higher frequency (even brief interactions) builds rapport faster than occasional long encounters. This is why the colleague you see daily at the coffee machine often becomes a closer friend than the one you meet monthly at a formal lunch.
+**Quality of time.** Longer conversations deepen a bond only when they are good. A long, dull meeting can make people like each other less.
 
-**Duration:** The length of each interaction. As duration increases, the relationship deepens -- but only if the interaction quality is good. Long, boring interactions can actually reduce rapport.
+**Depth.** Five minutes in which someone shares something real, a worry about a parent's health or a fear about a new job, does more than half an hour of small talk.
 
-**Intensity:** The depth of emotional connection within each interaction. A 5-minute conversation where someone shares something vulnerable has more intensity than a 30-minute surface-level chat.
+Put together: be present regularly, keep contacts pleasant, and let conversations grow deeper over time.
 
-### The Friend Signals
+### Signals That Say "I'm Friendly"
 
-Schafer identifies specific nonverbal "friend signals" that tell the other person\'s brain "I am not a threat, I am interested in you":
+Before anyone speaks, bodies send signals.
 
-**1. The Eyebrow Flash**
-A quick up-and-down movement of the eyebrows lasting about one-sixth of a second. This is a universal greeting signal that says "I acknowledge you." Schafer observed that people who received the eyebrow flash were significantly more likely to approach and engage.
+**1. The eyebrow flash**
+A quick lift of the eyebrows when you see someone you know. Researchers who filmed greetings in many cultures found it almost everywhere. It says "I see you and I'm glad."
 
-**2. The Head Tilt**
-Tilting your head slightly exposes the carotid artery -- a universal mammalian signal of non-threat. It signals "I trust you enough to be vulnerable."
+**2. The real smile**
+A genuine smile reaches the eyes and crinkles their corners. It is often called the **Duchenne smile**, after the 19th-century French doctor who studied the muscles of the face. A mouth-only smile reads as polite, not warm.
 
-**3. The Real Smile**
-The Duchenne smile (genuine, with eye crinkles) as opposed to the social smile (mouth only). Duchenne smiles are detected as authentic within milliseconds.
+**3. Open posture**
+Uncrossed arms, body turned towards the person, phone away. These tell the other person they have your attention.
 
-**4. Isopraxism (Mirroring)**
-Subtly matching the other person\'s posture, gestures, and speech rhythm. This nonverbal synchronization signals "we are alike" and creates unconscious rapport. Research by **Tanya Chartrand** and **John Bargh** (1999) -- the "chameleon effect" -- showed that people who were subtly mimicked by a confederate rated the confederate as significantly more likable, without any awareness of the mimicry.
+**4. Natural mirroring**
+People who get along often fall into similar postures and speaking speed without noticing. In a well-known 1999 experiment, **Tanya Chartrand and John Bargh** found that people whose posture and gestures were quietly copied by a partner liked that partner more, without noticing the copying. They called it the **chameleon effect**. Forced copying looks odd, though. Let it happen by paying attention, not by acting.
 
-### The Empathic Statement Technique
+### Observations Before Questions
 
-Schafer\'s most powerful verbal rapport tool is the **empathic statement** -- a short sentence that reflects the other person\'s emotional state without directly asking about it.
+A quick way to show attention is to say what you notice about the person's mood, rather than quizzing them.
 
-**Structure:** "You seem..." or "It looks like..." followed by the emotion you observe.
+**Shape:** "You seem..." or "Sounds like..." plus the feeling you observe.
 
 **Examples:**
 - "You seem really excited about this project."
-- "It sounds like that was a tough experience."
-- "You look like you have had quite a day."
+- "Sounds like the commute was rough today."
+- "You look like it's been a long week."
 
-Empathic statements are powerful because they:
-1. Demonstrate that you are paying attention (presence)
-2. Show that you can read emotions (social intelligence)
-3. Give the person permission to elaborate without feeling interrogated
-4. Activate the affect labeling mechanism (calming effect)
+Why this works:
+1. It proves you are paying attention
+2. It shows you can read feelings
+3. It invites them to say more without feeling questioned
+4. Research on **affect labeling** suggests that putting a feeling into words can soften it a little
 
-### The Rapport Building Sequence
+If you guess wrong, there is no harm: they will correct you, and the correction still opens the conversation.
 
-Schafer recommends this progression for building rapport with a new person:
+### A Simple Order for New People
 
-1. **Establish proximity** (put yourself in their orbit)
-2. **Send friend signals** (eyebrow flash, smile, open posture)
-3. **Start with empathic statements** before questions
-4. **Ask open-ended questions** that invite elaboration
-5. **Find common ground** (the similarity principle)
-6. **Gradually increase intensity** (depth of sharing)
+1. **Be around** in the places they are
+2. **Send warm signals**: eyebrow flash, real smile, open posture
+3. **Make an observation** before you ask questions
+4. **Ask open questions** that invite stories
+5. **Find what you share**: a hometown, a cricket team, a struggle
+6. **Go deeper slowly**, matching how much they share
 
-> "The key to building rapport is to make the other person feel good about themselves, not to make yourself look good." -- Jack Schafer`,
-      keyTakeaway: 'Rapport follows a formula: Proximity + Frequency + Duration + Intensity. Combine this with friend signals (eyebrow flash, head tilt, genuine smile, mirroring) and empathic statements to build connection systematically and authentically.',
-      actionItem: 'Practice the empathic statement technique in three conversations today. Instead of asking "How are you?" say "You seem [emotion you observe]." Notice how the response differs -- empathic statements typically generate much deeper sharing than standard questions.'
+The point is not to look impressive. People like those who leave them feeling good about themselves.`,
+      keyTakeaway: 'Rapport grows from regular contact, pleasant and gradually deeper conversations, warm signals and noticing how people feel. Make the other person feel seen rather than trying to impress them.',
+      actionItem: 'Practise in three conversations today. Instead of asking "How are you?" say "You seem [the feeling you observe]." Notice how the answer differs.'
     }
   },
   {

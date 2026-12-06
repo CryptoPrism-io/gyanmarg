@@ -13,6 +13,8 @@ export interface BadgeShare {
   moduleId?: string;
   /** Up to three numbers under the title, e.g. { value: '48', label: 'lessons' }. */
   facts: { value: string; label: string }[];
+  /** Set for streak badges: the sharer's streak in days, for the brag-and-gap card and the invite. */
+  streakDays?: number;
 }
 
 export interface WeekShare {
@@ -33,6 +35,10 @@ export interface QuoteShare {
   author?: string;
   source?: string;
   moduleId?: string;
+  /** The lesson the quote came from: the invite opens it, and a reviewed hook can tease it. */
+  lessonId?: string;
+  /** A cliffhanger hook for the lesson (lib/hooks.ts): set only when the sheet's "Tease it" is chosen. */
+  hook?: string;
 }
 
 export interface LeagueShare {

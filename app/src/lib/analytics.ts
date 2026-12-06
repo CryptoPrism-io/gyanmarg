@@ -7,7 +7,8 @@
  *
  * Every event carries `ref`: the first ?ref= (or utm_source) this browser arrived with, kept so a reader who came
  * from a channel is still credited when they return. `return_day` fires once on each later day a reader comes back,
- * with the days since their first visit.
+ * with the days since their first visit. Invites (share/invite.ts) send `invite_opened {kind}` on landing and
+ * `invite_lesson_finished {kind}` when the lesson the invite opened is finished.
  */
 type Props = Record<string, string | number | boolean>;
 

@@ -144,6 +144,9 @@ try {
     if (!same(out, m.EMPTY_PROGRESS)) assert(false, `junk input ${JSON.stringify(junk)} yields empty progress`);
   }
   assert(same(m.toPrefsData(undefined), m.EMPTY_PREFS), 'missing or junk storage yields empty state, not a crash');
+  assert((prefs as { shareName?: unknown }).shareName === true, 'prefs from before the share name switch read it as on');
+  assert((m.toPrefsData({ name: 'Asha', shareName: false }) as { shareName?: unknown }).shareName === false && (m.toPrefsData({ shareName: 'no' }) as { shareName?: unknown }).shareName === true, 'a stored share name switch is kept, junk reads as on');
+  assert((m.mergePrefs({ ...m.EMPTY_PREFS, shareName: false } as typeof m.EMPTY_PREFS, m.EMPTY_PREFS) as { shareName?: unknown }).shareName === false, "sync keeps this device's share name switch");
   assert(m.DEFAULT_READER.fontScale === 1 && m.DEFAULT_READER.endless === true && m.DEFAULT_READER.showXp && m.DEFAULT_READER.showStreak && !m.DEFAULT_READER.celebrations, 'reader defaults are the owner\'s picks');
   const d = m.DEFAULT_READER;
   assert(d.palette === 'sepia' && d.lightPalette === 'sepia' && d.nightAfterSunset === false && d.font === 'lexend' && d.lineHeight === 1.75 && d.letterSpacing === 0.01 && d.measure === 'medium' && d.ruler === 'line' && d.underlineKeyTerms === true && d.reduceMotion === 'system', 'reading defaults are the owner\'s picks: Sepia, Lexend 19px, line 1.75, +0.01em, 66ch, ruler line, key terms underlined');

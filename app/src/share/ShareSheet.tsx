@@ -1,10 +1,37 @@
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Download, Facebook, Instagram, Link2, MessageCircle, Share2, X } from 'lucide-react';
 import { cardHtml, SIZES, type PlateMap } from './cards';
 import { drawPng, loadPlates } from './draw';
 import { analytics } from '@/lib/analytics';
-import { defaultFormat, fileName, sharePage, shareText, sheetTitle } from './meta';
+import { hookFor } from '@/lib/hooks';
+import { usePrefs } from '@/state/prefs';
+import { useSession } from '@/sync/session';
+import { firstName, inviteUrl } from './invite';
+import { cardInvite, defaultFormat, fileName, inviteFor, shareText, sheetTitle } from './meta';
 import type { ShareFormat, SharePayload } from './types';
+
+declare global {
+  interface Window {
+    /** Test seam for the smoke: hooks by lesson id, standing in for the generated hook files. */
+    __shareHooks?: Record<string, string>;
+  }
+}
+
+/** The lesson's reviewed hook for a quote that came from a lesson, or null. */
+function useHook(payload: SharePayload): string | null {
+  const moduleId = payload.kind === 'quote' && payload.lessonId ? payload.moduleId : undefined;
+  const lessonId = payload.kind === 'quote' && payload.moduleId ? payload.lessonId : undefined;
+  const [hook, setHook] = useState<string | null>(() => (lessonId && window.__shareHooks?.[lessonId]) || null);
+  useEffect(() => {
+    if (!moduleId || !lessonId || hook) return;
+    let live = true;
+    hookFor(moduleId, lessonId).then((h) => live && setHook(h), () => {});
+    return () => {
+      live = false;
+    };
+  }, [moduleId, lessonId, hook]);
+  return hook;
+}
 
 const FORMATS: { id: ShareFormat; label: string; note: string }[] = [
   { id: 'story', label: 'Story', note: '1080 × 1920' },
@@ -34,7 +61,7 @@ function download(file: File) {
 }
 
 /** The card at its real size, scaled down to fit the box it sits in. `onCard` gets the card's markup once its plates are in. */
-function Preview({ payload, format, onCard }: { payload: SharePayload; format: ShareFormat; onCard: (html: string) => void }) {
+function Preview({ payload, format, invite, onCard }: { payload: SharePayload; format: ShareFormat; invite: ReturnType<typeof cardInvite>; onCard: (html: string) => void }) {
   const box = useRef<HTMLDivElement>(null);
   const [plates, setPlates] = useState<{ key: string; map: PlateMap } | null>(null);
   const [scale, setScale] = useState(0.2);
@@ -51,7 +78,7 @@ function Preview({ payload, format, onCard }: { payload: SharePayload; format: S
   }, [payload, format, key]);
 
   const ready = plates?.key === key;
-  const html = useMemo(() => (ready ? cardHtml(payload, format, plates.map, date) : ''), [ready, payload, format, plates, date]);
+  const html = useMemo(() => (ready ? cardHtml(payload, format, plates.map, date, invite) : ''), [ready, payload, format, plates, date, invite]);
 
   useLayoutEffect(() => {
     const el = box.current;
@@ -72,6 +99,9 @@ function Preview({ payload, format, onCard }: { payload: SharePayload; format: S
       <div
         data-testid="share-preview"
         data-ready={html ? 'true' : 'false'}
+        data-invite-url={invite.url}
+        data-invite-name={invite.name ?? ''}
+        data-tease={payload.kind === 'quote' && payload.hook ? 'true' : 'false'}
         role="img"
         aria-label={`${FORMATS.find((f) => f.id === format)!.label} image preview`}
         className="relative shrink-0 overflow-hidden border border-rule bg-surface-2"
@@ -101,34 +131,56 @@ function Action({ icon, label, onClick, testId, disabled }: { icon: ReactNode; l
 /** The one share sheet: pick a format, see the card, then send it on. Esc closes; focus stays inside and goes back on close. */
 export default function ShareSheet({ payload, onClose }: { payload: SharePayload; onClose: () => void }) {
   const [format, setFormat] = useState<ShareFormat>(() => defaultFormat(payload));
-  const [drawn, setDrawn] = useState<Partial<Record<ShareFormat, Drawn>>>({});
+  const storedName = usePrefs((s) => s.name);
+  const shareName = usePrefs((s) => s.shareName);
+  const setName = usePrefs((s) => s.setName);
+  const setShareName = usePrefs((s) => s.setShareName);
+  const { user } = useSession();
+  // First word of the reader's name, else of the Google display name; null when hidden or unknown.
+  const known = firstName(storedName) ?? firstName(user?.displayName);
+  const name = shareName ? known : null;
+  const asking = shareName && !known;
+  const hook = useHook(payload);
+  const [tease, setTease] = useState(true);
+  const card = useMemo<SharePayload>(() => {
+    if (payload.kind !== 'quote') return payload;
+    const rest = { ...payload };
+    delete rest.hook;
+    return hook && tease ? { ...rest, hook } : rest;
+  }, [payload, hook, tease]);
+  const invite = useMemo(() => cardInvite(card, name), [card, name]);
+  // The image depends on the format, the name on the card and Tease or Full, so each combination is drawn once.
+  const look = `${name ?? ''}|${card.kind === 'quote' && card.hook ? 'tease' : 'full'}`;
+  const variant = `${format}|${look}`;
+  const [drawn, setDrawn] = useState<Partial<Record<string, Drawn>>>({});
   const [note, setNote] = useState('');
   const [attempt, setAttempt] = useState(0);
   const panel = useRef<HTMLDivElement>(null);
   const [opener] = useState(() => document.activeElement as HTMLElement | null);
-  const pending = useRef<Partial<Record<ShareFormat, Promise<File>>>>({});
+  const pending = useRef<Partial<Record<string, Promise<File>>>>({});
 
-  const link = sharePage(payload);
+  /** The invite link for one way of sending: `ref=share-<kind>-<target>`. */
+  const linkFor = (target: string): string => inviteUrl(inviteFor(card, name, target));
   const text = shareText(payload);
-  const current = drawn[format];
+  const current = drawn[variant];
 
   // Draw each format once, as soon as its card is ready, so sharing needs no wait inside the tap.
   const onCard = useCallback(
     (html: string) => {
-      if (!html || pending.current[format]) return;
-      setDrawn((d) => ({ ...d, [format]: { status: 'drawing' } }));
+      if (!html || pending.current[variant]) return;
+      setDrawn((d) => ({ ...d, [variant]: { status: 'drawing' } }));
       const job = drawPng(html, format).then((blob) => new File([blob], fileName(payload, format), { type: 'image/png' }));
-      pending.current[format] = job;
+      pending.current[variant] = job;
       job.then(
-        (file) => setDrawn((d) => ({ ...d, [format]: { status: 'ready', file } })),
+        (file) => setDrawn((d) => ({ ...d, [variant]: { status: 'ready', file } })),
         (e) => {
           console.warn('share: the card did not draw', e);
-          delete pending.current[format];
-          setDrawn((d) => ({ ...d, [format]: { status: 'error' } }));
+          delete pending.current[variant];
+          setDrawn((d) => ({ ...d, [variant]: { status: 'error' } }));
         },
       );
     },
-    [format, payload],
+    [format, payload, variant],
   );
 
   useEffect(() => {
@@ -170,17 +222,17 @@ export default function ShareSheet({ payload, onClose }: { payload: SharePayload
   }, [onClose]);
 
   const file = async (): Promise<File | null> => {
-    const ready = drawn[format];
+    const ready = drawn[variant];
     if (ready?.status === 'ready') return ready.file;
-    const job = pending.current[format];
+    const job = pending.current[variant];
     if (!job) return null;
     setNote('Drawing the image…');
     return job.catch(() => null);
   };
 
-  const shareFile = async (f: File): Promise<void> => {
+  const shareFile = async (f: File, target: string): Promise<void> => {
     try {
-      await navigator.share({ files: [f], text: `${text} ${link}` });
+      await navigator.share({ files: [f], text: `${text} ${linkFor(target)}` });
       setNote('');
     } catch (e) {
       if ((e as DOMException)?.name !== 'AbortError') setNote('Sharing did not work here. Save the image and post it yourself.');
@@ -195,34 +247,45 @@ export default function ShareSheet({ payload, onClose }: { payload: SharePayload
   };
 
   const sent = (target: string) => analytics.track('share_sent', { kind: payload.kind, format, target });
+  const changeName = (on: boolean) => {
+    setShareName(on);
+    setNote('');
+  };
+  const [draftName, setDraftName] = useState('');
+  const saveName = (e: FormEvent) => {
+    e.preventDefault();
+    const first = firstName(draftName);
+    if (first) setName(first);
+  };
 
   const instagram = async () => {
     sent('instagram');
     const f = await file();
-    if (f && canShareFiles(f)) return shareFile(f);
+    if (f && canShareFiles(f)) return shareFile(f, 'instagram');
     return save('Saved. Instagram only takes pictures from its phone app: open Instagram on your phone and post this image from there.');
   };
 
   const whatsapp = async () => {
     sent('whatsapp');
     const f = await file();
-    if (f && canShareFiles(f)) return shareFile(f);
-    window.open(`https://wa.me/?text=${encodeURIComponent(`${text} ${link}`)}`, '_blank', 'noopener');
+    if (f && canShareFiles(f)) return shareFile(f, 'whatsapp');
+    window.open(`https://wa.me/?text=${encodeURIComponent(`${text} ${linkFor('whatsapp')}`)}`, '_blank', 'noopener');
   };
 
   const facebook = () => {
     sent('facebook');
-    window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(link)}`, '_blank', 'noopener,width=640,height=560');
+    window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(linkFor('facebook'))}`, '_blank', 'noopener,width=640,height=560');
   };
 
   const more = async () => {
     sent('more');
     const f = await file();
-    if (f) await shareFile(f);
+    if (f) await shareFile(f, 'more');
   };
 
   const copy = async () => {
     sent('copy');
+    const link = linkFor('copy');
     try {
       await navigator.clipboard.writeText(link);
       setNote('Link copied.');
@@ -236,9 +299,10 @@ export default function ShareSheet({ payload, onClose }: { payload: SharePayload
   const pick = (f: ShareFormat) => {
     setFormat(f);
     setNote('');
-    if (drawn[f]?.status === 'error') {
-      delete pending.current[f];
-      setDrawn((d) => ({ ...d, [f]: undefined }));
+    const key = `${f}|${look}`;
+    if (drawn[key]?.status === 'error') {
+      delete pending.current[key];
+      setDrawn((d) => ({ ...d, [key]: undefined }));
       setAttempt((n) => n + 1);
     }
   };
@@ -255,7 +319,7 @@ export default function ShareSheet({ payload, onClose }: { payload: SharePayload
         className="relative flex max-h-[94dvh] w-full flex-col overflow-y-auto border-t border-rule bg-surface pb-[env(safe-area-inset-bottom)] md:max-w-[880px] md:flex-row md:border"
       >
         <div className="h-[44dvh] min-h-[220px] shrink-0 bg-surface-2 p-4 md:h-auto md:min-h-[560px] md:w-[46%] md:p-6">
-          <Preview key={`${format}-${attempt}`} payload={payload} format={format} onCard={onCard} />
+          <Preview key={`${variant}-${attempt}`} payload={card} format={format} invite={invite} onCard={onCard} />
         </div>
         <div className="flex min-w-0 flex-1 flex-col p-4 md:p-6">
           <div className="flex items-start justify-between gap-3">
@@ -266,6 +330,28 @@ export default function ShareSheet({ payload, onClose }: { payload: SharePayload
               <X size={18} aria-hidden />
             </button>
           </div>
+
+          {hook && (
+            <div role="radiogroup" aria-label="What the card shows" data-testid="share-tease" className="mt-4 grid grid-cols-2 border border-rule">
+              {([['tease', 'Tease it', 'A question the lesson answers'], ['full', 'Full quote', 'The whole idea']] as const).map(([id, label, note], i) => {
+                const on = (id === 'tease') === tease;
+                return (
+                  <button
+                    key={id}
+                    type="button"
+                    role="radio"
+                    aria-checked={on}
+                    data-testid={`share-tease-${id}`}
+                    onClick={() => setTease(id === 'tease')}
+                    className={`flex min-h-12 flex-col items-center justify-center px-2 py-1.5 ${i ? 'border-l border-rule' : ''} ${on ? 'bg-bg text-head' : 'text-ink-2 hover:text-ink'}`}
+                  >
+                    <span className={`text-[16px] ${on ? 'font-medium underline decoration-accent decoration-2 underline-offset-[6px]' : ''}`}>{label}</span>
+                    <span className="font-sans text-[11.5px] text-ink-2">{note}</span>
+                  </button>
+                );
+              })}
+            </div>
+          )}
 
           <div role="radiogroup" aria-label="Image format" className="mt-4 grid grid-cols-3 border border-rule">
             {FORMATS.map((f, i) => (
@@ -292,7 +378,53 @@ export default function ShareSheet({ payload, onClose }: { payload: SharePayload
             <Action testId="share-save" icon={<Download size={22} strokeWidth={1.6} />} label="Save image" onClick={() => { sent('save'); void save(); }} disabled={current?.status === 'error'} />
           </div>
 
-          <div className="mt-3 flex items-center justify-between gap-2 border-t border-rule pt-2">
+          {asking ? (
+            <form data-testid="share-name-ask" onSubmit={saveName} className="mt-3 border-t border-rule pt-3">
+              <label htmlFor="share-first-name" className="block text-[15px] text-ink">
+                Your first name goes in the link, so whoever opens it knows who sent it.
+              </label>
+              <div className="mt-2 flex flex-wrap items-center gap-2">
+                <input
+                  id="share-first-name"
+                  data-testid="share-name-input"
+                  value={draftName}
+                  onChange={(e) => setDraftName(e.target.value)}
+                  autoComplete="given-name"
+                  maxLength={40}
+                  placeholder="First name"
+                  className="min-h-11 min-w-0 flex-1 border border-rule bg-bg px-3 text-[16px] text-ink placeholder:text-ink-2 focus-visible:border-accent"
+                />
+                <button type="submit" data-testid="share-name-save" className="btn min-h-11" disabled={!firstName(draftName)}>
+                  Save
+                </button>
+                <button type="button" data-testid="share-name-skip" onClick={() => changeName(false)} className="min-h-11 px-2 font-sans text-[14px] text-ink-2 underline decoration-rule underline-offset-4 hover:text-ink">
+                  Leave it out
+                </button>
+              </div>
+            </form>
+          ) : (
+            <div className="mt-3 flex items-center justify-between gap-3 border-t border-rule pt-2">
+              <p data-testid="share-name-line" className="m-0 text-[15px] text-ink-2">
+                {name ? 'Your first name is in this link.' : 'No name in this link.'}
+              </p>
+              <button
+                type="button"
+                role="switch"
+                aria-checked={shareName}
+                aria-label="Show my name"
+                data-testid="share-name-switch"
+                onClick={() => changeName(!shareName)}
+                className="group -mr-1 flex min-h-11 shrink-0 items-center gap-2 font-sans text-[13px] text-ink"
+              >
+                Show my name
+                <span className={`relative h-6 w-11 border transition-colors duration-150 ${shareName ? 'border-accent bg-accent' : 'border-ink-3 bg-surface-2 group-hover:border-accent'}`}>
+                  <span className={`absolute left-0.5 top-[1px] h-5 w-5 transition-transform duration-200 ease-folio ${shareName ? 'translate-x-5 bg-accent-ink' : 'translate-x-0 bg-ink-2'}`} />
+                </span>
+              </button>
+            </div>
+          )}
+
+          <div className="mt-2 flex items-center justify-between gap-2 border-t border-rule pt-2">
             <button type="button" data-testid="share-copy" onClick={copy} className="inline-flex min-h-11 items-center gap-2 font-sans text-[14px] text-ink hover:text-head">
               <Link2 size={16} aria-hidden /> Copy link
             </button>

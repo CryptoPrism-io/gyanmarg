@@ -368,29 +368,22 @@ Validating Your Idea provides essential insights for mastering startups & innova
     duration: 15,
     xpReward: 100,
     content: {
-      overview: 'Master the mom test through clear explanations and practical examples.',
-      mainContent: `# The Mom Test
+      overview: 'Learn to ask customers questions that get honest answers instead of polite ones.',
+      mainContent: `# Honest Customer Conversations
 
-## Introduction
+People are polite. Ask "Would you use my app?" and most will say yes to be kind.
 
-This lesson explores the mom test and its significance in startups & innovation.
+## Better Questions
 
-## Key Concepts
-
-- Fundamental principles
-- Practical applications
-- Real-world examples
-- Action steps
-
-## Deep Dive
-
-Understanding the mom test requires both knowledge and practice.
+- Ask about their life, not your idea
+- Ask about the past: "When did this last happen? What did you do?"
+- Ask what they already spend on the problem
 
 ## Summary
 
-The Mom Test provides essential insights for mastering startups & innovation.`,
-      keyTakeaway: 'Understanding the mom test is crucial for success in startups & innovation.',
-      actionItem: 'Apply the mom test concepts to your real-world situation.',
+What people did tells you more than what they say they might do.`,
+      keyTakeaway: 'Ask customers about what they actually did and spent in the past, not whether they like your idea.',
+      actionItem: 'Rewrite three questions for your next customer talk so they ask about past behaviour, not opinions of your idea.',
     }
   },
   {

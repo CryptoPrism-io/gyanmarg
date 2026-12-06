@@ -6,6 +6,8 @@ import { EMPTY_PREFS, PALETTE_OF_THEME, mergePrefs, toPrefsData, type LibraryVie
 interface PrefsActions {
   setReader: (patch: Partial<ReaderPrefs>) => void;
   setLibraryView: (view: LibraryViewChoice) => void;
+  setName: (name: string | null) => void;
+  setShareName: (on: boolean) => void;
   toggleFavorite: (moduleId: string) => void;
   mergeIn: (other: PrefsData) => void;
   reset: () => void;
@@ -13,7 +15,7 @@ interface PrefsActions {
 
 export type PrefsState = PrefsData & PrefsActions;
 
-export const prefsData = (s: PrefsState): PrefsData => ({ name: s.name, favoriteModules: s.favoriteModules, reader: s.reader, libraryView: s.libraryView });
+export const prefsData = (s: PrefsState): PrefsData => ({ name: s.name, favoriteModules: s.favoriteModules, reader: s.reader, libraryView: s.libraryView, shareName: s.shareName });
 
 export const usePrefs = create<PrefsState>()(
   persist(
@@ -24,6 +26,10 @@ export const usePrefs = create<PrefsState>()(
         set((s) => ({ reader: toPrefsData({ reader: { ...s.reader, ...patch, ...(theme && { palette: PALETTE_OF_THEME[theme] }) } }).reader })),
 
       setLibraryView: (libraryView) => set({ libraryView }),
+
+      setName: (name) => set({ name: name?.trim() || null }),
+
+      setShareName: (shareName) => set({ shareName }),
 
       toggleFavorite: (moduleId) =>
         set((s) => ({

@@ -5,7 +5,10 @@
  * renders the same markup with Playwright for the static link previews.
  * Cards keep their own palettes whatever the reader's palette is, so the hexes here are the Folio tokens'
  * values from src/index.css (Night, Sepia, Folio cyanotype), copied rather than read.
+ * With an invite, every card also prints its way in: a QR code of the invite link on a paper label, the
+ * printed address when there is one, and one line on how small the start is.
  */
+import qrcode from 'qrcode-generator';
 import type { BadgeShare, LeagueShare, QuoteShare, ShareFormat, SharePayload, WeekShare } from './types';
 
 /** The generic "Read with me" link card; only the static share pages draw it. */
@@ -16,6 +19,18 @@ export interface ReadCard {
 }
 
 export type CardSubject = SharePayload | ReadCard;
+
+/**
+ * The way in a card prints. `url` becomes the QR code; `address` (a short typed address, set only once the site
+ * has its own domain) is printed under it; `name` is the sharer's first name for the gap line, or null for
+ * "A Polymind reader"; `startMinutes` is the length of the lesson the link opens (3 when not given).
+ */
+export interface CardInvite {
+  url: string;
+  address?: string;
+  name: string | null;
+  startMinutes?: number;
+}
 
 /** Plates as data URLs, by `${moduleId}-${theme}`. */
 export type PlateMap = Record<string, string>;
@@ -83,6 +98,14 @@ const el = (tag: string, style: Record<string, string | number | undefined>, inn
 const alpha = (hex: string, a: number): string => {
   const n = parseInt(hex.slice(1), 16);
   return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a})`;
+};
+
+/** `a` moved towards `b` by `t`, as a hex colour. */
+const mix = (a: string, b: string, t: number): string => {
+  const x = parseInt(a.slice(1), 16);
+  const y = parseInt(b.slice(1), 16);
+  const ch = (sh: number) => Math.round(((x >> sh) & 255) * (1 - t) + ((y >> sh) & 255) * t);
+  return `#${((ch(16) << 16) | (ch(8) << 8) | ch(0)).toString(16).padStart(6, '0')}`;
 };
 
 /** Plain text from a saved card: no markdown marks, one space between words, cut at a sentence when long. */
@@ -395,7 +418,8 @@ const quoteSize = (len: number, story: boolean) => {
   return steps.find(([n]) => len <= n)![1];
 };
 
-function quoteCard(s: QuoteShare, f: Exclude<ShareFormat, 'link'>, p: Palette, plates: PlateMap): string {
+/** The full quote. `foot` (the way in, on an invite) takes the wordmark's place. */
+function quoteCard(s: QuoteShare, f: Exclude<ShareFormat, 'link'>, p: Palette, plates: PlateMap, foot?: string): string {
   const story = f === 'story';
   const text = plainQuote(s.text, story ? 320 : 260);
   const plate = s.moduleId ? plates[`${s.moduleId}-light`] : undefined;
@@ -432,7 +456,7 @@ function quoteCard(s: QuoteShare, f: Exclude<ShareFormat, 'link'>, p: Palette, p
         el('div', { 'font-family': SERIF, 'font-size': quoteSize(text.length, story), color: p.text, 'line-height': 1.2, 'margin-top': story ? 30 : 18, 'max-width': story ? 860 : 860, 'text-wrap': 'pretty' }, esc(text)) +
         attribution +
         el('div', { flex: 1 }) +
-        el('div', { 'margin-top': story ? 60 : 24 }, wordmark(p, story ? 44 : 30, story ? 'center' : 'left', story)),
+        (foot ? el('div', { 'margin-top': story ? 60 : 28 }, foot) : el('div', { 'margin-top': story ? 60 : 24 }, wordmark(p, story ? 44 : 30, story ? 'center' : 'left', story))),
     )
   );
 }
@@ -450,7 +474,8 @@ function podium(p: Palette, s: LeagueShare, w: number, h: number, scale: number)
       const me = m.you;
       const label = el(
         'div',
-        { position: 'absolute', left: x, width: colW, top: h - ch - Math.round(118 * scale), 'text-align': 'center' },
+        // Anchored to the column's top, with its own line height, so the page's stylesheet can't push it behind the column.
+        { position: 'absolute', left: x, width: colW, bottom: ch + 12 + Math.round(14 * scale), 'text-align': 'center', 'line-height': 1.2 },
         (me ? el('div', { 'font-family': SERIF, 'font-style': 'italic', 'font-size': Math.round(28 * scale), color: p.accent, 'margin-bottom': Math.round(4 * scale) }, 'you') : el('div', { height: Math.round(36 * scale) })) +
           el('div', { 'font-family': SERIF, 'font-size': Math.round(38 * scale), color: me ? p.head : p.text, 'white-space': 'nowrap', overflow: 'hidden', 'text-overflow': 'ellipsis' }, esc(m.name)) +
           el('div', { 'font-family': SANS, 'font-size': Math.round(24 * scale), color: p.text2, 'margin-top': Math.round(4 * scale), 'font-variant-numeric': 'tabular-nums' }, `${esc(m.xp.toLocaleString('en-US'))} XP`),
@@ -560,21 +585,312 @@ function linkCard(s: CardSubject, p: Palette, plates: PlateMap, date: Date): str
   return left + art;
 }
 
+// ---------------------------------------------------------------- the way in (invite cards)
+
+/** The sharer as the gap line names them: the first word only, at most 20 characters; null reads as "A Polymind reader". */
+const firstName = (name: string | null): string | null => {
+  const word = (name ?? '').trim().split(/\s+/)[0] ?? '';
+  return word ? [...word].slice(0, 20).join('') : null;
+};
+
+const count = (n: number, one: string, many: string) => `${n.toLocaleString('en-US')} ${n === 1 ? one : many}`;
+const STREAK_LABEL = /^days? (streak|in a row)$/;
+
+const factNumber = (list: { value: string; label: string }[], test: RegExp): number | undefined => {
+  const hit = list.find((f) => test.test(f.label));
+  const n = hit ? Number(hit.value.replace(/[,\s]/g, '')) : NaN;
+  return Number.isFinite(n) && n > 0 ? n : undefined;
+};
+
+/** Time as the gap states it: whole hours from two hours up, else minutes. */
+const timeAhead = (minutes: number): string => (minutes >= 120 ? count(Math.floor(minutes / 60), 'hour', 'hours') : count(minutes, 'minute', 'minutes'));
+
+/**
+ * How far ahead the sharer is, from their own numbers only: streak days first, then lessons, then reading time
+ * (and XP for a league card, which carries nothing else). Null when the card has no number to measure by.
+ */
+export function gapAhead(s: CardSubject): string | null {
+  switch (s.kind) {
+    case 'badge': {
+      const days = s.streakDays && s.streakDays > 0 ? s.streakDays : factNumber(s.facts, STREAK_LABEL);
+      if (days) return count(days, 'day', 'days');
+      const lessons = factNumber(s.facts, /^lessons?$/);
+      if (lessons) return count(lessons, 'lesson', 'lessons');
+      const minutes = factNumber(s.facts, /^minutes?$/);
+      return minutes ? timeAhead(minutes) : null;
+    }
+    case 'week':
+      if (s.streak >= 2) return count(s.streak, 'day', 'days');
+      if (s.lessons > 0) return count(s.lessons, 'lesson', 'lessons');
+      return s.minutes > 0 ? timeAhead(s.minutes) : null;
+    case 'league': {
+      const xp = s.podium.find((m) => m.you)?.xp;
+      return xp && xp > 0 ? `${xp.toLocaleString('en-US')} XP` : null;
+    }
+    default:
+      return null;
+  }
+}
+
+/** "Asha is 30 days ahead." with the name and the number in the heading ink; nothing when there is no number. */
+function gapLine(p: Palette, s: CardSubject, name: string | null, size: number, align: 'center' | 'left' = 'center'): string {
+  const ahead = gapAhead(s);
+  if (!ahead) return '';
+  const who = firstName(name);
+  const lead = who ? `<span style="color:${p.head};font-style:normal">${esc(who)}</span>` : 'A Polymind reader';
+  return el(
+    'div',
+    { 'font-family': SERIF, 'font-style': 'italic', 'font-size': size, color: p.text, 'line-height': 1.2, 'text-align': align, 'text-wrap': 'balance', 'font-variant-numeric': 'lining-nums' },
+    `${lead} is <span style="color:${p.head};font-style:normal">${esc(ahead)}</span> ahead.`,
+    'data-gap=""',
+  );
+}
+
+/** A centred ornament: hairline, diamond, hairline. */
+const ornament = (p: Palette, width: number, d: number) => {
+  const line = el('span', { display: 'block', width, height: 0, 'border-top': `1px solid ${alpha(p.head, 0.5)}` });
+  return el('div', { display: 'flex', 'align-items': 'center', 'justify-content': 'center', gap: Math.round(d * 1.4) }, line + diamond(d, p.head, { opacity: 0.85 }) + line);
+};
+
+/** The link as bytes, one character each, so non-ASCII letters encode as UTF-8 in the QR's byte mode. */
+const utf8 = (s: string): string => String.fromCharCode(...new TextEncoder().encode(s));
+
+/**
+ * The QR code as a pasted-in paper label: ink modules on paper with a quiet zone of four modules, a hairline edge
+ * and a second rule just outside it, like the frame. Dark cards get a brass label, so the code stays dark on light.
+ */
+function qrLabel(p: Palette, url: string, size: number): string {
+  const qr = qrcode(0, 'M');
+  qr.addData(utf8(url), 'Byte');
+  qr.make();
+  const n = qr.getModuleCount();
+  const cells = n + 8;
+  let d = '';
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (qr.isDark(r, c)) d += `M${c + 4} ${r + 4}h1v1h-1z`;
+  const paper = p.dark ? p.head : mix(p.bg, '#FFFFFF', 0.6);
+  const ink = p.dark ? p.bg : p.text;
+  const svg = `<svg data-qr="" width="${size}" height="${size}" viewBox="0 0 ${cells} ${cells}" shape-rendering="crispEdges" style="display:block"><rect width="${cells}" height="${cells}" fill="${paper}"/><path d="${d}" fill="${ink}"/></svg>`;
+  const ring = Math.max(5, Math.round(size * 0.035));
+  return el(
+    'div',
+    // Sized as a border box on purpose: the app's stylesheet makes every box border-box, the static pages' does not.
+    { position: 'relative', flex: 'none', width: size + ring * 2 + 2, height: size + ring * 2 + 2, padding: ring, border: `1px solid ${alpha(p.head, p.dark ? 0.45 : 0.5)}`, 'box-sizing': 'border-box' },
+    el('div', { width: size, height: size, outline: `1px solid ${alpha(p.head, p.dark ? 0.6 : 0.4)}` }, svg),
+  );
+}
+
+/**
+ * The band at the foot of an invite card: the start line, the printed address (or a hint to scan) and the wordmark
+ * on the left, the QR label in the bottom corner.
+ */
+function wayIn(p: Palette, inv: CardInvite, lead: string, scale: number): string {
+  const qrSize = Math.round(232 * scale);
+  const address = inv.address?.trim();
+  const words = el(
+    'div',
+    { flex: 1, 'min-width': 0, display: 'flex', 'flex-direction': 'column', 'min-height': qrSize + Math.round(scale * 12) },
+    el('div', { 'font-family': SERIF, 'font-size': Math.round(50 * scale), color: p.head, 'line-height': 1.12, 'text-wrap': 'balance' }, lead, 'data-start=""') +
+      (address
+        ? el('div', { 'font-family': SERIF, 'font-style': 'italic', 'font-size': Math.round(36 * scale), color: p.accent, 'margin-top': Math.round(14 * scale), 'white-space': 'nowrap', overflow: 'hidden', 'text-overflow': 'ellipsis' }, esc(address), 'data-address=""')
+        : el('div', { 'font-family': SANS, 'font-size': Math.round(26 * scale), color: p.text2, 'margin-top': Math.round(16 * scale) }, 'Scan the code to open the lesson')) +
+      el('div', { flex: 1, 'min-height': Math.round(24 * scale) }) +
+      wordmark(p, Math.round(36 * scale), 'left', false),
+  );
+  return el(
+    'div',
+    { display: 'flex', 'align-items': 'flex-end', gap: Math.round(44 * scale), 'border-top': `1px solid ${alpha(p.head, 0.35)}`, 'padding-top': Math.round(40 * scale), width: '100%', 'box-sizing': 'border-box', 'text-align': 'left' },
+    words + qrLabel(p, inv.url, qrSize),
+    'data-way-in=""',
+  );
+}
+
+const minutesOf = (inv: CardInvite): number => (inv.startMinutes && inv.startMinutes > 0 ? Math.round(inv.startMinutes) : 3);
+const startLine = (inv: CardInvite) => `Start yours in ${minutesOf(inv)}&nbsp;minutes.`;
+const answerLine = (p: Palette, inv: CardInvite) => `The answer: <span style="color:${p.accent};font-style:italic">${minutesOf(inv)}&nbsp;minutes</span> on Polymind`;
+const readLine = (s: QuoteShare, inv: CardInvite) => (s.lessonId ? `Read the lesson in ${minutesOf(inv)}&nbsp;minutes.` : `Start reading in ${minutesOf(inv)}&nbsp;minutes.`);
+
+/** The win, as the card's headline. */
+function winOf(s: BadgeShare | WeekShare | LeagueShare): string {
+  if (s.kind === 'badge') return s.streakDays && s.streakDays > 0 ? `${count(s.streakDays, 'day', 'days')} in a row.` : `${s.name.replace(/[.!]+$/, '')}.`;
+  if (s.kind === 'league') return `${ordinal(s.rank)} in ${s.tierName} league.`;
+  const days = s.xpByDay.filter((x) => x > 0).length;
+  return days > 0 ? `${count(days, 'day', 'days')}, ${count(s.lessons, 'lesson', 'lessons')}.` : `${count(s.lessons, 'lesson', 'lessons')} this week.`;
+}
+
+const win = (p: Palette, text: string, size: number, extra: Record<string, string | number> = {}) =>
+  el('div', { 'font-family': SERIF, 'font-size': Math.round(size), color: p.head, 'line-height': 1.04, 'text-wrap': 'balance', 'font-variant-numeric': 'lining-nums', ...extra }, esc(text), 'data-win=""');
+
+/** The win on two lines for a story: the first part roman, the rest in italic accent, as the week card's title was. */
+function winTwoLines(p: Palette, text: string, at: number, size: number, second: number, extra: Record<string, string | number> = {}): string {
+  const a = text.slice(0, at).trimEnd();
+  const b = text.slice(at).trimStart();
+  return el(
+    'div',
+    { 'font-family': SERIF, 'font-size': Math.round(size), color: p.head, 'line-height': 1, 'font-variant-numeric': 'lining-nums', ...extra },
+    `${esc(a)} <span style="display:block;font-style:italic;color:${p.accent};font-size:${Math.round(second)}px;line-height:1.1">${esc(b)}</span>`,
+    'data-win=""',
+  );
+}
+
+/** The numbers under the win; a streak card leaves out the streak it already leads with. */
+const badgeProof = (s: BadgeShare) => (s.streakDays ? s.facts.filter((x) => !STREAK_LABEL.test(x.label)) : s.facts);
+
+function badgeBrag(s: BadgeShare, f: Exclude<ShareFormat, 'link'>, p: Palette, plates: PlateMap, date: Date, inv: CardInvite): string {
+  const story = f === 'story';
+  const text = winOf(s);
+  return el(
+    'div',
+    { position: 'absolute', left: 0, top: 0, right: 0, bottom: 0, display: 'flex', 'flex-direction': 'column', 'align-items': 'center', padding: story ? '150px 116px 124px' : '84px 96px 76px', 'box-sizing': 'border-box', 'text-align': 'center' },
+    kicker(p, 'Badge earned', story ? 40 : 28) +
+      el('div', { 'margin-top': story ? 60 : 26 }, sealFor(p, s, story ? 640 : 340, plates, date)) +
+      win(p, text, titleSize(text, story ? 118 : 70), { 'margin-top': story ? 64 : 26, 'max-width': story ? 860 : 880 }) +
+      el('div', { 'margin-top': story ? 26 : 12 }, factLine(p, badgeProof(s), story ? 36 : 26)) +
+      el('div', { flex: 1 }) +
+      el('div', { 'margin-bottom': story ? 30 : 16 }, ornament(p, story ? 70 : 46, story ? 12 : 9)) +
+      gapLine(p, s, inv.name, story ? 60 : 40) +
+      el('div', { flex: 1 }) +
+      wayIn(p, inv, startLine(inv), story ? 1 : 0.72),
+  );
+}
+
+function weekBrag(s: WeekShare, f: Exclude<ShareFormat, 'link'>, p: Palette, date: Date, inv: CardInvite): string {
+  const story = f === 'story';
+  const pad = story ? 112 : 92;
+  const total = s.xpByDay.reduce((n, x) => n + x, 0);
+  const proof = [
+    { value: fmtMinutes(s.minutes), label: 'reading' },
+    ...(total > 0 ? [{ value: total.toLocaleString('en-US'), label: 'XP' }] : []),
+    ...(s.streak > 0 ? [{ value: String(s.streak), label: 'day streak' }] : []),
+  ];
+  return el(
+    'div',
+    { position: 'absolute', left: 0, top: 0, right: 0, bottom: 0, display: 'flex', 'flex-direction': 'column', padding: story ? `150px ${pad}px 124px` : `80px ${pad}px 76px`, 'box-sizing': 'border-box' },
+    kicker(p, s.label, story ? 40 : 28, 'left', p.accent) +
+      (story && winOf(s).includes(', ') ? winTwoLines(p, winOf(s), winOf(s).indexOf(', ') + 1, 132, 112, { 'margin-top': 30 }) : win(p, winOf(s), story ? 128 : 74, { 'margin-top': story ? 30 : 14 })) +
+      el('div', { 'margin-top': story ? 26 : 10 }, factLine(p, proof, story ? 36 : 26, 'left')) +
+      el('div', { 'margin-top': story ? 70 : 26 }, weekChart(p, s, 1080 - pad * 2, story ? 640 : 290, story ? 1 : 0.62, (date.getDay() + 6) % 7)) +
+      el('div', { flex: 1 }) +
+      gapLine(p, s, inv.name, story ? 60 : 38, 'left') +
+      el('div', { height: story ? 56 : 26 }) +
+      wayIn(p, inv, startLine(inv), story ? 1 : 0.72),
+  );
+}
+
+function leagueBrag(s: LeagueShare, f: Exclude<ShareFormat, 'link'>, p: Palette, inv: CardInvite): string {
+  const story = f === 'story';
+  return el(
+    'div',
+    { position: 'absolute', left: 0, top: 0, right: 0, bottom: 0, display: 'flex', 'flex-direction': 'column', 'align-items': 'center', padding: story ? '150px 116px 124px' : '80px 96px 76px', 'box-sizing': 'border-box', 'text-align': 'center' },
+    kicker(p, 'A weekly reading league', story ? 40 : 28) +
+      (story ? winTwoLines(p, winOf(s), ordinal(s.rank).length, 200, 84, { 'margin-top': 36 }) : win(p, winOf(s), 72, { 'margin-top': 16, 'max-width': 880 })) +
+      el('div', { flex: 1 }) +
+      podium(p, s, story ? 760 : 660, story ? 600 : 330, story ? 1.05 : 0.7) +
+      el('div', { height: story ? 70 : 26 }) +
+      gapLine(p, s, inv.name, story ? 60 : 38) +
+      el('div', { flex: 1 }) +
+      wayIn(p, inv, startLine(inv), story ? 1 : 0.72),
+  );
+}
+
+const HOOK_KICK = 'A question worth a few minutes';
+
+/** A cliffhanger: the hook big, where it comes from small, then how long the answer takes and the way in. */
+function hookCard(s: QuoteShare, hookText: string, f: Exclude<ShareFormat, 'link'>, p: Palette, plates: PlateMap, inv: CardInvite | undefined): string {
+  const story = f === 'story';
+  const hook = plainQuote(hookText, 180);
+  const plate = s.moduleId ? plates[`${s.moduleId}-light`] : undefined;
+  const pw = story ? 760 : 560;
+  const fade = 'radial-gradient(118% 100% at 88% 6%, #000 30%, rgba(0,0,0,.5) 50%, transparent 72%)';
+  const art = plate ? el('div', { position: 'absolute', right: story ? -40 : -30, top: story ? -30 : -40, width: pw, height: pw * 1.25, opacity: 0.9, '-webkit-mask-image': fade, 'mask-image': fade }, plateImg(plate, p)) : '';
+  const size = (story ? [[50, 104], [90, 92], [130, 80], [9999, 68]] : [[50, 72], [90, 62], [130, 54], [9999, 46]]).find(([n]) => hook.length <= n)![1];
+  const from = [s.source, s.author].filter(Boolean) as string[];
+  const context = from.length
+    ? el(
+        'div',
+        { display: 'flex', 'align-items': 'center', gap: 22, 'margin-top': story ? 56 : 30 },
+        el('span', { display: 'block', width: story ? 72 : 52, height: 0, 'border-top': `2px solid ${p.head}`, flex: 'none' }) +
+          el('div', { 'font-family': SERIF, 'font-style': 'italic', 'font-size': story ? 38 : 28, color: p.text2, 'line-height': 1.25 }, `From ${esc(from.join(', '))}`),
+        'data-context=""',
+      )
+    : '';
+  const foot = inv
+    ? wayIn(p, inv, answerLine(p, inv), story ? 1 : 0.72)
+    : el('div', { 'font-family': SERIF, 'font-size': story ? 50 : 36, color: p.head, 'margin-bottom': story ? 40 : 20 }, `The answer is on <span style="color:${p.accent};font-style:italic">Polymind</span>`, 'data-start=""') + wordmark(p, story ? 44 : 30, 'left', false);
+  return (
+    art +
+    el(
+      'div',
+      { position: 'absolute', left: 0, top: 0, right: 0, bottom: 0, display: 'flex', 'flex-direction': 'column', padding: story ? '150px 116px 124px' : '84px 96px 76px', 'box-sizing': 'border-box' },
+      el('div', { flex: story ? 2.2 : 1.2 }) +
+        kicker(p, HOOK_KICK, story ? 38 : 28, 'left', p.accent) +
+        el('div', { 'font-family': SERIF, 'font-size': size, color: p.text, 'line-height': 1.16, 'margin-top': story ? 40 : 22, 'max-width': 860, 'text-wrap': 'pretty' }, esc(hook), 'data-hook=""') +
+        context +
+        el('div', { flex: 1, 'min-height': story ? 60 : 24 }) +
+        foot,
+    )
+  );
+}
+
+/** The 1.91:1 card with an invite: the words on the left, the gap and a small way in at their foot, the art on the right. */
+function linkInvite(s: SharePayload, p: Palette, plates: PlateMap, date: Date, inv: CardInvite): string {
+  const { width: W, height: H } = SIZES.link;
+  const artW = 440;
+  const artH = 506;
+  let head: string;
+  let lead: string;
+  if (s.kind === 'quote' && s.hook) {
+    const hook = plainQuote(s.hook, 140);
+    head =
+      kicker(p, HOOK_KICK, 26, 'left', p.accent) +
+      el('div', { 'font-family': SERIF, 'font-size': hook.length > 90 ? 36 : 44, color: p.text, 'line-height': 1.12, 'margin-top': 16, 'text-wrap': 'pretty' }, esc(hook), 'data-hook=""') +
+      (s.source ? el('div', { 'font-family': SERIF, 'font-style': 'italic', 'font-size': 24, color: p.text2, 'margin-top': 12 }, `From ${esc(s.source)}`, 'data-context=""') : '');
+    lead = answerLine(p, inv);
+  } else if (s.kind === 'quote') {
+    const t = `“${plainQuote(s.text, 120)}”`;
+    head =
+      kicker(p, s.source ? `From ${s.source}` : 'A line worth keeping', 26, 'left', p.accent) +
+      el('div', { 'font-family': SERIF, 'font-style': 'italic', 'font-size': t.length > 90 ? 34 : 40, color: p.text, 'line-height': 1.12, 'margin-top': 16, 'text-wrap': 'pretty' }, esc(t)) +
+      (s.author ? el('div', { 'font-family': SANS, 'font-size': 22, color: p.text2, 'margin-top': 10 }, esc(s.author)) : '');
+    lead = readLine(s, inv);
+  } else {
+    const t = winOf(s);
+    const proof = s.kind === 'badge' ? badgeProof(s) : s.kind === 'week' ? [{ value: fmtMinutes(s.minutes), label: 'reading' }] : [];
+    head =
+      kicker(p, s.kind === 'badge' ? 'Badge earned' : s.kind === 'week' ? s.label : 'A weekly reading league', 26, 'left', p.accent) +
+      win(p, t, t.length > 26 ? 50 : 60, { 'margin-top': 14 }) +
+      (proof.length ? el('div', { 'margin-top': 12 }, factLine(p, proof, 25, 'left')) : '') +
+      el('div', { 'margin-top': 22 }, gapLine(p, s, inv.name, 36, 'left'));
+    lead = startLine(inv);
+  }
+  const left = el(
+    'div',
+    { position: 'absolute', left: 76, top: 64, width: W - artW - 76 - 56 - 48, bottom: 54, display: 'flex', 'flex-direction': 'column' },
+    head + el('div', { flex: 1, 'min-height': 14 }) + wayIn(p, inv, lead, 0.5),
+  );
+  const art = el('div', { position: 'absolute', left: W - artW - 56, top: (H - artH) / 2 }, linkArt(s, p, artW, artH, plates, date));
+  return left + art;
+}
+
 // ---------------------------------------------------------------- entry
 
 /**
  * The whole card as one absolutely sized element. `date` stamps the seal and marks today on the week chart;
  * an invalid date (the static share pages) leaves the seal undated.
+ * With `invite`, badge, week and league cards become brag-and-gap cards (the win, the proof, how far ahead the
+ * sharer is, how small the start is) and every card prints its way in. A quote with a `hook` is a cliffhanger.
  */
-export function cardHtml(s: CardSubject, f: ShareFormat, plates: PlateMap, date: Date = new Date()): string {
+export function cardHtml(s: CardSubject, f: ShareFormat, plates: PlateMap, date: Date = new Date(), invite?: CardInvite): string {
   const { width: W, height: H } = SIZES[f];
   const p = paletteOf(s, f);
+  const hook = s.kind === 'quote' ? s.hook?.trim() : undefined;
   let body: string;
-  if (f === 'link' || s.kind === 'read') body = linkCard(s, p, plates, date);
-  else if (s.kind === 'badge') body = badgeCard(s, f, p, plates, date);
-  else if (s.kind === 'week') body = weekCard(s, f, p, date);
-  else if (s.kind === 'quote') body = quoteCard(s, f, p, plates);
-  else body = leagueCard(s, f, p);
+  if (s.kind === 'read') body = linkCard(s, p, plates, date);
+  else if (f === 'link') body = invite ? linkInvite(s, p, plates, date, invite) : linkCard(s, p, plates, date);
+  else if (s.kind === 'quote') body = hook ? hookCard(s, hook, f, p, plates, invite) : quoteCard(s, f, p, plates, invite && wayIn(p, invite, readLine(s, invite), f === 'story' ? 1 : 0.72));
+  else if (!invite) body = s.kind === 'badge' ? badgeCard(s, f, p, plates, date) : s.kind === 'week' ? weekCard(s, f, p, date) : leagueCard(s, f, p);
+  else if (s.kind === 'badge') body = badgeBrag(s, f, p, plates, date, invite);
+  else if (s.kind === 'week') body = weekBrag(s, f, p, date, invite);
+  else body = leagueBrag(s, f, p, invite);
   const inset = f === 'story' ? 52 : f === 'post' ? 40 : 26;
   const gap = f === 'story' ? 16 : f === 'post' ? 13 : 10;
   return el(

@@ -263,33 +263,30 @@ This doesn't make AI less impressive - it makes it MORE impressive that such sim
         duration: 10,
         xpReward: 75,
         content: {
-          overview: 'Kai-Fu Lee and Chen Qiufan imagine AI\'s impact across 10 domains.',
-          mainContent: `**AI 2041: A Glimpse Into the Future**
+          overview: 'AI is already reaching into most parts of daily life. Here is a map of ten areas to watch.',
+          mainContent: `**Where AI Is Heading: A Map of Ten Areas**
 
-From the book by Kai-Fu Lee (AI expert) and Chen Qiufan (sci-fi author):
+AI is not one invention aimed at one industry. It is a general tool, a bit like electricity, that seeps into almost everything. Here are ten areas of ordinary life where it may change things.
 
-**The 10 Scenarios (from the book's fictional stories):**
+1. **Learning:** Can a personal AI tutor help a child in a village school as much as an expensive coaching class?
+2. **Health:** Faster reading of scans and earlier warnings, but who checks the machine?
+3. **Language:** Live translation between Hindi, Tamil, English and more
+4. **Farming:** Crop, weather and pest advice on a basic phone
+5. **Money:** Loans, insurance and fraud checks decided by models
+6. **Transport:** Driver assistance and self-driving, slow to arrive on crowded mixed roads
+7. **Government services:** Faster paperwork and benefits, and new risks of errors no one can explain
+8. **Entertainment:** Personal recommendations, AI-made music and video, and deepfakes
+9. **Work:** Which tasks get automated, which get easier, and which new jobs appear
+10. **Privacy and trust:** Cameras, data and models that know a lot about each of us
 
-1. **Deep Learning:** AI tutors that know students better than themselves
-2. **Computer Vision:** Facial recognition, surveillance, and autonomous everything
-3. **NLP:** Real-time translation breaking language barriers
-4. **AR/VR & Smart Devices:** Contactless, immersive interfaces
-5. **Autonomous Driving:** The long road to self-driving cars
-6. **AI in Finance:** Algorithmic everything - lending, insurance, investment
-7. **AI in Healthcare:** Early diagnosis, drug discovery, robot surgery
-8. **AI & Entertainment:** Deepfakes, personalized content, virtual idols
-9. **AI Jobs Disruption:** What work will humans do?
-10. **AI & Love/Happiness:** Can AI help us flourish?
-
-**Key Predictions:**
-- ~40% of jobs significantly affected (the book's figure; "50%" is often misquoted)
-- AI tutors outperform human teachers in many subjects
-- Privacy as we know it will be unrecognizable
-- New jobs we can't imagine today
+**What Seems Likely:**
+- Many jobs will change in part rather than disappear whole
+- New kinds of work will appear that are hard to picture today
+- How much privacy we keep will depend on laws and choices, not only on technology
 
 **The Critical Question:**
-"The question is not whether AI will transform society, but whether we will guide it wisely."`,
-          keyTakeaway: 'AI will transform every industry - the question is how we adapt and shape its development.',
+The real question is not whether AI will change society, but whether people will steer it wisely.`,
+          keyTakeaway: 'AI is a general tool that will touch nearly every area of life; the outcome depends on how people choose to steer it.',
           actionItem: 'Pick one domain from your life/work. How might AI change it by 2041?',
         },
       },

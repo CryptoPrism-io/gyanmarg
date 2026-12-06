@@ -10,16 +10,21 @@
 // Badges: a seeded finished module and streak on the Badges tab (earned and locked counts, Share, phone width), and a first lesson's end card line.
 // League: the League tab against a mocked /leagues/me (signed out, join, a full board, rename, leave, a 500 and offline, at 1440 and 375).
 // Sharing: the sheet from a saved card, the week and the quote of the day at 1440 and 375, PNG sizes, focus and Esc.
+// Cards (also alone with --cards, and with --share): every invite card kind at its three sizes through the real draw path:
+// PNG size, the QR code, the printed address only when given, the gap line, the start line and the cliffhanger layout.
 // First run: the Library's opening for a new visitor, then the end card's Share this idea, home-screen line and short lesson.
-// Fails on any page error. Optional third argument: a directory for screenshots (and, with --share, the saved PNGs). --modes runs only the reading modes, --you only the You screen, --library only the Library, --gamify only badges, --league only the League tab, --share only sharing, --firstrun only the first visit, --settings only the settings tree.
+// Invite links: share pages with a query land on a lesson with the sharer's banner (names, bad numbers, missing lessons, returning readers, old links).
+// Fails on any page error. Optional third argument: a directory for screenshots (and, with --share, the saved PNGs). --modes runs only the reading modes, --you only the You screen, --library only the Library, --gamify only badges, --league only the League tab, --share only sharing (and the cards), --cards only the invite cards (saved as sample-*.png in the shots directory), --firstrun only the first visit, --settings only the settings tree, --invite only invite links.
 //   npm run build && npx vite preview --port 4173
-//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library | --gamify | --league | --share | --firstrun | --settings]
+//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library | --gamify | --league | --share | --cards | --firstrun | --settings | --invite]
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
 const args = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 const BASE = args[0] || 'http://localhost:4173';
+/** The live site invite links point at (scripts/site.json). */
+const SITE = JSON.parse(fs.readFileSync(path.join(__dirname, 'site.json'), 'utf8')).url.replace(/\/+$/, '');
 const SHOTS = args[1];
 const ONLY_MODES = process.argv.includes('--modes');
 const ONLY_YOU = process.argv.includes('--you');
@@ -27,8 +32,10 @@ const ONLY_LIBRARY = process.argv.includes('--library');
 const ONLY_GAMIFY = process.argv.includes('--gamify');
 const ONLY_LEAGUE = process.argv.includes('--league');
 const ONLY_SHARE = process.argv.includes('--share');
+const ONLY_CARDS = process.argv.includes('--cards');
 const ONLY_FIRSTRUN = process.argv.includes('--firstrun');
 const ONLY_SETTINGS = process.argv.includes('--settings');
+const ONLY_INVITE = process.argv.includes('--invite');
 const WIDTHS = [
   { name: 'desktop', viewport: { width: 1440, height: 900 }, isMobile: false },
   { name: 'phone', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
@@ -1196,10 +1203,24 @@ async function checkShare(browser, w) {
   const page = await ctx.newPage();
   const errors = [];
   page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+  await ctx.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: BASE });
   await page.goto(BASE + '/');
-  await page.evaluate((seed) => { localStorage.clear(); localStorage.setItem('gyanmarg-progress', seed); }, shareSeed());
+  await page.evaluate((seed) => {
+    localStorage.clear();
+    localStorage.setItem('gyanmarg-progress', seed);
+    localStorage.setItem('gyanmarg-user', JSON.stringify({ state: { name: 'Asha Rao' }, version: 1 }));
+  }, shareSeed());
 
   const sheet = page.getByTestId('share-sheet');
+  const preview = page.getByTestId('share-preview');
+  const copied = async () => {
+    await page.evaluate(() => navigator.clipboard.writeText(''));
+    await page.getByTestId('share-copy').click();
+    await page.waitForTimeout(150);
+    return page.evaluate(() => navigator.clipboard.readText());
+  };
+  const nameSwitch = page.getByTestId('share-name-switch');
+  const storedPrefs = () => page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-user')).state);
   const drawn = async () => {
     await page.getByTestId('share-preview').and(page.locator('[data-ready="true"]')).waitFor({ timeout: 15000 });
     await page.waitForFunction(() => !/Drawing/.test(document.querySelector('[data-testid="share-status"]')?.textContent ?? ''), null, { timeout: 20000 });
@@ -1239,16 +1260,72 @@ async function checkShare(browser, w) {
   check((await sheet.locator('h2').textContent()).includes('Share this quote'), tag('a saved card opens the share sheet'));
   await drawn();
   await fits('saved card');
+
+  // The name in the link: on by default, first word only; off drops it from the link and the card, and is remembered.
+  const nameLine = ((await page.getByTestId('share-name-line').textContent().catch(() => '')) || '').trim();
+  check(nameLine === 'Your first name is in this link.' && (await nameSwitch.getAttribute('aria-checked').catch(() => null)) === 'true', tag(`the sheet says the first name is in the link, switch on by default ("${nameLine}")`));
+  await shot(page, w.name, 'share-sheet-name-on');
+  const savedLink = `${SITE}/s/finished-stoicism/index.html?k=quote&n=Asha&m=stoicism&l=stoic-001`;
+  const copyOn = await copied();
+  check(copyOn === `${savedLink}&ref=share-quote-copy`, tag(`Copy link is the invite link with ref=share-quote-copy (${copyOn})`));
+  const qrOn = await preview.getAttribute('data-invite-url');
+  check(qrOn === `${savedLink}&ref=share-quote-qr` && (await preview.getAttribute('data-invite-name')) === 'Asha', tag(`the card's QR carries the same invite with ref=share-quote-qr and the name Asha (${qrOn})`));
+  // stoic-001 has a reviewed hook in data/hooks/stoicism.json, so the sheet offers Tease it.
+  await page.getByTestId('share-tease').waitFor({ timeout: 5000 }).catch(() => {});
+  check((await page.getByTestId('share-tease').count()) === 1, tag('a quote whose lesson has a reviewed hook offers Tease it'));
+  if (await nameSwitch.count()) await nameSwitch.click();
+  const copyOff = await copied();
+  check(copyOff === `${SITE}/s/finished-stoicism/index.html?k=quote&m=stoicism&l=stoic-001&ref=share-quote-copy`, tag(`with the name off, Copy link has no n= (${copyOff})`));
+  check(!/[?&]n=/.test((await preview.getAttribute('data-invite-url')) || 'n=') && (await preview.getAttribute('data-invite-name')) === '', tag('with the name off, the card has no name'));
+  await shot(page, w.name, 'share-sheet-name-off');
   await save('story', [1080, 1920], 'saved card');
   await save('post', [1080, 1080], 'saved card');
   await closes(savedShare, 'saved card');
 
+  // Reopened: the switch remembers off. Then a lesson with a hook offers Tease it (default) and Full quote.
+  await page.evaluate(() => { window.__shareHooks = { 'stoic-001': 'What is the one thing that is always in your power?' }; });
+  await savedShare.click();
+  await sheet.waitFor();
+  check((await nameSwitch.getAttribute('aria-checked').catch(() => null)) === 'false' && (await storedPrefs()).shareName === false, tag('name off is remembered on the next open and in prefs'));
+  if (await nameSwitch.count()) await nameSwitch.click();
+  check((await storedPrefs()).shareName === true, tag('turning the name back on is stored'));
+  const tease = page.getByTestId('share-tease-tease');
+  const full = page.getByTestId('share-tease-full');
+  await tease.waitFor({ timeout: 5000 }).catch(() => {});
+  check((await tease.getAttribute('aria-checked').catch(() => null)) === 'true' && (await full.count()) === 1 && (await preview.getAttribute('data-tease')) === 'true', tag('a quote with a hook offers Tease it (chosen) and Full quote'));
+  await drawn().catch(() => {});
+  await shot(page, w.name, 'share-sheet-tease');
+  if (await full.count()) await full.click();
+  check((await full.getAttribute('aria-checked').catch(() => null)) === 'true' && (await preview.getAttribute('data-tease')) === 'false', tag('Full quote can be chosen instead'));
+  await drawn().catch(() => {});
+  await shot(page, w.name, 'share-sheet-full');
+  await page.keyboard.press('Escape');
+  await sheet.waitFor({ state: 'detached', timeout: 5000 }).catch(() => {});
+
+  // No name stored: the sheet asks once, keeps the first word, and puts it in the link.
+  await page.evaluate(() => {
+    const v = JSON.parse(localStorage.getItem('gyanmarg-user'));
+    v.state.name = null;
+    localStorage.setItem('gyanmarg-user', JSON.stringify(v));
+  });
+  await page.goto(BASE + '/you?tab=reading');
+
   // The week, from Reading.
-  await page.getByTestId('you-tab-reading').click();
   const weekShare = page.getByTestId('you-share-week');
   await weekShare.waitFor();
   await weekShare.click();
   await sheet.waitFor();
+  const ask = page.getByTestId('share-name-ask');
+  await ask.waitFor({ timeout: 5000 }).catch(() => {});
+  check(await ask.isVisible().catch(() => false), tag('with no name stored, the sheet asks for a first name'));
+  await shot(page, w.name, 'share-sheet-ask');
+  if (await ask.count()) {
+    await page.getByTestId('share-name-input').fill('Ravi Kumar');
+    await page.getByTestId('share-name-save').click();
+  }
+  check((await storedPrefs()).name === 'Ravi' && (await ask.count()) === 0, tag(`the first name is stored in prefs (${(await storedPrefs()).name})`));
+  const weekLink = await copied();
+  check(weekLink.startsWith(`${SITE}/s/read/index.html?k=week&n=Ravi&`) && weekLink.endsWith('&ref=share-week-copy'), tag(`the week's Copy link names Ravi and goes through /s/read/ (${weekLink})`));
   check((await sheet.locator('h2').textContent()).includes('Share your week'), tag('Share your week opens the sheet'));
   check((await page.getByTestId('share-format-story').getAttribute('aria-checked')) === 'true', tag('the week opens as a story'));
   await save('story', [1080, 1920], 'week');
@@ -1256,15 +1333,280 @@ async function checkShare(browser, w) {
   await fits('week');
   await closes(weekShare, 'week');
 
-  // The quote of the day, from the Library.
+  // The quote of the day, from the Library, offline: the card still draws and Copy link still works.
   await page.goto(BASE + '/');
   const quoteShare = page.getByTestId('quote-share');
   await quoteShare.waitFor();
+  // Opened once online first: this smoke blocks the service worker, which is what keeps the sheet's code offline for readers.
   await quoteShare.click();
   await sheet.waitFor();
   await drawn();
+  await page.keyboard.press('Escape');
+  await sheet.waitFor({ state: 'detached', timeout: 5000 }).catch(() => {});
+  await ctx.setOffline(true);
+  await quoteShare.click();
+  await sheet.waitFor();
+  await drawn();
+  check((await page.getByTestId('share-name-ask').count()) === 0, tag('the name is asked only once'));
+  const statusOffline = ((await page.getByTestId('share-status').textContent()) || '').trim();
+  check(!/did not draw/.test(statusOffline), tag(`offline, the card still draws (${statusOffline || 'ready'})`));
+  const dayLink = await copied();
+  check(dayLink === `${SITE}/s/read/index.html?k=quote&n=Ravi&ref=share-quote-copy`, tag(`offline, Copy link works; a quote with no lesson links to the starter through /s/read/ (${dayLink})`));
+  await ctx.setOffline(false);
   check((await page.getByTestId('share-copy').count()) === 1 && (await page.getByTestId('share-facebook').count()) === 1, tag('the quote of the day opens the sheet with Copy link and Facebook'));
   await closes(quoteShare, 'quote of the day');
+
+  check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+  await ctx.close();
+}
+
+// Invite cards. Sample names and numbers, synthetic, for the smoke only (the PNGs are saved as sample-*).
+const CARD_URL = 'https://d38xyhaonwcjz3.cloudfront.net/s/read/?k=streak&n=Asha&d=30&ref=share-streak-story';
+const CARD_HOOK = 'Why did the Stoics say a ruined dinner party is none of your business?';
+const CARD_SAMPLES = [
+  {
+    name: 'badge-streak', layout: 'brag', gap: 'Asha is 30 days ahead.', win: '30 days in a row.',
+    card: { kind: 'badge', badgeId: 'streak-30', name: '30 day streak', description: 'Read on 30 days in a row.', streakDays: 30, facts: [{ value: '30', label: 'day streak' }, { value: '112', label: 'lessons' }, { value: '9,840', label: 'XP' }] },
+    invite: { url: CARD_URL, name: 'Asha' },
+  },
+  {
+    name: 'badge-module', layout: 'brag', gap: 'Asha is 48 lessons ahead.', win: 'Finished Stoicism.',
+    card: { kind: 'badge', badgeId: 'module-stoicism', name: 'Finished Stoicism', description: 'Read every lesson of Stoicism.', moduleId: 'stoicism', facts: [{ value: '48', label: 'lessons' }, { value: '11', label: 'days' }, { value: '312', label: 'minutes' }] },
+    invite: { url: CARD_URL.replace('/s/read/', '/s/finished-stoicism/'), name: 'Asha Rao', address: 'polymind.app/r/asha' },
+  },
+  {
+    name: 'week', layout: 'brag', gap: 'A Polymind reader is 9 days ahead.', win: '6 days, 14 lessons.',
+    card: { kind: 'week', label: 'Week 49 · 1–7 Dec', lessons: 14, minutes: 96, streak: 9, xpByDay: [120, 80, 0, 200, 150, 90, 60] },
+    invite: { url: CARD_URL, name: null },
+  },
+  {
+    name: 'league', layout: 'brag', gap: 'Asha is 1,640 XP ahead.', win: '2nd in Brass league.',
+    card: { kind: 'league', tierName: 'Brass', rank: 2, podium: [{ name: 'Ravi', xp: 1820, you: false }, { name: 'Asha', xp: 1640, you: true }, { name: 'Mei', xp: 1210, you: false }] },
+    invite: { url: CARD_URL, name: 'Asha', startMinutes: 3 },
+  },
+  {
+    name: 'quote-hook', layout: 'hook',
+    card: { kind: 'quote', text: 'You have power over your mind, not outside events.', source: 'The Dichotomy of Control', moduleId: 'stoicism', lessonId: 'stoic-003', hook: CARD_HOOK },
+    invite: { url: CARD_URL.replace('/s/read/', '/s/finished-stoicism/').replace('k=streak', 'k=quote&l=stoic-003'), name: 'Asha', startMinutes: 4 },
+  },
+  {
+    name: 'quote-full', layout: 'quote',
+    card: { kind: 'quote', text: 'You have power over your mind, not outside events. Realize this, and you will find strength.', author: 'Marcus Aurelius', source: 'Stoicism', moduleId: 'stoicism', lessonId: 'stoic-003' },
+    invite: { url: CARD_URL, name: 'Asha', address: 'polymind.app/r/asha' },
+  },
+];
+
+/**
+ * Every invite card kind at story, post and link size, drawn through the app's own path (cardHtml, loadPlates,
+ * drawPng, reached through the __shareTest seam in share/draw.ts): the PNG's size, the QR code (decoded back to the
+ * link where Chrome can), the printed address only when given, the gap line, the start line and the hook layout.
+ */
+async function checkCards(browser) {
+  const tag = (msg) => `[cards] ${msg}`;
+  const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, serviceWorkers: 'block', reducedMotion: 'reduce' });
+  await ctx.addInitScript(() => { window.__shareTest = true; });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+  await page.goto(BASE + '/');
+  // Opening any share sheet loads the share chunk, which hands the seam its functions.
+  await page.getByTestId('quote-share').click();
+  await page.getByTestId('share-sheet').waitFor();
+  const seam = await page.waitForFunction(() => typeof window.__shareTest === 'object', null, { timeout: 15000 }).then(() => true, () => false);
+  check(seam, tag('the share chunk exposes the draw path to the smoke'));
+  await page.keyboard.press('Escape');
+  if (!seam) { await ctx.close(); return; }
+  const outDir = SHOTS && path.join(SHOTS);
+  if (outDir) fs.mkdirSync(outDir, { recursive: true });
+  const SIZE = { story: [1080, 1920], post: [1080, 1080], link: [1200, 630] };
+  const norm = (t) => (t || '').replace(/\s+/g, ' ').trim();
+
+  for (const s of CARD_SAMPLES) {
+    for (const format of ['story', 'post', 'link']) {
+      const r = await page.evaluate(async ({ card, invite, format }) => {
+        const { cardHtml, drawPng, loadPlates } = window.__shareTest;
+        const html = cardHtml(card, format, await loadPlates(card, format), new Date(), invite);
+        const host = document.createElement('div');
+        host.style.cssText = 'position:fixed;left:-5000px;top:0';
+        host.innerHTML = html;
+        document.body.append(host);
+        const text = (sel) => host.querySelector(sel)?.textContent ?? null;
+        const dom = {
+          qr: host.querySelectorAll('svg[data-qr]').length,
+          address: text('[data-address]'),
+          gap: text('[data-gap]'),
+          win: text('[data-win]'),
+          start: text('[data-start]'),
+          hook: text('[data-hook]'),
+          context: text('[data-context]'),
+          all: host.textContent,
+          bare: (() => { const b = document.createElement('div'); b.innerHTML = cardHtml(card, format, {}, new Date()); return b.querySelectorAll('svg[data-qr]').length; })(),
+        };
+        host.remove();
+        const blob = await drawPng(html, format);
+        let decoded = null;
+        if ('BarcodeDetector' in window) {
+          try {
+            const found = await new window.BarcodeDetector({ formats: ['qr_code'] }).detect(await createImageBitmap(blob));
+            decoded = found.map((b) => b.rawValue);
+          } catch { decoded = null; }
+        }
+        const bytes = new Uint8Array(await blob.arrayBuffer());
+        let bin = '';
+        for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+        return { dom, decoded, png: btoa(bin) };
+      }, { card: s.card, invite: s.invite, format });
+
+      const name = `${s.name} ${format}`;
+      const buf = Buffer.from(r.png, 'base64');
+      const size = buf.slice(1, 4).toString() === 'PNG' ? [buf.readUInt32BE(16), buf.readUInt32BE(20)] : null;
+      check(size && size[0] === SIZE[format][0] && size[1] === SIZE[format][1], tag(`${name}: a ${SIZE[format].join('x')} PNG (${size ? size.join('x') : 'not a PNG'})`));
+      if (outDir) fs.writeFileSync(path.join(outDir, `sample-${s.name}-${format}.png`), buf);
+      const d = r.dom;
+      check(d.qr === 1, tag(`${name}: prints one QR code (${d.qr})`));
+      if (r.decoded) check(r.decoded.includes(s.invite.url), tag(`${name}: the QR code reads back as the invite link (${r.decoded.join(', ') || 'nothing found'})`));
+      check(d.bare === 0, tag(`${name}: without an invite the card prints no QR code`));
+      check(s.invite.address ? norm(d.address) === s.invite.address : d.address === null && !d.all.includes('polymind.app'), tag(`${name}: the printed address ${s.invite.address ? 'is there' : 'is absent'} (${d.address})`));
+      const mins = s.invite.startMinutes || 3;
+      if (s.layout === 'brag') {
+        check(norm(d.gap) === s.gap, tag(`${name}: the gap line reads "${s.gap}" (${norm(d.gap)})`));
+        check(norm(d.win) === s.win, tag(`${name}: the win reads "${s.win}" (${norm(d.win)})`));
+        check(norm(d.start) === `Start yours in ${mins} minutes.`, tag(`${name}: the start line (${norm(d.start)})`));
+        check(!/Asha Rao/.test(d.all), tag(`${name}: only the first name is printed`));
+      } else if (s.layout === 'hook') {
+        check(norm(d.hook) === CARD_HOOK, tag(`${name}: the hook is the headline (${norm(d.hook)})`));
+        check(norm(d.start) === `The answer: ${mins} minutes on Polymind`, tag(`${name}: the answer line (${norm(d.start)})`));
+        check(norm(d.context).includes('The Dichotomy of Control'), tag(`${name}: the lesson is named small (${norm(d.context)})`));
+        check(!d.all.includes(s.card.text), tag(`${name}: the full quote stays off a cliffhanger`));
+        check(d.gap === null, tag(`${name}: a cliffhanger has no gap line`));
+      } else {
+        check(d.hook === null && d.all.includes('You have power over your mind'), tag(`${name}: a quote without a hook keeps the full quote`));
+        check(norm(d.start) === `Read the lesson in ${mins} minutes.`, tag(`${name}: the start line (${norm(d.start)})`));
+      }
+    }
+  }
+  check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+  await ctx.close();
+}
+
+/**
+ * Invite links: a share page with a query lands on a lesson with a one-line banner that names the sharer's lead.
+ * The starter lesson for brag-and-gap invites, the exact lesson at its first card for a cliffhanger. Names are one
+ * word of at most 20 characters and render as text; bad numbers fall back to "sent you this lesson"; a missing
+ * lesson or module opens the starter; a returning reader sees no "Day 1"; old share pages still open the module.
+ */
+async function checkInvite(browser, w) {
+  const tag = (msg) => `[${w.name} invite] ${msg}`;
+  const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce' });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+  page.on('dialog', (d) => { errors.push(`dialog: ${d.message()}`); d.dismiss().catch(() => {}); });
+  await page.goto(BASE + '/');
+  await setPrefs(page, { autoNext: false });
+
+  const banner = page.getByTestId('invite-banner');
+  const fresh = async (seed) => {
+    await page.goto(BASE + '/privacy');
+    await page.evaluate((s) => {
+      const prefs = localStorage.getItem('gyanmarg-user');
+      localStorage.clear();
+      sessionStorage.clear();
+      if (prefs) localStorage.setItem('gyanmarg-user', prefs);
+      if (s) localStorage.setItem('gyanmarg-progress', s);
+    }, seed || null);
+  };
+  /** Opens an invite and returns where it landed and the banner's text. */
+  const land = async (url, expectPath, seed) => {
+    await fresh(seed);
+    await page.goto(BASE + url);
+    await page.waitForURL((u) => u.pathname === expectPath, { timeout: 10000 }).catch(() => {});
+    await page.locator('h1').first().waitFor({ timeout: 10000 }).catch(() => {});
+    await banner.waitFor({ timeout: 5000 }).catch(() => {});
+    const at = new URL(page.url()).pathname;
+    const text = (await banner.count()) ? (await page.getByTestId('invite-banner-text').textContent()).trim() : null;
+    return { at, text };
+  };
+  const expectLanding = async (url, expectPath, expectText, name, seed) => {
+    const { at, text } = await land(url, expectPath, seed);
+    check(at === expectPath && text === expectText, tag(`${name}: ${url} lands on ${expectPath} with "${expectText}" (at ${at}, "${text}")`));
+    return text;
+  };
+
+  // Brag-and-gap: the starter lesson, with the gap.
+  await expectLanding('/s/read/?k=streak&n=Asha&d=30&ref=share-streak-whatsapp', '/m/wealth-building/wb-5', 'Asha is 30 days ahead. Day 1 starts now.', 'streak invite');
+  const overlap = await page.evaluate(() => {
+    const el = document.querySelector('[data-testid="invite-banner"]');
+    if (!el) return { bannerBottom: null, textTop: null, position: 'missing' };
+    const b = el.getBoundingClientRect();
+    const texts = [...document.querySelectorAll('h1, h2, p')].filter((e) => !el.contains(e) && e.getBoundingClientRect().height > 0 && e.getBoundingClientRect().top >= b.top);
+    const first = texts[0]?.getBoundingClientRect();
+    return { bannerBottom: Math.round(b.bottom), textTop: first ? Math.round(first.top) : null, position: getComputedStyle(el).position };
+  });
+  check(overlap.textTop !== null && overlap.textTop >= overlap.bannerBottom && overlap.position !== 'fixed' && overlap.position !== 'absolute', tag(`the banner sits above the lesson text, never over it (banner ends ${overlap.bannerBottom}, text starts ${overlap.textTop}, ${overlap.position})`));
+  const height = await banner.evaluate((el) => Math.round(el.getBoundingClientRect().height)).catch(() => null);
+  check(height !== null && height <= 72, tag(`the banner is one short band (${height}px)`));
+  await page.locator('#app-loader').waitFor({ state: 'detached', timeout: 10000 }).catch(() => {});
+  await shot(page, w.name, 'invite-banner');
+  const dismiss = page.getByTestId('invite-dismiss');
+  const dbox = await dismiss.boundingBox({ timeout: 2000 }).catch(() => null);
+  check(dbox && dbox.width >= 44 && dbox.height >= 44, tag(`the dismiss button is at least 44px (${dbox ? `${Math.round(dbox.width)}x${Math.round(dbox.height)}` : 'none'})`));
+  if (dbox) await dismiss.click();
+  check(Boolean(dbox) && (await banner.count()) === 0, tag('the banner dismisses'));
+  await page.reload();
+  await page.locator('h1').first().waitFor();
+  await page.waitForTimeout(300);
+  check((await banner.count()) === 0, tag('a dismissed banner stays gone on reload'));
+
+  // Cliffhanger: the exact lesson, at its first card.
+  await expectLanding('/s/finished-stoicism/?k=quote&l=stoic-003&n=Asha', '/m/stoicism/stoic-003', 'Asha sent you this idea. The answer is a few cards in.', 'cliffhanger');
+  const top = await page.evaluate(() => ({ scroll: document.querySelector('.reel-scroller')?.scrollTop ?? 0, card: new URL(location.href).searchParams.get('card') }));
+  check(top.scroll === 0 && !top.card, tag(`the cliffhanger opens at the first card (scrollTop ${top.scroll}, card ${top.card})`));
+  await page.locator('#app-loader').waitFor({ state: 'detached', timeout: 10000 }).catch(() => {});
+  await shot(page, w.name, 'invite-cliffhanger');
+  // The same through the file name S3 serves, as inviteUrl writes it.
+  await expectLanding('/s/finished-stoicism/index.html?k=quote&l=stoic-003&n=Asha', '/m/stoicism/stoic-003', 'Asha sent you this idea. The answer is a few cards in.', 'cliffhanger via index.html');
+
+  // Review focus 1: names.
+  await expectLanding(`/s/read/index.html?k=streak&n=${encodeURIComponent('  José María 🌟 the third')}&d=30`, '/m/wealth-building/wb-5', 'José is 30 days ahead. Day 1 starts now.', 'a name with spaces and accents shows its first word');
+  await expectLanding(`/s/read/index.html?k=streak&n=${encodeURIComponent('🌟🌟 star')}&d=30`, '/m/wealth-building/wb-5', '🌟🌟 is 30 days ahead. Day 1 starts now.', 'an emoji name');
+  await expectLanding('/s/read/index.html?k=streak&n=Bartholomewabcdefghijklmnopqrstuvwxyz1234&d=30', '/m/wealth-building/wb-5', 'Bartholomewabcdefghi is 30 days ahead. Day 1 starts now.', 'a 40-character name is cut to 20');
+  const xss = await land(`/s/read/index.html?k=streak&n=${encodeURIComponent('<img src=x onerror=alert(1)>')}&d=30`, '/m/wealth-building/wb-5');
+  const injected = await banner.locator('img, script').count().catch(() => 0);
+  check(Boolean(xss.text) && !/[<>]/.test(xss.text) && injected === 0, tag(`a name with markup renders as plain text (${xss.text})`));
+
+  // Review focus 2: numbers.
+  for (const [q, expect] of [
+    ['k=streak&n=Asha', 'Asha sent you this lesson.'],
+    ['k=streak&n=Asha&d=0', 'Asha sent you this lesson.'],
+    ['k=streak&n=Asha&d=-5', 'Asha sent you this lesson.'],
+    ['k=streak&n=Asha&d=abc', 'Asha sent you this lesson.'],
+    ['k=week&n=Asha&d=NaN&ls=Infinity', 'Asha sent you this lesson.'],
+    ['k=streak&d=abc', 'Someone sent you this lesson.'],
+    ['k=streak&d=30', 'A Polymind reader is 30 days ahead. Day 1 starts now.'],
+    ['k=week&n=Asha&ls=14', 'Asha is 14 lessons ahead. Lesson 1 starts now.'],
+    ['k=streak&n=Asha&d=1', 'Asha is 1 day ahead. Day 1 starts now.'],
+  ]) {
+    const text = await expectLanding(`/s/read/index.html?${q}`, '/m/wealth-building/wb-5', expect, 'numbers');
+    check(!/NaN|\b0 days|-\d/.test(text || ''), tag(`no NaN, 0 or negative in the banner (${q})`));
+  }
+
+  // Review focus 3: a lesson or module that is gone opens the starter, with the banner.
+  await expectLanding('/s/finished-stoicism/?k=quote&l=stoic-999&n=Asha', '/m/wealth-building/wb-5', 'Asha sent you this lesson.', 'a missing lesson');
+  await expectLanding('/s/read/?k=badge&m=no-such-module&ls=12&n=Asha', '/m/wealth-building/wb-5', 'Asha is 12 lessons ahead. Lesson 1 starts now.', 'a missing module');
+
+  // Review focus 4: a returning reader sees the same lesson without "Day 1".
+  await expectLanding('/s/read/?k=streak&n=Asha&d=30', '/m/wealth-building/wb-5', 'Asha is 30 days ahead.', 'a returning reader', seededProgress());
+  await expectLanding('/s/finished-stoicism/?k=quote&l=stoic-003&n=Asha', '/m/stoicism/stoic-003', 'Asha sent you this idea. The answer is a few cards in.', 'a returning reader, cliffhanger', seededProgress());
+
+  // Old share pages, with no query, still open the module or the Library.
+  for (const [from, to] of [['/s/finished-stoicism/index.html', '/m/stoicism'], ['/s/finished-stoicism/', '/m/stoicism'], ['/s/read/index.html', '/']]) {
+    await fresh();
+    await page.goto(BASE + from);
+    await page.waitForURL((u) => u.pathname === to, { timeout: 10000 }).catch(() => {});
+    await page.waitForTimeout(300);
+    check(new URL(page.url()).pathname === to && (await banner.count()) === 0, tag(`an old share link ${from} still lands on ${to} with no banner (at ${new URL(page.url()).pathname})`));
+  }
 
   check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
   await ctx.close();
@@ -1367,6 +1709,12 @@ async function checkFirstRun(browser, w) {
 
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome' });
+  if (ONLY_INVITE) {
+    for (const w of [WIDTHS[0], { ...WIDTHS[1], name: 'phone375', viewport: { width: 375, height: 812 } }]) await checkInvite(browser, w);
+    await browser.close();
+    console.log(failures ? `${failures} FAILED` : 'smoke passed');
+    process.exit(failures ? 1 : 0);
+  }
   if (ONLY_FIRSTRUN) {
     for (const w of [WIDTHS[0], { ...WIDTHS[1], name: 'phone375', viewport: { width: 375, height: 812 } }]) await checkFirstRun(browser, w);
     await browser.close();
@@ -1393,10 +1741,18 @@ async function checkFirstRun(browser, w) {
   }
   if (ONLY_SHARE) {
     for (const w of [WIDTHS[0], { ...WIDTHS[1], name: 'phone375', viewport: { width: 375, height: 812 } }]) await checkShare(browser, w);
+    await checkCards(browser);
     await browser.close();
     console.log(failures ? `${failures} FAILED` : 'smoke passed');
     process.exit(failures ? 1 : 0);
   }
+  if (ONLY_CARDS) {
+    await checkCards(browser);
+    await browser.close();
+    console.log(failures ? `${failures} FAILED` : 'smoke passed');
+    process.exit(failures ? 1 : 0);
+  }
+  if (!ONLY_MODES && !ONLY_YOU && !ONLY_LIBRARY) await checkCards(browser);
   if (!ONLY_MODES && !ONLY_YOU) await checkLibrary(browser);
   if (ONLY_LIBRARY) {
     await browser.close();

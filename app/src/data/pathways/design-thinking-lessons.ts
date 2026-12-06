@@ -54,64 +54,51 @@ You'll move from abstract theory to concrete practice, building real solutions t
     duration: 12,
     xpReward: 75,
     content: {
-      overview: 'Learn Don Norman\'s fundamental principles of good design through everyday objects.',
-      mainContent: `# The Design of Everyday Things
+      overview: 'Learn the basic principles that make everyday objects easy or hard to use, through things you handle every day.',
+      mainContent: `# Why Some Things Are Easy to Use
 
-Don Norman's classic work reveals that when things are hard to use, it's usually not your fault — it's bad design.
+When you push a door that should be pulled, it is usually not your fault. The door gave you the wrong message. Designers use a few ideas to get those messages right; the designer Don Norman made several of these terms popular.
 
 ## Affordances
 
-An **affordance** is what an object suggests you can do with it.
+An **affordance** is what an object lets you do with it.
 
-- A button affords pushing
-- A handle affords pulling
-- A flat surface affords placing things on it
+- A flat plate on a door can only be pushed
+- A handle can be pulled
+- A chair seat invites you to sit
 
-**Good design** makes affordances obvious. **Bad design** requires instructions or labels.
+Good design makes the possible actions obvious without a label.
 
 ## Signifiers
 
-**Signifiers** communicate where and how to interact:
-- Push/Pull signs on doors
-- Clickable blue underlined text
-- Raised edges showing where to grip
+A **signifier** shows where and how to act:
+- A "Push" sign on the bank door
+- Underlined blue text you can tap
+- Ridges on a pressure cooker lid showing where to grip
 
 ## Mapping
 
-**Natural mapping** creates intuitive relationships:
-- Light switches arranged like the lights they control
-- Stove knobs positioned to match burner layout
-- Car door locks that visually correspond to doors
+**Mapping** is how controls line up with what they control. Think of the row of six identical switches on a switchboard in many Indian homes. Everyone has flicked three wrong ones before the fan comes on. Switches laid out in the same pattern as the lights and fans they control need no guessing. The same goes for stove knobs placed to match the burners.
 
 ## Feedback
 
-Systems must provide **immediate, clear feedback**:
-- Click sounds on keyboards
-- Progress bars on downloads
-- Error messages when something fails
+Every action needs a quick, clear response:
+- The lift button lights up when pressed
+- A payment app shows a tick and plays a sound when money is sent
+- A form says exactly which field is wrong
 
-## Conceptual Models
+Without feedback, people press again, and again.
 
-Users form **mental models** of how things work. Good design helps users build accurate models through:
-- Visible structure
-- Consistent behavior
-- Clear cause-and-effect
+## Mental Models and Constraints
 
-## The Gulf of Execution
+People build a picture in their heads of how a thing works. Good design keeps that picture right, and blocks wrong actions: a SIM tray fits only one way.
 
-The gap between your goal and knowing how to achieve it. Reduce it by:
-- Making actions visible and discoverable
-- Using constraints to guide correct actions
-- Providing clear feedback
+## Two Gaps to Close
 
-## The Gulf of Evaluation
-
-The gap between what happened and understanding it. Reduce it by:
-- Showing system status clearly
-- Using appropriate signifiers
-- Matching the real world`,
-      keyTakeaway: 'Good design makes the right actions obvious, provides clear feedback, and helps users build accurate mental models.',
-      actionItem: 'Find one poorly designed object in your environment. Identify which principle it violates (affordances, signifiers, mapping, or feedback). Sketch a better design.'
+- **Knowing what to do:** the gap between your goal and the action. Close it with visible controls and clear signifiers
+- **Knowing what happened:** the gap between the action and understanding the result. Close it with clear status and feedback`,
+      keyTakeaway: 'Easy-to-use objects make the right action obvious, give quick feedback, and help people form an accurate picture of how they work.',
+      actionItem: 'Find one confusing object at home or work. Name which idea it breaks (affordance, signifier, mapping, feedback or constraint) and sketch a better version.'
     }
   },
   {

@@ -1,5 +1,5 @@
 import { lazy } from 'react';
-import { BrowserRouter, Navigate, Route, Routes, useParams } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom';
 import { ErrorBoundary } from '@/components/atoms/ErrorBoundary';
 import { NotFound } from '@/screens/NotFound';
 import { Shell } from './Shell';
@@ -10,6 +10,7 @@ const Reader = lazy(() => import('@/screens/Reader').then((m) => ({ default: m.R
 const You = lazy(() => import('@/screens/You').then((m) => ({ default: m.You })));
 const Settings = lazy(() => import('@/screens/Settings').then((m) => ({ default: m.Settings })));
 const PrivacyPolicy = lazy(() => import('@/screens/PrivacyPolicy').then((m) => ({ default: m.PrivacyPolicy })));
+const Invite = lazy(() => import('@/screens/Invite').then((m) => ({ default: m.Invite })));
 const TermsOfService = lazy(() => import('@/screens/TermsOfService').then((m) => ({ default: m.TermsOfService })));
 
 const REDIRECTS: Record<string, string> = {
@@ -32,10 +33,21 @@ function LegacyLink() {
   return <Navigate to={lessonId ? `/m/${moduleId}/${lessonId}` : `/m/${moduleId}`} replace />;
 }
 
-/** A share page (`/s/finished-<module>/`, `/s/read/`) answered by an older service worker with the app shell instead of the static page. */
+/**
+ * A share page (`/s/finished-<module>/`, `/s/read/`) answered by the app shell instead of the static page (an older
+ * service worker, or a host without the file). With a query it is an invite and goes on to `/invite`, as the static
+ * page would send it; without one it opens the module or the Library.
+ */
 function ShareLink() {
   const { slug = '' } = useParams();
-  return <Navigate to={slug.startsWith('finished-') ? `/m/${slug.slice('finished-'.length)}` : '/'} replace />;
+  const { search, hash } = useLocation();
+  const moduleId = slug.startsWith('finished-') ? slug.slice('finished-'.length) : '';
+  if (search.length > 1) {
+    const q = new URLSearchParams(search);
+    if (moduleId && !q.has('m')) q.set('m', moduleId);
+    return <Navigate to={`/invite?${q.toString()}${hash}`} replace />;
+  }
+  return <Navigate to={moduleId ? `/m/${moduleId}` : '/'} replace />;
 }
 
 export function App() {
@@ -55,6 +67,8 @@ export function App() {
             <Route path="/" element={<Library />} />
             <Route path="/m/:moduleId" element={<Module />} />
             <Route path="/m/:moduleId/:lessonId" element={<Reader />} />
+            <Route path="/invite" element={<Invite />} />
+            <Route path="/r/:name" element={<Invite />} />
             <Route path="/you" element={<You />} />
             <Route path="/settings/*" element={<Settings />} />
             <Route path="/privacy" element={<PrivacyPolicy />} />
