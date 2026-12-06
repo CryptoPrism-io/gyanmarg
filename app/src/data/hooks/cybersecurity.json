@@ -12,7 +12,7 @@
   "cyber-013": "Why split a network into smaller pieces?",
   "cyber-014": "One system raises the alarm, the other stops the attack. What's the difference?",
   "cyber-015": "No single control keeps a network safe. What does?",
-  "cyber-017": "What does cryptography promise beyond keeping secrets?",
+  "cyber-017": "What does cryptography promise beyond keeping data private?",
   "cyber-018": "One key locks and unlocks. What's the catch?",
   "cyber-019": "How can you share a public key with everyone and still keep messages private?",
   "cyber-020": "How do you know a public key really belongs to who it claims?",
