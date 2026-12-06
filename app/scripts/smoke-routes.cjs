@@ -1270,7 +1270,9 @@ async function checkShare(browser, w) {
   check(copyOn === `${savedLink}&ref=share-quote-copy`, tag(`Copy link is the invite link with ref=share-quote-copy (${copyOn})`));
   const qrOn = await preview.getAttribute('data-invite-url');
   check(qrOn === `${savedLink}&ref=share-quote-qr` && (await preview.getAttribute('data-invite-name')) === 'Asha', tag(`the card's QR carries the same invite with ref=share-quote-qr and the name Asha (${qrOn})`));
-  check((await page.getByTestId('share-tease').count()) === 0, tag('a quote whose lesson has no hook offers only the full quote'));
+  // stoic-001 has a reviewed hook in data/hooks/stoicism.json, so the sheet offers Tease it.
+  await page.getByTestId('share-tease').waitFor({ timeout: 5000 }).catch(() => {});
+  check((await page.getByTestId('share-tease').count()) === 1, tag('a quote whose lesson has a reviewed hook offers Tease it'));
   if (await nameSwitch.count()) await nameSwitch.click();
   const copyOff = await copied();
   check(copyOff === `${SITE}/s/finished-stoicism/index.html?k=quote&m=stoicism&l=stoic-001&ref=share-quote-copy`, tag(`with the name off, Copy link has no n= (${copyOff})`));
