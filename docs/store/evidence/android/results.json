@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-07T06:16:27.108Z",
+  "ranAt": "2026-12-07T06:38:21.767Z",
   "device": "sdk_gphone64_arm64",
   "android": "17",
   "results": [
@@ -156,12 +156,12 @@
     {
       "name": "share opens the phone share sheet",
       "ok": true,
-      "detail": "topResumedActivity=ActivityRecord{229059226 u0 com.android.intentresolver/.ChooserActivityLauncher t88}"
+      "detail": "topResumedActivity=ActivityRecord{68578552 u0 com.android.intentresolver/.ChooserActivityLauncher t95}"
     },
     {
       "name": "an outside link opens in the browser, not in the app",
       "ok": true,
-      "detail": "topResumedActivity=ActivityRecord{82654451 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity t"
+      "detail": "topResumedActivity=ActivityRecord{127802208 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity "
     },
     {
       "name": "no page errors",

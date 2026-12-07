@@ -9,6 +9,7 @@
     "build:mobile": "tsc -b && VITE_ASSET_BASE= vite build --mode mobile && cap sync",
     "cap:android": "npm run build:mobile && cap run android",
     "cap:ios": "npm run build:mobile && cap run ios",
+    "release:android": "npm run build:mobile && cd android && ./gradlew bundleRelease",
     "lint": "eslint .",
     "preview": "vite preview"
   },

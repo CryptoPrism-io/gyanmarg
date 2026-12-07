@@ -1,6 +1,6 @@
 # Google Play submission checklist for Polymind
 
-From account creation to release. Package name `com.trinetry.polymind` (`app/capacitor.config.ts:4`, `app/android/app/build.gradle:19`). Version 1.0.0, version code 1 (`build.gradle:21-22`). Paths are relative to the worktree root.
+From account creation to release. Package name `com.trinetry.polymind` (`app/capacitor.config.ts:4`, `app/android/app/build.gradle:19`). Version 0.1.0, version code 1 (`build.gradle:21-22`). Paths are relative to the worktree root.
 
 Store rules below were read on the official Google pages on 2026-12-06. Each rule has its link. Rules change. Read the page again on the day you submit.
 

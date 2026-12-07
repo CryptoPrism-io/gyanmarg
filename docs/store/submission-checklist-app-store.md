@@ -20,7 +20,7 @@ Version 1 has no account, no sync and no league. So the main path below has no S
 ## State of the iOS app today
 
 - The iOS project exists at `app/ios`. It has not been built or run. Nothing in this file has been tested on an iPhone.
-- Bundle ID `com.trinetry.polymind`, version 1.0.0, build 1, iOS 16.0 or later (`app/ios/App/App.xcodeproj/project.pbxproj:304`, `:302`, `:295`, `:297`).
+- Bundle ID `com.trinetry.polymind`, version 0.1.0, build 1, iOS 16.0 or later (`app/ios/App/App.xcodeproj/project.pbxproj:304`, `:302`, `:295`, `:297`).
 - The project targets iPhone and iPad (`TARGETED_DEVICE_FAMILY = "1,2"`, `project.pbxproj:308`, `:329`).
 - Plugins are linked with Swift Package Manager (`app/ios/App/CapApp-SPM/Package.swift`). The sign-in plugin is in that list. It brings the Facebook SDK and Google Sign-In into the app (`app/node_modules/@capgo/capacitor-social-login/Package.swift:15-17`). Version 1 never calls them.
 - The plugin README says Capacitor 9 needs iOS 16 or later and Xcode 27 (`app/node_modules/@capgo/capacitor-social-login/README.md:79`). You need a Mac with that Xcode.

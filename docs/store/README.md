@@ -17,7 +17,7 @@ Version 1 of the mobile app ships without sign-in.
 
 - The mobile build leaves out the Firebase values and `VITE_POLYMIND_API_URL`. So `isSyncConfigured` is false (`app/src/sync/session.ts:25-27`) and the app hides sign-in and sync.
 - No account is created. Nothing is sent to the Polymind API. Analytics is off, because the mobile build has no `VITE_ANALYTICS`.
-- App ID `com.trinetry.polymind`, version 1.0.0. Android targets SDK 37 and needs SDK 26 or later. iOS needs 16 or later.
+- App ID `com.trinetry.polymind`, version 0.1.0. Android targets SDK 37 and needs SDK 26 or later. iOS needs 16 or later.
 
 Sign-in, sync and the weekly league are version 2. Each file keeps its version 2 material in a section of its own.
 
@@ -123,3 +123,24 @@ These only matter when sign-in is on. They stay in the version 2 sections.
 6. How many days do deleted records stay in backups?
 7. Has anyone read Google's data disclosure page for the Firebase and Google sign-in SDKs?
 8. The API CORS fix for the app's web view origin. It was a blocker in the first draft. It is a version 2 step now.
+
+## Releasing
+
+One branch holds the code for the website and both apps. A release is marked with a tag, one per platform, on the commit the upload file was built from.
+
+| Platform | Tag | Version lives in |
+|---|---|---|
+| Android | `android-v0.1.0` | `versionName` and `versionCode` in `app/android/app/build.gradle` |
+| iPhone | `ios-v0.1.0` | `MARKETING_VERSION` and `CURRENT_PROJECT_VERSION` in `app/ios/App/App.xcodeproj/project.pbxproj` |
+
+Steps for a release:
+
+1. Raise the version. Google needs a higher `versionCode` for every upload, and Apple a higher build number for every upload of the same version.
+2. From `app/`: `npm run release:android`. The signed bundle is `app/android/app/build/outputs/bundle/release/app-release.aab`.
+3. Run the checks: `node scripts/native-check.mjs android/app/build/outputs/apk/debug/app-debug.apk` and `node scripts/native-check-ios.mjs "iPhone 18 Pro"`.
+4. Upload to the store's test track first (Play internal testing, TestFlight), then promote the same file.
+5. Tag the commit and push the tag: `git tag -a android-v0.1.0 -m "Android 0.1.0" && git push origin android-v0.1.0`.
+
+A fix to a version that is already in a store starts from its tag on a short branch, gets a new patch version and tag, and is merged back.
+
+Merging to `master` deploys the website at once. The apps change only when a new file is uploaded to a store.

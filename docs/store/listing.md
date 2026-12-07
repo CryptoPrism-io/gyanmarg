@@ -35,7 +35,7 @@ When sign-in is turned on in a later version, add the sign-in paragraph back. It
 | No sign-in in this build | `isSyncConfigured` is false when the Firebase values and the API address are left out (`app/src/sync/session.ts:25-27`). They are commented out in `app/.env.mobile.local`. Measured: "sign-in is hidden in the v1 build" (`results.json`). |
 | No ads, no payments, no push | `app/package.json` has no ad, billing or push package. But see the note on the advertising ID below. |
 | Publisher name and address | `app/src/screens/PrivacyPolicy.tsx:22` |
-| App ID `com.trinetry.polymind`, version 1.0.0 | `app/capacitor.config.ts:4`, `app/android/app/build.gradle:19-22` |
+| App ID `com.trinetry.polymind`, version 0.1.0 | `app/capacitor.config.ts:4`, `app/android/app/build.gradle:19-22` |
 
 Note: `CLAUDE.md` also has a stale heading that says "76 modules, 37 available". The generated index says 72 are readable. Use 72.
 
