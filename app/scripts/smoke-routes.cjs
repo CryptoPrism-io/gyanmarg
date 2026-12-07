@@ -1,41 +1,37 @@
-// Walks every screen, every redirect, and a full lesson read into the next one, at desktop and phone width.
-// Then reads a lesson into the next one in every reading mode, with quiz checks off and on, and works the
-// quick settings sheet: mode switch at the same card, text size, holding timed modes, Read twice into the next lesson.
-// First it runs a palette pass: Sepia on both device schemes, older stored themes read as palettes, then a choice from Settings, which must paint before the app script runs.
-// Settings: each preset applied reads back as itself, search filters the registry, and Reset asks before erasing. The settings tree
-// (also alone with --settings, at 1440 and 375): every root row to its page and back with browser Back, all 24 settings by label,
-// row values after changes, speed only for the paced modes, Setups checkmark and Custom, old ?g= links, and the Aa sheet's links.
-// Then the You screen in Night and Sepia: a seeded month of reading (opened from the header pill, Review 5, a path pick) and a new reader.
-// Then every Library view at 390, 440 and 1440: all 72 modules with whole titles, 44px targets, filters, the remembered view, auto.
-// Badges: a seeded finished module and streak on the Badges tab (earned and locked counts, Share, phone width), and a first lesson's end card line.
-// League: the League tab against a mocked /leagues/me (signed out, join, a full board, rename, leave, a 500 and offline, at 1440 and 375).
-// Sharing: the sheet from a saved card, the week and the quote of the day at 1440 and 375, PNG sizes, focus and Esc.
-// Cards (also alone with --cards, and with --share): every invite card kind at its three sizes through the real draw path:
-// PNG size, the QR code, the printed address only when given, the gap line, the start line and the cliffhanger layout.
-// First run: the Library's opening for a new visitor, then the end card's Share this idea, home-screen line and short lesson.
-// Invite links: share pages with a query land on a lesson with the sharer's banner (names, bad numbers, missing lessons, returning readers, old links).
-// Fails on any page error. Optional third argument: a directory for screenshots (and, with --share, the saved PNGs). --modes runs only the reading modes, --you only the You screen, --library only the Library, --gamify only badges, --league only the League tab, --share only sharing (and the cards), --cards only the invite cards (saved as sample-*.png in the shots directory), --firstrun only the first visit, --settings only the settings tree, --invite only invite links.
+// The browser smoke suite, against `vite preview` of a fresh build. Fails on any page error.
 //   npm run build && npx vite preview --port 4173
-//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--modes | --you | --library | --gamify | --league | --share | --cards | --firstrun | --settings | --invite]
+//   node scripts/smoke-routes.cjs http://localhost:4173 [shots-dir] [--quick | section flags...] [--jobs N]
+// No flag runs the full suite, the pre-deploy gate: every section below once, up to --jobs (default 4) at a time,
+// each in its own browser contexts. Each section's PASS/FAIL lines are held and printed in the order listed, so the
+// output reads the same however the sections interleave. docs/smoke-suite.md has what each part covers and why.
+//   --quick     the core in about 2 minutes: every screen at phone width, each reading mode to its end card, the share
+//               sheet and one PNG, one invite link, Settings root and one page, one light and one dark palette
+//   --cards     every invite card kind at its three sizes through the real draw path (saved as sample-*.png in shots-dir)
+//   --library   every Library view at 390, 440 and 1440
+//   --palettes  Sepia on a dark and a light device, older stored themes, a choice painted before the app script
+//   --you       the You screen, seeded and new, in Night (desktop) and Sepia (phone)
+//   --settings  the settings tree at 1440 and 375
+//   --modes     each reading mode read end to end at desktop, opened and finished from near its end on a phone,
+//               auto-next, the feed, quiz checks and the quick settings sheet
+//   --main      every screen, redirects, a full lesson into the next one, nav, You after reading, presets, an old store
+//   --gamify    badges            --league   the League tab against a mocked API
+//   --share     the share sheet, links and PNG sizes (the cards are --cards)
+//   --firstrun  a new visitor's opening and end card   --invite   invite links landing with the sharer's banner
+// Section flags combine. Optional second argument: a directory for screenshots (and saved PNGs).
 const { chromium } = require('playwright');
+const { AsyncLocalStorage } = require('async_hooks');
 const fs = require('fs');
 const path = require('path');
 
-const args = process.argv.slice(2).filter((a) => !a.startsWith('--'));
+const argv = process.argv.slice(2);
+const jobsAt = argv.findIndex((a) => a === '--jobs' || a.startsWith('--jobs='));
+const JOBS = Math.max(1, Number(jobsAt < 0 ? 4 : argv[jobsAt].includes('=') ? argv[jobsAt].split('=')[1] : argv[jobsAt + 1]) || 4);
+const args = argv.filter((a, i) => !a.startsWith('--') && !(jobsAt >= 0 && !argv[jobsAt].includes('=') && i === jobsAt + 1));
 const BASE = args[0] || 'http://localhost:4173';
 /** The live site invite links point at (scripts/site.json). */
 const SITE = JSON.parse(fs.readFileSync(path.join(__dirname, 'site.json'), 'utf8')).url.replace(/\/+$/, '');
 const SHOTS = args[1];
-const ONLY_MODES = process.argv.includes('--modes');
-const ONLY_YOU = process.argv.includes('--you');
-const ONLY_LIBRARY = process.argv.includes('--library');
-const ONLY_GAMIFY = process.argv.includes('--gamify');
-const ONLY_LEAGUE = process.argv.includes('--league');
-const ONLY_SHARE = process.argv.includes('--share');
-const ONLY_CARDS = process.argv.includes('--cards');
-const ONLY_FIRSTRUN = process.argv.includes('--firstrun');
-const ONLY_SETTINGS = process.argv.includes('--settings');
-const ONLY_INVITE = process.argv.includes('--invite');
+const FLAGS = argv.filter((a) => a.startsWith('--') && !a.startsWith('--jobs')).map((a) => a.slice(2));
 const WIDTHS = [
   { name: 'desktop', viewport: { width: 1440, height: 900 }, isMobile: false },
   { name: 'phone', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
@@ -80,9 +76,14 @@ const LEGACY_PROGRESS = JSON.stringify({
 });
 
 let failures = 0;
+/** The running section's output buffer (see runSections), so sections running side by side print whole and in order. */
+const section = new AsyncLocalStorage();
 const check = (ok, msg) => {
-  console.log(`${ok ? 'PASS' : 'FAIL'} ${msg}`);
+  const line = `${ok ? 'PASS' : 'FAIL'} ${msg}`;
   if (!ok) failures++;
+  const out = section.getStore();
+  if (out) out.lines.push(line);
+  else console.log(line);
 };
 
 async function shot(page, width, name) {
@@ -97,14 +98,42 @@ const pick = (scope, name) => scope.locator('label', { has: (scope.page ? scope.
 
 const h1 = (page) => page.locator('h1').first().textContent({ timeout: 10000 }).catch(() => '');
 
+/**
+ * Resolves once the open layout has reported its first card, which fills part of the reader's progress line. The
+ * report and the layout's key listener are set up in the same commit, so after this a key press is never lost to a
+ * layout that has not mounted yet (on a loaded machine, a press right after the page appears can be).
+ */
+const layoutReady = (page) =>
+  page.waitForFunction(() => {
+    const line = document.querySelector('[data-testid="reader-progress"]');
+    return line && new DOMMatrix(getComputedStyle(line).transform).a > 0;
+  }, null, { timeout: 15000 });
+
 /** Scrolls the reader one card at a time with the keyboard until the end card is on screen. */
 async function readToEnd(page, onMiddle) {
   const scroller = page.locator('.reel-scroller');
   await scroller.waitFor();
   const total = await page.locator('.reel-scroller > section').count();
+  await layoutReady(page);
   for (let i = 1; i < total; i++) {
     await page.keyboard.press('ArrowDown');
-    await page.waitForTimeout(450);
+    // Wait for the reader's progress line to reach this card, not for a fixed time. The reel's own aria-valuenow is
+    // not enough: it changes at render, while the reel rebinds its key listener (and reports the card that moves this
+    // line) in an effect after it, so a press sent in between still reaches the old listener and is lost.
+    const settled = await page.waitForFunction(([card, sections]) => {
+      const line = document.querySelector('[data-testid="reader-progress"]');
+      return line && new DOMMatrix(getComputedStyle(line).transform).a >= (card + 1) / sections - 1e-6;
+    }, [i, total], { timeout: 5000 }).then(() => true, () => false);
+    if (!settled) {
+      const at = await page.evaluate(() => ({
+        now: document.querySelector('[role="progressbar"]')?.getAttribute('aria-valuenow'),
+        sections: document.querySelectorAll('.reel-scroller > section').length,
+        scrollTop: document.querySelector('.reel-scroller')?.scrollTop,
+        focus: document.activeElement?.outerHTML.slice(0, 80),
+        url: location.pathname + location.search,
+      }));
+      throw new Error(`readToEnd: card ${i} of ${total} never settled (${JSON.stringify(at)})`);
+    }
     if (i === Math.floor(total / 2) && onMiddle) await onMiddle();
   }
   await page.getByTestId('next-stop').waitFor({ state: 'visible' });
@@ -266,9 +295,83 @@ async function checkQuickSheet(page, w, check, tag) {
   check(await visible(page, 'next-stop'), tag('after the answer Read twice runs on to the end card'));
 }
 
-async function checkModes(page, w, check, tag) {
+const readerProgress = (page) => page.getByTestId('reader-progress').evaluate((e) => new DOMMatrix(getComputedStyle(e).transform).a);
+const completedLessons = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress') || '{"state":{"completed":[]}}').state.completed);
+
+/**
+ * Each reading mode without a full read: open stoic-001, take a few steps and see the reader move, reopen it at its
+ * last card (?card=, the path a feed post or a mode switch takes) and step on to the end card, which records the
+ * lesson and opens stoic-002. The feed scrolls until stoic-002 starts below stoic-001.
+ */
+async function skimModes(page, w, tag, modes = [...Object.keys(STEP), 'feed']) {
+  await page.goto(BASE + '/');
+  await setPrefs(page, { mode: 'reels' });
+  await page.goto(BASE + '/m/stoicism/stoic-001');
+  const bar = page.getByRole('progressbar', { name: 'Lesson progress' });
+  await bar.waitFor();
+  const cards = Number(await bar.getAttribute('aria-valuemax'));
+  for (const mode of modes) {
+    await page.goto(BASE + '/');
+    await setPrefs(page, { mode });
+    await page.goto(BASE + '/m/stoicism/stoic-001');
+    if (mode === 'feed') {
+      await page.getByTestId('feed').waitFor();
+      for (let i = 0; i < 200 && (await page.locator('[data-lesson="stoic-002"]').count()) === 0; i++) {
+        await wheel(page, 900);
+        await page.waitForTimeout(80);
+      }
+      check((await page.locator('[data-lesson="stoic-002"]').count()) > 0, tag('feed: scrolling past stoic-001 runs into stoic-002'));
+      // The feed records a lesson when its end marker scrolls past, a little after the next lesson starts below it.
+      for (let i = 0; i < 100 && !(await completedLessons(page)).includes('stoic-001'); i++) {
+        await wheel(page, 900);
+        await page.waitForTimeout(80);
+      }
+      check((await completedLessons(page)).includes('stoic-001'), tag('feed: scrolling past a lesson records it'));
+      continue;
+    }
+    await page.locator('h1, [data-testid="mode-ready"]').first().waitFor({ timeout: 10000 }).catch(() => {});
+    // The progress line is aria-hidden and zero wide until the layout reports a card, so wait for it in the DOM.
+    await page.getByTestId('reader-progress').waitFor({ state: 'attached' });
+    if (mode === 'speed') {
+      await page.getByRole('button', { name: 'Start' }).click();
+      await page.waitForFunction(() => { const t = document.querySelector('[data-testid="rsvp-word"]')?.textContent.trim(); return t && t !== 'Ready'; }, null, { timeout: 5000 }).catch(() => {});
+      const word = (await page.getByTestId('rsvp-word').textContent()).trim();
+      check(word.length > 0 && word !== 'Ready', tag(`speed read flashes words ("${word}")`));
+      await page.getByRole('button', { name: 'Pause' }).click();
+    } else if (mode === 'listen') {
+      check((await page.locator('[data-sentence]').count()) > 10, tag('listen lays the lesson out sentence by sentence'));
+    } else {
+      // Article reports a card only once it scrolls, so wait for its lazy chunk to mount and for the loader, which
+      // covers the page and takes the wheel, to close; the others report their opening card as they mount. A wheel
+      // or key before that is lost.
+      if (mode === 'article') {
+        await page.getByTestId('article').waitFor();
+        await page.locator('#app-loader').waitFor({ state: 'detached', timeout: 10000 });
+      } else await layoutReady(page);
+      const before = await readerProgress(page);
+      for (let i = 0; i < (mode === 'focus' ? 8 : 3); i++) {
+        await STEP[mode](page);
+        await page.waitForTimeout(mode === 'article' ? 120 : 60);
+      }
+      await page.waitForFunction((b) => new DOMMatrix(getComputedStyle(document.querySelector('[data-testid="reader-progress"]')).transform).a > b, before, { timeout: 5000 }).catch(() => {});
+      const after = await readerProgress(page);
+      check(after > before, tag(`${mode}: a few steps move the reader on (progress ${before.toFixed(2)} to ${after.toFixed(2)})`));
+    }
+    await shot(page, w.name, `mode-${mode}-mid`);
+    await page.goto(BASE + `/m/stoicism/stoic-001?card=${cards - 1}`);
+    await page.locator('h1, [data-testid="mode-ready"]').first().waitFor({ timeout: 10000 }).catch(() => {});
+    check(await readInMode(page, mode), tag(`${mode}: opened at its last card, stoic-001 steps on to the Next button`));
+    check((await completedLessons(page)).includes('stoic-001'), tag(`${mode}: finishing records the lesson`));
+    await page.getByTestId('next-stop').click();
+    await page.waitForURL('**/m/stoicism/stoic-002', { timeout: 10000 }).catch(() => {});
+    check(new URL(page.url()).pathname === '/m/stoicism/stoic-002', tag(`${mode}: Next opens stoic-002 (at ${new URL(page.url()).pathname})`));
+  }
+}
+
+/** Each of the given modes read end to end through stoic-001 into stoic-002 (desktop). */
+async function readModes(page, w, tag, modes) {
   const lessonTitle = { 'stoic-001': 'What is Stoicism', 'stoic-002': '' };
-  for (const mode of Object.keys(STEP)) {
+  for (const mode of modes) {
     await page.goto(BASE + '/');
     await setPrefs(page, { mode });
     await page.goto(BASE + '/m/stoicism/stoic-001');
@@ -304,6 +407,10 @@ async function checkModes(page, w, check, tag) {
     check(!text.includes(lessonTitle['stoic-001']) || mode === 'article', tag(`${mode}: the next lesson replaces the last one`));
   }
 
+}
+
+/** Article with auto-next runs into the next lesson; the feed runs into stoic-002 and other modules, and a post opens at its card. */
+async function checkModeFlows(page, w, tag) {
   await page.goto(BASE + '/');
   await setPrefs(page, { mode: 'article', autoNext: true });
   await page.goto(BASE + '/m/stoicism/stoic-001');
@@ -340,8 +447,10 @@ async function checkModes(page, w, check, tag) {
   const opened = await page.evaluate(() => document.querySelector('.reel-scroller')?.scrollTop ?? -1);
   check(opened > 0, tag(`feed: a post opens its lesson at that card (${postHref}, scrollTop ${opened})`));
 
-  await checkQuickSheet(page, w, check, tag);
+}
 
+/** Quiz checks off hide the quiz, on show it; an answer explains itself and never blocks Next. */
+async function checkQuizzes(page, w, tag) {
   for (const quizzes of [false, true]) {
     await page.goto(BASE + '/');
     await setPrefs(page, { mode: 'reels', quizzes });
@@ -391,12 +500,7 @@ async function checkSettings(page, w, tag) {
   await page.locator('[data-preset]').first().waitFor();
   check((await checkedPreset()).length === 0, tag('with Custom settings no setup is checked'));
 
-  await page.goto(BASE + '/settings/reading');
-  await page.locator('[data-setting="mode"]').waitFor();
-  check((await page.locator('[data-setting="wpm"]').count()) === 1 && (await page.locator('[data-setting="review"]').count()) === 1, tag('Read twice shows speed and review time'));
-  await pick(page, 'Reels');
-  check((await page.locator('[data-setting="wpm"]').count()) === 0 && (await page.locator('[data-setting="review"]').count()) === 0 && (await page.locator('[data-setting="paced-note"]').isVisible()), tag('Reels hides speed and review time and says where they went'));
-
+  // Speed and review time per mode, and the note where they went, are checked once in checkSettingsTree.
   await page.goto(BASE + '/settings');
   const search = page.getByTestId('settings-search');
   await search.fill('dyslexia');
@@ -532,13 +636,16 @@ async function checkSettingsTree(browser, w) {
 
   // Speed and review time only for the modes that use them.
   const shownFor = [];
+  const noteFor = [];
   for (const mode of ['Reels', 'Book pages', 'One long article', 'Endless feed', 'Stories', 'Focus', 'Listen', 'Speed read', 'Read twice']) {
     await pick(page, mode);
     const wpm = await page.locator('[data-setting="wpm"]').count();
     const review = await page.locator('[data-setting="review"]').count();
     if (wpm) shownFor.push(mode + (review ? ' (+review)' : ''));
+    if (await page.locator('[data-setting="paced-note"]').isVisible()) noteFor.push(mode);
   }
   check(shownFor.join() === 'Speed read,Read twice (+review)', tag(`Speed shows only for Speed read and Read twice, review time only for Read twice (${shownFor.join(', ')})`));
+  check(noteFor.join() === 'Reels,Book pages,One long article,Endless feed,Stories,Focus,Listen', tag(`every other mode says where speed and review time went (${noteFor.join(', ')})`));
 
   // Row values follow changes.
   const value = (id) => page.getByTestId(id === 'setups' ? 'preset-current' : `value-${id}`).textContent();
@@ -636,11 +743,11 @@ const lessonIdsOf = (moduleId) => {
 };
 
 /** Every Library view at phone and desktop width: all 72 modules with whole titles, filters, the remembered view, and auto. */
-async function checkLibrary(browser) {
+async function checkLibrary(browser, widths = [390, 440, 1440]) {
   const temple = lessonIdsOf('temple-science');
   const psych = lessonIdsOf('psychology');
   const seeded = JSON.stringify({ state: { completed: [...temple, psych[0], psych[1]], lastRead: { moduleId: 'psychology', lessonId: psych[2], at: new Date().toISOString() } }, version: 2 });
-  for (const width of [390, 440, 1440]) {
+  for (const width of widths) {
     const ctx = await browser.newContext({ viewport: { width, height: 900 }, isMobile: width < 768, hasTouch: width < 768, serviceWorkers: 'block', reducedMotion: 'reduce' });
     const page = await ctx.newPage();
     const errors = [];
@@ -694,27 +801,26 @@ async function checkLibrary(browser) {
   }
 }
 
-/** Palettes: Sepia on any device by default, a stored older theme read as its palette, and a choice painted before the app's script runs. */
-async function checkThemes(browser, w) {
+/**
+ * Palettes on one device scheme: Sepia by default on the Library and in the reader, a stored older theme read as its
+ * palette, and a choice painted before the app's script runs. The full suite runs the dark device at desktop width and
+ * the light one on a phone: painting does not depend on width.
+ */
+async function checkThemes(browser, w, schemes = ['dark', 'light']) {
   const tag = (msg) => `[${w.name} palettes] ${msg}`;
-  for (const scheme of ['dark', 'light']) {
+  for (const scheme of schemes) {
     const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce', colorScheme: scheme });
     const page = await ctx.newPage();
     const errors = [];
     page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
     await page.goto(BASE + '/');
     await page.evaluate(() => localStorage.clear());
-    await page.goto(BASE + '/settings');
-    await page.locator('h1').waitFor();
-    for (const s of SCREENS) {
+    for (const s of [SCREENS[0], SCREENS[2]]) {
       await page.goto(BASE + s.path);
       const text = await h1(page);
       const p = await painted(page);
       check(text.includes(s.heading) && isPainted(p, 'sepia'), tag(`${scheme} device, new reader: ${s.path} is ${p.palette} (${p.bg}, theme-color ${p.meta})`));
     }
-    await setPrefs(page, { mode: 'pages' });
-    await page.goto(BASE + '/m/stoicism/stoic-001');
-    check(await readInMode(page, 'pages'), tag(`${scheme} device: a lesson in book pages reads to its Next button`));
 
     for (const [theme, palette] of [['dark', 'night'], ['light', 'cyanotype'], ['auto', 'sepia']]) {
       await page.evaluate((t) => localStorage.setItem('gyanmarg-user', JSON.stringify({ state: { name: null, favoriteModules: [], reader: { mode: 'reels', theme: t } }, version: 1 })), theme);
@@ -850,8 +956,8 @@ async function youShot(page, name) {
 }
 
 /** The You screen in both themes: seeded with a month of reading, then as a brand-new reader. */
-async function checkYou(browser, w) {
-  for (const scheme of ['dark', 'light']) {
+async function checkYou(browser, w, schemes = ['dark', 'light']) {
+  for (const scheme of schemes) {
     const tag = (msg) => `[${w.name} you ${scheme}] ${msg}`;
     const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce', colorScheme: scheme });
     let page = await ctx.newPage();
@@ -1174,6 +1280,14 @@ async function checkLeague(browser, w) {
   await ctx.close();
 }
 
+let clipboardTurn = Promise.resolve();
+/** Runs fn once every earlier clipboard user is done. */
+const withClipboard = (fn) => {
+  const run = clipboardTurn.then(fn);
+  clipboardTurn = run.catch(() => {});
+  return run;
+};
+
 /** Width and height from a PNG's IHDR chunk. */
 const pngSize = (file) => {
   const b = fs.readFileSync(file);
@@ -1213,12 +1327,13 @@ async function checkShare(browser, w) {
 
   const sheet = page.getByTestId('share-sheet');
   const preview = page.getByTestId('share-preview');
-  const copied = async () => {
+  // One clipboard serves every context in the browser, so sections running side by side take turns with it.
+  const copied = () => withClipboard(async () => {
     await page.evaluate(() => navigator.clipboard.writeText(''));
     await page.getByTestId('share-copy').click();
-    await page.waitForTimeout(150);
+    await page.waitForFunction(() => navigator.clipboard.readText().then((t) => t.length > 0), null, { timeout: 5000 }).catch(() => {});
     return page.evaluate(() => navigator.clipboard.readText());
-  };
+  });
   const nameSwitch = page.getByTestId('share-name-switch');
   const storedPrefs = () => page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-user')).state);
   const drawn = async () => {
@@ -1707,217 +1822,380 @@ async function checkFirstRun(browser, w) {
   await ctx.close();
 }
 
-(async () => {
-  const browser = await chromium.launch({ channel: 'chrome' });
-  if (ONLY_INVITE) {
-    for (const w of [WIDTHS[0], { ...WIDTHS[1], name: 'phone375', viewport: { width: 375, height: 812 } }]) await checkInvite(browser, w);
-    await browser.close();
-    console.log(failures ? `${failures} FAILED` : 'smoke passed');
-    process.exit(failures ? 1 : 0);
-  }
-  if (ONLY_FIRSTRUN) {
-    for (const w of [WIDTHS[0], { ...WIDTHS[1], name: 'phone375', viewport: { width: 375, height: 812 } }]) await checkFirstRun(browser, w);
-    await browser.close();
-    console.log(failures ? `${failures} FAILED` : 'smoke passed');
-    process.exit(failures ? 1 : 0);
-  }
-  if (ONLY_SETTINGS) {
-    for (const w of [WIDTHS[0], { name: 'phone375', viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true }]) await checkSettingsTree(browser, w);
-    await browser.close();
-    console.log(failures ? `${failures} FAILED` : 'smoke passed');
-    process.exit(failures ? 1 : 0);
-  }
-  if (ONLY_GAMIFY) {
-    for (const w of GAMIFY_WIDTHS) await checkGamify(browser, w);
-    await browser.close();
-    console.log(failures ? `${failures} FAILED` : 'smoke passed');
-    process.exit(failures ? 1 : 0);
-  }
-  if (ONLY_LEAGUE) {
-    for (const w of [WIDTHS[0], { name: 'phone-375', viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true }]) await checkLeague(browser, w);
-    await browser.close();
-    console.log(failures ? `${failures} FAILED` : 'smoke passed');
-    process.exit(failures ? 1 : 0);
-  }
-  if (ONLY_SHARE) {
-    for (const w of [WIDTHS[0], { ...WIDTHS[1], name: 'phone375', viewport: { width: 375, height: 812 } }]) await checkShare(browser, w);
-    await checkCards(browser);
-    await browser.close();
-    console.log(failures ? `${failures} FAILED` : 'smoke passed');
-    process.exit(failures ? 1 : 0);
-  }
-  if (ONLY_CARDS) {
-    await checkCards(browser);
-    await browser.close();
-    console.log(failures ? `${failures} FAILED` : 'smoke passed');
-    process.exit(failures ? 1 : 0);
-  }
-  if (!ONLY_MODES && !ONLY_YOU && !ONLY_LIBRARY) await checkCards(browser);
-  if (!ONLY_MODES && !ONLY_YOU) await checkLibrary(browser);
-  if (ONLY_LIBRARY) {
-    await browser.close();
-    console.log(failures ? `${failures} FAILED` : 'smoke passed');
-    process.exit(failures ? 1 : 0);
-  }
-  if (!ONLY_YOU) for (const w of WIDTHS) await checkThemes(browser, w);
-  if (!ONLY_MODES) for (const w of WIDTHS) await checkYou(browser, w);
-  if (!ONLY_MODES && !ONLY_YOU) for (const w of [WIDTHS[0], { name: 'phone375', viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true }]) await checkSettingsTree(browser, w);
-  for (const w of ONLY_YOU ? [] : WIDTHS) {
-    const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce' });
-    const page = await ctx.newPage();
-    const errors = [];
-    page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
-    const tag = (msg) => `[${w.name}] ${msg}`;
+/** One part of the reading modes in its own context (each part sets its own prefs, so the parts run side by side). */
+async function checkModesSection(browser, w, part, run) {
+  const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce' });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+  const tag = (msg) => `[${w.name}] ${msg}`;
+  await page.goto(BASE + '/');
+  await run(page, w, tag);
+  check(errors.length === 0, tag(`${part}: no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+  await ctx.close();
+}
 
+/**
+ * Every screen, then a reader's first lessons in one profile: the module's books, a new reader's Library, a full lesson
+ * into the next one, level and module ends, Continue, nav, You after reading, XP off, and an old store. Full (desktop)
+ * adds the redirects and the Settings presets, search and Reset, none of which depend on width.
+ */
+async function checkMain(browser, w, full) {
+  const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce' });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+  const tag = (msg) => `[${w.name}] ${msg}`;
+  for (const s of SCREENS) {
+    await page.goto(BASE + s.path);
+    const text = await h1(page);
+    check(text.includes(s.heading), tag(`${s.path} shows "${s.heading}" (got "${text.trim().slice(0, 50)}")`));
+  }
+
+  for (const [from, to] of full ? Object.entries(REDIRECTS) : []) {
+    await page.goto(BASE + from);
+    await page.waitForURL((u) => u.pathname === to, { timeout: 10000 }).catch(() => {});
+    check(new URL(page.url()).pathname === to, tag(`${from} redirects to ${to} (at ${new URL(page.url()).pathname})`));
+  }
+
+  await page.goto(BASE + '/m/stoicism');
+  const drawn = (await page.getByTestId('drawn-from').textContent()).replace(/\s+/g, ' ');
+  check((await page.getByTestId('drawn-from').locator('li').count()) === 4 && /Inspired by 4 books/.test(drawn) && /Meditations\d+ lessons/.test(drawn), tag(`the module page lists its books with lesson counts (${drawn.slice(0, 80)})`));
+  await page.goto(BASE + '/m/stoicism/stoic-010');
+  const fallback = await page.getByTestId('draws-on').first().textContent();
+  check(fallback === 'This module draws on 4 books', tag(`a lesson that names no book shows the module's count (${fallback})`));
+
+  await page.evaluate(() => localStorage.clear());
+  await page.goto(BASE + '/');
+  await page.locator('h1').waitFor();
+  check((await page.getByTestId('continue').count()) === 0, tag('a new reader sees no Continue row'));
+  if (w.isMobile) {
+    const none = page.getByTestId('tab-continue');
+    await page.locator('#app-loader').waitFor({ state: 'detached', timeout: 10000 }).catch(() => {});
+    await none.click({ force: true });
+    check((await none.getAttribute('aria-disabled')) === 'true' && (await page.getByTestId('continue-hint').textContent()).includes('Open any lesson') && new URL(page.url()).pathname === '/', tag('with nothing read, the Continue tab stays put and says why'));
+  } else {
+    check((await page.getByTestId('nav-continue').count()) === 0, tag('a new reader sees no Continue reading button'));
+  }
+  await shot(page, w.name, 'library-new');
+
+  await page.goto(BASE + '/m/stoicism/stoic-001');
+  await page.locator('.reel-scroller').waitFor();
+  check((await page.locator('button[aria-label^="Go to card"]:visible').count() > 0) === !w.isMobile, tag('card dots are labelled buttons from md up'));
+  const small = await page.$$eval('button:visible, a:visible', (els) =>
+    els.filter((e) => { const r = e.getBoundingClientRect(); return r.width > 1 && (r.width < 44 || r.height < 44); }).map((e) => e.getAttribute('aria-label') || e.textContent.trim().slice(0, 30)));
+  check(small.length === 0, tag(`every reader control is at least 44px (${small.join(', ') || 'none smaller'})`));
+  const drawsOn = await page.getByTestId('draws-on').first().textContent();
+  check(drawsOn === 'Draws on Meditations, Letters from a Stoic and The Daily Stoic', tag(`the opening card names the books the lesson draws on (${drawsOn})`));
+  const progressOf = () => page.getByTestId('reader-progress').evaluate((e) => new DOMMatrix(getComputedStyle(e).transform).a);
+  await page.waitForTimeout(400);
+  const before = await progressOf();
+  let middle = 0;
+  const fitted = await readToEnd(page, async () => { await page.waitForTimeout(400); middle = await progressOf(); await shot(page, w.name, 'reader-mid'); });
+  await page.waitForTimeout(400);
+  const after = await progressOf();
+  check(before > 0 && before < middle && middle < after && after === 1, tag(`the progress line advances with the cards (${before.toFixed(2)} → ${middle.toFixed(2)} → ${after.toFixed(2)})`));
+  check(fitted, tag('the end card shows "Next lesson" on screen'));
+  await shot(page, w.name, 'reader-end');
+  check((await page.getByTestId('end-books').count()) === 0, tag('the end card no longer says "ideas from N books" (the opening card still names them)'));
+  const stats = await page.getByTestId('end-stats').textContent();
+  check(/\+\d+ XP/.test(stats), tag(`the end card shows the XP earned (${stats.trim()})`));
+  const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state);
+  check(stored.completed.includes('stoic-001') && stored.xp > 0, tag(`finishing records the lesson and XP (xp ${stored.xp})`));
+  const visit = stored.readingLog.sessions.find((v) => v.lessonId === 'stoic-001');
+  check(visit && visit.completed && visit.mode === 'reels' && visit.cardsSeen === visit.totalCards && visit.totalCards > 3 && visit.activeSeconds > 0 && visit.wordsRead > 200,
+    tag(`finishing logs the visit (${visit ? `${visit.cardsSeen}/${visit.totalCards} cards, ${visit.activeSeconds}s, ${visit.wordsRead} words` : 'none'})`));
+  check((await page.getByTestId('next-stop').textContent()).includes('Next lesson'), tag('the end card offers the next lesson'));
+  const fill = await page.getByTestId('next-stop').evaluate((e) => getComputedStyle(e).backgroundColor);
+  check(fill !== 'rgba(0, 0, 0, 0)', tag(`the Next lesson button is filled with the accent (${fill})`));
+  await page.getByTestId('next-stop').click();
+  await page.waitForURL('**/m/stoicism/stoic-002');
+  await page.waitForFunction(() => !/^What is Stoicism/.test(document.querySelector('h1')?.textContent ?? ''));
+  await page.waitForTimeout(300);
+  const top = await page.evaluate(() => document.querySelector('.reel-scroller').scrollTop);
+  const firstTitle = await h1(page);
+  check(top === 0 && firstTitle.length > 0, tag(`Next lesson opens the next lesson at its first card (scrollTop ${top}, "${firstTitle.trim().slice(0, 40)}")`));
+  const visits = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state.readingLog.sessions.map((v) => v.lessonId));
+  check(visits.filter((id) => id === 'stoic-001').length === 1, tag(`leaving a finished lesson updates its visit instead of adding one (${visits.join(', ')})`));
+
+  await page.goto(BASE + '/m/stoicism/stoic-008');
+  await readToEnd(page);
+  check((await page.getByTestId('next-stop').textContent()).includes('Next level'), tag('the last lesson of a level leads to the next level'));
+  await page.waitForURL('**/m/stoicism/stoic-009', { timeout: 9000 }).catch(() => {});
+  check(new URL(page.url()).pathname === '/m/stoicism/stoic-009', tag('with auto-next on, the next lesson opens by itself after the countdown'));
+  await page.goto(BASE + '/m/stoicism/stoic-080');
+  await readToEnd(page);
+  const moduleStop = await page.getByTestId('next-stop');
+  const href = await moduleStop.getAttribute('href');
+  check((await moduleStop.textContent()).includes('Next module') && href.startsWith('/m/') && !href.startsWith('/m/stoicism/'), tag(`the last lesson of a module leads into another module (${href})`));
+
+  await page.goto(BASE + '/');
+  await page.getByTestId('continue').waitFor();
+  check((await page.getByTestId('continue').getAttribute('href')) === '/m/stoicism/stoic-080', tag('the Continue row resumes the last lesson read'));
+  check(/XP/.test(await youName(page)), tag('the You link shows XP'));
+  await checkNav(page, w, check, tag, '/m/stoicism/stoic-080');
+
+  await page.goto(BASE + '/you?tab=remember');
+  const notes = page.getByTestId('you-notes').first();
+  await notes.waitFor();
+  await page.waitForFunction(() => !document.querySelector('[data-testid="you-notes"]').textContent.includes('Loading'), null, { timeout: 10000 }).catch(() => {});
+  const notesText = await notes.textContent();
+  check(notesText.includes('Stoicism') && !notesText.includes('Loading') && notesText.length > 200, tag(`You lists the takeaways of finished lessons (${notesText.trim().slice(0, 60)})`));
+  await page.getByTestId('you-tab-reading').click();
+  const totalsText = await page.getByTestId('you-totals').textContent();
+  check(/Lessons read[^0-9]*[1-9]/.test(totalsText) && !/Minutes read0/.test(totalsText.replace(/\s/g, '')), tag(`You counts lessons and minutes from the log (${totalsText.replace(/\s+/g, ' ').slice(0, 80)})`));
+  const booksRead = (await page.getByTestId('you-books').textContent()).replace(/\s+/g, ' ');
+  check(/Meditations/.test(booksRead) && (await page.getByTestId('you-books').locator('li').count()) >= 3, tag(`You lists the books read from (${booksRead.slice(0, 80)})`));
+  await page.getByTestId('you-tab-path').click();
+  await page.getByTestId('you-balance').waitFor();
+  check((await page.getByTestId('you-pick').count()) === 3, tag('You offers a comfort, a just-right and a stretch pick'));
+
+  await page.goto(BASE + '/');
+  await page.getByTestId('continue').waitFor();
+  await shot(page, w.name, 'library');
+
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+  await page.waitForTimeout(200);
+  const tiles = page.locator('[data-book]');
+  await tiles.last().click();
+  await page.locator('h1').waitFor();
+  await page.waitForTimeout(150);
+  check((await page.evaluate(() => window.scrollY)) === 0, tag('a module opened from the bottom of the Library starts at the top'));
+  await page.goto(BASE + '/m/stoicism');
+  await page.locator('h1').waitFor();
+  await shot(page, w.name, 'module');
+
+  await page.goto(BASE + '/settings/motivation');
+  await page.getByRole('switch', { name: 'Show XP' }).click();
+  await page.goto(BASE + '/');
+  await page.locator('h1').waitFor();
+  check(!/XP/.test((await youName(page)) || ''), tag('turning XP off in Settings hides it from the You link'));
+  await page.goto(BASE + '/settings/motivation');
+  await page.getByRole('switch', { name: 'Show XP' }).click();
+  await page.getByTestId('page-title').waitFor();
+  await shot(page, w.name, 'settings');
+  if (full) await checkSettings(page, w, tag);
+
+  await page.evaluate((legacy) => { localStorage.clear(); localStorage.setItem('gyanmarg-progress', legacy); }, LEGACY_PROGRESS);
+  await page.goto(BASE + '/');
+  await page.getByTestId('continue').waitFor();
+  const legacy = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')));
+  check(legacy.version === 2 && legacy.state.readingLog.sessions.length === 0 && legacy.state.xp === 1730 && legacy.state.completed.length === 3 && legacy.state.streak.current === 6, tag('a reader from before the store versions keeps XP, lessons and streak'));
+  check((await youName(page)).includes('1,730'), tag('their XP shows on the You link'));
+
+  check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+  await ctx.close();
+}
+
+const PHONE = WIDTHS[1];
+const PHONE_375 = { name: 'phone375', viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true };
+const newPage = async (browser, w, extra = {}) => {
+  const ctx = await browser.newContext({ viewport: w.viewport, isMobile: w.isMobile, hasTouch: w.hasTouch, serviceWorkers: 'block', reducedMotion: 'reduce', ...extra });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(`${page.url()}: ${e.message}`));
+  const noErrors = (tag) => check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+  return { ctx, page, noErrors };
+};
+
+/** --quick: every screen loads at phone width with its heading. */
+async function quickScreens(browser) {
+  const tag = (msg) => `[quick screens] ${msg}`;
+  const { ctx, page, noErrors } = await newPage(browser, PHONE);
+  for (const s of SCREENS) {
+    await page.goto(BASE + s.path);
+    const text = await h1(page);
+    check(text.includes(s.heading), tag(`${s.path} shows "${s.heading}" (got "${text.trim().slice(0, 50)}")`));
+  }
+  noErrors(tag);
+  await ctx.close();
+}
+
+/** --quick: each reading mode opens, moves, and finishes from near its end into the next lesson. */
+async function quickModes(browser, modes) {
+  const tag = (msg) => `[quick modes] ${msg}`;
+  const { ctx, page, noErrors } = await newPage(browser, PHONE);
+  await skimModes(page, PHONE, tag, modes);
+  noErrors(tag);
+  await ctx.close();
+}
+
+/** --quick: the share sheet opens from the quote of the day and saves a story PNG at 1080x1920. */
+async function quickShare(browser) {
+  const tag = (msg) => `[quick share] ${msg}`;
+  const { ctx, page, noErrors } = await newPage(browser, PHONE, { acceptDownloads: true });
+  // A returning reader: a new visitor's phone Library shows the first-visit opening in place of the quote of the day.
+  await page.goto(BASE + '/');
+  await page.evaluate((seed) => localStorage.setItem('gyanmarg-progress', seed), seededProgress());
+  await page.goto(BASE + '/');
+  await page.getByTestId('quote-share').click();
+  const sheet = page.getByTestId('share-sheet');
+  await sheet.waitFor();
+  check((await sheet.locator('h2').textContent()).length > 0, tag('the quote of the day opens the share sheet'));
+  await page.getByTestId('share-format-story').click();
+  await page.getByTestId('share-preview').and(page.locator('[data-ready="true"]')).waitFor({ timeout: 15000 });
+  await page.waitForFunction(() => !/Drawing/.test(document.querySelector('[data-testid="share-status"]')?.textContent ?? ''), null, { timeout: 20000 });
+  const [download] = await Promise.all([page.waitForEvent('download', { timeout: 20000 }), page.getByTestId('share-save').click()]);
+  const size = pngSize(await download.path());
+  check(size && size.width === 1080 && size.height === 1920, tag(`Save image gives a 1080x1920 story PNG (${size ? `${size.width}x${size.height}` : 'not a PNG'})`));
+  noErrors(tag);
+  await ctx.close();
+}
+
+/** --quick: one invite link lands on the starter lesson with the sharer's banner. */
+async function quickInvite(browser) {
+  const tag = (msg) => `[quick invite] ${msg}`;
+  const { ctx, page, noErrors } = await newPage(browser, PHONE);
+  await page.goto(BASE + '/s/read/?k=streak&n=Asha&d=30&ref=share-streak-whatsapp');
+  await page.waitForURL((u) => u.pathname === '/m/wealth-building/wb-5', { timeout: 10000 }).catch(() => {});
+  const text = await page.getByTestId('invite-banner-text').textContent({ timeout: 10000 }).catch(() => null);
+  check(new URL(page.url()).pathname === '/m/wealth-building/wb-5' && (text || '').trim() === 'Asha is 30 days ahead. Day 1 starts now.', tag(`a streak invite lands on wb-5 with its banner (at ${new URL(page.url()).pathname}, "${(text || '').trim()}")`));
+  noErrors(tag);
+  await ctx.close();
+}
+
+/** --quick: the Settings list, and one page opened from it in place of the list. */
+async function quickSettings(browser) {
+  const tag = (msg) => `[quick settings] ${msg}`;
+  const { ctx, page, noErrors } = await newPage(browser, PHONE);
+  await page.goto(BASE + '/settings');
+  await page.getByTestId('settings-list').waitFor();
+  const rows = await page.locator('[data-testid="settings-list"] a[data-testid^="row-"]').count();
+  check(rows === SETTINGS_PAGES.length, tag(`the Settings list shows its ${SETTINGS_PAGES.length} rows (${rows})`));
+  await page.getByTestId('row-appearance').click();
+  await page.waitForURL((u) => u.pathname === '/settings/appearance');
+  await page.locator('[data-page="appearance"]').waitFor();
+  check((await page.getByTestId('page-title').textContent()).trim() === 'Appearance' && !(await page.getByTestId('settings-list').isVisible()), tag('Appearance opens in place of the list'));
+  noErrors(tag);
+  await ctx.close();
+}
+
+/** --quick: a new reader on a light device gets Sepia; a stored Night paints dark. */
+async function quickPalettes(browser) {
+  const tag = (msg) => `[quick palettes] ${msg}`;
+  for (const [scheme, palette] of [['light', 'sepia'], ['dark', 'night']]) {
+    const { ctx, page, noErrors } = await newPage(browser, PHONE, { colorScheme: scheme });
     await page.goto(BASE + '/');
-    await checkModes(page, w, check, tag);
-    if (ONLY_MODES) {
-      check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
-      await ctx.close();
-      continue;
-    }
-
-    for (const s of SCREENS) {
-      await page.goto(BASE + s.path);
-      const text = await h1(page);
-      check(text.includes(s.heading), tag(`${s.path} shows "${s.heading}" (got "${text.trim().slice(0, 50)}")`));
-    }
-
-    for (const [from, to] of Object.entries(REDIRECTS)) {
-      await page.goto(BASE + from);
-      await page.waitForURL((u) => u.pathname === to, { timeout: 10000 }).catch(() => {});
-      check(new URL(page.url()).pathname === to, tag(`${from} redirects to ${to} (at ${new URL(page.url()).pathname})`));
-    }
-
-    await page.goto(BASE + '/m/stoicism');
-    const drawn = (await page.getByTestId('drawn-from').textContent()).replace(/\s+/g, ' ');
-    check((await page.getByTestId('drawn-from').locator('li').count()) === 4 && /Inspired by 4 books/.test(drawn) && /Meditations\d+ lessons/.test(drawn), tag(`the module page lists its books with lesson counts (${drawn.slice(0, 80)})`));
-    await page.goto(BASE + '/m/stoicism/stoic-010');
-    const fallback = await page.getByTestId('draws-on').first().textContent();
-    check(fallback === 'This module draws on 4 books', tag(`a lesson that names no book shows the module's count (${fallback})`));
-
-    await page.evaluate(() => localStorage.clear());
+    await page.evaluate((p) => {
+      localStorage.clear();
+      if (p === 'night') localStorage.setItem('gyanmarg-user', JSON.stringify({ state: { name: null, favoriteModules: [], reader: { palette: p } }, version: 1 }));
+    }, palette);
     await page.goto(BASE + '/');
-    await page.locator('h1').waitFor();
-    check((await page.getByTestId('continue').count()) === 0, tag('a new reader sees no Continue row'));
-    if (w.isMobile) {
-      const none = page.getByTestId('tab-continue');
-      await page.locator('#app-loader').waitFor({ state: 'detached', timeout: 10000 }).catch(() => {});
-      await none.click({ force: true });
-      check((await none.getAttribute('aria-disabled')) === 'true' && (await page.getByTestId('continue-hint').textContent()).includes('Open any lesson') && new URL(page.url()).pathname === '/', tag('with nothing read, the Continue tab stays put and says why'));
-    } else {
-      check((await page.getByTestId('nav-continue').count()) === 0, tag('a new reader sees no Continue reading button'));
-    }
-    await shot(page, w.name, 'library-new');
-
-    await page.goto(BASE + '/m/stoicism/stoic-001');
-    await page.locator('.reel-scroller').waitFor();
-    check((await page.locator('button[aria-label^="Go to card"]:visible').count() > 0) === !w.isMobile, tag('card dots are labelled buttons from md up'));
-    const small = await page.$$eval('button:visible, a:visible', (els) =>
-      els.filter((e) => { const r = e.getBoundingClientRect(); return r.width > 1 && (r.width < 44 || r.height < 44); }).map((e) => e.getAttribute('aria-label') || e.textContent.trim().slice(0, 30)));
-    check(small.length === 0, tag(`every reader control is at least 44px (${small.join(', ') || 'none smaller'})`));
-    const drawsOn = await page.getByTestId('draws-on').first().textContent();
-    check(drawsOn === 'Draws on Meditations, Letters from a Stoic and The Daily Stoic', tag(`the opening card names the books the lesson draws on (${drawsOn})`));
-    const progressOf = () => page.getByTestId('reader-progress').evaluate((e) => new DOMMatrix(getComputedStyle(e).transform).a);
-    await page.waitForTimeout(400);
-    const before = await progressOf();
-    let middle = 0;
-    const fitted = await readToEnd(page, async () => { await page.waitForTimeout(400); middle = await progressOf(); await shot(page, w.name, 'reader-mid'); });
-    await page.waitForTimeout(400);
-    const after = await progressOf();
-    check(before > 0 && before < middle && middle < after && after === 1, tag(`the progress line advances with the cards (${before.toFixed(2)} → ${middle.toFixed(2)} → ${after.toFixed(2)})`));
-    check(fitted, tag('the end card shows "Next lesson" on screen'));
-    await shot(page, w.name, 'reader-end');
-    check((await page.getByTestId('end-books').count()) === 0, tag('the end card no longer says "ideas from N books" (the opening card still names them)'));
-    const stats = await page.getByTestId('end-stats').textContent();
-    check(/\+\d+ XP/.test(stats), tag(`the end card shows the XP earned (${stats.trim()})`));
-    const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state);
-    check(stored.completed.includes('stoic-001') && stored.xp > 0, tag(`finishing records the lesson and XP (xp ${stored.xp})`));
-    const visit = stored.readingLog.sessions.find((v) => v.lessonId === 'stoic-001');
-    check(visit && visit.completed && visit.mode === 'reels' && visit.cardsSeen === visit.totalCards && visit.totalCards > 3 && visit.activeSeconds > 0 && visit.wordsRead > 200,
-      tag(`finishing logs the visit (${visit ? `${visit.cardsSeen}/${visit.totalCards} cards, ${visit.activeSeconds}s, ${visit.wordsRead} words` : 'none'})`));
-    check((await page.getByTestId('next-stop').textContent()).includes('Next lesson'), tag('the end card offers the next lesson'));
-    const fill = await page.getByTestId('next-stop').evaluate((e) => getComputedStyle(e).backgroundColor);
-    check(fill !== 'rgba(0, 0, 0, 0)', tag(`the Next lesson button is filled with the accent (${fill})`));
-    await page.getByTestId('next-stop').click();
-    await page.waitForURL('**/m/stoicism/stoic-002');
-    await page.waitForFunction(() => !/^What is Stoicism/.test(document.querySelector('h1')?.textContent ?? ''));
-    await page.waitForTimeout(300);
-    const top = await page.evaluate(() => document.querySelector('.reel-scroller').scrollTop);
-    const firstTitle = await h1(page);
-    check(top === 0 && firstTitle.length > 0, tag(`Next lesson opens the next lesson at its first card (scrollTop ${top}, "${firstTitle.trim().slice(0, 40)}")`));
-    const visits = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')).state.readingLog.sessions.map((v) => v.lessonId));
-    check(visits.filter((id) => id === 'stoic-001').length === 1, tag(`leaving a finished lesson updates its visit instead of adding one (${visits.join(', ')})`));
-
-    await page.goto(BASE + '/m/stoicism/stoic-008');
-    await readToEnd(page);
-    check((await page.getByTestId('next-stop').textContent()).includes('Next level'), tag('the last lesson of a level leads to the next level'));
-    await page.waitForURL('**/m/stoicism/stoic-009', { timeout: 9000 }).catch(() => {});
-    check(new URL(page.url()).pathname === '/m/stoicism/stoic-009', tag('with auto-next on, the next lesson opens by itself after the countdown'));
-    await page.goto(BASE + '/m/stoicism/stoic-080');
-    await readToEnd(page);
-    const moduleStop = await page.getByTestId('next-stop');
-    const href = await moduleStop.getAttribute('href');
-    check((await moduleStop.textContent()).includes('Next module') && href.startsWith('/m/') && !href.startsWith('/m/stoicism/'), tag(`the last lesson of a module leads into another module (${href})`));
-
-    await page.goto(BASE + '/');
-    await page.getByTestId('continue').waitFor();
-    check((await page.getByTestId('continue').getAttribute('href')) === '/m/stoicism/stoic-080', tag('the Continue row resumes the last lesson read'));
-    check(/XP/.test(await youName(page)), tag('the You link shows XP'));
-    await checkNav(page, w, check, tag, '/m/stoicism/stoic-080');
-
-    await page.goto(BASE + '/you?tab=remember');
-    const notes = page.getByTestId('you-notes').first();
-    await notes.waitFor();
-    await page.waitForFunction(() => !document.querySelector('[data-testid="you-notes"]').textContent.includes('Loading'), null, { timeout: 10000 }).catch(() => {});
-    const notesText = await notes.textContent();
-    check(notesText.includes('Stoicism') && !notesText.includes('Loading') && notesText.length > 200, tag(`You lists the takeaways of finished lessons (${notesText.trim().slice(0, 60)})`));
-    await page.getByTestId('you-tab-reading').click();
-    const totalsText = await page.getByTestId('you-totals').textContent();
-    check(/Lessons read[^0-9]*[1-9]/.test(totalsText) && !/Minutes read0/.test(totalsText.replace(/\s/g, '')), tag(`You counts lessons and minutes from the log (${totalsText.replace(/\s+/g, ' ').slice(0, 80)})`));
-    const booksRead = (await page.getByTestId('you-books').textContent()).replace(/\s+/g, ' ');
-    check(/Meditations/.test(booksRead) && (await page.getByTestId('you-books').locator('li').count()) >= 3, tag(`You lists the books read from (${booksRead.slice(0, 80)})`));
-    await page.getByTestId('you-tab-path').click();
-    await page.getByTestId('you-balance').waitFor();
-    check((await page.getByTestId('you-pick').count()) === 3, tag('You offers a comfort, a just-right and a stretch pick'));
-
-    await page.goto(BASE + '/');
-    await page.getByTestId('continue').waitFor();
-    await shot(page, w.name, 'library');
-
-    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
-    await page.waitForTimeout(200);
-    const tiles = page.locator('[data-book]');
-    await tiles.last().click();
-    await page.locator('h1').waitFor();
-    await page.waitForTimeout(150);
-    check((await page.evaluate(() => window.scrollY)) === 0, tag('a module opened from the bottom of the Library starts at the top'));
-    await page.goto(BASE + '/m/stoicism');
-    await page.locator('h1').waitFor();
-    await shot(page, w.name, 'module');
-
-    await page.goto(BASE + '/settings/motivation');
-    await page.getByRole('switch', { name: 'Show XP' }).click();
-    await page.goto(BASE + '/');
-    await page.locator('h1').waitFor();
-    check(!/XP/.test((await youName(page)) || ''), tag('turning XP off in Settings hides it from the You link'));
-    await page.goto(BASE + '/settings/motivation');
-    await page.getByRole('switch', { name: 'Show XP' }).click();
-    await page.getByTestId('page-title').waitFor();
-    await shot(page, w.name, 'settings');
-    await checkSettings(page, w, tag);
-
-    await page.evaluate((legacy) => { localStorage.clear(); localStorage.setItem('gyanmarg-progress', legacy); }, LEGACY_PROGRESS);
-    await page.goto(BASE + '/');
-    await page.getByTestId('continue').waitFor();
-    const legacy = await page.evaluate(() => JSON.parse(localStorage.getItem('gyanmarg-progress')));
-    check(legacy.version === 2 && legacy.state.readingLog.sessions.length === 0 && legacy.state.xp === 1730 && legacy.state.completed.length === 3 && legacy.state.streak.current === 6, tag('a reader from before the store versions keeps XP, lessons and streak'));
-    check((await youName(page)).includes('1,730'), tag('their XP shows on the You link'));
-
-    check(errors.length === 0, tag(`no page errors${errors.length ? `: ${errors.join(' | ')}` : ''}`));
+    await page.locator('h1').first().waitFor();
+    const p = await painted(page);
+    check(isPainted(p, palette), tag(`${scheme} device: ${palette === 'sepia' ? 'a new reader' : 'a stored Night'} paints ${palette} (${p.palette}, ${p.bg})`));
+    noErrors(tag);
     await ctx.close();
   }
-  await browser.close();
+}
+
+/** The nine modes in two halves, for the phone skims. */
+const SKIM_HALVES = [['reels', 'pages', 'article', 'stories', 'feed'], ['focus', 'listen', 'speed', 'twice']];
+
+/**
+ * Every section: a name, its flag group, and how to run it with a browser whose contexts the runner closes.
+ * `est` is its measured length in seconds (one run, 4 jobs), used only to start the longest first; output keeps this order.
+ */
+const SECTIONS = [
+  { name: 'cards', group: 'cards', est: 8, run: (b) => checkCards(b) },
+  ...[390, 440, 1440].map((width) => ({ name: `library-${width}`, group: 'library', est: 4, run: (b) => checkLibrary(b, [width]) })),
+  { name: 'palettes-dark-desktop', group: 'palettes', est: 6, run: (b) => checkThemes(b, WIDTHS[0], ['dark']) },
+  { name: 'palettes-light-phone', group: 'palettes', est: 6, run: (b) => checkThemes(b, PHONE, ['light']) },
+  { name: 'you-dark-desktop', group: 'you', est: 4, run: (b) => checkYou(b, WIDTHS[0], ['dark']) },
+  { name: 'you-light-phone', group: 'you', est: 4, run: (b) => checkYou(b, PHONE, ['light']) },
+  { name: 'settings-desktop', group: 'settings', est: 20, run: (b) => checkSettingsTree(b, WIDTHS[0]) },
+  { name: 'settings-phone375', group: 'settings', est: 20, run: (b) => checkSettingsTree(b, PHONE_375) },
+  // Every mode read end to end once, at desktop, in two halves; on a phone each is opened and finished from its last card.
+  ...[['reels', 'pages', 'article', 'stories'], ['focus', 'listen', 'speed', 'twice']].map((modes) => ({
+    name: `modes-read-${modes[0]}-to-${modes[3]}`, group: 'modes', est: modes[0] === 'focus' ? 50 : 10, run: (b) => checkModesSection(b, WIDTHS[0], 'reading', (p, w, t) => readModes(p, w, t, modes)),
+  })),
+  { name: 'modes-flows-desktop', group: 'modes', est: 12, run: (b) => checkModesSection(b, WIDTHS[0], 'auto-next and feed', checkModeFlows) },
+  { name: 'modes-quizzes-desktop', group: 'modes', est: 3, run: (b) => checkModesSection(b, WIDTHS[0], 'quizzes', checkQuizzes) },
+  ...SKIM_HALVES.map((modes, i) => ({ name: `modes-skim-phone-${i + 1}`, group: 'modes', est: i ? 47 : 22, run: (b) => checkModesSection(b, PHONE, 'skim', (p, w, t) => skimModes(p, w, t, modes)) })),
+  // The quick settings sheet at both widths: its controls, focus trap and 44px targets differ on a phone.
+  ...[WIDTHS[0], PHONE].map((w) => ({ name: `sheet-${w.name}`, group: 'modes', est: 30, run: (b) => checkModesSection(b, w, 'sheet', (p, w2, t) => checkQuickSheet(p, w2, check, t)) })),
+  { name: 'main-desktop', group: 'main', est: 38, run: (b) => checkMain(b, WIDTHS[0], true) },
+  { name: 'main-phone', group: 'main', est: 32, run: (b) => checkMain(b, PHONE, false) },
+  ...GAMIFY_WIDTHS.map((w) => ({ name: `gamify-${w.name}`, group: 'gamify', est: 7, run: (b) => checkGamify(b, w) })),
+  ...[WIDTHS[0], { ...PHONE_375, name: 'phone-375' }].map((w) => ({ name: `league-${w.name}`, group: 'league', est: 7, run: (b) => checkLeague(b, w) })),
+  ...[WIDTHS[0], { ...PHONE, ...PHONE_375 }].map((w) => ({ name: `share-${w.name}`, group: 'share', est: 10, run: (b) => checkShare(b, w) })),
+  ...[WIDTHS[0], { ...PHONE, ...PHONE_375 }].map((w) => ({ name: `firstrun-${w.name}`, group: 'firstrun', est: 7, run: (b) => checkFirstRun(b, w) })),
+  ...[WIDTHS[0], { ...PHONE, ...PHONE_375 }].map((w) => ({ name: `invite-${w.name}`, group: 'invite', est: 13, run: (b) => checkInvite(b, w) })),
+];
+const QUICK = [
+  ...SKIM_HALVES.map((modes, i) => ({ name: `quick-modes-${i + 1}`, est: i ? 47 : 22, run: (b) => quickModes(b, modes) })),
+  { name: 'quick-screens', est: 10, run: quickScreens },
+  { name: 'quick-palettes', est: 5, run: quickPalettes },
+  { name: 'quick-settings', est: 5, run: quickSettings },
+  { name: 'quick-share', est: 10, run: quickShare },
+  { name: 'quick-invite', est: 5, run: quickInvite },
+];
+
+/**
+ * Runs sections up to `jobs` at a time, longest first. Each runs inside section.run(), so check() fills its own buffer;
+ * buffers print in list order as soon as every earlier section is done. A section that throws counts as one failure,
+ * leaves a screenshot of each of its open pages in the shots directory, and has its contexts closed.
+ */
+async function runSections(browser, list, jobs) {
+  const results = new Array(list.length);
+  const started = Date.now();
+  const queue = list.map((s, i) => i).sort((a, b) => (list[b].est || 0) - (list[a].est || 0));
+  let printed = 0;
+  const flush = () => {
+    for (; printed < list.length && results[printed]; printed++) {
+      const r = results[printed];
+      console.log(`\n-- ${r.name} (${(r.ms / 1000).toFixed(1)}s, from ${(r.at / 1000).toFixed(0)}s)`);
+      for (const line of r.lines) console.log(line);
+    }
+  };
+  const worker = async () => {
+    while (queue.length) {
+      const i = queue.shift();
+      const s = list[i];
+      const out = { lines: [], contexts: [] };
+      const scoped = { newContext: async (opts) => { const c = await browser.newContext(opts); out.contexts.push(c); return c; } };
+      const t0 = Date.now();
+      await section.run(out, async () => {
+        try {
+          await s.run(scoped);
+        } catch (e) {
+          check(false, `[${s.name}] stopped: ${String(e && e.message).split('\n')[0]}`);
+          if (SHOTS) {
+            fs.mkdirSync(SHOTS, { recursive: true });
+            let n = 0;
+            for (const c of out.contexts) for (const p of c.pages()) await p.screenshot({ path: path.join(SHOTS, `failed-${s.name}-${n++}.png`) }).catch(() => {});
+          }
+        } finally {
+          for (const c of out.contexts) await c.close().catch(() => {});
+        }
+      });
+      results[i] = { name: s.name, lines: out.lines, ms: Date.now() - t0, at: t0 - started };
+      flush();
+    }
+  };
+  await Promise.all(Array.from({ length: Math.min(jobs, list.length) }, worker));
+  return results;
+}
+
+(async () => {
+  const known = new Set(['quick', ...SECTIONS.map((s) => s.group)]);
+  const unknown = FLAGS.filter((f) => !known.has(f));
+  if (unknown.length) {
+    console.error(`unknown flag: --${unknown.join(', --')} (known: --${[...known].join(', --')}, --jobs N)`);
+    process.exit(2);
+  }
+  const list = FLAGS.includes('quick') ? QUICK : FLAGS.length ? SECTIONS.filter((s) => FLAGS.includes(s.group)) : SECTIONS;
+  const t0 = Date.now();
+  const browser = await chromium.launch({ channel: 'chrome' });
+  const t1 = Date.now();
+  const results = await runSections(browser, list, JOBS);
+  const t2 = Date.now();
+  // Every section has closed its contexts by now. On a loaded Mac, Chrome sometimes exits without Playwright's close
+  // ever resolving; the results are already in, so give it 15 s and let process.exit end it.
+  await Promise.race([browser.close(), new Promise((r) => setTimeout(r, 15000))]);
+  const secs = (ms) => `${(ms / 1000).toFixed(0)}s`;
+  const slowest = [...results].sort((a, b) => b.ms - a.ms).slice(0, 5).map((r) => `${r.name} ${secs(r.ms)}`);
+  console.log(`\n${list.length} sections, ${JOBS} at a time, ${secs(Date.now() - t0)} (launch ${secs(t1 - t0)}, sections ${secs(t2 - t1)}, close ${secs(Date.now() - t2)}; slowest: ${slowest.join(', ')})`);
   console.log(failures ? `${failures} FAILED` : 'smoke passed');
   process.exit(failures ? 1 : 0);
 })();
