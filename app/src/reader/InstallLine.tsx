@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { isNative } from '@/native/platform';
 
 /**
  * "Add Polymind to your home screen": one quiet line on the end card. The `beforeinstallprompt` event is caught by
@@ -15,7 +16,7 @@ export const INSTALL_DISMISSED_KEY = 'gyanmarg-install-dismissed';
 const SNOOZE_MS = 14 * 86_400_000;
 
 const standalone = (): boolean =>
-  window.matchMedia?.('(display-mode: standalone)').matches || (navigator as Navigator & { standalone?: boolean }).standalone === true;
+  isNative || window.matchMedia?.('(display-mode: standalone)').matches || (navigator as Navigator & { standalone?: boolean }).standalone === true;
 
 /** iPhone and iPad Safari, where installing goes through the Share menu (iPadOS reports itself as a Mac with touch). */
 const isIosSafari = (): boolean => {

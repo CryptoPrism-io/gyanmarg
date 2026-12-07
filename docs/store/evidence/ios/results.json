@@ -1,0 +1,128 @@
+{
+  "ranAt": "2026-12-07T06:43:29.361Z",
+  "device": "iPhone 18 Pro",
+  "ios": "iOS-27-2",
+  "results": [
+    {
+      "name": "cold start renders inside the native app",
+      "ok": true,
+      "detail": "ios capacitor://localhost"
+    },
+    {
+      "name": "no service worker controls the app (files are bundled)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sign-in is hidden in the v1 build",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "top bar clears the notch and the tab bar clears the home bar",
+      "ok": true,
+      "detail": "{\"top\":62,\"bottom\":34,\"headerPad\":62,\"tabsPad\":34}"
+    },
+    {
+      "name": "a module opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reading mode \"reels\" shows the lesson",
+      "ok": true,
+      "detail": "1958 chars"
+    },
+    {
+      "name": "reading mode \"pages\" shows the lesson",
+      "ok": true,
+      "detail": "2206 chars"
+    },
+    {
+      "name": "reading mode \"article\" shows the lesson",
+      "ok": true,
+      "detail": "2031 chars"
+    },
+    {
+      "name": "reading mode \"feed\" shows the lesson",
+      "ok": true,
+      "detail": "1796 chars"
+    },
+    {
+      "name": "reading mode \"stories\" shows the lesson",
+      "ok": true,
+      "detail": "249 chars"
+    },
+    {
+      "name": "reading mode \"focus\" shows the lesson",
+      "ok": true,
+      "detail": "192 chars"
+    },
+    {
+      "name": "reading mode \"listen\" shows the lesson",
+      "ok": true,
+      "detail": "1762 chars"
+    },
+    {
+      "name": "reading mode \"speed\" shows the lesson",
+      "ok": true,
+      "detail": "164 chars"
+    },
+    {
+      "name": "reading mode \"twice\" shows the lesson",
+      "ok": true,
+      "detail": "113 chars"
+    },
+    {
+      "name": "Listen: a sentence is spoken to the end",
+      "ok": true,
+      "detail": "ended; 68 voices"
+    },
+    {
+      "name": "Listen: Play reads on from sentence to sentence",
+      "ok": true,
+      "detail": "3 of 36"
+    },
+    {
+      "name": "search finds lessons",
+      "ok": true,
+      "detail": "21 results for \"stoic\""
+    },
+    {
+      "name": "the theme button switches to Night",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "a changed setting survives a full restart, and Night paints dark",
+      "ok": true,
+      "detail": "rgb(15, 13, 11)"
+    },
+    {
+      "name": "a lesson in the Night palette",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "progress comes back after the web storage is emptied",
+      "ok": true,
+      "detail": "{\"xp\":777,\"palette\":\"night\"}"
+    },
+    {
+      "name": "an outside link opens in the in-app browser sheet (judge from the screenshot)",
+      "ok": true,
+      "detail": "screenshot only"
+    },
+    {
+      "name": "the share sheet opens on a tap",
+      "ok": true,
+      "detail": "needs a finger: iOS refuses a share call that no tap started",
+      "skipped": true
+    },
+    {
+      "name": "no page errors",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

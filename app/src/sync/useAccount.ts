@@ -7,6 +7,7 @@
  */
 import { useReducer, useRef, useState } from 'react';
 import { KEYS } from '@/state/keys';
+import type { SignInProvider } from './nativeSignIn';
 import { isSyncConfigured, loadSync, useSession, type SessionUser } from './session';
 
 type Engine = Awaited<ReturnType<typeof loadSync>>;
@@ -36,7 +37,7 @@ export interface Account {
   syncedAt: string | null;
   busy: boolean;
   warm: () => void;
-  signIn: () => Promise<void>;
+  signIn: (provider?: SignInProvider) => Promise<void>;
   syncNow: () => Promise<void>;
   signOut: () => Promise<void>;
 }
@@ -105,7 +106,7 @@ export function useAccount({ seam: allowSeam = false }: { seam?: boolean } = {})
       if (engine.current) return;
       void loadSync().then((m) => (engine.current = m), () => {});
     },
-    signIn: () => run((m) => m.signIn()),
+    signIn: (provider) => run((m) => m.signIn(provider)),
     syncNow: () => run((m) => m.syncNow()),
     signOut: () => run((m) => m.signOut()),
   };

@@ -173,7 +173,7 @@ export default function Listen({ moduleId, lesson, cards, onComplete, next, star
         </div>
       </div>
 
-      <div className="border-t border-rule bg-bg">
+      <div className="border-t border-rule bg-bg pb-[env(safe-area-inset-bottom)]">
         <div className="mx-auto flex w-full max-w-2xl flex-wrap items-center gap-x-3 gap-y-1 px-4 py-2 md:px-0">
           <button type="button" onClick={toggle} disabled={!speechSupported} className="btn">
             {playing ? <Pause size={16} aria-hidden /> : <Play size={16} aria-hidden />}

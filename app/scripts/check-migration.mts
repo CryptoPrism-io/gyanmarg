@@ -149,7 +149,7 @@ try {
   assert((m.mergePrefs({ ...m.EMPTY_PREFS, shareName: false } as typeof m.EMPTY_PREFS, m.EMPTY_PREFS) as { shareName?: unknown }).shareName === false, "sync keeps this device's share name switch");
   assert(m.DEFAULT_READER.fontScale === 1 && m.DEFAULT_READER.endless === true && m.DEFAULT_READER.showXp && m.DEFAULT_READER.showStreak && !m.DEFAULT_READER.celebrations, 'reader defaults are the owner\'s picks');
   const d = m.DEFAULT_READER;
-  assert(d.palette === 'sepia' && d.lightPalette === 'sepia' && d.nightAfterSunset === false && d.font === 'lexend' && d.lineHeight === 1.75 && d.letterSpacing === 0.01 && d.measure === 'medium' && d.ruler === 'line' && d.underlineKeyTerms === true && d.reduceMotion === 'system', 'reading defaults are the owner\'s picks: Sepia, Lexend 19px, line 1.75, +0.01em, 66ch, ruler line, key terms underlined');
+  assert(d.palette === 'sepia' && d.lightPalette === 'sepia' && d.nightAfterSunset === false && d.font === 'lexend' && d.lineHeight === 1.75 && d.letterSpacing === 0.01 && d.measure === 'medium' && d.ruler === 'off' && d.underlineKeyTerms === true && d.reduceMotion === 'system', 'reading defaults are the owner\'s picks: Sepia, Lexend 19px, line 1.75, +0.01em, 66ch, ruler off, key terms underlined');
   const fromTheme = (theme: string) => m.toPrefsData({ reader: { mode: 'article', theme, fontScale: 1.2 } }).reader;
   assert(fromTheme('dark').palette === 'night' && fromTheme('dark').lightPalette === 'sepia', 'a stored dark theme reads as Night, with Sepia to switch back to');
   assert(fromTheme('light').palette === 'cyanotype' && fromTheme('light').lightPalette === 'cyanotype', 'a stored light theme reads as the cyanotype, for both palette and light palette');
@@ -157,15 +157,15 @@ try {
   assert(!('theme' in fromTheme('dark')) && fromTheme('dark').mode === 'article' && fromTheme('dark').fontScale === 1.2, 'the theme field is dropped and the rest of the reader is kept');
   assert(m.toPrefsData({ reader: { palette: 'hc-dark', theme: 'light' } }).reader.palette === 'hc-dark', 'a stored palette wins over a leftover theme');
   const bare = m.toPrefsData({ reader: { mode: 'twice', wpm: 400, fontScale: 1.15 } }).reader;
-  assert(bare.font === 'lexend' && bare.lineHeight === 1.75 && bare.letterSpacing === 0.01 && bare.measure === 'medium' && bare.ruler === 'line' && bare.underlineKeyTerms && bare.reduceMotion === 'system' && bare.nightAfterSunset === false, 'prefs stored before the reading settings existed read them at their defaults');
+  assert(bare.font === 'lexend' && bare.lineHeight === 1.75 && bare.letterSpacing === 0.01 && bare.measure === 'medium' && bare.ruler === 'off' && bare.underlineKeyTerms && bare.reduceMotion === 'system' && bare.nightAfterSunset === false, 'prefs stored before the reading settings existed read them at their defaults');
   const wildType = m.toPrefsData({ reader: { palette: 'folio-dark', font: 'comic', lineHeight: 9, letterSpacing: -1, measure: 'huge', ruler: 1, reduceMotion: 'yes', lightPalette: 'night' } }).reader;
-  assert(wildType.palette === 'sepia' && wildType.font === 'lexend' && wildType.lineHeight === 2.1 && wildType.letterSpacing === 0 && wildType.measure === 'medium' && wildType.ruler === 'line' && wildType.reduceMotion === 'system' && wildType.lightPalette === 'sepia', 'unknown palettes and fonts fall back, spacing is clamped, a dark light-palette is refused');
+  assert(wildType.palette === 'sepia' && wildType.font === 'lexend' && wildType.lineHeight === 2.1 && wildType.letterSpacing === 0 && wildType.measure === 'medium' && wildType.ruler === 'off' && wildType.reduceMotion === 'system' && wildType.lightPalette === 'sepia', 'unknown palettes and fonts fall back, spacing is clamped, a dark light-palette is refused');
   assert(m.toPrefsData({ reader: { palette: 'night', lightPalette: 'hc-light' } }).reader.lightPalette === 'hc-light' && m.toPrefsData({ reader: { palette: 'cyanotype', lightPalette: 'sepia' } }).reader.lightPalette === 'cyanotype', 'the light palette is kept under Night and follows a light palette');
 
   disk.set(KEYS.prefs, JSON.stringify({ state: { name: 'Asha', favoriteModules: [], reader: { mode: 'reels', theme: 'dark', quizzes: false, showXp: true, showStreak: true, celebrations: false, autoNext: true, endless: true, fontScale: 1.05, wpm: 350, reviewSeconds: 'auto' } }, version: 1 }));
   await usePrefs.persist.rehydrate();
   const current = usePrefs.getState().reader;
-  assert(current.palette === 'night' && current.font === 'lexend' && current.ruler === 'line' && current.fontScale === 1.05 && !('theme' in current), `a version 1 key from before palettes loads as Night with the new fields at their defaults (${current.palette}, ${current.font})`);
+  assert(current.palette === 'night' && current.font === 'lexend' && current.ruler === 'off' && current.fontScale === 1.05 && !('theme' in current), `a version 1 key from before palettes loads as Night with the new fields at their defaults (${current.palette}, ${current.font})`);
   usePrefs.getState().setReader({ palette: 'hc-light' });
   usePrefs.getState().setReader({ palette: 'night' });
   assert(usePrefs.getState().reader.lightPalette === 'hc-light', 'choosing a light palette remembers it for the header switch');

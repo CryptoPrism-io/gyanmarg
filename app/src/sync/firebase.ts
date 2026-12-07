@@ -1,5 +1,7 @@
 import { initializeApp, getApps } from 'firebase/app';
 import { getAuth, GoogleAuthProvider, onAuthStateChanged, signInWithPopup, signOut as firebaseSignOut, type Auth } from 'firebase/auth';
+import { isNative } from '@/native/platform';
+import type { SignInProvider } from './nativeSignIn';
 import type { SessionUser } from './session';
 
 const env = import.meta.env;
@@ -26,8 +28,9 @@ export function onUserChange(callback: (user: SessionUser | null) => void): () =
   );
 }
 
-/** Resolves false when the reader closes the popup. */
-export async function signInWithGoogle(): Promise<boolean> {
+/** Resolves false when the reader closes the popup, or the phone's account sheet in the app. */
+export async function signInWith(provider: SignInProvider = 'google'): Promise<boolean> {
+  if (isNative) return (await import('./nativeSignIn')).signInNative(getFirebaseAuth(), provider);
   try {
     await signInWithPopup(getFirebaseAuth(), new GoogleAuthProvider());
     return true;
@@ -38,4 +41,7 @@ export async function signInWithGoogle(): Promise<boolean> {
   }
 }
 
-export const signOut = (): Promise<void> => firebaseSignOut(getFirebaseAuth());
+export async function signOut(): Promise<void> {
+  if (isNative) await (await import('./nativeSignIn')).signOutNative();
+  await firebaseSignOut(getFirebaseAuth());
+}

@@ -1,0 +1,172 @@
+{
+  "ranAt": "2026-12-07T06:38:21.767Z",
+  "device": "sdk_gphone64_arm64",
+  "android": "17",
+  "results": [
+    {
+      "name": "cold start renders inside the native app",
+      "ok": true,
+      "detail": "android https://localhost"
+    },
+    {
+      "name": "no service worker controls the app (files are bundled)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sign-in is hidden in the v1 build",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "top bar clears the status bar and camera cut-out",
+      "ok": true,
+      "detail": "{\"top\":51,\"bottom\":24,\"vh\":914,\"screen\":915,\"headerPad\":51,\"tabsPad\":24}"
+    },
+    {
+      "name": "tab bar clears the gesture bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "a module opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reading mode \"reels\" shows the lesson",
+      "ok": true,
+      "detail": "1958 chars"
+    },
+    {
+      "name": "reading mode \"pages\" shows the lesson",
+      "ok": true,
+      "detail": "2206 chars"
+    },
+    {
+      "name": "reading mode \"article\" shows the lesson",
+      "ok": true,
+      "detail": "2031 chars"
+    },
+    {
+      "name": "reading mode \"feed\" shows the lesson",
+      "ok": true,
+      "detail": "1797 chars"
+    },
+    {
+      "name": "reading mode \"stories\" shows the lesson",
+      "ok": true,
+      "detail": "250 chars"
+    },
+    {
+      "name": "reading mode \"focus\" shows the lesson",
+      "ok": true,
+      "detail": "192 chars"
+    },
+    {
+      "name": "reading mode \"listen\" shows the lesson",
+      "ok": true,
+      "detail": "3034 chars; says: 1 of 36"
+    },
+    {
+      "name": "reading mode \"speed\" shows the lesson",
+      "ok": true,
+      "detail": "164 chars"
+    },
+    {
+      "name": "reading mode \"twice\" shows the lesson",
+      "ok": true,
+      "detail": "212 chars; says: 1 of 9Read it again"
+    },
+    {
+      "name": "Listen: the phone has voices",
+      "ok": true,
+      "detail": "473 voices, 51 English"
+    },
+    {
+      "name": "Listen: a sentence is spoken to the end",
+      "ok": true,
+      "detail": "ended"
+    },
+    {
+      "name": "Listen: no \"cannot read aloud\" or \"no voice\" message after a cold start",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Listen: the lesson opened in Listen after the cold start",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Listen: Play reads on from sentence to sentence",
+      "ok": true,
+      "detail": "3 of 36"
+    },
+    {
+      "name": "search finds lessons",
+      "ok": true,
+      "detail": "21 results for \"stoic\""
+    },
+    {
+      "name": "back closes the search sheet and stays on the page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "back from a lesson returns to its module",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "back from the module returns to the Library",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "back from the Library leaves the app",
+      "ok": true,
+      "detail": "foreground: com.google.android.apps.nexuslauncher"
+    },
+    {
+      "name": "a changed setting survives a restart",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the Night palette paints dark",
+      "ok": true,
+      "detail": "rgb(15, 13, 11)"
+    },
+    {
+      "name": "offline: a lesson never opened before reads in airplane mode",
+      "ok": true,
+      "detail": "network cut: true; {\"text\":4658,\"path\":\"/m/stoicism/stoic-003\",\"images\":0}"
+    },
+    {
+      "name": "offline: Library covers load from the app",
+      "ok": true,
+      "detail": "{\"total\":74,\"broken\":0}"
+    },
+    {
+      "name": "progress comes back after the web storage is emptied",
+      "ok": true,
+      "detail": "{\"xp\":777,\"palette\":\"night\"}"
+    },
+    {
+      "name": "share opens the phone share sheet",
+      "ok": true,
+      "detail": "topResumedActivity=ActivityRecord{68578552 u0 com.android.intentresolver/.ChooserActivityLauncher t95}"
+    },
+    {
+      "name": "an outside link opens in the browser, not in the app",
+      "ok": true,
+      "detail": "topResumedActivity=ActivityRecord{127802208 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity "
+    },
+    {
+      "name": "no page errors",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

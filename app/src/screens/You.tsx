@@ -1,3 +1,5 @@
+import { isNative } from '@/native/platform';
+import { isSyncConfigured } from '@/sync/session';
 import { lazy, Suspense, useEffect, useRef, type KeyboardEvent } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useInsights } from '@/lib/insights/useInsights';
@@ -25,13 +27,15 @@ function LeaguePanel() {
   );
 }
 
-const TABS = [
+const ALL_TABS = [
   { id: 'reading', name: 'Reading', Panel: ReadingTab },
   { id: 'remember', name: 'Things to remember', Panel: RememberTab },
   { id: 'path', name: 'Your path', Panel: PathTab },
   { id: 'badges', name: 'Badges', Panel: BadgesTab },
   { id: 'league', name: 'League', Panel: LeaguePanel },
 ] as const;
+// The store app without sign-in has no league to show; the website keeps the tab and its one-line explanation.
+const TABS = ALL_TABS.filter((t) => t.id !== 'league' || !isNative || isSyncConfigured);
 
 /** The reader's ledger: what they read, what to remember, and where to go next. The tab lives in the URL, so Back returns to it. */
 export function You() {

@@ -154,7 +154,7 @@ export const DEFAULT_READER: ReaderPrefs = {
   lineHeight: 1.75,
   letterSpacing: 0.01,
   measure: 'medium',
-  ruler: 'line',
+  ruler: 'off',
   underlineKeyTerms: true,
   reduceMotion: 'system',
   wpm: 350,

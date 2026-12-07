@@ -1,3 +1,4 @@
+import { saveFile } from '@/lib/saveFile';
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Download, Facebook, Instagram, Link2, MessageCircle, Share2, X } from 'lucide-react';
 import { cardHtml, SIZES, type PlateMap } from './cards';
@@ -49,16 +50,6 @@ const canShareFiles = (file: File): boolean => {
   }
 };
 
-function download(file: File) {
-  const url = URL.createObjectURL(file);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = file.name;
-  document.body.append(a);
-  a.click();
-  a.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 10_000);
-}
 
 /** The card at its real size, scaled down to fit the box it sits in. `onCard` gets the card's markup once its plates are in. */
 function Preview({ payload, format, invite, onCard }: { payload: SharePayload; format: ShareFormat; invite: ReturnType<typeof cardInvite>; onCard: (html: string) => void }) {
@@ -242,8 +233,9 @@ export default function ShareSheet({ payload, onClose }: { payload: SharePayload
   const save = async (hint?: string) => {
     const f = await file();
     if (!f) return setNote('The image did not draw. Pick the format again to retry.');
-    download(f);
-    setNote(hint ?? `Saved ${f.name}.`);
+    const saved = await saveFile(f).catch(() => null);
+    if (saved === null) return setNote('Saving did not work here.');
+    setNote(saved ? (hint ?? `Saved ${f.name}.`) : '');
   };
 
   const sent = (target: string) => analytics.track('share_sent', { kind: payload.kind, format, target });

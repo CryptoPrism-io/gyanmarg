@@ -14,7 +14,7 @@ export const PRESETS: readonly Preset[] = [
   {
     id: 'default',
     label: 'Polymind default',
-    description: 'Sepia paper, Lexend at 19px, a reading ruler.',
+    description: 'Sepia paper, Lexend at 19px, nothing over the page.',
     fields: () => ({
       palette: DEFAULT_READER.palette,
       nightAfterSunset: DEFAULT_READER.nightAfterSunset,

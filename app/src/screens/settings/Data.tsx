@@ -1,3 +1,5 @@
+import { saveFile } from '@/lib/saveFile';
+import { appleSignIn } from '@/native/platform';
 import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronRight, Download, LogIn, LogOut, RefreshCw, Trophy, Upload } from 'lucide-react';
@@ -63,6 +65,11 @@ export function AccountCard({ account }: { account: Account }) {
             onClick={() => void account.signIn()} data-testid="account-card-sign-in">
             <LogIn size={16} aria-hidden /> Sign in with Google
           </button>
+          {appleSignIn && (
+            <button type="button" className="btn ml-2 mt-3" disabled={account.busy} onClick={() => void account.signIn('apple')} data-testid="account-card-sign-in-apple">
+              <LogIn size={16} aria-hidden /> Sign in with Apple
+            </button>
+          )}
           {account.error && <p className="mt-2 font-sans text-[13px] text-danger" role="status">{account.error}</p>}
         </>
       ) : (
@@ -96,9 +103,16 @@ export function SyncRows({ account }: { account: Account }) {
     );
   }
   return (
-    <ActionRow onClick={() => void account.signIn()} disabled={account.busy || !account.signedOut} testId="sign-in">
-      <LogIn size={17} strokeWidth={1.6} aria-hidden /> {account.signedOut ? 'Sign in with Google' : 'Checking your account…'}
-    </ActionRow>
+    <>
+      <ActionRow onClick={() => void account.signIn()} disabled={account.busy || !account.signedOut} testId="sign-in">
+        <LogIn size={17} strokeWidth={1.6} aria-hidden /> {account.signedOut ? 'Sign in with Google' : 'Checking your account…'}
+      </ActionRow>
+      {appleSignIn && account.signedOut && (
+        <ActionRow onClick={() => void account.signIn('apple')} disabled={account.busy} testId="sign-in-apple">
+          <LogIn size={17} strokeWidth={1.6} aria-hidden /> Sign in with Apple
+        </ActionRow>
+      )}
+    </>
   );
 }
 
@@ -113,13 +127,11 @@ export function BackupRows() {
       exportDate: new Date().toISOString(),
       stores: { user: readKey(KEYS.prefs), progress: readKey(KEYS.progress), habits: readKey(KEYS.habits), spacedRepetition: readKey(KEYS.spacedRepetition) },
     };
-    const url = URL.createObjectURL(new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' }));
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = `polymind-backup-${backup.exportDate.slice(0, 10)}.json`;
-    link.click();
-    URL.revokeObjectURL(url);
-    setMessage(`Saved a backup of ${completed} read lessons.`);
+    const file = new File([JSON.stringify(backup, null, 2)], `polymind-backup-${backup.exportDate.slice(0, 10)}.json`, { type: 'application/json' });
+    void saveFile(file).then(
+      (saved) => saved && setMessage(`Saved a backup of ${completed} read lessons.`),
+      () => setMessage('The backup could not be saved.'),
+    );
   };
 
   // Importing merges: a backup adds lessons and keeps the higher XP, and never removes what this device has.

@@ -6,10 +6,26 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build && node scripts/gen-precache.mjs",
+    "build:mobile": "tsc -b && VITE_ASSET_BASE= vite build --mode mobile && cap sync",
+    "cap:android": "npm run build:mobile && cap run android",
+    "cap:ios": "npm run build:mobile && cap run ios",
+    "release:android": "npm run build:mobile && cd android && ./gradlew bundleRelease",
     "lint": "eslint .",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@capacitor-community/text-to-speech": "^8.0.2",
+    "@capacitor/android": "^9.1.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/browser": "^9.0.2",
+    "@capacitor/core": "^9.1.0",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/ios": "^9.1.0",
+    "@capacitor/preferences": "^9.0.2",
+    "@capacitor/share": "^9.0.2",
+    "@capacitor/splash-screen": "^9.0.2",
+    "@capacitor/status-bar": "^9.0.2",
+    "@capgo/capacitor-social-login": "^9.0.1",
     "firebase": "^11.2.0",
     "framer-motion": "^11.15.0",
     "html-to-image": "1.11.13",
@@ -21,6 +37,8 @@
     "zustand": "^4.5.0"
   },
   "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.1.0",
     "@eslint/js": "^9.39.1",
     "@types/node": "^24.10.1",
     "@types/react": "^19.2.5",
