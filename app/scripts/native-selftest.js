@@ -4,11 +4,13 @@
 // step writes its result to a file in the app's Documents folder, and the host script watches that file, takes the
 // screenshots and restarts the app when a step asks for it.
 (() => {
+  if (window.__selftestStarted) return; // two copies would race each other through the steps
+  window.__selftestStarted = true;
   const KEY = '__selftest';
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const state = () => JSON.parse(localStorage.getItem(KEY) ?? '{"i":0,"seq":0}');
   const save = (s) => localStorage.setItem(KEY, JSON.stringify(s));
-  const report = (entry) => window.Capacitor.nativePromise('Filesystem', 'writeFile', { path: 'selftest-progress.json', data: JSON.stringify(entry), directory: 'DOCUMENTS', encoding: 'utf8' });
+  const report = (entry) => window.Capacitor.nativePromise('Filesystem', 'writeFile', { path: `selftest-${entry.seq}.json`, data: JSON.stringify(entry), directory: 'DOCUMENTS', encoding: 'utf8' });
   const go = async (route) => {
     history.pushState({}, '', route);
     dispatchEvent(new PopStateEvent('popstate'));
@@ -25,6 +27,13 @@
 
   // A step returns { name, ok, detail?, shot?, next? }. next: 'reload:<route>' or 'restart'. A step with no name is setup only.
   const steps = [
+    // Start clean. The simulator keeps an app's native preferences across an uninstall, so the storage copy from
+    // an earlier run would otherwise be restored into this one.
+    async () => {
+      await window.Capacitor.nativePromise('Preferences', 'clear', {});
+      for (const key of Object.keys(localStorage)) if (key !== KEY) localStorage.removeItem(key);
+      return { next: 'restart' };
+    },
     async () => ({
       name: 'cold start renders inside the native app', shot: '01-library',
       ok: window.Capacitor.isNativePlatform() && document.getElementById('root').children.length > 0,
@@ -61,8 +70,7 @@
         const u = new SpeechSynthesisUtterance('Polymind reads this aloud.');
         u.onend = () => resolve('ended');
         u.onerror = (e) => resolve(`error: ${e.error}`);
-        speechSynthesis.cancel();
-        speechSynthesis.speak(u);
+        speechSynthesis.speak(u); // no cancel first: WebKit can drop an utterance queued right behind a cancel
         setTimeout(() => resolve('no end event in 15 s'), 15000);
       });
       return { name: 'Listen: a sentence is spoken to the end', ok: spoke === 'ended', detail: `${spoke}; ${voices} voices` };
@@ -89,7 +97,15 @@
       const hits = document.querySelectorAll('[role=dialog] a').length;
       return { name: 'search finds lessons', ok: hits > 0, detail: `${hits} results for "stoic"`, shot: '04-search' };
     },
-    async () => (prefs({ palette: 'night' }), { next: 'restart' }),
+    // The setting is changed with the app's own button. Editing the stored settings by hand can be overwritten
+    // by the app's next save, which made this step fail one run in two.
+    async () => {
+      window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+      await sleep(500);
+      if (document.documentElement.dataset.theme !== 'dark') document.querySelector('[data-testid=theme-toggle]')?.click();
+      await sleep(800);
+      return { name: 'the theme button switches to Night', ok: document.documentElement.dataset.theme === 'dark', next: 'restart' };
+    },
     async () => {
       const reader = JSON.parse(localStorage.getItem('gyanmarg-user')).state.reader;
       return { name: 'a changed setting survives a full restart, and Night paints dark', ok: reader.palette === 'night' && document.documentElement.dataset.theme === 'dark', detail: getComputedStyle(document.body).backgroundColor, shot: '06-dark-library' };
@@ -118,12 +134,30 @@
       await sleep(3500);
       return { name: 'an outside link opens in the in-app browser sheet (judge from the screenshot)', ok: true, detail: 'screenshot only', shot: '11-outside-link', next: 'restart' };
     },
-    async () => {
-      void navigator.share({ text: 'A line from Polymind', url: 'https://d38xyhaonwcjz3.cloudfront.net/' }).catch(() => {});
-      await sleep(3500);
-      return { name: 'share opens the iPhone share sheet (judge from the screenshot)', ok: typeof navigator.share === 'function', detail: 'screenshot only', shot: '10-share-sheet', next: 'restart' };
-    },
+    // The share sheet is not checked here: iOS opens it only on a real tap, and a script cannot give one.
+    async () => ({ name: 'the share sheet opens on a tap', skip: 'needs a finger: iOS refuses a share call that no tap started', ok: typeof navigator.share === 'function' }),
   ];
+
+  // App Store screenshots: the same screens as the Google Play set.
+  const day = { palette: 'sepia', nightAfterSunset: false, ruler: 'off' };
+  const frame = (name, route, reader, clear) => [
+    async () => {
+      prefs(reader);
+      if (clear) localStorage.removeItem('gyanmarg-progress');
+      return { next: `reload:${route}` };
+    },
+    async () => (await sleep(4000), { shot: name }),
+  ];
+  const shots = [
+    ...frame('1-library', '/', { ...day, mode: 'reels' }, true),
+    ...frame('2-module', '/m/stoicism', { ...day, mode: 'reels' }),
+    ...frame('3-lesson-cards', LESSON, { ...day, mode: 'reels' }),
+    ...frame('4-lesson-article', LESSON, { ...day, mode: 'article' }),
+    ...frame('5-night-reading', '/m/stoicism/stoic-003', { palette: 'night', ruler: 'off', mode: 'pages' }),
+    ...frame('6-listen', LESSON, { ...day, mode: 'listen' }),
+    ...frame('7-make-it-yours', '/settings/appearance', { ...day, mode: 'reels' }),
+  ];
+  const plan = window.__SELFTEST_PLAN === 'shots' ? shots : steps;
 
   const run = async () => {
     const errors = [];
@@ -132,10 +166,10 @@
     await sleep(1200);
     for (;;) {
       const s = state();
-      if (s.i >= steps.length) return report({ seq: s.seq + 1, done: true, errors });
+      if (s.i >= plan.length) return sleep(1500).then(() => report({ seq: s.seq + 1, done: true, errors })); // the host polls twice a second
       let result;
       try {
-        result = await steps[s.i]();
+        result = await plan[s.i]();
       } catch (error) {
         result = { name: `step ${s.i} threw`, ok: false, detail: String(error) };
       }

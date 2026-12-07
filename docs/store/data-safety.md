@@ -1,5 +1,14 @@
 # Polymind data safety and app privacy answers
 
+> **Update, 7 Dec 2026. This replaces any line below that says the iOS app is unbuilt or untested.**
+> - The iOS app builds for the simulator with no errors and passes 23 of 23 scripted checks on an iPhone 18 Pro simulator (iOS 27.2). Results: `evidence/ios/results.json`.
+> - Not checked on iPhone: the share sheet (iOS opens it only on a real tap) and reading with the network cut (the simulator cannot cut it).
+> - The project is iPhone only (`TARGETED_DEVICE_FAMILY = 1`), so no iPad screenshots are needed.
+> - iPhone screenshots exist at 1206 x 2622 and 1320 x 2868, with no alpha channel: `screenshots/app-store-iphone/`.
+> - With sign-in off, the sign-in plugin is built without its SDKs on both platforms. The iOS build fetches no Facebook or Google package, and the Android release declares the internet permission only.
+> - Still not done: an archive signed for the App Store. That needs the paid Apple Developer account.
+
+
 Answers for the Google Play Data safety form and the Apple App Privacy labels. Each answer names the code that proves it. Paths are relative to the worktree root.
 
 The version 1 part was checked against the code and the built Android release on 2026-12-06. The version 2 part is the earlier analysis of a build with sign-in. It was written the same day at commit `dcd22d2` plus uncommitted changes. Some of its line numbers have moved since. Recheck them before you use version 2.
