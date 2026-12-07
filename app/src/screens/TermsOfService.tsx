@@ -19,7 +19,7 @@ export function TermsOfService() {
           <h1 className="text-3xl font-normal text-ink mb-2">Terms of Service</h1>
           <p className="text-ink-2 text-sm">Last updated: 7 December 2026</p>
           <p className="text-ink-2 text-sm mt-1">
-            Trinetry Infotech Pvt Ltd &mdash; 206 Gulmohar Center Point, Viman Nagar, Pune 411014, Maharashtra, India
+            Trinetry Infotech Private Limited &mdash; 34/A Gulmoher, Centrepoint, Near WNC NGR, Vadgaon Sheri, Pune 411014, Maharashtra, India
           </p>
         </div>
 
@@ -165,7 +165,7 @@ export function TermsOfService() {
           <p>For questions about these Terms, please contact:</p>
           <div className="bg-ink/5 border border-rule p-4 mt-3">
             <p className="text-ink font-medium">Trinetry Infotech Pvt Ltd</p>
-            <p className="text-ink-2 mt-1">206 Gulmohar Center Point, Viman Nagar, Pune 411014, Maharashtra, India</p>
+            <p className="text-ink-2 mt-1">34/A Gulmoher, Centrepoint, Near WNC NGR, Vadgaon Sheri, Pune 411014, Maharashtra, India</p>
             <p className="mt-2">
               <strong className="text-ink">Email:</strong>{' '}
               <a href="mailto:yogesh.sahu@trinetryinfotech.com" className="text-accent hover:underline transition">

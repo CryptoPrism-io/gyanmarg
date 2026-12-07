@@ -111,7 +111,7 @@ The app is not directed at children under 13 years of age.
 
 Yogesh Sahu, Grievance Officer, Trinetry Infotech Pvt Ltd
 Email: yogesh.sahu@trinetryinfotech.com
-Address: 206 Gulmohar Center Point, Viman Nagar, Pune 411014, Maharashtra, India
+Address: 34/A Gulmoher, Centrepoint, Near WNC NGR, Vadgaon Sheri, Pune 411014, Maharashtra, India
 
 ---
 
@@ -170,7 +170,7 @@ Square brackets mark a founder decision or a fact that is not confirmed.
 
 Last updated: [DATE OF PUBLICATION]
 
-Trinetry Infotech Pvt Ltd, 206 Gulmohar Center Point, Viman Nagar, Pune 411014, Maharashtra, India
+Trinetry Infotech Pvt Ltd, 34/A Gulmoher, Centrepoint, Near WNC NGR, Vadgaon Sheri, Pune 411014, Maharashtra, India
 
 ## 1. Introduction
 
@@ -292,7 +292,7 @@ In accordance with the IT Act 2000 and SPDI Rules 2011, the following person is 
 
 Yogesh Sahu, Grievance Officer, Trinetry Infotech Pvt Ltd
 Email: yogesh.sahu@trinetryinfotech.com
-Address: 206 Gulmohar Center Point, Viman Nagar, Pune 411014, Maharashtra, India
+Address: 34/A Gulmoher, Centrepoint, Near WNC NGR, Vadgaon Sheri, Pune 411014, Maharashtra, India
 
 We will acknowledge your complaint within 48 hours and try to resolve it within 30 days.
 

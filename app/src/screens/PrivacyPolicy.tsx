@@ -19,7 +19,7 @@ export function PrivacyPolicy() {
           <h1 className="text-3xl font-normal text-ink mb-2">Privacy Policy</h1>
           <p className="text-ink-2 text-sm">Last updated: 7 December 2026</p>
           <p className="text-ink-2 text-sm mt-1">
-            Trinetry Infotech Pvt Ltd &mdash; 206 Gulmohar Center Point, Viman Nagar, Pune 411014, Maharashtra, India
+            Trinetry Infotech Private Limited &mdash; 34/A Gulmoher, Centrepoint, Near WNC NGR, Vadgaon Sheri, Pune 411014, Maharashtra, India
           </p>
         </div>
 
@@ -203,7 +203,7 @@ export function PrivacyPolicy() {
               </a>
             </p>
             <p className="mt-1">
-              <strong className="text-ink">Address:</strong> 206 Gulmohar Center Point, Viman Nagar, Pune 411014, Maharashtra, India
+              <strong className="text-ink">Address:</strong> 34/A Gulmoher, Centrepoint, Near WNC NGR, Vadgaon Sheri, Pune 411014, Maharashtra, India
             </p>
             <p className="mt-2 text-ink-2 text-xs">
               We will acknowledge your complaint within 48 hours and endeavour to resolve it within 30 days.
