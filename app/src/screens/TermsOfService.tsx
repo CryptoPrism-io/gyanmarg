@@ -17,7 +17,7 @@ export function TermsOfService() {
       <article className="max-w-3xl mx-auto px-6 py-12">
         <div className="mb-10">
           <h1 className="text-3xl font-normal text-ink mb-2">Terms of Service</h1>
-          <p className="text-ink-2 text-sm">Last updated: 5 December 2026</p>
+          <p className="text-ink-2 text-sm">Last updated: 7 December 2026</p>
           <p className="text-ink-2 text-sm mt-1">
             Trinetry Infotech Pvt Ltd &mdash; 206 Gulmohar Center Point, Viman Nagar, Pune 411014, Maharashtra, India
           </p>
@@ -67,6 +67,10 @@ export function TermsOfService() {
             You can read every lesson without an account. Signing in with Google is optional and is used
             only to sync your progress between devices and to join the weekly League. If you sign in, you
             are responsible for activity on your account and should keep your Google account secure.
+          </p>
+          <p>
+            The Android and iPhone apps do not offer sign-in, sync or the League in this version. Reading
+            in the apps needs no account.
           </p>
         </Section>
 

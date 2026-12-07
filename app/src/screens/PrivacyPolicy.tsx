@@ -17,7 +17,7 @@ export function PrivacyPolicy() {
       <article className="max-w-3xl mx-auto px-6 py-12">
         <div className="mb-10">
           <h1 className="text-3xl font-normal text-ink mb-2">Privacy Policy</h1>
-          <p className="text-ink-2 text-sm">Last updated: 5 December 2026</p>
+          <p className="text-ink-2 text-sm">Last updated: 7 December 2026</p>
           <p className="text-ink-2 text-sm mt-1">
             Trinetry Infotech Pvt Ltd &mdash; 206 Gulmohar Center Point, Viman Nagar, Pune 411014, Maharashtra, India
           </p>
@@ -26,7 +26,7 @@ export function PrivacyPolicy() {
         <Section title="1. Introduction">
           <p>
             Trinetry Infotech Pvt Ltd (&ldquo;Company,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) runs Polymind, available
-            at d38xyhaonwcjz3.cloudfront.net. We handle personal information in line with the Information
+            at d38xyhaonwcjz3.cloudfront.net and as apps for Android and iPhone. We handle personal information in line with the Information
             Technology Act, 2000 (&ldquo;IT Act&rdquo;) and the Information Technology (Reasonable Security Practices
             and Procedures and Sensitive Personal Data or Information) Rules, 2011 (&ldquo;SPDI Rules&rdquo;).
           </p>
@@ -52,6 +52,12 @@ export function PrivacyPolicy() {
             device so Polymind works offline. You can export a backup or erase it all from Settings, or by
             clearing your browser&rsquo;s site data.
           </p>
+          <p>
+            In the Android and iPhone apps the same data is kept inside the app, with a second copy in the
+            app&rsquo;s own storage so your progress survives if the phone clears web storage. Deleting the
+            app deletes both. On Android, if you have turned on your phone&rsquo;s own backup, the phone may
+            include this data in the backup it keeps in your Google account.
+          </p>
         </Section>
 
         <Section title="3. Optional Sign-in and Sync">
@@ -69,7 +75,20 @@ export function PrivacyPolicy() {
           </p>
         </Section>
 
-        <Section title="4. The Weekly League">
+        <Section title="4. The Android and iPhone Apps">
+          <p>
+            This version of the apps has no sign-in, no sync and no League, so Sections 3 and 5 do not
+            apply to them. The apps do not send your reading data to us, and they do not count visits.
+          </p>
+          <ul className="list-disc list-inside space-y-1 pl-2">
+            <li>All lessons are inside the app, so reading works with no network</li>
+            <li>The only permission the Android app asks for is network access, used when you open an outside link or share</li>
+            <li>Listen reads aloud with the voices already on your phone; the text is passed to your phone&rsquo;s own speech feature</li>
+            <li>Share and Save open your phone&rsquo;s own share sheet; what happens next depends on the app you pick there</li>
+          </ul>
+        </Section>
+
+        <Section title="5. The Weekly League">
           <p>
             The League is optional and open only to signed-in readers. If you join, the display name you
             choose and your XP for the week are visible to the other readers in your league (up to about 30
@@ -83,14 +102,20 @@ export function PrivacyPolicy() {
           </p>
         </Section>
 
-        <Section title="5. Share Images">
+        <Section title="6. Share Images">
           <p>
             When you share a lesson, quote or badge, the image is drawn on your device. It is not uploaded
             to us. Where it goes next depends on the app or person you choose to share it with.
           </p>
+          <p>
+            A share also carries a link back to Polymind. The link names the lesson or module, and it can
+            include your first name and a few reading numbers, such as your streak and how many lessons you
+            have read. Anyone who opens the link can see these, and so can our website when it is opened.
+            Your name is included by default; you can switch it off in the share sheet before you share.
+          </p>
         </Section>
 
-        <Section title="6. Counting Visits">
+        <Section title="7. Counting Visits">
           <p>
             We may count visits to Polymind with a privacy-friendly, cookieless analytics service, to learn
             which pages and lessons are read and which links bring readers in. It does not use cookies,
@@ -102,7 +127,7 @@ export function PrivacyPolicy() {
           </p>
         </Section>
 
-        <Section title="7. What We Do Not Do">
+        <Section title="8. What We Do Not Do">
           <ul className="list-disc list-inside space-y-1 pl-2">
             <li>We do not take payments or store any card or bank details</li>
             <li>We do not use advertising or advertising cookies</li>
@@ -111,7 +136,7 @@ export function PrivacyPolicy() {
           </ul>
         </Section>
 
-        <Section title="8. Sharing with Others">
+        <Section title="9. Sharing with Others">
           <p>We share data only in these cases:</p>
           <ul className="list-disc list-inside space-y-1 pl-2">
             <li><strong className="text-ink">Google Firebase:</strong> handles Google sign-in, under Google&rsquo;s Privacy Policy</li>
@@ -121,7 +146,7 @@ export function PrivacyPolicy() {
           </ul>
         </Section>
 
-        <Section title="9. Keeping and Deleting Data">
+        <Section title="10. Keeping and Deleting Data">
           <p>
             Data on your device stays until you erase it. Synced data stays while you use sync. To have
             your synced data deleted, email{' '}
@@ -133,7 +158,7 @@ export function PrivacyPolicy() {
           </p>
         </Section>
 
-        <Section title="10. Data Security">
+        <Section title="11. Data Security">
           <p>
             All traffic to Polymind uses HTTPS. Our server accepts a request only with a valid sign-in token,
             and each reader can read and change only their own data. No system is entirely secure; if a
@@ -141,7 +166,7 @@ export function PrivacyPolicy() {
           </p>
         </Section>
 
-        <Section title="11. Your Rights">
+        <Section title="12. Your Rights">
           <p>You can ask us to:</p>
           <ul className="list-disc list-inside space-y-1 pl-2">
             <li><strong className="text-ink">Access:</strong> send you a copy of the data we hold about you</li>
@@ -150,11 +175,11 @@ export function PrivacyPolicy() {
             <li><strong className="text-ink">Withdraw consent:</strong> stop syncing; sign out in Settings and ask us to delete what is stored</li>
           </ul>
           <p className="mt-3">
-            Contact our Grievance Officer (Section 13). We will respond within 30 days.
+            Contact our Grievance Officer (Section 14). We will respond within 30 days.
           </p>
         </Section>
 
-        <Section title="12. Children's Privacy">
+        <Section title="13. Children's Privacy">
           <p>
             Polymind is not directed at children under 13 years of age. We do not knowingly collect
             personal information from children under 13. If you believe we have, please contact us and we
@@ -162,7 +187,7 @@ export function PrivacyPolicy() {
           </p>
         </Section>
 
-        <Section title="13. Grievance Officer">
+        <Section title="14. Grievance Officer">
           <p>
             In accordance with the IT Act 2000 and SPDI Rules 2011, the following person has been
             designated as our Grievance Officer to address complaints and concerns regarding the
@@ -186,14 +211,14 @@ export function PrivacyPolicy() {
           </div>
         </Section>
 
-        <Section title="14. Changes to This Policy">
+        <Section title="15. Changes to This Policy">
           <p>
             We may update this Privacy Policy. The &ldquo;Last updated&rdquo; date at the top of this page shows
             the latest version. If we ever add paid options, we will update this policy before they start.
           </p>
         </Section>
 
-        <Section title="15. Governing Law">
+        <Section title="16. Governing Law">
           <p>
             This Privacy Policy is governed by the laws of the Republic of India. Any disputes arising
             under this Policy shall be subject to the exclusive jurisdiction of the courts in Pune,
