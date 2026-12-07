@@ -1,0 +1,77 @@
+name: Smoke
+
+# The full browser smoke suite (app/scripts/smoke-routes.cjs) against `vite preview` of a local build.
+# It needs no secrets: a build without Firebase config uses the test seams the League and account checks
+# read (src/league/session.ts, src/sync/useAccount.ts), and the League API is mocked in the browser.
+
+on:
+  pull_request:
+    paths:
+      - 'app/**'
+      - '.github/workflows/smoke.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: smoke-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  smoke:
+    name: Browser smoke suite
+    runs-on: ubuntu-24.04  # Playwright has no ffmpeg build for ubuntu-latest (26.04) yet
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: ./app
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+
+      - name: Install dependencies
+        run: |
+          npm ci
+          npm install @rollup/rollup-linux-x64-gnu --no-save 2>/dev/null || true
+
+      # The suite launches Playwright with channel: 'chrome', so it needs Google Chrome, not bundled Chromium.
+      - name: Install Chrome for Playwright
+        run: npx playwright install --with-deps chrome
+
+      - name: Build
+        env:
+          NODE_OPTIONS: --max-old-space-size=4096
+        run: npm run build
+
+      - name: Start vite preview
+        run: |
+          nohup npx vite preview --port 4173 --strictPort > preview.log 2>&1 &
+          for i in $(seq 1 60); do
+            if curl -sf http://localhost:4173/ > /dev/null; then echo "preview is up"; exit 0; fi
+            sleep 1
+          done
+          echo "::error::vite preview did not start"
+          cat preview.log
+          exit 1
+
+      - name: Run the full smoke suite
+        run: node scripts/smoke-routes.cjs http://localhost:4173 smoke-shots
+
+      - name: Upload screenshots
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-shots
+          path: |
+            app/smoke-shots
+            app/preview.log
+          if-no-files-found: ignore
+          retention-days: 7
