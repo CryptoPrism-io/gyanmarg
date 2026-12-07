@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-06T13:46:56.906Z",
+  "ranAt": "2026-12-07T06:16:27.108Z",
   "device": "sdk_gphone64_arm64",
   "android": "17",
   "results": [
@@ -36,12 +36,12 @@
     {
       "name": "reading mode \"reels\" shows the lesson",
       "ok": true,
-      "detail": "1960 chars"
+      "detail": "1958 chars"
     },
     {
       "name": "reading mode \"pages\" shows the lesson",
       "ok": true,
-      "detail": "2208 chars"
+      "detail": "2206 chars"
     },
     {
       "name": "reading mode \"article\" shows the lesson",
@@ -66,7 +66,7 @@
     {
       "name": "reading mode \"listen\" shows the lesson",
       "ok": true,
-      "detail": "3036 chars; says: 1 of 36"
+      "detail": "3034 chars; says: 1 of 36"
     },
     {
       "name": "reading mode \"speed\" shows the lesson",
@@ -141,7 +141,7 @@
     {
       "name": "offline: a lesson never opened before reads in airplane mode",
       "ok": true,
-      "detail": "network cut: true; {\"text\":4660,\"path\":\"/m/stoicism/stoic-003\",\"images\":0}"
+      "detail": "network cut: true; {\"text\":4658,\"path\":\"/m/stoicism/stoic-003\",\"images\":0}"
     },
     {
       "name": "offline: Library covers load from the app",
@@ -156,12 +156,12 @@
     {
       "name": "share opens the phone share sheet",
       "ok": true,
-      "detail": "topResumedActivity=ActivityRecord{153499534 u0 com.android.intentresolver/.ChooserActivityLauncher t71}"
+      "detail": "topResumedActivity=ActivityRecord{229059226 u0 com.android.intentresolver/.ChooserActivityLauncher t88}"
     },
     {
       "name": "an outside link opens in the browser, not in the app",
       "ok": true,
-      "detail": "topResumedActivity=ActivityRecord{54891692 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity t"
+      "detail": "topResumedActivity=ActivityRecord{82654451 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity t"
     },
     {
       "name": "no page errors",
