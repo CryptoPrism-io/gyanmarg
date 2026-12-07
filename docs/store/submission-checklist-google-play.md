@@ -1,5 +1,8 @@
 # Google Play submission checklist for Polymind
 
+> **Company identifiers, confirmed by the founder on 7 Dec 2026.** Legal name: TRINETRY INFOTECH PRIVATE LIMITED. CIN: U62099PN2025PTC247965. **D-U-N-S number: 771801663.** Both stores: organization (company) account. Any line below that asks whether a D-U-N-S number exists, or personal versus organization, is answered by this note.
+
+
 From account creation to release. Package name `com.trinetry.polymind` (`app/capacitor.config.ts:4`, `app/android/app/build.gradle:19`). Version 0.1.0, version code 1 (`build.gradle:21-22`). Paths are relative to the worktree root.
 
 Store rules below were read on the official Google pages on 2026-12-06. Each rule has its link. Rules change. Read the page again on the day you submit.

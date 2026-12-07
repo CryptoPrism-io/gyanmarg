@@ -1,5 +1,8 @@
 # Polymind store kit
 
+> **Company identifiers, confirmed by the founder on 7 Dec 2026.** Legal name: TRINETRY INFOTECH PRIVATE LIMITED. CIN: U62099PN2025PTC247965. **D-U-N-S number: 771801663.** Both stores: organization (company) account. Any line below that asks whether a D-U-N-S number exists, or personal versus organization, is answered by this note.
+
+
 > **Update, 7 Dec 2026. This replaces any line below that says the iOS app is unbuilt or untested.**
 > - The iOS app builds for the simulator with no errors and passes 23 of 23 scripted checks on an iPhone 18 Pro simulator (iOS 27.2). Results: `evidence/ios/results.json`.
 > - Not checked on iPhone: the share sheet (iOS opens it only on a real tap) and reading with the network cut (the simulator cannot cut it).
@@ -63,11 +66,11 @@ One list for all files. The file named after each item has the detail.
 
 Accounts and company
 
-1. Google Play: personal or organization account? (`submission-checklist-google-play.md`)
+1. Google Play: personal or organization account? **Answered: organization.** (`submission-checklist-google-play.md`)
 2. Apple: individual or organization enrollment? Is there a public company website on the `trinetryinfotech.com` domain? (`submission-checklist-app-store.md`)
-3. Does Trinetry Infotech have a D-U-N-S number? (both checklists)
+3. Does Trinetry Infotech have a D-U-N-S number? **Answered: yes, 771801663.** (both checklists)
 4. Which public email and website should the store pages show? Is `yogesh.sahu@trinetryinfotech.com` the address you want public, and is the Grievance Officer contact still correct? (`submission-checklist-google-play.md`, `privacy-policy-draft.md`)
-5. Is the registered company name exactly "Trinetry Infotech Pvt Ltd"? (`privacy-policy-draft.md`)
+5. Is the registered company name exactly "Trinetry Infotech Pvt Ltd"? **Answered: the legal name is TRINETRY INFOTECH PRIVATE LIMITED.** (`privacy-policy-draft.md`)
 6. Is the name "Polymind" free to use on both stores and clear of trademarks? (`listing.md`)
 7. Where are the two backups of the upload keystore in `~/.config/polymind-keys/`, and who else can reach them? (`submission-checklist-google-play.md`)
 
