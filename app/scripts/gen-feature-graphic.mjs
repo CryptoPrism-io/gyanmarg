@@ -21,8 +21,8 @@ body{width:1024px;height:500px;background:#F2EADB;font-family:N,serif;color:#332
 h1{font-size:76px;font-weight:500;color:#7B2D22;letter-spacing:-.01em;line-height:1}
 p{font-size:29px;line-height:1.3;margin-top:22px;color:#33281D}
 small{display:block;font-size:20px;font-style:italic;color:#5F5040;margin-top:20px}
-.c{display:flex;gap:18px;margin-left:8px;transform:rotate(-4deg) translateY(6px)}
-.c img{width:132px;height:165px;object-fit:cover;border:1px solid #D9CDB8;background:#EAE1CF;padding:6px}
+.c{display:flex;gap:14px;margin-left:0;transform:rotate(-4deg) translateY(6px)}
+.c img{width:116px;height:145px;object-fit:cover;border:1px solid #D9CDB8;background:#EAE1CF;padding:6px}
 .c img:nth-child(2){margin-top:44px}.c img:nth-child(3){margin-top:-18px}.c img:nth-child(4){margin-top:30px}
 </style></head><body>
 <div class="t"><h1>Polymind</h1><p>Big ideas, one short<br>lesson at a time.</p><small>72 modules, 5,173 lessons. Free to read.</small></div>
