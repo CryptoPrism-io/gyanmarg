@@ -120,7 +120,7 @@ This linking creates a "chain" of blocks -- hence "blockchain."
 
 **2. Mining & Proof-of-Work**
 
-Who adds new blocks? "Miners" -- computers competing to solve complex math problems. The first to solve it gets to add the next block and receives a reward (currently 6.25 BTC, worth ~$200,000 at $32,000/BTC).
+Who adds new blocks? "Miners" -- computers competing to solve complex math problems. The first to solve it gets to add the next block and receives a reward (currently 3.125 BTC per block since the April 2024 halving, the fourth in Bitcoin's history).
 
 This "proof-of-work" requires enormous energy, making attacks prohibitively expensive. To rewrite history, you'd need to control 51% of all mining power -- costing billions.
 
@@ -160,7 +160,7 @@ Every ~4 years, Bitcoin's mining reward halves:
 - 2012: 50 → 25 BTC
 - 2016: 25 → 12.5 BTC
 - 2020: 12.5 → 6.25 BTC
-- 2024: 6.25 → 3.125 BTC (next halving)
+- 2024: 6.25 → 3.125 BTC (the fourth halving, on April 20, 2024 at block 840,000; the next, fifth halving is expected around block 1,050,000, roughly in 2028)
 
 Historically, Bitcoin surges 12-18 months after halvings as reduced supply meets constant/growing demand:
 - Post-2012 halving: +5,000% (2013 peak)
@@ -434,7 +434,7 @@ This emotional cycle guarantees most traders buy high (euphoria) and sell low (d
 
 **Cycle Indicators to Watch**
 
-**Bitcoin Halving**: Next halving April 2024 -- historically leads to bull markets 12-18 months later
+**Bitcoin Halving**: The April 2024 halving cut the block reward from 6.25 to 3.125 BTC -- historically halvings have preceded bull markets 12-18 months later; the next one is expected around block 1,050,000, roughly in 2028
 
 **Google Trends**: "Bitcoin" search volume spikes at tops, dead at bottoms
 
