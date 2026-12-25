@@ -10,6 +10,7 @@
     "cap:android": "npm run build:mobile && cap run android",
     "cap:ios": "npm run build:mobile && cap run ios",
     "release:android": "npm run build:mobile && cd android && ./gradlew bundleRelease",
+    "build:demo": "node scripts/gen-demo-content.mjs && tsc -b && POLYMIND_DEMO=1 VITE_ASSET_BASE= vite build --mode mobile && cap sync android",
     "lint": "eslint .",
     "preview": "vite preview"
   },

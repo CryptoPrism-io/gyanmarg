@@ -20,6 +20,12 @@ android {
         minSdkVersion rootProject.ext.minSdkVersion
         versionCode 1
         versionName "0.1.0"
+        // The demo app (-Pdemo) installs beside the full one under its own id and name.
+        manifestPlaceholders = [appLabel: project.hasProperty('demo') ? 'Polymind Demo' : '@string/app_name']
+        if (project.hasProperty('demo')) {
+            applicationIdSuffix '.demo'
+            versionNameSuffix '-demo'
+        }
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.

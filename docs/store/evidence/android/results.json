@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-07T06:38:21.767Z",
+  "ranAt": "2026-12-07T13:45:28.241Z",
   "device": "sdk_gphone64_arm64",
   "android": "17",
   "results": [
@@ -76,7 +76,7 @@
     {
       "name": "reading mode \"twice\" shows the lesson",
       "ok": true,
-      "detail": "212 chars; says: 1 of 9Read it again"
+      "detail": "117 chars; says: 2 of 9First read"
     },
     {
       "name": "Listen: the phone has voices",
@@ -156,12 +156,12 @@
     {
       "name": "share opens the phone share sheet",
       "ok": true,
-      "detail": "topResumedActivity=ActivityRecord{68578552 u0 com.android.intentresolver/.ChooserActivityLauncher t95}"
+      "detail": "topResumedActivity=ActivityRecord{159551671 u0 com.android.intentresolver/.ChooserActivityLauncher t103}"
     },
     {
       "name": "an outside link opens in the browser, not in the app",
       "ok": true,
-      "detail": "topResumedActivity=ActivityRecord{127802208 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity "
+      "detail": "topResumedActivity=ActivityRecord{221972652 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity "
     },
     {
       "name": "no page errors",

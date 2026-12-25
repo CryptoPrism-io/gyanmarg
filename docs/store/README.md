@@ -147,3 +147,13 @@ Steps for a release:
 A fix to a version that is already in a store starts from its tag on a short branch, gets a new patch version and tag, and is merged back.
 
 Merging to `master` deploys the website at once. The apps change only when a new file is uploaded to a store.
+
+## Demo app
+
+A cut-down build for showing the app to people before launch. It holds one module from each of the 14 shelves, each cut to its first levels: 505 of 5,173 lessons (9.8%). The other lessons are not inside the file. Module names, descriptions and cover pictures for the whole library are still in it.
+
+- Which modules, and the cap per module: `app/scripts/demo.json`.
+- Build, from `app/`: `npm run build:demo`, then `cd android && ./gradlew -Pdemo assembleRelease`.
+- It installs as "Polymind Demo" with the id `com.trinetry.polymind.demo`, so it can sit beside the full app.
+- Check it: `POLYMIND_APP_ID=com.trinetry.polymind.demo node scripts/native-check.mjs <debug apk>`.
+- After a demo build, run `npm run build:mobile` before building the full app. Both builds write to the same folders.

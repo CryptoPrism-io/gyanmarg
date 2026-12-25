@@ -1,0 +1,19 @@
+{
+  "maxLessonsPerModule": 40,
+  "modules": [
+    "psychology",
+    "web-development",
+    "wealth-building",
+    "finance-investing",
+    "bhagavad-gita",
+    "body-longevity",
+    "mental-models",
+    "astronomy",
+    "writing-storytelling",
+    "decision-making",
+    "history-civilizations",
+    "productivity-systems",
+    "communication-rhetoric",
+    "stoicism"
+  ]
+}

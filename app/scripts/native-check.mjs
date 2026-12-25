@@ -8,9 +8,12 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
 
-const APP = 'com.trinetry.polymind';
+// The demo app (npm run build:demo, gradle -Pdemo) has its own id; its activity keeps the full app's class name.
+const APP = process.env.POLYMIND_APP_ID ?? 'com.trinetry.polymind';
+const ACTIVITY = `${APP}/com.trinetry.polymind.MainActivity`;
+const DEMO = APP.endsWith('.demo');
 const here = path.dirname(fileURLToPath(import.meta.url));
-const out = path.resolve(here, '../../docs/store/evidence/android');
+const out = path.resolve(process.env.POLYMIND_EVIDENCE_DIR ?? path.join(here, '../../docs/store/evidence/android'));
 mkdirSync(out, { recursive: true });
 const adbBin = process.env.ANDROID_HOME ? path.join(process.env.ANDROID_HOME, 'platform-tools/adb') : 'adb';
 const adb = (...args) => execFileSync(adbBin, args, { encoding: 'utf8', maxBuffer: 64 << 20 });
@@ -41,8 +44,9 @@ async function attach() {
   throw new Error('could not reach the app web view');
 }
 async function launch({ cold = true } = {}) {
+  adb('shell', 'cmd', 'statusbar', 'collapse'); // a freshly booted emulator can leave its Quick Settings panel over the app
   if (cold) adb('shell', 'am', 'force-stop', APP);
-  adb('shell', 'am', 'start', '-n', `${APP}/.MainActivity`);
+  adb('shell', 'am', 'start', '-n', ACTIVITY);
   const page = await attach();
   await page.waitForFunction(() => document.getElementById('root')?.children.length > 0 && !document.getElementById('app-loader'), null, { timeout: 30_000 }).catch(() => {});
   await sleep(800);
@@ -77,6 +81,24 @@ check('cold start renders inside the native app', env.native && env.rendered, `$
 check('no service worker controls the app (files are bundled)', !env.sw);
 check('sign-in is hidden in the v1 build', !env.signIn);
 shot('01-library');
+
+// The demo app: a tenth of the library, one module on every shelf, and nothing else reachable.
+if (DEMO) {
+  const demo = await page.evaluate(async () => {
+    const line = [...document.querySelectorAll('p')].map((p) => p.textContent).find((t) => /modules (on|and)/.test(t)) ?? '';
+    history.pushState({}, '', '/m/quantum-mechanics/qm-001');
+    dispatchEvent(new PopStateEvent('popstate'));
+    await new Promise((r) => setTimeout(r, 1500));
+    const blocked = document.getElementById('root').innerText.slice(0, 160);
+    history.pushState({}, '', '/');
+    dispatchEvent(new PopStateEvent('popstate'));
+    await new Promise((r) => setTimeout(r, 1200));
+    return { line, blocked };
+  });
+  const [modules, lessons] = [demo.line.match(/(\d+) modules/)?.[1], demo.line.match(/([\d,]+) (?:short )?lessons/)?.[1]];
+  check('demo: the Library counts only the demo set', Number(modules) === 14 && Number(String(lessons).replace(',', '')) < 600, demo.line.trim());
+  check('demo: a lesson outside the demo set does not open', !/Schr|quantum state|wave function/i.test(demo.blocked), demo.blocked.replace(/\s+/g, ' ').slice(0, 80));
+}
 
 // 2. Safe areas
 const insets = await page.evaluate(() => {
@@ -249,7 +271,7 @@ page = await launch({ cold: false });
 await page.evaluate(() => void window.open('https://example.com/', '_blank'));
 await sleep(3500);
 const outside = adb('shell', 'dumpsys', 'activity', 'activities').match(/topResumedActivity=.*/)?.[0] ?? '';
-check('an outside link opens in the browser, not in the app', !outside.includes(`${APP}/${APP}.MainActivity`), outside.slice(0, 120));
+check('an outside link opens in the browser, not in the app', !outside.includes(ACTIVITY), outside.slice(0, 120));
 shot('11-outside-link');
 adb('shell', 'input', 'keyevent', '4');
 
