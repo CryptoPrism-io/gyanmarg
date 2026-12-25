@@ -112,7 +112,9 @@
     },
     async () => {
       await go(LESSON);
-      return { name: 'a lesson in the Night palette', ok: location.pathname === LESSON && text().length > 80, shot: '07-dark-lesson' };
+      // Right after a restart the lesson file can take a few seconds to load on a slow simulator.
+      for (let waited = 0; waited < 10000 && text().length <= 80; waited += 500) await sleep(500);
+      return { name: 'a lesson in the Night palette', ok: location.pathname === LESSON && text().length > 80, detail: `${text().length} chars`, shot: '07-dark-lesson' };
     },
     async () => {
       const raw = JSON.parse(localStorage.getItem('gyanmarg-progress') ?? '{"state":{},"version":2}');

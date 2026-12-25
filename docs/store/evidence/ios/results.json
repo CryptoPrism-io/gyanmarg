@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-07T06:43:29.361Z",
+  "ranAt": "2026-12-25T22:22:53.525Z",
   "device": "iPhone 18 Pro",
   "ios": "iOS-27-2",
   "results": [
@@ -61,7 +61,7 @@
     {
       "name": "reading mode \"listen\" shows the lesson",
       "ok": true,
-      "detail": "1762 chars"
+      "detail": "1768 chars"
     },
     {
       "name": "reading mode \"speed\" shows the lesson",
@@ -71,7 +71,7 @@
     {
       "name": "reading mode \"twice\" shows the lesson",
       "ok": true,
-      "detail": "113 chars"
+      "detail": "117 chars"
     },
     {
       "name": "Listen: a sentence is spoken to the end",
@@ -101,7 +101,7 @@
     {
       "name": "a lesson in the Night palette",
       "ok": true,
-      "detail": ""
+      "detail": "1958 chars"
     },
     {
       "name": "progress comes back after the web storage is emptied",
