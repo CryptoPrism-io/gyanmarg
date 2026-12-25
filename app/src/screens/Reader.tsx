@@ -2,7 +2,9 @@ import { memo, Suspense, useCallback, useEffect, useMemo, useRef, useState } fro
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { ChevronLeft, X } from 'lucide-react';
 import { loadPathway } from '@/data/pathway-loader';
+import { AgeGate } from '@/app/AgeGate';
 import { usePathway } from '@/hooks/usePathway';
+import { useNeedsAdultConfirmation } from '@/lib/adult';
 import { isReadable, locate, modulePath, moduleById, nextModuleOf, nextStop } from '@/lib/catalog';
 import { levelPlate } from '@/lib/levelPlates';
 import { loadQuizzes, quizIfLoaded, withQuiz, type Quiz } from '@/lib/quizzes';
@@ -178,16 +180,19 @@ const Lesson = memo(function Lesson({ moduleId, level, lesson, index, held, onPr
 export function Reader() {
   const { moduleId = '', lessonId = '' } = useParams();
   const module = moduleById.get(moduleId);
-  const pathway = usePathway(isReadable(moduleId) ? moduleId : undefined);
+  const gated = useNeedsAdultConfirmation(moduleId);
+  // An adult module's lessons are not even downloaded until the reader has confirmed their age.
+  const pathway = usePathway(isReadable(moduleId) && !gated ? moduleId : undefined);
   const quizzes = usePrefs((s) => s.reader.quizzes);
   const [sheetOpen, setSheetOpen] = useState(false);
   const [progress, setProgress] = useState({ lessonId, card: 0, total: 0 });
   const onProgress = useCallback((card: number, total: number) => setProgress({ lessonId, card, total }), [lessonId]);
   useEffect(() => {
-    if (quizzes && isReadable(moduleId)) loadQuizzes(moduleId).catch(() => {});
-  }, [moduleId, quizzes]);
+    if (quizzes && isReadable(moduleId) && !gated) loadQuizzes(moduleId).catch(() => {});
+  }, [moduleId, quizzes, gated]);
 
   if (!module || !isReadable(moduleId)) return <NotFound />;
+  if (gated) return <AgeGate title={module.title} />;
 
   let body: React.ReactNode;
   if (pathway.status === 'loading') body = <ReaderStatus moduleId={moduleId} />;

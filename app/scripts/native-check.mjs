@@ -100,6 +100,22 @@ if (DEMO) {
   check('demo: a lesson outside the demo set does not open', !/Schr|quantum state|wave function/i.test(demo.blocked), demo.blocked.replace(/\s+/g, ' ').slice(0, 80));
 }
 
+// Adult modules ask for one age confirmation, and download nothing until it is given.
+if (!DEMO) {
+  await go(page, '/m/dating-attraction');
+  const gate = await page.evaluate(() => ({ gate: Boolean(document.querySelector('[data-testid=age-gate]')), lessons: document.querySelectorAll('a[href^="/m/dating-attraction/"]').length }));
+  check('an adult module asks for age confirmation and lists no lessons', gate.gate && gate.lessons === 0, JSON.stringify(gate));
+  shot('02a-age-confirmation');
+  await go(page, '/m/dating-attraction/da-001');
+  check('a lesson link into an adult module is held back too', await page.evaluate(() => Boolean(document.querySelector('[data-testid=age-gate]')) && !/Sexual Selection|brain systems/i.test(document.body.innerText)));
+  await page.evaluate(() => document.querySelector('[data-testid=age-gate-confirm]')?.click());
+  await sleep(2500);
+  check('after confirming, the lesson opens', await page.evaluate(() => !document.querySelector('[data-testid=age-gate]') && document.getElementById('root').innerText.length > 80));
+  await go(page, '/m/options-trading');
+  check('the confirmation is asked once, not per module', await page.evaluate(() => !document.querySelector('[data-testid=age-gate]') && document.querySelectorAll('a[href^="/m/options-trading/"]').length > 0));
+  await go(page, '/');
+}
+
 // 2. Safe areas
 const insets = await page.evaluate(() => {
   const probe = Object.assign(document.createElement('div'), { style: 'position:fixed;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)' });
@@ -213,6 +229,7 @@ shot('05-settings');
 page = await launch();
 const after = await page.evaluate(() => ({ palette: JSON.parse(localStorage.getItem('gyanmarg-user')).state.reader.palette, theme: document.documentElement.dataset.theme, bg: getComputedStyle(document.body).backgroundColor }));
 check('a changed setting survives a restart', after.palette === 'night');
+if (!DEMO) check('the age confirmation survives a restart', await page.evaluate(() => localStorage.getItem('gyanmarg-adult') === 'yes'));
 check('the Night palette paints dark', after.theme === 'dark', after.bg);
 shot('06-dark-library');
 await go(page, '/m/wealth-building/wb-5');

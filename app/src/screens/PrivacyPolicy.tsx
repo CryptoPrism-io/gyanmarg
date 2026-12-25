@@ -46,6 +46,7 @@ export function PrivacyPolicy() {
             <li>A reading log of each lesson visit: when you started and stopped, how long the page was visible, cards and words read, and the reading mode. It is used only to show your own stats on the You page and suggest what to read next</li>
             <li>Badges you have earned and the dates you reviewed your notes</li>
             <li>Your settings: reading mode, text size, typeface, palette and the like</li>
+            <li>Your answer, if you give one, that you are 18 or over. A few modules written for adults ask for it once before they open</li>
           </ul>
           <p className="mt-3">
             Without sign-in, none of this leaves your device. Lessons and app files are also stored on your

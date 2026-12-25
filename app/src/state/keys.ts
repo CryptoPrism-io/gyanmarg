@@ -10,6 +10,8 @@ export const KEYS = {
   sync: 'gyanmarg-sync',
   /** When each badge was first earned. Badges are derived from progress, so this key only remembers dates. */
   badges: 'gyanmarg-badges',
+  /** 'yes' once the reader has confirmed they are 18 or over, for the adult modules (lib/adult.ts). Never synced. */
+  adult: 'gyanmarg-adult',
 } as const;
 
 /** Version 2 added the reading log and review dates. */

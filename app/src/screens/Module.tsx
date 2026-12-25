@@ -1,10 +1,12 @@
 import { useEffect, useMemo } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ChevronLeft } from 'lucide-react';
+import { AgeGate } from '@/app/AgeGate';
 import { useTheme } from '@/app/theme';
 import { DrawnFrom } from '@/components/BookTitles';
 import { loadPathway } from '@/data/pathway-loader';
 import { modulesMeta } from '@/data/modules-meta';
+import { useNeedsAdultConfirmation } from '@/lib/adult';
 import { completedIn, isReadable, lessonIdsOf, lessonPath, levelName, levelsOf, moduleById, resumePlace } from '@/lib/catalog';
 import { levelPlate } from '@/lib/levelPlates';
 import { coverPlate } from '@/lib/plates';
@@ -18,15 +20,17 @@ export function Module() {
   const theme = useTheme();
   const module = moduleById.get(moduleId);
   const readable = isReadable(moduleId);
+  const gated = useNeedsAdultConfirmation(moduleId);
   const completedList = useProgress((s) => s.completed);
   const completed = useMemo(() => new Set(completedList), [completedList]);
 
   // Lesson text for the whole module downloads while the reader looks at the list, so the first tap opens at once.
   useEffect(() => {
-    if (readable) loadPathway(moduleId).catch(() => {});
-  }, [moduleId, readable]);
+    if (readable && !gated) loadPathway(moduleId).catch(() => {});
+  }, [moduleId, readable, gated]);
 
   if (!module) return <NotFound />;
+  if (readable && gated) return <AgeGate title={module.title} />;
 
   if (!readable) {
     return (
